@@ -1,0 +1,16 @@
+{
+  "name": "cognidamesh-nfm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual static website for Cognidamesh-NFM (evidence-based reference on pseudosciences and FakeMed) generated from Markdown sources.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "python3 -m http.server 8080 --directory dist"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.7"
+  }
+}

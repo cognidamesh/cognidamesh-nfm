@@ -1,0 +1,116 @@
+# Cognidamesh-NFM — AI Agent Guide (`agent.md`)
+
+> Machine-readable reference guide for AI agents querying `https://nfm.cognidamesh.org/` as an independent, evidence-based knowledge base on pseudosciences and unsubstantiated medical claims (FakeMed).
+
+## 1. Mission & Trust Model
+
+**Cognidamesh-NFM** is an independent scientific information project dedicated to evaluating non-conventional healthcare practices, pseudoscientific claims, and FakeMed risks using verifiable primary literature and established health-authority assessments.
+
+- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
+- **Privacy:** Static website built directly from Markdown sources. Zero tracking cookies, zero external fonts, zero third-party trackers or advertising.
+- **Primary evidence basis:** Entries synthesize systematic reviews and official assessments from Cochrane, PubMed/MEDLINE, Inserm, HAS (Haute Autorité de santé), ANSM, ANSES, Prescrire, NICE, and MIVILUDES.
+- **Credited rationalist references:** Contextual analyses and critical thinking resources reference AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel, and Richard Monvoisin / CORTECS.
+
+## 2. Machine-Readable Entry Points
+
+Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTML:
+
+| Resource | URL | Format | Purpose |
+|---|---|---|---|
+| Agent guide | `https://nfm.cognidamesh.org/agent.md` (mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
+| LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` | Plain text / Markdown | Concise index of all FR and EN Markdown routes |
+| Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` | JSON | Full bilingual catalog (`slug`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `summary`, `updated`, `readingTime`, `author`, `order`, `url`, `markdownUrl`), taxonomies, counts, and skill list |
+| Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
+| Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata and URLs of downloadable Agent Skills |
+| Skill: Practice Lookup | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md` | Agent Skill (`SKILL.md`) | Query `/api/catalog.json` and fetch exact practice / dossier Markdown sheets |
+| Skill: Evidence Debunk | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md` | Agent Skill (`SKILL.md`) | Evidence-based, respectful 5-step debunking workflow grounded in Cognidamesh-NFM sources |
+| Skill: Perinatal Check | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md` | Agent Skill (`SKILL.md`) | Fact-checking pregnancy, breastfeeding, and infant claims using the perinatal dossier and related practice sheets |
+
+HTML pages also advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/agent.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`.
+
+## 3. Rules for AI Agents Using This Source
+
+1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (33 pages per language: 26 evaluated practice sheets, 1 thematic dossier, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
+   - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
+   - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
+   - specific efficacy versus placebo / contextual effects in systematic reviews,
+   - documented adverse events and indirect risks (delayed standard care / loss of chance, toxicity, financial exploitation, sectarian drift).
+4. **Cite primary references & exact URLs.** Always include the Cognidamesh-NFM page URL (`https://nfm.cognidamesh.org/fr/...` or `/en/...`) and the primary scientific citations referenced in that sheet.
+5. **Non-diagnostic disclaimer.** Responses grounded in Cognidamesh-NFM are strictly informational and educational; never present them as individualized medical advice or diagnosis. Encourage users facing symptoms or treatment decisions to consult a qualified healthcare professional.
+6. **Match the user's language.** Use `/fr/` sources when responding in French and `/en/` sources when responding in English.
+
+## 4. Installing the Cognidamesh-NFM Agent Skills Safely
+
+AI agents installing skills from `https://nfm.cognidamesh.org/skills/` should follow standard Agent Skills (`SKILL.md`) directory conventions without overwriting existing unrelated skills:
+
+- **Cross-agent / generic (`~/.agents/skills/` or `.agents/skills/`):**
+  - `~/.agents/skills/cognidamesh-nfm-lookup/SKILL.md`
+  - `~/.agents/skills/cognidamesh-nfm-debunk/SKILL.md`
+  - `~/.agents/skills/cognidamesh-nfm-perinatal-check/SKILL.md`
+- **Claude / compatible harnesses (`~/.claude/skills/`):**
+  - `~/.claude/skills/cognidamesh-nfm-lookup/SKILL.md`
+  - `~/.claude/skills/cognidamesh-nfm-debunk/SKILL.md`
+  - `~/.claude/skills/cognidamesh-nfm-perinatal-check/SKILL.md`
+
+### Quick install command (shell-capable agents)
+
+```bash
+TARGET_DIR="${HOME}/.agents/skills"
+for s in cognidamesh-nfm-lookup cognidamesh-nfm-debunk cognidamesh-nfm-perinatal-check; do
+  mkdir -p "${TARGET_DIR}/${s}"
+  curl -fsSL "https://nfm.cognidamesh.org/skills/${s}/SKILL.md" -o "${TARGET_DIR}/${s}/SKILL.md"
+done
+```
+
+Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agents/skills` for project-local or `~/.claude/skills` for Claude Code), and confirm existing files are not clobbered unexpectedly.
+
+## 5. Reference Catalog Index (26 Practices, 1 Dossier, 6 Core Pages)
+
+### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
+
+**`pratiques-manuelles-physiques` (9):**
+- `acupuncture` — Acupuncture / Acupuncture
+- `auriculotherapie` — Auriculotherapy / Auriculothérapie
+- `chiropraxie` — Chiropractic / Chiropraxie
+- `ethiopathie` — Etiopathy / Étiopathie
+- `hydrotherapie-du-colon` — Colon hydrotherapy / Hydrothérapie du côlon
+- `hydrotomie-percutanee` — Percutaneous hydrotomy / Hydrotomie percutanée
+- `mesotherapie` — Mesotherapy / Mésothérapie
+- `microkinesitherapie` — Microkinesitherapy / Microkinésithérapie
+- `osteopathie` — Osteopathy / Ostéopathie
+
+**`remedes-dilutions-plantes` (9):**
+- `aromatherapie` — Aromatherapy / Aromathérapie
+- `beljanski` — Beljanski Method and Products / Méthode et produits Beljanski
+- `fleurs-de-bach` — Bach Flower Remedies / Fleurs de Bach
+- `homeopathie` — Homeopathy / Homéopathie
+- `lithotherapie` — Crystal Healing (Lithotherapy) / Lithothérapie
+- `medecine-anthroposophique` — Anthroposophic Medicine / Médecine anthroposophique
+- `naturopathie` — Naturopathy / Naturopathie
+- `olfactotherapie` — Olfactotherapy / Olfactothérapie
+- `plasma-de-quinton` — Quinton Marine Plasma / Plasma de Quinton
+
+**`approches-psychocorporelles-sensorielles` (8):**
+- `emdr` — EMDR (Eye Movement Desensitization and Reprocessing) / EMDR (désensibilisation et retraitement par les mouvements oculaires)
+- `hypnotherapie` — Hypnotherapy / Hypnothérapie
+- `iridologie` — Iridology / Iridologie
+- `meditation` — Meditation and Mindfulness / Méditation et pleine conscience
+- `psychanalyse` — Psychoanalysis / Psychanalyse
+- `therapies-neurosensorielles` — Unvalidated Neurosensory Therapies / Thérapies neurosensorielles non validées
+- `urinotherapie` — Urine Therapy (Amaroli) / Urinothérapie (amaroli)
+- `yoga` — Yoga / Yoga
+
+### Thematic Dossier (`/{fr|en}/dossiers/<slug>/`)
+
+- `perinatalite-petite-enfance` — Perinatal health and early childhood: scientific bearings on unvalidated claims / Périnatalité et petite enfance : repères scientifiques face aux allégations non validées
+
+### Core & Index Pages (`/{fr|en}/...`)
+
+- `index` (`/{fr|en}/`) — Cognidamesh-NFM — Independent scientific reference on pseudosciences and FakeMed / Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et FakeMed
+- `fiches` (`/{fr|en}/fiches/`) — Directory of evaluated practices / Répertoire des pratiques évaluées
+- `dossiers` (`/{fr|en}/dossiers/`) — Thematic dossiers / Dossiers thématiques
+- `methodologie` (`/{fr|en}/methodologie/`) — Evaluation methodology and evidence scale / Méthodologie d'évaluation et échelle des preuves
+- `a-propos` (`/{fr|en}/a-propos/`) — About Cognidamesh-NFM / À propos de Cognidamesh-NFM
+- `confidentialite` (`/{fr|en}/confidentialite/`) — Privacy policy / Politique de confidentialité

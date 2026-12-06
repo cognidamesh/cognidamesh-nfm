@@ -1,0 +1,241 @@
+# CONTENT-SCHEMA.md — Contrat éditorial et technique Cognidamesh-NFM
+
+Ce document spécifie l'arborescence exacte et le format YAML/Markdown attendus par le générateur statique (`build.mjs`) et le script de vérification (`scripts/check.mjs`) à la racine du dépôt.
+
+Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictement ce contrat pour garantir un build sans erreur et une parité bilingue 1:1.
+
+---
+
+## 1. Arborescence exacte attendue (`content/fr/` et `content/en/`)
+
+La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
+
+Total attendu à terme : **33 fichiers FR + 33 fichiers EN = 66 fichiers Markdown** :
+
+### Pages socle & index (6 FR + 6 EN)
+
+| Chemin relatif | `section` | `slug` | Route générée (`{lang}` = `fr` ou `en`) | Endpoint Markdown brut |
+|---|---|---|---|---|
+| `index.md` | `home` | `index` | `/{lang}/` (et `/` pour FR) | `/{lang}/index.md` (et `/index.md`) |
+| `methodologie.md` | `pages` | `methodologie` | `/{lang}/methodologie/` | `/{lang}/methodologie/index.md` |
+| `a-propos.md` | `pages` | `a-propos` | `/{lang}/a-propos/` | `/{lang}/a-propos/index.md` |
+| `confidentialite.md` | `pages` | `confidentialite` | `/{lang}/confidentialite/` | `/{lang}/confidentialite/index.md` |
+| `fiches/index.md` | `fiches` | `fiches` | `/{lang}/fiches/` | `/{lang}/fiches/index.md` |
+| `dossiers/index.md` | `dossiers` | `dossiers` | `/{lang}/dossiers/` | `/{lang}/dossiers/index.md` |
+
+### Dossiers thématiques (1 FR + 1 EN)
+
+| Chemin relatif | `section` | `slug` | Route générée | Endpoint Markdown brut |
+|---|---|---|---|---|
+| `dossiers/perinatalite-petite-enfance.md` | `dossiers` | `perinatalite-petite-enfance` | `/{lang}/dossiers/perinatalite-petite-enfance/` | `/{lang}/dossiers/perinatalite-petite-enfance/index.md` |
+
+### Fiches pratiques évaluées (26 FR + 26 EN)
+
+Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang}/fiches/<slug>/` et l'endpoint `/{lang}/fiches/<slug>/index.md`.
+
+**Lot 1 — Pratiques manuelles, physiques & aiguilles (`category: "pratiques-manuelles-physiques"`) — 9 fiches :**
+1. `fiches/acupuncture.md` (`slug: "acupuncture"`)
+2. `fiches/auriculotherapie.md` (`slug: "auriculotherapie"`)
+3. `fiches/chiropraxie.md` (`slug: "chiropraxie"`)
+4. `fiches/osteopathie.md` (`slug: "osteopathie"`)
+5. `fiches/ethiopathie.md` (`slug: "ethiopathie"`)
+6. `fiches/microkinesitherapie.md` (`slug: "microkinesitherapie"`)
+7. `fiches/mesotherapie.md` (`slug: "mesotherapie"`)
+8. `fiches/hydrotomie-percutanee.md` (`slug: "hydrotomie-percutanee"`)
+9. `fiches/hydrotherapie-du-colon.md` (`slug: "hydrotherapie-du-colon"`)
+
+**Lot 2 — Remèdes, dilutions, plantes & pseudo-médecines (`category: "remedes-dilutions-plantes"`) — 9 fiches :**
+10. `fiches/homeopathie.md` (`slug: "homeopathie"`)
+11. `fiches/naturopathie.md` (`slug: "naturopathie"`)
+12. `fiches/aromatherapie.md` (`slug: "aromatherapie"`)
+13. `fiches/fleurs-de-bach.md` (`slug: "fleurs-de-bach"`)
+14. `fiches/lithotherapie.md` (`slug: "lithotherapie"`)
+15. `fiches/olfactotherapie.md` (`slug: "olfactotherapie"`)
+16. `fiches/medecine-anthroposophique.md` (`slug: "medecine-anthroposophique"`)
+17. `fiches/beljanski.md` (`slug: "beljanski"`)
+18. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`)
+
+**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 8 fiches :**
+19. `fiches/emdr.md` (`slug: "emdr"`)
+20. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`)
+21. `fiches/meditation.md` (`slug: "meditation"`)
+22. `fiches/psychanalyse.md` (`slug: "psychanalyse"`)
+23. `fiches/yoga.md` (`slug: "yoga"`)
+24. `fiches/iridologie.md` (`slug: "iridologie"`)
+25. `fiches/therapies-neurosensorielles.md` (`slug: "therapies-neurosensorielles"`)
+26. `fiches/urinotherapie.md` (`slug: "urinotherapie"`)
+
+---
+
+## 2. Spécification du frontmatter YAML
+
+Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et exportés dans `/api/catalog.json` ainsi que dans les interfaces de filtrage.
+
+| Champ | Type | Requis | Valeurs / Format attendus | Usage dans `build.mjs` & `scripts/check.mjs` |
+|---|---|---|---|---|
+| `title` | `string` | **Oui (toutes pages)** | Titre clair de la page ou pratique (ex. `"Homéopathie"` / `"Homeopathy"`) | Balise `<h1>`, `<title>`, cartes, index alphabétique, `catalog.json` |
+| `slug` | `string` | **Oui (toutes pages)** | Identifiant ASCII kebab-case identique au nom du fichier sans `.md` (ou nom du dossier parent pour `*/index.md`, `"index"` pour la racine) | Contrôle de cohérence `check.mjs`, recherche WebMCP, `catalog.json` |
+| `section` | `string` | **Oui (toutes pages)** | Enum strict : `"home"` \| `"fiches"` \| `"dossiers"` \| `"pages"` | Routage des templates, fil d'Ariane, `llms.txt`, `catalog.json` |
+| `category` | `string` | **Oui sur `fiches/<slug>.md`** (omettre ou laisser absent ailleurs) | Clé canonique recommandée (voir table § 3) ; toute chaîne non vide est tolérée en repli | Badge carte/article, filtre instantané `#fiches-category`, `catalog.json` |
+| `evidenceLevel` | `string` | **Oui sur `fiches/<slug>.md`** (omettre ou laisser absent ailleurs) | Clé canonique recommandée (voir table § 3) ; toute chaîne non vide est tolérée en repli | Badge couleur sémantique, filtre `#fiches-evidence`, `llms.txt`, `catalog.json` |
+| `summary` | `string` | **Oui (toutes pages)** | 1 à 2 phrases synthétiques (max ~240 car. recommandé) | Meta description, chapô, cartes, `llms.txt`, `catalog.json` |
+| `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
+| `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
+| `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
+| `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
+
+---
+
+## 3. Valeurs canoniques de `category` et `evidenceLevel`
+
+L'utilisation exacte des clés canoniques ci-dessous garantit des libellés bilingues harmonisés, le tri par niveau de preuve dans le filtre `/fr/fiches/` & `/en/fiches/`, et la coloration sémantique automatique des badges.
+
+### `category` (3 clés canoniques)
+
+| Clé YAML (`category`) | Libellé affiché FR | Libellé affiché EN |
+|---|---|---|
+| `"pratiques-manuelles-physiques"` | Pratiques manuelles, physiques & aiguilles | Manual, Physical & Needle Practices |
+| `"remedes-dilutions-plantes"` | Remèdes, dilutions, plantes & pseudo-médecines | Remedies, Dilutions, Plants & Pseudomedicines |
+| `"approches-psychocorporelles-sensorielles"` | Approches psychocorporelles, sensorielles & marginales | Mind-Body, Sensory & Marginal Approaches |
+
+### `evidenceLevel` (4 clés canoniques)
+
+| Clé YAML (`evidenceLevel`) | Libellé affiché FR | Libellé affiché EN | Classe CSS badge |
+|---|---|---|---|
+| `"preuves-etablies-indications-ciblees"` | Preuves établies (indications ciblées) | Established evidence (targeted indications) | `ev-established` (vert) |
+| `"preuves-limitees-ou-contradictoires"` | Preuves limitées ou contradictoires | Limited or conflicting evidence | `ev-limited` (ambre) |
+| `"absence-de-preuve-efficacite-specifique"` | Absence de preuve d'efficacité spécifique | No evidence of specific efficacy | `ev-none` (neutre) |
+| `"refute-ou-risque-majeur"` | Réfuté scientifiquement ou risque majeur | Scientifically refuted or major hazard | `ev-refuted` (rouge) |
+
+> **Note de compatibilité :** si la grille méthodologique de référence introduit un libellé spécifique non listé ci-dessus, `build.mjs` l'affiche tel quel sans faire échouer le build, mais les clés canoniques ci-dessus restent fortement recommandées pour l'alignement FR/EN et le filtrage unifié.
+
+---
+
+## 4. Modèles prêts à copier
+
+### 4.1 Fiche pratique (`content/fr/fiches/homeopathie.md` et `content/en/fiches/homeopathie.md`)
+
+FR :
+```yaml
+---
+title: "Homéopathie"
+slug: "homeopathie"
+section: "fiches"
+category: "remedes-dilutions-plantes"
+evidenceLevel: "refute-ou-risque-majeur"
+summary: "Préparations fondées sur le principe de similitude et des dilutions infinitésimales ; aucune efficacité spécifique supérieure au placebo démontrée."
+updated: "2026-12-05"
+readingTime: "8 min"
+author: "Cognidamesh-NFM"
+order: 10
+---
+```
+
+EN :
+```yaml
+---
+title: "Homeopathy"
+slug: "homeopathie"
+section: "fiches"
+category: "remedes-dilutions-plantes"
+evidenceLevel: "refute-ou-risque-majeur"
+summary: "Preparations based on like-cures-like and extreme dilutions; no specific efficacy beyond placebo has been demonstrated."
+updated: "2026-12-05"
+readingTime: "8 min read"
+author: "Cognidamesh-NFM"
+order: 10
+---
+```
+
+### 4.2 Dossier thématique (`content/fr/dossiers/perinatalite-petite-enfance.md`)
+
+```yaml
+---
+title: "Périnatalité et petite enfance : repères scientifiques face aux allégations non validées"
+slug: "perinatalite-petite-enfance"
+section: "dossiers"
+summary: "Synthèse des risques documentés et de l'état des preuves autour de la grossesse, de l'allaitement et du nourrisson."
+updated: "2026-12-05"
+readingTime: "10 min"
+author: "Cognidamesh-NFM"
+order: 1
+---
+```
+
+### 4.3 Index de section (`fiches/index.md` et `dossiers/index.md`)
+
+```yaml
+---
+title: "Répertoire des pratiques évaluées"
+slug: "fiches"
+section: "fiches"
+summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
+updated: "2026-12-05"
+readingTime: "3 min"
+author: "Cognidamesh-NFM"
+---
+```
+
+### 4.4 Accueil (`index.md`) et pages socle (`methodologie.md`, `a-propos.md`, `confidentialite.md`)
+
+Accueil (`content/fr/index.md`) :
+```yaml
+---
+title: "Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et FakeMed"
+slug: "index"
+section: "home"
+summary: "Base de connaissances indépendante et sourcée évaluant les pratiques de santé non conventionnelles à la lumière du consensus scientifique."
+updated: "2026-12-05"
+readingTime: "2 min"
+author: "Cognidamesh-NFM"
+---
+```
+
+Page socle (`content/fr/methodologie.md`) :
+```yaml
+---
+title: "Méthodologie d'évaluation et échelle des preuves"
+slug: "methodologie"
+section: "pages"
+summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
+updated: "2026-12-05"
+readingTime: "7 min"
+author: "Cognidamesh-NFM"
+order: 1
+---
+```
+
+---
+
+## 5. Conventions Markdown & règles d'hygiène éditoriale
+
+1. **Titres dans le corps Markdown :** ne jamais mettre de `# H1` dans le corps du fichier Markdown — `build.mjs` génère automatiquement le `<h1>` depuis le champ YAML `title`. Commencer le corps par des sections `##` (et sous-sections `###`), qui alimentent automatiquement le sommaire latéral (`toc`).
+2. **Longueur & parité FR/EN :**
+   - Chaque document doit contenir un corps substantiel (> 80 caractères ; les fiches complètes visent typiquement 800 à 2 500 mots).
+   - Le ratio d'octets `EN / FR` d'un même fichier relatif doit rester compris entre **`0.45` et `1.80`** (contrôlé automatiquement par `scripts/check.mjs`).
+3. **Architecture attendue des fiches (`fiches/<slug>.md`) :**
+   1. En bref & niveau de preuve Cognidamesh-NFM
+   2. Origines et promesses thérapeutiques
+   3. Plausibilité biologique et cadre réglementaire
+   4. État des preuves cliniques
+   5. Risques documentés, pertes de chance et vigilance
+   6. Ressources rationnelles & références primaires
+4. **Liens internes :**
+   - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
+   - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
+5. **Hygiène & interdictions strictes :**
+   - Aucune mention d'anciens collectifs, marques héritées, ou boutiques externes héritées ; zéro référence interne de suivi de tickets ou d'ingestion.
+   - Aucun shortcode CMS, balise de traceur, cookie ou hotlink d'image externe non maîtrisé.
+   - Inclure un rappel clair du caractère purement informatif et non diagnostique sur les fiches et dossiers.
+
+---
+
+## 6. Commande de validation locale
+
+Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la racine du dépôt :
+
+```bash
+npm run build && npm run check
+```
+
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

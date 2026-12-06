@@ -1,0 +1,74 @@
+---
+title: "Microkinesitherapy"
+slug: "microkinesitherapie"
+section: "fiches"
+category: "pratiques-manuelles-physiques"
+evidenceLevel: "absence-de-preuve-efficacite-specifique"
+summary: "Micropalpation technique claiming to read and erase cellular memories: no valid clinical trials, zero biological plausibility, and ruled illusory by the French Physiotherapy Council."
+updated: "2026-12-06"
+readingTime: "6 min read"
+author: "Cognidamesh-NFM"
+order: 6
+---
+
+## 1. At a glance & Cognidamesh-NFM evidence level
+
+Under the [Cognidamesh-NFM](/en/methodologie/) classification, microkinesitherapy is rated **"No evidence of specific efficacy"**. Its **biological plausibility is absent (P0)**: the notion that light finger palpation can detect and erase embryological or emotional scars stored in body tissues clashes with established histology, embryology, and neurophysiology. While gentle touch avoids direct mechanical trauma, overall risk remains **moderate** because association with licensed physiotherapy practices breeds false medical legitimacy, encourages guilt-inducing psychological narratives, and can delay evidence-based care.
+
+| Indication or claim | Evidence level | Clinical summary |
+|---|---|---|
+| Musculoskeletal pain, old emotional trauma, psychosomatic or organic disorders | No evidence of specific efficacy | No rigorous randomized controlled trial shows clinical efficacy or diagnostic reproducibility; officially declared "illusory and unproven" by France's National Physiotherapy Council (CNOMK Opinion 2020-01). |
+
+The evidence base divides into three clear tiers:
+
+- **Established facts:** In Opinion CNO No. 2020-01, the French National Council of Masseurs-Physiotherapists (CNOMK) declared microkinesitherapy "not grounded in established scientific data" and "illusory and unproven." A systematic review of all 43 promoter-cited works (Rival, supervised by Pinsault & Monvoisin, 2012) confirmed the absence of acceptable experimental proof.
+- **Cautious inferences:** Relaxation reported after a session reflects quiet consultation time, soothing physical touch, and patient expectations shaped by interpretive storytelling.
+- **What remains unknown:** Any blinded inter-rater reproducibility for detecting claimed tissue lesions by micropalpation, which proponents have never validly established.
+
+> *Informational notice: this synthesis summarizes published assessments and professional regulatory opinions for general information only. It does not constitute medical advice or a diagnosis.*
+
+## 2. Origins and therapeutic claims
+
+Microkinesitherapy was invented in France in the early 1980s by two physiotherapists, Daniel Grosjean and Patrice Bénini. They posited that every past aggression (physical impact, infection, toxin, emotional shock, or even inherited family trauma) leaves an imprint or "cellular memory" encoded along embryonic tissue layers.
+
+Practitioners run both hands lightly over the skin ("micropalpation") to locate these purported scars, claim to determine the nature and sometimes exact date of the original trauma via proprietary body maps, and apply gentle corrective presses to restart self-healing. Marketed claims span chronic pain, fatigue, anxiety, allergies, emotional distress, and functional pediatric or adult complaints.
+
+## 3. Biological plausibility and regulatory framework
+
+The core biological claims fail basic scientific scrutiny. Somatic cells turn over continuously according to tissue biology; they do not store biographical records or calendar dates of grief and prenatal fright. Nor does human tactile sensation possess any mechanism to read specific historical or toxic events through clothing or skin and wipe them clean with a brief touch.
+
+In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
+
+## 4. State of the clinical evidence
+
+Microkinesitherapy lacks independent randomized controlled trials in reputable peer-reviewed biomedical journals.
+
+The most thorough critical review available is Thibaud Rival's 2012 thesis at Grenoble University Hospital under Nicolas Pinsault and Richard Monvoisin (published via CORTECS). Rival audited all 43 documents and studies cited by the method's founders: internal theses, brochures, conference abstracts, and a handful of clinical papers. None met basic methodological standards capable of demonstrating either inter-examiner diagnostic agreement under blind testing or clinical efficacy beyond placebo.
+
+## 5. Documented risks, loss of opportunity, and red flags
+
+Because the physical touch is light, direct bodily injury is negligible. The real hazards lie elsewhere:
+
+- **Borrowed medical authority:** When offered inside a licensed physiotherapy clinic, the practice trades on the public's trust in a regulated healthcare profession despite explicit disapproval from its governing council.
+- **Unfounded psychological narratives:** Telling patients that pain stems from hidden fetal trauma or unverified family conflicts can provoke needless distress, guilt, or interpersonal conflict, a pattern repeatedly noted in warnings about therapeutic drift.
+- **Loss of opportunity:** Substituting micropalpation for active physical rehabilitation or medical diagnosis delays functional recovery or recognition of progressive organic disease.
+- **Legal pressure on critics:** CORTECS has documented defamation suits aimed at academic researchers who published critical evaluations of the technique.
+
+Warning signs to watch for:
+
+- Practitioners claiming to "date" past psychological or prenatal traumas through skin palpation;
+- Using a physiotherapy license to bill private out-of-pocket sessions for a method rejected by the profession's council;
+- Steering patients away from active exercise therapy or medical evaluation when symptoms persist.
+
+## 6. Rationalist resources & primary references
+
+### Primary scientific and institutional references
+
+- **CNOMK (2020)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie*, 18 February 2020 (French National Council of Physiotherapists, [ordremk.fr](https://www.ordremk.fr/)).
+- **Rival T, supervised by Pinsault N & Monvoisin R (2012)** — *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (Grenoble University Hospital critical review, hosted via [cortecs.org](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/)).
+
+### Perspectives from rationalist resources
+
+- **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, directory entry).
+- **Richard Monvoisin / CORTECS**: Richard Monvoisin, [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013, linking to Thibaud Rival's 2012 critical thesis); Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
+- *Editorial note:* no dedicated coverage of microkinesitherapy has been identified to date on AFIS, Méta de Choc, or Le Cercle du bien-être rationnel (CERBER).

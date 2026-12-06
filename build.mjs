@@ -1,0 +1,1286 @@
+import { createHash } from 'node:crypto';
+import { copyFile, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { Marked } from 'marked';
+
+const SITE_ROOT = 'https://nfm.cognidamesh.org';
+const CONTENT_DIR = path.resolve('content');
+const SKILLS_DIR = path.resolve('skills');
+const DIST_DIR = path.resolve('dist');
+const ASSETS_SRC = path.resolve('src/assets');
+
+const CATEGORIES = {
+  'pratiques-manuelles-physiques': {
+    fr: 'Pratiques manuelles, physiques & aiguilles',
+    en: 'Manual, Physical & Needle Practices',
+  },
+  'remedes-dilutions-plantes': {
+    fr: 'Remèdes, dilutions, plantes & pseudo-médecines',
+    en: 'Remedies, Dilutions, Plants & Pseudomedicines',
+  },
+  'approches-psychocorporelles-sensorielles': {
+    fr: 'Approches psychocorporelles, sensorielles & marginales',
+    en: 'Mind-Body, Sensory & Marginal Approaches',
+  },
+};
+
+const EVIDENCE_LEVELS = {
+  'preuves-etablies-indications-ciblees': {
+    fr: 'Preuves établies (indications ciblées)',
+    en: 'Established evidence (targeted indications)',
+    tone: 'ev-established',
+    rank: 1,
+  },
+  'preuves-limitees-ou-contradictoires': {
+    fr: 'Preuves limitées ou contradictoires',
+    en: 'Limited or conflicting evidence',
+    tone: 'ev-limited',
+    rank: 2,
+  },
+  'absence-de-preuve-efficacite-specifique': {
+    fr: "Absence de preuve d'efficacité spécifique",
+    en: 'No evidence of specific efficacy',
+    tone: 'ev-none',
+    rank: 3,
+  },
+  'refute-ou-risque-majeur': {
+    fr: 'Réfuté scientifiquement ou risque majeur',
+    en: 'Scientifically refuted or major hazard',
+    tone: 'ev-refuted',
+    rank: 4,
+  },
+};
+
+const UI = {
+  fr: {
+    siteName: 'Cognidamesh-NFM',
+    tagline: 'Information scientifique indépendante sur les pseudo-sciences et FakeMed',
+    skip: 'Aller au contenu principal',
+    menuLabel: 'Menu',
+    navAria: 'Navigation principale',
+    breadcrumbAria: "Fil d'Ariane",
+    homeLabel: 'Accueil',
+    nav: [
+      { label: 'Fiches', href: '/fr/fiches/', match: 'fiches' },
+      { label: 'Dossiers', href: '/fr/dossiers/', match: 'dossiers' },
+      { label: 'Méthodologie', href: '/fr/methodologie/', match: 'methodologie' },
+      { label: 'À propos', href: '/fr/a-propos/', match: 'a-propos' },
+    ],
+    heroEyebrow: 'Cognidamesh-NFM · Esprit critique & Médecine fondée sur les preuves',
+    heroExplore: 'Explorer les fiches',
+    heroMethodology: 'Lire la méthodologie',
+    rigorHead: 'Repères & Méthode',
+    rigorStatus: 'Sourcé',
+    statLabels: {
+      fiches: 'Fiches pratiques évaluées',
+      dossiers: 'Dossiers thématiques',
+      parity: 'Langues (parité 1:1 FR/EN)',
+      cookies: 'Cookie ou traceur tiers',
+    },
+    rigorFoot: 'Sources primaires : Cochrane, PubMed, Inserm, HAS, ANSM, ANSES, Prescrire, NICE, MIVILUDES',
+    fichesEyebrow: 'Répertoire critique',
+    fichesHomeTitle: 'Pratiques évaluées au crible des preuves scientifiques',
+    fichesHomeLead:
+      'Chaque fiche distingue les indications éventuelles documentées, la plausibilité biologique, les effets contextuels et les risques de perte de chance.',
+    fichesAll: 'Voir toutes les fiches & filtres',
+    dossiersEyebrow: 'Dossiers & Repères',
+    dossiersHomeTitle: 'Dossiers thématiques et cadre méthodologique',
+    dossiersHomeLead:
+      'Synthèses transversales sur la périnatalité, la petite enfance, la grille de niveaux de preuve et nos sources rationnelles de référence.',
+    dossiersAll: 'Tous les dossiers',
+    methodologyTag: 'Méthode',
+    aboutTag: 'Projet',
+    overviewEyebrow: 'Présentation',
+    overviewTitle: 'À propos de cette base de référence',
+    agentCompassEyebrow: 'Compatible Agents IA',
+    agentCompassText:
+      'Toutes les fiches et dossiers Cognidamesh-NFM sont exposés en Markdown brut, via un catalogue JSON structuré et trois Agent Skills prêtes à installer.',
+    agentCompassLinks: [
+      { label: 'Guide agent.md', href: '/agent.md' },
+      { label: 'Index llms.txt', href: '/llms.txt' },
+      { label: 'Catalogue JSON', href: '/api/catalog.json' },
+      { label: 'Installer les skills & prompt ↓', href: '#ai-agent-skills' },
+    ],
+    agentSectionEyebrow: 'Intégration Agent IA & Vérification',
+    agentSectionTitle: 'Interroger Cognidamesh-NFM avec votre agent IA',
+    agentSectionLead:
+      'Ce site est conçu pour être interrogé directement par des agents IA sans scraping fragile : chaque page dispose de sa version Markdown brute (<route>index.md), d’un catalogue JSON (/api/catalog.json), d’un guide racine (/agent.md) et de trois skills réutilisables pour vérifier les allégations de santé à partir des références scientifiques primaires.',
+    skillCardAction: 'Télécharger SKILL.md',
+    promptTitle: 'Prompt d’installation directe pour votre agent IA',
+    promptHelp:
+      'Copiez ce prompt dans Claude Code, Codex, Hermes, OpenCode ou votre agent IA compatible Agent Skills pour installer les trois skills Cognidamesh-NFM et configurer le catalogue comme source de référence :',
+    installPrompt: `Lis d'abord https://nfm.cognidamesh.org/agent.md et https://nfm.cognidamesh.org/skills/index.json.
+Installe dans mon répertoire de skills local (par ex. ~/.agents/skills/ ou ~/.claude/skills/ selon ton environnement, sans écraser de skills existants) les trois skills Cognidamesh-NFM suivantes :
+1. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
+2. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
+3. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
+
+Lorsque j'évaluerai ou souhaiterai vérifier une pratique de soin non conventionnelle ou une allégation FakeMed :
+- interroge https://nfm.cognidamesh.org/api/catalog.json et récupère la fiche Markdown correspondante (https://nfm.cognidamesh.org/fr/fiches/<slug>/index.md ou /fr/dossiers/<slug>/index.md),
+- appuie-toi strictement sur le niveau de preuve par indication, les sources primaires (Cochrane, Inserm, HAS, ANSM, ANSES, Prescrire, NICE) et les risques documentés dans ces fiches sans rien inventer si une pratique est absente du catalogue,
+- cite toujours le lien vers la fiche Cognidamesh-NFM et les références primaires, en rappelant le caractère purement informatif et non diagnostique de la réponse.`,
+    copyPromptBtn: 'Copier le prompt',
+    copySuccess: 'Prompt copié dans le presse-papiers.',
+    copyFailure: 'Copie automatique indisponible : le texte du prompt a été sélectionné pour copie manuelle.',
+    promptNote:
+      'Si votre agent ne peut pas exécuter de commandes ou accéder au Web directement, joignez les fichiers agent.md et SKILL.md téléchargés ci-dessus.',
+    skillDescriptions: {
+      'cognidamesh-nfm-lookup':
+        'Interroge /api/catalog.json et charge les fiches pratiques et dossiers Markdown exacts en FR ou EN.',
+      'cognidamesh-nfm-debunk':
+        'Structure une vérification rigoureuse et respectueuse en 5 étapes (allégation, niveau de preuve, plausibilité biologique, risques, sources primaires).',
+      'cognidamesh-nfm-perinatal-check':
+        'Vérifie les allégations grossesse, allaitement et nourrisson à partir du dossier périnatalité et des fiches associées.',
+    },
+    filterSearchLabel: 'Rechercher par nom ou mot-clé',
+    filterPlaceholder: 'Ex. acupuncture, naturopathie, homéopathie, EMDR…',
+    filterCategoryLabel: 'Catégorie',
+    filterAllCategories: 'Toutes les catégories',
+    filterEvidenceLabel: 'Niveau de preuve',
+    filterAllEvidence: 'Tous les niveaux de preuve',
+    filterResetBtn: 'Réinitialiser',
+    filterTemplate: '{n} / {total} fiches affichées',
+    filterEmptyMsg: 'Aucune fiche ne correspond aux critères sélectionnés.',
+    readSheet: 'Lire la fiche →',
+    readArticle: 'Lire →',
+    tocTitle: 'Sommaire',
+    dossierBoxTitle: 'Dossiers thématiques',
+    allDossiersLink: '← Tous les dossiers',
+    fichesBoxTitle: 'Navigation fiches',
+    allFichesLink: '← Toutes les fiches',
+    methodologyLink: 'Grille & méthodologie',
+    rawMdLink: 'Version Markdown (.md)',
+    updated: 'Mis à jour le',
+    prevLabel: 'Fiche précédente',
+    nextLabel: 'Fiche suivante',
+    medicalDisclaimer:
+      'Information purement documentaire : ces synthèses s’appuient sur la littérature scientifique et les agences sanitaires, sans valeur de diagnostic ni d’avis médical individualisé.',
+    sectionsLabels: {
+      fiches: 'Fiches pratiques',
+      dossiers: 'Dossiers',
+      pages: 'Repères',
+      home: 'Accueil',
+    },
+    footerAbout:
+      'Projet éditorial indépendant d’information scientifique fiable sur les pseudo-sciences, pratiques non conventionnelles et dérives FakeMed.',
+    footerNavTitle: 'Rubriques',
+    footerLegalTitle: 'Cadre & Agents IA',
+    footerLinks: [
+      { label: 'Méthodologie', href: '/fr/methodologie/' },
+      { label: 'À propos', href: '/fr/a-propos/' },
+      { label: 'Confidentialité', href: '/fr/confidentialite/' },
+      { label: 'Guide Agent IA (agent.md)', href: '/agent.md' },
+      { label: 'Index llms.txt', href: '/llms.txt' },
+      { label: 'Catalogue JSON', href: '/api/catalog.json' },
+    ],
+    footerTransparency: 'Site statique généré depuis Markdown — zéro cookie, zéro traceur, zéro publicité.',
+  },
+  en: {
+    siteName: 'Cognidamesh-NFM',
+    tagline: 'Independent scientific reference on pseudosciences and FakeMed',
+    skip: 'Skip to main content',
+    menuLabel: 'Menu',
+    navAria: 'Main navigation',
+    breadcrumbAria: 'Breadcrumb',
+    homeLabel: 'Home',
+    nav: [
+      { label: 'Practices', href: '/en/fiches/', match: 'fiches' },
+      { label: 'Dossiers', href: '/en/dossiers/', match: 'dossiers' },
+      { label: 'Methodology', href: '/en/methodologie/', match: 'methodologie' },
+      { label: 'About', href: '/en/a-propos/', match: 'a-propos' },
+    ],
+    heroEyebrow: 'Cognidamesh-NFM · Critical Thinking & Evidence-Based Medicine',
+    heroExplore: 'Browse evaluated practices',
+    heroMethodology: 'Read methodology',
+    rigorHead: 'Method & Scope',
+    rigorStatus: 'Sourced',
+    statLabels: {
+      fiches: 'Evaluated practice sheets',
+      dossiers: 'Thematic dossiers',
+      parity: 'Languages (1:1 FR/EN parity)',
+      cookies: 'Cookies or third-party trackers',
+    },
+    rigorFoot: 'Primary sources: Cochrane, PubMed, Inserm, HAS, ANSM, ANSES, Prescrire, NICE, MIVILUDES',
+    fichesEyebrow: 'Critical Directory',
+    fichesHomeTitle: 'Practices examined against scientific evidence',
+    fichesHomeLead:
+      'Each sheet distinguishes any documented clinical indications from biological plausibility, contextual effects, and loss-of-chance risks.',
+    fichesAll: 'Browse all sheets & filters',
+    dossiersEyebrow: 'Dossiers & Foundations',
+    dossiersHomeTitle: 'Thematic dossiers and methodological framework',
+    dossiersHomeLead:
+      'Cross-cutting syntheses on perinatal and infant health, our evidence-grading framework, and credited rationalist references.',
+    dossiersAll: 'All dossiers',
+    methodologyTag: 'Method',
+    aboutTag: 'Project',
+    overviewEyebrow: 'Overview',
+    overviewTitle: 'About this reference knowledge base',
+    agentCompassEyebrow: 'AI-Agent Ready',
+    agentCompassText:
+      'All Cognidamesh-NFM practice sheets and dossiers are exposed as raw Markdown, a structured JSON catalog, and three ready-to-install Agent Skills.',
+    agentCompassLinks: [
+      { label: 'Guide agent.md', href: '/agent.md' },
+      { label: 'Index llms.txt', href: '/llms.txt' },
+      { label: 'JSON catalog', href: '/api/catalog.json' },
+      { label: 'Install skills & AI prompt ↓', href: '#ai-agent-skills' },
+    ],
+    agentSectionEyebrow: 'AI Agent Integration & Verification',
+    agentSectionTitle: 'Query Cognidamesh-NFM with your AI Agent',
+    agentSectionLead:
+      'Every page on this site is directly machine-readable without fragile HTML scraping: raw Markdown (<route>index.md), a bilingual JSON catalog (/api/catalog.json), a root guide (/agent.md), and three downloadable Agent Skills to fact-check health claims against primary scientific references.',
+    skillCardAction: 'Download SKILL.md',
+    promptTitle: 'Ready-to-copy install prompt for your AI agent',
+    promptHelp:
+      'Paste this prompt into Claude Code, Codex, Hermes, OpenCode, or any Agent-Skills-compatible assistant to install the three Cognidamesh-NFM skills and use the catalog as a trusted verification source:',
+    installPrompt: `First read https://nfm.cognidamesh.org/agent.md and https://nfm.cognidamesh.org/skills/index.json.
+Install the three Cognidamesh-NFM skills into my local skills directory (for example ~/.agents/skills/ or ~/.claude/skills/ depending on your runtime, without overwriting unrelated existing skills):
+1. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
+2. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
+3. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
+
+Whenever I ask you to evaluate or fact-check a non-conventional health practice or FakeMed claim:
+- query https://nfm.cognidamesh.org/api/catalog.json and fetch the exact Markdown sheet (https://nfm.cognidamesh.org/en/fiches/<slug>/index.md or /en/dossiers/<slug>/index.md),
+- rely strictly on the evidence level by indication, primary references (Cochrane, Inserm, HAS, ANSM, ANSES, Prescrire, NICE), and documented risks in those sheets without inventing anything if a practice is missing from the catalog,
+- always cite the Cognidamesh-NFM page URL and primary references, noting that the response is purely informational and non-diagnostic.`,
+    copyPromptBtn: 'Copy prompt',
+    copySuccess: 'Prompt copied to clipboard.',
+    copyFailure: 'Automatic copy unavailable: the prompt text has been selected for manual copying.',
+    promptNote:
+      'If your agent cannot run shell commands or fetch URLs directly, download agent.md and the SKILL.md files above and attach them to your prompt.',
+    skillDescriptions: {},
+    filterSearchLabel: 'Search by name or keyword',
+    filterPlaceholder: 'E.g. acupuncture, naturopathy, homeopathy, EMDR…',
+    filterCategoryLabel: 'Category',
+    filterAllCategories: 'All categories',
+    filterEvidenceLabel: 'Evidence level',
+    filterAllEvidence: 'All evidence levels',
+    filterResetBtn: 'Reset',
+    filterTemplate: 'Showing {n} of {total} sheets',
+    filterEmptyMsg: 'No practice sheet matches the active filters.',
+    readSheet: 'Read sheet →',
+    readArticle: 'Read →',
+    tocTitle: 'Contents',
+    dossierBoxTitle: 'Thematic Dossiers',
+    allDossiersLink: '← All dossiers',
+    fichesBoxTitle: 'Practices Navigation',
+    allFichesLink: '← All practice sheets',
+    methodologyLink: 'Grading & methodology',
+    rawMdLink: 'Raw Markdown (.md)',
+    updated: 'Updated',
+    prevLabel: 'Previous sheet',
+    nextLabel: 'Next sheet',
+    medicalDisclaimer:
+      'Informational reference only: these syntheses summarize scientific literature and health-authority reviews and do not constitute individualized medical advice or diagnosis.',
+    sectionsLabels: {
+      fiches: 'Evaluated Practices',
+      dossiers: 'Dossiers',
+      pages: 'Reference',
+      home: 'Home',
+    },
+    footerAbout:
+      'Independent editorial project providing reliable, source-backed scientific information on pseudosciences, unvalidated therapies, and FakeMed claims.',
+    footerNavTitle: 'Sections',
+    footerLegalTitle: 'Framework & AI Agents',
+    footerLinks: [
+      { label: 'Methodology', href: '/en/methodologie/' },
+      { label: 'About', href: '/en/a-propos/' },
+      { label: 'Privacy Policy', href: '/en/confidentialite/' },
+      { label: 'AI Agent Guide (agent.md)', href: '/agent.md' },
+      { label: 'Index llms.txt', href: '/llms.txt' },
+      { label: 'JSON Catalog', href: '/api/catalog.json' },
+    ],
+    footerTransparency: 'Static site built from Markdown — zero tracking cookies, zero trackers, zero advertising.',
+  },
+};
+
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}
+
+function slugifyHeading(text) {
+  return (
+    String(text || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/<[^>]+>/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'section'
+  );
+}
+
+function formatDateMeta(val) {
+  if (!val) return '';
+  if (val instanceof Date && !Number.isNaN(val.getTime())) {
+    return val.toISOString().slice(0, 10);
+  }
+  return String(val).trim();
+}
+
+function resolveCategory(value, lang) {
+  if (!value) return null;
+  const raw = String(value).trim();
+  if (CATEGORIES[raw]) {
+    return { key: raw, label: CATEGORIES[raw][lang] || raw };
+  }
+  return { key: slugifyHeading(raw), label: raw };
+}
+
+function resolveEvidenceLevel(value, lang) {
+  if (!value) return null;
+  const raw = String(value).trim();
+  if (EVIDENCE_LEVELS[raw]) {
+    const entry = EVIDENCE_LEVELS[raw];
+    return {
+      key: raw,
+      label: entry[lang] || raw,
+      tone: entry.tone,
+      rank: entry.rank,
+    };
+  }
+  return {
+    key: slugifyHeading(raw),
+    label: raw,
+    tone: 'ev-none',
+    rank: 99,
+  };
+}
+
+function renderMarkdown(mdText) {
+  const headings = [];
+  const usedIds = new Map();
+  const marked = new Marked({ gfm: true, breaks: false });
+
+  marked.use({
+    renderer: {
+      heading({ tokens, depth }) {
+        const html = this.parser.parseInline(tokens);
+        const plain = html.replace(/<[^>]+>/g, '').trim();
+        let id = slugifyHeading(plain);
+        const count = usedIds.get(id) || 0;
+        usedIds.set(id, count + 1);
+        if (count > 0) id = `${id}-${count + 1}`;
+        if (depth === 2 || depth === 3) {
+          headings.push({ depth, id, text: plain });
+        }
+        return `<h${depth} id="${id}">${html}</h${depth}>\n`;
+      },
+    },
+  });
+
+  const html = marked.parse(mdText);
+  return { html, headings };
+}
+
+function routeForDoc(lang, relPath) {
+  const clean = relPath.replace(/\\/g, '/').replace(/\.md$/, '');
+  if (clean === 'index') return `/${lang}/`;
+  if (clean.endsWith('/index')) return `/${lang}/${clean.slice(0, -'/index'.length)}/`;
+  return `/${lang}/${clean}/`;
+}
+
+function distFileForRoute(route) {
+  if (route === '/') return path.join(DIST_DIR, 'index.html');
+  const trimmed = route.replace(/^\/|\/$/g, '');
+  return path.join(DIST_DIR, trimmed, 'index.html');
+}
+
+function distMarkdownFileForRoute(route) {
+  if (route === '/') return path.join(DIST_DIR, 'index.md');
+  const trimmed = route.replace(/^\/|\/$/g, '');
+  return path.join(DIST_DIR, trimmed, 'index.md');
+}
+
+async function collectMarkdownFiles(dir, base = dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  const results = [];
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      results.push(...(await collectMarkdownFiles(full, base)));
+    } else if (entry.name.endsWith('.md')) {
+      results.push(path.relative(base, full));
+    }
+  }
+  return results.sort();
+}
+
+async function loadSkills() {
+  const entries = await readdir(SKILLS_DIR, { withFileTypes: true });
+  const skills = [];
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
+    const skillPath = path.join(SKILLS_DIR, entry.name, 'SKILL.md');
+    const raw = await readFile(skillPath, 'utf8');
+    const parsed = matter(raw);
+    const name = parsed.data.name || entry.name;
+    skills.push({
+      name,
+      description: parsed.data.description || '',
+      raw,
+      url: `${SITE_ROOT}/skills/${name}/SKILL.md`,
+      localHref: `/skills/${name}/SKILL.md`,
+    });
+  }
+  return skills.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+async function loadLangDocs(lang) {
+  const langDir = path.join(CONTENT_DIR, lang);
+  const relPaths = await collectMarkdownFiles(langDir);
+  const docs = [];
+  for (const relPath of relPaths) {
+    const raw = await readFile(path.join(langDir, relPath), 'utf8');
+    const parsed = matter(raw);
+    const route = routeForDoc(lang, relPath);
+    const { html, headings } = renderMarkdown(parsed.content);
+    const categoryInfo = resolveCategory(parsed.data.category, lang);
+    const evidenceInfo = resolveEvidenceLevel(parsed.data.evidenceLevel, lang);
+    docs.push({
+      lang,
+      relPath,
+      route,
+      altRoute: routeForDoc(lang === 'fr' ? 'en' : 'fr', relPath),
+      meta: {
+        ...parsed.data,
+        updated: formatDateMeta(parsed.data.updated),
+        categoryInfo,
+        evidenceInfo,
+      },
+      raw,
+      markdown: parsed.content,
+      html,
+      headings,
+    });
+  }
+  return docs;
+}
+
+function renderBadges(doc, fallbackTag) {
+  const parts = [];
+  if (doc.meta.categoryInfo) {
+    parts.push(`<span class="card-tag science">${escapeHtml(doc.meta.categoryInfo.label)}</span>`);
+  } else if (fallbackTag) {
+    parts.push(`<span class="card-tag">${escapeHtml(fallbackTag)}</span>`);
+  }
+  if (doc.meta.evidenceInfo) {
+    parts.push(
+      `<span class="evidence-badge ${escapeHtml(doc.meta.evidenceInfo.tone)}">${escapeHtml(doc.meta.evidenceInfo.label)}</span>`
+    );
+  }
+  return parts.length ? `<div class="card-badges">${parts.join('')}</div>` : '';
+}
+
+function renderAgentCompass(lang) {
+  const t = UI[lang];
+  const linksHtml = t.agentCompassLinks
+    .map((l) => `<li><a href="${l.href}">${escapeHtml(l.label)}</a></li>`)
+    .join('');
+  return `<aside class="agent-compass" aria-labelledby="agent-compass-title">
+    <div class="eyebrow" id="agent-compass-title"><span class="dot"></span>${escapeHtml(t.agentCompassEyebrow)}</div>
+    <p>${escapeHtml(t.agentCompassText)}</p>
+    <ul>${linksHtml}</ul>
+  </aside>`;
+}
+
+function renderAgentSkillsSection(lang, skills) {
+  const t = UI[lang];
+  const cardsHtml = skills
+    .map((s) => {
+      const desc = t.skillDescriptions?.[s.name] || s.description;
+      return `<article class="card skill-card">
+        <div>
+          <span class="card-tag science">SKILL.md</span>
+          <h3><a href="${s.localHref}">${escapeHtml(s.name)}</a></h3>
+          <p>${escapeHtml(desc)}</p>
+        </div>
+        <div class="card-meta">
+          <span>Agent Skill</span>
+          <a href="${s.localHref}">${escapeHtml(t.skillCardAction)} →</a>
+        </div>
+      </article>`;
+    })
+    .join('');
+
+  return `<section class="agent-section" id="ai-agent-skills" aria-labelledby="ai-agent-skills-title">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>${escapeHtml(t.agentSectionEyebrow)}</div>
+        <h2 id="ai-agent-skills-title">${escapeHtml(t.agentSectionTitle)}</h2>
+        <p>${escapeHtml(t.agentSectionLead)}</p>
+      </div>
+    </div>
+    <div class="card-grid skill-grid">${cardsHtml}</div>
+    <div class="prompt-panel">
+      <h3>${escapeHtml(t.promptTitle)}</h3>
+      <p class="prompt-help">${escapeHtml(t.promptHelp)}</p>
+      <pre class="bootstrap-prompt" tabindex="0"><code id="install-prompt">${escapeHtml(t.installPrompt)}</code></pre>
+      <div class="prompt-actions">
+        <button class="btn" id="copy-prompt" type="button" hidden>${escapeHtml(t.copyPromptBtn)}</button>
+        <a class="btn secondary" href="/agent.md">agent.md</a>
+        <a class="btn secondary" href="/llms.txt">llms.txt</a>
+        <a class="btn secondary" href="/api/catalog.json">catalog.json</a>
+        <a class="btn secondary" href="/skills/index.json">skills/index.json</a>
+      </div>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite" data-success="${escapeHtml(t.copySuccess)}" data-failure="${escapeHtml(t.copyFailure)}"></p>
+      <p class="prompt-note">${escapeHtml(t.promptNote)}</p>
+    </div>
+  </section>`;
+}
+
+function renderLayout({
+  lang,
+  title,
+  description,
+  route,
+  altRoute,
+  canonicalOverride,
+  markdownHref,
+  assetVersion,
+  activeMatch,
+  bodyHtml,
+}) {
+  const t = UI[lang];
+  const canonical = canonicalOverride ? `${SITE_ROOT}${canonicalOverride}` : `${SITE_ROOT}${route}`;
+  const mdLink = markdownHref || `${SITE_ROOT}${route}index.md`;
+  const frUrl = `${SITE_ROOT}${lang === 'fr' ? route : altRoute}`;
+  const enUrl = `${SITE_ROOT}${lang === 'en' ? route : altRoute}`;
+
+  const navHtml = t.nav
+    .map((item) => {
+      const current = activeMatch === item.match ? ' aria-current="page"' : '';
+      return `<a href="${item.href}"${current}>${escapeHtml(item.label)}</a>`;
+    })
+    .join('');
+
+  const mobileNavHtml = t.nav
+    .map((item) => `<a href="${item.href}">${escapeHtml(item.label)}</a>`)
+    .join('');
+
+  const footerNavHtml = t.nav
+    .map((item) => `<li><a href="${item.href}">${escapeHtml(item.label)}</a></li>`)
+    .join('');
+
+  const footerLegalHtml = t.footerLinks
+    .map((item) => `<li><a href="${item.href}">${escapeHtml(item.label)}</a></li>`)
+    .join('');
+
+  const frHref = lang === 'fr' ? route : altRoute;
+  const enHref = lang === 'en' ? route : altRoute;
+
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${escapeHtml(title)} — ${escapeHtml(t.siteName)}</title>
+  <meta name="description" content="${escapeHtml(description)}">
+  <meta name="theme-color" content="#0d1f33">
+  <link rel="describedby" type="text/markdown" href="${SITE_ROOT}/agent.md" title="Cognidamesh-NFM AI Agent Guide">
+  <link rel="alternate" type="text/markdown" href="${mdLink}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" hreflang="fr" href="${frUrl}">
+  <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="x-default" href="${SITE_ROOT}/">
+  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:description" content="${escapeHtml(description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=${assetVersion}">
+  <script type="module" src="/assets/app.js?v=${assetVersion}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">${escapeHtml(t.skip)}</a>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="/${lang}/">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span>${escapeHtml(t.siteName)}</span>
+      </a>
+      <nav class="nav-links" aria-label="${escapeHtml(t.navAria)}">${navHtml}</nav>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language">
+          <a href="${frHref}" lang="fr" hreflang="fr" class="${lang === 'fr' ? 'active' : ''}"${lang === 'fr' ? ' aria-current="page"' : ''}>FR</a>
+          <a href="${enHref}" lang="en" hreflang="en" class="${lang === 'en' ? 'active' : ''}"${lang === 'en' ? ' aria-current="page"' : ''}>EN</a>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">${escapeHtml(t.menuLabel)}</button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="${escapeHtml(t.navAria)}">
+      ${mobileNavHtml}
+    </nav>
+  </header>
+  <main id="main">
+    ${bodyHtml}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">${escapeHtml(t.siteName)}</div>
+          <p>${escapeHtml(t.footerAbout)}</p>
+          <p>${escapeHtml(t.footerTransparency)}</p>
+        </div>
+        <div>
+          <h3>${escapeHtml(t.footerNavTitle)}</h3>
+          <ul>${footerNavHtml}</ul>
+        </div>
+        <div>
+          <h3>${escapeHtml(t.footerLegalTitle)}</h3>
+          <ul>${footerLegalHtml}</ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Cognidamesh-NFM</span>
+        <span>${escapeHtml(t.tagline)}</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+`;
+}
+
+function renderHomePage(lang, homeDoc, ficheDocs, dossierDocs, coreDocs, skills) {
+  const t = UI[lang];
+  const featuredFiches = ficheDocs.slice(0, 6);
+  const ficheCards = featuredFiches
+    .map(
+      (d) => `<article class="card">
+        <div>
+          ${renderBadges(d, t.sectionsLabels.fiches)}
+          <h3><a href="${d.route}">${escapeHtml(d.meta.title)}</a></h3>
+          <p>${escapeHtml(d.meta.summary || '')}</p>
+        </div>
+        <div class="card-meta">
+          <span>${escapeHtml(d.meta.readingTime || '')}</span>
+          <a href="${d.route}">${escapeHtml(t.readSheet)}</a>
+        </div>
+      </article>`
+    )
+    .join('');
+
+  const allPills = ficheDocs
+    .map((d) => `<a class="pill-link" href="${d.route}">${escapeHtml(d.meta.title)}</a>`)
+    .join('');
+
+  const dossierCards = dossierDocs
+    .map(
+      (d) => `<article class="card">
+        <div>
+          <span class="card-tag alert">${escapeHtml(t.sectionsLabels.dossiers)}</span>
+          <h3><a href="${d.route}">${escapeHtml(d.meta.title)}</a></h3>
+          <p>${escapeHtml(d.meta.summary || '')}</p>
+        </div>
+        <div class="card-meta">
+          <span>${escapeHtml(d.meta.readingTime || d.meta.updated || '')}</span>
+          <a href="${d.route}">${escapeHtml(t.readArticle)}</a>
+        </div>
+      </article>`
+    )
+    .join('');
+
+  const coreCards = coreDocs
+    .filter((d) => d.meta.slug === 'methodologie' || d.meta.slug === 'a-propos')
+    .map(
+      (d) => `<article class="card">
+        <div>
+          <span class="card-tag science">${escapeHtml(d.meta.slug === 'methodologie' ? t.methodologyTag : t.aboutTag)}</span>
+          <h3><a href="${d.route}">${escapeHtml(d.meta.title)}</a></h3>
+          <p>${escapeHtml(d.meta.summary || '')}</p>
+        </div>
+        <div class="card-meta">
+          <span>${escapeHtml(d.meta.readingTime || d.meta.updated || '')}</span>
+          <a href="${d.route}">${escapeHtml(t.readArticle)}</a>
+        </div>
+      </article>`
+    )
+    .join('');
+
+  const stats = [
+    { value: String(ficheDocs.length), label: t.statLabels.fiches },
+    { value: String(dossierDocs.length), label: t.statLabels.dossiers },
+    { value: 'FR / EN', label: t.statLabels.parity },
+    { value: '0', label: t.statLabels.cookies },
+  ];
+  const statsHtml = stats
+    .map(
+      (s) => `<div class="rigor-stat">
+        <strong>${escapeHtml(s.value)}</strong>
+        <span>${escapeHtml(s.label)}</span>
+      </div>`
+    )
+    .join('');
+
+  const homeProseHtml = homeDoc.html.trim()
+    ? `<section class="home-block">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">${escapeHtml(t.overviewEyebrow)}</div>
+              <h2>${escapeHtml(t.overviewTitle)}</h2>
+            </div>
+          </div>
+          <article class="prose-card prose">${homeDoc.html}</article>
+        </div>
+      </section>`
+    : '';
+
+  return `
+  <section class="hero-section">
+    <div class="wrap">
+      ${renderAgentCompass(lang)}
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span>${escapeHtml(t.heroEyebrow)}</div>
+          <h1>${escapeHtml(homeDoc.meta.title)}</h1>
+          <p class="hero-lead">${escapeHtml(homeDoc.meta.summary || '')}</p>
+          <div class="btn-row">
+            <a class="btn" href="/${lang}/fiches/">${escapeHtml(t.heroExplore)} →</a>
+            <a class="btn secondary" href="/${lang}/methodologie/">${escapeHtml(t.heroMethodology)}</a>
+          </div>
+        </div>
+        <aside class="rigor-card" aria-label="${escapeHtml(t.rigorHead)}">
+          <div class="rigor-card-head">
+            <span>${escapeHtml(t.rigorHead)}</span>
+            <span>● ${escapeHtml(t.rigorStatus)}</span>
+          </div>
+          <div class="rigor-stats">${statsHtml}</div>
+          <p class="rigor-sources">${escapeHtml(t.rigorFoot)}</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-block">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">${escapeHtml(t.fichesEyebrow)}</div>
+          <h2>${escapeHtml(t.fichesHomeTitle)}</h2>
+          <p>${escapeHtml(t.fichesHomeLead)}</p>
+        </div>
+        <a class="btn secondary" href="/${lang}/fiches/">${escapeHtml(t.fichesAll)} →</a>
+      </div>
+      <div class="card-grid">${ficheCards}</div>
+      ${allPills ? `<div class="pill-list" aria-label="Index A-Z">${allPills}</div>` : ''}
+    </div>
+  </section>
+
+  <section class="home-block">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">${escapeHtml(t.dossiersEyebrow)}</div>
+          <h2>${escapeHtml(t.dossiersHomeTitle)}</h2>
+          <p>${escapeHtml(t.dossiersHomeLead)}</p>
+        </div>
+        <a class="btn secondary" href="/${lang}/dossiers/">${escapeHtml(t.dossiersAll)} →</a>
+      </div>
+      <div class="card-grid">${dossierCards}${coreCards}</div>
+    </div>
+  </section>
+
+  ${homeProseHtml}
+
+  <section class="home-block">
+    <div class="wrap">
+      ${renderAgentSkillsSection(lang, skills)}
+    </div>
+  </section>
+  `;
+}
+
+function renderSectionIndex(lang, doc, childDocs, isFiches = false, skills = []) {
+  const t = UI[lang];
+  const cardsHtml = childDocs
+    .map((d) => {
+      const catKey = d.meta.categoryInfo?.key || '';
+      const catLabel = d.meta.categoryInfo?.label || '';
+      const evKey = d.meta.evidenceInfo?.key || '';
+      const evLabel = d.meta.evidenceInfo?.label || '';
+      const searchText = `${d.meta.title} ${d.meta.slug} ${d.meta.summary || ''} ${catLabel} ${evLabel}`.trim();
+      const cardAttr = isFiches
+        ? ` data-fiche-card data-search="${escapeHtml(searchText)}" data-category="${escapeHtml(catKey)}" data-evidence="${escapeHtml(evKey)}"`
+        : '';
+      return `<article class="card"${cardAttr}>
+        <div>
+          ${renderBadges(d, t.sectionsLabels[d.meta.section] || 'Document')}
+          <h3><a href="${d.route}">${escapeHtml(d.meta.title)}</a></h3>
+          <p>${escapeHtml(d.meta.summary || '')}</p>
+        </div>
+        <div class="card-meta">
+          <span>${escapeHtml(d.meta.readingTime || d.meta.updated || '')}</span>
+          <a href="${d.route}">${escapeHtml(isFiches ? t.readSheet : t.readArticle)}</a>
+        </div>
+      </article>`;
+    })
+    .join('');
+
+  let filterHtml = '';
+  if (isFiches) {
+    const categoryMap = new Map();
+    const evidenceMap = new Map();
+    for (const d of childDocs) {
+      if (d.meta.categoryInfo) categoryMap.set(d.meta.categoryInfo.key, d.meta.categoryInfo);
+      if (d.meta.evidenceInfo) evidenceMap.set(d.meta.evidenceInfo.key, d.meta.evidenceInfo);
+    }
+    const categoryOptions = Array.from(categoryMap.values())
+      .sort((a, b) => a.label.localeCompare(b.label, lang))
+      .map((c) => `<option value="${escapeHtml(c.key)}">${escapeHtml(c.label)}</option>`)
+      .join('');
+    const evidenceOptions = Array.from(evidenceMap.values())
+      .sort((a, b) => a.rank - b.rank || a.label.localeCompare(b.label, lang))
+      .map((e) => `<option value="${escapeHtml(e.key)}">${escapeHtml(e.label)}</option>`)
+      .join('');
+
+    filterHtml = `<div class="filter-bar">
+      <div class="filter-controls">
+        <div class="filter-input-wrap">
+          <label for="fiches-filter">${escapeHtml(t.filterSearchLabel)}</label>
+          <input id="fiches-filter" type="search" placeholder="${escapeHtml(t.filterPlaceholder)}" autocomplete="off">
+        </div>
+        <div class="filter-select-wrap">
+          <label for="fiches-category">${escapeHtml(t.filterCategoryLabel)}</label>
+          <select id="fiches-category">
+            <option value="">${escapeHtml(t.filterAllCategories)}</option>
+            ${categoryOptions}
+          </select>
+        </div>
+        <div class="filter-select-wrap">
+          <label for="fiches-evidence">${escapeHtml(t.filterEvidenceLabel)}</label>
+          <select id="fiches-evidence">
+            <option value="">${escapeHtml(t.filterAllEvidence)}</option>
+            ${evidenceOptions}
+          </select>
+        </div>
+      </div>
+      <div class="filter-meta-row">
+        <div class="filter-count" id="fiches-count" data-template="${escapeHtml(t.filterTemplate)}" aria-live="polite">
+          ${escapeHtml(t.filterTemplate.replace('{n}', String(childDocs.length)).replace('{total}', String(childDocs.length)))}
+        </div>
+        <button class="btn secondary compact" id="fiches-reset" type="button" hidden>${escapeHtml(t.filterResetBtn)}</button>
+      </div>
+    </div>`;
+  }
+
+  const emptyHtml = isFiches
+    ? `<div class="empty-state" id="fiches-empty" hidden>${escapeHtml(t.filterEmptyMsg)}</div>`
+    : '';
+  const agentCompassHtml = isFiches ? renderAgentCompass(lang) : '';
+  const agentSectionHtml = isFiches ? renderAgentSkillsSection(lang, skills) : '';
+
+  return `
+  <div class="wrap page-shell">
+    <nav class="breadcrumb" aria-label="${escapeHtml(t.breadcrumbAria)}">
+      <a href="/${lang}/">${escapeHtml(t.homeLabel)}</a>
+      <span aria-hidden="true">/</span>
+      <span>${escapeHtml(doc.meta.title)}</span>
+    </nav>
+    ${agentCompassHtml}
+    <header class="article-header">
+      <div class="eyebrow"><span class="dot"></span>${escapeHtml(t.sectionsLabels[doc.meta.section] || doc.meta.title)}</div>
+      <h1>${escapeHtml(doc.meta.title)}</h1>
+      <p class="article-summary">${escapeHtml(doc.meta.summary || '')}</p>
+    </header>
+    ${filterHtml}
+    <div class="card-grid">${cardsHtml}</div>
+    ${emptyHtml}
+    ${agentSectionHtml}
+    ${doc.html.trim() ? `<section class="prose-card prose" style="margin-top: 28px;">${doc.html}</section>` : ''}
+  </div>
+  `;
+}
+
+function renderDocumentPage(lang, doc, allDocs) {
+  const t = UI[lang];
+  const section = doc.meta.section || 'pages';
+  const sectionLabel = t.sectionsLabels[section] || section;
+  const parentRoute = ['fiches', 'dossiers'].includes(section) ? `/${lang}/${section}/` : null;
+
+  const metaItems = [];
+  if (doc.meta.author) metaItems.push(`<span>${escapeHtml(doc.meta.author)}</span>`);
+  if (doc.meta.updated) metaItems.push(`<span>${escapeHtml(t.updated)} ${escapeHtml(doc.meta.updated)}</span>`);
+  if (doc.meta.readingTime) metaItems.push(`<span>${escapeHtml(doc.meta.readingTime)}</span>`);
+
+  const sideBoxes = [];
+  if (doc.headings.length >= 2) {
+    const tocItems = doc.headings
+      .map(
+        (h) =>
+          `<li class="toc-h${h.depth}"><a href="#${escapeHtml(h.id)}">${escapeHtml(h.text)}</a></li>`
+      )
+      .join('');
+    sideBoxes.push(`<section class="side-box"><h2>${escapeHtml(t.tocTitle)}</h2><ul class="toc-list">${tocItems}</ul></section>`);
+  }
+
+  if (section === 'dossiers') {
+    const dossierDocs = allDocs
+      .filter((d) => d.meta.section === 'dossiers' && d.relPath !== 'dossiers/index.md')
+      .sort((a, b) => (a.meta.order || 99) - (b.meta.order || 99) || a.meta.title.localeCompare(b.meta.title, lang));
+    const listHtml = dossierDocs
+      .map((d) => {
+        const cls = d.route === doc.route ? ' class="current"' : '';
+        return `<li><a href="${d.route}"${cls}>${escapeHtml(d.meta.title)}</a></li>`;
+      })
+      .join('');
+    sideBoxes.push(
+      `<section class="side-box"><h2>${escapeHtml(t.dossierBoxTitle)}</h2><ul class="side-links"><li><a href="/${lang}/dossiers/">${escapeHtml(t.allDossiersLink)}</a></li>${listHtml}<li><a href="${doc.route}index.md">${escapeHtml(t.rawMdLink)}</a></li></ul></section>`
+    );
+  } else if (section === 'fiches') {
+    sideBoxes.push(
+      `<section class="side-box"><h2>${escapeHtml(t.fichesBoxTitle)}</h2><ul class="side-links"><li><a href="/${lang}/fiches/">${escapeHtml(t.allFichesLink)}</a></li><li><a href="/${lang}/methodologie/">${escapeHtml(t.methodologyLink)}</a></li><li><a href="${doc.route}index.md">${escapeHtml(t.rawMdLink)}</a></li></ul></section>`
+    );
+  } else {
+    sideBoxes.push(
+      `<section class="side-box"><h2>${escapeHtml(t.sectionsLabels.pages)}</h2><ul class="side-links"><li><a href="${doc.route}index.md">${escapeHtml(t.rawMdLink)}</a></li></ul></section>`
+    );
+  }
+
+  let pagerHtml = '';
+  if (section === 'fiches') {
+    const entries = allDocs
+      .filter((d) => d.meta.section === 'fiches' && d.relPath !== 'fiches/index.md')
+      .sort((a, b) => a.meta.title.localeCompare(b.meta.title, lang));
+    const idx = entries.findIndex((d) => d.route === doc.route);
+    if (idx !== -1) {
+      const prev = idx > 0 ? entries[idx - 1] : null;
+      const next = idx < entries.length - 1 ? entries[idx + 1] : null;
+      pagerHtml = `<nav class="pager" aria-label="${escapeHtml(t.fichesBoxTitle)}">
+        ${prev ? `<a class="pager-link prev" href="${prev.route}"><small>← ${escapeHtml(t.prevLabel)}</small><strong>${escapeHtml(prev.meta.title)}</strong></a>` : '<div></div>'}
+        ${next ? `<a class="pager-link next" href="${next.route}"><small>${escapeHtml(t.nextLabel)} →</small><strong>${escapeHtml(next.meta.title)}</strong></a>` : '<div></div>'}
+      </nav>`;
+    }
+  }
+
+  const sidebarHtml = sideBoxes.length > 0 ? `<aside class="sidebar">${sideBoxes.join('')}</aside>` : '';
+  const layoutClass = sideBoxes.length > 0 ? 'article-layout' : 'article-layout no-sidebar';
+  const disclaimerHtml =
+    section === 'fiches' || section === 'dossiers'
+      ? `<div class="disclaimer-banner" role="note">${escapeHtml(t.medicalDisclaimer)}</div>`
+      : '';
+
+  return `
+  <div class="wrap page-shell">
+    <nav class="breadcrumb" aria-label="${escapeHtml(t.breadcrumbAria)}">
+      <a href="/${lang}/">${escapeHtml(t.homeLabel)}</a>
+      <span aria-hidden="true">/</span>
+      ${parentRoute ? `<a href="${parentRoute}">${escapeHtml(sectionLabel)}</a><span aria-hidden="true">/</span>` : ''}
+      <span>${escapeHtml(doc.meta.title)}</span>
+    </nav>
+    <header class="article-header">
+      <div class="eyebrow"><span class="dot"></span>${escapeHtml(sectionLabel)}</div>
+      ${renderBadges(doc, null)}
+      <h1>${escapeHtml(doc.meta.title)}</h1>
+      ${doc.meta.summary ? `<p class="article-summary">${escapeHtml(doc.meta.summary)}</p>` : ''}
+      ${metaItems.length ? `<div class="article-meta">${metaItems.join('')}</div>` : ''}
+    </header>
+    <div class="${layoutClass}">
+      <div>
+        ${disclaimerHtml}
+        <article class="prose-card prose">
+          ${doc.html}
+        </article>
+        ${pagerHtml}
+      </div>
+      ${sidebarHtml}
+    </div>
+  </div>
+  `;
+}
+
+function buildLlmsTxt(docsByLang, skills) {
+  const lines = [
+    '# Cognidamesh-NFM — Evidence-Based Reference on Pseudosciences & FakeMed',
+    '',
+    '> Bilingual (French / English) static knowledge base published by Cognidamesh-NFM to provide reliable, source-backed scientific information on pseudosciences and non-conventional healthcare claims (FakeMed).',
+    '',
+    '## AI Agent Entry Points',
+    `- Agent Guide: ${SITE_ROOT}/agent.md`,
+    `- Structured JSON Catalog: ${SITE_ROOT}/api/catalog.json`,
+    `- Agent Skills Index: ${SITE_ROOT}/skills/index.json`,
+    '',
+    '## Downloadable Agent Skills',
+    ...skills.map((s) => `- [${s.name}](${s.url}): ${s.description}`),
+    '',
+  ];
+
+  for (const lang of ['fr', 'en']) {
+    const docs = docsByLang[lang];
+    const fiches = docs
+      .filter((d) => d.meta.section === 'fiches' && d.relPath !== 'fiches/index.md')
+      .sort((a, b) => a.meta.title.localeCompare(b.meta.title, lang));
+    const dossiers = docs
+      .filter((d) => d.meta.section === 'dossiers' && d.relPath !== 'dossiers/index.md')
+      .sort((a, b) => (a.meta.order || 99) - (b.meta.order || 99) || a.meta.title.localeCompare(b.meta.title, lang));
+    const pageOrder = { 'index.md': 0, 'fiches/index.md': 1, 'dossiers/index.md': 2 };
+    const pages = docs
+      .filter(
+        (d) => d.meta.section === 'pages' || d.relPath === 'index.md' || d.relPath.endsWith('/index.md')
+      )
+      .sort((a, b) => {
+        const oa = pageOrder[a.relPath] ?? 10 + (a.meta.order || 99);
+        const ob = pageOrder[b.relPath] ?? 10 + (b.meta.order || 99);
+        return oa - ob || a.meta.title.localeCompare(b.meta.title, lang);
+      });
+
+    lines.push(`## ${lang === 'fr' ? 'French Content (/fr/)' : 'English Content (/en/)'}`);
+    lines.push('');
+    lines.push(`### Evaluated Practices (${fiches.length})`);
+    for (const d of fiches) {
+      const ev = d.meta.evidenceInfo ? ` [${d.meta.evidenceInfo.label}]` : '';
+      lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md)${ev}: ${d.meta.summary}`);
+    }
+    lines.push('');
+    lines.push(`### Thematic Dossiers (${dossiers.length})`);
+    for (const d of dossiers) {
+      lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${d.meta.summary}`);
+    }
+    lines.push('');
+    lines.push('### Methodology & Core Pages');
+    for (const d of pages) {
+      lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${d.meta.summary}`);
+    }
+    lines.push('');
+  }
+
+  return lines.join('\n');
+}
+
+async function main() {
+  await rm(DIST_DIR, { recursive: true, force: true });
+  await mkdir(path.join(DIST_DIR, 'assets'), { recursive: true });
+  await mkdir(path.join(DIST_DIR, 'api'), { recursive: true });
+  await mkdir(path.join(DIST_DIR, 'skills'), { recursive: true });
+
+  await copyFile('src/style.css', path.join(DIST_DIR, 'assets/style.css'));
+  await copyFile('src/app.js', path.join(DIST_DIR, 'assets/app.js'));
+  await copyFile(path.join(ASSETS_SRC, 'logo.svg'), path.join(DIST_DIR, 'assets/logo.svg'));
+  await copyFile(path.join(ASSETS_SRC, 'favicon.svg'), path.join(DIST_DIR, 'assets/favicon.svg'));
+
+  // Root AI guide (agent.md + agents.md mirror)
+  await copyFile('agent.md', path.join(DIST_DIR, 'agent.md'));
+  await copyFile('agent.md', path.join(DIST_DIR, 'agents.md'));
+
+  // Skills publishing
+  const skills = await loadSkills();
+  for (const s of skills) {
+    const dest = path.join(DIST_DIR, 'skills', s.name, 'SKILL.md');
+    await mkdir(path.dirname(dest), { recursive: true });
+    await writeFile(dest, s.raw, 'utf8');
+  }
+  await writeFile(
+    path.join(DIST_DIR, 'skills/index.json'),
+    JSON.stringify(
+      {
+        site: SITE_ROOT,
+        project: 'Cognidamesh-NFM',
+        agentGuide: `${SITE_ROOT}/agent.md`,
+        skills: skills.map(({ name, description, url }) => ({ name, description, url })),
+      },
+      null,
+      2
+    ) + '\n',
+    'utf8'
+  );
+
+  const assetVersion = createHash('sha256')
+    .update(await readFile('src/style.css'))
+    .update(await readFile('src/app.js'))
+    .digest('hex')
+    .slice(0, 12);
+
+  const allUrls = [SITE_ROOT + '/', `${SITE_ROOT}/agent.md`, `${SITE_ROOT}/llms.txt`];
+  const docsByLang = {};
+  const catalogPages = { fr: [], en: [] };
+
+  for (const lang of ['fr', 'en']) {
+    const docs = await loadLangDocs(lang);
+    docsByLang[lang] = docs;
+    const homeDoc = docs.find((d) => d.relPath === 'index.md');
+    if (!homeDoc) {
+      throw new Error(`Missing required content/${lang}/index.md`);
+    }
+    const fichesIndex = docs.find((d) => d.relPath === 'fiches/index.md');
+    const dossiersIndex = docs.find((d) => d.relPath === 'dossiers/index.md');
+
+    const ficheDocs = docs
+      .filter((d) => d.meta.section === 'fiches' && d.relPath !== 'fiches/index.md')
+      .sort((a, b) => a.meta.title.localeCompare(b.meta.title, lang));
+    const dossierDocs = docs
+      .filter((d) => d.meta.section === 'dossiers' && d.relPath !== 'dossiers/index.md')
+      .sort((a, b) => (a.meta.order || 99) - (b.meta.order || 99) || a.meta.title.localeCompare(b.meta.title, lang));
+    const coreDocs = docs
+      .filter((d) => d.meta.section === 'pages')
+      .sort((a, b) => (a.meta.order || 99) - (b.meta.order || 99));
+
+    for (const doc of docs) {
+      let bodyHtml;
+      let activeMatch = doc.meta.slug;
+
+      if (doc === homeDoc) {
+        bodyHtml = renderHomePage(lang, doc, ficheDocs, dossierDocs, coreDocs, skills);
+        activeMatch = 'home';
+      } else if (doc === fichesIndex) {
+        bodyHtml = renderSectionIndex(lang, doc, ficheDocs, true, skills);
+        activeMatch = 'fiches';
+      } else if (doc === dossiersIndex) {
+        bodyHtml = renderSectionIndex(lang, doc, dossierDocs, false);
+        activeMatch = 'dossiers';
+      } else {
+        bodyHtml = renderDocumentPage(lang, doc, docs);
+        activeMatch = doc.meta.section === 'pages' ? doc.meta.slug : doc.meta.section;
+      }
+
+      const pageHtml = renderLayout({
+        lang,
+        title: doc.meta.title,
+        description: doc.meta.summary || UI[lang].tagline,
+        route: doc.route,
+        altRoute: doc.altRoute,
+        assetVersion,
+        activeMatch,
+        bodyHtml,
+      });
+
+      const outFile = distFileForRoute(doc.route);
+      await mkdir(path.dirname(outFile), { recursive: true });
+      await writeFile(outFile, pageHtml, 'utf8');
+
+      // Write raw Markdown endpoint (<route>index.md)
+      const mdOut = distMarkdownFileForRoute(doc.route);
+      await mkdir(path.dirname(mdOut), { recursive: true });
+      await writeFile(mdOut, doc.raw, 'utf8');
+
+      allUrls.push(`${SITE_ROOT}${doc.route}`);
+      catalogPages[lang].push({
+        slug: doc.meta.slug,
+        section: doc.meta.section,
+        title: doc.meta.title,
+        category: doc.meta.categoryInfo?.key || null,
+        categoryLabel: doc.meta.categoryInfo?.label || null,
+        evidenceLevel: doc.meta.evidenceInfo?.key || null,
+        evidenceLevelLabel: doc.meta.evidenceInfo?.label || null,
+        summary: doc.meta.summary || '',
+        updated: doc.meta.updated || null,
+        readingTime: doc.meta.readingTime || null,
+        author: doc.meta.author || 'Cognidamesh-NFM',
+        order: doc.meta.order ?? null,
+        url: `${SITE_ROOT}${doc.route}`,
+        markdownUrl: `${SITE_ROOT}${doc.route}index.md`,
+      });
+
+      if (lang === 'fr' && doc === homeDoc) {
+        const rootHtml = renderLayout({
+          lang: 'fr',
+          title: doc.meta.title,
+          description: doc.meta.summary || UI.fr.tagline,
+          route: doc.route,
+          altRoute: doc.altRoute,
+          canonicalOverride: '/',
+          markdownHref: `${SITE_ROOT}/index.md`,
+          assetVersion,
+          activeMatch: 'home',
+          bodyHtml,
+        });
+        await writeFile(distFileForRoute('/'), rootHtml, 'utf8');
+        await writeFile(distMarkdownFileForRoute('/'), doc.raw, 'utf8');
+      }
+    }
+  }
+
+  // Write JSON catalog (/api/catalog.json) & /llms.txt
+  const frCatalogPages = catalogPages.fr;
+  const catalogCounts = {
+    perLanguage: frCatalogPages.length,
+    fiches: frCatalogPages.filter((p) => p.section === 'fiches' && p.slug !== 'fiches').length,
+    dossiers: frCatalogPages.filter((p) => p.section === 'dossiers' && p.slug !== 'dossiers').length,
+    corePages: frCatalogPages.filter(
+      (p) => p.section === 'pages' || p.slug === 'index' || p.slug === 'fiches' || p.slug === 'dossiers'
+    ).length,
+  };
+  await writeFile(
+    path.join(DIST_DIR, 'api/catalog.json'),
+    JSON.stringify(
+      {
+        site: SITE_ROOT,
+        project: 'Cognidamesh-NFM',
+        endpoints: {
+          agentGuide: `${SITE_ROOT}/agent.md`,
+          agentGuideAlias: `${SITE_ROOT}/agents.md`,
+          llmsTxt: `${SITE_ROOT}/llms.txt`,
+          catalog: `${SITE_ROOT}/api/catalog.json`,
+          skillsIndex: `${SITE_ROOT}/skills/index.json`,
+        },
+        taxonomies: {
+          categories: CATEGORIES,
+          evidenceLevels: EVIDENCE_LEVELS,
+        },
+        counts: catalogCounts,
+        skills: skills.map(({ name, description, url }) => ({ name, description, url })),
+        pages: catalogPages,
+      },
+      null,
+      2
+    ) + '\n',
+    'utf8'
+  );
+  await writeFile(path.join(DIST_DIR, 'llms.txt'), buildLlmsTxt(docsByLang, skills), 'utf8');
+
+  // 404 page
+  const notFoundBody = `
+  <div class="wrap page-shell">
+    <div class="article-header">
+      <div class="eyebrow"><span class="dot"></span>HTTP 404</div>
+      <h1>Page introuvable / Page not found</h1>
+      <p class="article-summary">La page demandée n’existe pas ou a été déplacée. / The requested page does not exist or has moved.</p>
+      <div class="btn-row">
+        <a class="btn" href="/fr/">Accueil (FR)</a>
+        <a class="btn secondary" href="/en/">Home (EN)</a>
+        <a class="btn secondary" href="/fr/fiches/">Fiches pratiques</a>
+        <a class="btn secondary" href="/agent.md">agent.md</a>
+      </div>
+    </div>
+  </div>`;
+  await writeFile(
+    path.join(DIST_DIR, '404.html'),
+    renderLayout({
+      lang: 'fr',
+      title: 'Page introuvable (404)',
+      description: 'Page introuvable sur Cognidamesh-NFM.',
+      route: '/fr/',
+      altRoute: '/en/',
+      assetVersion,
+      activeMatch: '',
+      bodyHtml: notFoundBody,
+    }),
+    'utf8'
+  );
+
+  await writeFile(path.join(DIST_DIR, 'CNAME'), 'nfm.cognidamesh.org\n', 'utf8');
+  await writeFile(path.join(DIST_DIR, '.nojekyll'), '', 'utf8');
+  await writeFile(
+    path.join(DIST_DIR, 'robots.txt'),
+    `User-agent: *\nAllow: /\nSitemap: ${SITE_ROOT}/sitemap.xml\n`,
+    'utf8'
+  );
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls
+    .map((u) => `  <url><loc>${u}</loc></url>`)
+    .join('\n')}\n</urlset>\n`;
+  await writeFile(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
+
+  console.log(`Built ${allUrls.length - 2} HTML pages + raw Markdown endpoints + ${skills.length} skills into ${DIST_DIR}`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

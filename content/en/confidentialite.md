@@ -1,0 +1,36 @@
+---
+title: "Privacy policy"
+slug: "confidentialite"
+section: "pages"
+summary: "Cognidamesh-NFM privacy commitment: static site with zero cookies, zero third-party trackers, zero advertising, and no personal data collection."
+updated: "2026-12-06"
+readingTime: "2 min read"
+author: "Cognidamesh-NFM"
+order: 3
+---
+
+## Zero cookies, zero trackers, zero advertising
+
+Cognidamesh-NFM is a static website built directly from Markdown files. When you browse these pages:
+
+- **no cookies** (advertising, analytics, or session tracking) are placed in your browser;
+- **no third-party scripts** (audience analytics, ad networks, social media embeds, or external captchas) are loaded;
+- **no remote web fonts** are fetched from external servers: typography and graphic assets are served directly alongside the site.
+
+## No collection of personal or health data
+
+The site includes no contact forms, user accounts, comment threads, or file uploads. Cognidamesh-NFM does not collect, store, or share any personal data or any information about your health.
+
+Client-side features available on selected pages (instant filtering of practice sheets by keyword, category, or evidence level, mobile menu toggling, and copying the AI agent setup prompt) run entirely inside your browser without sending search terms or clicks to any server.
+
+## Static hosting technical logs
+
+As with any website served over HTTPS, the static hosting infrastructure (GitHub Pages) may transiently process standard network request metadata (IP address, timestamp, requested path, HTTP status, user agent) strictly to deliver files and maintain network security. Cognidamesh-NFM does not use these technical logs for individual tracking or profiling.
+
+## Links to external websites
+
+Practice sheets, dossiers, and the methodology page link out to scientific journals, public health authorities, and rationalist reference sites. Once you leave `nfm.cognidamesh.org`, the privacy policy of the destination website applies.
+
+## GDPR compliance
+
+Because the publisher deploys no non-essential cookies, no trackers, and no personal-data collection, Cognidamesh-NFM requires no consent banner and implements data minimization by design under the General Data Protection Regulation (GDPR).

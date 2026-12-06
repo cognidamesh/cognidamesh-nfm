@@ -1,0 +1,105 @@
+---
+title: "Evaluation methodology and evidence scale"
+slug: "methodologie"
+section: "pages"
+summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
+updated: "2026-12-06"
+readingTime: "8 min read"
+author: "Cognidamesh-NFM"
+order: 1
+---
+
+## Burden of proof, indication-specific review, and epistemic discipline
+
+The Cognidamesh-NFM framework applies Evidence-Based Medicine (EBM) principles. Its starting rule is direct: **the burden of proof rests on whoever makes a therapeutic or diagnostic claim**, never on those asking for evidence. Historical longevity, commercial popularity, or "natural" branding establish neither clinical efficacy nor safety.
+
+### Grading by indication rather than blanket verdicts
+
+One practice can show valid clinical evidence for a narrow indication while remaining unproven or dangerous elsewhere. EMDR has controlled trial support for post-traumatic stress disorder, yet no credible evidence backs it as a cancer therapy. Medical hypnoanalgesia can help in irritable bowel syndrome or selected procedures, without curing organic disease.
+
+Each sheet therefore examines evidence **indication by indication**. The overall grade shown on a practice card balances any genuinely supported narrow uses against unsubstantiated commercial extrapolations and documented health hazards.
+
+### Three explicit epistemic categories
+
+To separate measured findings from interpretation, our syntheses distinguish three knowledge statuses:
+
+- **Established fact:** empirical data drawn directly from statutory texts, institutional assessments (Inserm, HAS, ANSM, ANSES, national medical academies, NICE, WHO, FDA, NHMRC, EASAC, MIVILUDES), peer-reviewed systematic reviews, or published pharmacovigilance reports.
+- **Inference:** cautious methodological or clinical interpretation derived from converging facts, such as attributing symptom relief seen without an adequate control arm to contextual factors rather than an unproven mechanism.
+- **Unknown:** absence of usable controlled trials, preclinical *in vitro* findings never tested in humans, or unresolved gaps in published research. Where evidence is missing, no specific efficacy can be claimed.
+
+## Four-level evidence scale
+
+Practices cataloged on Cognidamesh-NFM are graded across four structured levels:
+
+| Level | Display label | Operational criteria |
+|---|---|---|
+| **1** | **Established evidence (targeted indications)** | Well-conducted randomized controlled trials, converging systematic reviews (Cochrane or major peer-reviewed journals), and official health-authority guidelines showing efficacy beyond an active comparator or placebo for strictly delimited indications. |
+| **2** | **Limited or conflicting evidence** | Trials or meta-analyses suggesting a modest signal in chronic pain or functional symptoms, alongside substantial methodological heterogeneity, blinding limitations, failure to beat sham procedures reliably, or major gaps in the claimed rationale. |
+| **3** | **No evidence of specific efficacy** | Lack of convincing randomized trials, negative or underpowered studies paired with speculative mechanisms, without a massive multi-center refutation corpus or prominent life-threatening hazards as substitute medicine. |
+| **4** | **Scientifically refuted or major hazard** | Assigned whenever at least one criterion is met: (a) converging meta-analyses and health authorities find efficacy indistinguishable from placebo alongside major physicochemical implausibility; (b) severe direct toxicity, opposition to vaccination or cancer care, official safety warnings, or documented coercive drift. |
+
+### Boundary between level 3 and level 4
+
+A practice with an unvalidated mechanism and moderate exposure, lacking both a broad multi-center refutation literature and prominent alerts for severe toxicity or large-scale loss of chance (such as auriculotherapy or olfactotherapy), remains graded under **No evidence of specific efficacy** (level 3), while documenting its limits and local risks.
+
+Once a practice combines converging institutional refutation with major physical implausibility (such as homeopathy, Bach flower remedies, or iridology), or exposes users to serious iatrogenic injury, regulatory bans, critical treatment delays, or documented psychological control (such as colon hydrotherapy, percutaneous hydrotomy, Beljanski products, anthroposophic medicine, radical naturopathy, or urine therapy), it moves to **Scientifically refuted or major hazard** (level 4).
+
+## Biological plausibility (P0 to P3)
+
+Under Bayesian clinical reasoning, an assertion that contradicts established physics, chemistry, or physiology requires proportionally stronger, independently replicated experimental proof. Cognidamesh-NFM rates biological plausibility on four tiers:
+
+| Code | Tier | Criteria and examples |
+|---|---|---|
+| **P3** | **Established plausibility or compatible mechanism** | Recognized, testable neurobiological, cognitive, pharmacological, or biomechanical mechanisms: graded cognitive exposure in EMDR, attentional pain modulation in medical hypnosis, adapted physical exercise in postural yoga. |
+| **P2** | **Hybrid plausibility** | Real physical, pharmacological, or relational action (needle insertion, joint mobilization, inhaled or dermal terpene molecules, therapeutic alliance) paired with an unvalidated traditional theory (meridians, *Qi*, "chiropractic subluxation," "cranial bone lesion"). |
+| **P1** | **Speculative, unproven plausibility** | Hypothesis phrased in physiological or neurological terms without independent replication: full-body reflex mapping of the ear or filtered-music retraining in the Tomatis method. |
+| **P0** | **Major implausibility or esoteric premise** | Direct conflict with established science: dilutions beyond Avogadro's limit (12 CH) and "water memory," "vibrational imprints" in Bach flowers, "crystal vibrations," "etheric forces," tissue "micropalpation" in microkinesitherapy (reading "cellular memories"), or systemic organ diagnosis from the iris. |
+
+## Separating specific efficacy from contextual and placebo effects
+
+Improvement after an appointment never proves that a technique's claimed mechanism worked. Even with zero specific efficacy, several well-known factors explain perceived relief:
+
+- **Natural course and regression to the mean:** many common complaints (acute low back pain, infant colic, teething discomfort, viral colds, passing anxiety) improve on their own. People typically seek care when symptoms peak, making natural recovery look like a treatment effect.
+- **Contextual effects:** longer consultations (often 45 to 60 minutes), reassuring touch, clinician empathy, and patient expectations. These factors influence subjective outcomes (pain perception, discomfort, anxiety) but do not alter the course of tumors, severe bacterial infections, or structural disorders.
+- **Methodological bias:** lack of double blinding (common in manual therapies, acupuncture, and psychotherapy), behavior change under observation (the *Hawthorne* effect), and publication bias favoring small positive studies.
+
+Accordingly, when an intervention outperforms no treatment yet repeatedly fails to surpass a credible sham procedure in rigorous trials, the observed benefit is attributed by inference to contextual effects rather than the claimed mechanism.
+
+## Risk framework and epistemic warning signs (Axes A to D)
+
+Every evaluation inspects four independent axes to determine an overall risk profile (**Low**, **Moderate**, **High**, or **Critical**):
+
+| Axis | Domain examined | Typical observed indicators |
+|---|---|---|
+| **Axis A** | **Direct clinical harm (iatrogenesis)** | Acute or chronic toxicity (hepatotoxicity, nephrotoxicity, neurotoxicity from essential oils), invasive infections (mycobacteria after mesotherapy or hydrotomy), mechanical trauma (pneumothorax, vertebral artery dissection after cervical manipulation, rectal perforation), pediatric accidents (strangulation from amber necklaces, bleeding after frenotomy). |
+| **Axis B** | **Therapeutic loss of chance** | Delayed diagnosis, stopping or refusing chemotherapy, insulin, or antibiotics, discouraging vaccination, and severe nutritional deficiencies caused by prolonged fasting or unsuitable plant-based drinks in infancy. |
+| **Axis C** | **Psychological control, abusive fees, and sectarian drift** | Isolation from family or physicians, guilt-inducing narratives ("illness reflects unresolved emotional conflict"), costly packages or workshops, unregulated titles, and cases flagged by MIVILUDES. |
+| **Axis D** | **Epistemic warning signs** | Misuse of scientific terms ("quantum," "vibrational," "epigenetic," "detox"), lone inventor outside peer replication, panacea claims across unrelated diseases, unfalsifiable doctrine frozen in time, proprietary remedies or expensive certifications, and "medical conspiracy" narratives. |
+
+A single Axis D sign is not conclusive on its own, but multiple warning signs together warrant heightened clinical and critical caution.
+
+## Evidence hierarchy and reference sources
+
+### Health authorities and primary biomedical literature
+
+Cognidamesh-NFM prioritizes sources in the following order:
+
+1. **Systematic reviews and meta-analyses** with transparent methodology (notably the Cochrane Library).
+2. **Public health agency assessments and academy statements**: Inserm, HAS, ANSM, ANSES, the French National Academies of Medicine and Pharmacy, NICE (UK), WHO, FDA (US), NHMRC (Australia), EASAC, *Prescrire*, and MIVILUDES.
+3. **Randomized controlled trials** using double blinding or credible active/sham controls in peer-reviewed journals.
+4. **Observational studies, case series, and pharmacovigilance** (essential for capturing rare severe harms and poison control center alerts).
+5. **Statutory rules and disciplinary jurisprudence** (public health codes, practice decrees, professional board and court rulings).
+
+### Five credited French-language rationalist sources
+
+Alongside primary biomedical literature and health agencies (never as a replacement for them and never plagiarized), Cognidamesh-NFM synthesizes and explicitly cites documentary work from five French-language critical-thinking resources:
+
+- **Association Française pour l'Information Scientifique (AFIS):** *Science et pseudo-sciences* and the health dossiers at [afis.org](https://www.afis.org/) have examined clinical trial methods and academy positions since 1968.
+- **La Tronche en Biais (ASTEC / Thomas C. Durand):** articles at [menace-theoriste.fr](https://menace-theoriste.fr/) and companion videos dissect cognitive biases, therapeutic fallacies, and pseudoscientific inroads inside public institutions.
+- **Méta de Choc (Élisabeth Feytit):** documentary audio series at [metadechoc.fr](https://metadechoc.fr/podcasts/) investigate metacognition, health beliefs, wellness marketing, and psychological control through expert interviews and firsthand accounts.
+- **Le Cercle du bien-être rationnel (CERBER):** the portal [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) compiles critical reference sheets, practical guides, and testimonies on wellness practices and their pitfalls.
+- **Richard Monvoisin and the CORTECS collective:** teaching dossiers, theses, and university reports at [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) and [monvoisin.xyz](https://www.monvoisin.xyz/) apply scientific skepticism and intellectual self-defense to non-conventional therapies.
+
+## Non-diagnostic scope
+
+This methodology offers a public, transparent, and checkable reading grid. No page on Cognidamesh-NFM provides medical care, diagnosis, or individualized treatment advice: for any health concern, consult a qualified physician, midwife, pharmacist, or licensed clinician.

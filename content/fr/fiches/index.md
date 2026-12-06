@@ -1,0 +1,35 @@
+---
+title: "Répertoire des pratiques évaluées"
+slug: "fiches"
+section: "fiches"
+summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
+updated: "2026-12-06"
+readingTime: "2 min"
+author: "Cognidamesh-NFM"
+---
+
+## Organisation d'une fiche pratique
+
+Pour permettre une comparaison rapide sans sacrifier les nuances cliniques, toutes les fiches du répertoire suivent une architecture identique en six parties :
+
+1. **En bref et niveau de preuve** : résumé opérationnel et classement par indication selon l'échelle Cognidamesh-NFM.
+2. **Origines et promesses thérapeutiques** : contexte historique, allégations courantes et statut réglementaire.
+3. **Plausibilité biologique et cadre légal** : compatibilité des mécanismes invoqués avec les sciences biomédicales et règles d'exercice applicables.
+4. **État des preuves cliniques** : synthèse des revues systématiques (Cochrane), expertises collectives (Inserm, HAS, NICE, NHMRC) et essais contrôlés face à un placebo ou à une procédure simulée.
+5. **Risques documentés et pertes de chance** : toxicité directe, retards au diagnostic ou aux traitements curatifs, coûts abusifs et signaux de dérive sectaire.
+6. **Ressources rationnelles et références primaires** : liens vérifiés vers la littérature scientifique, les agences sanitaires et des analyses critiques francophones créditées.
+
+## Catégories et niveaux de preuve
+
+Les filtres ci-dessus permettent de trier le catalogue par mot-clé, par grande famille de pratiques (pratiques manuelles et aiguilles ; remèdes, dilutions et plantes ; approches psychocorporelles et sensorielles) et par niveau de preuve global :
+
+- **Preuves établies (indications ciblées)** : efficacité supérieure au contrôle dans des indications précises et bornées.
+- **Preuves limitées ou contradictoires** : résultats modestes ou hétérogènes, souvent indiscernables des effets contextuels face à une procédure simulée.
+- **Absence de preuve d'efficacité spécifique** : mécanismes spéculatifs et données cliniques inexistantes ou non concluantes.
+- **Réfuté scientifiquement ou risque majeur** : inefficacité démontrée par des expertises convergentes ou exposition à des dangers graves.
+
+Le détail des critères figure sur la page [Méthodologie](/fr/methodologie/).
+
+## Limites de lecture et précaution médicale
+
+L'absence d'une pratique dans ce répertoire ne vaut ni validation ni condamnation : le catalogue couvre en priorité les approches les plus répandues en francophonie et dans l'espace européen. Chaque fiche apporte des repères documentaires issus de publications vérifiables ; elle ne constitue jamais un avis médical personnel ni un outil d'autodiagnostic.

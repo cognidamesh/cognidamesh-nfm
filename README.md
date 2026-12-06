@@ -1,0 +1,45 @@
+# Cognidamesh-NFM — Static Website (`nfm.cognidamesh.org`)
+
+Bilingual (French / English) static website for **Cognidamesh-NFM**, an independent scientific reference on pseudosciences and unsubstantiated medical claims (FakeMed), generated from clean Markdown content files without third-party trackers, cookies, external fonts, or CMS runtime dependencies, and natively accessible to AI agents.
+
+## Structure
+
+- `content/fr/` — French Markdown sources (`index.md`, `fiches/` directory + 26 evaluated practice sheets, `dossiers/` + `perinatalite-petite-enfance.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`).
+- `content/en/` — 1:1 English Markdown mirror of every page and entry.
+- `CONTENT-SCHEMA.md` — Editorial and technical contract defining the YAML frontmatter fields and directory tree expected by `build.mjs` and `scripts/check.mjs`.
+- `agent.md` — Root AI agent orientation guide published at `/agent.md` (and `/agents.md`).
+- `skills/` — Downloadable Agent Skills (`SKILL.md`) for evidence-based lookup and verification:
+  - `skills/cognidamesh-nfm-lookup/SKILL.md`
+  - `skills/cognidamesh-nfm-debunk/SKILL.md`
+  - `skills/cognidamesh-nfm-perinatal-check/SKILL.md`
+- `src/style.css`, `src/app.js`, `src/assets/` — Static theme, accessible navigation, instant multi-criteria filter on practices (name/keyword, category, evidence level), AI prompt copy, optional WebMCP tools, and SVG emblems.
+- `build.mjs` — Static site generator (Node.js 22+, `gray-matter`, `marked`) outputting HTML, raw `<route>index.md`, `/llms.txt`, `/api/catalog.json`, and `/skills/` to `dist/`.
+- `scripts/check.mjs` — Automated verification of JS syntax, FR/EN 1:1 parity, frontmatter compliance, content guardrails, AI endpoints, and zero broken internal links in `dist/`.
+- `.github/workflows/pages.yml` — GitHub Actions workflow deploying `dist/` to GitHub Pages.
+
+## AI Agent Entry Points
+
+- `https://nfm.cognidamesh.org/agent.md` (alias `/agents.md`)
+- `https://nfm.cognidamesh.org/llms.txt`
+- `https://nfm.cognidamesh.org/api/catalog.json`
+- `https://nfm.cognidamesh.org/skills/index.json` and `https://nfm.cognidamesh.org/skills/<name>/SKILL.md`
+- Raw Markdown for any page at `https://nfm.cognidamesh.org/<route>index.md`
+
+## Commands
+
+```bash
+npm ci
+npm run build
+npm run check
+npm run preview   # serves dist/ locally on http://localhost:8080
+```
+
+Pre-content scaffold check:
+
+```bash
+node scripts/check.mjs --scaffold-only
+```
+
+## Custom Domain (`nfm.cognidamesh.org`)
+
+The build writes `dist/CNAME` with `nfm.cognidamesh.org` and deploys via `.github/workflows/pages.yml` to `https://nfm.cognidamesh.org/`.
