@@ -4,7 +4,7 @@ slug: "methodologie"
 section: "pages"
 summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
 updated: "2026-12-06"
-readingTime: "8 min"
+readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
 ---
@@ -57,13 +57,15 @@ Dans une approche bayésienne de la recherche clinique, une hypothèse qui contr
 
 ## Distinguer l'effet spécifique des effets contextuels et placebo
 
-Observer une amélioration après une séance ne prouve jamais que le mécanisme propre d'une technique en est la cause. Même sans effet spécifique, plusieurs phénomènes expliquent qu'un patient se sente mieux après une consultation :
+Observer une amélioration après une séance ne prouve jamais que le mécanisme propre d'une technique en est la cause. Pour éviter les confusions causales courantes, Cognidamesh-NFM distingue quatre notions séparées par la littérature méthodologique (Hróbjartsson & Gøtzsche 2010 ; Colloca & Barsky 2020) :
 
-- **Histoire naturelle et régression vers la moyenne :** beaucoup de troubles courants (lombalgies aiguës, poussées dentaires, coliques du nourrisson, rhumes, épisodes d'anxiété passagère) guérissent ou s'atténuent spontanément. Les consultations surviennent souvent au pic des symptômes, si bien que l'évolution suivante paraît liée à l'intervention.
-- **Effets contextuels :** durée d'écoute souvent plus longue (45 à 60 minutes), contact physique rassurant, empathie du praticien et attentes du patient. Ces facteurs atténuent des symptômes subjectifs (douleur ressentie, inconfort, anxiété) mais ne modifient pas l'évolution biologique des tumeurs, des infections bactériennes graves ou des malformations.
-- **Biais méthodologiques :** absence de double aveugle (fréquente dans les thérapies manuelles, l'acupuncture ou les psychothérapies), modification du comportement du fait d'être observé (effet *Hawthorne*) et biais de publication favorisant les petites études positives.
+- **Substance ou procédure placebo :** intervention dépourvue d'activité spécifique démontrée pour la situation traitée, qu'il s'agisse d'un placebo pur (comprimé inerte), d'un placebo impur (substance active prescrite hors indication prouvée) ou d'une procédure simulée (*sham*, comme une incision cutanée sans geste interne ou une aiguille non pénétrante).
+- **Réponse placebo globale :** variation clinique totale observée dans le bras placebo ou après un soin en ville. Elle agrège l'**histoire naturelle et la régression vers la moyenne** (beaucoup de troubles courants — lombalgies aiguës, poussées dentaires, coliques du nourrisson, rhumes, anxiété passagère — s'atténuent spontanément après le pic symptomatique qui motive la consultation), les co-interventions et les biais de mesure.
+- **Effet placebo spécifique et effets contextuels :** l'effet placebo propre (réponse psychobiologique liée aux attentes et au conditionnement) ne peut être isolé qu'en comparant un groupe placebo à un **troisième bras sans traitement**. Il s'inscrit dans l'ensemble plus large des **effets contextuels** (durée d'écoute de 45 à 60 minutes, contact physique rassurant, empathie du praticien), lesquels peuvent moduler des symptômes subjectifs (douleur ressentie, inconfort, anxiété) sans modifier l'évolution biologique des tumeurs, des infections bactériennes graves ou des malformations.
+- **Effet nocebo :** symétrique négatif de l'effet placebo, il désigne l'apparition ou l'aggravation de symptômes et d'effets indésirables déclenchés par des attentes négatives, une notice anxiogène ou un discours alarmiste — un mécanisme qui explique par exemple une grande part des symptômes rapportés sous placebo dans l'essai SAMSON sur les statines ou les essais vaccinaux COVID-19.
+- **Biais méthodologiques :** fragilité ou rupture du double aveugle (rarement vérifié par un indice empirique tel que le *Bang Blinding Index* 2004, et structurellement impossible côté praticien en thérapies manuelles, acupuncture ou psychothérapies, d'où les standards *CONSORT-NPT* 2017 et *CoPPS* 2023), effet *Hawthorne*, biais de publication favorisant les petites études positives, et absence de validation générale d'un modèle additif simple entre effet spécifique et effet placebo (Boussageon et al., 2022).
 
-En conséquence, lorsqu'une pratique fait mieux que l'absence de soin mais échoue de façon répétée à dépasser une procédure simulée (*sham*) dans des essais bien conduits, le bénéfice observé est attribué par inférence aux effets contextuels plutôt qu'au principe revendiqué.
+En conséquence, lorsqu'une pratique fait mieux que l'absence de soin mais échoue de façon répétée à dépasser une procédure simulée (*sham*) dans des essais bien conduits, le bénéfice observé est attribué par inférence aux effets contextuels plutôt qu'au principe revendiqué. Pour une analyse détaillée des mécanismes neurobiologiques, des placebos en ouvert et de l'effet nocebo, consultez le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## Grille des risques et signaux d'alerte épistémiques (Axes A à D)
 
@@ -71,7 +73,7 @@ Chaque évaluation examine quatre axes indépendants afin de caractériser un pr
 
 | Axe | Domaine examiné | Exemples d'indicateurs observés |
 |---|---|---|
-| **Axe A** | **Risques cliniques directs (iatrogénie)** | Toxicité aiguë ou chronique (hépatotoxicité, néphrotoxicité, neurotoxicité des huiles essentielles), infections invasives (mycobactéries après mésothérapie ou hydrotomie), traumatismes (pneumothorax, dissection artérielle après manipulation cervicale, perforation rectale), accidents pédiatriques (strangulation par collier d'ambre, hémorragie après frénotomie). |
+| **Axe A** | **Risques cliniques directs (iatrogénie)** | Toxicité aiguë ou chronique (hépatotoxicité, néphrotoxicité, neurotoxicité des huiles essentielles), infections invasives (mycobactéries après mésothérapie ou hydrotomie), traumatismes (pneumothorax, dissection artérielle après manipulation cervicale, perforation rectale), accidents pédiatriques (strangulation par collier d'ambre, hémorragie après frénotomie) et induction probable d'un effet nocebo par des étiquettes diagnostiques anxiogènes non validées (« terrain encrassé », « blocages », « ondes nocives »). |
 | **Axe B** | **Pertes de chance thérapeutiques** | Retard au diagnostic, arrêt ou refus de chimiothérapies ou d'antibiothérapies, découragement de la vaccination, carences nutritionnelles sévères liées à des jeûnes prolongés ou à des boissons végétales inadaptées chez le nourrisson. |
 | **Axe C** | **Emprise psychologique, coûts abusifs et dérives sectaires** | Isolement vis-à-vis des proches ou du médecin, culpabilisation (« la maladie traduit un conflit non résolu »), forfaits coûteux ou stages onéreux, titres non réglementés, signalements documentés par la MIVILUDES. |
 | **Axe D** | **Signaux d'alerte épistémiques** | Emprunt abusif de termes scientifiques (« quantique », « vibratoire », « épigénétique », « détox »), inventeur unique hors réplication, promesses de panacée pour des pathologies sans lien, doctrine figée et infalsifiable, vente de remèdes ou certifications propriétaires, récit de « complot médical ». |
@@ -98,7 +100,7 @@ En complément de la littérature biomédicale et des agences sanitaires (sans j
 - **La Tronche en Biais (ASTEC / Thomas C. Durand) :** le site [menace-theoriste.fr](https://menace-theoriste.fr/) et les productions vidéo associées décryptent les biais cognitifs, les sophismes thérapeutiques et la pénétration des pseudo-médecines dans les institutions.
 - **Méta de Choc (Élisabeth Feytit) :** les séries documentaires disponibles sur [metadechoc.fr](https://metadechoc.fr/podcasts/) explorent la métacognition, les croyances de santé, le marketing du bien-être et les mécanismes d'emprise à travers des entretiens et témoignages.
 - **Le Cercle du bien-être rationnel (CERBER) :** le portail [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) rassemble des fiches critiques, repères pratiques et témoignages sur les disciplines du bien-être et leurs dérives.
-- **Richard Monvoisin et le collectif CORTECS :** les dossiers pédagogiques, thèses et rapports universitaires publiés sur [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) et [monvoisin.xyz](https://www.monvoisin.xyz/) appliquent l'autodéfense intellectuelle et la zététique aux thérapies non conventionnelles.
+- **Richard Monvoisin et le collectif CORTECS :** les dossiers pédagogiques, thèses et rapports universitaires publiés sur [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) et [monvoisin.xyz](https://www.monvoisin.xyz/) appliquent l'autodéfense intellectuelle et la zététique aux thérapies non conventionnelles. Sur les effets contextuels, voir également la synthèse bibliographique : Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, mai 2026, 368 p., ISBN `979-10-375-1599-5` / numérique `979-10-375-1600-8`), site compagnon officiel des auteurs : [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) et page éditeur : [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
 
 ## Cadre d'usage non diagnostique
 

@@ -13,6 +13,7 @@ Use this skill when a user asks to verify, fact-check, or debunk a health claim,
 2. Fetch the exact raw Markdown page(s) at `https://nfm.cognidamesh.org/{fr|en}/...index.md` matching the user's language (`fr` or `en`).
 3. Also fetch the methodology page (`methodologie` — Evaluation methodology and evidence scale / Méthodologie d'évaluation et échelle des preuves) at `https://nfm.cognidamesh.org/{fr|en}/methodologie/index.md` when explaining the Cognidamesh-NFM evidence-grading scale (`preuves-etablies-indications-ciblees`, `preuves-limitees-ou-contradictoires`, `absence-de-preuve-efficacite-specifique`, `refute-ou-risque-majeur`), biological plausibility (`P0`–`P3`), and risk axes (`A`–`D`).
 4. For pregnancy, childbirth, breastfeeding, or infant claims, pair with the `cognidamesh-nfm-perinatal-check` skill.
+5. When addressing placebo, nocebo, sham-control, open-label placebo, or "it works through placebo" arguments, also fetch the thematic dossier at `https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md`.
 
 ## 2. Epistemic Red-Flag Checklist (from Methodology Axes A–D & Plausibility P0–P3)
 

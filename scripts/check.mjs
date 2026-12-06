@@ -23,7 +23,10 @@ const REQUIRED_CORE_FILES = [
   'confidentialite.md',
 ];
 
-const EXPECTED_DOSSIER_SLUGS = ['perinatalite-petite-enfance'];
+const EXPECTED_DOSSIER_SLUGS = [
+  'perinatalite-petite-enfance',
+  'placebo-nocebo-effets-contextuels',
+];
 
 const EXPECTED_FICHE_SLUGS = [
   'acupuncture',
@@ -236,7 +239,7 @@ assert(
   frFiles.length === expectedTotalPerLang,
   `Expected ${expectedTotalPerLang} files per language, found ${frFiles.length}`
 );
-console.log(`✓ FR/EN 1:1 file parity verified (${frFiles.length} files each: ${REQUIRED_CORE_FILES.length} core, ${EXPECTED_DOSSIER_SLUGS.length} dossier, ${EXPECTED_FICHE_SLUGS.length} fiches)`);
+console.log(`✓ FR/EN 1:1 file parity verified (${frFiles.length} files each: ${REQUIRED_CORE_FILES.length} core, ${EXPECTED_DOSSIER_SLUGS.length} dossiers, ${EXPECTED_FICHE_SLUGS.length} fiches)`);
 
 for (const rel of frFiles) {
   const parsedByLang = {};

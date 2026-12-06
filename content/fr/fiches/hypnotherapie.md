@@ -37,7 +37,7 @@ En ville, les promesses abondent : arrêt du tabac en une séance, perte de poid
 
 La plausibilité biologique de l'hypnose clinique est élevée lorsque l'on écarte les récits mystiques. L'état hypnotique correspond à une focalisation intense de l'attention, une absorption mentale et une réceptivité accrue aux suggestions verbales. En imagerie cérébrale fonctionnelle, ces états s'accompagnent de modifications mesurables dans les réseaux du contrôle attentionnel et de la modulation descendante de la douleur, comme le résume l'expertise de l'Inserm (2015).
 
-Il ne s'agit ni d'un sommeil profond, ni d'un pouvoir exercé sur la volonté du sujet, ni d'une porte d'accès infaillible vers la mémoire cachée. La suggestion modifie la perception subjective de la douleur ou de l'anxiété, sans agir directement sur la biologie d'une tumeur ou d'une infection.
+Il ne s'agit ni d'un sommeil profond, ni d'un pouvoir exercé sur la volonté du sujet, ni d'une porte d'accès infaillible vers la mémoire cachée. La suggestion modifie la perception subjective de la douleur ou de l'anxiété, sans agir directement sur la biologie d'une tumeur ou d'une infection. Sur le plan des mécanismes (`P3`), la réponse hypnotique clinique recoupe en partie le rôle des attentes positives, du cadrage attentionnel et des effets contextuels étudiés dans notre dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 
 ### Statut légal et formation en France
 
@@ -70,7 +70,7 @@ Le risque de perte de chance apparaît lorsque des non-médecins présentent l'h
 Sur le plan psychologique et sectaire, l'hypnose présente deux risques majeurs documentés :
 
 - **L'induction de faux souvenirs :** comme l'ont montré les travaux de psychologie expérimentale de la mémoire synthétisés pour l'AFIS par Frédérique Robin (2015), la suggestibilité accrue sous hypnose favorise la fabrication ou la consolidation de souvenirs fictifs, parfois vécus avec une certitude absolue par le patient (souvenirs d'abus sexuels supposés « refoulés » ou d'événements traumatiques inventés). Contrairement au mythe populaire, l'hypnose ne fonctionne pas comme un magnétophone enregistrant la vérité.
-- **L'emprise et les dérives ésotériques :** la MIVILUDES et les enquêtes documentaires (Méta de Choc, La Tronche en Biais, CORTECS sur les approches apparentées comme la sophrologie caycédienne) alertent sur le glissement vers l'« hypnose spirituelle », la « régression karmique » ou le coaching d'emprise créant une dépendance financière et affective envers le thérapeute.
+- **L'emprise, le versant nocebo et les dérives ésotériques :** la MIVILUDES et les enquêtes documentaires (Méta de Choc, La Tronche en Biais, CORTECS sur les approches apparentées comme la sophrologie caycédienne) alertent sur le glissement vers l'« hypnose spirituelle », la « régression karmique » ou le coaching d'emprise créant une dépendance financière et affective envers le thérapeute. En contexte non encadré, des suggestions négatives ou des prédictions anxiogènes peuvent aussi déclencher un véritable **effet nocebo** (aggravation de la détresse, de la douleur anticipée ou de symptômes somatiques ; voir [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
 
 Avant toute consultation en ville, vérifiez si le praticien détient un diplôme d'État médical, paramédical ou de psychologue clinicien, et fuyez tout discours promettant de « retrouver des souvenirs enfouis » ou de guérir une pathologie organique grave.
 

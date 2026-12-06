@@ -49,11 +49,13 @@ In 2021, the large French hospital-based LC-OSTEO trial (Nguyen et al., *JAMA In
 
 For cranial osteopathy, the systematic review by Albin Guillaud, Nelly Darbois, Richard Monvoisin, and Nicolas Pinsault (*PLoS ONE*, 2016; CORTECS–CNOMK report, 2016) scrutinized both diagnostic reliability and clinical outcomes. Cranial diagnostic assessments failed reproducibility tests, and no low-bias trial demonstrated specific clinical benefit.
 
+More broadly, evaluating manual therapies runs into a structural blinding barrier: practitioners know whether they are delivering a real maneuver or a sham procedure. Trials therefore need empirical blinding checks on patients (such as the *Bang Blinding Index*, Bang et al., 2004). Across three-armed pain trials in physical and psychological therapies, Hohenschurz-Schmidt et al. (2024) found that contextual sham analgesia is modest in the short term (`SMD = 0.21`) and absent at medium and long term—a methodological constraint unpacked in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
+
 ## 5. Documented risks, loss of opportunity, and red flags
 
 As with [chiropractic](/en/fiches/chiropraxie/), forceful cervical spine manipulation carries a rare but serious risk of arterial dissection and vertebrobasilar stroke, explicitly flagged by Inserm (2012). Mechanical harm can also occur if underlying fractures, spinal tumors, or herniated discs go undiagnosed. In newborns and young infants, cranial or neck pressure poses direct physical risk alongside delayed detection of urgent pediatric problems.
 
-**Loss of opportunity** arises when abdominal, chest, neurological, or ENT symptoms are attributed to mechanical "blockages" rather than evaluated medically. Some private training schools also blend manual work with New Age or somato-emotional concepts such as "cellular memories" or energy healing.
+**Loss of opportunity** arises when abdominal, chest, neurological, or ENT symptoms are attributed to mechanical "blockages" rather than evaluated medically. At the cognitive level, alarming and unvalidated biomechanical labels ("slipped vertebra," "locked pelvis," "cranial lesion") also carry by **inference** an iatrogenic **nocebo** risk that can foster fear of movement (kinesiophobia) and pain chronicity (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)). Some private training schools also blend manual work with New Age or somato-emotional concepts such as "cellular memories" or energy healing.
 
 Practical warning signs include:
 
@@ -69,6 +71,8 @@ Practical warning signs include:
 - **Nguyen C et al. (2021)** — *Effect of Osteopathic Manipulative Treatment vs Sham Treatment on Activity Limitations in Patients With Nonspecific Subacute and Chronic Low Back Pain: A Randomized Clinical Trial* (LC-OSTEO), *JAMA Internal Medicine*, DOI: `10.1001/jamainternmed.2021.0005` (PMID: 33720272).
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2016)** — *Reliability of Diagnosis and Clinical Efficacy of Cranial Osteopathy: A Systematic Review*, *PLoS ONE*, DOI: `10.1371/journal.pone.0167823` (PMID: 27936211).
 - **French Decree No. 2007-435 of 25 March 2007** on acts and conditions of osteopathy practice (Légifrance, NOR: SANH0721330D).
+- **Bang H, Ni L, Davis CE (2004)** — *Assessment of blinding in clinical trials*, *Controlled Clinical Trials*, DOI: [`10.1016/j.cct.2003.10.016`](https://doi.org/10.1016/j.cct.2003.10.016) (PMID: 15020033).
+- **Hohenschurz-Schmidt D et al. (2024)** — *Placebo analgesia in physical and psychological interventions: Systematic review and meta-analysis of three-armed trials*, *European Journal of Pain*, DOI: [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID: 37985188).
 
 ### Perspectives from rationalist resources
 

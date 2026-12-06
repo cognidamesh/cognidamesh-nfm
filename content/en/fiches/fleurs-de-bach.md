@@ -41,7 +41,7 @@ Controlled clinical literature points consistently in one direction:
 - **Thaler et al. (2009):** this systematic review in *BMC Complementary and Alternative Medicine* (DOI [`10.1186/1472-6882-9-16`](https://doi.org/10.1186/1472-6882-9-16), [PMC2695424](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695424/)) evaluated trials for psychological problems and pain. Its four most rigorous randomized controlled trials detected no significant difference between flower essences and placebo for exam anxiety or attention-deficit/hyperactivity disorder (ADHD).
 - **Ernst (2010):** a systematic review in *Swiss Medical Weekly* (DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079)) reassessed all available placebo-controlled trials and concluded that reliable studies show no specific efficacy over placebo for anxiety, pain, or ADHD.
 
-It is **established** by two independent systematic reviews that Bach flower remedies offer no specific clinical benefit beyond placebo and that their vibrational rationale has no physical basis. Any calm felt after taking drops follows by **inference** from placebo expectations, taking a deliberate pause during stress, and (in alcohol-based bottles) the mild sedative effect of ethanol. No credible positive clinical signal remains open in controlled research.
+It is **established** by two independent systematic reviews that Bach flower remedies offer no specific clinical benefit beyond placebo and that their vibrational rationale has no physical basis. Any calm felt after taking drops follows by **inference** from factors separate from the solution itself: natural recovery from brief emotional distress and regression to the mean (Hróbjartsson & Gøtzsche, 2010), contextual care from the selection ritual, attentive listening, and expectations (Kaptchuk et al., 2008)—mechanisms unpacked in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/)—plus the mild sedative effect of ethanol in alcohol-based bottles. No credible positive clinical signal remains open in controlled research.
 
 ## Documented risks, loss of chance, and vigilance
 
@@ -58,6 +58,8 @@ It is **established** by two independent systematic reviews that Bach flower rem
 
 - **Thaler K et al. (2009):** *Bach Flower Remedies for psychological problems and pain: a systematic review*, *BMC Complementary and Alternative Medicine*, 9:16, DOI [`10.1186/1472-6882-9-16`](https://doi.org/10.1186/1472-6882-9-16) ([full text PMC2695424](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695424/)).
 - **Ernst E (2010):** *Bach flower remedies: a systematic review of randomised clinical trials*, *Swiss Medical Weekly*, 140:w13079, DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079) ([SMW PDF](https://smw.ch/index.php/smw/article/download/1167/1218/2480)).
+- **Hróbjartsson A, Gøtzsche PC (2010):** *Placebo interventions for all clinical conditions*, *Cochrane Database Syst Rev*, DOI [`10.1002/14651858.CD003974.pub3`](https://doi.org/10.1002/14651858.CD003974.pub3) (PMID `20091554`).
+- **Kaptchuk TJ et al. (2008):** *Components of placebo effect: randomised controlled trial in patients with irritable bowel syndrome*, *BMJ*, DOI [`10.1136/bmj.39524.439618.25`](https://doi.org/10.1136/bmj.39524.439618.25) (PMID `18390493`).
 
 ### Additional rationalist resources (in French)
 

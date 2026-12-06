@@ -4,7 +4,7 @@ Bilingual (French / English) static website for **Cognidamesh-NFM**, an independ
 
 ## Structure
 
-- `content/fr/` — French Markdown sources (`index.md`, `fiches/` directory + 26 evaluated practice sheets, `dossiers/` + `perinatalite-petite-enfance.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`).
+- `content/fr/` — French Markdown sources (`index.md`, `fiches/` directory + 26 evaluated practice sheets, `dossiers/` + `perinatalite-petite-enfance.md`, `placebo-nocebo-effets-contextuels.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`).
 - `content/en/` — 1:1 English Markdown mirror of every page and entry.
 - `CONTENT-SCHEMA.md` — Editorial and technical contract defining the YAML frontmatter fields and directory tree expected by `build.mjs` and `scripts/check.mjs`.
 - `agent.md` — Root AI agent orientation guide published at `/agent.md` (and `/agents.md`).

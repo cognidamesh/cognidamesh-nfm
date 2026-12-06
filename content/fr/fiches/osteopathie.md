@@ -49,11 +49,13 @@ En 2021, un grand essai clinique français mené à l'hôpital Cochin (étude LC
 
 Concernant la branche crânienne, la revue systématique réalisée par Albin Guillaud, Nelly Darbois, Richard Monvoisin et Nicolas Pinsault (*PLoS ONE*, 2016 ; rapport CORTECS–CNOMK, 2016) a évalué l'ensemble des études disponibles sur la reproductibilité diagnostique et l'efficacité thérapeutique. Les procédures diagnostiques crâniennes se révèlent non fiables et non reproductibles d'un examinateur à l'autre, et aucune étude exempte de biais majeur ne prouve une efficacité clinique spécifique.
 
+Plus largement, l'évaluation clinique des thérapies manuelles se heurte à l'impossibilité d'aveugler le praticien, qui sait s'il réalise le geste réel ou simulé. Cela impose de mesurer la qualité de l'aveuglement côté patient (par exemple avec le *Bang Blinding Index*, Bang et al., 2004). Dans les essais à trois bras portant sur la douleur en thérapies physiques et psychologiques, la méta-analyse de Hohenschurz-Schmidt et al. (2024) observe que l'effet contextuel des procédures simulées reste modeste à court terme (`DMS = 0,21`) et disparaît à moyen et long terme — un enjeu détaillé dans notre dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
+
 ## 5. Risques documentés, pertes de chance et vigilance
 
 Comme pour la [chiropraxie](/fr/fiches/chiropraxie/), les manipulations forcées du rachis cervical comportent un risque rare mais redoutable de dissection artérielle et d'accident vasculaire cérébral vertébro-basilaire, expressément signalé par l'Inserm (2012). Des complications mécaniques sur fractures, tumeurs ou hernies non diagnostiquées surviennent également lorsque le tri médical préalable fait défaut. Chez le nourrisson, les pressions crâniennes et cervicales exposent à des risques traumatiques directs ou à la méconnaissance de pathologies pédiatriques urgentes.
 
-Les **pertes de chance** apparaissent surtout lorsque des symptômes digestifs, thoraciques, neurologiques ou ORL sont interprétés comme de simples « blocages ostéopathiques ». S'ajoutent dans certaines filières privées des dérives vers des discours somato-émotionnels ou ésotériques (« mémoires cellulaires », « fascias émotionnels », soins énergétiques).
+Les **pertes de chance** apparaissent surtout lorsque des symptômes digestifs, thoraciques, neurologiques ou ORL sont interprétés comme de simples « blocages ostéopathiques ». Sur le plan psychocognitif, l'emploi d'étiquettes biomécaniques alarmistes et non validées (« vertèbre déplacée », « bassin bloqué », « lésion crânienne ») expose également, par **inférence**, à un **effet nocebo** iatrogène susceptible de nourrir la peur du mouvement (kinésiophobie) et la chronicisation de la douleur (voir [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)). S'ajoutent dans certaines filières privées des dérives vers des discours somato-émotionnels ou ésotériques (« mémoires cellulaires », « fascias émotionnels », soins énergétiques).
 
 Signaux d'alerte à surveiller :
 
@@ -69,6 +71,8 @@ Signaux d'alerte à surveiller :
 - **Nguyen C et al. (2021)** — *Effect of Osteopathic Manipulative Treatment vs Sham Treatment on Activity Limitations in Patients With Nonspecific Subacute and Chronic Low Back Pain: A Randomized Clinical Trial* (LC-OSTEO), *JAMA Internal Medicine*, DOI : `10.1001/jamainternmed.2021.0005` (PMID : 33720272).
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2016)** — *Reliability of Diagnosis and Clinical Efficacy of Cranial Osteopathy: A Systematic Review*, *PLoS ONE*, DOI : `10.1371/journal.pone.0167823` (PMID : 27936211).
 - **Décret n° 2007-435 du 25 mars 2007** relatif aux actes et aux conditions d'exercice de l'ostéopathie (Légifrance, NOR : SANH0721330D).
+- **Bang H, Ni L, Davis CE (2004)** — *Assessment of blinding in clinical trials*, *Controlled Clinical Trials*, DOI : [`10.1016/j.cct.2003.10.016`](https://doi.org/10.1016/j.cct.2003.10.016) (PMID : 15020033).
+- **Hohenschurz-Schmidt D et al. (2024)** — *Placebo analgesia in physical and psychological interventions: Systematic review and meta-analysis of three-armed trials*, *European Journal of Pain*, DOI : [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID : 37985188).
 
 ### Éclairages issus des ressources rationnelles
 

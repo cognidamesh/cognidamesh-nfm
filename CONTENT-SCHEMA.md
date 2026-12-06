@@ -10,7 +10,7 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **33 fichiers FR + 33 fichiers EN = 66 fichiers Markdown** :
+Total attendu à terme : **34 fichiers FR + 34 fichiers EN = 68 fichiers Markdown** :
 
 ### Pages socle & index (6 FR + 6 EN)
 
@@ -23,11 +23,12 @@ Total attendu à terme : **33 fichiers FR + 33 fichiers EN = 66 fichiers Markdow
 | `fiches/index.md` | `fiches` | `fiches` | `/{lang}/fiches/` | `/{lang}/fiches/index.md` |
 | `dossiers/index.md` | `dossiers` | `dossiers` | `/{lang}/dossiers/` | `/{lang}/dossiers/index.md` |
 
-### Dossiers thématiques (1 FR + 1 EN)
+### Dossiers thématiques (2 FR + 2 EN)
 
 | Chemin relatif | `section` | `slug` | Route générée | Endpoint Markdown brut |
 |---|---|---|---|---|
 | `dossiers/perinatalite-petite-enfance.md` | `dossiers` | `perinatalite-petite-enfance` | `/{lang}/dossiers/perinatalite-petite-enfance/` | `/{lang}/dossiers/perinatalite-petite-enfance/index.md` |
+| `dossiers/placebo-nocebo-effets-contextuels.md` | `dossiers` | `placebo-nocebo-effets-contextuels` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/index.md` |
 
 ### Fiches pratiques évaluées (26 FR + 26 EN)
 

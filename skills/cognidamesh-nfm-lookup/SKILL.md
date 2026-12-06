@@ -54,8 +54,9 @@ Use this skill whenever a user asks about a non-conventional healthcare practice
 - `urinotherapie` — Urine Therapy (Amaroli) / Urinothérapie (amaroli)
 - `yoga` — Yoga / Yoga
 
-### Thematic Dossiers (1) & Core Pages (6)
+### Thematic Dossiers (2) & Core Pages (6)
 - `perinatalite-petite-enfance` (`https://nfm.cognidamesh.org/{fr|en}/dossiers/perinatalite-petite-enfance/index.md`) — Perinatal health and early childhood: scientific bearings on unvalidated claims / Périnatalité et petite enfance : repères scientifiques face aux allégations non validées
+- `placebo-nocebo-effets-contextuels` (`https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md`) — Placebo, nocebo, and contextual effects: mechanisms, limits, and methodological pitfalls / Effets placebo, nocebo et effets contextuels : mécanismes, limites et pièges méthodologiques
 - `index` (`https://nfm.cognidamesh.org/{fr|en}/index.md`) — Cognidamesh-NFM — Independent scientific reference on pseudosciences and FakeMed / Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et FakeMed
 - `fiches` (`https://nfm.cognidamesh.org/{fr|en}/fiches/index.md`) — Directory of evaluated practices / Répertoire des pratiques évaluées
 - `dossiers` (`https://nfm.cognidamesh.org/{fr|en}/dossiers/index.md`) — Thematic dossiers / Dossiers thématiques

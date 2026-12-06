@@ -6,7 +6,7 @@
 
 **Cognidamesh-NFM** is an independent scientific information project dedicated to evaluating non-conventional healthcare practices, pseudoscientific claims, and FakeMed risks using verifiable primary literature and established health-authority assessments.
 
-- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
+- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance` and `placebo-nocebo-effets-contextuels`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
 - **Privacy:** Static website built directly from Markdown sources. Zero tracking cookies, zero external fonts, zero third-party trackers or advertising.
 - **Primary evidence basis:** Entries synthesize systematic reviews and official assessments from Cochrane, PubMed/MEDLINE, Inserm, HAS (Haute Autorité de santé), ANSM, ANSES, Prescrire, NICE, and MIVILUDES.
 - **Credited rationalist references:** Contextual analyses and critical thinking resources reference AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel, and Richard Monvoisin / CORTECS.
@@ -31,7 +31,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (33 pages per language: 26 evaluated practice sheets, 1 thematic dossier, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (34 pages per language: 26 evaluated practice sheets, 2 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -66,7 +66,7 @@ done
 
 Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agents/skills` for project-local or `~/.claude/skills` for Claude Code), and confirm existing files are not clobbered unexpectedly.
 
-## 5. Reference Catalog Index (26 Practices, 1 Dossier, 6 Core Pages)
+## 5. Reference Catalog Index (26 Practices, 2 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
@@ -102,9 +102,10 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 - `urinotherapie` — Urine Therapy (Amaroli) / Urinothérapie (amaroli)
 - `yoga` — Yoga / Yoga
 
-### Thematic Dossier (`/{fr|en}/dossiers/<slug>/`)
+### Thematic Dossiers (`/{fr|en}/dossiers/<slug>/`)
 
 - `perinatalite-petite-enfance` — Perinatal health and early childhood: scientific bearings on unvalidated claims / Périnatalité et petite enfance : repères scientifiques face aux allégations non validées
+- `placebo-nocebo-effets-contextuels` — Placebo, nocebo, and contextual effects: mechanisms, limits, and methodological pitfalls / Effets placebo, nocebo et effets contextuels : mécanismes, limites et pièges méthodologiques
 
 ### Core & Index Pages (`/{fr|en}/...`)
 

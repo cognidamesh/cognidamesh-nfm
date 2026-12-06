@@ -19,7 +19,7 @@ Cognidamesh-NFM propose un accès direct à l'état des connaissances médicales
 Le site s'organise autour de trois ensembles complémentaires, publiés en version bilingue français-anglais :
 
 - **[Le répertoire des pratiques évaluées](/fr/fiches/)** regroupe des fiches synthétiques classées par domaine et par niveau de preuve clinique. Chaque fiche examine l'origine des allégations, leur compatibilité avec les lois de la physique et de la physiologie, les essais contrôlés disponibles et les risques documentés (toxicité, retards de soins, dérives commerciales ou sectaires).
-- **[Les dossiers thématiques](/fr/dossiers/)** abordent des situations transversales à forte vulnérabilité, à commencer par le dossier consacré à la [périnatalité et à la petite enfance](/fr/dossiers/perinatalite-petite-enfance/).
+- **[Les dossiers thématiques](/fr/dossiers/)** abordent des questions transversales clés : le dossier consacré à la [périnatalité et à la petite enfance](/fr/dossiers/perinatalite-petite-enfance/) et celui dédié aux [effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 - **[La méthodologie d'évaluation](/fr/methodologie/)** détaille la grille à quatre niveaux de preuve, les critères de plausibilité biologique et la liste des agences sanitaires et références rationalistes mobilisées. La page [À propos](/fr/a-propos/) précise l'indépendance éditoriale du projet.
 
 Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/agent.md`, `/llms.txt` et `/api/catalog.json`).

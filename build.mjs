@@ -87,7 +87,7 @@ const UI = {
     dossiersEyebrow: 'Dossiers & Repères',
     dossiersHomeTitle: 'Dossiers thématiques et cadre méthodologique',
     dossiersHomeLead:
-      'Synthèses transversales sur la périnatalité, la petite enfance, la grille de niveaux de preuve et nos sources rationnelles de référence.',
+      'Synthèses transversales sur la périnatalité et la petite enfance, les effets placebo, nocebo et contextuels, la grille de niveaux de preuve et nos sources rationnelles de référence.',
     dossiersAll: 'Tous les dossiers',
     methodologyTag: 'Méthode',
     aboutTag: 'Projet',
@@ -210,7 +210,7 @@ Lorsque j'évaluerai ou souhaiterai vérifier une pratique de soin non conventio
     dossiersEyebrow: 'Dossiers & Foundations',
     dossiersHomeTitle: 'Thematic dossiers and methodological framework',
     dossiersHomeLead:
-      'Cross-cutting syntheses on perinatal and infant health, our evidence-grading framework, and credited rationalist references.',
+      'Cross-cutting syntheses on perinatal and infant health, placebo, nocebo, and contextual effects, our evidence-grading framework, and credited rationalist references.',
     dossiersAll: 'All dossiers',
     methodologyTag: 'Method',
     aboutTag: 'Project',

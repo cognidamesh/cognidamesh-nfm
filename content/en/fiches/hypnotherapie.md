@@ -37,7 +37,7 @@ In outpatient wellness markets, advertisements routinely promise one-session smo
 
 Stripped of mystical folklore, clinical hypnosis holds high biological plausibility. The hypnotic state involves focused attention, mental absorption, and heightened responsiveness to verbal suggestion. Functional neuroimaging studies reviewed by Inserm (2015) show measurable changes in brain networks governing attentional control and descending pain modulation.
 
-Hypnosis is neither deep sleep, nor mind control over a patient's will, nor an accurate playback mechanism for hidden memories. Suggestion alters subjective perception of pain or distress, but it exerts no direct biological effect on tumors or infections.
+Hypnosis is neither deep sleep, nor mind control over a patient's will, nor an accurate playback mechanism for hidden memories. Suggestion alters subjective perception of pain or distress, but it exerts no direct biological effect on tumors or infections. At the mechanistic tier (`P3`), clinical hypnotic responsiveness overlaps with positive expectations, attentional framing, and contextual processes examined in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
 ### Legal status and training in France
 
@@ -70,7 +70,7 @@ Loss of chance arises when non-medical practitioners promote hypnotherapy instea
 Two major psychological and sectarian risks warrant explicit vigilance:
 
 - **False-memory induction:** as cognitive memory research summarized for AFIS by Frédérique Robin (2015) demonstrates, heightened suggestibility under hypnosis can generate or reinforce fabricated memories—including false recollections of "repressed" abuse or trauma—experienced with complete subjective conviction. Contrary to popular myth, hypnosis does not act like a tape recorder retrieving objective truth.
-- **Coercive control and esoteric drift:** France's interministerial monitoring body MIVILUDES and documentary investigations (Méta de Choc, La Tronche en Biais, and CORTECS on related practices such as Caycedian sophrology) document drift toward "spiritual hypnosis," "karmic regression," and high-cost coaching that creates financial and emotional dependence.
+- **Coercive control, nocebo harm, and esoteric drift:** France's interministerial monitoring body MIVILUDES and documentary investigations (Méta de Choc, La Tronche en Biais, and CORTECS on related practices such as Caycedian sophrology) document drift toward "spiritual hypnosis," "karmic regression," and high-cost coaching that creates financial and emotional dependence. Outside regulated clinical care, negative suggestions or alarming prophecies can also induce a genuine **nocebo effect**, worsening distress, anticipatory pain, or somatic symptoms (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)).
 
 Before consulting any practitioner outside a hospital, check whether they hold a state-recognized medical, nursing, midwifery, or clinical psychology credential, and avoid anyone claiming to uncover "repressed memories" or cure organic disease.
 
