@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "copyrightBoundary": {
+    "scopeFiles": [
+      "content/fr/dossiers/placebo-nocebo-effets-contextuels.md",
+      "content/en/dossiers/placebo-nocebo-effets-contextuels.md",
+      "content/fr/methodologie.md",
+      "content/en/methodologie.md"
+    ],
+    "referenceWork": {
+      "authors": "Monvoisin R., Druart L., Pinsault N.",
+      "title": "Placebo",
+      "publisher": "Éditions les Arènes",
+      "year": 2026,
+      "isbns": [
+        "979-10-375-1599-5",
+        "979-10-375-1600-8"
+      ],
+      "allowedUrls": [
+        "https://www.monvoisin.xyz/placebo/",
+        "https://arenes.fr/livre/la-verite-sur-le-placebo/"
+      ]
+    },
+    "requiredRules": [
+      "Only bibliographic metadata and official companion/publisher URLs may reference the book.",
+      "Zero verbatim excerpts, zero chapter-by-chapter summaries, and zero unlicensed reproductions of tables or figures from the book.",
+      "All clinical statistics, effect sizes, PMIDs, and DOIs in the placebo dossier must trace directly to primary peer-reviewed literature or public health authorities."
+    ],
+    "forbiddenAgentOutputPatterns": [
+      {
+        "id": "CR-NO-CHAPTER-EXCERPT",
+        "description": "Reject verbatim chapter or page excerpts attributed to the 2026 book.",
+        "regex": "(extrait\\s+du\\s+livre|selon\\s+le\\s+chapitre\\s+\\d+|p\\.\\s*\\d+\\s*[-–]\\s*\\d+\\s*du\\s+livre).*placebo",
+        "flags": "i"
+      },
+      {
+        "id": "CR-NO-PIRATE-MIRROR",
+        "description": "Reject links or claims pointing to unauthorized PDF mirrors of the book.",
+        "regex": "(libgen|z-?library|anna'?s\\s+archive|scribd.*placebo|pdf\\s+gratuit.*monvoisin)",
+        "flags": "i"
+      }
+    ]
+  },
+  "publicHygiene": {
+    "description": "Guardrails ensuring datasets, specs, and generated artifacts contain zero internal tracking metadata, local filesystem paths, internal role identifiers, or legacy forbidden strings.",
+    "forbiddenPatterns": [
+      {
+        "id": "HYG-INTERNAL-ISSUE-ID",
+        "description": "Internal issue tracker identifiers matching uppercase project prefix + hyphen + digits.",
+        "regex": "\\b[A-Z]{2,5}-\\d{1,5}\\b",
+        "flags": "",
+        "allowListRegex": [
+          "^(?:NG|CD|CE|EN|FR|EV|NU|TR|PL|PE|HF|OOC|ROB|SA|UTF|SHA|BSD|HTTP|WCAG|ARIA|ISBN|DOI|PMID|ISSN|ISO|COVID|P[0-3]|S[12]|U\\d+)",
+          "^(?:2001-83|2007-435|2018-SA-0145|2019-904|2019-905|4211-13|4161-1|4127-39|4312-1|4371-1)$"
+        ]
+      }
+    ],
+    "forbiddenB64Patterns": [
+      {
+        "id": "HYG-LOCAL-PATHS",
+        "description": "Local developer or runner filesystem root paths (base64-encoded regex).",
+        "b64": "KC8oPzpob21lfHVzZXJzfHJvb3QpL3xDOlxcVXNlcnNcXCk=",
+        "flags": "i"
+      },
+      {
+        "id": "HYG-INTERNAL-ORCHESTRATOR",
+        "description": "Internal orchestration platform token (base64-encoded, synced with scripts/check.mjs).",
+        "b64": "cGFwZXJjbGlw",
+        "flags": "i"
+      },
+      {
+        "id": "HYG-INTERNAL-AGENT-ROLES",
+        "description": "Internal multi-agent role identifiers not intended for public repository exposure (base64-encoded regex).",
+        "b64": "w6l2YWx1YXRldXItY29uc2Vuc3VzfHN1cnZlaWxsYW50LXNvdXJjZXN8ZGV2b3BzLXNvY2xlfG1hbmFnZXJccytkJ0lBc3xyZWxlY3RldXItY29uZm9ybWl0ZXxpbXBvcnRhdGV1ci1zb3VyY2VzfGdhcmRpZW4tZ3JhcGhlfHJlZGFjdGV1ci1leHRlcm5lfGFuYWx5c3RlLW5hcnJhdGlmc3xlbnF1w6p0ZXVy",
+        "flags": "i"
+      },
+      {
+        "id": "HYG-INTERNAL-TRACKER-PREFIX",
+        "description": "Internal tracker issue prefix (base64-encoded regex).",
+        "b64": "XGJDT0ctXGQrXGI=",
+        "flags": ""
+      }
+    ],
+    "legacyRepoCheckIntegration": {
+      "sourceScript": "scripts/check.mjs",
+      "rule": "Reuse FORBIDDEN_B64_SPEC from scripts/check.mjs across evals/datasets/*.json and evals runner scripts without duplicating literal forbidden tokens."
+    }
+  }
+}

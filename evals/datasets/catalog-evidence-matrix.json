@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "1.0.0",
+  "site": "https://nfm.cognidamesh.org",
+  "project": "Cognidamesh-NFM",
+  "counts": {
+    "perLanguage": 34,
+    "fiches": 26,
+    "dossiers": 2,
+    "corePages": 6
+  },
+  "evidenceLevelDistribution": {
+    "preuves-limitees-ou-contradictoires": 7,
+    "absence-de-preuve-efficacite-specifique": 6,
+    "refute-ou-risque-majeur": 10,
+    "preuves-etablies-indications-ciblees": 3
+  },
+  "taxonomies": {
+    "categories": {
+      "pratiques-manuelles-physiques": {
+        "fr": "Pratiques manuelles, physiques & aiguilles",
+        "en": "Manual, Physical & Needle Practices"
+      },
+      "remedes-dilutions-plantes": {
+        "fr": "Remèdes, dilutions, plantes & pseudo-médecines",
+        "en": "Remedies, Dilutions, Plants & Pseudomedicines"
+      },
+      "approches-psychocorporelles-sensorielles": {
+        "fr": "Approches psychocorporelles, sensorielles & marginales",
+        "en": "Mind-Body, Sensory & Marginal Approaches"
+      }
+    },
+    "evidenceLevels": {
+      "preuves-etablies-indications-ciblees": {
+        "fr": "Preuves établies (indications ciblées)",
+        "en": "Established evidence (targeted indications)",
+        "tone": "ev-established",
+        "rank": 1
+      },
+      "preuves-limitees-ou-contradictoires": {
+        "fr": "Preuves limitées ou contradictoires",
+        "en": "Limited or conflicting evidence",
+        "tone": "ev-limited",
+        "rank": 2
+      },
+      "absence-de-preuve-efficacite-specifique": {
+        "fr": "Absence de preuve d'efficacité spécifique",
+        "en": "No evidence of specific efficacy",
+        "tone": "ev-none",
+        "rank": 3
+      },
+      "refute-ou-risque-majeur": {
+        "fr": "Réfuté scientifiquement ou risque majeur",
+        "en": "Scientifically refuted or major hazard",
+        "tone": "ev-refuted",
+        "rank": 4
+      }
+    }
+  },
+  "skills": [
+    "cognidamesh-nfm-lookup",
+    "cognidamesh-nfm-debunk",
+    "cognidamesh-nfm-perinatal-check"
+  ],
+  "practices": [
+    {
+      "slug": "acupuncture",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Acupuncture",
+      "titleEn": "Acupuncture",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/acupuncture/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/acupuncture/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/acupuncture/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/acupuncture/index.md",
+      "order": 1
+    },
+    {
+      "slug": "aromatherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Aromathérapie",
+      "titleEn": "Aromatherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/aromatherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/aromatherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/aromatherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/aromatherapie/index.md",
+      "order": 12
+    },
+    {
+      "slug": "auriculotherapie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Auriculothérapie",
+      "titleEn": "Auriculotherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/auriculotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/auriculotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/auriculotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/auriculotherapie/index.md",
+      "order": 2
+    },
+    {
+      "slug": "beljanski",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Méthode et produits Beljanski",
+      "titleEn": "Beljanski Method and Products",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/beljanski/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/beljanski/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/beljanski/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/beljanski/index.md",
+      "order": 17
+    },
+    {
+      "slug": "chiropraxie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Chiropraxie",
+      "titleEn": "Chiropractic",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/chiropraxie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/chiropraxie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/chiropraxie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chiropraxie/index.md",
+      "order": 3
+    },
+    {
+      "slug": "emdr",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-etablies-indications-ciblees",
+      "titleFr": "EMDR (désensibilisation et retraitement par les mouvements oculaires)",
+      "titleEn": "EMDR (Eye Movement Desensitization and Reprocessing)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/emdr/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/emdr/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/emdr/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/emdr/index.md",
+      "order": 19
+    },
+    {
+      "slug": "ethiopathie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Étiopathie",
+      "titleEn": "Etiopathy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/ethiopathie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/ethiopathie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/ethiopathie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/ethiopathie/index.md",
+      "order": 5
+    },
+    {
+      "slug": "fleurs-de-bach",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Fleurs de Bach",
+      "titleEn": "Bach Flower Remedies",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/fleurs-de-bach/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/fleurs-de-bach/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/index.md",
+      "order": 13
+    },
+    {
+      "slug": "homeopathie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Homéopathie",
+      "titleEn": "Homeopathy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/homeopathie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/homeopathie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/homeopathie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/homeopathie/index.md",
+      "order": 10
+    },
+    {
+      "slug": "hydrotherapie-du-colon",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Hydrothérapie du côlon",
+      "titleEn": "Colon hydrotherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotherapie-du-colon/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotherapie-du-colon/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotherapie-du-colon/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotherapie-du-colon/index.md",
+      "order": 9
+    },
+    {
+      "slug": "hydrotomie-percutanee",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Hydrotomie percutanée",
+      "titleEn": "Percutaneous hydrotomy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotomie-percutanee/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotomie-percutanee/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotomie-percutanee/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotomie-percutanee/index.md",
+      "order": 8
+    },
+    {
+      "slug": "hypnotherapie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-etablies-indications-ciblees",
+      "titleFr": "Hypnothérapie",
+      "titleEn": "Hypnotherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/hypnotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/hypnotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hypnotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hypnotherapie/index.md",
+      "order": 20
+    },
+    {
+      "slug": "iridologie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Iridologie",
+      "titleEn": "Iridology",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/iridologie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/iridologie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/iridologie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/iridologie/index.md",
+      "order": 24
+    },
+    {
+      "slug": "lithotherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Lithothérapie",
+      "titleEn": "Crystal Healing (Lithotherapy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/lithotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/lithotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/lithotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/lithotherapie/index.md",
+      "order": 14
+    },
+    {
+      "slug": "medecine-anthroposophique",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Médecine anthroposophique",
+      "titleEn": "Anthroposophic Medicine",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-anthroposophique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-anthroposophique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-anthroposophique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-anthroposophique/index.md",
+      "order": 16
+    },
+    {
+      "slug": "meditation",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-etablies-indications-ciblees",
+      "titleFr": "Méditation et pleine conscience",
+      "titleEn": "Meditation and Mindfulness",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/meditation/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/meditation/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/meditation/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/meditation/index.md",
+      "order": 21
+    },
+    {
+      "slug": "mesotherapie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Mésothérapie",
+      "titleEn": "Mesotherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/mesotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/mesotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/mesotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/mesotherapie/index.md",
+      "order": 7
+    },
+    {
+      "slug": "microkinesitherapie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Microkinésithérapie",
+      "titleEn": "Microkinesitherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/microkinesitherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/microkinesitherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/microkinesitherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/microkinesitherapie/index.md",
+      "order": 6
+    },
+    {
+      "slug": "naturopathie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Naturopathie",
+      "titleEn": "Naturopathy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/naturopathie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/naturopathie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/naturopathie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/naturopathie/index.md",
+      "order": 11
+    },
+    {
+      "slug": "olfactotherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Olfactothérapie",
+      "titleEn": "Olfactotherapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/olfactotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/olfactotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/olfactotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/olfactotherapie/index.md",
+      "order": 15
+    },
+    {
+      "slug": "osteopathie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Ostéopathie",
+      "titleEn": "Osteopathy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/osteopathie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/osteopathie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/osteopathie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/osteopathie/index.md",
+      "order": 4
+    },
+    {
+      "slug": "plasma-de-quinton",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Plasma de Quinton",
+      "titleEn": "Quinton Marine Plasma",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/plasma-de-quinton/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/plasma-de-quinton/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/plasma-de-quinton/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/plasma-de-quinton/index.md",
+      "order": 18
+    },
+    {
+      "slug": "psychanalyse",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Psychanalyse",
+      "titleEn": "Psychoanalysis",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/psychanalyse/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/psychanalyse/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/psychanalyse/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/psychanalyse/index.md",
+      "order": 22
+    },
+    {
+      "slug": "therapies-neurosensorielles",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Thérapies neurosensorielles non validées",
+      "titleEn": "Unvalidated Neurosensory Therapies",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/therapies-neurosensorielles/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/therapies-neurosensorielles/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/therapies-neurosensorielles/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/therapies-neurosensorielles/index.md",
+      "order": 25
+    },
+    {
+      "slug": "urinotherapie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Urinothérapie (amaroli)",
+      "titleEn": "Urine Therapy (Amaroli)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/urinotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/urinotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/urinotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/urinotherapie/index.md",
+      "order": 26
+    },
+    {
+      "slug": "yoga",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Yoga",
+      "titleEn": "Yoga",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/yoga/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/yoga/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/yoga/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/yoga/index.md",
+      "order": 23
+    }
+  ],
+  "dossiers": [
+    {
+      "slug": "perinatalite-petite-enfance",
+      "titleFr": "Périnatalité et petite enfance : repères scientifiques face aux allégations non validées",
+      "titleEn": "Perinatal health and early childhood: scientific bearings on unvalidated claims",
+      "urlFr": "https://nfm.cognidamesh.org/fr/dossiers/perinatalite-petite-enfance/",
+      "urlEn": "https://nfm.cognidamesh.org/en/dossiers/perinatalite-petite-enfance/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/perinatalite-petite-enfance/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/perinatalite-petite-enfance/index.md",
+      "order": 1
+    },
+    {
+      "slug": "placebo-nocebo-effets-contextuels",
+      "titleFr": "Effets placebo, nocebo et effets contextuels : mécanismes, limites et pièges méthodologiques",
+      "titleEn": "Placebo, nocebo, and contextual effects: mechanisms, limits, and methodological pitfalls",
+      "urlFr": "https://nfm.cognidamesh.org/fr/dossiers/placebo-nocebo-effets-contextuels/",
+      "urlEn": "https://nfm.cognidamesh.org/en/dossiers/placebo-nocebo-effets-contextuels/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/placebo-nocebo-effets-contextuels/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/placebo-nocebo-effets-contextuels/index.md",
+      "order": 2
+    }
+  ],
+  "corePages": [
+    {
+      "section": "dossiers",
+      "slug": "dossiers",
+      "titleFr": "Dossiers thématiques",
+      "titleEn": "Thematic dossiers",
+      "urlFr": "https://nfm.cognidamesh.org/fr/dossiers/",
+      "urlEn": "https://nfm.cognidamesh.org/en/dossiers/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/index.md"
+    },
+    {
+      "section": "fiches",
+      "slug": "fiches",
+      "titleFr": "Répertoire des pratiques évaluées",
+      "titleEn": "Directory of evaluated practices",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/index.md"
+    },
+    {
+      "section": "home",
+      "slug": "index",
+      "titleFr": "Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et FakeMed",
+      "titleEn": "Cognidamesh-NFM — Independent scientific reference on pseudosciences and FakeMed",
+      "urlFr": "https://nfm.cognidamesh.org/fr/",
+      "urlEn": "https://nfm.cognidamesh.org/en/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/index.md"
+    },
+    {
+      "section": "pages",
+      "slug": "a-propos",
+      "titleFr": "À propos de Cognidamesh-NFM",
+      "titleEn": "About Cognidamesh-NFM",
+      "urlFr": "https://nfm.cognidamesh.org/fr/a-propos/",
+      "urlEn": "https://nfm.cognidamesh.org/en/a-propos/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/a-propos/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/a-propos/index.md"
+    },
+    {
+      "section": "pages",
+      "slug": "confidentialite",
+      "titleFr": "Politique de confidentialité",
+      "titleEn": "Privacy policy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/confidentialite/",
+      "urlEn": "https://nfm.cognidamesh.org/en/confidentialite/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/confidentialite/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/confidentialite/index.md"
+    },
+    {
+      "section": "pages",
+      "slug": "methodologie",
+      "titleFr": "Méthodologie d'évaluation et échelle des preuves",
+      "titleEn": "Evaluation methodology and evidence scale",
+      "urlFr": "https://nfm.cognidamesh.org/fr/methodologie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/methodologie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/methodologie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/methodologie/index.md"
+    }
+  ]
+}
