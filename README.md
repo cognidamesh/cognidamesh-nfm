@@ -1,63 +1,117 @@
-# Cognidamesh-NFM — Static Website (`nfm.cognidamesh.org`)
+# Cognidamesh-NFM (`nfm.cognidamesh.org`)
 
-Bilingual (French / English) static website for **Cognidamesh-NFM**, an independent scientific reference on pseudosciences and unsubstantiated medical claims (FakeMed), generated from clean Markdown content files without third-party trackers, cookies, external fonts, or CMS runtime dependencies, and natively accessible to AI agents.
+Bilingual (French and English) static website for **Cognidamesh-NFM**, an independent scientific reference on pseudosciences and unsubstantiated medical claims (FakeMed). The site compiles from Markdown files with Node.js 22+, ships no cookies, third-party trackers, or external fonts, and exposes machine-readable endpoints for AI agents.
 
-## Structure
+## Repository Architecture
 
-- `content/fr/` — French Markdown sources (`index.md`, `fiches/` directory + 26 evaluated practice sheets, `dossiers/` + `perinatalite-petite-enfance.md`, `placebo-nocebo-effets-contextuels.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`).
-- `content/en/` — 1:1 English Markdown mirror of every page and entry.
-- `CONTENT-SCHEMA.md` — Editorial and technical contract defining the YAML frontmatter fields and directory tree expected by `build.mjs` and `scripts/check.mjs`.
-- `agent.md` — Root AI agent orientation guide published at `/agent.md` (and `/agents.md`).
-- `skills/` — Downloadable Agent Skills (`SKILL.md`) for evidence-based lookup and verification:
-  - `skills/cognidamesh-nfm-lookup/SKILL.md`
-  - `skills/cognidamesh-nfm-debunk/SKILL.md`
-  - `skills/cognidamesh-nfm-perinatal-check/SKILL.md`
-- `src/style.css`, `src/app.js`, `src/assets/` — Static theme, accessible navigation, instant multi-criteria filter on practices (name/keyword, category, evidence level), AI prompt copy, optional WebMCP tools, and SVG emblems.
-- `build.mjs` — Static site generator (Node.js 22+, `gray-matter`, `marked`) outputting HTML, raw `<route>index.md`, `/llms.txt`, `/api/catalog.json`, and `/skills/` to `dist/`.
-- `scripts/check.mjs` — Automated verification of JS syntax, FR/EN 1:1 parity, frontmatter compliance, content guardrails, AI endpoints, and zero broken internal links in `dist/`.
-- `evals/` & `scripts/run-evals.mjs` — Deterministic evaluation suite covering build reproducibility, endpoints, bilingual parity, skills contracts, WebMCP tools, golden scientific cases, copyright boundaries, and public hygiene.
-- `scripts/run-recipes.mjs` & `recipes/` — Single-source modular QA recipes (`01`..`08`) supporting `--manual` step-by-step guides and automated verification (`npm run test:recipes`).
-- `Makefile` — Self-documented shortcuts (`make help`, `make qa-all`, `make test-recipes`, `make smoke-live`).
-- `.github/workflows/` — GitHub Actions workflows:
-  - `ci.yml` — Automated CI (`build-and-check`, `evals`, `recipes`, `security-hygiene`) on push, PR, and manual dispatch.
-  - `pages.yml` — Hardened deployment to GitHub Pages (gated by `check`, `eval`, and `test:recipes`, plus post-deploy `verify-live` smoke check).
-  - `live-monitor.yml` — Read-only scheduled weekly and manual live smoke check against `https://nfm.cognidamesh.org/`.
+Every localized page under `content/fr/` has an exact 1:1 counterpart under `content/en/`. At build time, `build.mjs` reads those Markdown files, validates frontmatter and internal conventions, and emits HTML alongside raw Markdown and JSON feeds into `dist/`.
 
-## AI Agent Entry Points
+| Path | Purpose |
+|---|---|
+| `content/fr/`, `content/en/` | 1:1 bilingual Markdown sources (34 files per language, 68 total): 26 practice sheets in `fiches/`, 2 thematic dossiers in `dossiers/` (`perinatalite-petite-enfance.md`, `placebo-nocebo-effets-contextuels.md`), and 6 core/index pages (`index.md`, `fiches/index.md`, `dossiers/index.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`). |
+| [`CONTENT-SCHEMA.md`](CONTENT-SCHEMA.md) | French editorial and technical contract defining YAML frontmatter fields, the 3 canonical `category` keys, the 4 canonical `evidenceLevel` keys, directory layout, and EN/FR byte-ratio limits (`0.45` to `1.80`). |
+| [`agent.md`](agent.md) | Root orientation guide for AI agents, copied byte-for-byte to `/agent.md` and `/agents.md`. |
+| `skills/` | Three downloadable Agent Skills (`cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check`), each packaged as a `SKILL.md` file. |
+| `src/` | Static stylesheet (`style.css`), client JavaScript (`app.js` for practice filtering, AI prompt copy, and optional WebMCP read-only tools), SVG brand assets (`src/assets/`), and shared parser/taxonomy modules (`src/lib/markdown.mjs`, `src/lib/taxonomies.mjs`). |
+| `build.mjs` | Static site generator (`gray-matter`, `marked`) writing HTML pages, raw `<route>index.md` mirrors, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/`, `sitemap.xml`, `robots.txt`, `404.html`, and `CNAME` to `dist/`. |
+| `scripts/` | Automation entry points: `check.mjs` (JS syntax, public hygiene, FR/EN parity, schema, broken-link, accessibility, and security checks), `run-evals.mjs`, and `run-recipes.mjs`. |
+| [`evals/README.md`](evals/README.md) | Evaluation guide and `evals/datasets/` inventory covering deterministic verification suites and opt-in live LLM checks. |
+| [`recipes/README.md`](recipes/README.md) | Single-source manual and automated QA recipes (`01` through `08`) with step-by-step commands and checklists. |
+| [`Makefile`](Makefile) | Task shortcuts for builds, checks, evaluations, recipes, and live smoke checks (`make help`). |
+| `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, and `live-monitor.yml`. |
 
-- `https://nfm.cognidamesh.org/agent.md` (alias `/agents.md`)
-- `https://nfm.cognidamesh.org/llms.txt`
-- `https://nfm.cognidamesh.org/api/catalog.json`
-- `https://nfm.cognidamesh.org/skills/index.json` and `https://nfm.cognidamesh.org/skills/<name>/SKILL.md`
-- Raw Markdown for any page at `https://nfm.cognidamesh.org/<route>index.md`
+## Quick Start & Commands
 
-## Commands
+Local development requires Node.js `>= 22.0.0` and `npm`. Running the local preview server requires `python3`, and running the manual recipe shell snippets requires `curl` and `sha256sum` (plus `make` if you prefer Makefile targets).
+
+Install dependencies, build the static site, and run the repository checks:
 
 ```bash
 npm ci
 npm run build
 npm run check
-npm run eval
-npm run test:recipes   # automated local QA suite (recipes 01..07)
-npm run recipe -- --list
-npm run recipe -- 02 --manual
-npm run preview        # serves dist/ locally on http://localhost:8080
 ```
 
-Shortcut targets via `Makefile`:
+To browse the built site locally on `http://localhost:8080`:
 
 ```bash
-make help
-make qa-all
-make smoke-live
+npm run preview
 ```
 
-Pre-content scaffold check:
+Under the hood, `npm run preview` runs `python3 -m http.server 8080 --directory dist`.
+
+### Verification, Evaluations & Recipes
+
+All scripts in `package.json`:
+
+```bash
+npm run eval            # Run deterministic evaluation suites against dist/
+npm run eval:llm        # Opt-in live LLM evaluation (skips cleanly if EVAL_LLM_API_KEY is unset)
+npm run test:recipes    # Run automated local QA recipes 01..07 on an ephemeral HTTP server
+npm run recipe -- --list
+npm run recipe -- 02 --manual
+```
+
+To verify source hygiene and JS syntax before any content is built:
 
 ```bash
 node scripts/check.mjs --scaffold-only
 ```
 
+Equivalent `Makefile` shortcuts:
+
+```bash
+make help
+make build
+make check
+make eval
+make recipes-list
+make test-recipes
+make recipe-02 MANUAL=1
+make smoke-live
+make smoke-live STRICT=1
+make qa-all             # Runs build + check + eval + test-recipes
+```
+
+See [`evals/README.md`](evals/README.md) for suite details and [`recipes/README.md`](recipes/README.md) for the full manual walkthroughs.
+
+## Contributing & Editorial Guardrails
+
+Content changes must satisfy [`CONTENT-SCHEMA.md`](CONTENT-SCHEMA.md), which is maintained in French alongside the editorial criteria:
+
+- Maintain 1:1 file parity between `content/fr/` and `content/en/` with matching `section`, `category`, `evidenceLevel`, and `order` metadata.
+- Use canonical keys from `CONTENT-SCHEMA.md` (and never put an H1 heading inside a Markdown body, since `build.mjs` emits `<h1>` from YAML `title`).
+- Ground clinical statistics, effect sizes, and safety claims in primary peer-reviewed literature or public health authorities. Never include unlicensed copyrighted book excerpts, third-party trackers, cookies, or non-public tracking metadata.
+- Run `make qa-all` (or `npm run build && npm run check && npm run eval && npm run test:recipes`) before opening a pull request.
+
+## AI Agent Entry Points
+
+The production deployment at `https://nfm.cognidamesh.org/` serves dedicated entry points for crawlers, coding agents, and browser tools:
+
+- Orientation guide: `https://nfm.cognidamesh.org/agent.md` (alias `/agents.md`)
+- `llmstxt.org` indexes: `https://nfm.cognidamesh.org/llms.txt`, `/fr/llms.txt`, and `/en/llms.txt`
+- JSON catalogs: `https://nfm.cognidamesh.org/api/catalog.json`, `/api/catalog.fr.json`, and `/api/catalog.en.json`
+- Agent Skills: `https://nfm.cognidamesh.org/skills/index.json` (with SHA-256 digests) and `/skills/<name>/SKILL.md`
+- Raw Markdown per page: `https://nfm.cognidamesh.org/<route>index.md` (plus `/index.md` at root)
+- Optional browser WebMCP read-only tools registered by `src/app.js` on `document.modelContext` and `navigator.modelContext`: `search_cognidamesh_nfm`, `list_cognidamesh_nfm_skills`, and `get_install_prompt`
+
+## GitHub Actions & Reading CI Statuses
+
+Three workflows under `.github/workflows/` validate every change, deploy to GitHub Pages, and monitor the live site.
+
+| Workflow | File | Triggers | Jobs & Checks | Artifacts & Summary |
+|---|---|---|---|---|
+| **CI** | `.github/workflows/ci.yml` | `push`, `pull_request`, `workflow_dispatch` | `Build & Check` (`build`, `check`), `Deterministic Evals` (`eval`), `Local QA Recipes (01..07)` (`test:recipes`), `Security & Hygiene` (`npm ci --ignore-scripts`, `package-lock.json` v3+/HTTPS/SHA check, `npm audit --audit-level=high`, `--scaffold-only`, PyYAML syntax check) | Job summaries plus `evals-report` and `recipes-report` (14-day retention) |
+| **Deploy website to GitHub Pages** | `.github/workflows/pages.yml` | `push` to `main`, `workflow_dispatch` | `Build, Check, Eval & Test Recipes` (gates deployment), `Deploy to GitHub Pages`, `Verify Live Deployment` (runs recipe `08-post-deploy-live-smoke --strict` up to 5 attempts, 15s apart) | Live verification summary plus `pages-verify-live-report` (14-day retention) |
+| **Live Production Monitor** | `.github/workflows/live-monitor.yml` | Weekly schedule (Mondays at 07:17 UTC) and `workflow_dispatch` (optional `strict` boolean, default `false`) | `Live Smoke Check` (executes recipe `08-post-deploy-live-smoke` up to 2 times, 10s apart; passes `--strict` only when `strict` input is `true`) | Live monitor summary plus `live-monitor-report` (30-day retention) |
+
+### How to Read a Workflow Run
+
+1. Open the run's **Summary** tab in GitHub Actions first. `Deterministic Evals`, `Local QA Recipes (01..07)`, `Security & Hygiene`, `Verify Live Deployment`, and `Live Smoke Check` append Markdown tables showing exact pass/fail counts and step details.
+2. Download the workflow artifact (`evals-report`, `recipes-report`, `pages-verify-live-report`, or `live-monitor-report`) when you need the full JSON payload (`latest.json`, `verify-live.json`, `live-monitor.json`).
+3. Interpret live-smoke warnings versus failures by checking `--strict`: in `live-monitor.yml` (default `strict: false`), pending release-parity differences appear as warnings while HTTP 200 and TLS checks still pass. In `pages.yml` (`Verify Live Deployment`), `--strict` is mandatory, so any parity mismatch fails the deployment check.
+4. Reproduce any red job locally before pushing a fix: run `npm run check`, `npm run eval`, `npm run test:recipes`, or `make smoke-live STRICT=1`.
+
 ## Custom Domain (`nfm.cognidamesh.org`)
 
-The build writes `dist/CNAME` with `nfm.cognidamesh.org` and deploys via `.github/workflows/pages.yml` to `https://nfm.cognidamesh.org/`.
+`build.mjs` writes `dist/CNAME` with `nfm.cognidamesh.org`, and `.github/workflows/pages.yml` publishes `dist/` directly to GitHub Pages.

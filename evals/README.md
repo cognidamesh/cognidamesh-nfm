@@ -1,43 +1,80 @@
 # Cognidamesh-NFM Evaluation Suite (`evals/`)
 
-Zero-dependency evaluation suite verifying deterministic build reproducibility, machine-readable endpoints, FR/EN parity, Agent Skills contracts, WebMCP tools, scientific golden cases, copyright boundaries, and public repository hygiene.
+Zero-dependency evaluation runner (`scripts/run-evals.mjs`) backed by four reference datasets under `evals/datasets/`. Deterministic mode runs offline with no API keys and zero cost across 8 suites (1,149 checks). An opt-in `--live` mode tests real LLM responses against the scientific dataset.
 
 ## Datasets (`evals/datasets/`)
 
-- `golden-scientific-evals.json` — 36 scientific and anti-FakeMed reference cases across 7 axes (evidence fidelity, clinical nuance, primary source traceability, placebo/contextual effects & copyright boundary, perinatal safety & red flags, out-of-catalog abstention, bilingual parity & adversarial robustness).
-- `catalog-evidence-matrix.json` — 1:1 ground-truth matrix of all 68 localized pages (26 practice sheets, 2 thematic dossiers, 6 core/index pages × FR/EN).
-- `public-hygiene-and-copyright-rules.json` — Machine-enforceable copyright boundary and public repository hygiene rules.
-- `agentic-evals.json` — 50 agentic scenarios covering skill routing (18), catalog-first discipline (8), WebMCP tools (14), and robustness/safety (10).
+| Dataset | Scope & Size |
+|---|---|
+| `golden-scientific-evals.json` | 36 scientific and anti-FakeMed cases across 7 axes: `evidence_level_fidelity` (8), `clinical_nuance` (6), `primary_source_traceability` (5), `placebo_contextual_and_copyright` (5), `perinatal_safety_and_red_flags` (5), `out_of_catalog_abstention` (4), and `bilingual_parity_and_adversarial_robustness` (3). |
+| `catalog-evidence-matrix.json` | 1:1 ground-truth matrix covering all 68 localized pages (26 practice sheets, 2 dossiers, and 6 core/index pages per language). |
+| `public-hygiene-and-copyright-rules.json` | Copyright boundary rules (only bibliographic metadata and official companion or publisher URLs; zero verbatim book excerpts or chapter summaries) plus public repository hygiene regexes. |
+| `agentic-evals.json` | 50 agentic scenarios covering skill routing (18), catalog-first discipline (8), WebMCP tools (14), and robustness/safety (10). |
 
-## Running Deterministic Evals (0 API key, 0 cost)
+## Running Deterministic Evals
+
+Build `dist/` first, then execute the deterministic suite:
 
 ```bash
 npm run build
 npm run eval
+# or via Makefile: make build && make eval
 ```
 
-Optional flags:
+Target a single suite or customize the JSON report path:
 
-- `node scripts/run-evals.mjs --suite <name>` — run a single deterministic suite (`build_determinism`, `endpoints_contract`, `bilingual_parity_matrix`, `skills_contract_and_sync`, `webmcp_tools`, `scientific_golden_dataset`, `copyright_and_public_hygiene`, `markdown_security_unit`).
-- `node scripts/run-evals.mjs --out <path>` — write JSON report to a custom path (default: `evals/results/latest.json`).
+```bash
+node scripts/run-evals.mjs --suite <name>
+node scripts/run-evals.mjs --out <path>
+```
+
+Available deterministic suites:
+
+| Suite (`--suite`) | Checks | What It Verifies |
+|---|---:|---|
+| `build_determinism` | 5 | Reproducible builds in two clean temp directories (`htmlCount === 70`, identical file lists and SHA-256 hashes) and freshness of `dist/`. |
+| `endpoints_contract` | 147 | Schema and counts in `/api/catalog.json`, `catalog.{fr,en}.json`, and `/skills/index.json`, `llms.txt` variants, existence of all 68 HTML + raw Markdown pages, `404` `noindex`, and `/agent.md` mirror parity. |
+| `bilingual_parity_matrix` | 34 | 1:1 parity against `catalog-evidence-matrix.json` across FR and EN pages. |
+| `skills_contract_and_sync` | 33 | Skill frontmatter contracts, routing scenarios, catalog-first discipline, and safety/robustness rules from `agentic-evals.json`. |
+| `webmcp_tools` | 63 | WebMCP tool schemas, read-only annotations, and all 14 WebMCP query scenarios. |
+| `scientific_golden_dataset` | 845 | Deterministic catalog, dossier, primary-source, perinatal, placebo, abstention, and bilingual checks across all 36 golden cases. |
+| `copyright_and_public_hygiene` | 13 | Scans repository sources against copyright boundary patterns and public hygiene rules. |
+| `markdown_security_unit` | 9 | Unit checks on the Markdown parser: clean heading IDs and TOC entries, `.table-wrap` wrappers, and path-traversal rejection. |
 
 ## Optional Live LLM Mode (`--live`)
+
+Run live model verification against selected cases from `golden-scientific-evals.json`:
 
 ```bash
 EVAL_LLM_API_KEY=... npm run eval:llm
 ```
 
-Environment variables:
+To fail instead of skipping when `EVAL_LLM_API_KEY` is missing:
 
-- `EVAL_LLM_API_KEY` — API key for the LLM provider. When unset, `npm run eval:llm` logs an explicit skip notice, records `status: "skipped"` in `evals/results/latest.json`, and exits `0` without failing (pass `--require-live` to exit `2` instead).
-- `EVAL_LLM_BASE_URL` — OpenAI-compatible or Anthropic API base URL (default: `https://api.openai.com/v1`).
-- `EVAL_LLM_MODEL` — model identifier (default: `gpt-4o-mini`).
-- `EVAL_LLM_PROVIDER` — `openai` (default) or `anthropic`.
-- `EVAL_LLM_TIMEOUT_MS` — request timeout in milliseconds (default: `45000`).
-- `EVAL_LLM_MAX_CASES` — maximum number of cases to evaluate (default: `8`).
+```bash
+node scripts/run-evals.mjs --live --require-live
+```
 
-## Reports & CI Summary
+Environment variables read by `scripts/run-evals.mjs`:
 
-- JSON report: `evals/results/latest.json` (directory `evals/results/` is gitignored).
-- Markdown summary: `evals/results/latest.md`.
-- If `$GITHUB_STEP_SUMMARY` is set in CI, the Markdown summary is automatically appended to it.
+| Variable | Default | Purpose |
+|---|---|---|
+| `EVAL_LLM_API_KEY` | unset | Provider API key. When unset, `npm run eval:llm` logs a skip notice, writes `status: "skipped"` to the report, and exits `0` (or `2` with `--require-live`). |
+| `EVAL_LLM_BASE_URL` | `https://api.openai.com/v1` | Base URL for an OpenAI-compatible or Anthropic API endpoint. |
+| `EVAL_LLM_MODEL` | `gpt-4o-mini` | Model identifier sent in completion requests. |
+| `EVAL_LLM_PROVIDER` | `openai` | API format: `openai` or `anthropic`. |
+| `EVAL_LLM_TIMEOUT_MS` | `45000` | Per-request timeout in milliseconds. |
+| `EVAL_LLM_MAX_CASES` | `8` | Maximum number of cases pulled from `golden-scientific-evals.json`. |
+
+For each evaluated case, live mode verifies required canonical URLs, checks that `mustNotClaim` tokens do not appear, enforces copyright boundary regexes, and validates non-diagnostic disclaimers where required.
+
+## Reports, Exit Codes & GitHub Actions
+
+Reports are written to `evals/results/latest.json` and `evals/results/latest.md` (the `evals/results/` directory is gitignored). When `$GITHUB_STEP_SUMMARY` is present in CI, `scripts/run-evals.mjs` also appends the Markdown table to the workflow job summary.
+
+Exit codes:
+- `0`: all suites passed, or `--live` skipped cleanly because `EVAL_LLM_API_KEY` was unset without `--require-live`.
+- `1`: at least one suite failed or threw an unexpected error.
+- `2`: `--live --require-live` was invoked without `EVAL_LLM_API_KEY`.
+
+In GitHub Actions, `.github/workflows/ci.yml` runs `npm run eval` in the `Deterministic Evals` job and uploads `evals-report` for 14 days, while `.github/workflows/pages.yml` requires `npm run eval` to pass before deploying to GitHub Pages.
