@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -19,7 +19,7 @@ Our editorial stance follows one steady rule: **scrutinize claims and practices 
 
 This website carries no advertising, no affiliate links, and no sponsorship from pharmaceutical companies, insurers, private training schools, or professional lobbies. Neither media popularity nor historical tradition earns a practice an exemption from clinical scrutiny.
 
-Every substantive claim is checked against published systematic reviews (Cochrane and peer-reviewed medical journals), public health agency assessments (Inserm, HAS, ANSM, ANSES, NICE, FDA, WHO, NHMRC, EASAC), and safety monitoring bodies (MIVILUDES, poison control centers). Five French-language rationalist and critical-thinking references provide additional context and are explicitly credited with public links; the full framework appears on the [Methodology page](/en/methodologie/).
+Every clinical or safety claim is grounded exclusively in **Tier 1 probative sources**: peer-reviewed systematic reviews (Cochrane, PubMed/MEDLINE), assessments from official health authorities and national academies (HAS, Inserm, ANSM, ANSES, NICE, FDA, WHO, NHMRC, EASAC), and public monitoring bodies (MIVILUDES, poison control centers). As a clearly separated complement (**Tier 2**), the site links to **reliable sources for science popularization and summarizing scientific knowledge** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS), which provide accessible context without carrying the same evidentiary authority as official bodies such as HAS; this two-tier hierarchy is detailed on the [Methodology page](/en/methodologie/).
 
 When clinical trials are missing or an indication has not been properly studied, the entry says so directly instead of guessing.
 

@@ -3,7 +3,7 @@ title: "Dossiers thématiques"
 slug: "dossiers"
 section: "dossiers"
 summary: "Synthèses transversales consacrées aux situations cliniques vulnérables et aux mécanismes méthodologiques exposés aux allégations de santé non validées."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
 ---
@@ -24,4 +24,4 @@ Le second dossier thématique examine les **[effets placebo, nocebo et effets co
 
 ## Articulation avec les fiches et la méthodologie
 
-Les critères de plausibilité biologique, la séparation entre effets contextuels et efficacité spécifique ainsi que la grille des risques utilisés dans les dossiers sont exposés sur la page [Méthodologie](/fr/methodologie/). Comme l'ensemble du site, ces dossiers constituent un support d'information sourcée et ne remplacent jamais un avis médical, obstétrical ou pédiatrique.
+Les critères de plausibilité biologique, la séparation entre effets contextuels et efficacité spécifique, la hiérarchie en deux paliers des sources (autorités officielles et littérature primaire distinctes de la vulgarisation scientifique fiable) ainsi que la grille des risques utilisés dans les dossiers sont exposés sur la page [Méthodologie](/fr/methodologie/). Comme l'ensemble du site, ces dossiers constituent un support d'information sourcée et ne remplacent jamais un avis médical, obstétrical ou pédiatrique.

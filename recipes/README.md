@@ -34,7 +34,7 @@ npm run recipe -- 02 --manual --base-url http://127.0.0.1:8080
 npm run recipe -- 08 --base-url https://nfm.cognidamesh.org
 ```
 
-Run all local recipes (`01` through `07`, 28 steps) against an ephemeral `127.0.0.1:0` server serving `dist/`:
+Run all local recipes (`01` through `07`, 29 steps) against an ephemeral `127.0.0.1:0` server serving `dist/`:
 
 ```bash
 npm run test:recipes
@@ -62,7 +62,7 @@ make qa-all                                                 # Run build + check 
 | `04-ai-endpoints-discovery` | `local` | 4 | `/agent.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 68 `<route>index.md` files, HTML `<link>` tags | `npm run recipe -- 04` / `make recipe-04` |
 | `05-agent-skills-install-and-validate` | `local` | 3 | Isolated skill install from `agent.md`, YAML frontmatter and SHA-256 checks, non-overwrite and symlink guards | `npm run recipe -- 05` / `make recipe-05` |
 | `06-webmcp-tools-scenario` | `local` | 4 | WebMCP registration (`document.modelContext` and `navigator.modelContext`) and queries on all 3 read-only tools | `npm run recipe -- 06` / `make recipe-06` |
-| `07-content-authoring-and-guardrails` | `local` | 5 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, and forbidden tokens | `npm run recipe -- 07` / `make recipe-07` |
+| `07-content-authoring-and-guardrails` | `local` | 6 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, forbidden tokens, and ambiguous source-tier regressions | `npm run recipe -- 07` / `make recipe-07` |
 | `08-post-deploy-live-smoke` | `live` | 4 | Production HTTPS/TLS headers, 17 key FR/EN routes, AI endpoints, and release-parity check on `https://nfm.cognidamesh.org` | `make smoke-live` |
 
 ---
@@ -146,7 +146,7 @@ curl -sS -i "http://127.0.0.1:8080/fr/route-inexistante/" | head -n 12
 **Checklist:**
 - [ ] `/`, `/fr/`, and `/en/` return HTTP `200`, with `<html lang="fr">`, `<html lang="en">`, non-empty `<h1>`, and non-empty `<title>`.
 - [ ] All core FR/EN pairs return HTTP `200` and include exact mirror links plus `hreflang="fr"` / `hreflang="en"`.
-- [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and official companion URLs (`monvoisin.xyz/placebo/`, `arenes.fr/livre/la-verite-sur-le-placebo/`).
+- [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and official companion URLs (`monvoisin.xyz/placebo/`, `arenes.fr/livre/la-verite-sur-le-placebo/`); both dossiers display the canonical Tier 1 and Tier 2 subsection headings in FR and EN.
 - [ ] Catalog counts show 34 FR + 34 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
 
 ---
@@ -306,7 +306,7 @@ Invoke `list_cognidamesh_nfm_skills({})`, `get_install_prompt({ language: "fr" }
 
 ---
 
-### Recipe 07 (`07-content-authoring-and-guardrails`, local, 5 steps)
+### Recipe 07 (`07-content-authoring-and-guardrails`, local, 6 steps)
 
 **Prerequisites:** `dist/` built. Never run these mutations inside the main working tree; copy the workspace to `TMP_WS` first.
 
@@ -342,11 +342,18 @@ printf '<a href="/fr/fiches/lien-inexistant/">cassé</a>' >> "${TMP_WS}/dist/fr/
 (cd "${TMP_WS}" && ! node scripts/check.mjs)
 ```
 
-5. **Negative test 4: reject forbidden pattern and clean up `TMP_WS`** (`reject-forbidden-pattern`):
+5. **Negative test 4: reject forbidden pattern** (`reject-forbidden-pattern`):
 
 ```bash
 BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from('bm9mYWtlbWVk', 'base64').toString())")"
 printf "\n%s\n" "${BAD_TOKEN}" >> "${TMP_WS}/content/fr/a-propos.md"
+(cd "${TMP_WS}" && ! node scripts/check.mjs)
+```
+
+6. **Negative test 5: reject legacy ambiguous source heading or missing Tier 2 framing note, then clean up `TMP_WS`** (`reject-ambiguous-source-hierarchy`):
+
+```bash
+sed -i "s/Sources officielles, littérature primaire et vulgarisation scientifique/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"
 (cd "${TMP_WS}" && ! node scripts/check.mjs)
 rm -rf "${TMP_WS}"
 ```
@@ -357,6 +364,7 @@ rm -rf "${TMP_WS}"
 - [ ] Invalid `evidenceLevel` fails with `Non-canonical evidenceLevel` (and automated step 3 also verifies `---js` frontmatter rejection).
 - [ ] Broken internal link fails with `Broken internal link`.
 - [ ] Injected token fails with `Forbidden pattern`, and `${TMP_WS}` is removed leaving the main repository clean.
+- [ ] Legacy inverted references heading or removed Tier 2 framing note fails with `Ambiguous legacy source wording` or `Tier 2 epistemic framing note`.
 
 ---
 

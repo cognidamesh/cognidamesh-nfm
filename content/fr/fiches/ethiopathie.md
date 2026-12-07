@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Méthode manuelle mécaniste non réglementée en France : aucun essai clinique randomisé ne prouve son efficacité et l'Inserm alerte sur les manipulations cervicales."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 5
@@ -38,7 +38,7 @@ Dans sa communication publique, l'étiopathie revendique un champ d'action très
 
 Réduire des pathologies infectieuses (otites bactériennes, cystites), inflammatoires ou métaboliques à une perturbation mécanique articulaire corrigeable à la main contredit les mécanismes physiopathologiques établis en microbiologie, immunologie et médecine interne. La méthode privilégie un raisonnement déductif interne au détriment de l'expérimentation clinique contrôlée. Même sur le versant purement rachidien, aucune donnée anatomique ne distingue un « modèle étiopathique » spécifique des mobilisations manuelles classiques.
 
-Contrairement aux masseurs-kinésithérapeutes (professionnels de santé du Code de la santé publique), aux ostéopathes (encadrés par le décret de 2007) et aux chiropracteurs (encadrés par le décret de 2011), **le titre d'étiopathe n'est ni reconnu ni réglementé par l'État en France**. Les écoles privées d'étiopathie délivrent des diplômes d'établissement sans reconnaissance universitaire ni statut officiel. Comme l'ont souligné plusieurs enquêtes critiques, certains praticiens obtiennent en parallèle le titre d'ostéopathe afin de sécuriser légalement la pratique de manipulations vertébrales, mais l'affichage exclusif du titre d'étiopathe ne garantit ni contrôle ordinal ni assurance de tri diagnostique médical.
+Contrairement aux masseurs-kinésithérapeutes (professionnels de santé du Code de la santé publique), aux ostéopathes (encadrés par le décret de 2007) et aux chiropracteurs (encadrés par le décret de 2011), **le titre d'étiopathe n'est ni reconnu ni réglementé par l'État en France**. Les écoles privées d'étiopathie délivrent des diplômes d'établissement sans reconnaissance universitaire ni statut officiel. Comme le relèvent plusieurs synthèses critiques de vulgarisation, certains praticiens obtiennent en parallèle le titre d'ostéopathe afin de sécuriser légalement la pratique de manipulations vertébrales, mais l'affichage exclusif du titre d'étiopathe ne garantit ni contrôle ordinal ni assurance de tri diagnostique médical.
 
 ## 4. État des preuves cliniques
 
@@ -58,13 +58,15 @@ Signaux d'alerte à repérer :
 - Promesse de guérir des infections ORL, urinaires ou gynécologiques sans examen médical ni traitement ;
 - Discours dénigrant systématiquement la médecine conventionnelle comme étant limitée aux « symptômes » ou aux médicaments.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : [*Qu'est-ce que l'étiopathie ? (1)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1) et [*(2)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2) (2004) ; Jean Brissonnet, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de-2330) (2014).
 - **La Tronche en Biais** : Acermendax, [*L'étiopathie, est-ce bien rationnel ?*](https://menace-theoriste.fr/etiopathie/) (2015) et [*Que vaut vraiment l'ETIOPATHIE ?*](https://www.youtube.com/watch?v=A2Bwllq1hzA) (2024).

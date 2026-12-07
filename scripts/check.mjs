@@ -82,6 +82,18 @@ const FORBIDDEN_CONTENT_LOCALHOST_PATTERNS = FORBIDDEN_CONTENT_LOCALHOST_B64.map
   return new RegExp(src, flags);
 });
 
+const LEGACY_AMBIGUOUS_SOURCE_PATTERNS = [
+  /^##\s+(?:6\.\s+)?(?:Ressources rationnelles|Rationalist resources|Credited rationalist resources)/im,
+  /^###\s+(?:Les cinq sources rationnelles francophones créditées|Five credited French-language rationalist sources)$/im,
+  /\b(?:sources?\s+rationnelles?\s+de\s+référence|ressources?\s+rationnelles?\s+de\s+référence|sites?\s+de\s+référence\s+rationaliste|références?\s+rationalistes?|credited\s+rationalist\s+(?:sources?|references?|analyses?)|rationalist\s+reference\s+sites?)\b/i,
+];
+
+function assertNoLegacyAmbiguousSourceWording(text, label) {
+  for (const pat of LEGACY_AMBIGUOUS_SOURCE_PATTERNS) {
+    assert(!pat.test(text), `Ambiguous legacy source wording detected in ${label}: ${pat}`);
+  }
+}
+
 function walk(dir, ext = null, base = dir, excludeDirs = ['node_modules', '.git']) {
   if (!existsSync(dir)) return [];
   const out = [];
@@ -270,6 +282,10 @@ export function runChecks() {
       typeof parsed.data.metadata?.version === 'string' && parsed.data.metadata.version.trim().length > 0,
       `Missing metadata.version in ${skillPath}`
     );
+    assertNoLegacyAmbiguousSourceWording(raw, skillPath);
+  }
+  for (const coreFile of ['agent.md', 'build.mjs', 'CONTENT-SCHEMA.md']) {
+    assertNoLegacyAmbiguousSourceWording(readFileSync(coreFile, 'utf8'), coreFile);
   }
   console.log(`✓ Root agent.md and ${skillDirs.length} Cognidamesh-NFM skills verified`);
 
@@ -368,6 +384,42 @@ export function runChecks() {
 
       assert(!/^#\s+/m.test(parsed.content), `Markdown body must not contain H1 heading in ${lang}/${rel}`);
       assert(parsed.content.trim().length > 80, `Body suspiciously short in ${lang}/${rel}`);
+      assertNoLegacyAmbiguousSourceWording(raw, `${lang}/${rel}`);
+
+      const isDossier = rel.startsWith('dossiers/') && rel !== 'dossiers/index.md';
+      if (isPracticeSheet || isDossier) {
+        const h2Re =
+          lang === 'fr'
+            ? /^## (?:6\.\s+)?Sources officielles, littérature primaire et vulgarisation scientifique$/m
+            : /^## (?:6\.\s+)?Official sources, primary literature, and science popularization$/m;
+        const h3Tier1Re =
+          lang === 'fr'
+            ? /^### Autorités sanitaires officielles et littérature scientifique primaire$/m
+            : /^### Official health authorities and primary scientific literature$/m;
+        const h3Tier2Re =
+          lang === 'fr'
+            ? /^### Vulgarisation scientifique fiable et synthèses des connaissances$/m
+            : /^### Reliable science popularization and knowledge summaries$/m;
+        const framingNeedle =
+          lang === 'fr'
+            ? "sans disposer du même niveau d'autorité probante"
+            : 'without carrying the same evidentiary authority as official health bodies';
+
+        const mH2 = h2Re.exec(parsed.content);
+        const mH3Tier1 = h3Tier1Re.exec(parsed.content);
+        const mH3Tier2 = h3Tier2Re.exec(parsed.content);
+        assert(mH2, `Missing canonical references H2 in ${lang}/${rel}`);
+        assert(mH3Tier1, `Missing Tier 1 canonical H3 in ${lang}/${rel}`);
+        assert(mH3Tier2, `Missing Tier 2 canonical H3 in ${lang}/${rel}`);
+        assert(
+          mH2.index < mH3Tier1.index && mH3Tier1.index < mH3Tier2.index,
+          `References section tier order invalid in ${lang}/${rel}`
+        );
+        assert(
+          parsed.content.slice(mH3Tier2.index).includes(framingNeedle),
+          `Missing Tier 2 epistemic framing note in ${lang}/${rel}`
+        );
+      }
     }
     for (const syncKey of ['section', 'category', 'evidenceLevel', 'order']) {
       assert(
@@ -562,6 +614,16 @@ export function runChecks() {
       debunkSkillText.includes(ev),
       `cognidamesh-nfm-debunk/SKILL.md missing evidenceLevel key "${ev}"`
     );
+  }
+  for (const [label, txt] of [
+    ['agent.md', agentGuideText],
+    ['skills/cognidamesh-nfm-lookup/SKILL.md', lookupSkillText],
+    ['skills/cognidamesh-nfm-debunk/SKILL.md', debunkSkillText],
+    ['skills/cognidamesh-nfm-perinatal-check/SKILL.md', perinatalSkillText],
+  ]) {
+    for (const tierTok of ['Tier 1', 'Tier 2', 'science popularization']) {
+      assert(txt.includes(tierTok), `${label} missing two-tier token "${tierTok}"`);
+    }
   }
   console.log('✓ JSON endpoints, agent.md, 3 skills, and llms.txt sync & format verified');
 

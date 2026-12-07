@@ -3,7 +3,7 @@ title: "Privacy policy"
 slug: "confidentialite"
 section: "pages"
 summary: "Cognidamesh-NFM privacy commitment: static site with zero cookies, zero third-party trackers, zero advertising, and no personal data collection."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "2 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -29,7 +29,7 @@ As with any website served over HTTPS, the static hosting infrastructure (GitHub
 
 ## Links to external websites
 
-Practice sheets, dossiers, and the methodology page link out to scientific journals, public health authorities, and rationalist reference sites. Once you leave `nfm.cognidamesh.org`, the privacy policy of the destination website applies.
+Practice sheets, dossiers, and the methodology page link out to scientific journals, official public health authorities, and reliable science-popularization and critical-thinking websites. Once you leave `nfm.cognidamesh.org`, the privacy policy of the destination website applies.
 
 ## GDPR compliance
 

@@ -3,7 +3,7 @@ title: "Périnatalité et petite enfance : repères scientifiques face aux allé
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthèse des risques documentés et de l'état des preuves autour de la grossesse, de l'allaitement et du nourrisson face aux pratiques non conventionnelles."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -11,7 +11,7 @@ order: 1
 
 ## Repère d'usage et avertissement médical
 
-Ce dossier présente des données documentaires issues de la littérature médicale, des agences sanitaires et des travaux de veille rationnelle. **Il n'a aucune valeur de diagnostic ni d'avis médical personnalisé.**
+Ce dossier présente des données documentaires fondées sur la littérature médicale à comité de lecture et les agences sanitaires officielles, complétées en fin de dossier par des ressources fiables de vulgarisation scientifique et d'analyse critique. **Il n'a aucune valeur de diagnostic ni d'avis médical personnalisé.**
 
 La fatigue des premiers mois, les douleurs pendant la grossesse, les pleurs d'un nourrisson ou les difficultés d'allaitement sont des situations éprouvantes et légitimes. Elles méritent une écoute réelle auprès de professionnels formés : médecin traitant, sage-femme, pédiatre, équipe de PMI, orthophoniste ou kinésithérapeute pédiatrique. En cas de fièvre chez un nouveau-né, de gêne respiratoire, de refus alimentaire prolongé, de déshydratation ou de malaise pendant la grossesse, une consultation médicale rapide ou les urgences restent indispensables.
 
@@ -132,7 +132,7 @@ De nombreux sites proposent aux parents de « rééquilibrer les tensions de la 
 
 En France, la loi encadre strictement ces gestes sur le tout-petit. L'[article 3 du décret n° 2007-435 du 25 mars 2007](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) **interdit aux ostéopathes non médecins de pratiquer des manipulations du crâne, de la face et du rachis chez le nourrisson de moins de six mois**, sauf après établissement d'un diagnostic médical attestant l'absence de contre-indication.
 
-Sur le plan clinique, la revue Cochrane de Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) portant sur 6 petits essais (325 nourrissons) conclut à l'absence de preuve fiable que les thérapies manipulatives réduisent les coliques infantiles, les études présentant un fort risque de biais et un aveuglement parental insuffisant. Les expertises de l'[Inserm sur l'ostéopathie (2012)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) et [la chiropratique (2011)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/), comme la revue systématique de Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)) et le [rapport CORTECS–CNOMK (2016)](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/), établissent que la palpation crânienne manque de reproductibilité et que son efficacité clinique n'est pas démontrée.
+Sur le plan clinique, la revue Cochrane de Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) portant sur 6 petits essais (325 nourrissons) conclut à l'absence de preuve fiable que les thérapies manipulatives réduisent les coliques infantiles, les études présentant un fort risque de biais et un aveuglement parental insuffisant. Les expertises de l'[Inserm sur l'ostéopathie (2012)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) et [la chiropratique (2011)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/), ainsi que la revue systématique évaluée par les pairs publiée dans *PLoS ONE* par Guillaud et al. (2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823) — issue d'un travail commandé au collectif CORTECS par le Conseil national de l'Ordre des masseurs-kinésithérapeutes, CNOMK), établissent que la palpation crânienne manque de reproductibilité et que son efficacité clinique n'est pas démontrée.
 
 Quant au « syndrome de KISS », il n'est reconnu par aucune société savante de pédiatrie ni par les classifications médicales internationales. Une asymétrie posturale persistante, un torticolis ou une déformation crânienne doivent être évalués par un médecin ou un pédiatre pour écarter une craniosténose ou une atteinte neurologique, puis pris en charge par des conseils de couchage sur le dos, l'éveil en motricité libre et, si besoin, de la kinésithérapie pédiatrique.
 
@@ -155,9 +155,9 @@ Quant au « syndrome de KISS », il n'est reconnu par aucune société savante d
 
 Pour explorer l'évaluation détaillée de pratiques individuelles (homéopathie, aromathérapie, ostéopathie, chiropraxie, naturopathie, lithothérapie), consultez le [répertoire des pratiques](/fr/fiches/) et la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Autorités sanitaires et littérature scientifique
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Académie nationale de médecine, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), communiqué du 26 avril 2022.
 - O'Shea JE et al., *Frenotomy for tongue-tie in newborn infants*, *Cochrane Database of Systematic Reviews*, 2017 (`CD011065.pub2`, [PMID 28284020](https://pubmed.ncbi.nlm.nih.gov/28284020/)).
@@ -173,7 +173,9 @@ Pour explorer l'évaluation détaillée de pratiques individuelles (homéopathie
 - Dobson D et al., *Manipulative therapies for infantile colic*, *Cochrane Database Syst Rev*, 2012 (`CD004796.pub2`, [PMID 23235617](https://pubmed.ncbi.nlm.nih.gov/23235617/)).
 - Inserm, [*Évaluation de l'efficacité de la pratique de l'ostéopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) (2012) et [*de la chiropratique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/) (2011) ; Guillaud A et al., *PLoS ONE*, 2016 ([DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)).
 
-### Analyses critiques des cinq sources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS :** Boris Gourévitch, [*Que penser des jus végétaux pour l'alimentation des nourrissons et des jeunes enfants ?*](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes) (2022) ; Sébastien Point, [*Thérapie cranio-sacrée : un petit air de rien*](https://www.afis.org/Therapie-cranio-sacree-un-petit-air-de-rien) (2018) ; Kévin Moris, [*Tout est chimique dans les produits naturels*](https://www.afis.org/Tout-est-chimique-dans-les-produits-naturels) (2023) ; Valentin Ruggeri, [*Au pire, ça ne peut pas faire de mal ?*](https://www.afis.org/Au-pire-ca-ne-peut-pas-faire-de-mal) (2025).
 - **La Tronche en Biais :** [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025) ; [*Ema Krusi et le business de la « naissance souveraine » : issue dramatique*](https://menace-theoriste.fr/ema-krusi-et-le-business-de-la-naissance-souveraine-issue-dramatique/) (2026).

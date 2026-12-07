@@ -3,7 +3,7 @@ title: "Cognidamesh-NFM — Independent scientific reference on pseudosciences a
 slug: "index"
 section: "home"
 summary: "Independent, sourced knowledge base evaluating non-conventional healthcare practices against scientific consensus and health-authority assessments."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "2 min read"
 author: "Cognidamesh-NFM"
 ---
@@ -20,7 +20,7 @@ The site brings together three complementary sections, maintained in parallel Fr
 
 - **[The directory of evaluated practices](/en/fiches/)** gathers structured sheets sorted by domain and clinical evidence level. Each entry reviews claimed origins, compatibility with physics and physiology, controlled trials, and documented harms such as toxicity, delayed diagnosis, financial abuse, or coercive groups.
 - **[Thematic dossiers](/en/dossiers/)** examine cross-cutting questions across practices, covering [perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/) as well as [placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
-- **[The evaluation methodology](/en/methodologie/)** sets out the four-level evidence scale, biological plausibility grades, and the health authorities and rationalist references cited across the site. Editorial independence is detailed on the [About page](/en/a-propos/).
+- **[The evaluation methodology](/en/methodologie/)** sets out the four-level evidence scale, biological plausibility grades, and the strict distinction between official health authorities and primary literature (Tier 1) versus reliable science-popularization and knowledge-summary sources (Tier 2). Editorial independence is detailed on the [About page](/en/a-propos/).
 
 Every page is also published as raw Markdown (`<route>index.md`), alongside machine-readable entry points (`/agent.md`, `/llms.txt`, and `/api/catalog.json`).
 

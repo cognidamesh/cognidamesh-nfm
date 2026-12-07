@@ -3,7 +3,7 @@ title: "Méthodologie d'évaluation et échelle des preuves"
 slug: "methodologie"
 section: "pages"
 summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -82,25 +82,28 @@ La présence d'un seul indicateur de l'axe D ne suffit pas à trancher, mais leu
 
 ## Hiérarchie des preuves et sources de référence
 
-### Autorités sanitaires et littérature biomédicale primaire
+Cognidamesh-NFM sépare strictement les sources en **deux paliers hiérarchisés** afin de ne jamais mettre sur le même plan d'autorité probante une agence sanitaire officielle ou une méta-analyse à comité de lecture et une ressource de vulgarisation scientifique.
 
-Cognidamesh-NFM classe les sources par ordre de priorité méthodologique :
+### Palier 1 — Autorités sanitaires officielles et littérature scientifique primaire (sources probantes)
 
-1. **Revues systématiques et méta-analyses** rigoureuses (notamment la collaboration Cochrane).
-2. **Expertises collectives et avis d'autorités publiques** : Inserm, Haute Autorité de Santé (HAS), ANSM, ANSES, Académie nationale de médecine, Académie nationale de pharmacie, NICE (Royaume-Uni), OMS, FDA (États-Unis), NHMRC (Australie), EASAC, revue *Prescrire*, MIVILUDES.
-3. **Essais contrôlés randomisés** en double aveugle ou dotés d'un contrôle actif ou simulé crédible, publiés dans des revues à comité de lecture.
+Seules les sources de Palier 1 fondent les faits cliniques, la plausibilité biologique, l'attribution des niveaux de preuve (1 à 4) et la caractérisation des risques sanitaires ou réglementaires. Elles sont classées par ordre de priorité méthodologique :
+
+1. **Revues systématiques et méta-analyses à comité de lecture** à méthodologie transparente (notamment la collaboration Cochrane et les synthèses indexées sur PubMed/MEDLINE).
+2. **Expertises collectives et positions officielles d'autorités publiques et d'académies scientifiques** : Haute Autorité de Santé (HAS), Inserm, ANSM, ANSES, Académie nationale de médecine, Académie nationale de pharmacie, NICE (Royaume-Uni), OMS, FDA (États-Unis), NHMRC (Australie), EASAC et MIVILUDES.
+3. **Revues médicales indépendantes de synthèse clinique à comité de lecture** (telle la revue *Prescrire*) et **essais contrôlés randomisés** en double aveugle ou dotés d'un contrôle actif ou simulé crédible, publiés dans des revues à comité de lecture.
 4. **Études observationnelles, séries de cas et pharmacovigilance** (indispensables pour repérer les événements indésirables graves et les bilans des Centres antipoison).
-5. **Cadre réglementaire et jurisprudence** (Code de la santé publique, décrets d'exercice, décisions ordinales et juridictionnelles).
+5. **Cadre réglementaire, ordinal et jurisprudence** (Code de la santé publique, décrets d'exercice, avis ordinaux et décisions juridictionnelles).
 
-### Les cinq sources rationnelles francophones créditées
+### Palier 2 — Sources fiables de vulgarisation scientifique et synthèses des connaissances (sources secondaires)
 
-En complément de la littérature biomédicale et des agences sanitaires (sans jamais s'y substituer ni les recopier), Cognidamesh-NFM synthétise et cite explicitement les travaux documentaires de cinq ressources francophones d'esprit critique :
+En complément distinct des sources officielles et de la littérature primaire — sans jamais s'y substituer, sans les recopier et **sans disposer du même niveau d'autorité probante que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou une revue systématique Cochrane** —, Cognidamesh-NFM signale des ressources reconnues pour la qualité de leur **vulgarisation scientifique**, leur capacité à **résumer les connaissances scientifiques établies** et leur analyse des biais cognitifs, des rhétoriques pseudo-médicales ou des mécanismes d'emprise. Ces sources ne fondent jamais à elles seules un niveau de preuve :
 
-- **Association Française pour l'Information Scientifique (AFIS) :** la revue *Science et pseudo-sciences* et les dossiers Santé publiés sur [afis.org](https://www.afis.org/) analysent depuis 1968 la méthodologie des essais cliniques et les positions des académies scientifiques.
-- **La Tronche en Biais (ASTEC / Thomas C. Durand) :** le site [menace-theoriste.fr](https://menace-theoriste.fr/) et les productions vidéo associées décryptent les biais cognitifs, les sophismes thérapeutiques et la pénétration des pseudo-médecines dans les institutions.
-- **Méta de Choc (Élisabeth Feytit) :** les séries documentaires disponibles sur [metadechoc.fr](https://metadechoc.fr/podcasts/) explorent la métacognition, les croyances de santé, le marketing du bien-être et les mécanismes d'emprise à travers des entretiens et témoignages.
-- **Le Cercle du bien-être rationnel (CERBER) :** le portail [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) rassemble des fiches critiques, repères pratiques et témoignages sur les disciplines du bien-être et leurs dérives.
-- **Richard Monvoisin et le collectif CORTECS :** les dossiers pédagogiques, thèses et rapports universitaires publiés sur [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) et [monvoisin.xyz](https://www.monvoisin.xyz/) appliquent l'autodéfense intellectuelle et la zététique aux thérapies non conventionnelles. Sur les effets contextuels, voir également la synthèse bibliographique : Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, mai 2026, 368 p., ISBN `979-10-375-1599-5` / numérique `979-10-375-1600-8`), site compagnon officiel des auteurs : [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) et page éditeur : [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
+- **Association Française pour l'Information Scientifique (AFIS) :** la revue *Science et pseudo-sciences* et les dossiers Santé publiés sur [afis.org](https://www.afis.org/) proposent depuis 1968 des articles de vulgarisation scientifique et des synthèses critiques accessibles sur la méthodologie des essais cliniques et les avis des académies.
+- **La Tronche en Biais (ASTEC / Thomas C. Durand) :** le site [menace-theoriste.fr](https://menace-theoriste.fr/) et la chaîne vidéo associée constituent une ressource de vulgarisation scientifique et d'esprit critique dédiée au décryptage des biais cognitifs, des sophismes thérapeutiques et de la diffusion des pseudo-médecines.
+- **Méta de Choc (Élisabeth Feytit) :** les séries documentaires disponibles sur [metadechoc.fr](https://metadechoc.fr/podcasts/) vulgarisent la métacognition et documentent les croyances de santé, le marketing du bien-être et les mécanismes d'emprise par des entretiens et témoignages.
+- **Le Cercle du bien-être rationnel (CERBER) :** le portail [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) propose des fiches de synthèse critique, des repères pratiques et des témoignages vulgarisant les limites et dérives des disciplines du bien-être.
+- **Richard Monvoisin et le collectif CORTECS :** les dossiers pédagogiques, mémoires étudiants et billets publiés sur [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) et [monvoisin.xyz](https://www.monvoisin.xyz/) constituent des ressources fiables de vulgarisation et d'enseignement de l'esprit critique appliqués aux pratiques non conventionnelles *(leurs éventuels articles évalués par les pairs publiés dans des revues biomédicales, telle la revue systématique de 2016 dans PLoS ONE, sont quant à eux classés au Palier 1 au titre de la littérature scientifique primaire)*. Sur les effets contextuels, voir également l'ouvrage de vulgarisation et de synthèse bibliographique : Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, mai 2026, 368 p., ISBN `979-10-375-1599-5` / numérique `979-10-375-1600-8`), site compagnon officiel des auteurs : [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) et page éditeur : [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
+- **Autres ressources de vulgarisation et relais secondaires :** toute autre ressource secondaire citée ponctuellement (telle la revue sceptique *The Skeptic* ou un relais de presse médicale professionnelle) est rattachée à ce Palier 2 et explicitement distinguée des textes officiels et études primaires.
 
 ## Cadre d'usage non diagnostique
 

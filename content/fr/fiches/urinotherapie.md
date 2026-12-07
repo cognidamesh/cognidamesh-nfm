@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ingestion ou application d'urine humaine à visée thérapeutique ; aucune preuve clinique, risques infectieux graves et dérives sectaires signalés par la MIVILUDES."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 26
@@ -52,7 +52,7 @@ Aucune agence sanitaire ni faculté de médecine ne reconnaît l'urinothérapie.
 
 Il n'existe ni essai contrôlé randomisé ni revue systématique démontrant une efficacité thérapeutique de la consommation ou de l'application d'urine humaine dans quelque pathologie que ce soit. L'ensemble du corpus favorable repose sur des anecdotes personnelles, des écrits ésotériques et des analogies biologiques erronées.
 
-À l'inverse, la littérature médicale et les enquêtes universitaires (notamment le dossier d'enquête du CORTECS réalisé par Génésis Márquez Vivas en 2018) recensent des complications cliniques documentées liées à l'usage thérapeutique d'urine brute : contaminations bactériennes, cas de tétanos après application d'urine sur des plaies ouvertes ou des brûlures, conjonctivites et kératites infectieuses graves après instillation en gouttes oculaires, ainsi que des troubles digestifs et déséquilibres hydro-électrolytiques lors de jeûnes exclusifs à l'urine.
+À l'inverse, des cas cliniques publiés dans la littérature médicale — recensés et synthétisés notamment dans un dossier universitaire pédagogique diffusé par le CORTECS (Génésis Márquez Vivas, 2018, ressource secondaire) — documentent des complications graves liées à l'usage thérapeutique d'urine brute : contaminations bactériennes, cas de tétanos après application d'urine sur des plaies ouvertes ou des brûlures, conjonctivites et kératites infectieuses graves après instillation en gouttes oculaires, ainsi que des troubles digestifs et déséquilibres hydro-électrolytiques lors de jeûnes exclusifs à l'urine.
 
 ### Effets contextuels
 
@@ -70,16 +70,19 @@ Les **risques directs** concernent d'abord les infections : appliquer de l'urine
 
 Le danger le plus lourd reste la **perte de chance thérapeutique**. Dans les cercles radicaux, l'urinothérapie est promue comme remède alternatif contre les cancers, le VIH, le diabète ou les infections bactériennes graves, conduisant parfois des malades en détresse à rejeter la chimiothérapie, les antirétroviraux, l'insuline ou les antibiotiques.
 
-Enfin, la dimension **sectaire et d'emprise** est documentée de longue date par la MIVILUDES, l'AFIS et les témoignages recueillis par Méta de Choc : amener un adepte à surmonter le dégoût physiologique naturel pour ingérer un déchet corporel fonctionne dans certains groupes comme un rite d'initiation ou de soumission marquant la rupture avec la médecine et l'entourage familial.
+Enfin, la dimension **sectaire et d'emprise** est signalée de longue date par la MIVILUDES ; elle est également résumée et illustrée par des articles de vulgarisation critique (AFIS) et des témoignages documentaires (Méta de Choc) : amener un adepte à surmonter le dégoût physiologique naturel pour ingérer un déchet corporel fonctionne dans certains groupes comme un rite d'initiation ou de soumission marquant la rupture avec la médecine et l'entourage familial.
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références institutionnelles et enquêtes de référence
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - MIVILUDES (Mission interministérielle de vigilance et de lutte contre les dérives sectaires). *Rapports d'activité et guides Santé et dérives sectaires*. [Site officiel MIVILUDES](https://www.miviludes.interieur.gouv.fr/).
-- Génésis Márquez Vivas (Université Grenoble Alpes / CORTECS). *Dossier d'enquête sur la validité scientifique de l'urinothérapie*, 2018. [Synthèse CORTECS](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+
+- **CORTECS / Université Grenoble Alpes (dossier documentaire universitaire) :** Génésis Márquez Vivas, *Dossier d'enquête sur la validité scientifique de l'urinothérapie* (2018, synthèse pédagogique non évaluée par les pairs), [Synthèse CORTECS](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
 
 - **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) et [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
 - **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).

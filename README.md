@@ -81,7 +81,7 @@ Content changes must satisfy [`CONTENT-SCHEMA.md`](CONTENT-SCHEMA.md), which is 
 
 - Maintain 1:1 file parity between `content/fr/` and `content/en/` with matching `section`, `category`, `evidenceLevel`, and `order` metadata.
 - Use canonical keys from `CONTENT-SCHEMA.md` (and never put an H1 heading inside a Markdown body, since `build.mjs` emits `<h1>` from YAML `title`).
-- Ground clinical statistics, effect sizes, and safety claims in primary peer-reviewed literature or public health authorities. Never include unlicensed copyrighted book excerpts, third-party trackers, cookies, or non-public tracking metadata.
+- Follow the strict two-tier source hierarchy: **Tier 1** (official health authorities such as HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, national academies, MIVILUDES, and peer-reviewed primary literature such as Cochrane, PubMed, *Prescrire*) is the sole probative basis for clinical statistics, evidence levels, and safety risks; **Tier 2** (reliable science-popularization and knowledge-summary resources such as AFIS, La Tronche en Biais, Méta de Choc, CERBER, and Richard Monvoisin / CORTECS) goes in its dedicated secondary subsection with the required framing notice and is never placed on the same evidentiary footing as official health authorities. Never include unlicensed copyrighted book excerpts, third-party trackers, cookies, or non-public tracking metadata.
 - Run `make qa-all` (or `npm run build && npm run check && npm run eval && npm run test:recipes`) before opening a pull request.
 
 ## AI Agent Entry Points

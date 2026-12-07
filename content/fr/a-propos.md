@@ -3,7 +3,7 @@ title: "À propos de Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Mission éditoriale, indépendance financière, principes de vérification scientifique et cadre d'usage non diagnostique de Cognidamesh-NFM."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -19,7 +19,7 @@ Notre ligne éditoriale repose sur un principe constant : **examiner rigoureusem
 
 Le site est édité sans publicité, sans lien d'affiliation commerciale et sans financement de laboratoires, de mutuelles, d'écoles privées ou de syndicats professionnels. Aucune pratique ne bénéficie d'un traitement de faveur lié à sa popularité médiatique ou à son ancienneté.
 
-Chaque affirmation importante est confrontée aux revues systématiques publiées (Cochrane, revues médicales à comité de lecture), aux expertises collectives d'agences sanitaires (Inserm, HAS, ANSM, ANSES, NICE, FDA, OMS, NHMRC, EASAC) et aux rapports de vigilance (MIVILUDES, Centres antipoison). Les analyses d'esprit critique issues de cinq sources francophones de référence complètent ce socle et sont systématiquement citées avec leurs liens publics ; leur détail figure sur la page [Méthodologie](/fr/methodologie/).
+Chaque affirmation clinique ou sanitaire est fondée exclusivement sur des **sources probantes de Palier 1** : revues systématiques à comité de lecture (Cochrane, PubMed/MEDLINE), expertises d'autorités sanitaires et académies officielles (HAS, Inserm, ANSM, ANSES, NICE, FDA, OMS, NHMRC, EASAC, Académies nationales) et organismes publics de vigilance (MIVILUDES, Centres antipoison). En complément clairement distingué (**Palier 2**), le site renvoie vers des **sources fiables de vulgarisation scientifique et de résumé des connaissances** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS), qui éclairent le sujet sans disposer du même niveau d'autorité probante que la HAS ou les autres agences officielles ; cette hiérarchie est détaillée sur la page [Méthodologie](/fr/methodologie/).
 
 Lorsqu'une donnée manque dans la littérature ou qu'une indication reste insuffisamment étudiée, la fiche l'indique explicitement plutôt que de trancher sans preuve.
 

@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Documented clinical benefit in perioperative anesthesia and irritable bowel syndrome; insufficient evidence for smoking cessation, unregulated practitioner title, and risk of false memories."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 20
@@ -69,20 +69,22 @@ Loss of chance arises when non-medical practitioners promote hypnotherapy instea
 
 Two major psychological and sectarian risks warrant explicit vigilance:
 
-- **False-memory induction:** as cognitive memory research summarized for AFIS by Frédérique Robin (2015) demonstrates, heightened suggestibility under hypnosis can generate or reinforce fabricated memories—including false recollections of "repressed" abuse or trauma—experienced with complete subjective conviction. Contrary to popular myth, hypnosis does not act like a tape recorder retrieving objective truth.
-- **Coercive control, nocebo harm, and esoteric drift:** France's interministerial monitoring body MIVILUDES and documentary investigations (Méta de Choc, La Tronche en Biais, and CORTECS on related practices such as Caycedian sophrology) document drift toward "spiritual hypnosis," "karmic regression," and high-cost coaching that creates financial and emotional dependence. Outside regulated clinical care, negative suggestions or alarming prophecies can also induce a genuine **nocebo effect**, worsening distress, anticipatory pain, or somatic symptoms (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)).
+- **False-memory induction:** as cognitive memory research—summarized in a science-popularization article by Frédérique Robin for AFIS (2015)—demonstrates, heightened suggestibility under hypnosis can generate or reinforce fabricated memories—including false recollections of "repressed" abuse or trauma—experienced with complete subjective conviction. Contrary to popular myth, hypnosis does not act like a tape recorder retrieving objective truth.
+- **Coercive control, nocebo harm, and esoteric drift:** France's interministerial monitoring body MIVILUDES warns against drift toward "spiritual hypnosis," "karmic regression," and high-cost coaching that creates financial and emotional dependence. These patterns are further illustrated by science-popularization and documentary resources (Méta de Choc, La Tronche en Biais, and CORTECS educational dossiers on related practices such as Caycedian sophrology). Outside regulated clinical care, negative suggestions or alarming prophecies can also induce a genuine **nocebo effect**, worsening distress, anticipatory pain, or somatic symptoms (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)).
 
 Before consulting any practitioner outside a hospital, check whether they hold a state-recognized medical, nursing, midwifery, or clinical psychology credential, and avoid anyone claiming to uncover "repressed memories" or cure organic disease.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose*, Collective expertise report, June 2015. [Inserm report](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
 - Barnes J, McRobbie H, Dong CY, Walker N, Hartmann-Boyce J. *Hypnotherapy for smoking cessation*. Cochrane Database of Systematic Reviews 2019, Issue 6, `CD001008.pub3`. PMID: `31198991`. DOI: `10.1002/14651858.CD001008.pub3`. [PMC6568235 text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6568235/).
 - Webb AN, Kukuruzovic RH, Catto-Smith AG, Sawyer SM. *Hypnotherapy for treatment of irritable bowel syndrome*. Cochrane Database of Systematic Reviews 2007, Issue 4, `CD005110.pub2`. PMID: `17943840`. DOI: `10.1002/14651858.CD005110.pub2`. [Cochrane summary](https://www.cochrane.org/evidence/CD005110_hypnotherapy-treatment-hypnosis-treatment-irritable-bowel-syndrome).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*) :** [*L'hypnose : charlatanisme ou avancée médicale ?*](https://www.afis.org/L-hypnose-charlatanisme-ou-avancee-medicale) (2015); Laurent Vercueil, [*De quoi l'hypnose est-elle le nom ?*](https://www.afis.org/De-quoi-l-hypnose-est-elle-le-nom) (2015); Christine Watremez & Fabienne Roelants, [*L'hypnose en anesthésie*](https://www.afis.org/L-hypnose-en-anesthesie) (2015); Frédérique Robin, [*Hypnose et faux souvenirs*](https://www.afis.org/Hypnose-et-faux-souvenirs) (2015); Brigitte Axelrad, [*Le guide de l'hypnose*](https://www.afis.org/Le-guide-de-l-hypnose) (2015).
 - **La Tronche en Biais :** Mathieu Repiquet, [*Médoucine et les faux psys*](https://menace-theoriste.fr/medoucine-et-les-faux-psys/) (2021).

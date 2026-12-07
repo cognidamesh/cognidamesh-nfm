@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Spinal manual therapy: modest short-term results in nonspecific low back pain comparable to usual care, refuted subluxation dogma, and rare but serious cervical stroke risk."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -63,15 +63,17 @@ Warning signs to watch for include:
 - Claims invoking "innate intelligence," invisible "subluxations," or immune boosting through spinal adjustments;
 - Care offered for pediatric organic conditions or infants under six months without prior medical clearance.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2011)** — [*Évaluation de l'efficacité de la pratique de la chiropratique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/).
 - **Rubinstein SM, de Zoete A, van Middelkoop M, Assendelft WJJ, de Boer MR, van Tulder MW (2019)** — *Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials*, *BMJ*, 364:l689 ([PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/30867144), PMID: 30867144).
 - **French Decree No. 2011-32 of 7 January 2011** on acts and conditions of chiropractic practice (Légifrance, NOR: ETSH1012916D).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: Jean Brissonnet, [*Ostéopathie - Chiropraxie*](https://www.afis.org/Osteopathie-Chiropraxie) (2006); Michel Naud, [*Que penser de la chiropractie ?*](https://www.afis.org/Que-penser-de-la-chiropractie) (2009); [*L'AFIS soutient le journaliste scientifique Simon Singh*](https://www.afis.org/L-AFIS-SOUTIENT-LE-JOURNALISTE-SCIENTIFIQUE-SIMON-SINGH) (2009).
 - **La Tronche en Biais**: Thomas C. Durand, [*Que vaut vraiment la CHIROPRAXIE ?*](https://www.youtube.com/watch?v=ixVmEsOcuiM) (2024); Cannelle, [*Ostéo-kinésithérapie = une mafia ?*](https://menace-theoriste.fr/osteo-kinesitherapie-une-mafia/) (2024).

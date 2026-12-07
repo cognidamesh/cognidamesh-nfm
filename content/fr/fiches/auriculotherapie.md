@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Stimulation de points du pavillon de l'oreille selon l'hypothèse d'un « fœtus inversé » : inefficace dans les addictions et insuffisamment étayée dans la douleur ou l'anxiété."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -49,7 +49,7 @@ L'évaluation de référence en langue française reste l'expertise réalisée p
 
 Les résultats sur le sevrage tabagique et les dépendances sont nets : les études disponibles montrent soit une absence d'efficacité supérieure au placebo, soit des protocoles trop défaillants pour conclure. Sur les autres indications, l'Inserm relève que la grande majorité des essais souffrent de biais majeurs : effectifs réduits, absence d'aveuglement du praticien, hétérogénéité des points piqués et difficultés à concevoir un groupe contrôle crédible. Trois études suggèrent un effet d'appoint dans la douleur peropératoire et trois autres dans l'anxiété préopératoire, mais cet ensemble préliminaire reste trop mince et trop fragile pour valider l'efficacité clinique de la discipline ou la spécificité de ses points.
 
-Des travaux plus anciens fréquemment cités par les défenseurs de la méthode — tel l'essai sur les douleurs neuropathiques cancéreuses publié par David Alimi en 2003 — ont fait l'objet d'analyses critiques détaillées (notamment dans *Science et pseudo-sciences*), pointant des biais d'inclusion, de randomisation et d'aveuglement qui empêchent d'en tirer une conclusion robuste.
+Des travaux plus anciens fréquemment cités par les défenseurs de la méthode — tel l'essai sur les douleurs neuropathiques cancéreuses publié par David Alimi en 2003 — ont fait l'objet d'analyses méthodologiques critiques — relayées et vulgarisées notamment dans *Science et pseudo-sciences* (AFIS) — pointant des biais d'inclusion, de randomisation et d'aveuglement qui rejoignent les réserves de l'expertise Inserm (2013) et empêchent d'en tirer une conclusion robuste.
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
@@ -63,13 +63,15 @@ Plusieurs points doivent inciter à la prudence :
 - L'association de la technique à des bilans du pouls, des « fréquences électromagnétiques » ou des appareils de détection énergétique non validés ;
 - La promesse d'un arrêt définitif du tabac ou du traitement de maladies chroniques en une ou deux séances.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2013)** — [*Évaluation de l'efficacité de la pratique de l'auriculothérapie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lauriculotherapie-2013/) (rapport thématique complet disponible sur la page officielle de l'Inserm).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : [*Vrai et faux placebo*](https://www.afis.org/Vrai-et-faux-placebo) (2005, analyse critique de l'essai Alimi) ; Gilbert Lagrue, [*Sevrage tabagique et pseudo-sciences*](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences) (2004) ; [*Ésotérisme et New Age au « congrès mondial de l'hypnose » à Paris*](https://www.afis.org/Esoterisme-et-New-Age-au-congres-mondial-de-l-hypnose-a-Paris) (2015).
 - **La Tronche en Biais** : Acermendax, [*Médecines complémentaires à l'Université : une conférence en pleine dérive*](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/) (2025).

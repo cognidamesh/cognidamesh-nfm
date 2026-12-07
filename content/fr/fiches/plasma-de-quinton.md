@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Eau de mer microfiltrée ayant perdu son statut de médicament injectable en France depuis 1982 : aucune preuve clinique systémique, risques d'infections en injection clandestine et surcharge sodée."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 18
@@ -55,15 +55,17 @@ Il est donc **établi** que le plasma de Quinton n'est plus un médicament injec
 
 *Rappel informatif : cette fiche est un document de synthèse scientifique à visée purement informative. Elle ne constitue ni un avis médical ni un diagnostic. N'injectez jamais de complément alimentaire buvable et ne donnez pas de solution hypertonique à un enfant ou à un patient souffrant d'hypertension ou de maladie rénale.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Journal officiel de la République française (23 décembre 1982)** — [Arrêtés et avis relatifs aux radiations d'AMM de spécialités pharmaceutiques (Légifrance)](https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000000024077).
 - **Conseil d'État (10 octobre 2023 et 11 octobre 2024)** — Décision n° 475857/475868 du 10 octobre 2023 (non-admission partielle rendant définitives les sanctions disciplinaires du 11 mai 2023 contre des infirmiers pratiquant l'hydrotomie percutanée, non-lieu sur le sursis à exécution ; [ArianeWeb — 10 oct. 2023](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-10-10/475857)) et décision n° 475857 du 11 octobre 2024 (annulation limitée à l'injonction prononcée d'office à l'encontre du CNOI, sans remise en cause des sanctions ; [ArianeWeb — 11 oct. 2024](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-10-11/475857)).
-- **MACSF (synthèse juridique et avis de l'Académie nationale de médecine du 5 octobre 2021)** — [*Hydrotomie percutanée : une pratique insuffisamment éprouvée à éviter !*](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter).
+- **Académie nationale de médecine (5 octobre 2021)** — Avis officiel sur l'hydrotomie percutanée (cité via un relais juridique secondaire de la MACSF : [*Hydrotomie percutanée : une pratique insuffisamment éprouvée à éviter !*](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **La Tronche en Biais :** Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, entrée de répertoire consacrée aux dérives autour de l'eau de mer thérapeutique).
-- **AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) et Richard Monvoisin / CORTECS :** aucune ressource monographique dédiée au plasma de Quinton n'a été recensée sur ces quatre sources à la date de mise à jour.
+- *Note documentaire :* aucune ressource monographique dédiée à cette pratique n'a été recensée à ce jour sur l'AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) ou Richard Monvoisin / CORTECS. L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.

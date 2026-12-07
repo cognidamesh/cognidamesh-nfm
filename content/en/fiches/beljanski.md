@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Plant extracts and RNA fragments sold outside medical channels with cancer claims: no phase III clinical trials, no oncology marketing approval, and critical loss-of-chance risks."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 17
@@ -43,7 +43,7 @@ Neither European regulators nor the U.S. Food and Drug Administration authorize 
 Unlike approved cancer drugs, Beljanski products lack credible clinical backing:
 
 - **No phase III trials:** no large, independent, peer-reviewed randomized controlled trial in oncology has demonstrated gains in overall survival, progression-free survival, or remission rates in human cancer patients.
-- **Oncological scrutiny:** as epidemiologist Catherine Hill stresses for AFIS in [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024), promoting compounds on the strength of preclinical experiments and personal testimonials misleads seriously ill patients.
+- **Critical oncology summary (science popularization):** as epidemiologist Catherine Hill summarizes in a science-popularization article for AFIS ([*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie), 2024), promoting compounds on the strength of preclinical experiments and personal testimonials without human comparative trials misleads seriously ill patients.
 
 It is **established** that no phase III clinical trial proves anticancer efficacy for Beljanski products in humans, that they hold no oncology drug approval, and that the 2002 ECHR judgment concerned procedural delay alone. By **inference**, marketing these supplements to cancer patients exploits a confusion between early laboratory tests and clinical proof, generating severe loss-of-chance risks. Their complete human pharmacokinetics and exact interaction rates with modern cancer therapies remain **unknown**.
 
@@ -56,14 +56,16 @@ It is **established** that no phase III clinical trial proves anticancer efficac
 
 *Informational notice: this sheet summarizes scientific and regulatory evidence for educational purposes only. It does not constitute medical advice or a prescription. Never alter or discontinue cancer or antiviral treatment without speaking to your oncologist or physician.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **European Court of Human Rights (7 February 2002):** *Beljanski v. France*, Application No. 44070/98, [HUDOC 001-64591](https://hudoc.echr.coe.int/eng?i=001-64591) (violation found solely regarding unreasonable length of proceedings under Article 6 § 1).
 - **U.S. Food and Drug Administration (FDA):** [*Questions and Answers: FDA Alerts Companies to Stop the Illegal Sale of Products Claiming to Treat Cancer*](https://www.fda.gov/consumers/health-fraud-scams/questions-and-answers-fda-alerts-companies-stop-illegal-sale-products-claiming-treat-cancer).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Catherine Hill, [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024); Louis-Marie Houdebine, [*Arguments pseudo-scientifiques pour justifier un saccage*](https://www.afis.org/Arguments-pseudo-scientifiques-pour-justifier-un-saccage) (2011).
 - **Richard Monvoisin / CORTECS:** Sohan Tricoire, [*Naturopathie et médecine : une relation ambiguë*](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/) (2023).

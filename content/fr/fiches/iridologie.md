@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Méthode pseudo-scientifique prétendant lire l'état des organes dans l'iris ; efficacité diagnostique nulle dans tous les essais en aveugle et risque élevé d'erreurs médicales."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -63,19 +63,21 @@ Si certains clients ont l'impression que le praticien a « vu juste » lors d'un
 
 Bien que la prise de photographie oculaire ne soit pas invasive, l'iridologie engendre un **risque élevé de perte de chance**. Un faux négatif peut rassurer à tort une personne porteuse d'une affection rénale, hépatique, métabolique ou tumorale débutante, retardant le recours à des examens biologiques et d'imagerie fiables.
 
-À l'inverse, un faux positif alimente une anxiété inutile et sert souvent de justification commerciale à des prescriptions coûteuses : compléments alimentaires, cures « détox », régimes d'éviction injustifiés ou consultations répétées. Des enquêtes documentaires (notamment La Tronche en Biais, 2021) ont montré comment l'iridologie est utilisée comme produit d'appel pour vendre des protocoles naturopathiques ou contourner l'interdiction d'exercice médical.
+À l'inverse, un faux positif alimente une anxiété inutile et sert souvent de justification commerciale à des prescriptions coûteuses : compléments alimentaires, cures « détox », régimes d'éviction injustifiés ou consultations répétées. Des analyses de vulgarisation critique (notamment La Tronche en Biais, 2021) illustrent comment l'iridologie peut servir de produit d'appel commercial pour vendre des protocoles naturopathiques ou contourner l'interdiction d'exercice illégal de la médecine.
 
 Le recours à un appareil optique haute définition, à un vocabulaire anatomique savant ou à des graphiques colorés de l'iris vise à imiter l'esthétique d'une consultation ophtalmologique sans en offrir la rigueur. En présence d'un symptôme physique persistant, seul un examen médical clinique et paraclinique validé permet d'établir un diagnostic fiable.
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID : `10636425`. DOI : `10.1001/archopht.118.1.120`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID : `3147081`. DOI : `10.1136/bmj.297.6663.1578`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID : `480560`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/480560/).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Iridologie : de la poudre aux yeux*](https://www.afis.org/Iridologie-de-la-poudre-aux-yeux) (2020) ; Valentin Ruggeri, [*Qu'est-ce que l'iridologie ?*](https://www.afis.org/Qu-est-ce-que-l-iridologie) (2024).
 - **La Tronche en Biais :** Mathieu Repiquet, [Enquête critique sur une pratique d'iridologie — La Tronche en Biais (2021)](https://menace-theoriste.fr/julien-allaire-et-larnaque-iridologique/).

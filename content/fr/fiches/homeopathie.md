@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Préparations fondées sur la similitude et des dilutions infinitésimales dépassant la limite d'Avogadro : aucune efficacité supérieure au placebo et risques de perte de chance."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 10
@@ -64,9 +64,9 @@ Contrairement à une idée répandue, « sans molécule active » ne signifie pa
 
 *Rappel informatif : cette fiche est un document de synthèse scientifique à visée strictement informative. Elle ne constitue ni un avis médical personnalisé ni un diagnostic et ne doit jamais conduire à interrompre un traitement sans l'avis d'un médecin.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **HAS (2019)** — [*Évaluation des médicaments homéopathiques*](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) et communiqué [*Une efficacité insuffisante pour être proposés au remboursement*](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement).
 - **Académies nationales de médecine et de pharmacie (2019)** — [*Position conjointe sur l'homéopathie en France*](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/).
@@ -80,7 +80,9 @@ Contrairement à une idée répandue, « sans molécule active » ne signifie pa
 - **Howick J et al. (2013)** — *Placebo use in the United kingdom: results from a national survey of primary care practitioners*, *PLoS One*, DOI [`10.1371/journal.pone.0058247`](https://doi.org/10.1371/journal.pone.0058247) (PMID `23526969`).
 - **Johnson SB et al. (2018)** — *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487) (PMID `30027204`).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Martin Brunschwig, [*L'homéopathie revisitée*](https://www.afis.org/L-homeopathie-revisitee) (2024) ; Jean-Paul Krivine, [*Homéopathie : Sa popularité n'est pas preuve d'efficacité*](https://www.afis.org/Homeopathie-Sa-popularite-n-est-pas-preuve-d-efficacite) (2018) ; Patrice Couzigou, [*L'homéopathie : déremboursement ou retour à la loi commune ?*](https://www.afis.org/L-homeopathie-deremboursement-ou-retour-a-la-loi-commune-4321) (2020) ; François Chast, [*À propos de l'homéopathie*](https://www.afis.org/A-propos-de-l-homeopathie) (2018) ; Jean Brissonnet, [*Qu'est-ce que l'homéopathie ?*](https://www.afis.org/Qu-est-ce-que-l-homeopathie) (2008).
 - **La Tronche en Biais :** Acermendax, série *Tronche de Fake #4* ([Principes](https://www.youtube.com/watch?v=kGDLDljaYxg), [Preuves d'efficacité](https://www.youtube.com/watch?v=7Cs-AMjyVbM), [Placebo](https://www.youtube.com/watch?v=RxjEPKe05as), [Affaire Benveniste](https://www.youtube.com/watch?v=H9O-XS6tqEY), [Pour en finir avec l'homéopathie](https://www.youtube.com/watch?v=C9bLMf6Q-qk)) et article [*Le Conseil d'État défend un médecin condamné pour avoir dénoncé l'homéopathie*](https://menace-theoriste.fr/le-conseil-detat-defend-un-medecin-condamne-pour-avoir-denonce-lhomeopathie/) (2026).

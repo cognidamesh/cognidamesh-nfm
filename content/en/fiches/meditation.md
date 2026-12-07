@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Established efficacy of clinical MBCT for preventing depressive relapse; no superiority over active controls for everyday stress, alongside documented psychological adverse effects and sectarian drift."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 21
@@ -21,7 +21,7 @@ That clinical validation does not support panacea marketing or claims that medit
 |---|---|---|
 | Relapse prevention in recurrent depression (clinical **MBCT** protocol) | Established evidence (targeted indications) | Significant relapse-risk reduction over 60 weeks (Kuyken et al., 2016); recommended in group format by NICE (`NG222`, 2022). |
 | Psychological stress, mild-to-moderate anxiety, chronic pain (MBSR) | Limited or conflicting evidence | Small-to-moderate improvements versus passive controls, with no proven superiority over physical exercise or CBT (Goyal et al., 2014). |
-| Cancer cure, "transcendental/quantum meditation", unvalidated school programs, corporate burnout substitute | Scientifically refuted or major hazard | No clinical evidence of efficacy; documented risks of loss of chance, victim-blaming, and coercive control flagged by MIVILUDES, AFIS, and Méta de Choc. |
+| Cancer cure, "transcendental/quantum meditation", unvalidated school programs, corporate burnout substitute | Scientifically refuted or major hazard | No clinical evidence of efficacy; documented risks of loss of chance and coercive control flagged by MIVILUDES. |
 
 > **Informational reference only:** this sheet summarizes scientific literature and health-authority evaluations. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -68,13 +68,13 @@ Meditation can trigger **direct psychological adverse effects**: panic attacks, 
 
 **Loss of chance** occurs if patients stop prescribed antidepressants or anxiolytics without medical supervision, or turn to meditation as a "spiritual cure" for cancer or serious neurological disease.
 
-**Sectarian and workplace drift** represent major governance concerns. France's MIVILUDES and AFIS have documented how meditative techniques (including Transcendental Meditation and closed neo-spiritual groups) can serve as entry points for social isolation, guru dependence, and esoteric indoctrination. In corporate settings, documentary investigations (including Méta de Choc) warn against using mindfulness to individualize systemic workplace distress, telling employees to regulate their own feelings instead of addressing excessive workload or toxic management.
+**Sectarian and workplace drift** represent major governance concerns. France's official monitoring body MIVILUDES has warned for years that meditative techniques (including Transcendental Meditation and closed neo-spiritual groups) can serve as entry points for social isolation, guru dependence, and esoteric indoctrination. Complementing these official reports, science-popularization and documentary resources (AFIS, Méta de Choc) summarize these patterns and examine corporate misuse of mindfulness, warning against using it to individualize systemic workplace distress by telling employees to regulate their own feelings instead of addressing excessive workload or toxic management.
 
 Exercise caution whenever a program promises rapid spiritual transformation, claims meditation carries zero risk, mandates long isolated sessions without clinical screening, or discourages standard psychiatric care.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - Kuyken W, Warren FC, Taylor RS, et al. *Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials*. *JAMA Psychiatry* 2016;73(6):565-574. PMID: `27119968`. DOI: `10.1001/jamapsychiatry.2016.0076`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27119968/).
 - National Institute for Health and Care Excellence (NICE). *Depression in adults: treatment and management (`NG222`)*, 2022. [NICE recommendations](https://www.nice.org.uk/guidance/ng222/chapter/recommendations).
@@ -82,7 +82,9 @@ Exercise caution whenever a program promises rapid spiritual transformation, cla
 - Farias M, Maraldi E, Wallenkampf KC, Lucchetti G. *Adverse events in meditation practices and meditation-based therapies: a systematic review*. *Acta Psychiatrica Scandinavica* 2020;142(5):374-393. PMID: `32820538`. DOI: `10.1111/acps.13225`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/32820538/).
 - Britton WB, Lindahl JR, Cooper DJ, Canby NK, Palitsky R. *Defining and measuring meditation-related adverse effects in mindfulness-based programs*. *Clinical Psychological Science* 2021;9(6):1185-1204. PMID: `35174010`. DOI: `10.1177/2167702621996340`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35174010/).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*) :** [*Quand la méditation et les croyances donnent prétexte à des dérives sectaires et thérapeutiques*](https://www.afis.org/Quand-la-meditation-et-les-croyances-donnent-pretexte-a-des-derives-sectaires) (2016); Christophe Adourian, [*Sophrologie, une pseudoscience qui s'invite sur les bancs des écoles ?*](https://www.afis.org/Sophrologie-une-pseudoscience-qui-s-invite-sur-les-bancs-des-ecoles) (2024).
 - **La Tronche en Biais :** Thomas C. Durand, [*Que vaut vraiment La MEDITATION de Pleine Conscience ? [PSNC]*](https://www.youtube.com/watch?v=12SExERmh2Q) (2024); [*Dérives sectaires — Les croyances peuvent-elles aider ?*](https://menace-theoriste.fr/derives-sectaires-les-croyances-peuvent-elles-aider/) (2025).

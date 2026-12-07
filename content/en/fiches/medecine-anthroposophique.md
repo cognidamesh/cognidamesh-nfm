@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Esoteric medical system rooted in Rudolf Steiner's occultism: unreliable mistletoe cancer evidence, doctrines incompatible with biology, and documented measles outbreaks from low vaccination."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 16
@@ -44,8 +44,8 @@ In France, no accredited university medical specialty validates anthroposophic m
 Independent evaluations do not bear out anthroposophic claims:
 
 - **Cochrane review on mistletoe in oncology (Horneber et al., 2008):** this systematic review ([Cochrane CD003297](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)) examined 21 randomized controlled trials of *Viscum album* in cancer patients. Most trials suffered from severe methodological flaws, including broken blinding (injections cause visible local skin reactions), small samples, and selection bias. Reviewers found evidence too weak and unreliable to support claims for survival or quality of life.
-- **Vaccination epidemiology:** European epidemiological investigations (spanning Germany, Austria, the Netherlands, and the UK, and reviewed by AFIS and medical researcher Edzard Ernst) have documented **recurring measles outbreaks** centered in Steiner-Waldorf schools and anthroposophic communities with sharply depressed MMR coverage.
-- **Institutional vigilance:** MIVILUDES reports and journalistic inquiries point out the gulf between the gentle, eco-friendly public facade and the underlying occult doctrine.
+- **Vaccination epidemiology:** European epidemiological studies (spanning Germany, Austria, the Netherlands, and the UK—also summarized in critical reviews by researcher Edzard Ernst and science-popularization dossiers by AFIS) have documented **recurring measles outbreaks** centered in Steiner-Waldorf schools and anthroposophic communities with sharply depressed MMR coverage.
+- **Institutional vigilance:** official MIVILUDES reports—complemented by journalistic and academic inquiries—point out the gulf between the gentle, eco-friendly public facade and the underlying occult doctrine.
 
 It is **established** that anthroposophic medical doctrine rests on occultism, that Cochrane found mistletoe oncology trials inadequate, and that under-vaccinated anthroposophic settings have experienced measles outbreaks. By **inference**, presenting this system under labels such as "integrative" or "alternative medicine" lends undeserved credibility to an esoteric movement that puts patients and children at preventable risk. Exact current vaccination rates across all European anthroposophic networks since expanded mandates remain **not established**.
 
@@ -53,18 +53,20 @@ It is **established** that anthroposophic medical doctrine rests on occultism, t
 
 1. **Adverse effects from injected extracts:** mistletoe injections frequently cause painful local inflammation, fever, chills, and occasional severe allergic reactions without proven tumor benefit.
 2. **Pediatric and oncology loss of chance:** skipping or delaying childhood vaccines exposes children to measles and complications such as encephalitis. Spiritualizing fever and discouraging antipyretics or antibiotics places young children in danger. In cancer care, substituting anthroposophic remedies for surgery, chemotherapy, or radiation undermines survival.
-3. **Secrecy and ideological coercion:** testimony from former teachers and insiders (featured in Grégoire Perra's investigations and *Méta de Choc* podcasts) describes closed communities where Steiner's occult teachings surface gradually behind an organic, artistic storefront.
+3. **Secrecy and ideological coercion:** testimony from former teachers and insiders (featured in documentary accounts by Grégoire Perra and *Méta de Choc* podcasts, secondary resources illustrating the findings of MIVILUDES) describes closed communities where Steiner's occult teachings surface gradually behind an organic, artistic storefront.
 4. **Warning signs:** masking Steiner's writings behind modern clinical buzzwords ("biodynamic health," "whole-person care") and downplaying serious childhood infectious diseases.
 
 *Informational notice: this sheet summarizes scientific and institutional evidence for information only. It does not constitute medical advice or diagnosis. Never delay recommended vaccinations or standard cancer treatment based on philosophical or spiritual claims.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Cochrane — Horneber MA et al. (2008):** *Mistletoe therapy in oncology*, *Cochrane Database of Systematic Reviews*, `CD003297.pub2`, DOI [`10.1002/14651858.CD003297.pub2`](https://doi.org/10.1002/14651858.CD003297.pub2) ([Cochrane summary](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Jean-Paul Krivine, [*La médecine anthroposophique*](https://www.afis.org/La-medecine-anthroposophique) (2020), [*Anthroposophie, biodynamie, médecine, éducation : une ambition ésotérique globale ?*](https://www.afis.org/Anthroposophie-biodynamie-medecine-education-une-ambition-esoterique-globale) (2020), and [*Les écoles Steiner-Waldorf, l'anthroposophie et la vaccination*](https://www.afis.org/Les-ecoles-Steiner-Waldorf-et-la-vaccination).
 - **La Tronche en Biais:** Thomas C. Durand, [*Que vaut vraiment la Médecine ANTHROPOSOPHIQUE ? [PSNC]*](https://www.youtube.com/watch?v=isxEzvuXu1Q) (2024), [*Les secrets de l'anthroposophie*](https://menace-theoriste.fr/les-secrets-de-lanthroposophie/) (2018), and [*Anthroposophie : Entrisme sectaire dans l'INRAe*](https://menace-theoriste.fr/anthroposophie-entrisme-sectaire-dans-linrae/) (2025).

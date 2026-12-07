@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Micropalpation technique claiming to read and erase cellular memories: no valid clinical trials, zero biological plausibility, and ruled illusory by the French Physiotherapy Council."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -21,7 +21,7 @@ Under the [Cognidamesh-NFM](/en/methodologie/) classification, microkinesitherap
 
 The evidence base divides into three clear tiers:
 
-- **Established facts:** In Opinion CNO No. 2020-01, the French National Council of Masseurs-Physiotherapists (CNOMK) declared microkinesitherapy "not grounded in established scientific data" and "illusory and unproven." A systematic review of all 43 promoter-cited works (Rival, supervised by Pinsault & Monvoisin, 2012) confirmed the absence of acceptable experimental proof.
+- **Established facts:** In Opinion CNO No. 2020-01, the French National Council of Masseurs-Physiotherapists (CNOMK) declared microkinesitherapy "not grounded in established scientific data" and "illusory and unproven." In the absence of peer-reviewed randomized clinical trials, an academic critical thesis (Rival, supervised by Pinsault & Monvoisin, 2012, hosted by CORTECS) audited all 43 promoter-cited documents and found no acceptable experimental proof.
 - **Cautious inferences:** Relaxation reported after a session reflects quiet consultation time, soothing physical touch, and patient expectations shaped by interpretive storytelling.
 - **What remains unknown:** Any blinded inter-rater reproducibility for detecting claimed tissue lesions by micropalpation, which proponents have never validly established.
 
@@ -43,7 +43,7 @@ In France, professional regulation is unambiguous for licensed physiotherapists.
 
 Microkinesitherapy lacks independent randomized controlled trials in reputable peer-reviewed biomedical journals.
 
-The most thorough critical review available is Thibaud Rival's 2012 thesis at Grenoble University Hospital under Nicolas Pinsault and Richard Monvoisin (published via CORTECS). Rival audited all 43 documents and studies cited by the method's founders: internal theses, brochures, conference abstracts, and a handful of clinical papers. None met basic methodological standards capable of demonstrating either inter-examiner diagnostic agreement under blind testing or clinical efficacy beyond placebo.
+The most detailed bibliographic synthesis available is a secondary academic critical review (not published in a peer-reviewed biomedical journal): Thibaud Rival's 2012 thesis at Grenoble University Hospital under Nicolas Pinsault and Richard Monvoisin (hosted via CORTECS). Rival audited all 43 documents and studies cited by the method's founders: internal theses, brochures, conference abstracts, and a handful of clinical papers. None met basic methodological standards capable of demonstrating either inter-examiner diagnostic agreement under blind testing or clinical efficacy beyond placebo.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
@@ -52,7 +52,7 @@ Because the physical touch is light, direct bodily injury is negligible. The rea
 - **Borrowed medical authority:** When offered inside a licensed physiotherapy clinic, the practice trades on the public's trust in a regulated healthcare profession despite explicit disapproval from its governing council.
 - **Unfounded psychological narratives:** Telling patients that pain stems from hidden fetal trauma or unverified family conflicts can provoke needless distress, guilt, or interpersonal conflict, a pattern repeatedly noted in warnings about therapeutic drift.
 - **Loss of opportunity:** Substituting micropalpation for active physical rehabilitation or medical diagnosis delays functional recovery or recognition of progressive organic disease.
-- **Legal pressure on critics:** CORTECS has documented defamation suits aimed at academic researchers who published critical evaluations of the technique.
+- **Legal pressure on critics:** As an academic critical-thinking collective, CORTECS reports defamation suits aimed at academic researchers who published critical evaluations of the technique.
 
 Warning signs to watch for:
 
@@ -60,15 +60,16 @@ Warning signs to watch for:
 - Using a physiotherapy license to bill private out-of-pocket sessions for a method rejected by the profession's council;
 - Steering patients away from active exercise therapy or medical evaluation when symptoms persist.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **CNOMK (2020)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie*, 18 February 2020 (French National Council of Physiotherapists, [ordremk.fr](https://www.ordremk.fr/)).
-- **Rival T, supervised by Pinsault N & Monvoisin R (2012)** — *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (Grenoble University Hospital critical review, hosted via [cortecs.org](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/)).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, directory entry).
-- **Richard Monvoisin / CORTECS**: Richard Monvoisin, [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013, linking to Thibaud Rival's 2012 critical thesis); Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
-- *Editorial note:* no dedicated coverage of microkinesitherapy has been identified to date on AFIS, Méta de Choc, or Le Cercle du bien-être rationnel (CERBER).
+- **Richard Monvoisin / CORTECS**: Thibaud Rival (supervised by Nicolas Pinsault & Richard Monvoisin, 2012), *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (non-peer-reviewed Grenoble University Hospital thesis), presented by Richard Monvoisin in [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013); Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
+- *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, Méta de Choc, or Le Cercle du bien-être rationnel (CERBER). This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.

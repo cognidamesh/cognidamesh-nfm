@@ -799,6 +799,19 @@ pre:focus-visible,
   margin-bottom: 0;
 }
 
+.prose h3#vulgarisation-scientifique-fiable-et-syntheses-des-connaissances + p,
+.prose h3#reliable-science-popularization-and-knowledge-summaries + p {
+  background: var(--surface-tint);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--muted);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 12px 0 18px;
+}
+
 .prose hr {
   border: none;
   border-top: 1px solid var(--line);

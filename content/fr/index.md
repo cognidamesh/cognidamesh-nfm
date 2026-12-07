@@ -3,7 +3,7 @@ title: "Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et 
 slug: "index"
 section: "home"
 summary: "Base de connaissances indépendante et sourcée évaluant les pratiques de santé non conventionnelles à la lumière du consensus scientifique."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 ---
@@ -20,7 +20,7 @@ Le site s'organise autour de trois ensembles complémentaires, publiés en versi
 
 - **[Le répertoire des pratiques évaluées](/fr/fiches/)** regroupe des fiches synthétiques classées par domaine et par niveau de preuve clinique. Chaque fiche examine l'origine des allégations, leur compatibilité avec les lois de la physique et de la physiologie, les essais contrôlés disponibles et les risques documentés (toxicité, retards de soins, dérives commerciales ou sectaires).
 - **[Les dossiers thématiques](/fr/dossiers/)** abordent des questions transversales clés : le dossier consacré à la [périnatalité et à la petite enfance](/fr/dossiers/perinatalite-petite-enfance/) et celui dédié aux [effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
-- **[La méthodologie d'évaluation](/fr/methodologie/)** détaille la grille à quatre niveaux de preuve, les critères de plausibilité biologique et la liste des agences sanitaires et références rationalistes mobilisées. La page [À propos](/fr/a-propos/) précise l'indépendance éditoriale du projet.
+- **[La méthodologie d'évaluation](/fr/methodologie/)** détaille la grille à quatre niveaux de preuve, les critères de plausibilité biologique et la distinction stricte entre sources officielles et littérature primaire (Palier 1) d'une part, et sources fiables de vulgarisation scientifique et de synthèse des connaissances (Palier 2) d'autre part. La page [À propos](/fr/a-propos/) précise l'indépendance éditoriale du projet.
 
 Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/agent.md`, `/llms.txt` et `/api/catalog.json`).
 

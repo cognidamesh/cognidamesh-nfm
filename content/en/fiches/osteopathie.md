@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Heterogeneous manual practice: modest outcomes at best in back pain, cranial and visceral branches lacking diagnostic or clinical validity, and strict infant safeguards."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 4
@@ -18,7 +18,7 @@ Under the [Cognidamesh-NFM](/en/methodologie/) framework, osteopathy is classifi
 | Indication or branch | Evidence level | Clinical summary |
 |---|---|---|
 | Spinal pain (nonspecific low back pain) | Limited or conflicting evidence | Efficacy judged "at best modest" by Inserm (2012); in the LC-OSTEO trial (*JAMA Intern Med*, 2021), the gap versus sham fell far short of clinical relevance. |
-| Cranial / craniosacral and visceral osteopathy | Scientifically refuted or no evidence | Near-zero inter-rater diagnostic reliability and no credible proof of clinical efficacy (Guillaud et al., 2016; CORTECS–CNOMK report). |
+| Cranial / craniosacral and visceral osteopathy | Scientifically refuted or no evidence | Near-zero inter-rater diagnostic reliability and no credible proof of clinical efficacy (Inserm, 2012; peer-reviewed systematic review by Guillaud et al., *PLoS ONE*, 2016). |
 | Infant colic, plagiocephaly, ear infections, asthma, infertility | Scientifically refuted or major hazard | No established specific efficacy; infant cranial and spinal manipulations are tightly restricted by French decree. |
 
 This synthesis separates three tiers of knowledge:
@@ -47,7 +47,7 @@ Inserm's 2012 collective expertise remains a benchmark assessment. Across spinal
 
 In 2021, the large French hospital-based LC-OSTEO trial (Nguyen et al., *JAMA Internal Medicine*, 394 analyzed patients with subacute or chronic low back pain) compared six sessions of standard osteopathic manipulative treatment against six sham sessions. At three months, mean disability scores on the 0–100 Quebec index fell by -4.7 points in the osteopathy group versus -1.3 in the sham group, yielding a between-group difference of just -3.4 points, well below the 15-point threshold of clinical relevance. Pain reduction and quality-of-life scores showed no statistically significant difference at three or twelve months.
 
-For cranial osteopathy, the systematic review by Albin Guillaud, Nelly Darbois, Richard Monvoisin, and Nicolas Pinsault (*PLoS ONE*, 2016; CORTECS–CNOMK report, 2016) scrutinized both diagnostic reliability and clinical outcomes. Cranial diagnostic assessments failed reproducibility tests, and no low-bias trial demonstrated specific clinical benefit.
+For cranial osteopathy, the peer-reviewed systematic review by Albin Guillaud, Nelly Darbois, Richard Monvoisin, and Nicolas Pinsault (*PLoS ONE*, 2016—arising from a report commissioned by the French National Council of Physiotherapists, CNOMK, from researchers at the CORTECS collective) scrutinized both diagnostic reliability and clinical outcomes. Cranial diagnostic assessments failed reproducibility tests, and no low-bias trial demonstrated specific clinical benefit.
 
 More broadly, evaluating manual therapies runs into a structural blinding barrier: practitioners know whether they are delivering a real maneuver or a sham procedure. Trials therefore need empirical blinding checks on patients (such as the *Bang Blinding Index*, Bang et al., 2004). Across three-armed pain trials in physical and psychological therapies, Hohenschurz-Schmidt et al. (2024) found that contextual sham analgesia is modest in the short term (`SMD = 0.21`) and absent at medium and long term—a methodological constraint unpacked in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
@@ -63,9 +63,9 @@ Practical warning signs include:
 - Marketing sessions for infections, endocrine conditions, asthma, or neurodevelopmental disorders;
 - Attributing physical illness to "buried emotional trauma stored in fascia."
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2012)** — [*Évaluation de l'efficacité de la pratique de l'ostéopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/).
 - **Nguyen C et al. (2021)** — *Effect of Osteopathic Manipulative Treatment vs Sham Treatment on Activity Limitations in Patients With Nonspecific Subacute and Chronic Low Back Pain: A Randomized Clinical Trial* (LC-OSTEO), *JAMA Internal Medicine*, DOI: `10.1001/jamainternmed.2021.0005` (PMID: 33720272).
@@ -74,7 +74,9 @@ Practical warning signs include:
 - **Bang H, Ni L, Davis CE (2004)** — *Assessment of blinding in clinical trials*, *Controlled Clinical Trials*, DOI: [`10.1016/j.cct.2003.10.016`](https://doi.org/10.1016/j.cct.2003.10.016) (PMID: 15020033).
 - **Hohenschurz-Schmidt D et al. (2024)** — *Placebo analgesia in physical and psychological interventions: Systematic review and meta-analysis of three-armed trials*, *European Journal of Pain*, DOI: [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID: 37985188).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: Jean Brissonnet, [*L'ostéopathie, médecine holistique ou outil thérapeutique*](https://www.afis.org/L-osteopathie-medecine-holistique-ou-outil-therapeutique) (2004) and [*Les professionnels de santé et l'ostéopathie*](https://www.afis.org/Les-professionnels-de-sante-et-l-osteopathie) (2012).
 - **La Tronche en Biais**: Acermendax & Collectif COSE, [*Faut-il dire adieu à l'ostéopathie ?*](https://menace-theoriste.fr/faut-il-dire-adieu-a-losteopathie-tenl-150/) (2025); [*Que vaut vraiment l'ostéopathie ?*](https://menace-theoriste.fr/que-vaut-vraiment-losteopathie/) (2026); [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Doctrine vitaliste et humoriste sans reconnaissance d'État en France, mêlant hygiène de vie générale, concepts réfutés et risques critiques de pertes de chance et d'emprise."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 11
@@ -59,16 +59,18 @@ La naturopathie cumule des risques sur les quatre axes de vigilance clinique et 
 
 *Rappel informatif : cette fiche synthétise l'état des connaissances scientifiques et réglementaires à titre purement documentaire. Elle ne remplace pas une consultation médicale ni un suivi par un diététicien diplômé d'État.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **MIVILUDES (2025)** — [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (chapitres consacrés à la santé et aux dérives naturopathiques).
 - **Code de la santé publique** — Article L. 4371-1 (cadre légal de la profession de diététicien).
 - **Johnson SB et al. (2018)** — *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487).
 - **Faasse K, Petrie KJ (2013)** — *The nocebo effect: patient expectations and medication side effects*, *Postgrad Med J*, DOI [`10.1136/postgradmedj-2012-131730`](https://doi.org/10.1136/postgradmedj-2012-131730) (PMID `23842213`).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Bertrand Deleporte, [*Naturopathie*](https://www.afis.org/Naturopathie) (2025) ; Séverine Gratia, [*Naturopathie : l'imposture scientifique*](https://www.afis.org/Naturopathie-l-imposture-scientifique) (2026) et [*Acidose et « déséquilibre acido-basique » : un nouveau fléau ?*](https://www.afis.org/Acidose-et-desequilibre-acido-basique-un-nouveau-fleau) (2023).
 - **La Tronche en Biais :** Acermendax, [*La physiopathie™*](https://menace-theoriste.fr/physiopathie/) (2017) et [*Le discours de Thierry Casasnovas est-il dangereux ?*](https://menace-theoriste.fr/11820-2/) (2021) ; Mathieu Repiquet, [*Pungao : entre FakeMed et mésinformation médicale*](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/) (2021).

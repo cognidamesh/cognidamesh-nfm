@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Approche explicitement non recommandée dans l'autisme par la HAS (2012 et 2026) ; aucune preuve pour la cure analytique longue, tandis que les thérapies psychodynamiques brèves montrent des effets modestes et hétérogènes."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 22
@@ -67,19 +67,21 @@ Si la cure verbale ne comporte pas de toxicité pharmacologique, ses **conséque
 
 Le risque de **perte de chance** est élevé dans les troubles neurodéveloppementaux : chaque année perdue en interprétations analytiques prive l'enfant d'orthophonie, d'ergothérapie et d'interventions comportementales ou éducatives précoces. Il en va de même chez l'adulte pour les pathologies psychiatriques sévères (trouble bipolaire, schizophrénie, trouble obsessionnel-compulsif sévère, dépression majeure), qui exigent une prise en charge médicale et psychothérapeutique fondée sur les preuves.
 
-Sur le plan relationnel et financier, la structure même de l'« analyse interminable » expose certains patients à une **dépendance financière et affective** de plusieurs années sans critère objectif de fin de soin. Des enquêtes (La Tronche en Biais, 2025) ont également signalé des cas d'emprise sectaire autour de cercles analytiques fermés.
+Sur le plan relationnel et financier, la structure même de l'« analyse interminable » expose certains patients à une **dépendance financière et affective** de plusieurs années sans critère objectif de fin de soin. Des contenus documentaires et de vulgarisation critique (notamment La Tronche en Biais, 2025) ont également relayé des témoignages faisant état de dérives d'emprise au sein de cercles analytiques fermés.
 
 Soyez particulièrement vigilant devant tout discours qui rejette en bloc les neurosciences et l'évaluation statistique au nom d'une « autre rationalité », qui attribue un trouble génétique ou neurologique à une « faute inconsciente » des parents, ou qui déconseille un traitement psychiatrique ou orthophonique validé.
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Haute Autorité de Santé (HAS). *Autisme : les nouvelles recommandations pour le nourrisson, l'enfant et l'adolescent*, mise à jour du 12 février 2026 ([Page HAS](https://www.has-sante.fr/jcms/p_3859897/fr/autisme-les-nouvelles-recommandations-pour-le-nourrisson-l-enfant-et-l-adolescent)) et *Argumentaire scientifique des recommandations 2012* ([PDF officiel](https://handicap.gouv.fr/IMG/pdf/argumentaire_autisme_ted_enfant_adolescent_interventions.pdf)).
 - Inserm. *Psychothérapie : Trois approches évaluées*, Expertise collective, 2004. [Texte intégral Inserm](https://ipubli.inserm.fr/bitstream/handle/10608/146/expcol_2004_psychotherapie.pdf).
 - Abbass AA, Kisely SR, Town JM, et al. *Short-term psychodynamic psychotherapies for common mental disorders*. Cochrane Database of Systematic Reviews 2014, Issue 7, `CD004687.pub4`. PMID : `24984083`. DOI : `10.1002/14651858.CD004687.pub4`. [Résumé Cochrane](https://www.cochrane.org/evidence/CD004687_short-term-psychodynamic-psychotherapies-common-mental-disorders).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Jean-Paul Krivine, [*Est-il impossible d'évaluer la psychanalyse ?*](https://www.afis.org/Est-il-impossible-d-evaluer-la-psychanalyse) (2005) et [*Autisme : de la mère « réfrigérateur » aux enfants cobayes*](https://www.afis.org/Autisme-de-la-mere-refrigerateur-aux-enfants-cobayes) (2021) ; Nicolas Gauvrit, [*Autisme et psychanalyse : une rhétorique d'esquive et de contradiction*](https://www.afis.org/Autisme-et-psychanalyse-une-rhetorique-d-esquive-et-de-contradiction) (2012) ; Michel Rouzé, [*Les Illusions de la Psychanalyse*](https://www.afis.org/Les-Illusions-de-la-Psychanalyse) (2004).
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026) et [*La Psychanalyse : entre pseudoscience et dérives sectaires*](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/) (2025).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Intérêt clinique documenté en anesthésie péri-opératoire et dans le syndrome de l'intestin irritable ; preuves insuffisantes pour le tabac, titre non réglementé et risque de faux souvenirs."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 20
@@ -69,20 +69,22 @@ Le risque de perte de chance apparaît lorsque des non-médecins présentent l'h
 
 Sur le plan psychologique et sectaire, l'hypnose présente deux risques majeurs documentés :
 
-- **L'induction de faux souvenirs :** comme l'ont montré les travaux de psychologie expérimentale de la mémoire synthétisés pour l'AFIS par Frédérique Robin (2015), la suggestibilité accrue sous hypnose favorise la fabrication ou la consolidation de souvenirs fictifs, parfois vécus avec une certitude absolue par le patient (souvenirs d'abus sexuels supposés « refoulés » ou d'événements traumatiques inventés). Contrairement au mythe populaire, l'hypnose ne fonctionne pas comme un magnétophone enregistrant la vérité.
-- **L'emprise, le versant nocebo et les dérives ésotériques :** la MIVILUDES et les enquêtes documentaires (Méta de Choc, La Tronche en Biais, CORTECS sur les approches apparentées comme la sophrologie caycédienne) alertent sur le glissement vers l'« hypnose spirituelle », la « régression karmique » ou le coaching d'emprise créant une dépendance financière et affective envers le thérapeute. En contexte non encadré, des suggestions négatives ou des prédictions anxiogènes peuvent aussi déclencher un véritable **effet nocebo** (aggravation de la détresse, de la douleur anticipée ou de symptômes somatiques ; voir [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
+- **L'induction de faux souvenirs :** comme l'ont montré les travaux de psychologie expérimentale de la mémoire — résumés dans un article de vulgarisation scientifique de Frédérique Robin pour l'AFIS (2015) —, la suggestibilité accrue sous hypnose favorise la fabrication ou la consolidation de souvenirs fictifs, parfois vécus avec une certitude absolue par le patient (souvenirs d'abus sexuels supposés « refoulés » ou d'événements traumatiques inventés). Contrairement au mythe populaire, l'hypnose ne fonctionne pas comme un magnétophone enregistrant la vérité.
+- **L'emprise, le versant nocebo et les dérives ésotériques :** en France, la MIVILUDES alerte sur les dérives vers l'« hypnose spirituelle », la « régression karmique » ou le coaching d'emprise créant une dépendance financière et affective envers le thérapeute. Ces mécanismes sont également illustrés et vulgarisés par des ressources documentaires et critiques (Méta de Choc, La Tronche en Biais, ainsi que les dossiers pédagogiques du CORTECS sur des approches apparentées comme la sophrologie caycédienne). En contexte non encadré, des suggestions négatives ou des prédictions anxiogènes peuvent aussi déclencher un véritable **effet nocebo** (aggravation de la détresse, de la douleur anticipée ou de symptômes somatiques ; voir [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
 
 Avant toute consultation en ville, vérifiez si le praticien détient un diplôme d'État médical, paramédical ou de psychologue clinicien, et fuyez tout discours promettant de « retrouver des souvenirs enfouis » ou de guérir une pathologie organique grave.
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose*, Expertise collective, juin 2015. [Rapport complet Inserm](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
 - Barnes J, McRobbie H, Dong CY, Walker N, Hartmann-Boyce J. *Hypnotherapy for smoking cessation*. Cochrane Database of Systematic Reviews 2019, Issue 6, `CD001008.pub3`. PMID : `31198991`. DOI : `10.1002/14651858.CD001008.pub3`. [Texte PMC6568235](https://pmc.ncbi.nlm.nih.gov/articles/PMC6568235/).
 - Webb AN, Kukuruzovic RH, Catto-Smith AG, Sawyer SM. *Hypnotherapy for treatment of irritable bowel syndrome*. Cochrane Database of Systematic Reviews 2007, Issue 4, `CD005110.pub2`. PMID : `17943840`. DOI : `10.1002/14651858.CD005110.pub2`. [Résumé Cochrane](https://www.cochrane.org/evidence/CD005110_hypnotherapy-treatment-hypnosis-treatment-irritable-bowel-syndrome).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** [*L'hypnose : charlatanisme ou avancée médicale ?*](https://www.afis.org/L-hypnose-charlatanisme-ou-avancee-medicale) (2015) ; Laurent Vercueil, [*De quoi l'hypnose est-elle le nom ?*](https://www.afis.org/De-quoi-l-hypnose-est-elle-le-nom) (2015) ; Christine Watremez et Fabienne Roelants, [*L'hypnose en anesthésie*](https://www.afis.org/L-hypnose-en-anesthesie) (2015) ; Frédérique Robin, [*Hypnose et faux souvenirs*](https://www.afis.org/Hypnose-et-faux-souvenirs) (2015) ; Brigitte Axelrad, [*Le guide de l'hypnose*](https://www.afis.org/Le-guide-de-l-hypnose) (2015).
 - **La Tronche en Biais :** Mathieu Repiquet, [*Médoucine et les faux psys*](https://menace-theoriste.fr/medoucine-et-les-faux-psys/) (2021).

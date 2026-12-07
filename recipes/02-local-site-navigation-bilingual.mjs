@@ -140,6 +140,18 @@ export default {
         assert.match(periFr, /fr[ée]notomie/i, 'FR perinatal dossier missing frenotomy');
         assert.match(periEn, /vitamin\s*K/i, 'EN perinatal dossier missing vitamin K');
         assert.match(periEn, /frenotomy/i, 'EN perinatal dossier missing frenotomy');
+        assert.equal(
+          periFr.includes('Autorités sanitaires officielles et littérature scientifique primaire') &&
+            periFr.includes('Vulgarisation scientifique fiable et synthèses des connaissances'),
+          true,
+          'FR perinatal dossier missing Tier 1 / Tier 2 canonical headings'
+        );
+        assert.equal(
+          periEn.includes('Official health authorities and primary scientific literature') &&
+            periEn.includes('Reliable science popularization and knowledge summaries'),
+          true,
+          'EN perinatal dossier missing Tier 1 / Tier 2 canonical headings'
+        );
 
         for (const route of [
           '/fr/dossiers/placebo-nocebo-effets-contextuels/',
@@ -151,8 +163,23 @@ export default {
           assert.match(html, /Beecher/, `${route} missing Beecher reference`);
           assert.equal(html.includes('https://www.monvoisin.xyz/placebo/'), true, `${route} missing monvoisin.xyz link`);
           assert.equal(html.includes('https://arenes.fr/livre/la-verite-sur-le-placebo/'), true, `${route} missing arenes.fr link`);
+          if (route.startsWith('/fr/')) {
+            assert.equal(
+              html.includes('Autorités sanitaires officielles et littérature scientifique primaire') &&
+                html.includes('Vulgarisation scientifique fiable et synthèses des connaissances'),
+              true,
+              `${route} missing Tier 1 / Tier 2 canonical headings`
+            );
+          } else {
+            assert.equal(
+              html.includes('Official health authorities and primary scientific literature') &&
+                html.includes('Reliable science popularization and knowledge summaries'),
+              true,
+              `${route} missing Tier 1 / Tier 2 canonical headings`
+            );
+          }
         }
-        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets et sourçés';
+        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets, sourçés et hiérarchisés (Palier 1 / Palier 2)';
       },
     },
     {

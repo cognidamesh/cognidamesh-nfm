@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Commercial sound or sensory programs (Tomatis method, auditory integration training) marketed for autism or learning disorders; no clinical efficacy shown in controlled trials and loss-of-chance risks."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 25
@@ -65,19 +65,21 @@ Passive headphone listening carries no direct pharmacological toxicity, though p
 
 The central harm is **financial and developmental loss of chance**. Audio-psycho-phonology and "sensory reprogramming" programs often require dozens of hours of repeated sessions, equipment rentals, and private assessments costing hundreds to thousands of euros. Time and family budgets diverted toward unvalidated listening cycles reduce resources available for proven early interventions (speech therapy, occupational therapy, structured parent coaching) during sensitive developmental windows.
 
-Families navigating the stress of a speech delay or an ASD diagnosis are vulnerable to **pseudoscientific framing**. As critical reviews (Méta de Choc, CORTECS) note, technical-looking hardware ("electronic ear," bone-conduction headsets) paired with neuroscience-sounding jargon ("neuro-auditory integration," "cortical rebalancing," "Mozart effect") blurs boundaries with genuine clinical neuropsychology and speech-language pathology.
+Families navigating the stress of a speech delay or an ASD diagnosis are vulnerable to **pseudoscientific framing**. As science-popularization and critical-thinking resources (Méta de Choc, CORTECS) summarize, technical-looking hardware ("electronic ear," bone-conduction headsets) paired with neuroscience-sounding jargon ("neuro-auditory integration," "cortical rebalancing," "Mozart effect") blurs boundaries with genuine clinical neuropsychology and speech-language pathology.
 
 Before paying for any sensory program for a child, consult the child's pediatrician, child psychiatrist, or licensed speech-language therapist, and check whether the intervention appears in public health-authority guidelines.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - Sinha Y, Silove N, Hayen A, Williams K. *Auditory integration training and other sound therapies for autism spectrum disorders (ASD)*. Cochrane Database of Systematic Reviews 2011, Issue 12, `CD003681.pub3`. PMID: `22161380`. DOI: `10.1002/14651858.CD003681.pub3`. [PMC7173755 text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173755/).
 - Corbett BA, Shickman K, Ferrer E. *Brief report: the effects of Tomatis sound therapy on language in children with autism*. *Journal of Autism and Developmental Disorders* 2008;38(3):562-566. PMID: `17610057`. DOI: `10.1007/s10803-007-0413-1`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/17610057/).
 - Haute Autorité de Santé (HAS). *Autisme : les nouvelles recommandations pour le nourrisson, l'enfant et l'adolescent*, updated February 12, 2026. [HAS page](https://www.has-sante.fr/jcms/p_3859897/fr/autisme-les-nouvelles-recommandations-pour-le-nourrisson-l-enfant-et-l-adolescent).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026, overview of HAS autism guideline standards).
 - **Méta de Choc :** Élisabeth Feytit & Stéphanie Aubertin, [*Contes et légendes de l'intelligence*](https://metadechoc.fr/podcast/contes-et-legendes-de-lintelligence/) (2020, critical examination of educational and commercial neuromyths).

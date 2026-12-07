@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Vitalist and humorist doctrine lacking state recognition in France. It mixes ordinary lifestyle advice with refuted claims, loss-of-chance risks, and sectarian alerts."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 11
@@ -57,16 +57,18 @@ It is **established** that naturopathy's foundational tenets (humoral clogging, 
 
 *Informational notice: this sheet summarizes scientific and regulatory evidence for educational purposes only. It does not replace medical care or advice from a physician or state-registered dietitian.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **MIVILUDES (2025):** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (sections on health and naturopathic deviations).
 - **French Public Health Code:** Article L. 4371-1 (legal scope of registered dietitians).
 - **Johnson SB et al. (2018):** *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487).
 - **Faasse K, Petrie KJ (2013):** *The nocebo effect: patient expectations and medication side effects*, *Postgrad Med J*, DOI [`10.1136/postgradmedj-2012-131730`](https://doi.org/10.1136/postgradmedj-2012-131730) (PMID `23842213`).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Bertrand Deleporte, [*Naturopathie*](https://www.afis.org/Naturopathie) (2025); Séverine Gratia, [*Naturopathie : l'imposture scientifique*](https://www.afis.org/Naturopathie-l-imposture-scientifique) (2026) and [*Acidose et « déséquilibre acido-basique » : un nouveau fléau ?*](https://www.afis.org/Acidose-et-desequilibre-acido-basique-un-nouveau-fleau) (2023).
 - **La Tronche en Biais:** Acermendax, [*La physiopathie™*](https://menace-theoriste.fr/physiopathie/) (2017) and [*Le discours de Thierry Casasnovas est-il dangereux ?*](https://menace-theoriste.fr/11820-2/) (2021); Mathieu Repiquet, [*Pungao : entre FakeMed et mésinformation médicale*](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/) (2021).

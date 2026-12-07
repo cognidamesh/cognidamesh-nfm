@@ -3,7 +3,7 @@ title: "Thematic dossiers"
 slug: "dossiers"
 section: "dossiers"
 summary: "Cross-cutting syntheses examining vulnerable clinical situations and methodological mechanisms targeted by unsubstantiated health claims."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 ---
@@ -24,4 +24,4 @@ The second thematic dossier addresses **[placebo, nocebo, and contextual effects
 
 ## Connection to practice sheets and methodology
 
-The biological plausibility scale, separation of contextual effects from specific efficacy, and four-axis risk framework applied in every dossier are detailed on the [Methodology page](/en/methodologie/). Like the rest of the site, dossiers provide sourced educational information and never substitute for medical, obstetric, or pediatric care.
+The biological plausibility scale, separation of contextual effects from specific efficacy, two-tier source hierarchy (distinguishing official authorities and primary literature from reliable science popularization), and four-axis risk framework applied in every dossier are detailed on the [Methodology page](/en/methodologie/). Like the rest of the site, dossiers provide sourced educational information and never substitute for medical, obstetric, or pediatric care.

@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Extraits de plantes et fragments d'ARN vendus hors circuit pharmaceutique avec des allégations anticancéreuses : aucun essai de phase III probant, aucune AMM en oncologie et risque critique de perte de chance."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 17
@@ -43,7 +43,7 @@ En Europe comme aux États-Unis, ces produits n'ont aucune autorisation de mise 
 À la différence des médicaments anticancéreux autorisés, les préparations Beljanski ne s'appuient sur aucun corpus clinique probant :
 
 - **Absence d'essais de phase III :** aucune étude randomisée contrôlée de grande ampleur, indépendante et publiée dans une revue d'oncologie de référence n'a établi une amélioration de la survie globale, de la survie sans progression ou du taux de rémission chez des patients atteints de cancer.
-- **Position réglementaire et évaluation critique :** comme le rappelle l'épidémiologiste Catherine Hill pour l'AFIS dans [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024), promouvoir des molécules sur la base d'expériences précliniques ou de témoignages individuels sans essais comparatifs chez l'humain expose les patients à des illusions thérapeutiques graves.
+- **Synthèse critique en cancérologie (vulgarisation) :** comme le résume l'épidémiologiste Catherine Hill dans un article de vulgarisation scientifique publié par l'AFIS ([*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie), 2024), promouvoir des molécules sur la base d'expériences précliniques ou de témoignages individuels sans essais comparatifs chez l'humain expose les patients à des illusions thérapeutiques graves.
 
 Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une efficacité anticancéreuse des produits Beljanski chez l'humain, qu'ils sont dépourvus d'AMM oncologique, et que l'arrêt CEDH de 2002 ne concernait que la durée de la procédure judiciaire. Par **inférence**, leur diffusion auprès de personnes malades repose sur une confusion entretenue entre résultats de laboratoire préliminaires et preuve clinique, créant un risque majeur de perte de chance. La pharmacocinétique complète de ces mélanges chez l'humain et la fréquence exacte de leurs interactions avec les traitements anticancéreux modernes demeurent **inconnues**.
 
@@ -56,14 +56,16 @@ Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une ef
 
 *Rappel informatif : cette fiche est un document d'information scientifique et ne constitue ni un avis médical ni une prescription. Ne modifiez et n'interrompez jamais un traitement anticancéreux ou antiviral sans en parler à votre oncologue ou à votre médecin.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Cour européenne des droits de l'homme (7 février 2002)** — Arrêt *Beljanski c. France*, requête n° 44070/98, [HUDOC 001-64591](https://hudoc.echr.coe.int/eng?i=001-64591) (violation constatée uniquement sur la durée excessive de la procédure, art. 6 § 1).
 - **FDA (Food and Drug Administration)** — [*Questions and Answers: FDA Alerts Companies to Stop the Illegal Sale of Products Claiming to Treat Cancer*](https://www.fda.gov/consumers/health-fraud-scams/questions-and-answers-fda-alerts-companies-stop-illegal-sale-products-claiming-treat-cancer).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Catherine Hill, [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024) ; Louis-Marie Houdebine, [*Arguments pseudo-scientifiques pour justifier un saccage*](https://www.afis.org/Arguments-pseudo-scientifiques-pour-justifier-un-saccage) (2011).
 - **Richard Monvoisin / CORTECS :** Sohan Tricoire, [*Naturopathie et médecine : une relation ambiguë*](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/) (2023).

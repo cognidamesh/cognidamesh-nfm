@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Thérapie manuelle du rachis : efficacité modeste dans la lombalgie non spécifique comparable aux soins usuels, dogme des subluxations réfuté et risque rare d'accident vasculaire cervical."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 3
@@ -63,15 +63,17 @@ Signaux d'alerte à repérer avant ou pendant un suivi :
 - Discours évoquant une « intelligence innée », des « subluxations invisibles » ou la prévention des infections par ajustement vertébral ;
 - Prise en charge de pathologies pédiatriques organiques ou d'un nourrisson de moins de six mois sans certificat médical préalable.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2011)** — [*Évaluation de l'efficacité de la pratique de la chiropratique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/).
 - **Rubinstein SM, de Zoete A, van Middelkoop M, Assendelft WJJ, de Boer MR, van Tulder MW (2019)** — *Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials*, *BMJ*, 364:l689 ([PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/30867144), PMID : 30867144).
 - **Décret n° 2011-32 du 7 janvier 2011** relatif aux actes et aux conditions d'exercice de la chiropraxie (Légifrance, NOR : ETSH1012916D).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : Jean Brissonnet, [*Ostéopathie - Chiropraxie*](https://www.afis.org/Osteopathie-Chiropraxie) (2006) ; Michel Naud, [*Que penser de la chiropractie ?*](https://www.afis.org/Que-penser-de-la-chiropractie) (2009) ; [*L'AFIS soutient le journaliste scientifique Simon Singh*](https://www.afis.org/L-AFIS-SOUTIENT-LE-JOURNALISTE-SCIENTIFIQUE-SIMON-SINGH) (2009).
 - **La Tronche en Biais** : Thomas C. Durand, [*Que vaut vraiment la CHIROPRAXIE ?*](https://www.youtube.com/watch?v=ixVmEsOcuiM) (2024) ; Cannelle, [*Ostéo-kinésithérapie = une mafia ?*](https://menace-theoriste.fr/osteo-kinesitherapie-une-mafia/) (2024).

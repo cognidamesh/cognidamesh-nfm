@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Élixirs floraux très dilués dans l'alcool et fondés sur une hypothétique « empreinte vibratoire » : les revues systématiques ne montrent aucun effet supérieur au placebo."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 13
@@ -46,22 +46,24 @@ Il est donc **établi** par deux revues systématiques indépendantes que les fl
 ## Risques documentés, pertes de chance et vigilance
 
 1. **Teneur en alcool :** la formulation historique contient environ 27 % d'éthanol. Sans recourir aux versions sans alcool, son administration expose inutilement les jeunes enfants, les femmes enceintes, les personnes souffrant de maladie hépatique ou les personnes en sevrage alcoolique.
-2. **Pertes de chance en santé mentale et pédiatrie :** proposer des élixirs floraux face à une dépression caractérisée, un trouble anxieux sévère ou un trouble bipolaire retarde l'accès aux psychothérapies validées ou aux traitements psychiatriques adaptés. L'AFIS a également documenté la promotion aberrante de fleurs de Bach auprès de parents d'enfants autistes.
+2. **Pertes de chance en santé mentale et pédiatrie :** proposer des élixirs floraux face à une dépression caractérisée, un trouble anxieux sévère ou un trouble bipolaire retarde l'accès aux psychothérapies validées ou aux traitements psychiatriques adaptés. Des articles de vulgarisation et de veille critique de l'AFIS ont également relevé la promotion infondée de fleurs de Bach auprès de parents d'enfants autistes.
 3. **Pratique non encadrée :** un réseau de « conseillers agréés », sans titre de professionnel de santé ni formation clinique en psychopathologie, réalise des entretiens émotionnels et prescrit des mélanges personnalisés payants.
 4. **Signaux rhétoriques :** discours sur les « blocages énergétiques de l'âme », vocabulaire vitaliste et légitimation trompeuse par la vente en pharmacie ou en magasin biologique.
 
 *Rappel informatif : cette fiche est un document d'information scientifique et ne constitue ni un avis médical ni un diagnostic. En cas de détresse psychologique, d'anxiété persistante ou de trouble du comportement chez l'enfant, consultez un médecin ou un psychologue diplômé.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Thaler K et al. (2009)** — *Bach Flower Remedies for psychological problems and pain: a systematic review*, *BMC Complementary and Alternative Medicine*, 9:16, DOI [`10.1186/1472-6882-9-16`](https://doi.org/10.1186/1472-6882-9-16) ([texte intégral PMC2695424](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695424/)).
 - **Ernst E (2010)** — *Bach flower remedies: a systematic review of randomised clinical trials*, *Swiss Medical Weekly*, 140:w13079, DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079) ([PDF SMW](https://smw.ch/index.php/smw/article/download/1167/1218/2480)).
 - **Hróbjartsson A, Gøtzsche PC (2010)** — *Placebo interventions for all clinical conditions*, *Cochrane Database Syst Rev*, DOI [`10.1002/14651858.CD003974.pub3`](https://doi.org/10.1002/14651858.CD003974.pub3) (PMID `20091554`).
 - **Kaptchuk TJ et al. (2008)** — *Components of placebo effect: randomised controlled trial in patients with irritable bowel syndrome*, *BMJ*, DOI [`10.1136/bmj.39524.439618.25`](https://doi.org/10.1136/bmj.39524.439618.25) (PMID `18390493`).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Les élixirs du Dr Bach, c'est le bouquet !*](https://www.afis.org/Les-elixirs-du-Dr-Bach-c-est-le-bouquet) (2021) ; [*Fleurs de Bach : une action avérée sur l'esprit critique*](https://www.afis.org/Fleurs-de-Bach-une-action-averee-sur-l-esprit-critique) (2006) ; Brigitte Axelrad, [*Des fleurs de Bach pour l'autisme*](https://www.afis.org/Des-fleurs-de-Bach-pour-l-autisme) (2013).
 - **La Tronche en Biais :** Mathieu Repiquet, [*Sur Médoucine, des praticiens aux méthodes fantaisistes*](https://menace-theoriste.fr/sur-medoucine-des-praticiens-aux-methodes-fantaisistes/) (2021).

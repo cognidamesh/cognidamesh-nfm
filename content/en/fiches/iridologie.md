@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pseudoscientific method claiming to diagnose internal organ health from the iris; zero diagnostic accuracy in blinded studies and high risk of missed diagnoses or harmful false positives."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
@@ -63,19 +63,21 @@ When clients feel an iridologist "got things right," the impression stems from o
 
 Although photographing the eye is physically non-invasive, iridology carries a **high risk of loss of chance**. A false-negative reassurance can lull someone with early renal, hepatic, metabolic, or cancerous disease into postponing proper blood tests, imaging, and medical care.
 
-Conversely, false positives manufacture needless anxiety and serve as commercial pretexts to sell expensive supplements, "detox" protocols, unjustified elimination diets, and repeat follow-up visits. Independent investigations (including La Tronche en Biais, 2021) have documented how iridology acts as a marketing funnel for naturopathic regimens while skirting medical-practice laws.
+Conversely, false positives manufacture needless anxiety and serve as commercial pretexts to sell expensive supplements, "detox" protocols, unjustified elimination diets, and repeat follow-up visits. Science-popularization and critical-thinking analyses (including La Tronche en Biais, 2021) illustrate how iridology can operate as a commercial funnel for naturopathic regimens while skirting medical-practice laws.
 
 High-definition slit-lamp cameras, technical vocabulary, and detailed colored iris charts borrow the visual authority of ophthalmology without its scientific rigor. Any persistent physical symptom requires validated clinical examination and laboratory or imaging workup by a qualified physician.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific references
+### Official health authorities and primary scientific literature
 
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID: `10636425`. DOI: `10.1001/archopht.118.1.120`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID: `3147081`. DOI: `10.1136/bmj.297.6663.1578`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID: `480560`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/480560/).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Iridologie : de la poudre aux yeux*](https://www.afis.org/Iridologie-de-la-poudre-aux-yeux) (2020); Valentin Ruggeri, [*Qu'est-ce que l'iridologie ?*](https://www.afis.org/Qu-est-ce-que-l-iridologie) (2024).
 - **La Tronche en Biais :** Mathieu Repiquet, [Critical investigation into an iridology practice — La Tronche en Biais (2021)](https://menace-theoriste.fr/julien-allaire-et-larnaque-iridologique/).

@@ -357,7 +357,7 @@ async function suiteSkillsContractAndSync(record) {
     'routing cues verified'
   );
 
-  // Verify all 18 skill_routing, 8 catalog_first_discipline, and 10 robustness_and_safety scenarios
+  // Verify all skill_routing, catalog_first_discipline, and robustness_and_safety scenarios
   for (const sc of agentic.suites.skill_routing) {
     const expectedList = Array.isArray(sc.expectedSkill)
       ? sc.expectedSkill
@@ -620,14 +620,14 @@ async function suiteScientificGoldenDataset(record) {
       }
 
       for (const rx of ma.mustMatchRegex || []) {
-        const re = new RegExp(rx, 'i');
+        const re = new RegExp(rx, 'im');
         record(`${c.id}-mustMatch-${ma.file}`, re.test(content), `regex /${rx}/ failed on ${ma.file}`);
         if (distContent !== null) {
           record(`${c.id}-dist-mustMatch-${ma.file}`, re.test(distContent), `regex /${rx}/ failed on dist`);
         }
       }
       for (const rx of ma.mustNotMatchRegex || []) {
-        const re = new RegExp(rx, 'i');
+        const re = new RegExp(rx, 'im');
         record(`${c.id}-mustNotMatch-${ma.file}`, !re.test(content), `forbidden /${rx}/ matched on ${ma.file}`);
       }
     }

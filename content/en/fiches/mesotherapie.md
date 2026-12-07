@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Intradermal micro-injections of medications: weak evidence in local pain, unproven aesthetic claims, severe infection risks, and injection lipolysis banned in France."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 7
@@ -62,15 +62,17 @@ Warning signs to watch for:
 - Injections offered by aestheticians, naturopaths, or non-medical staff;
 - Custom multi-ingredient cocktails prepared without transparent disclosure of approved medications and off-label status.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2010)** — [*Évaluation de l'efficacité de la pratique de la mésothérapie à visée esthétique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-mesotherapie-a-visee-esthetique-2010/) (full thematic report available on the official Inserm page).
 - **Haute Autorité de santé (2011)** — [*Interdiction des techniques de lyse adipocytaire (lipolyse) à visée esthétique*](https://www.has-sante.fr/jcms/c_1045370/fr/interdiction-des-techniques-de-lyse-adipocytaire-lipolyse-a-visee-esthetique).
 - **French Decree No. 2011-382 of 11 April 2011** banning aesthetic adipocyte lysis procedures ([Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023845272)).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: Aurore Thollot, [*Médecine et thérapies alternatives*](https://www.afis.org/Medecine-et-therapies-alternatives) (2020); Edzard Ernst, [*Médecines alternatives : à la recherche de résultats positifs*](https://www.afis.org/Medecines-alternatives-a-la-recherche-de-resultats-positifs) (2023); [*Les « médecines alternatives »*](https://www.afis.org/Les-medecines-alternatives) (2024).
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Preparations based on like-cures-like and dilutions beyond Avogadro's limit: no specific efficacy above placebo and substantial loss-of-chance risks."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -64,9 +64,9 @@ It is **established** across major meta-analyses and regulatory reviews that hom
 
 *Informational notice: this sheet summarizes scientific literature and regulatory positions for educational purposes only. It does not constitute medical advice or diagnosis, and you should never stop a prescribed treatment without consulting a physician.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **HAS (2019):** [*Évaluation des médicaments homéopathiques*](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) and [press statement](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement).
 - **French National Academies of Medicine and Pharmacy (2019):** [*Position conjointe sur l'homéopathie en France*](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/).
@@ -80,7 +80,9 @@ It is **established** across major meta-analyses and regulatory reviews that hom
 - **Howick J et al. (2013):** *Placebo use in the United kingdom: results from a national survey of primary care practitioners*, *PLoS One*, DOI [`10.1371/journal.pone.0058247`](https://doi.org/10.1371/journal.pone.0058247) (PMID `23526969`).
 - **Johnson SB et al. (2018):** *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487) (PMID `30027204`).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Martin Brunschwig, [*L'homéopathie revisitée*](https://www.afis.org/L-homeopathie-revisitee) (2024); Jean-Paul Krivine, [*Homéopathie : Sa popularité n'est pas preuve d'efficacité*](https://www.afis.org/Homeopathie-Sa-popularite-n-est-pas-preuve-d-efficacite) (2018); Patrice Couzigou, [*L'homéopathie : déremboursement ou retour à la loi commune ?*](https://www.afis.org/L-homeopathie-deremboursement-ou-retour-a-la-loi-commune-4321) (2020); François Chast, [*À propos de l'homéopathie*](https://www.afis.org/A-propos-de-l-homeopathie) (2018); Jean Brissonnet, [*Qu'est-ce que l'homéopathie ?*](https://www.afis.org/Qu-est-ce-que-l-homeopathie) (2008).
 - **La Tronche en Biais:** Acermendax, *Tronche de Fake #4* series ([Principles](https://www.youtube.com/watch?v=kGDLDljaYxg), [Clinical Evidence](https://www.youtube.com/watch?v=7Cs-AMjyVbM), [Placebo](https://www.youtube.com/watch?v=RxjEPKe05as), [Benveniste Affair](https://www.youtube.com/watch?v=H9O-XS6tqEY), [Closing remarks](https://www.youtube.com/watch?v=C9bLMf6Q-qk)) and [*Le Conseil d'État défend un médecin condamné pour avoir dénoncé l'homéopathie*](https://menace-theoriste.fr/le-conseil-detat-defend-un-medecin-condamne-pour-avoir-denonce-lhomeopathie/) (2026).

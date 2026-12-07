@@ -3,7 +3,7 @@ title: "Politique de confidentialité"
 slug: "confidentialite"
 section: "pages"
 summary: "Engagement de confidentialité de Cognidamesh-NFM : site statique sans cookies, sans traceurs tiers, sans publicité et sans collecte de données personnelles."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 order: 3
@@ -29,7 +29,7 @@ Comme tout service accessible sur le Web en HTTPS, l'infrastructure d'hébergeme
 
 ## Liens vers des sites externes
 
-Les fiches pratiques, les dossiers et la méthodologie contiennent des liens sortants vers des revues scientifiques, des agences sanitaires et des sites de référence rationaliste. Dès que vous quittez `nfm.cognidamesh.org`, la politique de confidentialité propre à chaque site externe s'applique.
+Les fiches pratiques, les dossiers et la méthodologie contiennent des liens sortants vers des revues scientifiques, des agences sanitaires officielles et des sites fiables de vulgarisation scientifique et d'analyse critique. Dès que vous quittez `nfm.cognidamesh.org`, la politique de confidentialité propre à chaque site externe s'applique.
 
 ## Conformité RGPD
 

@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Cold-microfiltered seawater whose injectable drug authorization in France ended in 1982: no systemic clinical proof, infection hazards from illicit injections, and sodium overload risks."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 18
@@ -55,15 +55,17 @@ It is **established** that Quinton plasma has held no injectable drug authorizat
 
 *Informational notice: this sheet summarizes scientific and regulatory evidence for educational purposes only. It does not constitute medical advice or diagnosis. Never inject oral supplements, and do not give hypertonic salt solutions to infants or patients with hypertension or kidney disease.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Journal officiel de la République française (23 December 1982):** [Notices of pharmaceutical marketing authorization withdrawals (Légifrance)](https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000000024077).
 - **Conseil d'État (10 October 2023 & 11 October 2024):** Decision No. 475857/475868 of 10 October 2023 (partial non-admission making final the 11 May 2023 disciplinary sanctions against nurses performing percutaneous hydrotomy, with no need to rule on the stay of execution; [ArianeWeb — 10 Oct 2023](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-10-10/475857)) and Decision No. 475857 of 11 October 2024 (setting aside only the *ex officio* injunction directed at the National Nursing Council CNOI, without disturbing the sanctions; [ArianeWeb — 11 Oct 2024](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-10-11/475857)).
-- **MACSF (legal summary & French National Academy of Medicine opinion of 5 October 2021):** [*Hydrotomie percutanée : une pratique insuffisamment éprouvée à éviter !*](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter).
+- **French National Academy of Medicine (5 October 2021):** formal opinion on percutaneous hydrotomy (cited via a secondary legal summary by MACSF: [*Hydrotomie percutanée : une pratique insuffisamment éprouvée à éviter !*](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **La Tronche en Biais:** Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020 directory entry covering therapeutic seawater claims).
-- **AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), and Richard Monvoisin / CORTECS:** no dedicated monograph on Quinton plasma was identified across these four sources.
+- *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or Richard Monvoisin / CORTECS. This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.

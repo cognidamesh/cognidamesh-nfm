@@ -220,7 +220,9 @@ order: 1
    3. Plausibilité biologique et cadre réglementaire
    4. État des preuves cliniques
    5. Risques documentés, pertes de chance et vigilance
-   6. Ressources rationnelles & références primaires
+   6. Sources officielles, littérature primaire et vulgarisation scientifique *(EN : `Official sources, primary literature, and science popularization`)*, obligatoirement structurée en deux sous-sections H3 dans cet ordre :
+      - **Palier 1 (toujours en premier — seules sources probantes) :** `### Autorités sanitaires officielles et littérature scientifique primaire` *(EN : `### Official health authorities and primary scientific literature`)* — autorités sanitaires officielles (HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies nationales, MIVILUDES), cadre réglementaire/ordinal et littérature primaire à comité de lecture (Cochrane, PubMed/MEDLINE, revues indépendantes de synthèse clinique telles *Prescrire*).
+      - **Palier 2 (toujours en second — sources secondaires de vulgarisation) :** `### Vulgarisation scientifique fiable et synthèses des connaissances` *(EN : `### Reliable science popularization and knowledge summaries`)* — précédée immédiatement de la phrase de cadrage épistémique obligatoire rappelant que ces ressources (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, etc.) sont des sources fiables de vulgarisation scientifique et de résumé des connaissances sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS) ni fonder à elles seules un niveau de preuve. Cette même structure canonique s'applique aux dossiers thématiques (`dossiers/<slug>.md`).
 4. **Liens internes :**
    - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
    - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
@@ -239,4 +241,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

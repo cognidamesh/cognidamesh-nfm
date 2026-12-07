@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Use of stones and crystals said to emit healing 'vibrations': no specific efficacy proven, blinded tests match fake plastic stones, and amber necklaces pose choking hazards to infants."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 14
@@ -43,7 +43,7 @@ No medical authority or university medical school recognizes crystal healing, an
 
 Very few clinical trials examine crystals directly because the physical premise fails from the start, yet existing controlled tests point clearly to suggestion:
 
-- **CORTECS / University of Nîmes academic dossier (2022):** the critical review [*Les effets de la lithothérapie sur l'anxiété et les troubles du sommeil*](https://cortecs.org/2022/07/) finds no randomized clinical trial proving intrinsic mineral efficacy. It highlights a well-known experiment by British psychologist Christopher French (Goldsmiths, University of London), presented at the 2001 British Psychological Society Centenary Conference: 80 volunteers meditated for ten minutes holding either real quartz or an identical-looking plastic fake. Both groups reported expected sensations (tingling, warmth, relaxation) at the same rate, pointing to suggestion rather than crystal properties.
+- **Absence of clinical trials and suggestibility tests:** no peer-reviewed systematic review or randomized clinical trial confirms intrinsic efficacy of minerals for anxiety or sleep. This literature gap is summarized in an educational university dossier hosted by CORTECS ([*Les effets de la lithothérapie sur l'anxiété et les troubles du sommeil*](https://cortecs.org/2022/07/), Dincuff et al., University of Nîmes, 2022, a secondary synthesis), which also recalls psychologist Christopher French's experiment (Goldsmiths, University of London, presented at the 2001 British Psychological Society Centenary Conference and recounted by the author in *The Skeptic* in 2021): 80 volunteers meditated for ten minutes holding either real quartz or an identical-looking plastic fake. Both groups reported expected sensations (tingling, warmth, relaxation) at the same rate, pointing to suggestion rather than crystal properties.
 - **Anxiety placebo study (2025):** an experimental report in *CNS Spectrums* (DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515)) tested alternative anxiety aids including crystals and confirmed that perceived calm tracks participant expectations rather than the object itself.
 - **Oncology:** Micke et al. (*Trace Elements and Electrolytes*, 2010) note zero evidence for crystal healing in cancer care and warn against promoting stones to vulnerable patients.
 
@@ -53,21 +53,24 @@ It is **established** that crystals have no demonstrated clinical efficacy beyon
 
 1. **Life-threatening infant hazard (amber necklaces):** as detailed in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/), teething necklaces pose severe risks of strangulation and bead inhalation. The U.S. FDA, French Pediatric Society, and French consumer authorities strongly advise against them.
 2. **Chemical toxicity in "crystal elixirs":** soaking raw minerals directly in drinking water risks heavy-metal or fiber poisoning when stones contain copper (malachite, azurite), arsenic (realgar, orpiment), lead (galena), mercury (cinnabar), or asbestos fibers (raw tiger's eye or amphiboles).
-3. **Delayed care and esoteric marketplaces:** relying on stones instead of medical or psychiatric care delays diagnosis. Crystal shops also act as a gateway into costly esoteric ecosystems ("lunar recharging," chakra workshops, and guilt-laden wellness coaching).
+3. **Delayed care and esoteric marketplaces:** relying on stones instead of medical or psychiatric care delays diagnosis. Crystal shops also act as a gateway into costly esoteric ecosystems ("lunar recharging," chakra workshops, and guilt-laden wellness coaching, as illustrated by documentary and critical science-popularization resources on contemporary esotericism).
 4. **Warning signs:** instructions to "cleanse and recharge stones under the full moon," borrowed physics jargon ("quantum resonance"), and unverified mineral infusions.
 
 *Informational notice: this sheet is provided for scientific information only and does not constitute medical advice or diagnosis. Never put an amber necklace or bracelet on an infant, and never drink water in which raw minerals have been steeped.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
-- **Dincuff E, Agulhon A, Delaveau P, Zingarelli N, Stati O (2022):** [*Les effets de la lithothérapie sur l'anxiété et les troubles du sommeil*](https://cortecs.org/2022/07/), University of Nîmes / CORTECS dossier.
-- **French CC (2021 account of the 2001 study):** [*Romance in the stones? The power of crystals vs the power of suggestion*](https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/), *The Skeptic*.
 - **CNS Spectrums (2025):** *Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?*, DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515).
 - **Micke O et al. (2010):** *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79.
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+
+- **Educational university dossier (University of Nîmes / CORTECS, 2022):** Dincuff E, Agulhon A, Delaveau P, Zingarelli N, Stati O, [*Les effets de la lithothérapie sur l'anxiété et les troubles du sommeil*](https://cortecs.org/2022/07/) (student documentary synthesis, not peer-reviewed).
+- **Skeptical magazine *The Skeptic*:** French CC, [*Romance in the stones? The power of crystals vs the power of suggestion*](https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/) (2021, author's account of the psychology experiment presented at the 2001 British Psychological Society conference).
 
 - **AFIS (*Science et pseudo-sciences*):** Jacques Bolard, [*Les cristaux : des pierres magiques aux vertus thérapeutiques ?*](https://www.afis.org/Les-cristaux-des-pierres-magiques-aux-vertus-therapeutiques) (2013); Jean-Paul Krivine, [*De la wicca aux sorcières 2.0*](https://www.afis.org/De-la-wicca-aux-sorcieres-2-0) (2026).
 - **La Tronche en Biais:** Laurent Pellegrin, [*À la recherche de la lithothérapie*](https://menace-theoriste.fr/lithotherapie-1/) (2015); Mathieu Repiquet, [*Sur Médoucine, des praticiens aux méthodes fantaisistes*](https://menace-theoriste.fr/sur-medoucine-des-praticiens-aux-methodes-fantaisistes/) (2021).

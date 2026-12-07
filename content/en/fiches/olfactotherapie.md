@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Psycho-energetic method founded in 1992 pairing essential oil scents with 'chakras': no clinical trials validate it, and it must not be confused with medical olfactory rehabilitation."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 15
@@ -50,20 +50,22 @@ It is **established** that no rigorous clinical trial validates psycho-energetic
 
 1. **Respiratory and allergic reactions:** even at bottle-inhalation doses, volatile terpenes from essential oils can irritate airways, trigger headaches, or provoke asthma attacks and allergic reactions, especially in children (see our [Aromatherapy sheet](/en/fiches/aromatherapie/)).
 2. **Loss of chance in mental health:** severe anxiety, clinical depression, or post-traumatic stress disorder require proper diagnosis and validated treatments such as cognitive-behavioral therapy, EMDR, or indicated medication. Substituting energetic scent sessions delays effective recovery.
-3. **Unregulated personal-development workshops:** rationalist observers (including AFIS in *Gare aux gourous*, 2021) note that these techniques often appear inside esoteric personal-growth seminars offering unmonitored emotional regression work.
+3. **Unregulated personal-development workshops:** several science-popularization and critical-thinking resources (including AFIS in *Gare aux gourous*, 2021) note that these techniques often appear inside esoteric personal-growth seminars offering unmonitored emotional regression work.
 4. **Warning signs:** conflating clinical ENT smell training with chakra work, or presenting scent therapy as a way to bypass medical and psychological evaluation.
 
 *Informational notice: this sheet provides scientific information only and does not constitute medical advice or diagnosis. If you experience psychological distress or loss of smell, consult a physician or ENT specialist.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **PubMed (2023):** *Benefit of inhalation aromatherapy as a complementary treatment for stress and anxiety in a clinical setting – A systematic review*, *Complement Ther Clin Pract*, [PMID 37031643](https://pubmed.ncbi.nlm.nih.gov/37031643/).
 - **PubMed (2023):** *Anxiety-Reducing Effects of Lavender Essential Oil Inhalation: A Systematic Review*, *Healthcare (Basel)*, [PMID 37998470](https://pubmed.ncbi.nlm.nih.gov/37998470/).
 - **PubMed (2021):** *A systematic literature review and meta-analysis of the clinical effects of aroma inhalation therapy on sleep problems*, *Medicine (Baltimore)*, [PMID 33655928](https://pubmed.ncbi.nlm.nih.gov/33655928/).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Christine Mourlevat, [*Gare aux gourous*](https://www.afis.org/Gare-aux-gourous) (2021, incidental mention regarding personal-development seminars and psycho-energetic claims).
 - **La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), and Richard Monvoisin / CORTECS:** no dedicated monograph on olfactotherapy has been identified across these four sources.

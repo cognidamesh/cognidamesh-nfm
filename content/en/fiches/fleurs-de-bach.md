@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Highly diluted floral tinctures in brandy based on an alleged 'vibrational imprint': systematic reviews show no specific efficacy beyond placebo."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 13
@@ -46,22 +46,24 @@ It is **established** by two independent systematic reviews that Bach flower rem
 ## Documented risks, loss of chance, and vigilance
 
 1. **Alcohol content:** classic formulations contain about 27% ethanol. Outside alcohol-free versions, giving them exposes young children, pregnant women, people with liver disease, or patients recovering from alcohol dependence to unnecessary ethanol.
-2. **Loss of chance in mental health and pediatrics:** relying on flower drops for major depression, severe anxiety disorders, or bipolar disorder delays proven psychotherapy or psychiatric medication. French science writers at AFIS have also documented practitioners marketing Bach remedies to parents of autistic children.
+2. **Loss of chance in mental health and pediatrics:** relying on flower drops for major depression, severe anxiety disorders, or bipolar disorder delays proven psychotherapy or psychiatric medication. Science-popularization and critical-review articles by AFIS have also highlighted unsubstantiated marketing of Bach remedies to parents of autistic children.
 3. **Unregulated counseling:** networks of "certified Bach practitioners" with no clinical training in mental health offer paid emotional assessments and custom blends.
 4. **Rhetorical signs:** talk of "blocked soul energy," vitalist language, and implied credibility from pharmacy or health-food store distribution.
 
 *Informational notice: this sheet provides scientific information only and does not constitute medical advice or diagnosis. If you experience persistent anxiety, depression, or behavioral concerns in a child, seek care from a physician or licensed psychologist.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Thaler K et al. (2009):** *Bach Flower Remedies for psychological problems and pain: a systematic review*, *BMC Complementary and Alternative Medicine*, 9:16, DOI [`10.1186/1472-6882-9-16`](https://doi.org/10.1186/1472-6882-9-16) ([full text PMC2695424](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695424/)).
 - **Ernst E (2010):** *Bach flower remedies: a systematic review of randomised clinical trials*, *Swiss Medical Weekly*, 140:w13079, DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079) ([SMW PDF](https://smw.ch/index.php/smw/article/download/1167/1218/2480)).
 - **Hróbjartsson A, Gøtzsche PC (2010):** *Placebo interventions for all clinical conditions*, *Cochrane Database Syst Rev*, DOI [`10.1002/14651858.CD003974.pub3`](https://doi.org/10.1002/14651858.CD003974.pub3) (PMID `20091554`).
 - **Kaptchuk TJ et al. (2008):** *Components of placebo effect: randomised controlled trial in patients with irritable bowel syndrome*, *BMJ*, DOI [`10.1136/bmj.39524.439618.25`](https://doi.org/10.1136/bmj.39524.439618.25) (PMID `18390493`).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Sébastien Point, [*Les élixirs du Dr Bach, c'est le bouquet !*](https://www.afis.org/Les-elixirs-du-Dr-Bach-c-est-le-bouquet) (2021); [*Fleurs de Bach : une action avérée sur l'esprit critique*](https://www.afis.org/Fleurs-de-Bach-une-action-averee-sur-l-esprit-critique) (2006); Brigitte Axelrad, [*Des fleurs de Bach pour l'autisme*](https://www.afis.org/Des-fleurs-de-Bach-pour-l-autisme) (2013).
 - **La Tronche en Biais:** Mathieu Repiquet, [*Sur Médoucine, des praticiens aux méthodes fantaisistes*](https://menace-theoriste.fr/sur-medoucine-des-praticiens-aux-methodes-fantaisistes/) (2021).

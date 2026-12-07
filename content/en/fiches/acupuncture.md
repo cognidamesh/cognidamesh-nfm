@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Traditional Chinese needle stimulation: contextual benefits and modest pain relief observed against no care, without proven specificity for meridians or efficacy in serious diseases."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -62,9 +62,9 @@ Practical red flags include:
 - Promises to cure serious organic illnesses without medical workup or coordination with an attending physician;
 - Diagnostic labels framed around unmeasurable energy concepts ("blocked Qi", "liver imbalance") presented as clinical facts.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2014)** — [*Évaluation de l'efficacité et de la sécurité de l'acupuncture*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-lacupuncture-2014/).
 - **Cochrane — Mu J, Furlan AD, Lam WY, Hsu MY, Ning Z, Lao L (2020)** — *Acupuncture for chronic nonspecific low back pain*, *Cochrane Database of Systematic Reviews*, CD013814 (PMID: 33306198).
@@ -73,7 +73,9 @@ Practical red flags include:
 - **Wechsler ME et al. (2011)** — *Active albuterol or placebo, sham acupuncture, or no intervention in asthma*, *N Engl J Med*, DOI: [`10.1056/NEJMoa1103319`](https://doi.org/10.1056/NEJMoa1103319) (PMID: `21751905`).
 - **Hohenschurz-Schmidt D et al. (2023 & 2024)** — *CoPPS Statement*, *BMJ*, DOI: [`10.1136/bmj-2022-072108`](https://doi.org/10.1136/bmj-2022-072108) (PMID: `37230508`), and *Placebo analgesia in physical and psychological interventions*, *Eur J Pain*, DOI: [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID: `37985188`).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: Valentin Ruggeri, [*L'acupuncture est-elle efficace ?*](https://www.afis.org/L-acupuncture-est-elle-efficace) (2023); Simon Singh & Edzard Ernst, [*La vérité sur l'acupuncture*](https://www.afis.org/La-verite-sur-l-acupuncture) (2015); Sébastien Point, [*L'acupuncture au laser : un placebo high-tech…*](https://www.afis.org/L-acupuncture-au-laser-un-placebo-high-tech) (2017); Jean Brissonnet, [*Acupuncture et effet paillasson*](https://www.afis.org/Acupuncture-et-effet-paillasson) (2011); Marc Gozlan, [*Quand l'aiguille d'acupuncture atteint le poumon*](https://www.afis.org/Quand-l-aiguille-d-acupuncture-atteint-le-poumon) (2019).
 - **La Tronche en Biais**: Thomas C. Durand, [*Que vaut vraiment l'ACUPUNCTURE ? -1- (histoire & contexte)*](https://www.youtube.com/watch?v=y7U0rdsdRM0) and [*Que vaut vraiment l'ACUPUNCTURE -2- (les preuves scientifiques)*](https://www.youtube.com/watch?v=zbyvHe1J3CE) (2024); [*Cancer, chimiothérapie… et « énergie du foie » : dérive pseudomédicale à l'hôpital de Mercy ?*](https://menace-theoriste.fr/cancer-chimiotherapie-et-energie-du-foie-derive-pseudomedicale-a-lhopital-de-mercy/) (2025).

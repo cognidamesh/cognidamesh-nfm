@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Irrigation colique dite « détox » : concept d'auto-intoxication intestinale réfuté, aucun bénéfice clinique démontré et risques graves de perforation, d'infection et de troubles ioniques."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 9
@@ -61,14 +61,16 @@ Signaux d'alerte :
 - Allégations de prévention ou de traitement de dizaines de maladies chroniques, de maladies auto-immunes ou de cancers ;
 - Pratique proposée en institut ou en cabinet non médical sans interrogatoire ni bilan gastro-entérologique préalable.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Mishori R, Otubu A, Jones AA (2011)** — *The dangers of colon cleansing*, *The Journal of Family Practice*, 60(8):454-457 (PMID : 21814639, [PDF](https://e-lactancia.org/media/papers/ColonLimpieza-FamPrac2011.pdf)).
 - **Green S (1992)** — *A critique of the rationale for cancer treatment with coffee enemas and diet*, *JAMA*, 268(22):3224-3227 (PMID : 1433763).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : Stéphanie Krafft, [*Cures « détox » : intox !*](https://www.afis.org/Cures-detox-intox) (2015) ; Valentin Ruggeri, [*Détox : info ou intox ?*](https://www.afis.org/Detox-info-ou-intox) (2024) ; Geneviève Héry-Arnaud, [*Tests microbiote, science ou pseudo-science ?*](https://www.afis.org/Tests-microbiote-science-ou-pseudo-science) (2023).
 - **La Tronche en Biais** : Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).

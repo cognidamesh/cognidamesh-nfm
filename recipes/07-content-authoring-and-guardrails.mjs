@@ -210,5 +210,54 @@ export default {
         }
       },
     },
+    {
+      id: 'reject-ambiguous-source-hierarchy',
+      title: 'Test négatif 5 : rejeter un ancien titre ambigu ou l’absence de cadrage Palier 2',
+      manual: {
+        description:
+          'Dans la copie temporaire, réinjecter un ancien titre inversé ou supprimer la phrase de cadrage Palier 2 et vérifier que scripts/check.mjs échoue.',
+        commands: () => [
+          'sed -i "s/Sources officielles, littérature primaire et vulgarisation scientifique/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+        ],
+        expected: [
+          'Code de sortie non nul avec erreur "Ambiguous legacy source wording" ou "Missing Tier 2 epistemic framing note"',
+        ],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const frTarget = path.join(tmpRoot, 'content/fr/fiches/homeopathie.md');
+        const enTarget = path.join(tmpRoot, 'content/en/fiches/homeopathie.md');
+        const frOriginal = readFileSync(frTarget, 'utf8');
+        const enOriginal = readFileSync(enTarget, 'utf8');
+        try {
+          writeFileSync(
+            frTarget,
+            frOriginal.replace(
+              '## Sources officielles, littérature primaire et vulgarisation scientifique',
+              '## Ressources rationnelles & références primaires'
+            ),
+            'utf8'
+          );
+          const r1 = runCheckIn(tmpRoot);
+          assert.notEqual(r1.status, 0, 'Expected legacy references heading to fail check.mjs');
+          assert.match(r1.output, /Ambiguous legacy source wording|canonical references/i);
+          writeFileSync(frTarget, frOriginal, 'utf8');
+
+          writeFileSync(
+            enTarget,
+            enOriginal.replace('without carrying the same evidentiary authority as official health bodies', 'context note removed'),
+            'utf8'
+          );
+          const r2 = runCheckIn(tmpRoot);
+          assert.notEqual(r2.status, 0, 'Expected missing Tier 2 framing note to fail check.mjs');
+          assert.match(r2.output, /Tier 2 epistemic framing note/i);
+          return 'Régression hiérarchie des sources (titre ambigu + absence de cadrage Palier 2) rejetée';
+        } finally {
+          writeFileSync(frTarget, frOriginal, 'utf8');
+          writeFileSync(enTarget, enOriginal, 'utf8');
+        }
+      },
+    },
   ],
 };

@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -82,25 +82,28 @@ A single Axis D sign is not conclusive on its own, but multiple warning signs to
 
 ## Evidence hierarchy and reference sources
 
-### Health authorities and primary biomedical literature
+Cognidamesh-NFM separates cited sources into **two distinct tiers** so that science-popularization outlets are never placed on the same evidentiary footing as official public health authorities or peer-reviewed primary research.
 
-Cognidamesh-NFM prioritizes sources in the following order:
+### Tier 1 — Official health authorities and primary scientific literature (probative sources)
 
-1. **Systematic reviews and meta-analyses** with transparent methodology (notably the Cochrane Library).
-2. **Public health agency assessments and academy statements**: Inserm, HAS, ANSM, ANSES, the French National Academies of Medicine and Pharmacy, NICE (UK), WHO, FDA (US), NHMRC (Australia), EASAC, *Prescrire*, and MIVILUDES.
-3. **Randomized controlled trials** using double blinding or credible active/sham controls in peer-reviewed journals.
+Only Tier 1 sources establish clinical facts, biological plausibility, evidence grades (levels 1 to 4), and documented medical or legal risks. They are prioritized in the following order:
+
+1. **Peer-reviewed systematic reviews and meta-analyses** with transparent methodology (notably the Cochrane Library and syntheses indexed in PubMed/MEDLINE).
+2. **Official public health agency assessments and national academy statements**: French National Authority for Health (HAS), Inserm, ANSM, ANSES, the French National Academies of Medicine and Pharmacy, NICE (UK), WHO, FDA (US), NHMRC (Australia), EASAC, and MIVILUDES.
+3. **Independent peer-reviewed clinical synthesis journals** (such as *Prescrire*) and **randomized controlled trials** using double blinding or credible active/sham controls in peer-reviewed journals.
 4. **Observational studies, case series, and pharmacovigilance** (essential for capturing rare severe harms and poison control center alerts).
-5. **Statutory rules and disciplinary jurisprudence** (public health codes, practice decrees, professional board and court rulings).
+5. **Statutory rules, professional council rulings, and jurisprudence** (public health codes, practice decrees, disciplinary and court rulings).
 
-### Five credited French-language rationalist sources
+### Tier 2 — Reliable science popularization and knowledge summaries (secondary sources)
 
-Alongside primary biomedical literature and health agencies (never as a replacement for them and never plagiarized), Cognidamesh-NFM synthesizes and explicitly cites documentary work from five French-language critical-thinking resources:
+Clearly separated from official bodies and primary literature—never replacing or plagiarizing them, and **never carrying the same evidentiary authority as official health agencies such as HAS, Inserm, ANSM, ANSES, WHO, or a Cochrane systematic review**—Cognidamesh-NFM points readers to vetted secondary resources valued as **reliable sources for science popularization and summarizing established scientific knowledge**, as well as analyzing cognitive biases, therapeutic fallacies, and coercive dynamics. These sources never establish an evidence level on their own:
 
-- **Association Française pour l'Information Scientifique (AFIS):** *Science et pseudo-sciences* and the health dossiers at [afis.org](https://www.afis.org/) have examined clinical trial methods and academy positions since 1968.
-- **La Tronche en Biais (ASTEC / Thomas C. Durand):** articles at [menace-theoriste.fr](https://menace-theoriste.fr/) and companion videos dissect cognitive biases, therapeutic fallacies, and pseudoscientific inroads inside public institutions.
-- **Méta de Choc (Élisabeth Feytit):** documentary audio series at [metadechoc.fr](https://metadechoc.fr/podcasts/) investigate metacognition, health beliefs, wellness marketing, and psychological control through expert interviews and firsthand accounts.
-- **Le Cercle du bien-être rationnel (CERBER):** the portal [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) compiles critical reference sheets, practical guides, and testimonies on wellness practices and their pitfalls.
-- **Richard Monvoisin and the CORTECS collective:** teaching dossiers, theses, and university reports at [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) and [monvoisin.xyz](https://www.monvoisin.xyz/) apply scientific skepticism and intellectual self-defense to non-conventional therapies. On contextual effects, see also the bibliographic reference: Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, May 2026, 368 pp., ISBN `979-10-375-1599-5` / ebook `979-10-375-1600-8`), authors' official companion website: [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) and official publisher page: [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
+- **Association Française pour l'Information Scientifique (AFIS):** *Science et pseudo-sciences* and the health dossiers at [afis.org](https://www.afis.org/) have published accessible science-popularization articles and critical summaries of clinical trial methods and academy positions since 1968.
+- **La Tronche en Biais (ASTEC / Thomas C. Durand):** articles at [menace-theoriste.fr](https://menace-theoriste.fr/) and companion videos are a science-popularization and critical-thinking resource explaining cognitive biases, therapeutic fallacies, and how pseudomedicines spread.
+- **Méta de Choc (Élisabeth Feytit):** documentary audio series at [metadechoc.fr](https://metadechoc.fr/podcasts/) popularize metacognition and explore health beliefs, wellness marketing, and psychological control through interviews and firsthand accounts.
+- **Le Cercle du bien-être rationnel (CERBER):** the portal [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) publishes critical summary sheets, practical bearings, and testimonies summarizing pitfalls in wellness practices.
+- **Richard Monvoisin and the CORTECS collective:** teaching dossiers, student theses, and essays at [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) and [monvoisin.xyz](https://www.monvoisin.xyz/) are reliable resources for science popularization and critical-thinking education on non-conventional therapies *(any peer-reviewed articles published in biomedical journals, such as the 2016 PLoS ONE systematic review, are classified separately in Tier 1 as primary scientific literature)*. On contextual effects, see also the science-popularization and bibliographic synthesis book: Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, May 2026, 368 pp., ISBN `979-10-375-1599-5` / ebook `979-10-375-1600-8`), authors' official companion website: [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) and official publisher page: [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
+- **Other science-popularization and secondary relays:** any other secondary resource cited occasionally (such as *The Skeptic* magazine or professional medical press reports) belongs to Tier 2 and is explicitly distinguished from official institutional texts and primary studies.
 
 ## Non-diagnostic scope
 

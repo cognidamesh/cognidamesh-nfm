@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ingesting or applying human urine for therapeutic purposes; zero controlled clinical evidence, serious infection risks, and documented sectarian drift flagged by French authorities."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -52,7 +52,7 @@ No medical school or public-health agency endorses urine therapy. In France, the
 
 Neither randomized trials nor systematic reviews support drinking or applying human urine for any medical condition. Favorable claims rest entirely on personal anecdotes, esoteric literature, and flawed biological metaphors.
 
-Medical case reports and critical academic reviews (including the 2018 investigative dossier by Génésis Márquez Vivas for CORTECS) document direct harms from raw urine application: bacterial wound contamination, tetanus following urine dressings on open wounds or burns, severe conjunctivitis and infectious keratitis from urine eye drops, gastrointestinal upset, and electrolyte imbalance during urine-only fasts.
+By contrast, clinical case reports in the medical literature—compiled and summarized in an educational university dossier hosted by CORTECS (Génésis Márquez Vivas, 2018, a secondary synthesis)—document serious complications from raw urine application: bacterial wound contamination, tetanus following urine dressings on open wounds or burns, severe conjunctivitis and infectious keratitis from urine eye drops, gastrointestinal upset, and electrolyte imbalance during urine-only fasts.
 
 ### Contextual factors
 
@@ -70,16 +70,19 @@ Perceived improvement reported by followers who simultaneously alter their diet,
 
 The gravest danger is **therapeutic loss of chance**. In radical wellness circles, urine therapy is pitched as an alternative cure for cancer, HIV, diabetes, or serious bacterial infections—persuading vulnerable patients to abandon chemotherapy, antiretrovirals, insulin, or antibiotics.
 
-Finally, **coercive control and sectarian dynamics** are highlighted by MIVILUDES, AFIS, and firsthand testimonies documented by Méta de Choc: persuading followers to overcome natural physiological disgust and ingest bodily waste often operates inside closed groups as an initiation rite signaling submission and severance from conventional medicine and family.
+Finally, **coercive control and sectarian dynamics** have long been flagged by France's official monitoring body MIVILUDES; they are also summarized and illustrated by science-popularization articles (AFIS) and documentary testimonies (Méta de Choc): persuading followers to overcome natural physiological disgust and ingest bodily waste often operates inside closed groups as an initiation rite signaling submission and severance from conventional medicine and family.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Institutional references and investigative dossiers
+### Official health authorities and primary scientific literature
 
 - MIVILUDES (Interministerial Mission for Monitoring and Combating Sectarian Abuses). *Annual reports and Health & Sectarian Drift guides*. [Official MIVILUDES portal](https://www.miviludes.interieur.gouv.fr/).
-- Génésis Márquez Vivas (Université Grenoble Alpes / CORTECS). *Dossier d'enquête sur la validité scientifique de l'urinothérapie*, 2018. [CORTECS synthesis](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+
+- **CORTECS / Université Grenoble Alpes (educational university dossier):** Génésis Márquez Vivas, *Dossier d'enquête sur la validité scientifique de l'urinothérapie* (2018, non-peer-reviewed student synthesis), [CORTECS synthesis](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
 
 - **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) and [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
 - **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).

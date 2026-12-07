@@ -3,7 +3,7 @@ title: "Directory of evaluated practices"
 slug: "fiches"
 section: "fiches"
 summary: "Bilingual catalog of non-conventional healthcare practices graded against the Cognidamesh-NFM scientific evidence scale."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "2 min read"
 author: "Cognidamesh-NFM"
 ---
@@ -17,7 +17,7 @@ To make sheets easy to compare without flattening clinical nuance, every entry i
 3. **Biological plausibility and legal framework**: compatibility of claimed mechanisms with established biology and applicable practice rules.
 4. **Clinical evidence**: synthesis of systematic reviews (Cochrane), institutional assessments (Inserm, HAS, NICE, NHMRC), and trials controlled against placebo or sham procedures.
 5. **Documented risks and loss of chance**: direct toxicity, delayed diagnosis or standard treatment, financial exploitation, and coercive group warning signs.
-6. **Rationalist resources and primary references**: verified links to peer-reviewed studies, health agencies, and credited French-language critical analyses.
+6. **Official sources, primary literature, and science popularization**: probative Tier 1 references (official health authorities and primary peer-reviewed literature), followed in a distinct Tier 2 subsection by reliable science-popularization and knowledge-summary resources.
 
 ## Categories and evidence levels
 

@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Gentle physical activity with modest effects comparable to standard exercise for chronic low back pain; esoteric concepts are unfounded, eye yoga is refuted, and serious cultic risks are documented in some currents."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 23
@@ -15,12 +15,12 @@ order: 23
 
 Yoga receives the **Limited or conflicting evidence** rating, which makes separating secular physical exercise from pseudoscientific or coercive practices indispensable. Practiced as gentle physical conditioning combining stretching, core strengthening, and slow breathing, postural yoga yields small-to-modest improvements in **chronic non-specific low back pain** compared with inactivity, yet shows **no meaningful superiority over other forms of structured exercise**.
 
-By contrast, esoteric and major therapeutic claims (such as "opening chakras," "detoxifying organs through twists," "hormonal yoga," or curing cancer) have no physiological basis. "Eye yoga" marketed to cure myopia or presbyopia is anatomically and clinically refuted. Closed spiritual groups and intensive retreats can also expose participants to musculoskeletal injuries and **severe sectarian drift** (coercive control, sexual abuse, dietary deprivation) documented by France's MIVILUDES and independent investigations.
+By contrast, esoteric and major therapeutic claims (such as "opening chakras," "detoxifying organs through twists," "hormonal yoga," or curing cancer) have no physiological basis. "Eye yoga" marketed to cure myopia or presbyopia is anatomically and clinically refuted. Closed spiritual groups and intensive retreats can also expose participants to musculoskeletal injuries and **severe sectarian drift** (coercive control, sexual abuse, dietary deprivation) documented by France's MIVILUDES and illustrated by independent documentary accounts.
 
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Chronic non-specific low back pain (as gentle physical exercise and mobility) | Limited or conflicting evidence | Small gains in function and pain vs no exercise at 3 months (below clinically important thresholds), with little or no difference compared with other back-focused exercise (Cochrane Wieland et al., 2022); listed among group exercise options by NICE (`NG59`). |
-| "Eye yoga" (myopia, presbyopia), hormonal yoga, curing serious diseases, chakra activation | Scientifically refuted or major hazard | Completely refuted anatomically and physiologically (AFIS, 2019); no clinical backing; risk of loss of chance and coercive control in guru-led currents. |
+| "Eye yoga" (myopia, presbyopia), hormonal yoga, curing serious diseases, chakra activation | Scientifically refuted or major hazard | No anatomical or physiological basis (ocular refraction depends on eye geometry and lens optics rather than muscle exercises); no clinical backing; risks of loss of chance and coercive control flagged by MIVILUDES in closed guru-led currents. |
 
 > **Informational reference only:** this sheet summarizes systematic reviews and health-authority guidance. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -48,7 +48,7 @@ The strongest body of controlled evidence evaluates chronic low back pain, yoga'
 
 - **Cochrane review (Wieland et al., 2022, `CD010671.pub3`):** pooling 21 randomized controlled trials (2,223 adults with chronic non-specific low back pain), reviewers noted that all trials carried high risk of performance and detection bias because participants were unblinded and outcomes self-reported. At three months, compared with no exercise, yoga produced improvements in back-specific function (mean difference MD = −1.69 on the 0–24 Roland-Morris scale; low certainty) and pain (MD = −4.53 on a 0–100 scale; moderate certainty) that fell **short of minimal clinically important differences** (5 points and 15 points, respectively). Compared with back-focused exercise controls (8 trials, 912 participants), yoga showed **little or no difference** in function (MD = −0.38; moderate certainty). Adverse events (mainly increased back pain) were higher than with no exercise (risk ratio RR = 4.76; 43 per 1,000 vs 9 per 1,000), yet similar to other exercise programs (RR = 0.93; 84 per 1,000 vs 91 per 1,000).
 - **NICE Guideline `NG59` (2016/2020):** for adult low back pain and sciatica, UK guidelines include group exercise programs (covering stretching, strengthening, or yoga) as one acceptable physical activity option, without attributing unique superiority over conventional exercise.
-- **"Eye yoga":** a critical analysis by Sébastien Point for AFIS (2019) outlines why eye exercises lack physiological and clinical validity for correcting myopia, astigmatism, or presbyopia.
+- **"Eye yoga":** no rigorous clinical trial shows that eye exercises correct myopia, astigmatism, or presbyopia; a science-popularization article by Sébastien Point for AFIS (2019) summarizes the anatomical and optical reasons behind this lack of physiological validity.
 
 ### Specific versus contextual effects
 
@@ -66,18 +66,20 @@ Like any physical exercise, yoga carries **direct mechanical risks**: sprains, m
 
 **Medical loss of chance** occurs if yoga is sold as a substitute for targeted physical therapy, proper ophthalmological care (in the case of "eye yoga"), or medical treatment in oncology or inflammatory rheumatology.
 
-The most severe hazard involves **sectarian drift and coercive abuse** inside closed spiritual currents (*kundalini* groups, tantric circles, or retreats centered on charismatic gurus). MIVILUDES reports, personal testimonies collected by CERBER, and investigations by Méta de Choc document family isolation, victim-blaming ("physical stiffness reflects unresolved emotional guilt"), food or sleep deprivation, financial exploitation, and sexual abuse.
+The most severe hazard involves **sectarian drift and coercive abuse** inside closed spiritual currents (*kundalini* groups, tantric circles, or retreats centered on charismatic gurus). Official MIVILUDES reports document family isolation, victim-blaming ("physical stiffness reflects unresolved emotional guilt"), food or sleep deprivation, financial exploitation, and sexual abuse; these patterns are further illustrated by documentary accounts and critical summaries (CERBER, Méta de Choc).
 
 For safe practice, stick to secular classes framed frankly as physical exercise and relaxation, adapted to your joint capacity, free of spiritual pressure or medical cure promises.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - Wieland LS, Skoetz N, Pilkington K, Vempati R, D'Adamo CR, Berman BM. *Yoga for chronic non-specific low back pain*. Cochrane Database of Systematic Reviews 2022, Issue 11, `CD010671.pub3`. PMID: `36398843`. DOI: `10.1002/14651858.CD010671.pub3`. [PMC9673466 text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673466/).
 - National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (updated 2020). [NICE guidance](https://www.nice.org.uk/guidance/ng59).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Yoga des yeux : circulez, y'a rien à voir...*](https://www.afis.org/Yoga-des-yeux-circulez-y-a-rien-a-voir) (2019).
 - **La Tronche en Biais :** Acermendax, [*Pseudosciences dans le monde de l'enseignement*](https://menace-theoriste.fr/pseudosciences-dans-le-monde-de-lenseignement-un-temoignage/) (2023).

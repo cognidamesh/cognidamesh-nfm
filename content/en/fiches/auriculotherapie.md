@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Ear-point stimulation based on an inverted-fetus map: ineffective for smoking cessation and addictions, with insufficient evidence for pain or anxiety."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -49,7 +49,7 @@ The primary public evaluation remains the 2013 Inserm report commissioned by the
 
 Findings on tobacco and substance cessation are clear: available trials are either negative or too methodologically compromised to interpret favorably. Across pain and functional complaints, Inserm found major weaknesses in nearly every study—small sample sizes, unblinded practitioners, inconsistent point selection, and inadequate sham controls. While three small trials suggested an adjunctive benefit for peri-operative pain and three for pre-operative anxiety, those preliminary findings fall well short of establishing clinical efficacy or validating ear somatotopy.
 
-Widely cited earlier work, such as David Alimi's 2003 trial on cancer-related neuropathic pain, has drawn detailed methodological criticism—for example in *Science et pseudo-sciences*—highlighting randomization, inclusion, and blinding flaws that preclude reliable conclusions.
+Widely cited earlier work, such as David Alimi's 2003 trial on cancer-related neuropathic pain, has drawn detailed methodological criticism—summarized for general readers in *Science et pseudo-sciences* (AFIS)—highlighting randomization, inclusion, and blinding flaws consistent with Inserm's 2013 institutional review that preclude reliable conclusions.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
@@ -63,13 +63,15 @@ Key warning signs include:
 - Combining ear stimulation with pulse-reading rituals, "electromagnetic frequencies," or unvalidated electrical point-finders;
 - Guarantees of effortless smoking cessation or resolution of chronic disease within one or two sessions.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2013)** — [*Évaluation de l'efficacité de la pratique de l'auriculothérapie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lauriculotherapie-2013/) (full thematic report available on the official Inserm page).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: [*Vrai et faux placebo*](https://www.afis.org/Vrai-et-faux-placebo) (2005, methodological review of the Alimi trial); Gilbert Lagrue, [*Sevrage tabagique et pseudo-sciences*](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences) (2004); [*Ésotérisme et New Age au « congrès mondial de l'hypnose » à Paris*](https://www.afis.org/Esoterisme-et-New-Age-au-congres-mondial-de-l-hypnose-a-Paris) (2015).
 - **La Tronche en Biais**: Acermendax, [*Médecines complémentaires à l'Université : une conférence en pleine dérive*](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/) (2025).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Injections sous-cutanées de sérum salin, vitamines ou EDTA : dénuée de fondement biologique, déconseillée par l'Académie de médecine et sanctionnée par les Ordres et le Conseil d'État."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 8
@@ -41,7 +41,7 @@ En France, la réponse institutionnelle et disciplinaire est particulièrement n
 
 - **Académie nationale de médecine (5 octobre 2021) :** dans un avis officiel, l'Académie conclut que l'hydrotomie percutanée n'est « ni scientifiquement fondée ni cliniquement évaluée » et en déconseille formellement l'utilisation par les professionnels de santé.
 - **Volet infirmiers (CNOI et Conseil d'État, 2023) :** par décision du **11 mai 2023**, la chambre disciplinaire nationale du Conseil national de l'Ordre des infirmiers (CNOI) a sanctionné des infirmiers pratiquant l'hydrotomie percutanée au titre de leurs obligations déontologiques (articles R. 4312-1 et suivants du Code de la santé publique), retenant que la pratique expose les patients à un risque injustifié, même sur prescription médicale. Par décision de non-admission partielle **n° 475857 du 10 octobre 2023**, le Conseil d'État a rendu ces sanctions disciplinaires définitives.
-- **Volet médecins (Ordre des médecins, 2023) :** pour les médecins, le Code de la santé publique interdit de proposer aux malades un remède ou un procédé insuffisamment éprouvé comme salutaire ou sans danger (article R. 4127-39 CSP). Dans ce cadre, *Le Quotidien du Médecin* a rapporté en 2023 une sanction disciplinaire de radiation visant le Dr Bernard Guez (sans qu'un caractère définitif de cette décision soit établi par les sources publiques consultées).
+- **Volet médecins (Ordre des médecins, 2023) :** pour les médecins, le Code de la santé publique interdit de proposer aux malades un remède ou un procédé insuffisamment éprouvé comme salutaire ou sans danger (article R. 4127-39 CSP). Dans ce cadre, la presse médicale professionnelle (*Le Quotidien du Médecin*) a rapporté en 2023 une sanction disciplinaire de radiation visant le Dr Bernard Guez (sans qu'un caractère définitif de cette décision soit établi par les sources publiques consultées).
 
 ## 4. État des preuves cliniques
 
@@ -64,14 +64,16 @@ Signaux d'alerte :
 - Séances facturées en série malgré l'avis négatif de l'Académie de médecine et les sanctions confirmées par le Conseil d'État ;
 - Proposition de soins infirmiers d'hydrotomie sur prescription médicale malgré l'interdiction déontologique rappelée par l'Ordre des infirmiers.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
-- **Académie nationale de médecine (5 octobre 2021)** — Avis sur l'hydrotomie percutanée (cité et analysé dans la synthèse juridique [MACSF](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
+- **Académie nationale de médecine (5 octobre 2021)** — Avis officiel sur l'hydrotomie percutanée (cité via un relais juridique secondaire de la [MACSF](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
 - **Conseil d'État (10 octobre 2023)** — [*Décision n° 475857*](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-10-10/475857) (non-admission partielle du pourvoi rendant définitives les sanctions disciplinaires de la chambre disciplinaire nationale du CNOI du 11 mai 2023).
-- **Presse médicale (2023)** — [*L'Ordre des médecins radie le créateur de l'hydrotomie percutanée*](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee), *Le Quotidien du Médecin*.
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
 
-- *Note documentaire :* aucune fiche ni article consacré spécifiquement à l'hydrotomie percutanée n'a été recensé à ce jour auprès de l'AFIS, de La Tronche en Biais, de Méta de Choc, du Cercle du bien-être rationnel (CERBER) ou de Richard Monvoisin / CORTECS. La présente évaluation s'appuie intégralement sur les sources académiques, ordinales et juridictionnelles primaires citées ci-dessus.
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+
+- **Relais de presse médicale professionnelle secondaire (2023) :** [*L'Ordre des médecins radie le créateur de l'hydrotomie percutanée*](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee), *Le Quotidien du Médecin*.
+- *Note documentaire :* aucune ressource monographique dédiée à cette pratique n'a été recensée à ce jour sur l'AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) ou Richard Monvoisin / CORTECS. L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.

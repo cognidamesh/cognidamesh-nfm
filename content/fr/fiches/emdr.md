@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Psychothérapie validée dans le trouble de stress post-traumatique ; le rôle spécifique des mouvements oculaires reste débattu et les usages hors trauma manquent de preuves."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 19
@@ -72,16 +72,18 @@ Un autre risque documenté concerne l'emprise relationnelle et la création de *
 
 Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement des yeux comme une technique instantanée effaçant toute souffrance, ou qui associent l'EMDR à des notions ésotériques (« mémoires cellulaires », « physique quantique »).
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Bisson JI, Roberts NP, Andrew M, Cooper R, Lewis C. *Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults*. Cochrane Database of Systematic Reviews 2013, Issue 12, `CD003388.pub4`. PMID : `24338345`. DOI : `10.1002/14651858.CD003388.pub4`. [Résumé Cochrane](https://www.cochrane.org/evidence/CD003388_psychological-therapies-chronic-post-traumatic-stress-disorder-ptsd-adults).
 - National Institute for Health and Care Excellence (NICE). *Post-traumatic stress disorder (`NG116`)*, 2018. [Recommandations NICE](https://www.nice.org.uk/guidance/ng116/chapter/recommendations).
 - Organisation mondiale de la santé (OMS). *Guidelines for the management of conditions that are specifically related to stress*, 2013. [Publication OMS](https://www.who.int/publications/i/item/guidelines-for-the-management-of-conditions-that-are-specifically-related-to-stress).
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose* (volet relatif à l'EMDR et aux psychothérapies encadrées), 2015. [Rapport Inserm](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Nicolas Gauvrit, [*L'EMDR : ça marche... même si on ne bouge pas les yeux !*](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux) (2008) ; Jacques Van Rillaer, [*L'impact psychologique des traumatismes et son traitement*](https://www.afis.org/L-impact-psychologique-des-traumatismes-et-son-traitement) (2011) ; Céline Paeye et Hugues Delmas, [*La PNL et les mouvements oculaires*](https://www.afis.org/La-programmation-neuro-linguistique-et-les-mouvements-oculaires) (2024) ; [*L'évaluation des psychothérapies et les dérives psychothérapeutiques*](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques) (2013).
 - **La Tronche en Biais :** Thomas C. Durand, [*Que vaut vraiment l'EMDR ? [PSNC]*](https://www.youtube.com/watch?v=A2dtPkT1qKg) (2024).

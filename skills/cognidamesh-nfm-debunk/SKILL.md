@@ -4,7 +4,7 @@ description: Use when verifying, fact-checking, or debunking a specific health c
 compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 metadata:
   author: Cognidamesh-NFM
-  version: "1.1.0"
+  version: "1.2.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
 ---
 
@@ -37,10 +37,10 @@ Check biological plausibility (`P0` major implausibility / esoteric basis to `P3
 Respond clearly and concisely in the user's language using these five sections:
 
 1. **Claim examined** — Restate the specific therapeutic claim neutrally and accurately.
-2. **Evidence level & scientific consensus** — State the Cognidamesh-NFM evidence level by indication and summarize what systematic reviews and health authorities (Cochrane, Inserm, HAS, ANSM, ANSES, Prescrire, NICE) cited in the sheet show (distinguishing validated narrow indications, if any, from unsubstantiated extrapolations).
+2. **Evidence level & scientific consensus** — State the Cognidamesh-NFM evidence level by indication and summarize what **Tier 1** systematic reviews and official health authorities (Cochrane, Inserm, HAS, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, *Prescrire*, MIVILUDES) cited in the sheet show (distinguishing validated narrow indications, if any, from unsubstantiated extrapolations).
 3. **Biological plausibility & contextual effects** — Explain clearly why claimed mechanisms conflict with established physics, chemistry, or biology, while distinguishing placebo / contextual effects from specific therapeutic efficacy.
 4. **Documented risks & loss of chance** — Report adverse events, toxicity, contraindications, delayed diagnosis/treatment, financial cost, or sectarian drift documented in the sheet.
-5. **Primary sources & verification link** — Cite the primary references and credited rationalist analyses listed in the sheet and link to `https://nfm.cognidamesh.org/{fr|en}/...`.
+5. **Official sources, primary literature & verification link** — Cite the **Tier 1** official health authorities and primary studies listed in the sheet first and link to `https://nfm.cognidamesh.org/{fr|en}/...`. If referencing **Tier 2** resources (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS), identify them explicitly as reliable secondary sources for science popularization and summarizing scientific knowledge—never as official authorities equivalent in evidentiary authority to HAS.
 
 ## 4. Tone & Guardrails
 

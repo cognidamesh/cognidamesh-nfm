@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Explicitly not recommended for autism by French health authority HAS (2012 and 2026); no controlled evidence for classical long-term analysis, while brief psychodynamic therapies show modest heterogeneous effects."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 22
@@ -67,19 +67,21 @@ Although talk therapy carries no pharmacological toxicity, misdirected psychoana
 
 **Loss of chance** is severe in neurodevelopmental disorders: years spent pursuing analytic interpretations deprive children of timely speech therapy, occupational therapy, and validated behavioral or educational support. In adults, relying solely on analysis for severe psychiatric illnesses (such as bipolar disorder, schizophrenia, severe obsessive-compulsive disorder, or major depression) delays proven medical and cognitive behavioral treatment.
 
-Financial and emotional dependence is another documented hazard when open-ended "interminable analysis" stretches over many years without clear therapeutic goals. Investigations (including La Tronche en Biais, 2025) have also documented sectarian control inside closed analytic circles.
+Financial and emotional dependence is another documented hazard when open-ended "interminable analysis" stretches over many years without clear therapeutic goals. Critical documentary and science-popularization coverage (including La Tronche en Biais, 2025) has also relayed accounts of coercive dynamics inside closed analytic circles.
 
 Be wary of claims that reject neuroscience and statistical evaluation as incompatible with "a different rationality," attribute genetic or neurological conditions to unconscious parental fault, or discourage validated psychiatric or speech-language care.
 
-## Rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - Haute Autorité de Santé (HAS). *Autisme : les nouvelles recommandations pour le nourrisson, l'enfant et l'adolescent*, updated February 12, 2026 ([HAS page](https://www.has-sante.fr/jcms/p_3859897/fr/autisme-les-nouvelles-recommandations-pour-le-nourrisson-l-enfant-et-l-adolescent)) and *2012 Scientific Argumentaire* ([official PDF](https://handicap.gouv.fr/IMG/pdf/argumentaire_autisme_ted_enfant_adolescent_interventions.pdf)).
 - Inserm. *Psychothérapie : Trois approches évaluées*, Collective expertise report, 2004. [Full Inserm PDF](https://ipubli.inserm.fr/bitstream/handle/10608/146/expcol_2004_psychotherapie.pdf).
 - Abbass AA, Kisely SR, Town JM, et al. *Short-term psychodynamic psychotherapies for common mental disorders*. Cochrane Database of Systematic Reviews 2014, Issue 7, `CD004687.pub4`. PMID: `24984083`. DOI: `10.1002/14651858.CD004687.pub4`. [Cochrane summary](https://www.cochrane.org/evidence/CD004687_short-term-psychodynamic-psychotherapies-common-mental-disorders).
 
-### Rationalist and critical analyses
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Jean-Paul Krivine, [*Est-il impossible d'évaluer la psychanalyse ?*](https://www.afis.org/Est-il-impossible-d-evaluer-la-psychanalyse) (2005) and [*Autisme : de la mère « réfrigérateur » aux enfants cobayes*](https://www.afis.org/Autisme-de-la-mere-refrigerateur-aux-enfants-cobayes) (2021); Nicolas Gauvrit, [*Autisme et psychanalyse : une rhétorique d'esquive et de contradiction*](https://www.afis.org/Autisme-et-psychanalyse-une-rhetorique-d-esquive-et-de-contradiction) (2012); Michel Rouzé, [*Les Illusions de la Psychanalyse*](https://www.afis.org/Les-Illusions-de-la-Psychanalyse) (2004).
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026) and [*La Psychanalyse : entre pseudoscience et dérives sectaires*](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/) (2025).

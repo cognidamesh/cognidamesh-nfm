@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Unregulated mechanistic manual method in France: zero randomized clinical trials demonstrate efficacy, and Inserm warns against cervical spine manipulation risks."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
@@ -40,7 +40,7 @@ Collapsing infectious diseases (such as bacterial ear or urinary infections), in
 
 Unlike physiotherapists (regulated health professionals), osteopaths (governed by a 2007 decree), and chiropractors (governed by a 2011 decree), **the title of etiopath holds no state recognition or statutory framework in France**. Private etiopathy schools award institutional diplomas without university accreditation or professional-council oversight.
 
-As investigative reviews have noted, some practitioners obtain an osteopath qualification alongside etiopathy to operate within a regulated framework for spinal thrusts. Yet displaying the etiopath title alone offers no regulatory guarantee of clinical triage.
+As critical science-popularization reviews have noted, some practitioners obtain an osteopath qualification alongside etiopathy to operate within a regulated framework for spinal thrusts. Yet displaying the etiopath title alone offers no regulatory guarantee of clinical triage.
 
 ## 4. State of the clinical evidence
 
@@ -60,13 +60,15 @@ Key warning signs include:
 - Claims to cure ENT, urinary, or gynecological infections manually without medical diagnostics;
 - Rhetoric dismissing conventional medical diagnosis and treatment as merely "masking symptoms."
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: [*Qu'est-ce que l'étiopathie ? (1)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1) and [*(2)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2) (2004); Jean Brissonnet, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de-2330) (2014).
 - **La Tronche en Biais**: Acermendax, [*L'étiopathie, est-ce bien rationnel ?*](https://menace-theoriste.fr/etiopathie/) (2015) and [*Que vaut vraiment l'ETIOPATHIE ?*](https://www.youtube.com/watch?v=A2Bwllq1hzA) (2024).

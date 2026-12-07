@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Méthode psycho-énergétique créée en 1992 associant odeurs d'huiles essentielles et « chakras » : aucun essai clinique ne la valide, et elle diffère de la rééducation olfactive médicale."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 15
@@ -50,20 +50,22 @@ Il est donc **établi** qu'aucun essai clinique rigoureux ne valide l'olfactoth�
 
 1. **Risques respiratoires et allergiques :** bien que les doses inhalées au flacon soient faibles, les composés volatils terpéniques des huiles essentielles peuvent irriter les voies respiratoires, provoquer des céphalées ou déclencher une crise chez les personnes asthmatiques, allergiques ou chez les jeunes enfants (comme le rappellent les bilans de l'ANSES sur les huiles essentielles — voir aussi la fiche [Aromathérapie](/fr/fiches/aromatherapie/)).
 2. **Pertes de chance en santé mentale :** un trouble anxieux sévère, un état dépressif ou un trouble de stress post-traumatique nécessite un diagnostic médical et des prises en charge validées (thérapies cognitivo-comportementales, EMDR, traitements médicamenteux lorsque indiqués). S'en remettre à des séances olfactives énergétiques retarde les soins efficaces.
-3. **Dérives de développement personnel :** plusieurs observateurs de l'esprit critique, dont l'AFIS dans *Gare aux gourous* (2021), soulignent la présence fréquente de ces techniques dans des stages de développement personnel mêlant ésotérisme, régressions émotionnelles non encadrées et promesses de libération psychique rapide.
+3. **Dérives de développement personnel :** plusieurs ressources de vulgarisation scientifique et d'analyse critique (dont l'AFIS dans *Gare aux gourous*, 2021) relèvent la présence fréquente de ces techniques dans des stages de développement personnel mêlant ésotérisme, régressions émotionnelles non encadrées et promesses de libération psychique rapide.
 4. **Signaux rhétoriques à surveiller :** amalgame volontaire entre la rééducation olfactive hospitalière et le rééquilibrage des chakras, ou discours présentant l'odorat comme un outil permettant de contourner toute évaluation clinique.
 
 *Rappel informatif : cette fiche est un document d'information scientifique et ne constitue ni un avis médical ni un diagnostic. En cas de souffrance psychologique ou de trouble de l'odorat, adressez-vous à un médecin ou à un spécialiste ORL.*
 
-## Ressources rationnelles & références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **PubMed (2023)** — *Benefit of inhalation aromatherapy as a complementary treatment for stress and anxiety in a clinical setting – A systematic review*, *Complement Ther Clin Pract*, [PMID 37031643](https://pubmed.ncbi.nlm.nih.gov/37031643/).
 - **PubMed (2023)** — *Anxiety-Reducing Effects of Lavender Essential Oil Inhalation: A Systematic Review*, *Healthcare (Basel)*, [PMID 37998470](https://pubmed.ncbi.nlm.nih.gov/37998470/).
 - **PubMed (2021)** — *A systematic literature review and meta-analysis of the clinical effects of aroma inhalation therapy on sleep problems*, *Medicine (Baltimore)*, [PMID 33655928](https://pubmed.ncbi.nlm.nih.gov/33655928/).
 
-### Éclairages rationnels complémentaires
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*) :** Christine Mourlevat, [*Gare aux gourous*](https://www.afis.org/Gare-aux-gourous) (2021, mention incidente à propos des dérives du développement personnel et des techniques psycho-énergétiques).
 - **La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) et Richard Monvoisin / CORTECS :** aucune ressource monographique dédiée à l'olfactothérapie n'a été recensée sur ces quatre sources à la date de mise à jour.

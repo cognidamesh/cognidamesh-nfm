@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "So-called detox colonic irrigation: autointoxication theory refuted, zero proven clinical benefit, and severe risks of bowel perforation, infection, and electrolyte imbalance."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 9
@@ -61,14 +61,16 @@ Warning signs to watch for:
 - Claims that colon flushing prevents or cures dozens of chronic diseases, autoimmune conditions, or cancer;
 - Invasive sessions offered in wellness spas or non-medical offices without prior medical evaluation.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **Mishori R, Otubu A, Jones AA (2011)** — *The dangers of colon cleansing*, *The Journal of Family Practice*, 60(8):454–457 (PMID: 21814639, [PDF](https://e-lactancia.org/media/papers/ColonLimpieza-FamPrac2011.pdf)).
 - **Green S (1992)** — *A critique of the rationale for cancer treatment with coffee enemas and diet*, *JAMA*, 268(22):3224–3227 (PMID: 1433763).
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*)**: Stéphanie Krafft, [*Cures « détox » : intox !*](https://www.afis.org/Cures-detox-intox) (2015); Valentin Ruggeri, [*Détox : info ou intox ?*](https://www.afis.org/Detox-info-ou-intox) (2024); Geneviève Héry-Arnaud, [*Tests microbiote, science ou pseudo-science ?*](https://www.afis.org/Tests-microbiote-science-ou-pseudo-science) (2023).
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Stimulation mécanique de points cutanés issue de la tradition chinoise : effets contextuels et antalgie modeste possible, sans preuve spécifique des méridiens ni d'efficacité dans les maladies graves."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -62,9 +62,9 @@ Plusieurs signaux doivent alerter avant de consulter :
 - La promesse de soigner une pathologie organique lourde sans bilan médical préalable ni coordination avec le médecin traitant ;
 - L'usage d'un vocabulaire énergétique présenté comme un diagnostic médical (« blocage du Qi », « vide de rein », « déséquilibre du foie »).
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2014)** — [*Évaluation de l'efficacité et de la sécurité de l'acupuncture*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-lacupuncture-2014/).
 - **Cochrane — Mu J, Furlan AD, Lam WY, Hsu MY, Ning Z, Lao L (2020)** — *Acupuncture for chronic nonspecific low back pain*, *Cochrane Database of Systematic Reviews*, CD013814 (PMID : 33306198).
@@ -73,7 +73,9 @@ Plusieurs signaux doivent alerter avant de consulter :
 - **Wechsler ME et al. (2011)** — *Active albuterol or placebo, sham acupuncture, or no intervention in asthma*, *N Engl J Med*, DOI : [`10.1056/NEJMoa1103319`](https://doi.org/10.1056/NEJMoa1103319) (PMID : `21751905`).
 - **Hohenschurz-Schmidt D et al. (2023 & 2024)** — *CoPPS Statement*, *BMJ*, DOI : [`10.1136/bmj-2022-072108`](https://doi.org/10.1136/bmj-2022-072108) (PMID : `37230508`), et *Placebo analgesia in physical and psychological interventions*, *Eur J Pain*, DOI : [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID : `37985188`).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : Valentin Ruggeri, [*L'acupuncture est-elle efficace ?*](https://www.afis.org/L-acupuncture-est-elle-efficace) (2023) ; Simon Singh & Edzard Ernst, [*La vérité sur l'acupuncture*](https://www.afis.org/La-verite-sur-l-acupuncture) (2015) ; Sébastien Point, [*L'acupuncture au laser : un placebo high-tech…*](https://www.afis.org/L-acupuncture-au-laser-un-placebo-high-tech) (2017) ; Jean Brissonnet, [*Acupuncture et effet paillasson*](https://www.afis.org/Acupuncture-et-effet-paillasson) (2011) ; Marc Gozlan, [*Quand l'aiguille d'acupuncture atteint le poumon*](https://www.afis.org/Quand-l-aiguille-d-acupuncture-atteint-le-poumon) (2019).
 - **La Tronche en Biais** : Thomas C. Durand, [*Que vaut vraiment l'ACUPUNCTURE ? -1- (histoire & contexte)*](https://www.youtube.com/watch?v=y7U0rdsdRM0) et [*Que vaut vraiment l'ACUPUNCTURE -2- (les preuves scientifiques)*](https://www.youtube.com/watch?v=zbyvHe1J3CE) (2024) ; [*Cancer, chimiothérapie… et « énergie du foie » : dérive pseudomédicale à l'hôpital de Mercy ?*](https://menace-theoriste.fr/cancer-chimiotherapie-et-energie-du-foie-derive-pseudomedicale-a-lhopital-de-mercy/) (2025).

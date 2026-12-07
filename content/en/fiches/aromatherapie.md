@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Use of chemically concentrated essential oils: narrow symptomatic leads under study, but no proof for severe disease and high poisoning risks in young children."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 12
@@ -18,7 +18,7 @@ Unlike ultra-diluted remedies, essential oils contain concentrated chemical comp
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
 | Targeted symptomatic uses (e.g., enteric-coated peppermint oil for irritable bowel syndrome; minor topical antiseptic use of tea tree oil) | Limited or conflicting evidence | Small to moderate trials suggest modest local or digestive symptom relief, though product standardization and blinding remain inconsistent. |
-| Severe bacterial infections, cancer, autoimmune disorders, or cognitive concentration boost | Scientifically refuted or major hazard / No evidence of specific efficacy | No rigorous trials support curative roles in serious infectious disease or oncology; a 2013 CORTECS controlled experiment on concentration found no effect. |
+| Severe bacterial infections, cancer, autoimmune disorders, or cognitive concentration boost | Scientifically refuted or major hazard / No evidence of specific efficacy | No rigorous clinical trials or health authorities support curative roles in serious infectious disease, oncology, or cognitive concentration (consistent with a negative 2013 controlled university teaching experiment at CORTECS). |
 
 - **Biological plausibility:** hybrid to pharmacologically established (terpenes, phenols, and ketones carry real biochemical activity, yet sweeping clinical claims run well ahead of human proof).
 - **Overall risk profile:** high, given neurological, respiratory, and skin poisonings tracked by poison control centers, especially in young children and pregnant women.
@@ -42,7 +42,7 @@ In France, Article D. 4211-13 of the Public Health Code restricts around fifteen
 Clinical research lags far behind commercial promotion:
 
 - **ANSES toxicovigilance reviews (2020 and 2024):** in *Vigil'ANSES* No. 24 ([December 2024](https://vigilanses.anses.fr/en/node/2157); reference overview on the [ANSES portal](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante)), French poison control centers analyzed more than a thousand symptomatic exposures logged between 2011 and 2021. The agency confirmed frequent skin and mucosal burns, accidental childhood ingestions, neurological events, and respiratory distress from sprays or diffusers, even when used according to label instructions. Earlier, *Vigil'ANSES* No. 14 (2021) flagged poisoning incidents involving tea tree (*Melaleuca*) oil.
-- **Inhalation and cognition trials:** systematic reviews on inhaled oils such as lavender for situational anxiety or sleep report modest short-term relief in subjective scores, but stumble over an unavoidable flaw: participants can smell the oil, making double-blinding nearly impossible. On cognition, a controlled experiment supervised by Richard Monvoisin (Achaintre et al., [CORTECS, 2013](https://cortecs.org/superieur/cours-de-zetetique-autodefense-intellectuelle-quelques-complements/)) found no significant gain in concentration compared with controls.
+- **Inhalation and cognition trials:** systematic reviews on inhaled oils such as lavender for situational anxiety or sleep report modest short-term relief in subjective scores, but stumble over an unavoidable flaw: participants can smell the oil, making double-blinding nearly impossible. On cognition, a controlled university teaching experiment not published in a peer-reviewed journal, supervised by Richard Monvoisin (Achaintre et al., [CORTECS, 2013](https://cortecs.org/superieur/cours-de-zetetique-autodefense-intellectuelle-quelques-complements/), an illustrative secondary resource), found no significant gain in concentration compared with controls.
 - **Infectious disease and oncology:** *in vitro* antibacterial activity does not prove safe bioavailability at effective doses in humans. Essential oils do not replace antibiotics for serious bacterial infections or standard cancer treatments.
 
 It is **established** that essential oils contain potent molecules with documented respiratory, neurological, and skin toxicities (ANSES, ANSM), while broad curative claims lack solid comparative trials. By **inference**, mass-market promotion flips basic pharmacology upside down by pitching unstandardized chemical concentrates as gentle, risk-free remedies. The long-term risk-benefit balance of most non-pharmaceutical oil blends remains **unknown**.
@@ -56,15 +56,17 @@ It is **established** that essential oils contain potent molecules with document
 
 *Informational notice: this sheet is an educational scientific summary and does not constitute medical advice or diagnosis. Consult a physician or pharmacist before using essential oils, especially around children, during pregnancy, or alongside prescribed medication.*
 
-## Rationalist resources & primary references
+## Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
 - **ANSES (2024):** [*Vigil'ANSES No. 24: Essential oils should be used with caution*](https://vigilanses.anses.fr/en/node/2157) (poison control center review 2011–2021), reference dossier [*Huiles essentielles : quels risques pour la santé ?*](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante) (in French), and opinion on domestic sprays and diffusers (request 2018-SA-0145).
 - **ANSM:** [*Médicaments à base de plantes et huiles essentielles*](https://ansm.sante.fr/qui-sommes-nous/notre-perimetre/les-medicaments/p/medicaments-a-base-de-plantes-et-huiles-essentielles) and [decision on terpene derivatives in children](https://archive.ansm.sante.fr/var/ansm_site/storage/original/application/93d26212c7868fc37b1b479b489873c0.pdf).
 - **French Public Health Code:** Article D. 4211-13 (essential oils restricted to pharmacy dispensing).
 
-### Additional rationalist resources (in French)
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS (*Science et pseudo-sciences*):** Valentin Ruggeri, [*Phytothérapie : la santé par les plantes*](https://www.afis.org/Phytotherapie-la-sante-par-les-plantes) (2024); Kévin Moris, [*Tout est chimique dans les produits naturels*](https://www.afis.org/Tout-est-chimique-dans-les-produits-naturels) (2023); Jacques Bolard, [*Pédale douce de l'Académie sur les médecines douces*](https://www.afis.org/Pedale-douce-de-l-Academie-sur-les-medecines-douces) (2014).
 - **La Tronche en Biais:** Acermendax, [*Enquête sur les diplômes universitaires éclatés*](https://menace-theoriste.fr/enquete-sur-les-diplomes-universitaires-eclates/) (2026); Mathieu Repiquet, [*Médoucine : FakeMed et désinformation médicale*](https://menace-theoriste.fr/medoucine-fakemed-et-desinformation-medicale/) (2021).

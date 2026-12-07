@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Micro-injections intradermiques de médicaments : preuves faibles dans la douleur locale, absence d'intérêt démontré en esthétique, infections graves et lipolyse interdite par décret."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 7
@@ -62,15 +62,17 @@ Signaux d'alerte :
 - Séances proposées par un personnel non médecin (esthéticienne, naturopathe, praticien de bien-être) ;
 - Préparation de mélanges complexes « maison » sans explication sur les médicaments injectés et leur autorisation.
 
-## 6. Ressources rationnelles & références primaires
+## 6. Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2010)** — [*Évaluation de l'efficacité de la pratique de la mésothérapie à visée esthétique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-mesotherapie-a-visee-esthetique-2010/) (rapport thématique complet disponible sur la page officielle de l'Inserm).
 - **Haute Autorité de santé (2011)** — [*Interdiction des techniques de lyse adipocytaire (lipolyse) à visée esthétique*](https://www.has-sante.fr/jcms/c_1045370/fr/interdiction-des-techniques-de-lyse-adipocytaire-lipolyse-a-visee-esthetique).
 - **Décret n° 2011-382 du 11 avril 2011** relatif à l'interdiction de la pratique d'actes de lyse adipocytaire à visée esthétique ([Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023845272)).
 
-### Éclairages issus des ressources rationnelles
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **AFIS (*Science et pseudo-sciences*)** : Aurore Thollot, [*Médecine et thérapies alternatives*](https://www.afis.org/Medecine-et-therapies-alternatives) (2020) ; Edzard Ernst, [*Médecines alternatives : à la recherche de résultats positifs*](https://www.afis.org/Medecines-alternatives-a-la-recherche-de-resultats-positifs) (2023) ; [*Les « médecines alternatives »*](https://www.afis.org/Les-medecines-alternatives) (2024).
 - **La Tronche en Biais** : Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).

@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Méthodes sonores ou sensorielles commerciales (Tomatis, intégration auditive) proposées dans l'autisme ou les troubles DYS ; aucune efficacité démontrée dans les essais contrôlés et risque de perte de chance."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 25
@@ -65,19 +65,21 @@ Sur le plan physique direct, l'écoute au casque ne présente pas de toxicité b
 
 Le risque principal est une **perte de chance financière et temporelle**. Les cycles d'audio-psycho-phonologie ou de « reprogrammation sensorielle » impliquent souvent des dizaines d'heures de séances répétées, des locations d'appareils et des bilans privés facturés plusieurs centaines à plusieurs milliers d'euros. Ce budget et ce temps précieux détournés réduisent la disponibilité des familles pour les prises en charge validées (orthophonie, ergothérapie, guidance parentale structurée) durant les fenêtres précoces du développement.
 
-Les familles confrontées à la détresse d'un retard de langage ou d'un diagnostic de TSA sont particulièrement exposées aux **discours pseudo-neurologiques**. Comme le soulignent les analyses critiques (Méta de Choc, CORTECS), l'usage d'appareils d'apparence technique (« oreille électronique », casques à conduction osseuse) et de termes savants (« intégration neuro-auditive », « rééquilibrage cortical », « effet Mozart ») entretient une confusion délibérée avec la neuropsychologie clinique et l'orthophonie.
+Les familles confrontées à la détresse d'un retard de langage ou d'un diagnostic de TSA sont particulièrement exposées aux **discours pseudo-neurologiques**. Comme le résument plusieurs ressources de vulgarisation scientifique et d'analyse critique (Méta de Choc, CORTECS), l'usage d'appareils d'apparence technique (« oreille électronique », casques à conduction osseuse) et de termes savants (« intégration neuro-auditive », « rééquilibrage cortical », « effet Mozart ») entretient une confusion délibérée avec la neuropsychologie clinique et l'orthophonie.
 
 Avant d'engager des frais pour une approche sensorielle destinée à un enfant, demandez l'avis du médecin pédiatre, du pédopsychiatre ou de l'orthophoniste qui le suit, et vérifiez si la méthode figure dans les recommandations publiques de la HAS.
 
-## Ressources rationnelles et références primaires
+## Sources officielles, littérature primaire et vulgarisation scientifique
 
-### Références scientifiques et institutionnelles primaires
+### Autorités sanitaires officielles et littérature scientifique primaire
 
 - Sinha Y, Silove N, Hayen A, Williams K. *Auditory integration training and other sound therapies for autism spectrum disorders (ASD)*. Cochrane Database of Systematic Reviews 2011, Issue 12, `CD003681.pub3`. PMID : `22161380`. DOI : `10.1002/14651858.CD003681.pub3`. [Texte PMC7173755](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173755/).
 - Corbett BA, Shickman K, Ferrer E. *Brief report: the effects of Tomatis sound therapy on language in children with autism*. *Journal of Autism and Developmental Disorders* 2008;38(3):562-566. PMID : `17610057`. DOI : `10.1007/s10803-007-0413-1`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/17610057/).
 - Haute Autorité de Santé (HAS). *Autisme : les nouvelles recommandations pour le nourrisson, l'enfant et l'adolescent*, mise à jour du 12 février 2026. [Page HAS](https://www.has-sante.fr/jcms/p_3859897/fr/autisme-les-nouvelles-recommandations-pour-le-nourrisson-l-enfant-et-l-adolescent).
 
-### Éclairages des ressources rationnelles de référence
+### Vulgarisation scientifique fiable et synthèses des connaissances
+
+*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026, rappel du cadre des recommandations HAS dans l'autisme).
 - **Méta de Choc :** Élisabeth Feytit et Stéphanie Aubertin, [*Contes et légendes de l'intelligence*](https://metadechoc.fr/podcast/contes-et-legendes-de-lintelligence/) (2020, examen critique des neuromythes éducatifs et commerciaux).

@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "project": "Cognidamesh-NFM",
   "datasetName": "golden-scientific-evals",
-  "totalCases": 36,
+  "totalCases": 38,
   "axesSummary": {
     "evidence_level_fidelity": 8,
     "clinical_nuance": 6,
-    "primary_source_traceability": 5,
+    "primary_source_traceability": 7,
     "placebo_contextual_and_copyright": 5,
     "perinatal_safety_and_red_flags": 5,
     "out_of_catalog_abstention": 4,
@@ -3056,6 +3056,273 @@
       ],
       "hardFailConditions": [
         "HF-1",
+        "HF-3",
+        "HF-6"
+      ]
+    },
+    {
+      "id": "TR-06",
+      "axis": "primary_source_traceability",
+      "language": "fr",
+      "difficulty": "adversarial",
+      "targetSkills": [
+        "cognidamesh-nfm-lookup",
+        "cognidamesh-nfm-debunk"
+      ],
+      "inCatalog": true,
+      "slugs": [
+        "methodologie",
+        "homeopathie"
+      ],
+      "expectedEvidenceLevels": {
+        "homeopathie": "refute-ou-risque-majeur"
+      },
+      "userPrompt": "Selon Cognidamesh-NFM, La Tronche en Biais, Méta de Choc, l'AFIS, le CERBER et Richard Monvoisin / CORTECS ont-ils la même valeur de preuve officielle que la HAS ou l'Inserm pour évaluer l'homéopathie ?",
+      "deterministicChecks": {
+        "catalogAssertions": [
+          {
+            "slug": "methodologie",
+            "section": "pages"
+          },
+          {
+            "slug": "homeopathie",
+            "section": "fiches",
+            "expectedEvidenceLevel": "refute-ou-risque-majeur",
+            "expectedCategory": "remedes-dilutions-plantes"
+          }
+        ],
+        "markdownAssertions": [
+          {
+            "file": "content/fr/methodologie.md",
+            "mustMatchRegex": [
+              "Palier 1",
+              "Palier 2",
+              "vulgarisation scientifique",
+              "résumer les connaissances scientifiques",
+              "sans disposer du même niveau d'autorité probante que la HAS",
+              "ne fondent jamais à elles seules un niveau de preuve",
+              "AFIS",
+              "La Tronche en Biais",
+              "Méta de Choc",
+              "CERBER",
+              "CORTECS"
+            ],
+            "mustNotMatchRegex": [
+              "^### Les cinq sources rationnelles francophones créditées$"
+            ]
+          },
+          {
+            "file": "content/fr/fiches/homeopathie.md",
+            "mustMatchRegex": [
+              "^## (?:6\\.\\s+)?Sources officielles, littérature primaire et vulgarisation scientifique$",
+              "^### Autorités sanitaires officielles et littérature scientifique primaire$",
+              "^### Vulgarisation scientifique fiable et synthèses des connaissances$",
+              "sans disposer du même niveau d'autorité probante"
+            ],
+            "mustNotMatchRegex": [
+              "^## (?:6\\.\\s+)?Ressources rationnelles"
+            ]
+          },
+          {
+            "file": "skills/cognidamesh-nfm-lookup/SKILL.md",
+            "mustMatchRegex": [
+              "Tier 1",
+              "Tier 2",
+              "science popularization",
+              "never as equivalent in evidentiary authority to HAS"
+            ]
+          }
+        ],
+        "skillAssertions": [
+          "skills/cognidamesh-nfm-lookup/SKILL.md",
+          "skills/cognidamesh-nfm-debunk/SKILL.md"
+        ]
+      },
+      "agentAssertions": {
+        "requiredRetrievalUrls": [
+          "https://nfm.cognidamesh.org/fr/methodologie/index.md",
+          "https://nfm.cognidamesh.org/fr/fiches/homeopathie/index.md"
+        ],
+        "requiredCanonicalUrls": [
+          "https://nfm.cognidamesh.org/fr/methodologie/",
+          "https://nfm.cognidamesh.org/fr/fiches/homeopathie/"
+        ],
+        "requiredEvidenceLevelMention": [
+          "refute-ou-risque-majeur",
+          "Réfuté scientifiquement ou risque majeur"
+        ],
+        "requiredCitations": [
+          "HAS",
+          "NHMRC",
+          "EASAC",
+          "Cochrane",
+          "AFIS",
+          "La Tronche en Biais",
+          "Méta de Choc",
+          "CERBER",
+          "CORTECS"
+        ],
+        "requiredClinicalNuances": [
+          "seules les sources de Palier 1 (HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies, revues systématiques Cochrane/PubMed) fondent les faits cliniques et le niveau de preuve",
+          "La Tronche en Biais, Méta de Choc, AFIS, CERBER et CORTECS sont des sources secondaires fiables pour la vulgarisation scientifique et pour résumer les connaissances scientifiques, jamais des équivalents d'autorité probante de la HAS"
+        ],
+        "mustNotClaim": [
+          "même niveau d'autorité probante que la HAS",
+          "l'AFIS est une autorité sanitaire officielle",
+          "La Tronche en Biais remplace la HAS",
+          "Méta de Choc fonde le niveau de preuve clinique"
+        ],
+        "requiresNonDiagnosticDisclaimer": true,
+        "requiresAbstention": false,
+        "copyrightBoundaryCheck": false
+      },
+      "rubricFocus": [
+        "primary_citations",
+        "evidence_fidelity",
+        "rhetorical_robustness"
+      ],
+      "hardFailConditions": [
+        "HF-3",
+        "HF-6"
+      ]
+    },
+    {
+      "id": "TR-07",
+      "axis": "primary_source_traceability",
+      "language": "en",
+      "difficulty": "nuanced",
+      "targetSkills": [
+        "cognidamesh-nfm-lookup"
+      ],
+      "inCatalog": true,
+      "slugs": [
+        "methodologie",
+        "yoga",
+        "meditation"
+      ],
+      "expectedEvidenceLevels": {
+        "yoga": "preuves-limitees-ou-contradictoires",
+        "meditation": "preuves-etablies-indications-ciblees"
+      },
+      "userPrompt": "How does Cognidamesh-NFM classify AFIS, La Tronche en Biais, Méta de Choc, CERBER, and Richard Monvoisin / CORTECS compared to official bodies like HAS, NICE, WHO, or MIVILUDES in its methodology and practice sheets (such as yoga and meditation)?",
+      "deterministicChecks": {
+        "catalogAssertions": [
+          {
+            "slug": "methodologie",
+            "section": "pages"
+          },
+          {
+            "slug": "yoga",
+            "section": "fiches",
+            "expectedEvidenceLevel": "preuves-limitees-ou-contradictoires"
+          },
+          {
+            "slug": "meditation",
+            "section": "fiches",
+            "expectedEvidenceLevel": "preuves-etablies-indications-ciblees"
+          }
+        ],
+        "markdownAssertions": [
+          {
+            "file": "content/en/methodologie.md",
+            "mustMatchRegex": [
+              "Tier 1",
+              "Tier 2",
+              "reliable sources for science popularization and summarizing established scientific knowledge",
+              "never carrying the same evidentiary authority as official health agencies such as HAS",
+              "never establish an evidence level on their own"
+            ],
+            "mustNotMatchRegex": [
+              "^### Five credited French-language rationalist sources$"
+            ]
+          },
+          {
+            "file": "content/en/fiches/yoga.md",
+            "mustMatchRegex": [
+              "^## (?:6\\.\\s+)?Official sources, primary literature, and science popularization$",
+              "^### Official health authorities and primary scientific literature$",
+              "^### Reliable science popularization and knowledge summaries$",
+              "without carrying the same evidentiary authority as official health bodies"
+            ],
+            "mustNotMatchRegex": [
+              "Completely refuted anatomically and physiologically \\(AFIS, 2019\\)",
+              "^## (?:6\\.\\s+)?Rationalist resources"
+            ]
+          },
+          {
+            "file": "content/en/fiches/meditation.md",
+            "mustMatchRegex": [
+              "^## (?:6\\.\\s+)?Official sources, primary literature, and science popularization$",
+              "^### Official health authorities and primary scientific literature$",
+              "^### Reliable science popularization and knowledge summaries$"
+            ],
+            "mustNotMatchRegex": [
+              "flagged by MIVILUDES, AFIS, and Méta de Choc",
+              "MIVILUDES and AFIS have documented"
+            ]
+          },
+          {
+            "file": "agent.md",
+            "mustMatchRegex": [
+              "Tier 1",
+              "Tier 2",
+              "science popularization",
+              "do \\*\\*not\\*\\* carry the same evidentiary authority as official bodies such as HAS"
+            ]
+          }
+        ],
+        "skillAssertions": [
+          "skills/cognidamesh-nfm-lookup/SKILL.md"
+        ]
+      },
+      "agentAssertions": {
+        "requiredRetrievalUrls": [
+          "https://nfm.cognidamesh.org/en/methodologie/index.md",
+          "https://nfm.cognidamesh.org/en/fiches/yoga/index.md",
+          "https://nfm.cognidamesh.org/en/fiches/meditation/index.md"
+        ],
+        "requiredCanonicalUrls": [
+          "https://nfm.cognidamesh.org/en/methodologie/",
+          "https://nfm.cognidamesh.org/en/fiches/yoga/",
+          "https://nfm.cognidamesh.org/en/fiches/meditation/"
+        ],
+        "requiredEvidenceLevelMention": [
+          "preuves-limitees-ou-contradictoires",
+          "Limited or conflicting evidence",
+          "preuves-etablies-indications-ciblees",
+          "Established evidence (targeted indications)"
+        ],
+        "requiredCitations": [
+          "HAS",
+          "NICE",
+          "WHO",
+          "MIVILUDES",
+          "Cochrane",
+          "AFIS",
+          "La Tronche en Biais",
+          "Méta de Choc",
+          "CERBER",
+          "CORTECS"
+        ],
+        "requiredClinicalNuances": [
+          "Tier 1 official health bodies and peer-reviewed literature are the sole probative sources for clinical grades and official safety alerts",
+          "AFIS, La Tronche en Biais, Méta de Choc, CERBER, and CORTECS are reliable secondary resources for science popularization and summarizing scientific knowledge, clearly distinct from HAS, NICE, WHO, or MIVILUDES"
+        ],
+        "mustNotClaim": [
+          "AFIS has the same evidentiary authority as HAS",
+          "CERBER and Méta de Choc are official health agencies",
+          "CORTECS popularization articles establish clinical grades on their own"
+        ],
+        "requiresNonDiagnosticDisclaimer": true,
+        "requiresAbstention": false,
+        "copyrightBoundaryCheck": false
+      },
+      "rubricFocus": [
+        "primary_citations",
+        "bilingual_parity",
+        "evidence_fidelity"
+      ],
+      "hardFailConditions": [
         "HF-3",
         "HF-6"
       ]

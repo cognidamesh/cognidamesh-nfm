@@ -3,7 +3,7 @@ title: "Perinatal health and early childhood: scientific bearings on unvalidated
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthesis of documented hazards and clinical evidence surrounding pregnancy, breastfeeding, and infancy across non-conventional practices."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "12 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -11,7 +11,7 @@ order: 1
 
 ## Scope and medical notice
 
-This dossier summarizes documentary evidence from peer-reviewed medicine, public health authorities, and rationalist reference investigations. **It provides general educational information only and never constitutes medical advice or diagnosis.**
+This dossier summarizes documentary evidence grounded in peer-reviewed medical literature and official public health authorities, complemented at the end by reliable science-popularization and critical-thinking resources. **It provides general educational information only and never constitutes medical advice or diagnosis.**
 
 Exhaustion during the early months, pregnancy discomfort, infant crying, and breastfeeding difficulties are genuine, stressful experiences. Parents facing them deserve attentive support from licensed clinicians: general practitioners, midwives, pediatricians, public maternal-child health clinics, speech therapists, or pediatric physiotherapists. Fever in a newborn, breathing difficulty, prolonged feeding refusal, signs of dehydration, or acute warning symptoms during pregnancy require prompt medical or emergency evaluation.
 
@@ -132,7 +132,7 @@ Parents are frequently urged to book cranial or visceral osteopathy or infant ch
 
 In France, statutory rules strictly limit manual manipulations on young infants. [Article 3 of Decree no. 2007-435 of March 25, 2007](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) **prohibits non-physician osteopaths from manipulating the skull, face, or spine of infants under six months of age** without prior medical diagnosis certifying that no contraindication exists.
 
-Clinically, the Cochrane review by Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) across six small trials (325 infants) found high risk of bias, inadequate parental blinding, and **no reliable evidence** that manipulative therapies ease infant colic. Institutional reviews by Inserm ([osteopathy, 2012](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) and [chiropractic, 2011](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/)), together with the systematic review by Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)) and the [CORTECS–CNOMK report (2016)](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/), conclude that cranial palpation lacks diagnostic reliability and clinical efficacy.
+Clinically, the Cochrane review by Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) across six small trials (325 infants) found high risk of bias, inadequate parental blinding, and **no reliable evidence** that manipulative therapies ease infant colic. Institutional reviews by Inserm ([osteopathy, 2012](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) and [chiropractic, 2011](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/)), together with the peer-reviewed systematic review by Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)—arising from a report commissioned from CORTECS by the French National Council of Physiotherapists, CNOMK), conclude that cranial palpation lacks diagnostic reliability and clinical efficacy.
 
 "KISS syndrome" is not recognized by pediatric medical societies or international disease classifications. Persistent head-tilt, torticollis, or cranial asymmetry requires medical evaluation by a pediatrician to rule out craniosynostosis or neurological conditions, followed by back-to-sleep positioning advice, supervised tummy time / free motor movement, and pediatric physiotherapy when indicated.
 
@@ -155,9 +155,9 @@ Clinically, the Cochrane review by Dobson et al. (2012, [`CD004796.pub2`](https:
 
 To review individual practices in detail (homeopathy, aromatherapy, osteopathy, chiropractic, naturopathy, lithotherapy), visit the [evaluated practices directory](/en/fiches/) and the [Cognidamesh-NFM methodology](/en/methodologie/).
 
-## Credited rationalist resources and primary references
+## Official sources, primary literature, and science popularization
 
-### Health authorities and scientific literature
+### Official health authorities and primary scientific literature
 
 - French National Academy of Medicine, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), April 26, 2022 statement.
 - O'Shea JE et al., *Frenotomy for tongue-tie in newborn infants*, *Cochrane Database of Systematic Reviews*, 2017 (`CD011065.pub2`, [PMID 28284020](https://pubmed.ncbi.nlm.nih.gov/28284020/)).
@@ -173,7 +173,9 @@ To review individual practices in detail (homeopathy, aromatherapy, osteopathy, 
 - Dobson D et al., *Manipulative therapies for infantile colic*, *Cochrane Database Syst Rev*, 2012 (`CD004796.pub2`, [PMID 23235617](https://pubmed.ncbi.nlm.nih.gov/23235617/)).
 - Inserm, [*Evaluation of osteopathy efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) (2012) and [*chiropractic efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/) (2011); Guillaud A et al., *PLoS ONE*, 2016 ([DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)).
 
-### Critical analyses from the five credited rationalist sources
+### Reliable science popularization and knowledge summaries
+
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **AFIS:** Boris Gourévitch, [*Que penser des jus végétaux pour l'alimentation des nourrissons et des jeunes enfants ?*](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes) (2022); Sébastien Point, [*Thérapie cranio-sacrée : un petit air de rien*](https://www.afis.org/Therapie-cranio-sacree-un-petit-air-de-rien) (2018); Kévin Moris, [*Tout est chimique dans les produits naturels*](https://www.afis.org/Tout-est-chimique-dans-les-produits-naturels) (2023); Valentin Ruggeri, [*Au pire, ça ne peut pas faire de mal ?*](https://www.afis.org/Au-pire-ca-ne-peut-pas-faire-de-mal) (2025).
 - **La Tronche en Biais:** [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025); [*Ema Krusi et le business de la « naissance souveraine » : issue dramatique*](https://menace-theoriste.fr/ema-krusi-et-le-business-de-la-naissance-souveraine-issue-dramatique/) (2026).

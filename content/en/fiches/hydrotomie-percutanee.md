@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Subcutaneous saline, vitamin, and EDTA injections: biologically implausible, formally advised against by the French Academy of Medicine, and sanctioned by France's Conseil d'État."
-updated: "2026-12-06"
+updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 8
@@ -41,7 +41,7 @@ French medical and judicial bodies have issued firm rulings against the practice
 
 - **French National Academy of Medicine (5 October 2021):** formally concluded that percutaneous hydrotomy is "neither scientifically grounded nor clinically evaluated" and explicitly advised healthcare professionals against performing it.
 - **Nurses (CNOI and *Conseil d'État*, 2023):** on **11 May 2023**, the national disciplinary chamber of the National Nursing Council (CNOI) sanctioned nurses performing percutaneous hydrotomy under nurses' ethical obligations (Articles R. 4312-1 et seq. of the French Public Health Code), finding that the practice exposes patients to unjustified risk even when prescribed by a physician. By partial non-admission in **Decision No. 475857 of 10 October 2023**, the *Conseil d'État* made those disciplinary sanctions final.
-- **Physicians (Medical Council, 2023):** for physicians, the French Public Health Code prohibits proposing an insufficiently proven remedy or procedure as beneficial or harmless (Article R. 4127-39). In this context, *Le Quotidien du Médecin* reported in 2023 a disciplinary striking-off against Dr Bernard Guez (without public sources confirming whether that ruling became final).
+- **Physicians (Medical Council, 2023):** for physicians, the French Public Health Code prohibits proposing an insufficiently proven remedy or procedure as beneficial or harmless (Article R. 4127-39). In this context, the professional medical press (*Le Quotidien du Médecin*) reported in 2023 a disciplinary striking-off against Dr Bernard Guez (without public sources confirming whether that ruling became final).
 
 ## 4. State of the clinical evidence
 
@@ -64,14 +64,16 @@ Warning signs to watch for:
 - Paid multi-session packages offered despite the Academy of Medicine warning and *Conseil d'État* ruling;
 - Nursing injections performed under medical prescription in defiance of the Nursing Council's explicit warning.
 
-## 6. Rationalist resources & primary references
+## 6. Official sources, primary literature, and science popularization
 
-### Primary scientific and institutional references
+### Official health authorities and primary scientific literature
 
-- **French National Academy of Medicine (5 October 2021)** — Formal opinion on percutaneous hydrotomy (reviewed in [MACSF legal analysis](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
+- **French National Academy of Medicine (5 October 2021)** — Formal opinion on percutaneous hydrotomy (cited via a secondary legal summary by [MACSF](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/hydrotomie-percutanee-pratique-a-eviter)).
 - **Conseil d'État (10 October 2023)** — [*Decision No. 475857*](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-10-10/475857) (partial non-admission making final the disciplinary sanctions issued by the National Nursing Council on 11 May 2023).
-- **Medical press (2023)** — [*L'Ordre des médecins radie le créateur de l'hydrotomie percutanée*](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee), *Le Quotidien du Médecin*.
 
-### Perspectives from rationalist resources
+### Reliable science popularization and knowledge summaries
 
-- *Editorial note:* no dedicated article on percutaneous hydrotomy has been identified to date on AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or CORTECS / Richard Monvoisin. This assessment rests directly on the primary academic, professional, and judicial sources cited above.
+*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+
+- **Secondary professional medical press relay (2023):** [*L'Ordre des médecins radie le créateur de l'hydrotomie percutanée*](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee), *Le Quotidien du Médecin*.
+- *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or CORTECS / Richard Monvoisin. This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.
