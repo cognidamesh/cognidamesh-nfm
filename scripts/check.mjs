@@ -15,7 +15,9 @@ import { assertSafeSegment, parseFrontmatter } from '../src/lib/markdown.mjs';
 const CONTENT_DIR = path.resolve('content');
 const SKILLS_DIR = path.resolve('skills');
 const DIST_DIR = path.resolve('dist');
-const EVALS_DATASETS_DIR = path.resolve('evals/datasets');
+const EVALS_DIR = path.resolve('evals');
+const RECIPES_DIR = path.resolve('recipes');
+const WORKFLOWS_DIR = path.resolve('.github/workflows');
 const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
@@ -167,7 +169,10 @@ export function runChecks() {
     ...walk(path.resolve('scripts'))
       .filter((f) => /\.(m?js)$/.test(f))
       .map((f) => path.join('scripts', f)),
-    ...walk(path.resolve('recipes'), null, path.resolve('recipes'), ['node_modules', '.git', 'results'])
+    ...walk(EVALS_DIR, null, EVALS_DIR, ['node_modules', '.git', 'results'])
+      .filter((f) => /\.(m?js)$/.test(f))
+      .map((f) => path.join('evals', f)),
+    ...walk(RECIPES_DIR, null, RECIPES_DIR, ['node_modules', '.git', 'results'])
       .filter((f) => /\.(m?js)$/.test(f))
       .map((f) => path.join('recipes', f)),
   ];
@@ -188,11 +193,13 @@ export function runChecks() {
     'Makefile',
     ...walk(path.resolve('src')).map((f) => path.join('src', f)),
     ...walk(path.resolve('scripts')).map((f) => path.join('scripts', f)),
-    ...walk(path.resolve('recipes'), null, path.resolve('recipes'), ['node_modules', '.git', 'results']).map((f) =>
+    ...walk(RECIPES_DIR, null, RECIPES_DIR, ['node_modules', '.git', 'results']).map((f) =>
       path.join('recipes', f)
     ),
     ...walk(SKILLS_DIR).map((f) => path.join('skills', f)),
-    ...walk(EVALS_DATASETS_DIR).map((f) => path.join('evals/datasets', f)),
+    ...walk(EVALS_DIR, null, EVALS_DIR, ['node_modules', '.git', 'results']).map((f) =>
+      path.join('evals', f)
+    ),
     ...walk(path.resolve('.github')).map((f) => path.join('.github', f)),
     ...walk(CONTENT_DIR).map((f) => path.join('content', f)),
   ];
@@ -212,6 +219,25 @@ export function runChecks() {
     }
   }
   console.log(`✓ Repository source hygiene scan passed (${repoFilesToScan.length} files, 0 forbidden matches)`);
+
+  // 2b. GitHub Actions workflow presence & baseline safety checks
+  assert(existsSync(WORKFLOWS_DIR), 'Missing .github/workflows directory');
+  for (const requiredWorkflow of ['ci.yml', 'pages.yml', 'live-monitor.yml']) {
+    assert(
+      existsSync(path.join(WORKFLOWS_DIR, requiredWorkflow)),
+      `Missing required workflow .github/workflows/${requiredWorkflow}`
+    );
+  }
+  const workflowFiles = walk(WORKFLOWS_DIR).filter((f) => /\.ya?ml$/i.test(f));
+  assert(workflowFiles.length >= 3, `Expected at least 3 workflow files, found ${workflowFiles.length}`);
+  for (const relWf of workflowFiles) {
+    const wfPath = path.join(WORKFLOWS_DIR, relWf);
+    const wfText = readFileSync(wfPath, 'utf8');
+    assert(wfText.trim().length > 0, `Empty workflow file .github/workflows/${relWf}`);
+    assert(/^\s*permissions:/m.test(wfText), `Workflow .github/workflows/${relWf} must declare permissions`);
+    assert(/^\s*timeout-minutes:/m.test(wfText), `Workflow .github/workflows/${relWf} must declare timeout-minutes`);
+  }
+  console.log(`✓ GitHub Actions workflows verified (${workflowFiles.length} files)`);
 
   // 3. AI Agent guide & Skills source checks (dynamic discovery + Agent Skills contract)
   assert(existsSync('agent.md'), 'Missing root agent.md');

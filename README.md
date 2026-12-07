@@ -15,9 +15,13 @@ Bilingual (French / English) static website for **Cognidamesh-NFM**, an independ
 - `src/style.css`, `src/app.js`, `src/assets/` — Static theme, accessible navigation, instant multi-criteria filter on practices (name/keyword, category, evidence level), AI prompt copy, optional WebMCP tools, and SVG emblems.
 - `build.mjs` — Static site generator (Node.js 22+, `gray-matter`, `marked`) outputting HTML, raw `<route>index.md`, `/llms.txt`, `/api/catalog.json`, and `/skills/` to `dist/`.
 - `scripts/check.mjs` — Automated verification of JS syntax, FR/EN 1:1 parity, frontmatter compliance, content guardrails, AI endpoints, and zero broken internal links in `dist/`.
+- `evals/` & `scripts/run-evals.mjs` — Deterministic evaluation suite covering build reproducibility, endpoints, bilingual parity, skills contracts, WebMCP tools, golden scientific cases, copyright boundaries, and public hygiene.
 - `scripts/run-recipes.mjs` & `recipes/` — Single-source modular QA recipes (`01`..`08`) supporting `--manual` step-by-step guides and automated verification (`npm run test:recipes`).
 - `Makefile` — Self-documented shortcuts (`make help`, `make qa-all`, `make test-recipes`, `make smoke-live`).
-- `.github/workflows/pages.yml` — GitHub Actions workflow deploying `dist/` to GitHub Pages.
+- `.github/workflows/` — GitHub Actions workflows:
+  - `ci.yml` — Automated CI (`build-and-check`, `evals`, `recipes`, `security-hygiene`) on push, PR, and manual dispatch.
+  - `pages.yml` — Hardened deployment to GitHub Pages (gated by `check`, `eval`, and `test:recipes`, plus post-deploy `verify-live` smoke check).
+  - `live-monitor.yml` — Read-only scheduled weekly and manual live smoke check against `https://nfm.cognidamesh.org/`.
 
 ## AI Agent Entry Points
 

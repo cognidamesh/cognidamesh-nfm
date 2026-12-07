@@ -1,0 +1,132 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build-and-check:
+    name: Build & Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check
+
+  evals:
+    name: Deterministic Evals
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run eval
+      - name: Upload evals report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evals-report
+          path: |
+            evals/results/latest.json
+            evals/results/latest.md
+          if-no-files-found: warn
+          retention-days: 14
+
+  recipes:
+    name: Local QA Recipes (01..07)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run test:recipes
+      - name: Upload recipes report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: recipes-report
+          path: |
+            recipes/results/latest.json
+            recipes/results/latest.md
+          if-no-files-found: warn
+          retention-days: 14
+
+  security-hygiene:
+    name: Security & Hygiene
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+      - name: Verify package-lock.json integrity
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const lock = JSON.parse(fs.readFileSync("package-lock.json", "utf8"));
+            if (!lock.lockfileVersion || lock.lockfileVersion < 3) {
+              throw new Error(`Unexpected lockfileVersion: ${lock.lockfileVersion}`);
+            }
+            const bad = [];
+            let checked = 0;
+            for (const [pkgPath, meta] of Object.entries(lock.packages || {})) {
+              if (pkgPath === "") continue;
+              checked += 1;
+              if (!meta.resolved || !meta.resolved.startsWith("https://")) {
+                bad.push(`${pkgPath}: non-https resolved (${meta.resolved})`);
+              }
+              if (!meta.integrity || !/^sha(256|384|512)-/.test(meta.integrity)) {
+                bad.push(`${pkgPath}: missing or weak integrity (${meta.integrity})`);
+              }
+            }
+            if (bad.length > 0) {
+              throw new Error(`Lockfile integrity errors:\n${bad.join("\n")}`);
+            }
+            console.log(`Lockfile integrity OK (v${lock.lockfileVersion}, ${checked} packages)`);
+          '
+          git diff --exit-code package-lock.json
+      - name: Audit npm dependencies (high+)
+        run: npm audit --audit-level=high
+      - name: Run scaffold hygiene and JS syntax checks
+        run: node scripts/check.mjs --scaffold-only
+      - name: Validate workflow YAML syntax
+        run: |
+          python3 -c "import glob, yaml; files=sorted(glob.glob('.github/workflows/*.yml')); assert files; [yaml.safe_load(open(f, encoding='utf-8')) for f in files]; print(f'Validated {len(files)} workflow YAML files')"
+      - name: Publish security & hygiene summary
+        run: |
+          {
+            echo "## Security & Hygiene — PASSED"
+            echo ""
+            echo "- **Lockfile integrity:** \`package-lock.json\` verified (v3+, HTTPS resolved, SHA integrity hashes)"
+            echo "- **Dependency audit:** \`npm audit --audit-level=high\` passed (0 high/critical vulnerabilities)"
+            echo "- **Source hygiene & JS syntax:** \`node scripts/check.mjs --scaffold-only\` passed (0 forbidden patterns)"
+            echo "- **Workflow YAML syntax:** validated via PyYAML"
+          } >> "$GITHUB_STEP_SUMMARY"

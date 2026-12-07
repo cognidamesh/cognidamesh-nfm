@@ -29,6 +29,7 @@ function parseArgs(argv) {
     strict: false,
     baseUrl: null,
     out: path.join(RESULTS_DIR, 'latest.json'),
+    outExplicit: false,
     target: null,
   };
 
@@ -49,6 +50,7 @@ function parseArgs(argv) {
       i += 1;
     } else if (token === '--out' && argv[i + 1]) {
       args.out = path.resolve(argv[i + 1]);
+      args.outExplicit = true;
       i += 1;
     } else if (token === '--help' || token === '-h') {
       printUsage();
@@ -285,6 +287,27 @@ function formatMarkdownSummary(report) {
     );
   }
   lines.push('');
+
+  if (report.recipes.length === 1) {
+    const single = report.recipes[0];
+    lines.push('### Step details', '', '| Step | Status | Duration | Detail |', '|---|---|---:|---|');
+    const warnings = [];
+    for (const s of single.steps) {
+      const detailText = (s.error ? `Error: ${s.error}` : s.detail || 'OK').replace(/\|/g, '\\|');
+      lines.push(`| \`${s.id}\` | ${s.status} | ${s.durationMs} ms | ${detailText} |`);
+      for (const w of s.warnings || []) {
+        warnings.push(`${s.id}: ${w}`);
+      }
+    }
+    lines.push('');
+    if (warnings.length > 0) {
+      lines.push('### Warnings', '');
+      for (const w of warnings) {
+        lines.push(`- ${w}`);
+      }
+      lines.push('');
+    }
+  }
   return lines.join('\n');
 }
 
@@ -340,6 +363,30 @@ async function main() {
       }
 
       const result = await executeRecipe(recipe, { baseUrl, strict: args.strict });
+      const singleReport = {
+        schemaVersion: '1.0.0',
+        mode: recipe.scope,
+        status: result.status,
+        timestamp: new Date().toISOString(),
+        durationMs: result.durationMs,
+        summary: {
+          totalRecipes: 1,
+          passedRecipes: result.status === 'passed' ? 1 : 0,
+          failedRecipes: result.status === 'passed' ? 0 : 1,
+          totalSteps: result.totalSteps,
+          passedSteps: result.passedSteps,
+          failedSteps: result.failedSteps,
+          warningsCount: result.warningsCount,
+        },
+        recipes: [result],
+      };
+
+      if (args.outExplicit) {
+        writeReport(singleReport, args.out);
+      } else if (process.env.GITHUB_STEP_SUMMARY) {
+        appendFileSync(process.env.GITHUB_STEP_SUMMARY, formatMarkdownSummary(singleReport) + '\n', 'utf8');
+      }
+
       console.log(
         `\nRecipe ${result.id}: ${result.status.toUpperCase()} (${result.passedSteps}/${result.totalSteps} steps, ${result.durationMs}ms)`
       );

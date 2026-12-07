@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -16,7 +14,12 @@ concurrency:
 
 jobs:
   build:
+    name: Build, Check, Eval & Test Recipes
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,16 +29,74 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm run check
+      - run: npm run eval
+      - run: npm run test:recipes
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
   deploy:
+    name: Deploy to GitHub Pages
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  verify-live:
+    name: Verify Live Deployment
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Run post-deploy live smoke test (with propagation retry)
+        shell: bash
+        run: |
+          set -euo pipefail
+          max_attempts=5
+          delay_seconds=15
+          for attempt in $(seq 1 "$max_attempts"); do
+            echo "Live verification attempt ${attempt}/${max_attempts}..."
+            if GITHUB_STEP_SUMMARY="" node scripts/run-recipes.mjs 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org --strict --out recipes/results/verify-live.json; then
+              exit 0
+            fi
+            if [ "$attempt" -lt "$max_attempts" ]; then
+              echo "Live smoke not yet converged; waiting ${delay_seconds}s for Pages propagation..."
+              sleep "$delay_seconds"
+            fi
+          done
+          echo "Post-deploy live smoke failed after ${max_attempts} attempts."
+          exit 1
+      - name: Publish live smoke summary
+        if: always()
+        shell: bash
+        run: |
+          if [ -f recipes/results/verify-live.md ]; then
+            cat recipes/results/verify-live.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload live smoke report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-verify-live-report
+          path: |
+            recipes/results/verify-live.json
+            recipes/results/verify-live.md
+          if-no-files-found: warn
+          retention-days: 14
