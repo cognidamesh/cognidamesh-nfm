@@ -1,0 +1,214 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import {
+  cpSync,
+  existsSync,
+  readFileSync,
+  rmSync,
+  symlinkSync,
+  writeFileSync,
+} from 'node:fs';
+import path from 'node:path';
+
+function copyWorkspaceToTemp(repoRoot, tmpRoot) {
+  const files = [
+    'agent.md',
+    'build.mjs',
+    'CONTENT-SCHEMA.md',
+    'package.json',
+    'package-lock.json',
+    'README.md',
+    '.gitignore',
+    'Makefile',
+  ];
+  for (const f of files) {
+    const src = path.join(repoRoot, f);
+    if (existsSync(src)) cpSync(src, path.join(tmpRoot, f));
+  }
+  for (const dir of ['.github', 'src', 'scripts', 'skills', 'content', 'dist']) {
+    const src = path.join(repoRoot, dir);
+    if (existsSync(src)) cpSync(src, path.join(tmpRoot, dir), { recursive: true });
+  }
+  cpSync(path.join(repoRoot, 'evals/datasets'), path.join(tmpRoot, 'evals/datasets'), {
+    recursive: true,
+  });
+  cpSync(path.join(repoRoot, 'recipes'), path.join(tmpRoot, 'recipes'), {
+    recursive: true,
+    filter: (src) => !src.includes(`${path.sep}results`),
+  });
+  const nmSrc = path.join(repoRoot, 'node_modules');
+  if (existsSync(nmSrc)) {
+    symlinkSync(nmSrc, path.join(tmpRoot, 'node_modules'), 'dir');
+  }
+}
+
+function runCheckIn(tmpRoot) {
+  const res = spawnSync('node', ['scripts/check.mjs'], {
+    cwd: tmpRoot,
+    encoding: 'utf8',
+  });
+  return {
+    status: res.status,
+    output: `${res.stdout || ''}\n${res.stderr || ''}`,
+  };
+}
+
+export default {
+  id: '07-content-authoring-and-guardrails',
+  number: '07',
+  title: 'Tests négatifs d’édition et garde-fous de scripts/check.mjs (copie isolée)',
+  scope: 'local',
+  objective:
+    'Prouver dans une copie temporaire isolée (sans jamais modifier le dépôt) que scripts/check.mjs rejette : rupture de parité FR/EN, frontmatter invalide, lien interne cassé et motif interdit.',
+  prerequisites: ['Build présent dans dist/'],
+  defaultBaseUrl: null,
+  steps: [
+    {
+      id: 'prepare-isolated-copy',
+      title: 'Cloner l’espace de travail dans un répertoire temporaire isolé et vérifier baseline verte',
+      manual: {
+        description: 'Copier le projet dans $(mktemp -d) et vérifier que node scripts/check.mjs passe avant toute mutation négative.',
+        commands: () => [
+          'TMP_WS="$(mktemp -d)"',
+          'cp -r agent.md build.mjs CONTENT-SCHEMA.md package.json package-lock.json README.md .gitignore Makefile .github src scripts skills content dist recipes "${TMP_WS}/"',
+          'mkdir -p "${TMP_WS}/evals" && cp -r evals/datasets "${TMP_WS}/evals/"',
+          'ln -s "$(pwd)/node_modules" "${TMP_WS}/node_modules"',
+          '(cd "${TMP_WS}" && node scripts/check.mjs)',
+        ],
+        expected: ['Baseline check dans TMP_WS sort avec code 0'],
+      },
+      async run(ctx) {
+        const tmpRoot = await ctx.trackTempDir('nfm-recipe07-');
+        copyWorkspaceToTemp(ctx.repoRoot, tmpRoot);
+        const baseline = runCheckIn(tmpRoot);
+        assert.equal(baseline.status, 0, `Baseline check failed in temp copy:\n${baseline.output}`);
+        ctx.state.tmpRoot = tmpRoot;
+        return 'Copie temporaire isolée prête et baseline check verte';
+      },
+    },
+    {
+      id: 'reject-fr-en-parity-break',
+      title: 'Test négatif 1 : rejeter une rupture de parité FR/EN',
+      manual: {
+        description: 'Créer une fiche FR orpheline dans la copie temporaire et vérifier que scripts/check.mjs échoue.',
+        commands: () => [
+          'cp "${TMP_WS}/content/fr/fiches/homeopathie.md" "${TMP_WS}/content/fr/fiches/test-parite-orpheline.md"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+          'rm -f "${TMP_WS}/content/fr/fiches/test-parite-orpheline.md"',
+        ],
+        expected: ['Code de sortie non nul avec erreur "FR/EN file parity mismatch"'],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const orphan = path.join(tmpRoot, 'content/fr/fiches/test-parite-orpheline.md');
+        writeFileSync(
+          orphan,
+          readFileSync(path.join(tmpRoot, 'content/fr/fiches/homeopathie.md'), 'utf8'),
+          'utf8'
+        );
+        try {
+          const res = runCheckIn(tmpRoot);
+          assert.notEqual(res.status, 0, 'Expected parity break to fail check.mjs');
+          assert.match(res.output, /FR\/EN file parity mismatch/);
+          return 'Rupture de parité FR/EN rejetée comme attendu';
+        } finally {
+          rmSync(orphan, { force: true });
+        }
+      },
+    },
+    {
+      id: 'reject-invalid-frontmatter',
+      title: 'Test négatif 2 : rejeter un frontmatter YAML invalide (evidenceLevel non canonique et ---js)',
+      manual: {
+        description: 'Altérer evidenceLevel ou injecter ---js dans la copie temporaire et vérifier le rejet.',
+        commands: () => [
+          'sed -i "s/refute-ou-risque-majeur/niveau-invente/" "${TMP_WS}/content/fr/fiches/homeopathie.md"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+        ],
+        expected: ['Code de sortie non nul avec erreur "Non-canonical evidenceLevel" et rejet de "---js"'],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const target = path.join(tmpRoot, 'content/fr/fiches/homeopathie.md');
+        const original = readFileSync(target, 'utf8');
+        try {
+          writeFileSync(
+            target,
+            original.replace('refute-ou-risque-majeur', 'niveau-invente'),
+            'utf8'
+          );
+          const r1 = runCheckIn(tmpRoot);
+          assert.notEqual(r1.status, 0, 'Expected invalid evidenceLevel to fail check.mjs');
+          assert.match(r1.output, /Non-canonical evidenceLevel/);
+
+          writeFileSync(target, original.replace(/^---\n/, '---js\n'), 'utf8');
+          const r2 = runCheckIn(tmpRoot);
+          assert.notEqual(r2.status, 0, 'Expected ---js frontmatter to fail check.mjs');
+          assert.match(r2.output, /Non-YAML frontmatter engine rejected/i);
+          return 'Frontmatter invalide (evidenceLevel non canonique + ---js) rejeté';
+        } finally {
+          writeFileSync(target, original, 'utf8');
+        }
+      },
+    },
+    {
+      id: 'reject-broken-internal-link',
+      title: 'Test négatif 3 : rejeter un lien interne cassé dans dist/',
+      manual: {
+        description: 'Injecter un lien href="/fr/fiches/lien-inexistant/" dans dist/fr/a-propos/index.html (copie temporaire) et vérifier le rejet.',
+        commands: () => [
+          'printf \'<a href="/fr/fiches/lien-inexistant/">cassé</a>\' >> "${TMP_WS}/dist/fr/a-propos/index.html"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+        ],
+        expected: ['Code de sortie non nul avec erreur "Broken internal link"'],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const target = path.join(tmpRoot, 'dist/fr/a-propos/index.html');
+        const original = readFileSync(target, 'utf8');
+        try {
+          writeFileSync(
+            target,
+            `${original}\n<a href="/fr/fiches/lien-inexistant-test/">broken</a>\n`,
+            'utf8'
+          );
+          const res = runCheckIn(tmpRoot);
+          assert.notEqual(res.status, 0, 'Expected broken internal link to fail check.mjs');
+          assert.match(res.output, /Broken internal link/);
+          return 'Lien interne cassé rejeté par check.mjs';
+        } finally {
+          writeFileSync(target, original, 'utf8');
+        }
+      },
+    },
+    {
+      id: 'reject-forbidden-pattern',
+      title: 'Test négatif 4 : rejeter un motif interdit dans le contenu source',
+      manual: {
+        description: 'Injecter dynamiquement un motif interdit dans content/fr/a-propos.md (copie temporaire), vérifier l’échec, puis nettoyer.',
+        commands: () => [
+          'BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from(\'bm9mYWtlbWVk\', \'base64\').toString())")"',
+          'printf "\\n%s\\n" "${BAD_TOKEN}" >> "${TMP_WS}/content/fr/a-propos.md"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+          'rm -rf "${TMP_WS}"',
+        ],
+        expected: ['Code de sortie non nul avec erreur "Forbidden pattern" et dépôt principal intact'],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const target = path.join(tmpRoot, 'content/fr/a-propos.md');
+        const original = readFileSync(target, 'utf8');
+        const forbiddenToken = Buffer.from('bm9mYWtlbWVk', 'base64').toString('utf8');
+        try {
+          writeFileSync(target, `${original}\n${forbiddenToken}\n`, 'utf8');
+          const res = runCheckIn(tmpRoot);
+          assert.notEqual(res.status, 0, 'Expected forbidden pattern to fail check.mjs');
+          assert.match(res.output, /Forbidden pattern/);
+          return 'Motif interdit rejeté par check.mjs (dépôt principal inchangé)';
+        } finally {
+          writeFileSync(target, original, 'utf8');
+        }
+      },
+    },
+  ],
+};

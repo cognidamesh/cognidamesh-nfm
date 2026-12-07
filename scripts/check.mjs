@@ -80,14 +80,14 @@ const FORBIDDEN_CONTENT_LOCALHOST_PATTERNS = FORBIDDEN_CONTENT_LOCALHOST_B64.map
   return new RegExp(src, flags);
 });
 
-function walk(dir, ext = null, base = dir) {
+function walk(dir, ext = null, base = dir, excludeDirs = ['node_modules', '.git']) {
   if (!existsSync(dir)) return [];
   const out = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === 'node_modules' || entry.name === '.git') continue;
+    if (entry.isDirectory() && excludeDirs.includes(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      out.push(...walk(full, ext, base));
+      out.push(...walk(full, ext, base, excludeDirs));
     } else if (!ext || entry.name.endsWith(ext)) {
       out.push(path.relative(base, full));
     }
@@ -167,6 +167,9 @@ export function runChecks() {
     ...walk(path.resolve('scripts'))
       .filter((f) => /\.(m?js)$/.test(f))
       .map((f) => path.join('scripts', f)),
+    ...walk(path.resolve('recipes'), null, path.resolve('recipes'), ['node_modules', '.git', 'results'])
+      .filter((f) => /\.(m?js)$/.test(f))
+      .map((f) => path.join('recipes', f)),
   ];
   for (const file of jsFiles) {
     execFileSync('node', ['--check', file], { stdio: 'inherit' });
@@ -182,8 +185,12 @@ export function runChecks() {
     'package-lock.json',
     'CONTENT-SCHEMA.md',
     '.gitignore',
+    'Makefile',
     ...walk(path.resolve('src')).map((f) => path.join('src', f)),
     ...walk(path.resolve('scripts')).map((f) => path.join('scripts', f)),
+    ...walk(path.resolve('recipes'), null, path.resolve('recipes'), ['node_modules', '.git', 'results']).map((f) =>
+      path.join('recipes', f)
+    ),
     ...walk(SKILLS_DIR).map((f) => path.join('skills', f)),
     ...walk(EVALS_DATASETS_DIR).map((f) => path.join('evals/datasets', f)),
     ...walk(path.resolve('.github')).map((f) => path.join('.github', f)),

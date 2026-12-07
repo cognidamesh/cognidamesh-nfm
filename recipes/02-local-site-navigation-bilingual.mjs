@@ -1,0 +1,199 @@
+import assert from 'node:assert/strict';
+import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
+
+const CORE_BILINGUAL_ROUTES = [
+  ['/fr/', '/en/'],
+  ['/fr/fiches/', '/en/fiches/'],
+  ['/fr/dossiers/', '/en/dossiers/'],
+  ['/fr/methodologie/', '/en/methodologie/'],
+  ['/fr/a-propos/', '/en/a-propos/'],
+  ['/fr/confidentialite/', '/en/confidentialite/'],
+  ['/fr/dossiers/perinatalite-petite-enfance/', '/en/dossiers/perinatalite-petite-enfance/'],
+  ['/fr/dossiers/placebo-nocebo-effets-contextuels/', '/en/dossiers/placebo-nocebo-effets-contextuels/'],
+];
+
+export default {
+  id: '02-local-site-navigation-bilingual',
+  number: '02',
+  title: 'Navigation locale bilingue FR/EN, dossiers et bascule de langue',
+  scope: 'local',
+  objective:
+    'Vérifier sur un serveur HTTP local que toutes les routes FR/EN répondent en HTTP 200, avec bascule de langue fonctionnelle, contenu périnatalité et dossier placebo conformes.',
+  prerequisites: ['Build présent dans dist/ (npm run build)'],
+  defaultBaseUrl: null,
+  steps: [
+    {
+      id: 'root-and-localized-homes',
+      title: 'Contrôler accueil racine (/), /fr/ et /en/ (HTTP 200, lang, title, h1)',
+      manual: {
+        description: 'Ouvrir les trois pages d’accueil dans le navigateur ou via curl et vérifier la langue HTML.',
+        urls: (baseUrl) => [`${baseUrl}/`, `${baseUrl}/fr/`, `${baseUrl}/en/`],
+        commands: (baseUrl) => [
+          `for p in / /fr/ /en/; do echo "=== $p ==="; curl -sS -o /dev/null -w "HTTP %{http_code}\\n" "${baseUrl}$p"; done`,
+          `curl -sS "${baseUrl}/fr/" | grep -oE '<html[^>]*>|<h1[^>]*>[^<]*</h1>'`,
+          `curl -sS "${baseUrl}/en/" | grep -oE '<html[^>]*>|<h1[^>]*>[^<]*</h1>'`,
+        ],
+        expected: [
+          'HTTP 200 sur /, /fr/ et /en/',
+          '<html lang="fr"> sur /fr/ et <html lang="en"> sur /en/',
+          'Un <h1> et un <title> non vides sur chaque page',
+        ],
+      },
+      async run(ctx) {
+        const checks = [
+          ['/', 'fr'],
+          ['/fr/', 'fr'],
+          ['/en/', 'en'],
+        ];
+        for (const [route, expectedLang] of checks) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, route));
+          assert.equal(res.status, 200, `Expected 200 on ${route}, got ${res.status}`);
+          const html = await res.text();
+          assert.match(html, new RegExp(`<html[^>]*lang="${expectedLang}"`), `Wrong lang on ${route}`);
+          assert.match(html, /<title>[^<]+<\/title>/, `Missing <title> on ${route}`);
+          assert.match(html, /<h1\b[^>]*>[\s\S]*?<\/h1>/, `Missing <h1> on ${route}`);
+        }
+        return '/, /fr/ et /en/ vérifiés (HTTP 200, lang, title, h1)';
+      },
+    },
+    {
+      id: 'bilingual-core-and-switch',
+      title: 'Parcourir les pages clés FR/EN et vérifier la bascule de langue',
+      manual: {
+        description: 'Tester fiches, dossiers, méthodologie, à propos, confidentialité et vérifier que chaque page FR pointe vers son miroir EN (et inversement).',
+        urls: (baseUrl) => [
+          `${baseUrl}/fr/fiches/`,
+          `${baseUrl}/en/fiches/`,
+          `${baseUrl}/fr/methodologie/`,
+          `${baseUrl}/en/methodologie/`,
+          `${baseUrl}/fr/a-propos/`,
+          `${baseUrl}/fr/confidentialite/`,
+        ],
+        commands: (baseUrl) => [
+          `for p in /fr/fiches/ /en/fiches/ /fr/dossiers/ /en/dossiers/ /fr/methodologie/ /en/methodologie/ /fr/a-propos/ /en/a-propos/ /fr/confidentialite/ /en/confidentialite/; do printf "%-26s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `curl -sS "${baseUrl}/fr/methodologie/" | grep -E 'href="/en/methodologie/"|hreflang="en"'`,
+        ],
+        expected: [
+          'HTTP 200 sur l’ensemble des pages cœur FR et EN',
+          'Chaque page FR contient le lien de bascule vers la route EN exacte et les balises hreflang="fr" / hreflang="en"',
+        ],
+      },
+      async run(ctx) {
+        for (const [frRoute, enRoute] of CORE_BILINGUAL_ROUTES) {
+          const frRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, frRoute));
+          assert.equal(frRes.status, 200, `Expected 200 on ${frRoute}, got ${frRes.status}`);
+          const frHtml = await frRes.text();
+          assert.match(frHtml, /<html[^>]*lang="fr"/, `Expected lang="fr" on ${frRoute}`);
+          assert.equal(
+            frHtml.includes(`href="${enRoute}"`),
+            true,
+            `Missing EN language switch href="${enRoute}" on ${frRoute}`
+          );
+          assert.equal(
+            frHtml.includes('hreflang="fr"') && frHtml.includes('hreflang="en"'),
+            true,
+            `Missing hreflang alternate tags on ${frRoute}`
+          );
+
+          const enRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, enRoute));
+          assert.equal(enRes.status, 200, `Expected 200 on ${enRoute}, got ${enRes.status}`);
+          const enHtml = await enRes.text();
+          assert.match(enHtml, /<html[^>]*lang="en"/, `Expected lang="en" on ${enRoute}`);
+          assert.equal(
+            enHtml.includes(`href="${frRoute}"`),
+            true,
+            `Missing FR language switch href="${frRoute}" on ${enRoute}`
+          );
+          assert.equal(
+            enHtml.includes('hreflang="fr"') && enHtml.includes('hreflang="en"'),
+            true,
+            `Missing hreflang alternate tags on ${enRoute}`
+          );
+        }
+        return `${CORE_BILINGUAL_ROUTES.length} paires FR/EN vérifiées (HTTP 200 + bascule de langue + hreflang)`;
+      },
+    },
+    {
+      id: 'perinatal-and-placebo-dossiers',
+      title: 'Vérifier les dossiers thématiques périnatalité et placebo/nocebo (FR & EN)',
+      manual: {
+        description: 'Vérifier la présence des repères scientifiques primaires et liens bibliographiques officiels dans les deux dossiers.',
+        urls: (baseUrl) => [
+          `${baseUrl}/fr/dossiers/perinatalite-petite-enfance/`,
+          `${baseUrl}/en/dossiers/perinatalite-petite-enfance/`,
+          `${baseUrl}/fr/dossiers/placebo-nocebo-effets-contextuels/`,
+          `${baseUrl}/en/dossiers/placebo-nocebo-effets-contextuels/`,
+        ],
+        commands: (baseUrl) => [
+          `curl -sS "${baseUrl}/fr/dossiers/perinatalite-petite-enfance/" | grep -iE "vitamine K|frénotomie|KISS" | head -n 5`,
+          `curl -sS "${baseUrl}/fr/dossiers/placebo-nocebo-effets-contextuels/" | grep -iE "SAMSON|Hróbjartsson|monvoisin\\.xyz/placebo" | head -n 5`,
+        ],
+        expected: [
+          'Dossier périnatalité : mentionne vitamine K, frénotomie/frenotomy, syndrome de KISS',
+          'Dossier placebo/nocebo : cite les références primaires (Hróbjartsson, SAMSON, Beecher) et les URLs officielles (monvoisin.xyz/placebo/, arenes.fr/livre/la-verite-sur-le-placebo/)',
+        ],
+      },
+      async run(ctx) {
+        const periFr = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/dossiers/perinatalite-petite-enfance/'))).text();
+        const periEn = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/en/dossiers/perinatalite-petite-enfance/'))).text();
+        assert.match(periFr, /vitamine\s*K/i, 'FR perinatal dossier missing vitamin K');
+        assert.match(periFr, /fr[ée]notomie/i, 'FR perinatal dossier missing frenotomy');
+        assert.match(periEn, /vitamin\s*K/i, 'EN perinatal dossier missing vitamin K');
+        assert.match(periEn, /frenotomy/i, 'EN perinatal dossier missing frenotomy');
+
+        for (const route of [
+          '/fr/dossiers/placebo-nocebo-effets-contextuels/',
+          '/en/dossiers/placebo-nocebo-effets-contextuels/',
+        ]) {
+          const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
+          assert.match(html, /Hróbjartsson/i, `${route} missing Hróbjartsson reference`);
+          assert.match(html, /SAMSON/, `${route} missing SAMSON trial reference`);
+          assert.match(html, /Beecher/, `${route} missing Beecher reference`);
+          assert.equal(html.includes('https://www.monvoisin.xyz/placebo/'), true, `${route} missing monvoisin.xyz link`);
+          assert.equal(html.includes('https://arenes.fr/livre/la-verite-sur-le-placebo/'), true, `${route} missing arenes.fr link`);
+        }
+        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets et sourçés';
+      },
+    },
+    {
+      id: 'all-catalog-routes-and-404',
+      title: 'Vérifier HTTP 200 sur les 68 routes du catalogue et HTTP 404 noindex sur route absente',
+      manual: {
+        description: 'Parcourir programmatiquement toutes les routes de /api/catalog.json et tester la page 404.',
+        commands: (baseUrl) => [
+          `curl -sS "${baseUrl}/api/catalog.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log("FR:", d.pages.fr.length, "EN:", d.pages.en.length);'`,
+          `curl -sS -i "${baseUrl}/fr/route-inexistante/" | head -n 12`,
+        ],
+        expected: [
+          '68/68 routes HTML (34 FR + 34 EN) répondent HTTP 200',
+          '/fr/route-inexistante/ répond HTTP 404 avec balise meta robots noindex',
+        ],
+      },
+      async run(ctx) {
+        const catRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/api/catalog.json'));
+        assert.equal(catRes.status, 200, `Expected 200 on /api/catalog.json, got ${catRes.status}`);
+        const catalog = await catRes.json();
+
+        let checked = 0;
+        for (const lang of ['fr', 'en']) {
+          for (const page of catalog.pages[lang]) {
+            const pathPart = new URL(page.url).pathname;
+            const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, pathPart));
+            assert.equal(res.status, 200, `Expected 200 on ${pathPart}, got ${res.status}`);
+            const html = await res.text();
+            assert.match(html, new RegExp(`<html[^>]*lang="${lang}"`), `Wrong lang on ${pathPart}`);
+            checked += 1;
+          }
+        }
+        assert.equal(checked, 68, `Expected 68 catalog routes, checked ${checked}`);
+
+        const notFoundRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/route-inexistante-recipe-check/'));
+        assert.equal(notFoundRes.status, 404, `Expected 404 on nonexistent route, got ${notFoundRes.status}`);
+        const notFoundHtml = await notFoundRes.text();
+        assert.equal(notFoundHtml.includes('noindex'), true, '404 response must include noindex');
+
+        return `${checked}/68 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
+      },
+    },
+  ],
+};

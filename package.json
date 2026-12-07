@@ -12,7 +12,9 @@
     "check": "node scripts/check.mjs",
     "preview": "python3 -m http.server 8080 --directory dist",
     "eval": "node scripts/run-evals.mjs",
-    "eval:llm": "node scripts/run-evals.mjs --live"
+    "eval:llm": "node scripts/run-evals.mjs --live",
+    "recipe": "node scripts/run-recipes.mjs",
+    "test:recipes": "node scripts/run-recipes.mjs --all"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

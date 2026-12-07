@@ -15,6 +15,8 @@ Bilingual (French / English) static website for **Cognidamesh-NFM**, an independ
 - `src/style.css`, `src/app.js`, `src/assets/` — Static theme, accessible navigation, instant multi-criteria filter on practices (name/keyword, category, evidence level), AI prompt copy, optional WebMCP tools, and SVG emblems.
 - `build.mjs` — Static site generator (Node.js 22+, `gray-matter`, `marked`) outputting HTML, raw `<route>index.md`, `/llms.txt`, `/api/catalog.json`, and `/skills/` to `dist/`.
 - `scripts/check.mjs` — Automated verification of JS syntax, FR/EN 1:1 parity, frontmatter compliance, content guardrails, AI endpoints, and zero broken internal links in `dist/`.
+- `scripts/run-recipes.mjs` & `recipes/` — Single-source modular QA recipes (`01`..`08`) supporting `--manual` step-by-step guides and automated verification (`npm run test:recipes`).
+- `Makefile` — Self-documented shortcuts (`make help`, `make qa-all`, `make test-recipes`, `make smoke-live`).
 - `.github/workflows/pages.yml` — GitHub Actions workflow deploying `dist/` to GitHub Pages.
 
 ## AI Agent Entry Points
@@ -31,7 +33,19 @@ Bilingual (French / English) static website for **Cognidamesh-NFM**, an independ
 npm ci
 npm run build
 npm run check
-npm run preview   # serves dist/ locally on http://localhost:8080
+npm run eval
+npm run test:recipes   # automated local QA suite (recipes 01..07)
+npm run recipe -- --list
+npm run recipe -- 02 --manual
+npm run preview        # serves dist/ locally on http://localhost:8080
+```
+
+Shortcut targets via `Makefile`:
+
+```bash
+make help
+make qa-all
+make smoke-live
 ```
 
 Pre-content scaffold check:
