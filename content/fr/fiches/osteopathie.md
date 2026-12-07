@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 4
+nofakemedUrl: "https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM
@@ -83,3 +84,4 @@ Signaux d'alerte à surveiller :
 - **Méta de Choc** : Élisabeth Feytit & Thibault, [*De l'ostéopathie à la spiritualité New Age*](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/) (2019).
 - **Le Cercle du bien-être rationnel (CERBER)** : Fiche dédiée [*Ostéopathie*](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/) et [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
 - **Richard Monvoisin / CORTECS** : Guillaud, Darbois, Pinsault, Monvoisin, *Rapport CORTECS–CNOMK sur l'ostéopathie crânienne* (2016, accessible via [cortecs.org](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/)) ; Richard Monvoisin, [*Les ostéos tombent sur un os*](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/) (2021) et [*Nouvelle revue systématique sur la thérapie ostéopathique cranio-sacrée*](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/) (2024).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Argumentaire : Ostéopathie et chiropraxie sur nofakemed.fr](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/)

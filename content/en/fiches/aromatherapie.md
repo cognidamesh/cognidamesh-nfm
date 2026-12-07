@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 12
+nofakemedUrl: "https://nofakemed.fr/aromatherapie/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -73,3 +74,4 @@ It is **established** that essential oils contain potent molecules with document
 - **Méta de Choc:** Élisabeth Feytit and Manon Lasne, [*MLM ou arnaque pyramidale ?*](https://metadechoc.fr/podcast/mlm-ou-arnaque-pyramidale/) (2026); Élisabeth Feytit and Marie-Ange Barbier, [*Comment le New Age cible les femmes*](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/) (2023).
 - **Le Cercle du bien-être rationnel (CERBER):** analysis of wellness marketing targeting women in [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
 - **Richard Monvoisin / CORTECS:** Achaintre, Brenet, and Fabre (sup. Richard Monvoisin), [*Aromathérapie, Huile Essentielle & « Concentration »*](https://cortecs.org/superieur/cours-de-zetetique-autodefense-intellectuelle-quelques-complements/) (2013); Sohan Tricoire, [*Naturopathie et exercices illégaux de la médecine et de la diététique*](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/) (2023).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/aromatherapie/); [Aromatherapy argument (FR)](https://nofakemed.fr/argumentaire-aromatherapie/)

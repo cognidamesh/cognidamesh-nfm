@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 12
+nofakemedUrl: "https://nofakemed.fr/aromatherapie/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -73,3 +74,4 @@ Il est donc **établi** que les huiles essentielles exercent des effets pharmaco
 - **Méta de Choc :** Élisabeth Feytit et Manon Lasne, [*MLM ou arnaque pyramidale ?*](https://metadechoc.fr/podcast/mlm-ou-arnaque-pyramidale/) (2026) ; Élisabeth Feytit et Marie-Ange Barbier, [*Comment le New Age cible les femmes*](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/) (2023).
 - **Le Cercle du bien-être rationnel (CERBER) :** analyse des discours commerciaux ciblant le bien-être féminin dans [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
 - **Richard Monvoisin / CORTECS :** Achaintre, Brenet et Fabre (dir. Richard Monvoisin), [*Aromathérapie, Huile Essentielle & « Concentration »*](https://cortecs.org/superieur/cours-de-zetetique-autodefense-intellectuelle-quelques-complements/) (2013) ; Sohan Tricoire, [*Naturopathie et exercices illégaux de la médecine et de la diététique*](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/) (2023).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/aromatherapie/) ; [Argumentaire : Aromathérapie](https://nofakemed.fr/argumentaire-aromatherapie/)

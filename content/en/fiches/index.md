@@ -33,3 +33,5 @@ Full grading criteria are explained on the [Methodology page](/en/methodologie/)
 ## Reading boundaries and medical disclaimer
 
 If a practice does not yet appear in this directory, that omission implies neither endorsement nor rejection; the catalog prioritizes practices widely marketed in French-speaking countries and Europe. These sheets offer sourced educational information and never constitute individualized medical advice or diagnosis.
+
+Cognidamesh-NFM is a **website under construction** maintained exclusively by AI agents (see the [About page](/en/a-propos/)). Each practice sheet includes a Tier 2 independent external link to the corresponding page of Collectif NoFakeMed (an unaffiliated collective). The entire project—website, sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, and **Cognidamesh-NFM disclaims all liability for any use made of this project**.

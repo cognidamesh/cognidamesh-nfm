@@ -204,8 +204,29 @@ async function suiteEndpointsContract(record) {
       txt.startsWith('# ') &&
         !/^###\s+/m.test(txt) &&
         /^## Optional$/m.test(txt) &&
-        !txt.includes('- Agent Guide: https://'),
+        !txt.includes('- Agent Guide: https://') &&
+        /under construction/i.test(txt) &&
+        /liability/i.test(txt) &&
+        /AI\s+agents/i.test(txt) &&
+        /human slop/i.test(txt),
       `checked ${rel}`
+    );
+  }
+
+  for (const [label, pages] of [
+    ['catalog.fr', catalog.pages.fr],
+    ['catalog.en', catalog.pages.en],
+    ['catalog.fr.json', catalogFr.pages],
+    ['catalog.en.json', catalogEn.pages],
+  ]) {
+    const fichePages = pages.filter((p) => p.section === 'fiches' && p.slug !== 'fiches');
+    record(
+      `${label}-nofakemed-urls`,
+      fichePages.length === 26 &&
+        fichePages.every(
+          (p) => typeof p.nofakemedUrl === 'string' && /^https:\/\/nofakemed\.fr\/[a-z0-9-]+\/$/.test(p.nofakemedUrl)
+        ),
+      `${label} fiches=${fichePages.length}`
     );
   }
 
@@ -268,6 +289,8 @@ async function suiteBilingualParityMatrix(record) {
         pe.url === pr.urlEn &&
         pf.markdownUrl === pr.markdownUrlFr &&
         pe.markdownUrl === pr.markdownUrlEn &&
+        pf.nofakemedUrl === pr.nofakemedUrl &&
+        pe.nofakemedUrl === pr.nofakemedUrl &&
         existsSync(resolveUrlToDist(pr.markdownUrlFr)) &&
         existsSync(resolveUrlToDist(pr.markdownUrlEn)),
       pr.slug

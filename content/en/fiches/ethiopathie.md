@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
+nofakemedUrl: "https://nofakemed.fr/ethiopathie/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -73,4 +74,5 @@ Key warning signs include:
 - **AFIS (*Science et pseudo-sciences*)**: [*Qu'est-ce que l'étiopathie ? (1)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1) and [*(2)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2) (2004); Jean Brissonnet, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de-2330) (2014).
 - **La Tronche en Biais**: Acermendax, [*L'étiopathie, est-ce bien rationnel ?*](https://menace-theoriste.fr/etiopathie/) (2015) and [*Que vaut vraiment l'ETIOPATHIE ?*](https://www.youtube.com/watch?v=A2Bwllq1hzA) (2024).
 - **Richard Monvoisin / CORTECS**: Richard Monvoisin & Nicolas Pinsault, [*La kinésithérapie : entre la poire et le faux mage*](https://www.monvoisin.xyz/la-kinesitherapie-entre-la-poire-et-le-faux-mage/) (2020); Richard Monvoisin, [*Un étiopathe peut en cacher un autre*](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/) (2023).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/ethiopathie/)
 - *Editorial note:* no dedicated coverage of etiopathy has been identified to date on Méta de Choc or Le Cercle du bien-être rationnel (CERBER).

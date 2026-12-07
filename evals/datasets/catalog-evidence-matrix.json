@@ -72,7 +72,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/acupuncture/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/acupuncture/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/acupuncture/index.md",
-      "order": 1
+      "order": 1,
+      "nofakemedUrl": "https://nofakemed.fr/acupuncture/"
     },
     {
       "slug": "aromatherapie",
@@ -84,7 +85,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/aromatherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/aromatherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/aromatherapie/index.md",
-      "order": 12
+      "order": 12,
+      "nofakemedUrl": "https://nofakemed.fr/aromatherapie/"
     },
     {
       "slug": "auriculotherapie",
@@ -96,7 +98,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/auriculotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/auriculotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/auriculotherapie/index.md",
-      "order": 2
+      "order": 2,
+      "nofakemedUrl": "https://nofakemed.fr/auriculotherapie/"
     },
     {
       "slug": "beljanski",
@@ -108,7 +111,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/beljanski/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/beljanski/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/beljanski/index.md",
-      "order": 17
+      "order": 17,
+      "nofakemedUrl": "https://nofakemed.fr/beljanski/"
     },
     {
       "slug": "chiropraxie",
@@ -120,7 +124,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/chiropraxie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/chiropraxie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chiropraxie/index.md",
-      "order": 3
+      "order": 3,
+      "nofakemedUrl": "https://nofakemed.fr/chiropraxie/"
     },
     {
       "slug": "emdr",
@@ -132,7 +137,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/emdr/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/emdr/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/emdr/index.md",
-      "order": 19
+      "order": 19,
+      "nofakemedUrl": "https://nofakemed.fr/emdr/"
     },
     {
       "slug": "ethiopathie",
@@ -144,7 +150,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/ethiopathie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/ethiopathie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/ethiopathie/index.md",
-      "order": 5
+      "order": 5,
+      "nofakemedUrl": "https://nofakemed.fr/ethiopathie/"
     },
     {
       "slug": "fleurs-de-bach",
@@ -156,7 +163,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/fleurs-de-bach/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/index.md",
-      "order": 13
+      "order": 13,
+      "nofakemedUrl": "https://nofakemed.fr/fleurs-de-bach/"
     },
     {
       "slug": "homeopathie",
@@ -168,7 +176,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/homeopathie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/homeopathie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/homeopathie/index.md",
-      "order": 10
+      "order": 10,
+      "nofakemedUrl": "https://nofakemed.fr/argumentaire-homeopathie/"
     },
     {
       "slug": "hydrotherapie-du-colon",
@@ -180,7 +189,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotherapie-du-colon/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotherapie-du-colon/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotherapie-du-colon/index.md",
-      "order": 9
+      "order": 9,
+      "nofakemedUrl": "https://nofakemed.fr/hydrotherapie-du-colon/"
     },
     {
       "slug": "hydrotomie-percutanee",
@@ -192,7 +202,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotomie-percutanee/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hydrotomie-percutanee/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hydrotomie-percutanee/index.md",
-      "order": 8
+      "order": 8,
+      "nofakemedUrl": "https://nofakemed.fr/hydrotomie-percutanee/"
     },
     {
       "slug": "hypnotherapie",
@@ -204,7 +215,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/hypnotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hypnotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hypnotherapie/index.md",
-      "order": 20
+      "order": 20,
+      "nofakemedUrl": "https://nofakemed.fr/hypnotherapie/"
     },
     {
       "slug": "iridologie",
@@ -216,7 +228,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/iridologie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/iridologie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/iridologie/index.md",
-      "order": 24
+      "order": 24,
+      "nofakemedUrl": "https://nofakemed.fr/iridologie/"
     },
     {
       "slug": "lithotherapie",
@@ -228,7 +241,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/lithotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/lithotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/lithotherapie/index.md",
-      "order": 14
+      "order": 14,
+      "nofakemedUrl": "https://nofakemed.fr/argumentaire-lithotherapie/"
     },
     {
       "slug": "medecine-anthroposophique",
@@ -240,7 +254,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-anthroposophique/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-anthroposophique/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-anthroposophique/index.md",
-      "order": 16
+      "order": 16,
+      "nofakemedUrl": "https://nofakemed.fr/medecine-anthroposophique/"
     },
     {
       "slug": "meditation",
@@ -252,7 +267,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/meditation/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/meditation/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/meditation/index.md",
-      "order": 21
+      "order": 21,
+      "nofakemedUrl": "https://nofakemed.fr/meditation/"
     },
     {
       "slug": "mesotherapie",
@@ -264,7 +280,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/mesotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/mesotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/mesotherapie/index.md",
-      "order": 7
+      "order": 7,
+      "nofakemedUrl": "https://nofakemed.fr/mesotherapie/"
     },
     {
       "slug": "microkinesitherapie",
@@ -276,7 +293,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/microkinesitherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/microkinesitherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/microkinesitherapie/index.md",
-      "order": 6
+      "order": 6,
+      "nofakemedUrl": "https://nofakemed.fr/microkinesitherapie/"
     },
     {
       "slug": "naturopathie",
@@ -288,7 +306,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/naturopathie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/naturopathie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/naturopathie/index.md",
-      "order": 11
+      "order": 11,
+      "nofakemedUrl": "https://nofakemed.fr/naturopathie/"
     },
     {
       "slug": "olfactotherapie",
@@ -300,7 +319,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/olfactotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/olfactotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/olfactotherapie/index.md",
-      "order": 15
+      "order": 15,
+      "nofakemedUrl": "https://nofakemed.fr/olfactotherapie/"
     },
     {
       "slug": "osteopathie",
@@ -312,7 +332,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/osteopathie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/osteopathie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/osteopathie/index.md",
-      "order": 4
+      "order": 4,
+      "nofakemedUrl": "https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/"
     },
     {
       "slug": "plasma-de-quinton",
@@ -324,7 +345,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/plasma-de-quinton/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/plasma-de-quinton/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/plasma-de-quinton/index.md",
-      "order": 18
+      "order": 18,
+      "nofakemedUrl": "https://nofakemed.fr/plasma-de-quinton/"
     },
     {
       "slug": "psychanalyse",
@@ -336,7 +358,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/psychanalyse/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/psychanalyse/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/psychanalyse/index.md",
-      "order": 22
+      "order": 22,
+      "nofakemedUrl": "https://nofakemed.fr/psychanalyse/"
     },
     {
       "slug": "therapies-neurosensorielles",
@@ -348,7 +371,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/therapies-neurosensorielles/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/therapies-neurosensorielles/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/therapies-neurosensorielles/index.md",
-      "order": 25
+      "order": 25,
+      "nofakemedUrl": "https://nofakemed.fr/therapies-neurosensorielles/"
     },
     {
       "slug": "urinotherapie",
@@ -360,7 +384,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/urinotherapie/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/urinotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/urinotherapie/index.md",
-      "order": 26
+      "order": 26,
+      "nofakemedUrl": "https://nofakemed.fr/urinotherapie/"
     },
     {
       "slug": "yoga",
@@ -372,7 +397,8 @@
       "urlEn": "https://nfm.cognidamesh.org/en/fiches/yoga/",
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/yoga/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/yoga/index.md",
-      "order": 23
+      "order": 23,
+      "nofakemedUrl": "https://nofakemed.fr/yoga/"
     }
   ],
   "dossiers": [

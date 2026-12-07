@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 26
+nofakemedUrl: "https://nofakemed.fr/urinotherapie/"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM
@@ -87,3 +88,4 @@ Enfin, la dimension **sectaire et d'emprise** est signalée de longue date par l
 - **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) et [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
 - **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).
 - **Méta de Choc :** Élisabeth Feytit et Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022, témoignage évoquant les pratiques d'amaroli en contexte sectaire).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/urinotherapie/)

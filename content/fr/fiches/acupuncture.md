@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 1
+nofakemedUrl: "https://nofakemed.fr/acupuncture/"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM
@@ -82,3 +83,4 @@ Plusieurs signaux doivent alerter avant de consulter :
 - **Méta de Choc** : Élisabeth Feytit, [*Les énergies vibratoires*](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (2020, évocation transversale des pratiques énergétiques).
 - **Le Cercle du bien-être rationnel (CERBER)** : Mention incidente de la théorie des méridiens dans la fiche [*Reiki*](https://cercle-bien-etre-rationnel.fr/autres/reiki/).
 - **Richard Monvoisin / CORTECS** : Denis Caroti, [*Un mystère de l'acupuncture expliqué par la science ?*](https://cortecs.org/superieur/un-mystere-de-lacupuncture-explique-par-la-science/) (2011) ; Richard Monvoisin, [*Ötzi, les tatouages et l'acupuncture*](https://www.monvoisin.xyz/otzi-les-tatouages-et-lacupuncture/) (2023) et [*Sur l'opération à cœur ouvert « sous acupuncture » du Dr Cheng*](https://www.monvoisin.xyz/sur-loperation-a-coeur-ouvert-sous-acupuncture-du-dr-cheng-avec-m-cymes-a-karembeu/) (2022).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/acupuncture/)

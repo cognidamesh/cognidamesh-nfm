@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 10
+nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -88,3 +89,4 @@ Contrairement à une idée répandue, « sans molécule active » ne signifie pa
 - **La Tronche en Biais :** Acermendax, série *Tronche de Fake #4* ([Principes](https://www.youtube.com/watch?v=kGDLDljaYxg), [Preuves d'efficacité](https://www.youtube.com/watch?v=7Cs-AMjyVbM), [Placebo](https://www.youtube.com/watch?v=RxjEPKe05as), [Affaire Benveniste](https://www.youtube.com/watch?v=H9O-XS6tqEY), [Pour en finir avec l'homéopathie](https://www.youtube.com/watch?v=C9bLMf6Q-qk)) et article [*Le Conseil d'État défend un médecin condamné pour avoir dénoncé l'homéopathie*](https://menace-theoriste.fr/le-conseil-detat-defend-un-medecin-condamne-pour-avoir-denonce-lhomeopathie/) (2026).
 - **Richard Monvoisin / CORTECS :** Richard Monvoisin, [*Analyse critique des médecines alternatives : le cas de l'homéopathie*](https://cortecs.org/superieur/trame-de-cours-etude-critique-de-lhomeopathie/) (2011) et [*Le professeur Montagnier et la « mémoire de l'eau »*](https://cortecs.org/la-zetetique/analyse-darticle-le-professeur-montagnier-et-la-memoire-de-leau/) (2010) ; Eva Vives et Richard Monvoisin, [*L'homéopathie à la faculté de pharmacie d'Angers*](https://cortecs.org/sequences-pedagogiques/lhomeopathie-a-la-faculte-de-pharmacie-danger/) (2024).
 - **Méta de Choc & Le Cercle du bien-être rationnel (CERBER) :** aucune ressource monographique dédiée à l'homéopathie n'a été recensée sur ces deux sources.
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Argumentaire : Homéopathie sur nofakemed.fr](https://nofakemed.fr/argumentaire-homeopathie/) ; [La tribune Homéopathie](https://nofakemed.fr/la-tribune-homeopathie/)

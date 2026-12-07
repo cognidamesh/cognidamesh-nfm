@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 25
+nofakemedUrl: "https://nofakemed.fr/therapies-neurosensorielles/"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level
@@ -85,3 +86,4 @@ Before paying for any sensory program for a child, consult the child's pediatric
 - **Méta de Choc :** Élisabeth Feytit & Stéphanie Aubertin, [*Contes et légendes de l'intelligence*](https://metadechoc.fr/podcast/contes-et-legendes-de-lintelligence/) (2020, critical examination of educational and commercial neuromyths).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Best of dossiers étudiants décembre 2022*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-decembre-2022/) (2023).
 - **Dérives scolaires:** [*Méthode Quertant ou Training Neuro-Sensoriel (TNS)*](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/therapies-neurosensorielles/)

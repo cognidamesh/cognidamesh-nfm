@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 20
+nofakemedUrl: "https://nofakemed.fr/hypnotherapie/"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level
@@ -91,3 +92,4 @@ Before consulting any practitioner outside a hospital, check whether they hold a
 - **Méta de Choc :** Élisabeth Feytit & Rémi Rivas, [*Coaching : l'eldorado de la manipulation mentale*](https://metadechoc.fr/podcast/coaching-eldorado-de-la-manipulation-mentale/) (2021).
 - **Le Cercle du bien-être rationnel (CERBER) :** related relaxation boundary on [*Sophrologie*](https://cercle-bien-etre-rationnel.fr/autres/sophrologie/).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, Albin Guillaud & Romain Demazure, [*La sophrologie Caycédienne : entre conte New Age et pseudoscience*](https://cortecs.org/superieur/la-sophrologie-caycedienne-entre-conte-new-age-et-pseudoscience/) (2018).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/hypnotherapie/)

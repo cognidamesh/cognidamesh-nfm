@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 17
+nofakemedUrl: "https://nofakemed.fr/beljanski/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -70,3 +71,4 @@ Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une ef
 - **AFIS (*Science et pseudo-sciences*) :** Catherine Hill, [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024) ; Louis-Marie Houdebine, [*Arguments pseudo-scientifiques pour justifier un saccage*](https://www.afis.org/Arguments-pseudo-scientifiques-pour-justifier-un-saccage) (2011).
 - **Richard Monvoisin / CORTECS :** Sohan Tricoire, [*Naturopathie et médecine : une relation ambiguë*](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/) (2023).
 - **La Tronche en Biais, Méta de Choc et Le Cercle du bien-être rationnel (CERBER) :** aucune ressource monographique dédiée aux produits Beljanski n'a été recensée sur ces trois sources.
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/beljanski/)

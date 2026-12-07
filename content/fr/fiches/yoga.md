@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 23
+nofakemedUrl: "https://nofakemed.fr/yoga/"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM
@@ -87,3 +88,4 @@ Pour une pratique sereine, privilégiez des cours laïcs présentés comme de l'
 - **Le Cercle du bien-être rationnel (CERBER) :** [*Déborah — Prof de yoga*](https://cercle-bien-etre-rationnel.fr/temoignages/deborah-prof-de-yoga/).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Kumaré*](https://www.monvoisin.xyz/kumare/) (2023).
 - **Dérives scolaires :** [*Yoga*](https://derives-scolaires.fr/yoga/) (mise à jour 2026) ; [*Note de cadrage : ce que l'école ne doit plus faire au nom des CPS*](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/) (2026).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/yoga/)

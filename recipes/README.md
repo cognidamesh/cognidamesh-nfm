@@ -345,7 +345,7 @@ printf '<a href="/fr/fiches/lien-inexistant/">cassé</a>' >> "${TMP_WS}/dist/fr/
 5. **Negative test 4: reject forbidden pattern** (`reject-forbidden-pattern`):
 
 ```bash
-BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from('bm9mYWtlbWVk', 'base64').toString())")"
+BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from('bXlzcHJlYWRzaG9w', 'base64').toString())")"
 printf "\n%s\n" "${BAD_TOKEN}" >> "${TMP_WS}/content/fr/a-propos.md"
 (cd "${TMP_WS}" && ! node scripts/check.mjs)
 ```

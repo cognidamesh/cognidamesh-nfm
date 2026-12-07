@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 18
+nofakemedUrl: "https://nofakemed.fr/plasma-de-quinton/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -68,4 +69,5 @@ It is **established** that Quinton plasma has held no injectable drug authorizat
 *The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **La Tronche en Biais:** Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020 directory entry covering therapeutic seawater claims).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/plasma-de-quinton/)
 - *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or Richard Monvoisin / CORTECS. This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.

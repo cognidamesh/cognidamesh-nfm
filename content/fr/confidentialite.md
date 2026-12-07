@@ -29,8 +29,12 @@ Comme tout service accessible sur le Web en HTTPS, l'infrastructure d'hébergeme
 
 ## Liens vers des sites externes
 
-Les fiches pratiques, les dossiers et la méthodologie contiennent des liens sortants vers des revues scientifiques, des agences sanitaires officielles et des sites fiables de vulgarisation scientifique et d'analyse critique. Dès que vous quittez `nfm.cognidamesh.org`, la politique de confidentialité propre à chaque site externe s'applique.
+Les fiches pratiques, les dossiers et la méthodologie contiennent des liens sortants vers des revues scientifiques, des agences sanitaires officielles et des ressources externes indépendantes de vulgarisation scientifique (dont le Collectif NoFakeMed, collectif médical non affilié à Cognidamesh-NFM). Dès que vous quittez `nfm.cognidamesh.org`, la politique de confidentialité propre à chaque site externe s'applique.
 
 ## Conformité RGPD
 
 En l'absence totale de cookies non essentiels, de traceurs et de collecte de données personnelles par l'éditeur, Cognidamesh-NFM n'affiche aucun bandeau de consentement intrusif et applique par conception le principe de minimisation prévu par le Règlement général sur la protection des données (RGPD).
+
+## Statut en construction et clause de non-responsabilité
+
+Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir la page [À propos](/fr/a-propos/)). L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, sans garantie d'exhaustivité ni d'adéquation à un usage particulier. **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet** et aux conséquences directes ou indirectes de son utilisation, en complément de l'avertissement médical non diagnostique.

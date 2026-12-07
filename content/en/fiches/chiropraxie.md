@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 3
+nofakemedUrl: "https://nofakemed.fr/chiropraxie/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -80,3 +81,4 @@ Warning signs to watch for include:
 - **Méta de Choc**: Élisabeth Feytit & Thibault, [*De l'ostéopathie à la spiritualité New Age*](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/) (2019).
 - **Le Cercle du bien-être rationnel (CERBER)**: Dedicated [*Chiropraxie*](https://cercle-bien-etre-rationnel.fr/chiropraxie/) sheet and mention under [*Kinésiologie*](https://cercle-bien-etre-rationnel.fr/autres/kinesiologie/).
 - **Richard Monvoisin / CORTECS**: Nicolas Pinsault & Richard Monvoisin, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.monvoisin.xyz/libre-acces-livre-tout-ce-que-vous-navez-jamais-voulu-savoir-sur-les-therapies-manuelles/) (2020) and accompanying lecture video on [cortecs.org](https://cortecs.org/superieur/video-nicolas-pinsault-tout-ce-que-vous-navez-jamais-voulu-savoir-sur-les-therapies-manuelles/).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/chiropraxie/); [Osteopathy and chiropractic argument (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/)

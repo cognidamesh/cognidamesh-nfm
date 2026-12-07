@@ -33,3 +33,5 @@ Le détail des critères figure sur la page [Méthodologie](/fr/methodologie/).
 ## Limites de lecture et précaution médicale
 
 L'absence d'une pratique dans ce répertoire ne vaut ni validation ni condamnation : le catalogue couvre en priorité les approches les plus répandues en francophonie et dans l'espace européen. Chaque fiche apporte des repères documentaires issus de publications vérifiables ; elle ne constitue jamais un avis médical personnel ni un outil d'autodiagnostic.
+
+Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir [À propos](/fr/a-propos/)). Chaque fiche inclut en Palier 2 un lien externe indépendant vers la page correspondante du Collectif NoFakeMed (ressource non affiliée). L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, et **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet**.

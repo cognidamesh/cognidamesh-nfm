@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 11
+nofakemedUrl: "https://nofakemed.fr/naturopathie/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -75,3 +76,4 @@ It is **established** that naturopathy's foundational tenets (humoral clogging, 
 - **Méta de Choc:** Élisabeth Feytit, [*Formations bullshit : comment les éviter ?*](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (2026).
 - **Le Cercle du bien-être rationnel (CERBER):** cross-cutting analyses in [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/) and [*Massage métamorphique*](https://cercle-bien-etre-rationnel.fr/massages/metamorphique/).
 - **Richard Monvoisin / CORTECS:** Sohan Tricoire, twelve-part series [*Regard critique sur la naturopathie*](https://cortecs.org/science-croyances/regard-critique-sur-la-naturopathie/) (2023), including [*Les cinq piliers de la naturopathie*](https://cortecs.org/science-croyances/les-cinq-piliers-de-la-naturopathie/), [*Les principaux dangers de la naturopathie*](https://cortecs.org/science-croyances/les-principaux-dangers-de-la-naturopathie/), and [*Naturopathie et exercices illégaux de la médecine et de la diététique*](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/naturopathie/); [Naturopathy argument (FR)](https://nofakemed.fr/argumentaire-naturopathie/)

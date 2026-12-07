@@ -183,28 +183,41 @@ export default {
     },
     {
       id: 'reject-forbidden-pattern',
-      title: 'Test négatif 4 : rejeter un motif interdit dans le contenu source',
+      title: 'Test négatif 4 : rejeter un motif interdit ou une URL externe hors liste blanche dans le contenu source',
       manual: {
         description: 'Injecter dynamiquement un motif interdit dans content/fr/a-propos.md (copie temporaire), vérifier l’échec, puis nettoyer.',
         commands: () => [
-          'BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from(\'bm9mYWtlbWVk\', \'base64\').toString())")"',
+          'BAD_TOKEN="$(node -e "process.stdout.write(Buffer.from(\'bXlzcHJlYWRzaG9w\', \'base64\').toString())")"',
           'printf "\\n%s\\n" "${BAD_TOKEN}" >> "${TMP_WS}/content/fr/a-propos.md"',
           '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
           'rm -rf "${TMP_WS}"',
         ],
-        expected: ['Code de sortie non nul avec erreur "Forbidden pattern" et dépôt principal intact'],
+        expected: ['Code de sortie non nul avec erreur "Forbidden pattern" ou "Unallowlisted" et dépôt principal intact'],
       },
       async run(ctx) {
         const tmpRoot = ctx.state.tmpRoot;
         const target = path.join(tmpRoot, 'content/fr/a-propos.md');
         const original = readFileSync(target, 'utf8');
-        const forbiddenToken = Buffer.from('bm9mYWtlbWVk', 'base64').toString('utf8');
+        const forbiddenToken = Buffer.from('bXlzcHJlYWRzaG9w', 'base64').toString('utf8');
+        const forbiddenTypo = Buffer.from('bm9mdWNrbWVk', 'base64').toString('utf8');
+        const badExternalUrl = ['https://', 'nofakemed.fr', '/boutique/'].join('');
         try {
           writeFileSync(target, `${original}\n${forbiddenToken}\n`, 'utf8');
-          const res = runCheckIn(tmpRoot);
-          assert.notEqual(res.status, 0, 'Expected forbidden pattern to fail check.mjs');
-          assert.match(res.output, /Forbidden pattern/);
-          return 'Motif interdit rejeté par check.mjs (dépôt principal inchangé)';
+          const res1 = runCheckIn(tmpRoot);
+          assert.notEqual(res1.status, 0, 'Expected forbidden pattern to fail check.mjs');
+          assert.match(res1.output, /Forbidden pattern/);
+
+          writeFileSync(target, `${original}\n${forbiddenTypo}\n`, 'utf8');
+          const res2 = runCheckIn(tmpRoot);
+          assert.notEqual(res2.status, 0, 'Expected forbidden typo to fail check.mjs');
+          assert.match(res2.output, /Forbidden pattern/);
+
+          writeFileSync(target, `${original}\n${badExternalUrl}\n`, 'utf8');
+          const res3 = runCheckIn(tmpRoot);
+          assert.notEqual(res3.status, 0, 'Expected unallowlisted URL to fail check.mjs');
+          assert.match(res3.output, /Unallowlisted nofakemed\.fr URL/);
+
+          return 'Motifs interdits et URL hors liste blanche rejetés par check.mjs (dépôt principal inchangé)';
         } finally {
           writeFileSync(target, original, 'utf8');
         }

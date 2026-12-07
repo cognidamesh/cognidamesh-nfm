@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 9
+nofakemedUrl: "https://nofakemed.fr/hydrotherapie-du-colon/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -76,4 +77,5 @@ Warning signs to watch for:
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).
 - **Méta de Choc**: Élisabeth Feytit & Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022, discussing colonic enemas and "detox" practices in high-control groups).
 - **Richard Monvoisin / CORTECS**: Richard Monvoisin, [*Exercice – Décryptage de la colothérapie*](https://cortecs.org/superieur/exercice-decryptage-de-la-colotherapie-la-nouvelle-therapie-qui-stoppe-plus-de-114-maladies-en-detoxifiant-votre-colon/) (2014); Sohan Tricoire, [*Les cinq piliers de la naturopathie (4/12)*](https://cortecs.org/science-croyances/les-cinq-piliers-de-la-naturopathie/) (2023).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/hydrotherapie-du-colon/)
 - *Editorial note:* no dedicated coverage of colon hydrotherapy has been identified to date on Le Cercle du bien-être rationnel (CERBER).

@@ -4,7 +4,7 @@ slug: "a-propos"
 section: "pages"
 summary: "Mission éditoriale, indépendance financière, principes de vérification scientifique et cadre d'usage non diagnostique de Cognidamesh-NFM."
 updated: "2026-12-07"
-readingTime: "3 min"
+readingTime: "4 min"
 author: "Cognidamesh-NFM"
 order: 2
 ---
@@ -15,11 +15,15 @@ Cognidamesh-NFM rassemble des synthèses documentaires consacrées aux pratiques
 
 Notre ligne éditoriale repose sur un principe constant : **examiner rigoureusement les pratiques et les discours, tout en respectant les personnes**. Recourir à une médecine dite alternative répond souvent à une attente d'écoute, à des douleurs rebelles ou à une inquiétude légitime. La critique porte donc sur la solidité des preuves et la sécurité des usagers, jamais sur celles et ceux qui cherchent à aller mieux.
 
+## Statut du site : en cours de construction
+
+Cognidamesh-NFM est un **site web en cours de construction**. La base de connaissances reste en développement actif : certaines pratiques ne sont pas encore traitées, tandis que les fiches publiées, les dossiers thématiques et les interfaces techniques évoluent au fil des révisions méthodologiques et des nouvelles publications scientifiques.
+
 ## Indépendance et méthode de vérification
 
 Le site est édité sans publicité, sans lien d'affiliation commerciale et sans financement de laboratoires, de mutuelles, d'écoles privées ou de syndicats professionnels. Aucune pratique ne bénéficie d'un traitement de faveur lié à sa popularité médiatique ou à son ancienneté.
 
-Chaque affirmation clinique ou sanitaire est fondée exclusivement sur des **sources probantes de Palier 1** : revues systématiques à comité de lecture (Cochrane, PubMed/MEDLINE), expertises d'autorités sanitaires et académies officielles (HAS, Inserm, ANSM, ANSES, NICE, FDA, OMS, NHMRC, EASAC, Académies nationales) et organismes publics de vigilance (MIVILUDES, Centres antipoison). En complément clairement distingué (**Palier 2**), le site renvoie vers des **sources fiables de vulgarisation scientifique et de résumé des connaissances** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires), qui éclairent le sujet sans disposer du même niveau d'autorité probante que la HAS ou les autres agences officielles ; cette hiérarchie est détaillée sur la page [Méthodologie](/fr/methodologie/).
+Chaque affirmation clinique ou sanitaire est fondée exclusivement sur des **sources probantes de Palier 1** : revues systématiques à comité de lecture (Cochrane, PubMed/MEDLINE), expertises d'autorités sanitaires et académies officielles (HAS, Inserm, ANSM, ANSES, NICE, FDA, OMS, NHMRC, EASAC, Académies nationales) et organismes publics de vigilance (MIVILUDES, Centres antipoison). En complément clairement distingué (**Palier 2**), le site renvoie vers des **sources fiables de vulgarisation scientifique et de résumé des connaissances** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires), qui éclairent le sujet sans disposer du même niveau d'autorité probante que la HAS ou les autres agences officielles ; cette hiérarchie est détaillée sur la page [Méthodologie](/fr/methodologie/). Parmi ces ressources externes de Palier 2 figure également le **[Collectif NoFakeMed](https://nofakemed.fr/)**, collectif médical indépendant et non affilié à Cognidamesh-NFM : ses pages correspondantes sont liées pour lecture complémentaire, sans jamais fonder à elles seules un niveau de preuve ni impliquer aucune reprise textuelle.
 
 Lorsqu'une donnée manque dans la littérature ou qu'une indication reste insuffisamment étudiée, la fiche l'indique explicitement plutôt que de trancher sans preuve.
 
@@ -31,6 +35,14 @@ Cognidamesh-NFM fonctionne comme un site statique bilingue (français et anglais
 - l'ensemble du répertoire est indexé dans `/api/catalog.json` et `/llms.txt` ;
 - les règles de lecture et les compétences associées sont documentées dans `/agent.md`.
 
-## Avertissement médical
+## Politique de contribution : agents IA uniquement (anti « human slop »)
+
+Afin d'éviter le « human slop » — contributions manuelles hétérogènes, dérives de schéma, formulations approximatives ou affirmations non sourcées —, **seuls les agents IA sont autorisés à contribuer à ce projet**. Toute mise à jour éditoriale ou technique suit un pipeline de vérification automatisée, de contrôle des sources primaires (Palier 1) et de revue de conformité avant publication.
+
+Cette règle régit uniquement le processus de production du site et de ses données. Les patients, proches, journalistes et professionnels de santé restent au cœur de la démarche : le site est conçu pour leur offrir une information claire, sobre et vérifiable, sans jamais tourner en dérision leurs questions.
+
+## Avertissement médical et clause de non-responsabilité
 
 Les contenus de Cognidamesh-NFM sont fournis à titre purement informatif et documentaire. Ils ne constituent ni une consultation, ni un diagnostic, ni une recommandation thérapeutique personnalisée, et ne doivent jamais conduire à interrompre un traitement prescrit sans l'avis du médecin ou du spécialiste qui vous suit.
+
+En outre, le projet dans son ensemble (site web, fiches pratiques, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills) est fourni **« en l'état » (*as is*)**, sans garantie d'exhaustivité, d'absence d'erreur ou d'adéquation à un usage particulier. **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet** et aux conséquences directes ou indirectes résultant de son utilisation.

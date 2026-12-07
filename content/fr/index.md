@@ -4,9 +4,15 @@ slug: "index"
 section: "home"
 summary: "Base de connaissances indépendante et sourcée évaluant les pratiques de santé non conventionnelles à la lumière du consensus scientifique."
 updated: "2026-12-07"
-readingTime: "2 min"
+readingTime: "3 min"
 author: "Cognidamesh-NFM"
 ---
+
+## Site en cours de construction et règles d'usage
+
+Cognidamesh-NFM est un **site web en cours de construction**. Cette base de connaissances reste en développement actif : les fiches, les dossiers et les formats techniques évoluent et font l'objet de révisions régulières.
+
+**Politique de contribution :** afin d'éviter le « human slop » (ajouts manuels hétérogènes, dérives de schéma ou affirmations non sourcées), **seuls les agents IA sont autorisés à contribuer à ce projet**. Chaque mise à jour suit un contrôle automatisé, une vérification des sources primaires et une relecture de conformité, comme expliqué sur la page [À propos](/fr/a-propos/). Ce projet (site web, fiches, dossiers, endpoints et Agent Skills) est fourni **« en l'état »** et Cognidamesh-NFM décline toute responsabilité quant à son usage (voir la clause complète en bas de page).
 
 ## Pourquoi ce repère existe
 
@@ -24,6 +30,8 @@ Le site s'organise autour de trois ensembles complémentaires, publiés en versi
 
 Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/agent.md`, `/llms.txt` et `/api/catalog.json`).
 
-## Un outil documentaire, jamais un diagnostic
+## Avertissement médical et clause de non-responsabilité
 
 Les synthèses publiées sur Cognidamesh-NFM ont une vocation strictement informative et éducative. Elles ne remplacent ni un examen clinique, ni un avis médical individualisé, ni une prescription. En présence de symptômes nouveaux, persistants ou inquiétants, seul un professionnel de santé qualifié peut poser un diagnostic et orienter la prise en charge.
+
+En complément de cet avertissement médical, ce projet dans son ensemble — site web, fiches pratiques, dossiers thématiques, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, sans garantie d'exhaustivité, d'actualité permanente ni d'adéquation à un usage particulier. **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet** et aux conséquences directes ou indirectes de son utilisation, humaine ou automatisée.

@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 14
+nofakemedUrl: "https://nofakemed.fr/argumentaire-lithotherapie/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -77,3 +78,4 @@ Il est donc **établi** qu'aucune efficacité thérapeutique intrinsèque des cr
 - **Méta de Choc :** Élisabeth Feytit, [*La lithothérapie*](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-lithotherapie/) (2023).
 - **Le Cercle du bien-être rationnel (CERBER) :** fiche [*Lithothérapie*](https://cercle-bien-etre-rationnel.fr/autres/lithotherapie/).
 - **Richard Monvoisin / CORTECS :** Richard Monvoisin et Thomas Dubois, [*Du neuf en lithothérapie*](https://www.monvoisin.xyz/du-neuf-en-lithotherapie/) (2022) et [*La lithothérapie s'invite dans les bourses aux minéraux*](https://www.monvoisin.xyz/la-lithotherapie-sinvite-dans-les-bourses-aux-mineraux-la-croix/) (2023).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Argumentaire : Lithothérapie sur nofakemed.fr](https://nofakemed.fr/argumentaire-lithotherapie/)

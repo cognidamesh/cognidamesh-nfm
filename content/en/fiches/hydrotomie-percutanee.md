@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 8
+nofakemedUrl: "https://nofakemed.fr/hydrotomie-percutanee/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -76,4 +77,5 @@ Warning signs to watch for:
 *The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
 
 - **Secondary professional medical press relay (2023):** [*L'Ordre des médecins radie le créateur de l'hydrotomie percutanée*](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee), *Le Quotidien du Médecin*.
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/hydrotomie-percutanee/)
 - *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or CORTECS / Richard Monvoisin. This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.

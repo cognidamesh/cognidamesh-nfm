@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 19
+nofakemedUrl: "https://nofakemed.fr/emdr/"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM
@@ -88,3 +89,4 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 - **AFIS (*Science et pseudo-sciences*) :** Nicolas Gauvrit, [*L'EMDR : ça marche... même si on ne bouge pas les yeux !*](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux) (2008) ; Jacques Van Rillaer, [*L'impact psychologique des traumatismes et son traitement*](https://www.afis.org/L-impact-psychologique-des-traumatismes-et-son-traitement) (2011) ; Céline Paeye et Hugues Delmas, [*La PNL et les mouvements oculaires*](https://www.afis.org/La-programmation-neuro-linguistique-et-les-mouvements-oculaires) (2024) ; [*L'évaluation des psychothérapies et les dérives psychothérapeutiques*](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques) (2013).
 - **La Tronche en Biais :** Thomas C. Durand, [*Que vaut vraiment l'EMDR ? [PSNC]*](https://www.youtube.com/watch?v=A2dtPkT1qKg) (2024).
 - **CORTECS / Richard Monvoisin :** Brigitte Axelrad, [*Impacts de la psycho-pop*](https://cortecs.org/la-zetetique/psychologie-impacts-de-la-psycho-pop-par-brigitte-axelrad/) (2011) ; Richard Monvoisin, [*Best of dossiers étudiants mai 2023*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-mai-2023/) (2023).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/emdr/)

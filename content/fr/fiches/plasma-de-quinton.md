@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 18
+nofakemedUrl: "https://nofakemed.fr/plasma-de-quinton/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -68,4 +69,5 @@ Il est donc **établi** que le plasma de Quinton n'est plus un médicament injec
 *Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
 
 - **La Tronche en Biais :** Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, entrée de répertoire consacrée aux dérives autour de l'eau de mer thérapeutique).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/plasma-de-quinton/)
 - *Note documentaire :* aucune ressource monographique dédiée à cette pratique n'a été recensée à ce jour sur l'AFIS, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) ou Richard Monvoisin / CORTECS. L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.

@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 11
+nofakemedUrl: "https://nofakemed.fr/naturopathie/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -77,3 +78,4 @@ La naturopathie cumule des risques sur les quatre axes de vigilance clinique et 
 - **Méta de Choc :** Élisabeth Feytit, [*Formations bullshit : comment les éviter ?*](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (2026).
 - **Le Cercle du bien-être rationnel (CERBER) :** mentions transversales sur les stratégies de captation dans [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/) et [*Massage métamorphique*](https://cercle-bien-etre-rationnel.fr/massages/metamorphique/).
 - **Richard Monvoisin / CORTECS :** Sohan Tricoire, série en douze chapitres [*Regard critique sur la naturopathie*](https://cortecs.org/science-croyances/regard-critique-sur-la-naturopathie/) (2023), notamment [*Les cinq piliers de la naturopathie*](https://cortecs.org/science-croyances/les-cinq-piliers-de-la-naturopathie/), [*Les principaux dangers de la naturopathie*](https://cortecs.org/science-croyances/les-principaux-dangers-de-la-naturopathie/) et [*Naturopathie et exercices illégaux de la médecine et de la diététique*](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/naturopathie/) ; [Argumentaire : Naturopathie](https://nofakemed.fr/argumentaire-naturopathie/)

@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 21
+nofakemedUrl: "https://nofakemed.fr/meditation/"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM
@@ -153,3 +154,4 @@ Gardez vos distances avec tout programme qui promet une transformation cérébra
 - **Free Binder ([medium.com/@freebinder](https://medium.com/@freebinder)) :** [*De la méthodologie de pleine conscience*](https://medium.com/@freebinder/de-la-m%C3%A9thodologie-de-pleine-conscience-d131f31d4be7) (2022) ; [*Revues de pleine conscience*](https://medium.com/@freebinder/revues-de-pleine-conscience-778b3ce0ce88) (2022) ; [*Les dernières méta-analyses sur les bienfaits de la pleine conscience en milieu scolaire*](https://medium.com/@freebinder/les-derni%C3%A8res-m%C3%A9ta-analyses-sur-les-bienfaits-de-la-pleine-conscience-en-milieu-scolaire-oct-71a6d4a356ce) (2022) ; [*La recherche sur la méditation de pleine conscience s'améliore-t-elle au fil du temps ?*](https://medium.com/@freebinder/la-recherche-sur-la-m%C3%A9ditation-de-pleine-conscience-sam%C3%A9liore-t-elle-au-fil-du-temps-8a4df9e8bcae) (2023) ; [*La méditation de pleine conscience est-elle forcément laïque ?*](https://medium.com/@freebinder/la-m%C3%A9ditation-de-pleine-conscience-est-elle-forc%C3%A9ment-la%C3%AFque-df5985c7c87f) (2023).
 - **Dérives scolaires ([derives-scolaires.fr](https://derives-scolaires.fr/)) :** [*Méditation de pleine conscience*](https://derives-scolaires.fr/meditation-de-pleine-conscience/) (mise à jour 2026) ; [*Note de cadrage : ce que l'école ne doit plus faire au nom des CPS*](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/) (2026) ; [*Pratiques à risques : ce que disent les rapports officiels*](https://derives-scolaires.fr/pratiques-a-risques-ce-que-disent-les-rapports-officiels/) (2025–2026).
 - **Relais journalistiques scientifiques complémentaires :** Jonathan Jarry (McGill OSS / *L'actualité*), [*La méditation pleine conscience réussit rarement le test scientifique*](https://lactualite.com/sante-et-science/la-meditation-pleine-conscience-reussit-rarement-le-test-scientifique/) (2024) ; Bouchra Ouatik (Radio-Canada), [*Quand la méditation tourne mal*](https://ici.radio-canada.ca/info/long-format/2134709/meditation-effets-secondaires-psychose-cerveau) (2025).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/meditation/)

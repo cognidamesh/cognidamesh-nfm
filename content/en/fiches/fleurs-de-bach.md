@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 13
+nofakemedUrl: "https://nofakemed.fr/fleurs-de-bach/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -70,3 +71,4 @@ It is **established** by two independent systematic reviews that Bach flower rem
 - **Méta de Choc:** Élisabeth Feytit and Maud, [*Reiki, Tantra et emprise mentale*](https://metadechoc.fr/podcast/reiki-tantra-et-emprise-mentale/) (2020, discussion of related personal-development practices).
 - **Richard Monvoisin / CORTECS:** Richard Monvoisin, [*Éléments de critique des pseudomédecines – Exemple des élixirs floraux de Bach*](https://cortecs.org/la-zetetique/elements-de-critique-des-pseudomedecines-exemple-des-elixirs-floraux-de-bach/) (2011) and [*Les fleurs de Bach, enquête au pays des élixirs*](https://cortecs.org/archives/sante-richard-monvoisin-les-fleurs-de-bach-enquete-au-pays-des-elixirs/) (2013).
 - **Le Cercle du bien-être rationnel (CERBER):** no dedicated monograph on Bach flower remedies was identified.
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/fleurs-de-bach/)

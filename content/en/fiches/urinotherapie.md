@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 26
+nofakemedUrl: "https://nofakemed.fr/urinotherapie/"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level
@@ -87,3 +88,4 @@ Finally, **coercive control and sectarian dynamics** have long been flagged by F
 - **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) and [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
 - **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).
 - **Méta de Choc :** Élisabeth Feytit & Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022, testimony detailing *amaroli* inside a coercive group).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/urinotherapie/)

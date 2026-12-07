@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 16
+nofakemedUrl: "https://nofakemed.fr/medecine-anthroposophique/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -75,3 +76,4 @@ It is **established** that anthroposophic medical doctrine rests on occultism, t
 - **Richard Monvoisin / CORTECS:** Collectif CORTECS, [*La médecine et ses « alternatives »*](https://cortecs.org/la-zetetique/la-medecine-et-ses-qalternativesq-quelques-outils-dautodefense-pour-militant-es/) (2013).
 - **Free Binder:** [*De la bouse de corne à l'École polytechnique*](https://medium.com/@freebinder/de-la-bouse-de-corne-%C3%A0-l%C3%A9cole-polytechnique-d0c1daefa7d2) (2023).
 - **Dérives scolaires:** [*Écoles Steiner-Waldorf : ne laissons pas nos enfants aux mains des gourous scolaires*](https://derives-scolaires.fr/ecoles-steiner-waldorf-ne-laissons-pas-nos-enfants-aux-mains-des-gourous-scolaires/).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/medecine-anthroposophique/)

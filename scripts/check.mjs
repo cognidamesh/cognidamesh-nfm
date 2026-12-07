@@ -29,11 +29,8 @@ const CANONICAL_EVIDENCE_LEVELS = Object.keys(EVIDENCE_LEVELS);
 
 // Encoded forbidden patterns so scripts/check.mjs itself contains zero literal forbidden strings.
 export const FORBIDDEN_B64_SPEC = [
-  ['bm9mYWtlbWVk', 'i'],
-  ['bm9ccytmYWtlbWVk', 'i'],
-  ['bm8tZmFrZW1lZA==', 'i'],
   ['ZmFrZWRleA==', 'i'],
-  ['Y29sbGVjdGlmbm9mYWtlbWVk', 'i'],
+  ['bm9mdWNrbWVk', 'i'],
   ['bXlzcHJlYWRzaG9w', 'i'],
   ['YXBwZWxccytkZXNccysxMjQ=', 'i'],
   ['ZmFrZW1lZC1vLW1bZcOoXXRyZQ==', 'i'],
@@ -82,6 +79,67 @@ const FORBIDDEN_CONTENT_LOCALHOST_PATTERNS = FORBIDDEN_CONTENT_LOCALHOST_B64.map
   return new RegExp(src, flags);
 });
 
+export const ALLOWED_NOFAKEMED_PATHS = [
+  '/acupuncture/',
+  '/argumentaire-aromatherapie/',
+  '/argumentaire-freinectomies-abusives/',
+  '/argumentaire-homeopathie/',
+  '/argumentaire-lithotherapie/',
+  '/argumentaire-naturopathie/',
+  '/argumentaire-osteopathie-chiropraxie/',
+  '/aromatherapie/',
+  '/auriculotherapie/',
+  '/beljanski/',
+  '/chiropraxie/',
+  '/emdr/',
+  '/ethiopathie/',
+  '/fleurs-de-bach/',
+  '/hydrotherapie-du-colon/',
+  '/hydrotomie-percutanee/',
+  '/hypnotherapie/',
+  '/iridologie/',
+  '/la-tribune-homeopathie/',
+  '/la-tribune-perinatalite/',
+  '/medecine-anthroposophique/',
+  '/meditation/',
+  '/mesotherapie/',
+  '/microkinesitherapie/',
+  '/naturopathie/',
+  '/olfactotherapie/',
+  '/plasma-de-quinton/',
+  '/psychanalyse/',
+  '/therapies-neurosensorielles/',
+  '/tribune-homeopathie-english/',
+  '/urinotherapie/',
+  '/yoga/',
+];
+
+const NOFAKEMED_HOST = ['nofakemed', 'fr'].join('.');
+const ALLOWED_NOFAKEMED_SHEET_SET = new Set(ALLOWED_NOFAKEMED_PATHS);
+const ALLOWED_NOFAKEMED_ALL_SET = new Set(['/', ...ALLOWED_NOFAKEMED_PATHS]);
+
+function assertAllowedNoFakeMedUrls(text, label) {
+  const re = /(?:https?:)?\/\/(?:[a-z0-9-]+\.)*nofakemed\.fr[^\s"'`<>)\]]*/gi;
+  for (const m of text.matchAll(re)) {
+    const rawUrl = m[0].replace(/[.,;:!?]+$/, '');
+    let parsed;
+    try {
+      parsed = new URL(rawUrl);
+    } catch {
+      assert(false, `Unallowlisted nofakemed.fr URL "${rawUrl}" in ${label}`);
+    }
+    assert(
+      parsed.protocol === 'https:' &&
+        parsed.hostname === NOFAKEMED_HOST &&
+        parsed.search === '' &&
+        parsed.hash === '' &&
+        rawUrl === `https://${NOFAKEMED_HOST}${parsed.pathname}` &&
+        ALLOWED_NOFAKEMED_ALL_SET.has(parsed.pathname),
+      `Unallowlisted nofakemed.fr URL "${rawUrl}" in ${label}`
+    );
+  }
+}
+
 const LEGACY_AMBIGUOUS_SOURCE_PATTERNS = [
   /^##\s+(?:6\.\s+)?(?:Ressources rationnelles|Rationalist resources|Credited rationalist resources)/im,
   /^###\s+(?:Les cinq sources rationnelles francophones créditées|Five credited French-language rationalist sources)$/im,
@@ -123,6 +181,7 @@ function scanTextForForbidden(filePath, label, extraPatterns = []) {
   for (const pat of extraPatterns) {
     assert(!pat.test(raw), `Forbidden localhost/loopback pattern ${pat} found in ${label}`);
   }
+  assertAllowedNoFakeMedUrls(raw, label);
 }
 
 function formatDateValue(val) {
@@ -331,8 +390,12 @@ export function runChecks() {
     `✓ FR/EN 1:1 file parity verified (${frFiles.length} files each: ${REQUIRED_CORE_FILES.length} core, ${dossierSlugs.length} dossiers, ${ficheSlugs.length} fiches)`
   );
 
+  const expectedNoFakeMedBySlug = new Map();
+
   for (const rel of frFiles) {
     const parsedByLang = {};
+    let isPracticeSheetRel = false;
+    let sheetSlug = '';
     for (const lang of ['fr', 'en']) {
       const full = path.join(CONTENT_DIR, lang, rel);
       const raw = readFileSync(full, 'utf8');
@@ -366,7 +429,9 @@ export function runChecks() {
 
       const isPracticeSheet = rel.startsWith('fiches/') && rel !== 'fiches/index.md';
       if (isPracticeSheet) {
-        for (const key of ['category', 'evidenceLevel']) {
+        isPracticeSheetRel = true;
+        sheetSlug = expectedSlug;
+        for (const key of ['category', 'evidenceLevel', 'nofakemedUrl']) {
           assert(
             typeof parsed.data[key] === 'string' && parsed.data[key].trim().length > 0,
             `Missing frontmatter "${key}" on practice sheet ${lang}/${rel}`
@@ -379,6 +444,22 @@ export function runChecks() {
         assert(
           CANONICAL_EVIDENCE_LEVELS.includes(parsed.data.evidenceLevel),
           `Non-canonical evidenceLevel "${parsed.data.evidenceLevel}" in ${lang}/${rel}`
+        );
+        const nfmRaw = parsed.data.nofakemedUrl.trim();
+        let nfmParsed;
+        try {
+          nfmParsed = new URL(nfmRaw);
+        } catch {
+          assert(false, `Invalid nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`);
+        }
+        assert(
+          nfmParsed.protocol === 'https:' &&
+            nfmParsed.hostname === NOFAKEMED_HOST &&
+            nfmParsed.search === '' &&
+            nfmParsed.hash === '' &&
+            nfmRaw === `https://${NOFAKEMED_HOST}${nfmParsed.pathname}` &&
+            ALLOWED_NOFAKEMED_SHEET_SET.has(nfmParsed.pathname),
+          `Unallowlisted nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`
         );
       }
 
@@ -421,11 +502,14 @@ export function runChecks() {
         );
       }
     }
-    for (const syncKey of ['section', 'category', 'evidenceLevel', 'order']) {
+    for (const syncKey of ['section', 'category', 'evidenceLevel', 'order', 'nofakemedUrl']) {
       assert(
         parsedByLang.fr.data[syncKey] === parsedByLang.en.data[syncKey],
         `FR/EN metadata mismatch on "${syncKey}" for ${rel}: fr=${parsedByLang.fr.data[syncKey]} vs en=${parsedByLang.en.data[syncKey]}`
       );
+    }
+    if (isPracticeSheetRel) {
+      expectedNoFakeMedBySlug.set(sheetSlug, parsedByLang.fr.data.nofakemedUrl.trim());
     }
     const frLen = statSync(path.join(CONTENT_DIR, 'fr', rel)).size;
     const enLen = statSync(path.join(CONTENT_DIR, 'en', rel)).size;
@@ -535,6 +619,12 @@ export function runChecks() {
         `Invalid kind "${p.kind}" on ${lang}:${p.slug} in api/catalog.json`
       );
       assert(Array.isArray(p.keywords), `Missing keywords array on ${lang}:${p.slug} in api/catalog.json`);
+      if (p.section === 'fiches' && p.slug !== 'fiches') {
+        assert(
+          p.nofakemedUrl === expectedNoFakeMedBySlug.get(p.slug),
+          `api/catalog.json nofakemedUrl mismatch for ${lang}:${p.slug}: got "${p.nofakemedUrl}", expected "${expectedNoFakeMedBySlug.get(p.slug)}"`
+        );
+      }
     }
 
     const langCatalog = JSON.parse(readFileSync(path.join(DIST_DIR, `api/catalog.${lang}.json`), 'utf8'));
@@ -543,6 +633,14 @@ export function runChecks() {
       Array.isArray(langCatalog.pages) && langCatalog.pages.length === pages.length,
       `api/catalog.${lang}.json pages length mismatch`
     );
+    for (const lp of langCatalog.pages) {
+      if (lp.section === 'fiches' && lp.slug !== 'fiches') {
+        assert(
+          lp.nofakemedUrl === expectedNoFakeMedBySlug.get(lp.slug),
+          `api/catalog.${lang}.json nofakemedUrl mismatch for ${lp.slug}`
+        );
+      }
+    }
   }
 
   // Sync checks across agent.md, skills, and llms.txt variants
@@ -568,6 +666,22 @@ export function runChecks() {
   validateLlmsTxtFormat(llmsTxt, 'dist/llms.txt', [...catalogJson.pages.fr, ...catalogJson.pages.en]);
   validateLlmsTxtFormat(llmsTxtFr, 'dist/fr/llms.txt', catalogJson.pages.fr);
   validateLlmsTxtFormat(llmsTxtEn, 'dist/en/llms.txt', catalogJson.pages.en);
+
+  for (const [label, txt] of [
+    ['README.md', readFileSync('README.md', 'utf8')],
+    ['agent.md', agentGuideText],
+    ['dist/llms.txt', llmsTxt],
+    ['dist/fr/llms.txt', llmsTxtFr],
+    ['dist/en/llms.txt', llmsTxtEn],
+  ]) {
+    assert(/under construction/i.test(txt), `${label} missing under-construction notice`);
+    assert(/liability/i.test(txt), `${label} missing liability disclaimer`);
+    assert(/AI\s+agents/i.test(txt), `${label} missing AI-agents-only contribution policy`);
+    assert(/human slop/i.test(txt), `${label} missing "human slop" rationale`);
+  }
+  assert(/as is/i.test(readFileSync('README.md', 'utf8')), 'README.md missing "as is" disclaimer');
+  assert(/as is/i.test(agentGuideText), 'agent.md missing "as is" disclaimer');
+  assert(agentGuideText.includes('nofakemedUrl'), 'agent.md missing nofakemedUrl reference');
 
   for (const requiredToken of [
     '/api/catalog.json',
@@ -648,6 +762,30 @@ export function runChecks() {
     }
   }
 
+  for (const page of ['index.html', 'fr/index.html', 'en/index.html', 'fr/a-propos/index.html', 'en/a-propos/index.html']) {
+    const content = readFileSync(path.join(DIST_DIR, page), 'utf8');
+    assert(content.includes('class="wip-banner"'), `Missing .wip-banner in dist/${page}`);
+    if (page.startsWith('en/')) {
+      assert(content.includes('/en/a-propos/'), `Missing /en/a-propos/ link in dist/${page}`);
+      assert(/under construction/i.test(content), `Missing under-construction notice in dist/${page}`);
+      assert(
+        /disclaim(?:s|ed)?\s+all\s+liability|all\s+liability\s+(?:is\s+)?disclaimed/i.test(content),
+        `Missing liability disclaimer in dist/${page}`
+      );
+      assert(/AI\s+agents/i.test(content), `Missing AI-agents-only policy in dist/${page}`);
+      assert(/human slop/i.test(content), `Missing "human slop" notice in dist/${page}`);
+    } else {
+      assert(content.includes('/fr/a-propos/'), `Missing /fr/a-propos/ link in dist/${page}`);
+      assert(/en cours de construction/i.test(content), `Missing en-cours-de-construction notice in dist/${page}`);
+      assert(
+        /responsabilit[ée].*d[ée]clin[ée]e|d[ée]cline toute responsabilit[ée]/i.test(content),
+        `Missing liability disclaimer in dist/${page}`
+      );
+      assert(/agents?\s+IA/i.test(content), `Missing AI-agents-only policy in dist/${page}`);
+      assert(/human slop/i.test(content), `Missing "human slop" notice in dist/${page}`);
+    }
+  }
+
   for (const page of ['fr/fiches/index.html', 'en/fiches/index.html']) {
     const content = readFileSync(path.join(DIST_DIR, page), 'utf8');
     assert(content.includes('id="fiches-filter"'), `Missing #fiches-filter in dist/${page}`);
@@ -680,6 +818,30 @@ export function runChecks() {
 
   for (const relHtml of htmlFiles) {
     const html = readFileSync(path.join(DIST_DIR, relHtml), 'utf8');
+
+    assert(
+      html.includes('class="wip-banner"') && html.includes('role="note"'),
+      `Missing accessible .wip-banner in dist/${relHtml}`
+    );
+
+    const ficheMatch = relHtml.match(/^(fr|en)\/fiches\/([a-z0-9-]+)\/index\.html$/);
+    if (ficheMatch) {
+      const [, fLang, fSlug] = ficheMatch;
+      const expectedNfmUrl = expectedNoFakeMedBySlug.get(fSlug);
+      assert(expectedNfmUrl, `Missing expected nofakemedUrl for ${fLang}:${fSlug}`);
+      assert(
+        html.includes(`href="${expectedNfmUrl}" target="_blank" rel="noopener noreferrer"`),
+        `Missing Collectif NoFakeMed sidebar link (${expectedNfmUrl}) in dist/${relHtml}`
+      );
+      const expectedNfmLabel =
+        fLang === 'fr'
+          ? 'Fiche Collectif NoFakeMed (externe, indépendant)'
+          : 'Collectif NoFakeMed sheet (external, FR, independent)';
+      assert(
+        html.includes(expectedNfmLabel),
+        `Missing localized Collectif NoFakeMed label in dist/${relHtml}`
+      );
+    }
 
     assert(
       html.includes('<meta http-equiv="Content-Security-Policy"'),

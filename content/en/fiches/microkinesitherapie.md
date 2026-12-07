@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
+nofakemedUrl: "https://nofakemed.fr/microkinesitherapie/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -72,4 +73,5 @@ Warning signs to watch for:
 
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, directory entry).
 - **Richard Monvoisin / CORTECS**: Thibaud Rival (supervised by Nicolas Pinsault & Richard Monvoisin, 2012), *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (non-peer-reviewed Grenoble University Hospital thesis), presented by Richard Monvoisin in [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013); Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/microkinesitherapie/)
 - *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, Méta de Choc, or Le Cercle du bien-être rationnel (CERBER). This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.

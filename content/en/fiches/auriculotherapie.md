@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 2
+nofakemedUrl: "https://nofakemed.fr/auriculotherapie/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -76,4 +77,5 @@ Key warning signs include:
 - **AFIS (*Science et pseudo-sciences*)**: [*Vrai et faux placebo*](https://www.afis.org/Vrai-et-faux-placebo) (2005, methodological review of the Alimi trial); Gilbert Lagrue, [*Sevrage tabagique et pseudo-sciences*](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences) (2004); [*Ésotérisme et New Age au « congrès mondial de l'hypnose » à Paris*](https://www.afis.org/Esoterisme-et-New-Age-au-congres-mondial-de-l-hypnose-a-Paris) (2015).
 - **La Tronche en Biais**: Acermendax, [*Médecines complémentaires à l'Université : une conférence en pleine dérive*](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/) (2025).
 - **Richard Monvoisin / CORTECS**: Richard Monvoisin, [*Nadia Volf : mon oreille saigne à distance*](https://www.monvoisin.xyz/nadia-volf-mon-oreille-saigne-a-distance/) (2024).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/auriculotherapie/)
 - *Editorial note:* no dedicated coverage of auriculotherapy has been identified to date on Méta de Choc or Le Cercle du bien-être rationnel (CERBER).

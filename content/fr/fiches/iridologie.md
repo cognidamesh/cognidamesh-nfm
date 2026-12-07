@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
+nofakemedUrl: "https://nofakemed.fr/iridologie/"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM
@@ -82,3 +83,4 @@ Le recours à un appareil optique haute définition, à un vocabulaire anatomiqu
 - **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Iridologie : de la poudre aux yeux*](https://www.afis.org/Iridologie-de-la-poudre-aux-yeux) (2020) ; Valentin Ruggeri, [*Qu'est-ce que l'iridologie ?*](https://www.afis.org/Qu-est-ce-que-l-iridologie) (2024).
 - **La Tronche en Biais :** Mathieu Repiquet, [Enquête critique sur une pratique d'iridologie — La Tronche en Biais (2021)](https://menace-theoriste.fr/julien-allaire-et-larnaque-iridologique/).
 - **CORTECS / Richard Monvoisin :** Sohan Tricoire, [*En pratique, la naturopathie, ça donne quoi ?*](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/) (2023).
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/iridologie/)

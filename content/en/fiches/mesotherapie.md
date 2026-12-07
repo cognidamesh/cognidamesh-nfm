@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 7
+nofakemedUrl: "https://nofakemed.fr/mesotherapie/"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
@@ -76,4 +77,5 @@ Warning signs to watch for:
 
 - **AFIS (*Science et pseudo-sciences*)**: Aurore Thollot, [*Médecine et thérapies alternatives*](https://www.afis.org/Medecine-et-therapies-alternatives) (2020); Edzard Ernst, [*Médecines alternatives : à la recherche de résultats positifs*](https://www.afis.org/Medecines-alternatives-a-la-recherche-de-resultats-positifs) (2023); [*Les « médecines alternatives »*](https://www.afis.org/Les-medecines-alternatives) (2024).
 - **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/mesotherapie/)
 - *Editorial note:* no dedicated coverage of mesotherapy has been identified to date on Méta de Choc, Le Cercle du bien-être rationnel (CERBER), or CORTECS / Richard Monvoisin.

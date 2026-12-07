@@ -83,6 +83,7 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
+| `nofakemedUrl` | `string` (URL) | **Oui sur les 26 `fiches/<slug>.md`** (omettre ailleurs) | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
 ---
@@ -129,6 +130,7 @@ updated: "2026-12-05"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 10
+nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
 ---
 ```
 
@@ -145,6 +147,7 @@ updated: "2026-12-05"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 10
+nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
 ---
 ```
 
@@ -226,8 +229,11 @@ order: 1
 4. **Liens internes :**
    - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
    - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
-5. **Hygiène & interdictions strictes :**
-   - Aucune mention d'anciens collectifs, marques héritées, ou boutiques externes héritées ; zéro référence interne de suivi de tickets ou d'ingestion.
+5. **Hygiène, gouvernance de contribution & interdictions strictes :**
+   - **Politique de contribution (agents IA uniquement) :** afin d'éviter le « human slop » (contributions manuelles hétérogènes, dérives de schéma ou formulations non sourcées), seules les contributions produites et vérifiées par des agents IA dans ce pipeline automatisé sont acceptées.
+   - **Statut en cours de construction & clause de non-responsabilité :** le site et l'ensemble de ses sorties (pages, endpoints, catalogue et skills) sont en cours de construction et fournis « en l'état », avec déclin complet de toute responsabilité quant à leur usage.
+   - **Liens externes indépendants vers le Collectif NoFakeMed (Palier 2 uniquement) :** chaque fiche pratique déclare `nofakemedUrl` dans son frontmatter (identique en FR et EN) et peut renvoyer en Palier 2 vers les URLs canoniques vérifiées (`https://nofakemed.fr/<slug>/`) strictement listées dans la liste blanche de `scripts/check.mjs`. Toute URL hors liste blanche (boutique, adhésion, contact, pages administratives/CMS, assets WordPress) est rejetée par `scripts/check.mjs`, et toute reprise textuelle des fiches externes est proscrite.
+   - Aucune mention de boutiques externes héritées ; zéro référence interne de suivi de tickets ou d'ingestion.
    - Aucun shortcode CMS, balise de traceur, cookie ou hotlink d'image externe non maîtrisé.
    - Inclure un rappel clair du caractère purement informatif et non diagnostique sur les fiches et dossiers.
 
@@ -241,4 +247,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `nofakemedUrl` sur les 26 fiches), la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 14
+nofakemedUrl: "https://nofakemed.fr/argumentaire-lithotherapie/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -77,3 +78,4 @@ It is **established** that crystals have no demonstrated clinical efficacy beyon
 - **Méta de Choc:** Élisabeth Feytit, [*La lithothérapie*](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-lithotherapie/) (2023).
 - **Le Cercle du bien-être rationnel (CERBER):** [*Lithothérapie*](https://cercle-bien-etre-rationnel.fr/autres/lithotherapie/) practice sheet.
 - **Richard Monvoisin / CORTECS:** Richard Monvoisin and Thomas Dubois, [*Du neuf en lithothérapie*](https://www.monvoisin.xyz/du-neuf-en-lithotherapie/) (2022) and [*La lithothérapie s'invite dans les bourses aux minéraux*](https://www.monvoisin.xyz/la-lithotherapie-sinvite-dans-les-bourses-aux-mineraux-la-croix/) (2023).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding argument on nofakemed.fr (FR)](https://nofakemed.fr/argumentaire-lithotherapie/)

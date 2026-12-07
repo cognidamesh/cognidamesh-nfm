@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 15
+nofakemedUrl: "https://nofakemed.fr/olfactotherapie/"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level
@@ -69,3 +70,4 @@ It is **established** that no rigorous clinical trial validates psycho-energetic
 
 - **AFIS (*Science et pseudo-sciences*):** Christine Mourlevat, [*Gare aux gourous*](https://www.afis.org/Gare-aux-gourous) (2021, incidental mention regarding personal-development seminars and psycho-energetic claims).
 - **La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER), and Richard Monvoisin / CORTECS:** no dedicated monograph on olfactotherapy has been identified across these four sources.
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/olfactotherapie/)

@@ -52,8 +52,9 @@ export default {
           assert.match(html, new RegExp(`<html[^>]*lang="${expectedLang}"`), `Wrong lang on ${route}`);
           assert.match(html, /<title>[^<]+<\/title>/, `Missing <title> on ${route}`);
           assert.match(html, /<h1\b[^>]*>[\s\S]*?<\/h1>/, `Missing <h1> on ${route}`);
+          assert.equal(html.includes('class="wip-banner"'), true, `Missing .wip-banner on ${route}`);
         }
-        return '/, /fr/ et /en/ vérifiés (HTTP 200, lang, title, h1)';
+        return '/, /fr/ et /en/ vérifiés (HTTP 200, lang, title, h1, wip-banner)';
       },
     },
     {

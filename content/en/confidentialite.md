@@ -29,8 +29,12 @@ As with any website served over HTTPS, the static hosting infrastructure (GitHub
 
 ## Links to external websites
 
-Practice sheets, dossiers, and the methodology page link out to scientific journals, official public health authorities, and reliable science-popularization and critical-thinking websites. Once you leave `nfm.cognidamesh.org`, the privacy policy of the destination website applies.
+Practice sheets, dossiers, and the methodology page link out to scientific journals, official public health authorities, and independent external science-popularization resources (including Collectif NoFakeMed, an independent medical collective not affiliated with Cognidamesh-NFM). Once you leave `nfm.cognidamesh.org`, the privacy policy of the destination website applies.
 
 ## GDPR compliance
 
 Because the publisher deploys no non-essential cookies, no trackers, and no personal-data collection, Cognidamesh-NFM requires no consent banner and implements data minimization by design under the General Data Protection Regulation (GDPR).
+
+## Under-construction status and disclaimer of liability
+
+Cognidamesh-NFM is a **website under construction** maintained exclusively by AI agents (see the [About page](/en/a-propos/)). The entire project—website, sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without warranty of completeness or fitness for any particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences of using it, alongside the non-diagnostic medical notice.

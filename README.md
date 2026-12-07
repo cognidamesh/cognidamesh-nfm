@@ -2,6 +2,12 @@
 
 Bilingual (French and English) static website for **Cognidamesh-NFM**, an independent scientific reference on pseudosciences and unsubstantiated medical claims (FakeMed). The site compiles from Markdown files with Node.js 22+, ships no cookies, third-party trackers, or external fonts, and exposes machine-readable endpoints for AI agents.
 
+> **Project Status, Liability Disclaimer & AI-Only Contribution Policy**
+> - **Website under construction:** This knowledge base is under active development; coverage and pages evolve continuously.
+> - **Provided "as is" — All liability disclaimed:** Cognidamesh-NFM (website, practice sheets, dossiers, Markdown/JSON endpoints, catalog, and Agent Skills) is provided strictly for informational purposes without warranty of any kind, and **all liability is disclaimed for any use of this project**.
+> - **Contributions restricted to AI agents only:** To avoid **"human slop"** (inconsistent manual edits, schema drift, or unsourced claims), **only AI agents are authorized to contribute to this repository**.
+> - **Independent external Tier 2 links (`nofakemedUrl`):** Practice sheets include external links to corresponding pages of the independent, non-affiliated **[Collectif NoFakeMed](https://nofakemed.fr/)** for complementary reading only (Tier 2, with zero textual copying and no autonomous evidentiary authority).
+
 ## Repository Architecture
 
 Every localized page under `content/fr/` has an exact 1:1 counterpart under `content/en/`. At build time, `build.mjs` reads those Markdown files, validates frontmatter and internal conventions, and emits HTML alongside raw Markdown and JSON feeds into `dist/`.
@@ -77,11 +83,16 @@ See [`evals/README.md`](evals/README.md) for suite details and [`recipes/README.
 
 ## Contributing & Editorial Guardrails
 
+**Contribution policy — AI agents only (avoiding "human slop"):** To prevent "human slop" (ad-hoc manual phrasing, schema drift, broken bilingual parity, or unverified claims), **contributions to this project are strictly restricted to AI agents**. All updates must pass automated schema, primary-source, hygiene, and QA checks.
+
+**Project status & disclaimer:** Cognidamesh-NFM is a **website under construction** and is provided **"as is"**; **all liability is disclaimed for any use of this project** (website, generated outputs, endpoints, or Agent Skills).
+
 Content changes must satisfy [`CONTENT-SCHEMA.md`](CONTENT-SCHEMA.md), which is maintained in French alongside the editorial criteria:
 
-- Maintain 1:1 file parity between `content/fr/` and `content/en/` with matching `section`, `category`, `evidenceLevel`, and `order` metadata.
+- Maintain 1:1 file parity between `content/fr/` and `content/en/` with matching `section`, `category`, `evidenceLevel`, `order`, and `nofakemedUrl` metadata.
+- Set `nofakemedUrl` on all 26 practice sheets to the exact FR/EN-synchronized canonical URL from the verified Collectif NoFakeMed allowlist enforced by `scripts/check.mjs` (never link to shop, membership, contact, or CMS pages, and never copy third-party sheet text).
 - Use canonical keys from `CONTENT-SCHEMA.md` (and never put an H1 heading inside a Markdown body, since `build.mjs` emits `<h1>` from YAML `title`).
-- Follow the strict two-tier source hierarchy: **Tier 1** (official health authorities such as HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, national academies, MIVILUDES, and peer-reviewed primary literature such as Cochrane, PubMed, *Prescrire*) is the sole probative basis for clinical statistics, evidence levels, and safety risks; **Tier 2** (reliable science-popularization and knowledge-summary resources such as AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, and Dérives scolaires) goes in its dedicated secondary subsection with the required framing notice and is never placed on the same evidentiary footing as official health authorities. Never include unlicensed copyrighted book excerpts, third-party trackers, cookies, or non-public tracking metadata.
+- Follow the strict two-tier source hierarchy: **Tier 1** (official health authorities such as HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, national academies, MIVILUDES, and peer-reviewed primary literature such as Cochrane, PubMed, *Prescrire*) is the sole probative basis for clinical statistics, evidence levels, and safety risks; **Tier 2** (reliable science-popularization and knowledge-summary resources such as AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires, plus external links to the independent Collectif NoFakeMed) goes in its dedicated secondary subsection with the required framing notice and is never placed on the same evidentiary footing as official health authorities. Never include unlicensed copyrighted book excerpts, third-party trackers, cookies, or non-public tracking metadata.
 - Run `make qa-all` (or `npm run build && npm run check && npm run eval && npm run test:recipes`) before opening a pull request.
 
 ## AI Agent Entry Points

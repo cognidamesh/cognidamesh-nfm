@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 15
+nofakemedUrl: "https://nofakemed.fr/olfactotherapie/"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM
@@ -69,3 +70,4 @@ Il est donc **établi** qu'aucun essai clinique rigoureux ne valide l'olfactoth�
 
 - **AFIS (*Science et pseudo-sciences*) :** Christine Mourlevat, [*Gare aux gourous*](https://www.afis.org/Gare-aux-gourous) (2021, mention incidente à propos des dérives du développement personnel et des techniques psycho-énergétiques).
 - **La Tronche en Biais, Méta de Choc, Le Cercle du bien-être rationnel (CERBER) et Richard Monvoisin / CORTECS :** aucune ressource monographique dédiée à l'olfactothérapie n'a été recensée sur ces quatre sources à la date de mise à jour.
+- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/olfactotherapie/)

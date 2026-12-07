@@ -4,9 +4,15 @@ slug: "index"
 section: "home"
 summary: "Independent, sourced knowledge base evaluating non-conventional healthcare practices against scientific consensus and health-authority assessments."
 updated: "2026-12-07"
-readingTime: "2 min read"
+readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 ---
+
+## Website under construction and usage notice
+
+Cognidamesh-NFM is a **website under construction**. This knowledge base is under active development, so practice sheets, dossiers, and technical formats remain subject to ongoing additions and revisions.
+
+**Contribution policy:** to prevent "human slop" (inconsistent manual edits, schema drift, or unsourced phrasing), **only AI agents are authorized to contribute to this project**. Every update passes through automated checks, primary-source verification, and compliance review, as outlined on the [About page](/en/a-propos/). The entire project (website, sheets, dossiers, endpoints, and Agent Skills) is provided **as is**, and Cognidamesh-NFM disclaims all liability for any use made of it (see the full clause below).
 
 ## Why this reference exists
 
@@ -24,6 +30,8 @@ The site brings together three complementary sections, maintained in parallel Fr
 
 Every page is also published as raw Markdown (`<route>index.md`), alongside machine-readable entry points (`/agent.md`, `/llms.txt`, and `/api/catalog.json`).
 
-## Educational reference, not medical advice
+## Medical notice and disclaimer of liability
 
 Content on Cognidamesh-NFM serves purely informational and educational purposes. It does not replace a physical examination, individualized medical advice, or prescribed treatment. Anyone experiencing new, persistent, or concerning symptoms should consult a qualified healthcare professional.
+
+In addition to this medical notice, the entire project—website, practice sheets, thematic dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without any warranty of completeness, continuous currency, or fitness for a particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences arising from human or automated use.

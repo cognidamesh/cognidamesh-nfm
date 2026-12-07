@@ -9,6 +9,7 @@ updated: "2026-12-07"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 22
+nofakemedUrl: "https://nofakemed.fr/psychanalyse/"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level
@@ -87,3 +88,4 @@ Be wary of claims that reject neuroscience and statistical evaluation as incompa
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026) and [*La Psychanalyse : entre pseudoscience et dérives sectaires*](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/) (2025).
 - **Méta de Choc :** Élisabeth Feytit & Jacques Van Rillaer, [*La psychanalyse à l'épreuve de l'histoire et de la science*](https://metadechoc.fr/podcast/la-psychanalyse-a-lepreuve-de-lhistoire-et-de-la-science/) (2023).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Le Mur ou la psychanalyse à l'épreuve de l'autisme*](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/) (2011) and [*Le packing*](https://www.monvoisin.xyz/le-packing/) (2023).
+- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/psychanalyse/)
