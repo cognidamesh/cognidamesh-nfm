@@ -49,14 +49,14 @@ function parseArgs(argv) {
   return args;
 }
 
-function walkFiles(dir, base = dir) {
+function walkFiles(dir, base = dir, excludeDirs = ['node_modules', '.git']) {
   if (!existsSync(dir)) return [];
   const out = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === 'node_modules' || entry.name === '.git') continue;
+    if (entry.isDirectory() && excludeDirs.includes(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      out.push(...walkFiles(full, base));
+      out.push(...walkFiles(full, base, excludeDirs));
     } else {
       out.push(path.relative(base, full));
     }
@@ -680,13 +680,37 @@ async function suiteCopyrightAndPublicHygiene(record) {
 
   const filesToCheck = [
     'agent.md',
+    'build.mjs',
+    'README.md',
+    'Makefile',
     ...walkFiles(CONTENT_DIR).map((f) => path.join('content', f)),
     ...walkFiles(SKILLS_DIR).map((f) => path.join('skills', f)),
     ...walkFiles(DATASETS_DIR).map((f) => path.join('evals/datasets', f)),
+    ...walkFiles(path.resolve('scripts')).map((f) => path.join('scripts', f)),
+    ...walkFiles(path.resolve('recipes'), path.resolve('recipes'), ['node_modules', '.git', 'results']).map((f) =>
+      path.join('recipes', f)
+    ),
+    ...walkFiles(path.resolve('src')).map((f) => path.join('src', f)),
+    ...walkFiles(path.resolve('.github/workflows')).map((f) => path.join('.github/workflows', f)),
     ...walkFiles(DIST_DIR)
       .filter((f) => /\.(html|md|txt|json|xml|css|js|svg)$/i.test(f))
       .map((f) => path.join('dist', f)),
   ];
+
+  // Verify technical identifiers remain allowlisted without false positives while internal prefixes stay blocked
+  for (const techId of ['SHA-256', 'UTF-8', 'ISO-8601']) {
+    const matches = techId.match(idRe) || [];
+    const allowed = matches.length === 0 || matches.every((tok) => allowRes.some((ar) => ar.test(tok)));
+    record(`hygiene-allow-${techId}`, allowed, `False positive on technical identifier ${techId}`);
+  }
+  for (const internalId of [
+    ['C' + 'OG', '123'].join('-'),
+    ['A' + 'UD', '01'].join('-'),
+  ]) {
+    const matches = internalId.match(idRe) || [];
+    const blocked = matches.length > 0 && matches.every((tok) => !allowRes.some((ar) => ar.test(tok)));
+    record(`hygiene-block-${internalId.slice(0, 1)}`, blocked, `Failed to block internal identifier ${internalId}`);
+  }
 
   for (const rel of filesToCheck) {
     const txt = readFileSync(path.resolve(rel), 'utf8');
@@ -708,7 +732,7 @@ async function suiteCopyrightAndPublicHygiene(record) {
 }
 
 async function suiteMarkdownSecurityUnit(record) {
-  // AUD-02: JS frontmatter & YAML !!js/ tags must throw
+  // Security: JS frontmatter & YAML !!js/ tags must throw
   record('reject-js-frontmatter', (() => {
     try {
       parseFrontmatter('---js\n{ computed: 6 * 7 }\n---\nhello', 'test');
@@ -734,7 +758,7 @@ async function suiteMarkdownSecurityUnit(record) {
     }
   })());
 
-  // AUD-03: XSS & unsafe URL sanitization
+  // Security: XSS & unsafe URL sanitization
   const xssOut = renderMarkdown('Hello <script>alert(1)</script> and <img src=x onerror=alert(1)>');
   record(
     'escape-raw-html',
@@ -760,7 +784,7 @@ async function suiteMarkdownSecurityUnit(record) {
     }
   })());
 
-  // AUD-01: No double-escaping in headings/TOC & clean IDs
+  // Headings: No double-escaping in headings/TOC & clean IDs
   const headOut = renderMarkdown('## 1. At a glance & "placebo" \'test\'', { lang: 'en' });
   record(
     'clean-heading-toc',
@@ -772,7 +796,7 @@ async function suiteMarkdownSecurityUnit(record) {
     JSON.stringify(headOut.headings)
   );
 
-  // AUD-08: Tables wrapped in .table-wrap
+  // Accessibility: Tables wrapped in .table-wrap
   const tblOut = renderMarkdown('| A | B |\n|---|---|\n| 1 | 2 |', { lang: 'en' });
   record('table-wrapped', tblOut.html.includes('<div class="table-wrap" role="region" tabindex="0"'));
 
