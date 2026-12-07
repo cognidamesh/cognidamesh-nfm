@@ -86,3 +86,4 @@ Pour une pratique sereine, privilégiez des cours laïcs présentés comme de l'
 - **Méta de Choc :** Élisabeth Feytit et Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022) ; Élisabeth Feytit et John Antonakis, [*Emprise psychologique : mode d'emploi*](https://metadechoc.fr/podcast/emprise-psychologique-mode-demploi/) (2026).
 - **Le Cercle du bien-être rationnel (CERBER) :** [*Déborah — Prof de yoga*](https://cercle-bien-etre-rationnel.fr/temoignages/deborah-prof-de-yoga/).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Kumaré*](https://www.monvoisin.xyz/kumare/) (2023).
+- **Dérives scolaires :** [*Yoga*](https://derives-scolaires.fr/yoga/) (mise à jour 2026) ; [*Note de cadrage : ce que l'école ne doit plus faire au nom des CPS*](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/) (2026).

@@ -86,3 +86,4 @@ For safe practice, stick to secular classes framed frankly as physical exercise 
 - **Méta de Choc :** Élisabeth Feytit & Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022); Élisabeth Feytit & John Antonakis, [*Emprise psychologique : mode d'emploi*](https://metadechoc.fr/podcast/emprise-psychologique-mode-demploi/) (2026).
 - **Le Cercle du bien-être rationnel (CERBER) :** [*Déborah — Prof de yoga*](https://cercle-bien-etre-rationnel.fr/temoignages/deborah-prof-de-yoga/).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Kumaré*](https://www.monvoisin.xyz/kumare/) (2023).
+- **Dérives scolaires:** [*Yoga*](https://derives-scolaires.fr/yoga/) (2026 update); [*Note de cadrage : ce que l'école ne doit plus faire au nom des CPS*](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/) (2026).

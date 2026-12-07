@@ -460,7 +460,7 @@ async function suiteWebMcpTools(record) {
   record('abort-signal-forwarded', docHarness.seenSignals.includes(ac.signal));
   record('no-double-serialization', !Object.prototype.hasOwnProperty.call(resSig, 'content'));
 
-  // Run all 14 WebMCP test cases from agentic-evals.json
+  // Run all WebMCP test cases from agentic-evals.json
   for (const tc of agentic.suites.webmcp_tools) {
     const contextLang = tc.contextPage?.startsWith('/en/') ? 'en' : 'fr';
     const harness = makeHarness('document', contextLang);

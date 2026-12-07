@@ -9,10 +9,10 @@
     "corePages": 6
   },
   "evidenceLevelDistribution": {
-    "preuves-limitees-ou-contradictoires": 7,
+    "preuves-limitees-ou-contradictoires": 8,
     "absence-de-preuve-efficacite-specifique": 6,
     "refute-ou-risque-majeur": 10,
-    "preuves-etablies-indications-ciblees": 3
+    "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
     "categories": {
@@ -245,7 +245,7 @@
     {
       "slug": "meditation",
       "category": "approches-psychocorporelles-sensorielles",
-      "evidenceLevel": "preuves-etablies-indications-ciblees",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
       "titleFr": "Méditation et pleine conscience",
       "titleEn": "Meditation and Mindfulness",
       "urlFr": "https://nfm.cognidamesh.org/fr/fiches/meditation/",

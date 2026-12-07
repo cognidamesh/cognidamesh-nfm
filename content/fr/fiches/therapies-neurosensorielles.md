@@ -84,3 +84,4 @@ Avant d'engager des frais pour une approche sensorielle destinée à un enfant, 
 - **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026, rappel du cadre des recommandations HAS dans l'autisme).
 - **Méta de Choc :** Élisabeth Feytit et Stéphanie Aubertin, [*Contes et légendes de l'intelligence*](https://metadechoc.fr/podcast/contes-et-legendes-de-lintelligence/) (2020, examen critique des neuromythes éducatifs et commerciaux).
 - **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Best of dossiers étudiants décembre 2022*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-decembre-2022/) (2023).
+- **Dérives scolaires :** [*Méthode Quertant ou Training Neuro-Sensoriel (TNS)*](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
