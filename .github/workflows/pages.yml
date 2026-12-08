@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 name: Deploy website to GitHub Pages
 
 on:
@@ -14,7 +15,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build, Check, Eval & Test Recipes
+    name: Build, Check, Eval & Test QA
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -30,7 +31,7 @@ jobs:
       - run: npm run build
       - run: npm run check
       - run: npm run eval
-      - run: npm run test:recipes
+      - run: npm run test:qa
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
@@ -73,7 +74,7 @@ jobs:
           delay_seconds=15
           for attempt in $(seq 1 "$max_attempts"); do
             echo "Live verification attempt ${attempt}/${max_attempts}..."
-            if GITHUB_STEP_SUMMARY="" node scripts/run-recipes.mjs 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org --strict --out recipes/results/verify-live.json; then
+            if GITHUB_STEP_SUMMARY="" node scripts/run-qa.mjs 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org --strict --out qa/results/verify-live.json; then
               exit 0
             fi
             if [ "$attempt" -lt "$max_attempts" ]; then
@@ -87,8 +88,8 @@ jobs:
         if: always()
         shell: bash
         run: |
-          if [ -f recipes/results/verify-live.md ]; then
-            cat recipes/results/verify-live.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -f qa/results/verify-live.md ]; then
+            cat qa/results/verify-live.md >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Upload live smoke report
         if: always()
@@ -96,7 +97,7 @@ jobs:
         with:
           name: pages-verify-live-report
           path: |
-            recipes/results/verify-live.json
-            recipes/results/verify-live.md
+            qa/results/verify-live.json
+            qa/results/verify-live.md
           if-no-files-found: warn
           retention-days: 14

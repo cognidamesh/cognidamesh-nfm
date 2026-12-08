@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -41,10 +42,10 @@ function runBashAsync(script, env, timeoutMs = 15000) {
 
 function extractInstallScriptFromAgentMd(agentMd) {
   const sectionIdx = agentMd.indexOf('### Safe install command');
-  assert.ok(sectionIdx !== -1, 'Missing "### Safe install command" section in agent.md');
+  assert.ok(sectionIdx !== -1, 'Missing "### Safe install command" section in AGENTS.md');
   const slice = agentMd.slice(sectionIdx);
   const m = slice.match(/```bash\n([\s\S]*?)\n```/);
-  assert.ok(m, 'Missing bash code block under ### Safe install command in agent.md');
+  assert.ok(m, 'Missing bash code block under ### Safe install command in AGENTS.md');
   return m[1];
 }
 
@@ -54,20 +55,20 @@ export default {
   title: 'Installation isolée des Agent Skills, frontmatter YAML et garde-fous',
   scope: 'local',
   objective:
-    'Tester la commande d’installation sûre décrite dans agent.md dans un répertoire temporaire isolé (mktemp -d), valider le frontmatter YAML, les checksums SHA-256 et le non-écrasement d’un skill tiers.',
+    'Tester la commande d’installation sûre décrite dans AGENTS.md dans un répertoire temporaire isolé (mktemp -d), valider le frontmatter YAML, les checksums SHA-256 et le non-écrasement d’un skill tiers.',
   prerequisites: ['Build présent dans dist/', 'curl et sha256sum disponibles'],
   defaultBaseUrl: null,
   steps: [
     {
       id: 'isolated-safe-install',
-      title: 'Exécuter la procédure d’installation d’agent.md dans un répertoire temporaire isolé',
+      title: 'Exécuter la procédure d’installation d’AGENTS.md dans un répertoire temporaire isolé',
       manual: {
-        description: 'Créer un dossier temporaire avec un skill tiers factice, exécuter la boucle d’installation de /agent.md (ciblant le serveur local) et vérifier que les 3 skills sont installés sans toucher au skill tiers.',
+        description: 'Créer un dossier temporaire avec un skill tiers factice, exécuter la boucle d’installation de /AGENTS.md (ciblant le serveur local) et vérifier que les 3 skills sont installés sans toucher au skill tiers.',
         commands: (baseUrl) => [
           'TMP_HOME="$(mktemp -d)"',
           'mkdir -p "${TMP_HOME}/.agents/skills/third-party-custom"',
           'echo "third-party-keep" > "${TMP_HOME}/.agents/skills/third-party-custom/SKILL.md"',
-          `HOME="${'$'}{TMP_HOME}" bash -c "$(curl -fsSL ${baseUrl}/agent.md | sed -n '/^### Safe install command/,/^Adjust /p' | sed -n '/^\`\`\`bash$/, /^\`\`\`$/p' | sed '1d;$d' | sed 's|https://nfm.cognidamesh.org|${baseUrl}|g')"`,
+          `HOME="${'$'}{TMP_HOME}" bash -c "$(curl -fsSL ${baseUrl}/AGENTS.md | sed -n '/^### Safe install command/,/^Adjust /p' | sed -n '/^\`\`\`bash$/, /^\`\`\`$/p' | sed '1d;$d' | sed 's|https://nfm.cognidamesh.org|${baseUrl}|g')"`,
           'ls -la "${TMP_HOME}/.agents/skills/"',
           'rm -rf "${TMP_HOME}"',
         ],
@@ -78,7 +79,7 @@ export default {
         ],
       },
       async run(ctx) {
-        const agentMd = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agent.md'))).text();
+        const agentMd = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/AGENTS.md'))).text();
         const rawScript = extractInstallScriptFromAgentMd(agentMd);
         const adaptedScript = rawScript.replaceAll('https://nfm.cognidamesh.org', ctx.baseUrl);
 

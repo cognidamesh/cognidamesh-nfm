@@ -10,6 +10,7 @@ readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6
 nofakemedUrl: "https://nofakemed.fr/microkinesitherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM

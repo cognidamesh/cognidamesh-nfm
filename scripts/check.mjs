@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -16,16 +17,19 @@ const CONTENT_DIR = path.resolve('content');
 const SKILLS_DIR = path.resolve('skills');
 const DIST_DIR = path.resolve('dist');
 const EVALS_DIR = path.resolve('evals');
+const QA_DIR = path.resolve('qa');
 const RECIPES_DIR = path.resolve('recipes');
 const WORKFLOWS_DIR = path.resolve('.github/workflows');
 const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
 const MIN_DOSSIER_COUNT = 2;
-const MIN_FICHE_COUNT = 26;
+const MIN_FICHE_COUNT = 33;
+const MIN_RECIPE_GUIDE_COUNT = 6;
 
 const CANONICAL_CATEGORIES = Object.keys(CATEGORIES);
 const CANONICAL_EVIDENCE_LEVELS = Object.keys(EVIDENCE_LEVELS);
+const LEGACY_AGENT_GUIDE_FILE = ['agent', 'md'].join('.');
 
 // Encoded forbidden patterns so scripts/check.mjs itself contains zero literal forbidden strings.
 export const FORBIDDEN_B64_SPEC = [
@@ -118,7 +122,36 @@ const NOFAKEMED_HOST = ['nofakemed', 'fr'].join('.');
 const ALLOWED_NOFAKEMED_SHEET_SET = new Set(ALLOWED_NOFAKEMED_PATHS);
 const ALLOWED_NOFAKEMED_ALL_SET = new Set(['/', ...ALLOWED_NOFAKEMED_PATHS]);
 
-function assertAllowedNoFakeMedUrls(text, label) {
+export const REQUIRED_NOFAKEMED_FICHE_SLUGS = new Set([
+  'acupuncture',
+  'aromatherapie',
+  'auriculotherapie',
+  'beljanski',
+  'chiropraxie',
+  'emdr',
+  'ethiopathie',
+  'fleurs-de-bach',
+  'homeopathie',
+  'hydrotherapie-du-colon',
+  'hydrotomie-percutanee',
+  'hypnotherapie',
+  'iridologie',
+  'lithotherapie',
+  'medecine-anthroposophique',
+  'meditation',
+  'mesotherapie',
+  'microkinesitherapie',
+  'naturopathie',
+  'olfactotherapie',
+  'osteopathie',
+  'plasma-de-quinton',
+  'psychanalyse',
+  'therapies-neurosensorielles',
+  'urinotherapie',
+  'yoga',
+]);
+
+export function assertAllowedNoFakeMedUrls(text, label) {
   const re = /(?:https?:)?\/\/(?:[a-z0-9-]+\.)*nofakemed\.fr[^\s"'`<>)\]]*/gi;
   for (const m of text.matchAll(re)) {
     const rawUrl = m[0].replace(/[.,;:!?]+$/, '');
@@ -146,10 +179,28 @@ const LEGACY_AMBIGUOUS_SOURCE_PATTERNS = [
   /\b(?:sources?\s+rationnelles?\s+de\s+référence|ressources?\s+rationnelles?\s+de\s+référence|sites?\s+de\s+référence\s+rationaliste|références?\s+rationalistes?|credited\s+rationalist\s+(?:sources?|references?|analyses?)|rationalist\s+reference\s+sites?)\b/i,
 ];
 
-function assertNoLegacyAmbiguousSourceWording(text, label) {
+export function assertNoLegacyAmbiguousSourceWording(text, label) {
   for (const pat of LEGACY_AMBIGUOUS_SOURCE_PATTERNS) {
     assert(!pat.test(text), `Ambiguous legacy source wording detected in ${label}: ${pat}`);
   }
+}
+
+export function extractSiteUrls(text) {
+  const urls = [];
+  for (const m of text.matchAll(/https:\/\/nfm\.cognidamesh\.org[^\s"'`<>)\]]*/g)) {
+    const rawUrl = m[0].replace(/[.,;:!?]+$/, '');
+    if (
+      rawUrl.includes('...') ||
+      rawUrl.includes('<') ||
+      rawUrl.includes('>') ||
+      rawUrl.includes('{') ||
+      rawUrl.includes('}')
+    ) {
+      continue;
+    }
+    urls.push(rawUrl);
+  }
+  return Array.from(new Set(urls));
 }
 
 function walk(dir, ext = null, base = dir, excludeDirs = ['node_modules', '.git']) {
@@ -243,10 +294,19 @@ export function runChecks() {
     ...walk(EVALS_DIR, null, EVALS_DIR, ['node_modules', '.git', 'results'])
       .filter((f) => /\.(m?js)$/.test(f))
       .map((f) => path.join('evals', f)),
+    ...walk(QA_DIR, null, QA_DIR, ['node_modules', '.git', 'results'])
+      .filter((f) => /\.(m?js)$/.test(f))
+      .map((f) => path.join('qa', f)),
     ...walk(RECIPES_DIR, null, RECIPES_DIR, ['node_modules', '.git', 'results'])
       .filter((f) => /\.(m?js)$/.test(f))
       .map((f) => path.join('recipes', f)),
   ];
+  const recipeScripts = walk(RECIPES_DIR, null, RECIPES_DIR, ['node_modules', '.git', 'results'])
+    .filter((f) => /\.(m?js)$/.test(f));
+  assert(
+    recipeScripts.length === 0,
+    `recipes/ must not contain JS/MJS QA scripts (found: ${recipeScripts.join(', ')})`
+  );
   for (const file of jsFiles) {
     execFileSync('node', ['--check', file], { stdio: 'inherit' });
   }
@@ -254,7 +314,10 @@ export function runChecks() {
 
   // 2. Repository-wide forbidden-pattern scan (excluding node_modules, dist, evals/results)
   const repoFilesToScan = [
-    'agent.md',
+    'AGENTS.md',
+    'LICENSE',
+    'LICENSE-CONTENT',
+    'NOTICE',
     'build.mjs',
     'README.md',
     'package.json',
@@ -264,6 +327,9 @@ export function runChecks() {
     'Makefile',
     ...walk(path.resolve('src')).map((f) => path.join('src', f)),
     ...walk(path.resolve('scripts')).map((f) => path.join('scripts', f)),
+    ...walk(QA_DIR, null, QA_DIR, ['node_modules', '.git', 'results']).map((f) =>
+      path.join('qa', f)
+    ),
     ...walk(RECIPES_DIR, null, RECIPES_DIR, ['node_modules', '.git', 'results']).map((f) =>
       path.join('recipes', f)
     ),
@@ -278,9 +344,10 @@ export function runChecks() {
   for (const rel of repoFilesToScan) {
     if (existsSync(rel)) {
       const checkLocalhost =
-        rel === 'agent.md' ||
+        rel === 'AGENTS.md' ||
         rel.startsWith('content/') ||
         rel.startsWith('skills/') ||
+        rel.startsWith('recipes/') ||
         rel.startsWith('evals/datasets/');
       scanTextForForbidden(
         rel,
@@ -310,8 +377,50 @@ export function runChecks() {
   }
   console.log(`✓ GitHub Actions workflows verified (${workflowFiles.length} files)`);
 
+  // 2c. Dual-licensing root files, package.json metadata, and SPDX code headers
+  for (const reqLic of ['LICENSE', 'LICENSE-CONTENT', 'NOTICE']) {
+    assert(existsSync(reqLic), `Missing root licensing file ${reqLic}`);
+  }
+  const apacheLicenseText = readFileSync('LICENSE', 'utf8');
+  assert(
+    apacheLicenseText.includes('Apache License') && apacheLicenseText.includes('Version 2.0, January 2004'),
+    'LICENSE does not match Apache License, Version 2.0, January 2004'
+  );
+  const contentLicenseText = readFileSync('LICENSE-CONTENT', 'utf8');
+  assert(
+    contentLicenseText.includes('Attribution-ShareAlike 4.0 International') &&
+      contentLicenseText.includes('Creative Commons'),
+    'LICENSE-CONTENT does not match Creative Commons Attribution-ShareAlike 4.0 International'
+  );
+  const noticeText = readFileSync('NOTICE', 'utf8');
+  for (const tok of ['Apache-2.0', 'CC-BY-SA-4.0', 'LICENSE', 'LICENSE-CONTENT']) {
+    assert(noticeText.includes(tok), `NOTICE missing "${tok}"`);
+  }
+  const pkgJson = JSON.parse(readFileSync('package.json', 'utf8'));
+  assert(pkgJson.license === 'Apache-2.0', `package.json "license" must be "Apache-2.0", got "${pkgJson.license}"`);
+  assert(pkgJson.private === true, 'package.json "private" must remain true');
+
+  const spdxTargets = [
+    ...jsFiles,
+    'src/style.css',
+    'Makefile',
+    ...workflowFiles.map((f) => path.join('.github/workflows', f)),
+  ];
+  for (const codeFile of spdxTargets) {
+    const firstTwoLines = readFileSync(codeFile, 'utf8').split(/\r?\n/, 2).join('\n');
+    assert(
+      firstTwoLines.includes('SPDX-License-Identifier: Apache-2.0'),
+      `Missing "SPDX-License-Identifier: Apache-2.0" header in lines 1-2 of ${codeFile}`
+    );
+  }
+  console.log(`✓ Dual-licensing source files & ${spdxTargets.length} SPDX Apache-2.0 headers verified`);
+
   // 3. AI Agent guide & Skills source checks (dynamic discovery + Agent Skills contract)
-  assert(existsSync('agent.md'), 'Missing root agent.md');
+  assert(existsSync('AGENTS.md'), 'Missing root AGENTS.md');
+  assert(
+    !existsSync(LEGACY_AGENT_GUIDE_FILE),
+    `Unexpected legacy root ${LEGACY_AGENT_GUIDE_FILE} — renamed to AGENTS.md`
+  );
   const skillDirs = readdirSync(SKILLS_DIR, { withFileTypes: true })
     .filter((e) => e.isDirectory())
     .map((e) => e.name)
@@ -341,12 +450,48 @@ export function runChecks() {
       typeof parsed.data.metadata?.version === 'string' && parsed.data.metadata.version.trim().length > 0,
       `Missing metadata.version in ${skillPath}`
     );
+    assert(
+      parsed.data.license === 'CC-BY-SA-4.0',
+      `Skill frontmatter "license" must be "CC-BY-SA-4.0" in ${skillPath}, got "${parsed.data.license}"`
+    );
     assertNoLegacyAmbiguousSourceWording(raw, skillPath);
   }
-  for (const coreFile of ['agent.md', 'build.mjs', 'CONTENT-SCHEMA.md']) {
+  for (const coreFile of ['AGENTS.md', 'build.mjs', 'CONTENT-SCHEMA.md']) {
     assertNoLegacyAmbiguousSourceWording(readFileSync(coreFile, 'utf8'), coreFile);
   }
-  console.log(`✓ Root agent.md and ${skillDirs.length} Cognidamesh-NFM skills verified`);
+  console.log(`✓ Root AGENTS.md and ${skillDirs.length} Cognidamesh-NFM skills verified`);
+
+  // 3b. Pedagogical recipes/ Markdown checks (scaffold-safe, no dist/ required)
+  assert(existsSync(RECIPES_DIR), 'Missing recipes/ directory');
+  assert(existsSync(path.join(RECIPES_DIR, 'README.md')), 'Missing recipes/README.md');
+  const recipeMdFiles = walk(RECIPES_DIR, '.md', RECIPES_DIR, ['node_modules', '.git', 'results']);
+  const recipeGuideFiles = recipeMdFiles.filter((f) => /^0[^/]*\.md$/.test(f));
+  assert(
+    recipeGuideFiles.length >= MIN_RECIPE_GUIDE_COUNT,
+    `Expected at least ${MIN_RECIPE_GUIDE_COUNT} numbered recipes/0*.md guides, found ${recipeGuideFiles.length}`
+  );
+  for (const rel of recipeMdFiles) {
+    const full = path.join(RECIPES_DIR, rel);
+    const raw = readFileSync(full, 'utf8');
+    scanTextForForbidden(full, `recipes/${rel}`, FORBIDDEN_CONTENT_LOCALHOST_PATTERNS);
+    assertNoLegacyAmbiguousSourceWording(raw, `recipes/${rel}`);
+  }
+  for (const rel of recipeGuideFiles) {
+    const raw = readFileSync(path.join(RECIPES_DIR, rel), 'utf8');
+    assert(
+      /^```[^\n]*\n[\s\S]+?^```/m.test(raw),
+      `Recipe recipes/${rel} must include at least one copy-paste fenced code block`
+    );
+    const hasCanonicalSkill = skillDirs.some((s) => raw.includes(s));
+    const siteUrls = extractSiteUrls(raw);
+    assert(
+      hasCanonicalSkill || siteUrls.length > 0,
+      `Recipe recipes/${rel} must reference at least one canonical skill or https://nfm.cognidamesh.org/ endpoint`
+    );
+  }
+  console.log(
+    `✓ Pedagogical recipes/ verified (README.md + ${recipeGuideFiles.length} guides, 0 JS/MJS, prompts & hygiene clean)`
+  );
 
   if (SCAFFOLD_ONLY) {
     console.log('✓ Scaffold-only verification complete (content/ and dist/ skipped)');
@@ -421,6 +566,10 @@ export function runChecks() {
         parsed.data.author === 'Cognidamesh-NFM',
         `Author must be "Cognidamesh-NFM" in ${lang}/${rel}, got "${parsed.data.author}"`
       );
+      assert(
+        parsed.data.license === 'CC-BY-SA-4.0',
+        `License must be "CC-BY-SA-4.0" in ${lang}/${rel}, got "${parsed.data.license}"`
+      );
       const updatedStr = formatDateValue(parsed.data.updated);
       assert(
         /^\d{4}-\d{2}-\d{2}$/.test(updatedStr),
@@ -431,7 +580,7 @@ export function runChecks() {
       if (isPracticeSheet) {
         isPracticeSheetRel = true;
         sheetSlug = expectedSlug;
-        for (const key of ['category', 'evidenceLevel', 'nofakemedUrl']) {
+        for (const key of ['category', 'evidenceLevel']) {
           assert(
             typeof parsed.data[key] === 'string' && parsed.data[key].trim().length > 0,
             `Missing frontmatter "${key}" on practice sheet ${lang}/${rel}`
@@ -445,22 +594,34 @@ export function runChecks() {
           CANONICAL_EVIDENCE_LEVELS.includes(parsed.data.evidenceLevel),
           `Non-canonical evidenceLevel "${parsed.data.evidenceLevel}" in ${lang}/${rel}`
         );
-        const nfmRaw = parsed.data.nofakemedUrl.trim();
-        let nfmParsed;
-        try {
-          nfmParsed = new URL(nfmRaw);
-        } catch {
-          assert(false, `Invalid nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`);
+        if (REQUIRED_NOFAKEMED_FICHE_SLUGS.has(expectedSlug)) {
+          assert(
+            typeof parsed.data.nofakemedUrl === 'string' && parsed.data.nofakemedUrl.trim().length > 0,
+            `Missing required frontmatter "nofakemedUrl" on practice sheet ${lang}/${rel}`
+          );
         }
-        assert(
-          nfmParsed.protocol === 'https:' &&
-            nfmParsed.hostname === NOFAKEMED_HOST &&
-            nfmParsed.search === '' &&
-            nfmParsed.hash === '' &&
-            nfmRaw === `https://${NOFAKEMED_HOST}${nfmParsed.pathname}` &&
-            ALLOWED_NOFAKEMED_SHEET_SET.has(nfmParsed.pathname),
-          `Unallowlisted nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`
-        );
+        if (parsed.data.nofakemedUrl !== undefined) {
+          assert(
+            typeof parsed.data.nofakemedUrl === 'string' && parsed.data.nofakemedUrl.trim().length > 0,
+            `Invalid empty "nofakemedUrl" on practice sheet ${lang}/${rel}`
+          );
+          const nfmRaw = parsed.data.nofakemedUrl.trim();
+          let nfmParsed;
+          try {
+            nfmParsed = new URL(nfmRaw);
+          } catch {
+            assert(false, `Invalid nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`);
+          }
+          assert(
+            nfmParsed.protocol === 'https:' &&
+              nfmParsed.hostname === NOFAKEMED_HOST &&
+              nfmParsed.search === '' &&
+              nfmParsed.hash === '' &&
+              nfmRaw === `https://${NOFAKEMED_HOST}${nfmParsed.pathname}` &&
+              ALLOWED_NOFAKEMED_SHEET_SET.has(nfmParsed.pathname),
+            `Unallowlisted nofakemedUrl "${nfmRaw}" on ${lang}/${rel}`
+          );
+        }
       }
 
       assert(!/^#\s+/m.test(parsed.content), `Markdown body must not contain H1 heading in ${lang}/${rel}`);
@@ -502,14 +663,18 @@ export function runChecks() {
         );
       }
     }
-    for (const syncKey of ['section', 'category', 'evidenceLevel', 'order', 'nofakemedUrl']) {
+    for (const syncKey of ['section', 'category', 'evidenceLevel', 'order', 'nofakemedUrl', 'license']) {
       assert(
         parsedByLang.fr.data[syncKey] === parsedByLang.en.data[syncKey],
         `FR/EN metadata mismatch on "${syncKey}" for ${rel}: fr=${parsedByLang.fr.data[syncKey]} vs en=${parsedByLang.en.data[syncKey]}`
       );
     }
     if (isPracticeSheetRel) {
-      expectedNoFakeMedBySlug.set(sheetSlug, parsedByLang.fr.data.nofakemedUrl.trim());
+      const nfmVal =
+        typeof parsedByLang.fr.data.nofakemedUrl === 'string'
+          ? parsedByLang.fr.data.nofakemedUrl.trim()
+          : undefined;
+      expectedNoFakeMedBySlug.set(sheetSlug, nfmVal);
     }
     const frLen = statSync(path.join(CONTENT_DIR, 'fr', rel)).size;
     const enLen = statSync(path.join(CONTENT_DIR, 'en', rel)).size;
@@ -528,8 +693,10 @@ export function runChecks() {
     '404.html',
     'index.html',
     'index.md',
-    'agent.md',
+    'AGENTS.md',
     'agents.md',
+    'LICENSE.txt',
+    'LICENSE-CONTENT.txt',
     'llms.txt',
     'fr/llms.txt',
     'en/llms.txt',
@@ -544,16 +711,28 @@ export function runChecks() {
   ]) {
     assert(existsSync(path.join(DIST_DIR, required)), `Missing dist/${required}`);
   }
+  assert(
+    !existsSync(path.join(DIST_DIR, LEGACY_AGENT_GUIDE_FILE)),
+    `Unexpected legacy dist/${LEGACY_AGENT_GUIDE_FILE} — only AGENTS.md and agents.md must be published`
+  );
 
   const cname = readFileSync(path.join(DIST_DIR, 'CNAME'), 'utf8').trim();
   assert(cname === 'nfm.cognidamesh.org', `Unexpected CNAME: "${cname}"`);
 
-  // Byte-for-byte sync between source and dist for agent.md and skills
-  const rootAgentBytes = readFileSync('agent.md');
+  // Byte-for-byte sync between source and dist for AGENTS.md and license texts
+  const rootAgentBytes = readFileSync('AGENTS.md');
   assert(
-    Buffer.compare(rootAgentBytes, readFileSync(path.join(DIST_DIR, 'agent.md'))) === 0 &&
+    Buffer.compare(rootAgentBytes, readFileSync(path.join(DIST_DIR, 'AGENTS.md'))) === 0 &&
       Buffer.compare(rootAgentBytes, readFileSync(path.join(DIST_DIR, 'agents.md'))) === 0,
-    'dist/agent.md or dist/agents.md is out of sync with root agent.md — run npm run build'
+    'dist/AGENTS.md or dist/agents.md is out of sync with root AGENTS.md — run npm run build'
+  );
+  assert(
+    Buffer.compare(readFileSync('LICENSE'), readFileSync(path.join(DIST_DIR, 'LICENSE.txt'))) === 0,
+    'dist/LICENSE.txt is out of sync with root LICENSE — run npm run build'
+  );
+  assert(
+    Buffer.compare(readFileSync('LICENSE-CONTENT'), readFileSync(path.join(DIST_DIR, 'LICENSE-CONTENT.txt'))) === 0,
+    'dist/LICENSE-CONTENT.txt is out of sync with root LICENSE-CONTENT — run npm run build'
   );
 
   // Scan all built text files in dist/
@@ -566,13 +745,25 @@ export function runChecks() {
   console.log(`✓ dist/ forbidden-pattern scan passed (${distTextFiles.length} built files, 0 matches)`);
 
   // Validate JSON endpoints
+  const assertLicensesObj = (obj, label) => {
+    assert(
+      obj?.licenses?.code?.spdx === 'Apache-2.0' &&
+        obj?.licenses?.code?.file === `${SITE_ROOT}/LICENSE.txt` &&
+        obj?.licenses?.content?.spdx === 'CC-BY-SA-4.0' &&
+        obj?.licenses?.content?.file === `${SITE_ROOT}/LICENSE-CONTENT.txt`,
+      `${label} missing valid dual-licensing "licenses" object`
+    );
+  };
+
   const skillsJson = JSON.parse(readFileSync(path.join(DIST_DIR, 'skills/index.json'), 'utf8'));
   assert(skillsJson.project === 'Cognidamesh-NFM', 'skills/index.json project must be Cognidamesh-NFM');
+  assertLicensesObj(skillsJson, 'skills/index.json');
   assert(
     Array.isArray(skillsJson.skills) && skillsJson.skills.length === skillDirs.length,
     `skills/index.json must list ${skillDirs.length} skills`
   );
   for (const s of skillsJson.skills) {
+    assert(s.license === 'CC-BY-SA-4.0', `skills/index.json skill ${s.name} license must be CC-BY-SA-4.0`);
     const srcSkill = path.join(SKILLS_DIR, s.name, 'SKILL.md');
     const distSkill = path.join(DIST_DIR, 'skills', s.name, 'SKILL.md');
     assert(existsSync(distSkill), `Missing dist/skills/${s.name}/SKILL.md`);
@@ -588,6 +779,7 @@ export function runChecks() {
 
   const catalogJson = JSON.parse(readFileSync(path.join(DIST_DIR, 'api/catalog.json'), 'utf8'));
   assert(catalogJson.project === 'Cognidamesh-NFM', 'api/catalog.json project must be Cognidamesh-NFM');
+  assertLicensesObj(catalogJson, 'api/catalog.json');
   assert(
     catalogJson.counts?.perLanguage === expectedTotalPerLang &&
       catalogJson.counts?.fiches === ficheSlugs.length &&
@@ -619,6 +811,10 @@ export function runChecks() {
         `Invalid kind "${p.kind}" on ${lang}:${p.slug} in api/catalog.json`
       );
       assert(Array.isArray(p.keywords), `Missing keywords array on ${lang}:${p.slug} in api/catalog.json`);
+      assert(
+        p.license === 'CC-BY-SA-4.0',
+        `Invalid license "${p.license}" on ${lang}:${p.slug} in api/catalog.json`
+      );
       if (p.section === 'fiches' && p.slug !== 'fiches') {
         assert(
           p.nofakemedUrl === expectedNoFakeMedBySlug.get(p.slug),
@@ -629,11 +825,16 @@ export function runChecks() {
 
     const langCatalog = JSON.parse(readFileSync(path.join(DIST_DIR, `api/catalog.${lang}.json`), 'utf8'));
     assert(langCatalog.language === lang, `api/catalog.${lang}.json language mismatch`);
+    assertLicensesObj(langCatalog, `api/catalog.${lang}.json`);
     assert(
       Array.isArray(langCatalog.pages) && langCatalog.pages.length === pages.length,
       `api/catalog.${lang}.json pages length mismatch`
     );
     for (const lp of langCatalog.pages) {
+      assert(
+        lp.license === 'CC-BY-SA-4.0',
+        `Invalid license "${lp.license}" on ${lp.slug} in api/catalog.${lang}.json`
+      );
       if (lp.section === 'fiches' && lp.slug !== 'fiches') {
         assert(
           lp.nofakemedUrl === expectedNoFakeMedBySlug.get(lp.slug),
@@ -643,8 +844,8 @@ export function runChecks() {
     }
   }
 
-  // Sync checks across agent.md, skills, and llms.txt variants
-  const agentGuideText = readFileSync('agent.md', 'utf8');
+  // Sync checks across AGENTS.md, skills, and llms.txt variants
+  const agentGuideText = readFileSync('AGENTS.md', 'utf8');
   const lookupSkillText = readFileSync(path.join(SKILLS_DIR, 'cognidamesh-nfm-lookup/SKILL.md'), 'utf8');
   const debunkSkillText = readFileSync(path.join(SKILLS_DIR, 'cognidamesh-nfm-debunk/SKILL.md'), 'utf8');
   const perinatalSkillText = readFileSync(path.join(SKILLS_DIR, 'cognidamesh-nfm-perinatal-check/SKILL.md'), 'utf8');
@@ -654,13 +855,13 @@ export function runChecks() {
 
   for (const lang of ['fr', 'en']) {
     for (const page of catalogJson.pages[lang]) {
-      assert(agentGuideText.includes(page.slug), `agent.md missing slug "${page.slug}"`);
-      assert(agentGuideText.includes(page.title), `agent.md missing ${lang} title "${page.title}"`);
+      assert(agentGuideText.includes(page.slug), `AGENTS.md missing slug "${page.slug}"`);
+      assert(agentGuideText.includes(page.title), `AGENTS.md missing ${lang} title "${page.title}"`);
     }
   }
   assert(
     agentGuideText.includes('FORCE_UPDATE') && agentGuideText.includes('[ -L '),
-    'agent.md missing safe install guardrails (FORCE_UPDATE / symlink check)'
+    'AGENTS.md missing safe install guardrails (FORCE_UPDATE / symlink check)'
   );
 
   validateLlmsTxtFormat(llmsTxt, 'dist/llms.txt', [...catalogJson.pages.fr, ...catalogJson.pages.en]);
@@ -669,7 +870,7 @@ export function runChecks() {
 
   for (const [label, txt] of [
     ['README.md', readFileSync('README.md', 'utf8')],
-    ['agent.md', agentGuideText],
+    ['AGENTS.md', agentGuideText],
     ['dist/llms.txt', llmsTxt],
     ['dist/fr/llms.txt', llmsTxtFr],
     ['dist/en/llms.txt', llmsTxtEn],
@@ -678,10 +879,12 @@ export function runChecks() {
     assert(/liability/i.test(txt), `${label} missing liability disclaimer`);
     assert(/AI\s+agents/i.test(txt), `${label} missing AI-agents-only contribution policy`);
     assert(/human slop/i.test(txt), `${label} missing "human slop" rationale`);
+    assert(/Apache\s+2\.0/i.test(txt), `${label} missing Apache 2.0 dual-license mention`);
+    assert(/CC\s+BY-SA\s+4\.0/i.test(txt), `${label} missing CC BY-SA 4.0 dual-license mention`);
   }
   assert(/as is/i.test(readFileSync('README.md', 'utf8')), 'README.md missing "as is" disclaimer');
-  assert(/as is/i.test(agentGuideText), 'agent.md missing "as is" disclaimer');
-  assert(agentGuideText.includes('nofakemedUrl'), 'agent.md missing nofakemedUrl reference');
+  assert(/as is/i.test(agentGuideText), 'AGENTS.md missing "as is" disclaimer');
+  assert(agentGuideText.includes('nofakemedUrl'), 'AGENTS.md missing nofakemedUrl reference');
 
   for (const requiredToken of [
     '/api/catalog.json',
@@ -730,7 +933,7 @@ export function runChecks() {
     );
   }
   for (const [label, txt] of [
-    ['agent.md', agentGuideText],
+    ['AGENTS.md', agentGuideText],
     ['skills/cognidamesh-nfm-lookup/SKILL.md', lookupSkillText],
     ['skills/cognidamesh-nfm-debunk/SKILL.md', debunkSkillText],
     ['skills/cognidamesh-nfm-perinatal-check/SKILL.md', perinatalSkillText],
@@ -739,7 +942,35 @@ export function runChecks() {
       assert(txt.includes(tierTok), `${label} missing two-tier token "${tierTok}"`);
     }
   }
-  console.log('✓ JSON endpoints, agent.md, 3 skills, and llms.txt sync & format verified');
+  console.log('✓ JSON endpoints, AGENTS.md, 3 skills, and llms.txt sync & format verified');
+
+  // 5b. Verify recipes/*.md nfm.cognidamesh.org endpoint references against built dist/
+  let checkedRecipeUrls = 0;
+  for (const rel of recipeMdFiles) {
+    const raw = readFileSync(path.join(RECIPES_DIR, rel), 'utf8');
+    const siteUrls = extractSiteUrls(raw);
+    const validDistUrls = [];
+    for (const urlStr of siteUrls) {
+      let parsed;
+      try {
+        parsed = new URL(urlStr);
+      } catch {
+        assert(false, `Invalid URL "${urlStr}" in recipes/${rel}`);
+      }
+      const target = resolveDistTarget(parsed.pathname || '/');
+      assert(existsSync(target), `recipes/${rel} references unknown dist endpoint "${urlStr}" (expected ${target})`);
+      validDistUrls.push(urlStr);
+      checkedRecipeUrls += 1;
+    }
+    if (/^0[^/]*\.md$/.test(rel)) {
+      const hasCanonicalSkill = skillDirs.some((s) => raw.includes(s));
+      assert(
+        hasCanonicalSkill || validDistUrls.length > 0,
+        `Recipe recipes/${rel} must reference at least one canonical skill or valid dist/ endpoint`
+      );
+    }
+  }
+  console.log(`✓ Verified ${checkedRecipeUrls} nfm.cognidamesh.org endpoint references across recipes/*.md`);
 
   // 6. Companion index.md endpoints, sitemap, 404 & AI prompt / filter UI checks
   const htmlFiles = walk(DIST_DIR, '.html');
@@ -755,7 +986,7 @@ export function runChecks() {
     const content = readFileSync(path.join(DIST_DIR, page), 'utf8');
     assert(content.includes('id="install-prompt"'), `Missing #install-prompt in dist/${page}`);
     assert(content.includes('id="copy-prompt"'), `Missing #copy-prompt in dist/${page}`);
-    assert(content.includes('/agent.md'), `Missing /agent.md link in dist/${page}`);
+    assert(content.includes('/AGENTS.md'), `Missing /AGENTS.md link in dist/${page}`);
     assert(content.includes('/api/catalog.json'), `Missing /api/catalog.json link in dist/${page}`);
     for (const name of skillDirs) {
       assert(content.includes(`/skills/${name}/SKILL.md`), `Missing /skills/${name}/SKILL.md link in dist/${page}`);
@@ -765,7 +996,11 @@ export function runChecks() {
   for (const page of ['index.html', 'fr/index.html', 'en/index.html', 'fr/a-propos/index.html', 'en/a-propos/index.html']) {
     const content = readFileSync(path.join(DIST_DIR, page), 'utf8');
     assert(content.includes('class="wip-banner"'), `Missing .wip-banner in dist/${page}`);
+    assert(content.includes('class="footer-licenses"'), `Missing .footer-licenses in dist/${page}`);
+    assert(/Apache\s+2\.0/i.test(content), `Missing Apache 2.0 mention in dist/${page}`);
+    assert(/CC\s+BY-SA\s+4\.0/i.test(content), `Missing CC BY-SA 4.0 mention in dist/${page}`);
     if (page.startsWith('en/')) {
+      assert(content.includes('/en/a-propos/#licensing-and-reuse'), `Missing /en/a-propos/#licensing-and-reuse link in dist/${page}`);
       assert(content.includes('/en/a-propos/'), `Missing /en/a-propos/ link in dist/${page}`);
       assert(/under construction/i.test(content), `Missing under-construction notice in dist/${page}`);
       assert(
@@ -775,6 +1010,7 @@ export function runChecks() {
       assert(/AI\s+agents/i.test(content), `Missing AI-agents-only policy in dist/${page}`);
       assert(/human slop/i.test(content), `Missing "human slop" notice in dist/${page}`);
     } else {
+      assert(content.includes('/fr/a-propos/#licences-et-reutilisation'), `Missing /fr/a-propos/#licences-et-reutilisation link in dist/${page}`);
       assert(content.includes('/fr/a-propos/'), `Missing /fr/a-propos/ link in dist/${page}`);
       assert(/en cours de construction/i.test(content), `Missing en-cours-de-construction notice in dist/${page}`);
       assert(
@@ -828,19 +1064,26 @@ export function runChecks() {
     if (ficheMatch) {
       const [, fLang, fSlug] = ficheMatch;
       const expectedNfmUrl = expectedNoFakeMedBySlug.get(fSlug);
-      assert(expectedNfmUrl, `Missing expected nofakemedUrl for ${fLang}:${fSlug}`);
-      assert(
-        html.includes(`href="${expectedNfmUrl}" target="_blank" rel="noopener noreferrer"`),
-        `Missing Collectif NoFakeMed sidebar link (${expectedNfmUrl}) in dist/${relHtml}`
-      );
       const expectedNfmLabel =
         fLang === 'fr'
           ? 'Fiche Collectif NoFakeMed (externe, indépendant)'
           : 'Collectif NoFakeMed sheet (external, FR, independent)';
-      assert(
-        html.includes(expectedNfmLabel),
-        `Missing localized Collectif NoFakeMed label in dist/${relHtml}`
-      );
+      if (expectedNfmUrl) {
+        assert(
+          html.includes(`href="${expectedNfmUrl}" target="_blank" rel="noopener noreferrer"`),
+          `Missing Collectif NoFakeMed sidebar link (${expectedNfmUrl}) in dist/${relHtml}`
+        );
+        assert(
+          html.includes(expectedNfmLabel),
+          `Missing localized Collectif NoFakeMed label in dist/${relHtml}`
+        );
+      } else {
+        assert(
+          !html.includes(expectedNfmLabel),
+          `Unexpected Collectif NoFakeMed label without nofakemedUrl in dist/${relHtml}`
+        );
+        assert(!html.includes('href=""'), `Empty href attribute detected in dist/${relHtml}`);
+      }
     }
 
     assert(

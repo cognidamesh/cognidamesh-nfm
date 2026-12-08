@@ -10,6 +10,7 @@ readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 22
 nofakemedUrl: "https://nofakemed.fr/psychanalyse/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level

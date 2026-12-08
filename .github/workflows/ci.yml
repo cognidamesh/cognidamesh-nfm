@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 name: CI
 
 on:
@@ -51,8 +52,8 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
-  recipes:
-    name: Local QA Recipes (01..07)
+  qa:
+    name: Local QA Suite (01..07)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -63,15 +64,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npm run test:recipes
-      - name: Upload recipes report artifact
+      - run: npm run test:qa
+      - name: Upload QA report artifact
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: recipes-report
+          name: qa-report
           path: |
-            recipes/results/latest.json
-            recipes/results/latest.md
+            qa/results/latest.json
+            qa/results/latest.md
           if-no-files-found: warn
           retention-days: 14
 

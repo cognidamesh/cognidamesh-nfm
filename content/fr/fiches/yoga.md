@@ -10,6 +10,7 @@ readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 23
 nofakemedUrl: "https://nofakemed.fr/yoga/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM

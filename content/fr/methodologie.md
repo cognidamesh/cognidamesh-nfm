@@ -7,6 +7,7 @@ updated: "2026-12-07"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
+license: "CC-BY-SA-4.0"
 ---
 
 ## Charge de la preuve, évaluation par indication et discipline épistémique

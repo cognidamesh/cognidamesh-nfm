@@ -10,6 +10,7 @@ readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 21
 nofakemedUrl: "https://nofakemed.fr/meditation/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## En bref et niveau de preuve Cognidamesh-NFM

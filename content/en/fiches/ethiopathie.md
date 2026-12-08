@@ -10,6 +10,7 @@ readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
 nofakemedUrl: "https://nofakemed.fr/ethiopathie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level

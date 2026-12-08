@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import path from 'node:path';
 import matter from 'gray-matter';
 import { Marked, Renderer } from 'marked';

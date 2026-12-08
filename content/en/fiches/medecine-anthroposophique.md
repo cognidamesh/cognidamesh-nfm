@@ -10,6 +10,7 @@ readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 16
 nofakemedUrl: "https://nofakemed.fr/medecine-anthroposophique/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level

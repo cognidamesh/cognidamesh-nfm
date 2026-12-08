@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 name: Live Production Monitor
 
 on:
@@ -44,7 +45,7 @@ jobs:
           delay_seconds=10
           for attempt in $(seq 1 "$max_attempts"); do
             echo "Live monitor attempt ${attempt}/${max_attempts}..."
-            if GITHUB_STEP_SUMMARY="" node scripts/run-recipes.mjs 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org "${strict_args[@]}" --out recipes/results/live-monitor.json; then
+            if GITHUB_STEP_SUMMARY="" node scripts/run-qa.mjs 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org "${strict_args[@]}" --out qa/results/live-monitor.json; then
               exit 0
             fi
             if [ "$attempt" -lt "$max_attempts" ]; then
@@ -58,8 +59,8 @@ jobs:
         if: always()
         shell: bash
         run: |
-          if [ -f recipes/results/live-monitor.md ]; then
-            cat recipes/results/live-monitor.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -f qa/results/live-monitor.md ]; then
+            cat qa/results/live-monitor.md >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Upload live monitor report
         if: always()
@@ -67,7 +68,7 @@ jobs:
         with:
           name: live-monitor-report
           path: |
-            recipes/results/live-monitor.json
-            recipes/results/live-monitor.md
+            qa/results/live-monitor.json
+            qa/results/live-monitor.md
           if-no-files-found: warn
           retention-days: 30

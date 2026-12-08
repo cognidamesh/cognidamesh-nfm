@@ -10,6 +10,7 @@ readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 11
 nofakemedUrl: "https://nofakemed.fr/naturopathie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level

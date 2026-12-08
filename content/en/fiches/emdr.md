@@ -10,6 +10,7 @@ readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 19
 nofakemedUrl: "https://nofakemed.fr/emdr/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level

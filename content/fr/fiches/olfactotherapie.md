@@ -10,6 +10,7 @@ readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 15
 nofakemedUrl: "https://nofakemed.fr/olfactotherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM

@@ -7,6 +7,7 @@ updated: "2026-12-07"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
+license: "CC-BY-SA-4.0"
 ---
 
 ## Burden of proof, indication-specific review, and epistemic discipline

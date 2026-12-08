@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 // Progressive enhancement: nav drawer, instant practice directory filter, active TOC, prompt copy, and optional WebMCP tools.
 
 export function normalizeText(str) {
@@ -281,7 +282,7 @@ export function registerWebMcpTools({
       }
       return {
         language: lang,
-        agentGuideUrl: `${origin}/agent.md`,
+        agentGuideUrl: `${origin}/AGENTS.md`,
         prompt,
       };
     },

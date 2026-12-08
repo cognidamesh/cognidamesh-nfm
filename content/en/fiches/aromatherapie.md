@@ -10,6 +10,7 @@ readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 12
 nofakemedUrl: "https://nofakemed.fr/aromatherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level

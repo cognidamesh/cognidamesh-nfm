@@ -3,9 +3,10 @@ title: "Répertoire des pratiques évaluées"
 slug: "fiches"
 section: "fiches"
 summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
-updated: "2026-12-07"
+updated: "2026-12-08"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 
 ## Organisation d'une fiche pratique
@@ -34,4 +35,4 @@ Le détail des critères figure sur la page [Méthodologie](/fr/methodologie/).
 
 L'absence d'une pratique dans ce répertoire ne vaut ni validation ni condamnation : le catalogue couvre en priorité les approches les plus répandues en francophonie et dans l'espace européen. Chaque fiche apporte des repères documentaires issus de publications vérifiables ; elle ne constitue jamais un avis médical personnel ni un outil d'autodiagnostic.
 
-Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir [À propos](/fr/a-propos/)). Chaque fiche inclut en Palier 2 un lien externe indépendant vers la page correspondante du Collectif NoFakeMed (ressource non affiliée). L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, et **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet**.
+Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir [À propos](/fr/a-propos/)). Lorsqu'une fiche correspondante existe sur le site indépendant du Collectif NoFakeMed (ressource non affiliée), un lien externe est proposé en Palier 2 pour lecture complémentaire. L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, et **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet**.

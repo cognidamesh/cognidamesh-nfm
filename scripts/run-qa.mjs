@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { execFileSync } from 'node:child_process';
 import {
   appendFileSync,
@@ -13,12 +14,12 @@ import {
   createTempDir,
   DEFAULT_LIVE_URL,
   DIST_DIR,
-  RECIPES_DIR,
+  QA_DIR,
   REPO_ROOT,
   startStaticServer,
-} from '../recipes/lib/helpers.mjs';
+} from '../qa/lib/helpers.mjs';
 
-const RESULTS_DIR = path.join(RECIPES_DIR, 'results');
+const RESULTS_DIR = path.join(QA_DIR, 'results');
 
 function parseArgs(argv) {
   const args = {
@@ -65,92 +66,92 @@ function parseArgs(argv) {
 }
 
 function printUsage() {
-  console.log(`Cognidamesh-NFM Recipes Runner
+  console.log(`Cognidamesh-NFM QA Runner
 
 Usage:
-  node scripts/run-recipes.mjs --list
-  node scripts/run-recipes.mjs <id> --manual [--base-url <url>]
-  node scripts/run-recipes.mjs <id> [--base-url <url>] [--strict]
-  node scripts/run-recipes.mjs --all [--include-live] [--strict] [--out <path>]
+  node scripts/run-qa.mjs --list
+  node scripts/run-qa.mjs <id> --manual [--base-url <url>]
+  node scripts/run-qa.mjs <id> [--base-url <url>] [--strict]
+  node scripts/run-qa.mjs --all [--include-live] [--strict] [--out <path>]
 
 Examples:
-  npm run recipe -- --list
-  npm run recipe -- 02 --manual
-  npm run recipe -- 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org
-  npm run test:recipes
+  npm run qa -- --list
+  npm run qa -- 02 --manual
+  npm run qa -- 08-post-deploy-live-smoke --base-url https://nfm.cognidamesh.org
+  npm run test:qa
 `);
 }
 
-async function discoverRecipes() {
-  const entries = readdirSync(RECIPES_DIR, { withFileTypes: true })
+async function discoverQaModules() {
+  const entries = readdirSync(QA_DIR, { withFileTypes: true })
     .filter((e) => e.isFile() && /^\d{2}-.*\.mjs$/.test(e.name))
     .map((e) => e.name)
     .sort();
 
-  const recipes = [];
+  const modules = [];
   for (const file of entries) {
-    const mod = await import(pathToFileURL(path.join(RECIPES_DIR, file)).href);
-    const recipe = mod.default;
-    if (!recipe || !recipe.id || !Array.isArray(recipe.steps)) {
-      throw new Error(`Invalid recipe module: recipes/${file}`);
+    const mod = await import(pathToFileURL(path.join(QA_DIR, file)).href);
+    const qaModule = mod.default;
+    if (!qaModule || !qaModule.id || !Array.isArray(qaModule.steps)) {
+      throw new Error(`Invalid QA module: qa/${file}`);
     }
-    recipes.push({ file, ...recipe });
+    modules.push({ file, ...qaModule });
   }
-  return recipes;
+  return modules;
 }
 
-function resolveRecipe(recipes, query) {
+function resolveQaModule(modules, query) {
   if (!query) return null;
   const trimmed = String(query).trim();
   const padded = /^\d+$/.test(trimmed) ? trimmed.padStart(2, '0') : trimmed;
   return (
-    recipes.find((r) => r.id === trimmed) ||
-    recipes.find((r) => r.number === padded) ||
-    recipes.find((r) => r.id.startsWith(`${padded}-`)) ||
+    modules.find((r) => r.id === trimmed) ||
+    modules.find((r) => r.number === padded) ||
+    modules.find((r) => r.id.startsWith(`${padded}-`)) ||
     null
   );
 }
 
-function printRecipesList(recipes) {
-  console.log('Cognidamesh-NFM — Recipes disponibles :\n');
-  for (const r of recipes) {
+function printQaList(modules) {
+  console.log('Cognidamesh-NFM — Suites QA disponibles :\n');
+  for (const r of modules) {
     console.log(
       `  ${r.id.padEnd(36)} [${r.scope.padEnd(5)}] (${r.steps.length} étapes) — ${r.objective}`
     );
   }
   console.log('\nCommandes :');
-  console.log('  npm run recipe -- <id> --manual   Afficher le guide manuel pas à pas');
-  console.log('  npm run recipe -- <id>            Exécuter la recipe');
-  console.log('  npm run test:recipes              Exécuter toutes les recipes locales (01..07)');
+  console.log('  npm run qa -- <id> --manual   Afficher le guide manuel pas à pas');
+  console.log('  npm run qa -- <id>            Exécuter le scénario QA');
+  console.log('  npm run test:qa               Exécuter tous les scénarios QA locaux (01..07)');
 }
 
-function printManualGuide(recipe, explicitBaseUrl) {
+function printManualGuide(qaModule, explicitBaseUrl) {
   const baseUrl =
     explicitBaseUrl ||
-    recipe.defaultBaseUrl ||
-    (recipe.scope === 'live' ? DEFAULT_LIVE_URL : 'http://127.0.0.1:8080');
+    qaModule.defaultBaseUrl ||
+    (qaModule.scope === 'live' ? DEFAULT_LIVE_URL : 'http://127.0.0.1:8080');
 
   console.log(`================================================================`);
-  console.log(`RECIPE ${recipe.id} — MODE MANUEL`);
-  console.log(`Titre    : ${recipe.title}`);
-  console.log(`Scope    : ${recipe.scope}`);
-  console.log(`Objectif : ${recipe.objective}`);
+  console.log(`QA ${qaModule.id} — MODE MANUEL`);
+  console.log(`Titre    : ${qaModule.title}`);
+  console.log(`Scope    : ${qaModule.scope}`);
+  console.log(`Objectif : ${qaModule.objective}`);
   console.log(`Cible    : ${baseUrl}`);
-  if (recipe.scope === 'local' && !explicitBaseUrl) {
+  if (qaModule.scope === 'local' && !explicitBaseUrl) {
     console.log(`Serveur  : lancer "npm run preview" dans un autre terminal (port 8080)`);
   }
   console.log(`================================================================`);
 
-  if (Array.isArray(recipe.prerequisites) && recipe.prerequisites.length > 0) {
+  if (Array.isArray(qaModule.prerequisites) && qaModule.prerequisites.length > 0) {
     console.log('\nPrérequis :');
-    for (const p of recipe.prerequisites) {
+    for (const p of qaModule.prerequisites) {
       console.log(`  - ${p}`);
     }
   }
 
-  recipe.steps.forEach((step, idx) => {
+  qaModule.steps.forEach((step, idx) => {
     const manual = step.manual || {};
-    console.log(`\n--- Étape ${idx + 1}/${recipe.steps.length} : ${step.title} (${step.id}) ---`);
+    console.log(`\n--- Étape ${idx + 1}/${qaModule.steps.length} : ${step.title} (${step.id}) ---`);
     if (manual.description) {
       console.log(manual.description);
     }
@@ -174,14 +175,14 @@ function printManualGuide(recipe, explicitBaseUrl) {
   console.log('');
 }
 
-async function executeRecipe(recipe, { baseUrl, strict }) {
+async function executeQaModule(qaModule, { baseUrl, strict }) {
   const start = Date.now();
   const tempDirs = new Set();
   const stepResults = [];
   const state = {};
   let failed = false;
 
-  console.log(`\n▶ [${recipe.id}] ${recipe.title} (baseUrl=${baseUrl})`);
+  console.log(`\n▶ [${qaModule.id}] ${qaModule.title} (baseUrl=${baseUrl})`);
 
   try {
     const ctx = {
@@ -193,14 +194,14 @@ async function executeRecipe(recipe, { baseUrl, strict }) {
       trackTempDir: (prefix) => createTempDir(prefix, tempDirs),
     };
 
-    for (const step of recipe.steps) {
+    for (const step of qaModule.steps) {
       if (failed) {
         stepResults.push({
           id: step.id,
           title: step.title,
           status: 'skipped',
           durationMs: 0,
-          detail: 'Skipped due to earlier step failure in recipe',
+          detail: 'Skipped due to earlier step failure in QA scenario',
           warnings: [],
         });
         console.log(`  - SKIP ${step.id}`);
@@ -250,13 +251,13 @@ async function executeRecipe(recipe, { baseUrl, strict }) {
   const warningsCount = stepResults.reduce((acc, s) => acc + (s.warnings?.length || 0), 0);
 
   return {
-    id: recipe.id,
-    number: recipe.number,
-    title: recipe.title,
-    scope: recipe.scope,
+    id: qaModule.id,
+    number: qaModule.number,
+    title: qaModule.title,
+    scope: qaModule.scope,
     status: failedSteps === 0 ? 'passed' : 'failed',
     durationMs: Date.now() - start,
-    totalSteps: recipe.steps.length,
+    totalSteps: qaModule.steps.length,
     passedSteps,
     failedSteps,
     skippedSteps,
@@ -266,18 +267,22 @@ async function executeRecipe(recipe, { baseUrl, strict }) {
 }
 
 function formatMarkdownSummary(report) {
+  const scenarios = report.scenarios || report.recipes || [];
+  const passedCount = report.summary.passedScenarios ?? report.summary.passedRecipes;
+  const totalCount = report.summary.totalScenarios ?? report.summary.totalRecipes;
+  const failedCount = report.summary.failedScenarios ?? report.summary.failedRecipes;
   const lines = [
-    `## Cognidamesh-NFM Recipes (${report.mode}) — ${report.status.toUpperCase()}`,
+    `## Cognidamesh-NFM QA (${report.mode}) — ${report.status.toUpperCase()}`,
     '',
-    `- **Recipes:** ${report.summary.passedRecipes}/${report.summary.totalRecipes} passed (${report.summary.failedRecipes} failed)`,
+    `- **Scenarios:** ${passedCount}/${totalCount} passed (${failedCount} failed)`,
     `- **Steps:** ${report.summary.passedSteps}/${report.summary.totalSteps} passed (${report.summary.failedSteps} failed, ${report.summary.warningsCount} warnings)`,
     `- **Duration:** ${report.durationMs} ms`,
     '',
-    '| Recipe | Scope | Status | Steps | Duration | Summary |',
+    '| Scenario | Scope | Status | Steps | Duration | Summary |',
     '|---|---|---|---:|---:|---|',
   ];
 
-  for (const r of report.recipes) {
+  for (const r of scenarios) {
     const failedStep = r.steps.find((s) => s.status === 'failed');
     const summaryText = failedStep
       ? `Failed at \`${failedStep.id}\`: ${failedStep.error}`
@@ -288,8 +293,8 @@ function formatMarkdownSummary(report) {
   }
   lines.push('');
 
-  if (report.recipes.length === 1) {
-    const single = report.recipes[0];
+  if (scenarios.length === 1) {
+    const single = scenarios[0];
     lines.push('### Step details', '', '| Step | Status | Duration | Detail |', '|---|---|---:|---|');
     const warnings = [];
     for (const s of single.steps) {
@@ -326,10 +331,10 @@ function writeReport(report, outJsonPath) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const recipes = await discoverRecipes();
+  const modules = await discoverQaModules();
 
   if (args.list) {
-    printRecipesList(recipes);
+    printQaList(modules);
     return;
   }
 
@@ -338,20 +343,20 @@ async function main() {
       printUsage();
       process.exit(1);
     }
-    const recipe = resolveRecipe(recipes, args.target);
-    if (!recipe) {
-      throw new Error(`Unknown recipe "${args.target}". Run --list to see available recipes.`);
+    const qaModule = resolveQaModule(modules, args.target);
+    if (!qaModule) {
+      throw new Error(`Unknown QA scenario "${args.target}". Run --list to see available scenarios.`);
     }
 
     if (args.manual) {
-      printManualGuide(recipe, args.baseUrl);
+      printManualGuide(qaModule, args.baseUrl);
       return;
     }
 
     let serverHandle = null;
     try {
-      let baseUrl = args.baseUrl || recipe.defaultBaseUrl;
-      if (!baseUrl && recipe.scope === 'local') {
+      let baseUrl = args.baseUrl || qaModule.defaultBaseUrl;
+      if (!baseUrl && qaModule.scope === 'local') {
         if (!existsSync(DIST_DIR)) {
           execFileSync('npm', ['run', 'build'], { cwd: REPO_ROOT, stdio: 'inherit' });
         }
@@ -362,23 +367,23 @@ async function main() {
         baseUrl = DEFAULT_LIVE_URL;
       }
 
-      const result = await executeRecipe(recipe, { baseUrl, strict: args.strict });
+      const result = await executeQaModule(qaModule, { baseUrl, strict: args.strict });
       const singleReport = {
         schemaVersion: '1.0.0',
-        mode: recipe.scope,
+        mode: qaModule.scope,
         status: result.status,
         timestamp: new Date().toISOString(),
         durationMs: result.durationMs,
         summary: {
-          totalRecipes: 1,
-          passedRecipes: result.status === 'passed' ? 1 : 0,
-          failedRecipes: result.status === 'passed' ? 0 : 1,
+          totalScenarios: 1,
+          passedScenarios: result.status === 'passed' ? 1 : 0,
+          failedScenarios: result.status === 'passed' ? 0 : 1,
           totalSteps: result.totalSteps,
           passedSteps: result.passedSteps,
           failedSteps: result.failedSteps,
           warningsCount: result.warningsCount,
         },
-        recipes: [result],
+        scenarios: [result],
       };
 
       if (args.outExplicit) {
@@ -388,7 +393,7 @@ async function main() {
       }
 
       console.log(
-        `\nRecipe ${result.id}: ${result.status.toUpperCase()} (${result.passedSteps}/${result.totalSteps} steps, ${result.durationMs}ms)`
+        `\nQA ${result.id}: ${result.status.toUpperCase()} (${result.passedSteps}/${result.totalSteps} steps, ${result.durationMs}ms)`
       );
       if (result.status !== 'passed') {
         process.exitCode = 1;
@@ -399,10 +404,10 @@ async function main() {
     return;
   }
 
-  // --all mode (automated test suite for recipes 01..07 by default)
+  // --all mode (automated test suite for QA scenarios 01..07 by default)
   const selected = args.includeLive
-    ? recipes
-    : recipes.filter((r) => r.scope === 'local');
+    ? modules
+    : modules.filter((r) => r.scope === 'local');
 
   const runStart = Date.now();
   let serverHandle = null;
@@ -415,20 +420,20 @@ async function main() {
     serverHandle = await startStaticServer(DIST_DIR);
     console.log(`Serving dist/ on ephemeral local server ${serverHandle.baseUrl}`);
 
-    for (const recipe of selected) {
+    for (const qaModule of selected) {
       const targetUrl =
-        recipe.scope === 'live'
-          ? args.baseUrl || recipe.defaultBaseUrl || DEFAULT_LIVE_URL
+        qaModule.scope === 'live'
+          ? args.baseUrl || qaModule.defaultBaseUrl || DEFAULT_LIVE_URL
           : args.baseUrl || serverHandle.baseUrl;
-      const res = await executeRecipe(recipe, { baseUrl: targetUrl, strict: args.strict });
+      const res = await executeQaModule(qaModule, { baseUrl: targetUrl, strict: args.strict });
       results.push(res);
     }
   } finally {
     if (serverHandle) await serverHandle.close();
   }
 
-  const passedRecipes = results.filter((r) => r.status === 'passed').length;
-  const failedRecipes = results.length - passedRecipes;
+  const passedScenarios = results.filter((r) => r.status === 'passed').length;
+  const failedScenarios = results.length - passedScenarios;
   const totalSteps = results.reduce((acc, r) => acc + r.totalSteps, 0);
   const passedSteps = results.reduce((acc, r) => acc + r.passedSteps, 0);
   const failedSteps = results.reduce((acc, r) => acc + r.failedSteps, 0);
@@ -437,27 +442,27 @@ async function main() {
   const report = {
     schemaVersion: '1.0.0',
     mode: args.includeLive ? 'local+live' : 'local',
-    status: failedRecipes === 0 ? 'passed' : 'failed',
+    status: failedScenarios === 0 ? 'passed' : 'failed',
     timestamp: new Date().toISOString(),
     durationMs: Date.now() - runStart,
     summary: {
-      totalRecipes: results.length,
-      passedRecipes,
-      failedRecipes,
+      totalScenarios: results.length,
+      passedScenarios,
+      failedScenarios,
       totalSteps,
       passedSteps,
       failedSteps,
       warningsCount,
     },
-    recipes: results,
+    scenarios: results,
   };
 
   writeReport(report, args.out);
   console.log(
-    `\nRecipes summary: ${passedRecipes}/${results.length} recipes passed, ${passedSteps}/${totalSteps} steps passed (${report.durationMs}ms). Report: ${path.relative(REPO_ROOT, args.out)}`
+    `\nQA summary: ${passedScenarios}/${results.length} scenarios passed, ${passedSteps}/${totalSteps} steps passed (${report.durationMs}ms). Report: ${path.relative(REPO_ROOT, args.out)}`
   );
 
-  if (failedRecipes > 0) {
+  if (failedScenarios > 0) {
     process.exitCode = 1;
   }
 }

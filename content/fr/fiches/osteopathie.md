@@ -10,6 +10,7 @@ readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 4
 nofakemedUrl: "https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM

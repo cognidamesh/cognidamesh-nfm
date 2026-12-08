@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import {
@@ -12,7 +13,10 @@ import path from 'node:path';
 
 function copyWorkspaceToTemp(repoRoot, tmpRoot) {
   const files = [
-    'agent.md',
+    'AGENTS.md',
+    'LICENSE',
+    'LICENSE-CONTENT',
+    'NOTICE',
     'build.mjs',
     'CONTENT-SCHEMA.md',
     'package.json',
@@ -32,10 +36,17 @@ function copyWorkspaceToTemp(repoRoot, tmpRoot) {
   cpSync(path.join(repoRoot, 'evals/datasets'), path.join(tmpRoot, 'evals/datasets'), {
     recursive: true,
   });
-  cpSync(path.join(repoRoot, 'recipes'), path.join(tmpRoot, 'recipes'), {
+  cpSync(path.join(repoRoot, 'qa'), path.join(tmpRoot, 'qa'), {
     recursive: true,
     filter: (src) => !src.includes(`${path.sep}results`),
   });
+  const recipesSrc = path.join(repoRoot, 'recipes');
+  if (existsSync(recipesSrc)) {
+    cpSync(recipesSrc, path.join(tmpRoot, 'recipes'), {
+      recursive: true,
+      filter: (src) => !src.includes(`${path.sep}results`),
+    });
+  }
   const nmSrc = path.join(repoRoot, 'node_modules');
   if (existsSync(nmSrc)) {
     symlinkSync(nmSrc, path.join(tmpRoot, 'node_modules'), 'dir');
@@ -70,7 +81,8 @@ export default {
         description: 'Copier le projet dans $(mktemp -d) et vérifier que node scripts/check.mjs passe avant toute mutation négative.',
         commands: () => [
           'TMP_WS="$(mktemp -d)"',
-          'cp -r agent.md build.mjs CONTENT-SCHEMA.md package.json package-lock.json README.md .gitignore Makefile .github src scripts skills content dist recipes "${TMP_WS}/"',
+          'cp -r AGENTS.md LICENSE LICENSE-CONTENT NOTICE build.mjs CONTENT-SCHEMA.md package.json package-lock.json README.md .gitignore Makefile .github src scripts skills content dist qa "${TMP_WS}/"',
+          '[ -d recipes ] && cp -r recipes "${TMP_WS}/" || true',
           'mkdir -p "${TMP_WS}/evals" && cp -r evals/datasets "${TMP_WS}/evals/"',
           'ln -s "$(pwd)/node_modules" "${TMP_WS}/node_modules"',
           '(cd "${TMP_WS}" && node scripts/check.mjs)',
@@ -78,7 +90,7 @@ export default {
         expected: ['Baseline check dans TMP_WS sort avec code 0'],
       },
       async run(ctx) {
-        const tmpRoot = await ctx.trackTempDir('nfm-recipe07-');
+        const tmpRoot = await ctx.trackTempDir('nfm-qa07-');
         copyWorkspaceToTemp(ctx.repoRoot, tmpRoot);
         const baseline = runCheckIn(tmpRoot);
         assert.equal(baseline.status, 0, `Baseline check failed in temp copy:\n${baseline.output}`);

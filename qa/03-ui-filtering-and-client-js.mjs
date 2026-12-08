@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
@@ -135,7 +136,7 @@ export default {
         ],
         expected: [
           'Les 9 identifiants DOM (#fiches-filter, #fiches-category, #fiches-evidence, #fiches-count, #fiches-reset, #fiches-empty, #install-prompt, #copy-prompt, #copy-status) sont présents',
-          'Exactement 26 cartes data-fiche-card sur FR et sur EN',
+          'Exactement 33 cartes data-fiche-card sur FR et sur EN',
         ],
       },
       async run(ctx) {
@@ -155,17 +156,17 @@ export default {
             assert.equal(html.includes(`id="${id}"`), true, `Missing #${id} on ${route}`);
           }
           const cards = extractFichesCards(html);
-          assert.equal(cards.length, 26, `Expected 26 [data-fiche-card] on ${route}, got ${cards.length}`);
+          assert.equal(cards.length, 33, `Expected 33 [data-fiche-card] on ${route}, got ${cards.length}`);
           for (const c of cards) {
             assert.ok(c.search.length > 0 && c.category.length > 0 && c.evidence.length > 0, `Incomplete card data attributes on ${route}`);
           }
         }
-        return '9 accroches DOM + 26 cartes data-fiche-card vérifiées sur FR et EN';
+        return '9 accroches DOM + 33 cartes data-fiche-card vérifiées sur FR et EN';
       },
     },
     {
       id: 'filtering-and-empty-state-behavior',
-      title: 'Exécuter dist/assets/app.js sur les 26 cartes réelles (texte, tolérance fautes, filtres combinés, état vide, reset)',
+      title: 'Exécuter dist/assets/app.js sur les 33 cartes réelles (texte, tolérance fautes, filtres combinés, état vide, reset)',
       manual: {
         description: 'Dans le navigateur sur /fr/fiches/ : saisir "homeopathie", combiner Catégorie + Niveau de preuve, tester une requête sans résultat, puis cliquer sur Réinitialiser.',
         urls: (baseUrl) => [`${baseUrl}/fr/fiches/`],
@@ -173,18 +174,18 @@ export default {
           `echo "Vérification manuelle dans le navigateur sur ${baseUrl}/fr/fiches/"`,
         ],
         expected: [
-          'Initial : "26 / 26 fiches affichées", état vide masqué, bouton Réinitialiser masqué',
+          'Initial : "33 / 33 fiches affichées", état vide masqué, bouton Réinitialiser masqué',
           'Recherche "homeopathie" (sans accent) affiche la fiche Homéopathie et démasque Réinitialiser',
           'Filtre combiné remedes-dilutions-plantes + refute-ou-risque-majeur affiche uniquement l’intersection exacte',
-          'Requête inexistante affiche "0 / 26 fiches affichées" et démasque #fiches-empty',
-          'Clic sur #fiches-reset réinitialise champs, compteur (26 / 26) et masque #fiches-empty / #fiches-reset',
+          'Requête inexistante affiche "0 / 33 fiches affichées" et démasque #fiches-empty',
+          'Clic sur #fiches-reset réinitialise champs, compteur (33 / 33) et masque #fiches-empty / #fiches-reset',
         ],
       },
       async run(ctx) {
         const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/fiches/'))).text();
         const cardsData = extractFichesCards(html);
         const promptText = extractInstallPrompt(html);
-        assert.equal(cardsData.length, 26, 'Expected 26 cards extracted from /fr/fiches/');
+        assert.equal(cardsData.length, 33, 'Expected 33 cards extracted from /fr/fiches/');
         assert.ok(promptText.length > 50, 'Expected extracted #install-prompt text');
 
         const filterInput = createMockElement({ id: 'fiches-filter', tagName: 'input', value: '' });
@@ -277,7 +278,7 @@ export default {
           await import(appUrl);
 
           // Initial state
-          assert.equal(filterCount.textContent, '26 / 26 fiches affichées');
+          assert.equal(filterCount.textContent, '33 / 33 fiches affichées');
           assert.equal(filterEmpty.hidden, true);
           assert.equal(filterReset.hidden, true);
 
@@ -285,7 +286,7 @@ export default {
           filterInput.value = 'homeopathie';
           await filterInput.dispatch('input');
           const visibleAfterHomeo = cardElements.filter((c) => !c.hidden);
-          assert.ok(visibleAfterHomeo.length >= 1 && visibleAfterHomeo.length < 26);
+          assert.ok(visibleAfterHomeo.length >= 1 && visibleAfterHomeo.length < 33);
           assert.ok(visibleAfterHomeo.some((c) => c.dataset.search.includes('homeopathie')));
           assert.equal(filterReset.hidden, false);
 
@@ -301,18 +302,18 @@ export default {
           evidenceSelect.value = 'refute-ou-risque-majeur';
           await categorySelect.dispatch('change');
           const combined = cardElements.filter((c) => !c.hidden);
-          assert.ok(combined.length > 0 && combined.length < 26, `Unexpected combined count ${combined.length}`);
+          assert.ok(combined.length > 0 && combined.length < 33, `Unexpected combined count ${combined.length}`);
           for (const c of combined) {
             assert.equal(c.dataset.category, 'remedes-dilutions-plantes');
             assert.equal(c.dataset.evidence, 'refute-ou-risque-majeur');
           }
-          assert.equal(filterCount.textContent, `${combined.length} / 26 fiches affichées`);
+          assert.equal(filterCount.textContent, `${combined.length} / 33 fiches affichées`);
 
           // Empty state
           filterInput.value = 'pratique-inexistante-xyz-999';
           await filterInput.dispatch('input');
           assert.equal(cardElements.filter((c) => !c.hidden).length, 0);
-          assert.equal(filterCount.textContent, '0 / 26 fiches affichées');
+          assert.equal(filterCount.textContent, '0 / 33 fiches affichées');
           assert.equal(filterEmpty.hidden, false);
 
           // Reset
@@ -320,7 +321,7 @@ export default {
           assert.equal(filterInput.value, '');
           assert.equal(categorySelect.value, '');
           assert.equal(evidenceSelect.value, '');
-          assert.equal(filterCount.textContent, '26 / 26 fiches affichées');
+          assert.equal(filterCount.textContent, '33 / 33 fiches affichées');
           assert.equal(filterEmpty.hidden, true);
           assert.equal(filterReset.hidden, true);
           assert.equal(filterInput.focused, true);
@@ -340,7 +341,7 @@ export default {
             'Copie automatique indisponible : le texte du prompt a été sélectionné pour copie manuelle.'
           );
 
-          return `Filtre DOM réel validé (26 -> ${combined.length} combiné -> 0 vide -> 26 reset) + copie clipboard/fallback OK`;
+          return `Filtre DOM réel validé (33 -> ${combined.length} combiné -> 0 vide -> 33 reset) + copie clipboard/fallback OK`;
         } finally {
           const restore = (key, desc) => {
             if (desc) Object.defineProperty(globalThis, key, desc);
@@ -369,8 +370,8 @@ export default {
       },
       async run(ctx) {
         for (const [route, expectedPromptToken] of [
-          ['/fr/', 'https://nfm.cognidamesh.org/agent.md'],
-          ['/en/', 'https://nfm.cognidamesh.org/agent.md'],
+          ['/fr/', 'https://nfm.cognidamesh.org/AGENTS.md'],
+          ['/en/', 'https://nfm.cognidamesh.org/AGENTS.md'],
         ]) {
           const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
           assert.match(html, /id="copy-status"[^>]*data-success="[^"]+"/, `Missing data-success on ${route}`);

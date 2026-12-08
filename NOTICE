@@ -1,0 +1,48 @@
+Cognidamesh-NFM (https://nfm.cognidamesh.org/)
+Dual-Licensing Notice
+
+This repository is distributed under two distinct licenses separating the
+website source code and tooling from the editorial Markdown content and
+documentation:
+
+1. Source Code and Tooling — Apache License, Version 2.0 (SPDX: Apache-2.0)
+   See the full license text in LICENSE (published at /LICENSE.txt).
+
+   Applies to:
+   - build.mjs
+   - src/ (JavaScript modules, client-side scripts, CSS stylesheets, SVG assets)
+   - scripts/ (verification, evaluation, and QA runner scripts)
+   - qa/ (automated and manual QA scenarios and helpers)
+   - evals/datasets/*.json (technical evaluation datasets and rules)
+   - .github/workflows/ (CI/CD and monitoring workflows)
+   - Makefile and package.json
+
+2. Editorial Content, Documentation, and Agent Skills — Creative Commons
+   Attribution-ShareAlike 4.0 International (SPDX: CC-BY-SA-4.0)
+   See the full legal code in LICENSE-CONTENT (published at /LICENSE-CONTENT.txt).
+
+   Applies to:
+   - content/fr/**/*.md and content/en/**/*.md (practice sheets, thematic
+     dossiers, core pages, and their generated <route>index.md / llms.txt exports)
+   - README.md, AGENTS.md, CONTENT-SCHEMA.md
+   - evals/README.md, qa/README.md, and recipes/*.md
+   - skills/*/SKILL.md (Agent Skills)
+
+   Attribution requirements (CC BY-SA 4.0):
+   When reusing or adapting editorial content, credit Cognidamesh-NFM, link
+   to the canonical page under https://nfm.cognidamesh.org/ or the project
+   repository, indicate if changes were made, and distribute adaptations under
+   the same CC BY-SA 4.0 license.
+
+3. Third-Party Rights Reserved
+   Cited scientific literature, Tier 1 public health authority assessments
+   (HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, MIVILUDES, etc.),
+   Tier 2 science-popularization resources, independent external pages linked via
+   nofakemedUrl (Collectif NoFakeMed), trademarks, and third-party quotations
+   remain the property of their respective rights holders and are not
+   relicensed by Cognidamesh-NFM.
+
+4. As-Is Disclaimer
+   Consistent with both Apache License 2.0 and CC BY-SA 4.0, this project and
+   all of its outputs are provided "as is", without warranty of any kind, and
+   all liability is disclaimed for any use of this project.

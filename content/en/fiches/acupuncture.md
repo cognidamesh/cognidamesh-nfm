@@ -10,6 +10,7 @@ readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 1
 nofakemedUrl: "https://nofakemed.fr/acupuncture/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level

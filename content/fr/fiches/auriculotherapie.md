@@ -10,6 +10,7 @@ readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 2
 nofakemedUrl: "https://nofakemed.fr/auriculotherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM

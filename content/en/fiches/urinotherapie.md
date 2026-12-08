@@ -10,6 +10,7 @@ readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 26
 nofakemedUrl: "https://nofakemed.fr/urinotherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level

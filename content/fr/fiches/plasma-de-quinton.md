@@ -10,6 +10,7 @@ readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 18
 nofakemedUrl: "https://nofakemed.fr/plasma-de-quinton/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## En bref & niveau de preuve Cognidamesh-NFM

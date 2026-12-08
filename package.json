@@ -2,6 +2,7 @@
   "name": "cognidamesh-nfm",
   "version": "1.0.0",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "description": "Bilingual static website for Cognidamesh-NFM (evidence-based reference on pseudosciences and FakeMed) generated from Markdown sources.",
   "engines": {
@@ -13,8 +14,9 @@
     "preview": "python3 -m http.server 8080 --directory dist",
     "eval": "node scripts/run-evals.mjs",
     "eval:llm": "node scripts/run-evals.mjs --live",
-    "recipe": "node scripts/run-recipes.mjs",
-    "test:recipes": "node scripts/run-recipes.mjs --all"
+    "eval:ab": "node scripts/run-evals.mjs --ab",
+    "qa": "node scripts/run-qa.mjs",
+    "test:qa": "node scripts/run-qa.mjs --all"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

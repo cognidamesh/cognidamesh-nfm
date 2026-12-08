@@ -6,6 +6,7 @@ summary: "Synthèses transversales consacrées aux situations cliniques vulnéra
 updated: "2026-12-07"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 
 ## À quoi servent les dossiers thématiques ?

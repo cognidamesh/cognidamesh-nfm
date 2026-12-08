@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
@@ -56,6 +57,8 @@ export default {
           'fr/llms.txt',
           'en/llms.txt',
           'skills/index.json',
+          'LICENSE.txt',
+          'LICENSE-CONTENT.txt',
           'CNAME',
           'sitemap.xml',
           '404.html',
@@ -109,7 +112,7 @@ export default {
         const distFiles = walkFiles(ctx.distDir);
         const textFiles = distFiles.filter((f) => /\.(html|js|css)$/i.test(f));
         const htmlFiles = distFiles.filter((f) => f.endsWith('.html'));
-        assert.ok(htmlFiles.length >= 70, `Expected >= 70 HTML files, got ${htmlFiles.length}`);
+        assert.ok(htmlFiles.length >= 84, `Expected >= 84 HTML files, got ${htmlFiles.length}`);
 
         for (const rel of textFiles) {
           const raw = readFileSync(path.join(ctx.distDir, rel), 'utf8');
@@ -139,7 +142,7 @@ export default {
     },
     {
       id: 'forbidden-patterns-hygiene',
-      title: 'Vérifier zéro motif interdit dans dist/, scripts/, recipes/ et Makefile',
+      title: 'Vérifier zéro motif interdit dans dist/, scripts/, qa/, recipes/ et Makefile',
       manual: {
         description: 'Contrôler qu’aucun motif sensible ou interne ne fuite dans les fichiers générés ou les scripts.',
         commands: () => ['node -e "import(\'./scripts/check.mjs\').then(m => m.runChecks())"'],
@@ -151,6 +154,9 @@ export default {
             .filter((f) => /\.(html|md|txt|json|xml|css|js|svg)$/i.test(f))
             .map((f) => path.join('dist', f)),
           ...walkFiles(path.join(ctx.repoRoot, 'scripts')).map((f) => path.join('scripts', f)),
+          ...walkFiles(path.join(ctx.repoRoot, 'qa'), undefined, {
+            excludeDirs: ['node_modules', '.git', 'results'],
+          }).map((f) => path.join('qa', f)),
           ...walkFiles(path.join(ctx.repoRoot, 'recipes'), undefined, {
             excludeDirs: ['node_modules', '.git', 'results'],
           }).map((f) => path.join('recipes', f)),

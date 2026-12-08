@@ -10,6 +10,7 @@ readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 7
 nofakemedUrl: "https://nofakemed.fr/mesotherapie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. En bref & niveau de preuve Cognidamesh-NFM

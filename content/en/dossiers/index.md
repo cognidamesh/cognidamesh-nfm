@@ -6,6 +6,7 @@ summary: "Cross-cutting syntheses examining vulnerable clinical situations and m
 updated: "2026-12-07"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 
 ## Purpose of thematic dossiers

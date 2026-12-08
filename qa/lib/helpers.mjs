@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import http from 'node:http';
 import { existsSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
 import { mkdtemp } from 'node:fs/promises';
@@ -8,8 +9,8 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-export const RECIPES_DIR = path.resolve(__dirname, '..');
-export const REPO_ROOT = path.resolve(RECIPES_DIR, '..');
+export const QA_DIR = path.resolve(__dirname, '..');
+export const REPO_ROOT = path.resolve(QA_DIR, '..');
 export const DIST_DIR = path.join(REPO_ROOT, 'dist');
 export const DEFAULT_LIVE_URL = 'https://nfm.cognidamesh.org';
 

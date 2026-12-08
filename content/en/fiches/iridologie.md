@@ -10,6 +10,7 @@ readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
 nofakemedUrl: "https://nofakemed.fr/iridologie/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance and Cognidamesh-NFM evidence level

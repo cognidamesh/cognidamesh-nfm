@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { parseFrontmatter } from '../src/lib/markdown.mjs';
 import { DEFAULT_LIVE_URL, fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
@@ -28,7 +29,7 @@ export default {
   title: 'Smoke-test post-déploiement en production (TLS/HTTPS, routes et endpoints IA)',
   scope: 'live',
   objective:
-    'Vérifier la disponibilité TLS/HTTPS, les routes clés FR/EN et les endpoints machine (/api/catalog.json, /llms.txt, /agent.md, /skills/index.json) sur https://nfm.cognidamesh.org.',
+    'Vérifier la disponibilité TLS/HTTPS, les routes clés FR/EN et les endpoints machine (/api/catalog.json, /llms.txt, /AGENTS.md, /skills/index.json) sur https://nfm.cognidamesh.org.',
   prerequisites: ['Accès réseau HTTPS sortant vers https://nfm.cognidamesh.org'],
   defaultBaseUrl: DEFAULT_LIVE_URL,
   steps: [
@@ -76,11 +77,11 @@ export default {
     },
     {
       id: 'live-ai-endpoints',
-      title: 'Vérifier /agent.md, /agents.md, /llms.txt, /api/catalog.json, /skills/index.json et SKILL.md',
+      title: 'Vérifier /AGENTS.md, /agents.md, /llms.txt, /api/catalog.json, /skills/index.json et SKILL.md',
       manual: {
         description: 'Tester les endpoints agentiques et contrôler le JSON et les frontmatters des skills en ligne.',
         commands: (baseUrl) => [
-          `for p in /agent.md /agents.md /llms.txt /api/catalog.json /skills/index.json /fr/fiches/homeopathie/index.md /en/dossiers/placebo-nocebo-effets-contextuels/index.md; do printf "%-55s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `for p in /AGENTS.md /agents.md /llms.txt /api/catalog.json /skills/index.json /fr/fiches/homeopathie/index.md /en/dossiers/placebo-nocebo-effets-contextuels/index.md; do printf "%-55s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
           `curl -fsSL "${baseUrl}/api/catalog.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log({project:d.project, counts:d.counts, skills:d.skills?.length});'`,
         ],
         expected: [
@@ -90,10 +91,10 @@ export default {
         ],
       },
       async run(ctx) {
-        const agentMd = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agent.md'))).text();
+        const agentMd = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/AGENTS.md'))).text();
         const agentsMd = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agents.md'))).text();
-        assert.ok(agentMd.includes('Cognidamesh-NFM'), 'Live /agent.md missing project name');
-        assert.equal(agentMd, agentsMd, 'Live /agents.md differs from /agent.md');
+        assert.ok(agentMd.includes('Cognidamesh-NFM'), 'Live /AGENTS.md missing project name');
+        assert.equal(agentMd, agentsMd, 'Live /agents.md differs from /AGENTS.md');
 
         const llmsRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/llms.txt'));
         assert.equal(llmsRes.status, 200, `Live /llms.txt HTTP ${llmsRes.status}`);
@@ -142,8 +143,8 @@ export default {
           `for p in /fr/llms.txt /en/llms.txt /api/catalog.fr.json /api/catalog.en.json; do printf "%-26s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
         ],
         expected: [
-          'Avant push : différences signalées explicitement en avertissement (404 sur endpoints v1.1, champs schemaVersion/installPrompts/sha256 absents)',
-          'Après déploiement (mode --strict) : HTTP 200 et 0 écart',
+          'Avant push : différences signalées explicitement en avertissement (404 sur endpoints v1.1, counts.fiches < 33, champs schemaVersion/installPrompts/sha256 absents)',
+          'Après déploiement (mode --strict) : HTTP 200, counts.fiches >= 33 et 0 écart',
         ],
       },
       async run(ctx) {
@@ -161,6 +162,9 @@ export default {
         }
 
         const cat = ctx.state.catalog || {};
+        if ((cat.counts?.fiches || 0) < 33) {
+          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 33 (pending deploy)`);
+        }
         if (!cat.schemaVersion) warnings.push('api/catalog.json missing schemaVersion (pending deploy)');
         if (!cat.installPrompts) warnings.push('api/catalog.json missing installPrompts (pending deploy)');
 

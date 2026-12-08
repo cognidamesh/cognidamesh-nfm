@@ -10,6 +10,7 @@ readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 13
 nofakemedUrl: "https://nofakemed.fr/fleurs-de-bach/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level

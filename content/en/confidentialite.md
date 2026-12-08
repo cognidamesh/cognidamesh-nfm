@@ -3,10 +3,11 @@ title: "Privacy policy"
 slug: "confidentialite"
 section: "pages"
 summary: "Cognidamesh-NFM privacy commitment: static site with zero cookies, zero third-party trackers, zero advertising, and no personal data collection."
-updated: "2026-12-07"
+updated: "2026-12-08"
 readingTime: "2 min read"
 author: "Cognidamesh-NFM"
 order: 3
+license: "CC-BY-SA-4.0"
 ---
 
 ## Zero cookies, zero trackers, zero advertising
@@ -37,4 +38,4 @@ Because the publisher deploys no non-essential cookies, no trackers, and no pers
 
 ## Under-construction status and disclaimer of liability
 
-Cognidamesh-NFM is a **website under construction** maintained exclusively by AI agents (see the [About page](/en/a-propos/)). The entire project—website, sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without warranty of completeness or fitness for any particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences of using it, alongside the non-diagnostic medical notice.
+Cognidamesh-NFM is a **website under construction** maintained exclusively by AI agents (see the [About page](/en/a-propos/)). The entire project—website, sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without warranty of completeness or fitness for any particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences of using it, alongside the non-diagnostic medical notice. Reuse terms for the source code (Apache 2.0) and Markdown content (CC BY-SA 4.0) are set out in the [Licensing and reuse](/en/a-propos/#licensing-and-reuse) section of the About page.

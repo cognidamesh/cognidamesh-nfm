@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
@@ -22,37 +23,37 @@ function assertLlmsFormat(txt, label) {
 export default {
   id: '04-ai-endpoints-discovery',
   number: '04',
-  title: 'Découverte agentique : agent.md, llms.txt, catalog.json, skills et link rel',
+  title: 'Découverte agentique : AGENTS.md, llms.txt, catalog.json, skills et link rel',
   scope: 'local',
   objective:
-    'Vérifier tous les points d’entrée lisibles par machine (/agent.md, /agents.md, /llms.txt, /fr|en/llms.txt, /api/catalog*.json, /skills/index.json, <route>index.md et balises <link rel="alternate|describedby">).',
+    'Vérifier tous les points d’entrée lisibles par machine (/AGENTS.md, /agents.md, /llms.txt, /fr|en/llms.txt, /api/catalog*.json, /skills/index.json, <route>index.md et balises <link rel="alternate|describedby">).',
   prerequisites: ['Build présent dans dist/ (npm run build)'],
   defaultBaseUrl: null,
   steps: [
     {
       id: 'agent-guides-and-llms',
-      title: 'Vérifier /agent.md, /agents.md, /llms.txt, /fr/llms.txt et /en/llms.txt',
+      title: 'Vérifier /AGENTS.md, /agents.md, /llms.txt, /fr/llms.txt et /en/llms.txt',
       manual: {
         description: 'Télécharger les guides agents et index llms.txt et vérifier le format llmstxt.org.',
         commands: (baseUrl) => [
-          `for p in /agent.md /agents.md /llms.txt /fr/llms.txt /en/llms.txt; do printf "%-16s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
-          `diff -u <(curl -sS "${baseUrl}/agent.md") <(curl -sS "${baseUrl}/agents.md") && echo "OK: agent.md == agents.md"`,
+          `for p in /AGENTS.md /agents.md /llms.txt /fr/llms.txt /en/llms.txt; do printf "%-16s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `diff -u <(curl -sS "${baseUrl}/AGENTS.md") <(curl -sS "${baseUrl}/agents.md") && echo "OK: AGENTS.md == agents.md"`,
           `curl -sS "${baseUrl}/llms.txt" | head -n 20`,
         ],
         expected: [
           'HTTP 200 sur les 5 endpoints',
-          '/agent.md et /agents.md sont identiques',
+          '/AGENTS.md et /agents.md sont identiques',
           'llms.txt respecte H1, blockquote >, sections ## plates et ## Optional',
         ],
       },
       async run(ctx) {
-        const agentRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agent.md'));
+        const agentRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/AGENTS.md'));
         const aliasRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agents.md'));
         assert.equal(agentRes.status, 200);
         assert.equal(aliasRes.status, 200);
         const agentMd = await agentRes.text();
         const aliasMd = await aliasRes.text();
-        assert.equal(agentMd, aliasMd, '/agents.md differs from /agent.md');
+        assert.equal(agentMd, aliasMd, '/agents.md differs from /AGENTS.md');
         assert.ok(agentMd.includes('Cognidamesh-NFM'));
 
         for (const p of ['/llms.txt', '/fr/llms.txt', '/en/llms.txt']) {
@@ -60,7 +61,7 @@ export default {
           assert.equal(res.status, 200, `Expected 200 on ${p}`);
           assertLlmsFormat(await res.text(), p);
         }
-        return '/agent.md == /agents.md et 3 fichiers llms.txt conformes';
+        return '/AGENTS.md == /agents.md et 3 fichiers llms.txt conformes';
       },
     },
     {
@@ -73,8 +74,8 @@ export default {
           `curl -sS "${baseUrl}/skills/index.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(d.skills.map(s=>({name:s.name, sha256:s.sha256.slice(0,12)})));'`,
         ],
         expected: [
-          'schemaVersion === "1.0.0", counts: { perLanguage: 34, fiches: 26, dossiers: 2, corePages: 6 }',
-          'catalog.fr.json (34 pages FR) et catalog.en.json (34 pages EN) valides',
+          'schemaVersion === "1.0.0", counts: { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 }',
+          'catalog.fr.json (41 pages FR) et catalog.en.json (41 pages EN) valides',
           'Les 3 skills dans /skills/index.json ont un sha256 correspondant au /skills/<name>/SKILL.md téléchargé',
         ],
       },
@@ -84,7 +85,7 @@ export default {
         const catalog = await catRes.json();
         assert.equal(catalog.schemaVersion, '1.0.0');
         assert.equal(catalog.project, 'Cognidamesh-NFM');
-        assert.deepEqual(catalog.counts, { perLanguage: 34, fiches: 26, dossiers: 2, corePages: 6 });
+        assert.deepEqual(catalog.counts, { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 });
         assert.ok(catalog.installPrompts?.fr?.length > 50);
         assert.ok(catalog.installPrompts?.en?.length > 50);
 
@@ -93,7 +94,7 @@ export default {
           assert.equal(r.status, 200, `Expected 200 on /api/catalog.${lang}.json`);
           const lc = await r.json();
           assert.equal(lc.language, lang);
-          assert.equal(lc.pages?.length, 34);
+          assert.equal(lc.pages?.length, 41);
         }
 
         const idxRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/skills/index.json'));
@@ -112,7 +113,7 @@ export default {
     },
     {
       id: 'companion-markdown-routes',
-      title: 'Vérifier les 68 endpoints Markdown bruts <route>index.md + /index.md',
+      title: 'Vérifier les 82 endpoints Markdown bruts <route>index.md + /index.md',
       manual: {
         description: 'Vérifier que chaque page HTML dispose de son miroir Markdown brut directement consommable.',
         commands: (baseUrl) => [
@@ -120,7 +121,7 @@ export default {
           `curl -sS "${baseUrl}/en/dossiers/placebo-nocebo-effets-contextuels/index.md" | head -n 15`,
         ],
         expected: [
-          'HTTP 200 sur /index.md et sur les 68 markdownUrl',
+          'HTTP 200 sur /index.md et sur les 82 markdownUrl',
           'Chaque fichier localisé commence par un frontmatter YAML "---" valide',
         ],
       },
@@ -143,7 +144,8 @@ export default {
             count += 1;
           }
         }
-        return `68/68 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
+        assert.equal(count, 82, `Expected 82 markdown endpoints, checked ${count}`);
+        return `${count}/82 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
       },
     },
     {
@@ -155,7 +157,7 @@ export default {
           `curl -sS "${baseUrl}/fr/fiches/homeopathie/" | grep -E '<link rel="(describedby|alternate)"'`,
         ],
         expected: [
-          '<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/agent.md">',
+          '<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">',
           '<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">',
         ],
       },
@@ -175,7 +177,7 @@ export default {
         for (const [route, expectedAltMd] of routes) {
           const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
           assert.equal(
-            html.includes('<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/agent.md"'),
+            html.includes('<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md"'),
             true,
             `Missing rel="describedby" on ${route}`
           );

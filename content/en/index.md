@@ -6,6 +6,7 @@ summary: "Independent, sourced knowledge base evaluating non-conventional health
 updated: "2026-12-07"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 
 ## Website under construction and usage notice
@@ -28,7 +29,7 @@ The site brings together three complementary sections, maintained in parallel Fr
 - **[Thematic dossiers](/en/dossiers/)** examine cross-cutting questions across practices, covering [perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/) as well as [placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
 - **[The evaluation methodology](/en/methodologie/)** sets out the four-level evidence scale, biological plausibility grades, and the strict distinction between official health authorities and primary literature (Tier 1) versus reliable science-popularization and knowledge-summary sources (Tier 2). Editorial independence is detailed on the [About page](/en/a-propos/).
 
-Every page is also published as raw Markdown (`<route>index.md`), alongside machine-readable entry points (`/agent.md`, `/llms.txt`, and `/api/catalog.json`).
+Every page is also published as raw Markdown (`<route>index.md`), alongside machine-readable entry points (`/AGENTS.md`, `/llms.txt`, and `/api/catalog.json`).
 
 ## Medical notice and disclaimer of liability
 

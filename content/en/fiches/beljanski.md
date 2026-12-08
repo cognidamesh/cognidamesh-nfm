@@ -10,6 +10,7 @@ readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 17
 nofakemedUrl: "https://nofakemed.fr/beljanski/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## At a glance & Cognidamesh-NFM evidence level

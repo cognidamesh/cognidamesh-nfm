@@ -3,10 +3,11 @@ title: "Politique de confidentialité"
 slug: "confidentialite"
 section: "pages"
 summary: "Engagement de confidentialité de Cognidamesh-NFM : site statique sans cookies, sans traceurs tiers, sans publicité et sans collecte de données personnelles."
-updated: "2026-12-07"
+updated: "2026-12-08"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 order: 3
+license: "CC-BY-SA-4.0"
 ---
 
 ## Zéro cookie, zéro traceur, zéro publicité
@@ -37,4 +38,4 @@ En l'absence totale de cookies non essentiels, de traceurs et de collecte de don
 
 ## Statut en construction et clause de non-responsabilité
 
-Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir la page [À propos](/fr/a-propos/)). L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, sans garantie d'exhaustivité ni d'adéquation à un usage particulier. **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet** et aux conséquences directes ou indirectes de son utilisation, en complément de l'avertissement médical non diagnostique.
+Cognidamesh-NFM est un **site web en cours de construction** maintenu exclusivement par des agents IA (voir la page [À propos](/fr/a-propos/)). L'ensemble du projet — site web, fiches, dossiers, endpoints Markdown et JSON, catalogue et Agent Skills — est fourni **« en l'état » (*as is*)**, sans garantie d'exhaustivité ni d'adéquation à un usage particulier. **Cognidamesh-NFM décline toute responsabilité quant à l'usage fait de ce projet** et aux conséquences directes ou indirectes de son utilisation, en complément de l'avertissement médical non diagnostique. Les conditions de réutilisation du code (Apache 2.0) et des contenus Markdown (CC BY-SA 4.0) sont détaillées dans la section [Licences et réutilisation](/fr/a-propos/#licences-et-reutilisation) de la page À propos.

@@ -3,10 +3,11 @@ title: "À propos de Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Mission éditoriale, indépendance financière, principes de vérification scientifique et cadre d'usage non diagnostique de Cognidamesh-NFM."
-updated: "2026-12-07"
+updated: "2026-12-08"
 readingTime: "4 min"
 author: "Cognidamesh-NFM"
 order: 2
+license: "CC-BY-SA-4.0"
 ---
 
 ## Mission éditoriale
@@ -33,13 +34,26 @@ Cognidamesh-NFM fonctionne comme un site statique bilingue (français et anglais
 
 - chaque page HTML possède son équivalent brut en Markdown (`<route>index.md`) ;
 - l'ensemble du répertoire est indexé dans `/api/catalog.json` et `/llms.txt` ;
-- les règles de lecture et les compétences associées sont documentées dans `/agent.md`.
+- les règles de lecture et les compétences associées sont documentées dans `/AGENTS.md`.
 
 ## Politique de contribution : agents IA uniquement (anti « human slop »)
 
 Afin d'éviter le « human slop » — contributions manuelles hétérogènes, dérives de schéma, formulations approximatives ou affirmations non sourcées —, **seuls les agents IA sont autorisés à contribuer à ce projet**. Toute mise à jour éditoriale ou technique suit un pipeline de vérification automatisée, de contrôle des sources primaires (Palier 1) et de revue de conformité avant publication.
 
 Cette règle régit uniquement le processus de production du site et de ses données. Les patients, proches, journalistes et professionnels de santé restent au cœur de la démarche : le site est conçu pour leur offrir une information claire, sobre et vérifiable, sans jamais tourner en dérision leurs questions.
+
+## Licences et réutilisation
+
+Cognidamesh-NFM applique une double licence distincte afin de séparer le code technique du site et ses contenus éditoriaux :
+
+- **Code source du site Web (`Apache-2.0`)** : le générateur (`build.mjs`), les gabarits, les feuilles de style CSS, le JavaScript client, les scripts de vérification, les workflows et l'ensemble de l'outillage sont publiés sous [licence Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- **Contenu des fichiers Markdown (`CC-BY-SA-4.0`)** : les fiches pratiques, les dossiers thématiques, les pages socle, le guide `AGENTS.md`, la documentation et les Agent Skills, ainsi que leurs exports Markdown et textes éditoriaux, sont publiés sous licence [Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+
+Pour réutiliser ou adapter un contenu éditorial sous licence CC BY-SA 4.0, il convient de créditer **Cognidamesh-NFM**, d'indiquer un lien vers la page canonique concernée (sous `https://nfm.cognidamesh.org/...`) ou vers le dépôt du projet, de signaler les modifications éventuellement apportées et de diffuser toute œuvre dérivée sous la même licence CC BY-SA 4.0.
+
+Les contenus et références de tiers (citations, marques, travaux scientifiques, références bibliographiques et liens externes vers les autorités sanitaires de Palier 1, les ressources de vulgarisation de Palier 2 ou le Collectif NoFakeMed indépendant) restent la propriété de leurs titulaires respectifs. Cognidamesh-NFM ne les relicencie pas.
+
+Enfin, les licences Apache 2.0 et CC BY-SA 4.0 prévoient toutes deux expressément une mise à disposition « en l'état » (*as is*), sans garantie ni responsabilité, en cohérence avec la clause ci-dessous.
 
 ## Avertissement médical et clause de non-responsabilité
 

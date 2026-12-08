@@ -7,6 +7,7 @@ updated: "2026-12-07"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 2
+license: "CC-BY-SA-4.0"
 ---
 
 ## Repère d'usage et avertissement médical

@@ -1,19 +1,20 @@
+# SPDX-License-Identifier: Apache-2.0
 .DEFAULT_GOAL := help
-.PHONY: help build check eval recipes-list test-recipes smoke-live qa-all
+.PHONY: help build check eval eval-ab qa-list test-qa smoke-live qa-all
 
 LIVE_URL ?= https://nfm.cognidamesh.org
 MANUAL ?=
 BASE_URL ?=
 STRICT ?=
 
-help: ## Show available Make targets and recipe options
-	@echo "Cognidamesh-NFM — QA & Recipes Targets"
+help: ## Show available Make targets and QA options
+	@echo "Cognidamesh-NFM — QA & Evaluation Targets"
 	@echo ""
 	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z0-9_%-]+:.*## / {printf "  make %-18s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 	@echo ""
 	@echo "Options:"
-	@echo "  make recipe-02 MANUAL=1                  Print manual test guide for recipe 02"
-	@echo "  make recipe-08 BASE_URL=$(LIVE_URL)      Run recipe 08 against custom base URL"
+	@echo "  make qa-02 MANUAL=1                      Print manual test guide for scenario 02"
+	@echo "  make qa-08 BASE_URL=$(LIVE_URL)          Run scenario 08 against custom base URL"
 	@echo "  make smoke-live STRICT=1                 Fail if live deployment differs from local release"
 
 build: ## Build static site into dist/
@@ -25,16 +26,19 @@ check: ## Run source, parity, schema, hygiene, and link checks
 eval: ## Run deterministic evaluation suite
 	npm run eval
 
-recipes-list: ## List all manual & automated QA recipes
-	npm run recipe -- --list
+eval-ab: ## Run 3-arm A/B LLM evaluation suite (requires EVAL_LLM_API_KEY)
+	npm run eval:ab
 
-test-recipes: ## Run all local QA recipes (01..07) against ephemeral local HTTP server
-	npm run test:recipes
+qa-list: ## List all manual & automated QA scenarios
+	npm run qa -- --list
 
-recipe-%: ## Run a specific recipe (e.g. make recipe-01, make recipe-02 MANUAL=1)
-	node scripts/run-recipes.mjs $* $(if $(MANUAL),--manual,) $(if $(BASE_URL),--base-url $(BASE_URL),) $(if $(STRICT),--strict,)
+test-qa: ## Run all local QA scenarios (01..07) against ephemeral local HTTP server
+	npm run test:qa
+
+qa-%: ## Run a specific QA scenario (e.g. make qa-01, make qa-02 MANUAL=1)
+	node scripts/run-qa.mjs $* $(if $(MANUAL),--manual,) $(if $(BASE_URL),--base-url $(BASE_URL),) $(if $(STRICT),--strict,)
 
 smoke-live: ## Run post-deploy live smoke test against LIVE_URL (default https://nfm.cognidamesh.org)
-	node scripts/run-recipes.mjs 08-post-deploy-live-smoke --base-url $(LIVE_URL) $(if $(STRICT),--strict,)
+	node scripts/run-qa.mjs 08-post-deploy-live-smoke --base-url $(LIVE_URL) $(if $(STRICT),--strict,)
 
-qa-all: build check eval test-recipes ## Run full local QA pipeline (build + check + eval + test-recipes)
+qa-all: build check eval test-qa ## Run full local QA pipeline (build + check + eval + test-qa)

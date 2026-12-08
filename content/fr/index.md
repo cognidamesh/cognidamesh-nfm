@@ -6,6 +6,7 @@ summary: "Base de connaissances indépendante et sourcée évaluant les pratique
 updated: "2026-12-07"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 
 ## Site en cours de construction et règles d'usage
@@ -28,7 +29,7 @@ Le site s'organise autour de trois ensembles complémentaires, publiés en versi
 - **[Les dossiers thématiques](/fr/dossiers/)** abordent des questions transversales clés : le dossier consacré à la [périnatalité et à la petite enfance](/fr/dossiers/perinatalite-petite-enfance/) et celui dédié aux [effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 - **[La méthodologie d'évaluation](/fr/methodologie/)** détaille la grille à quatre niveaux de preuve, les critères de plausibilité biologique et la distinction stricte entre sources officielles et littérature primaire (Palier 1) d'une part, et sources fiables de vulgarisation scientifique et de synthèse des connaissances (Palier 2) d'autre part. La page [À propos](/fr/a-propos/) précise l'indépendance éditoriale du projet.
 
-Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/agent.md`, `/llms.txt` et `/api/catalog.json`).
+Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/AGENTS.md`, `/llms.txt` et `/api/catalog.json`).
 
 ## Avertissement médical et clause de non-responsabilité
 

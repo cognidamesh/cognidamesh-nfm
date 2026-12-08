@@ -10,7 +10,7 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **34 fichiers FR + 34 fichiers EN = 68 fichiers Markdown** :
+Total attendu à terme : **41 fichiers FR + 41 fichiers EN = 82 fichiers Markdown** :
 
 ### Pages socle & index (6 FR + 6 EN)
 
@@ -30,41 +30,48 @@ Total attendu à terme : **34 fichiers FR + 34 fichiers EN = 68 fichiers Markdow
 | `dossiers/perinatalite-petite-enfance.md` | `dossiers` | `perinatalite-petite-enfance` | `/{lang}/dossiers/perinatalite-petite-enfance/` | `/{lang}/dossiers/perinatalite-petite-enfance/index.md` |
 | `dossiers/placebo-nocebo-effets-contextuels.md` | `dossiers` | `placebo-nocebo-effets-contextuels` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/index.md` |
 
-### Fiches pratiques évaluées (26 FR + 26 EN)
+### Fiches pratiques évaluées (33 FR + 33 EN)
 
 Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang}/fiches/<slug>/` et l'endpoint `/{lang}/fiches/<slug>/index.md`.
 
-**Lot 1 — Pratiques manuelles, physiques & aiguilles (`category: "pratiques-manuelles-physiques"`) — 9 fiches :**
-1. `fiches/acupuncture.md` (`slug: "acupuncture"`)
-2. `fiches/auriculotherapie.md` (`slug: "auriculotherapie"`)
-3. `fiches/chiropraxie.md` (`slug: "chiropraxie"`)
-4. `fiches/osteopathie.md` (`slug: "osteopathie"`)
-5. `fiches/ethiopathie.md` (`slug: "ethiopathie"`)
-6. `fiches/microkinesitherapie.md` (`slug: "microkinesitherapie"`)
-7. `fiches/mesotherapie.md` (`slug: "mesotherapie"`)
-8. `fiches/hydrotomie-percutanee.md` (`slug: "hydrotomie-percutanee"`)
-9. `fiches/hydrotherapie-du-colon.md` (`slug: "hydrotherapie-du-colon"`)
+**Lot 1 — Pratiques manuelles, physiques & aiguilles (`category: "pratiques-manuelles-physiques"`) — 11 fiches :**
+1. `fiches/acupuncture.md` (`slug: "acupuncture"`, `order: 1`)
+2. `fiches/auriculotherapie.md` (`slug: "auriculotherapie"`, `order: 2`)
+3. `fiches/chiropraxie.md` (`slug: "chiropraxie"`, `order: 3`)
+4. `fiches/osteopathie.md` (`slug: "osteopathie"`, `order: 4`)
+5. `fiches/ethiopathie.md` (`slug: "ethiopathie"`, `order: 5`)
+6. `fiches/microkinesitherapie.md` (`slug: "microkinesitherapie"`, `order: 6`)
+7. `fiches/mesotherapie.md` (`slug: "mesotherapie"`, `order: 7`)
+8. `fiches/hydrotomie-percutanee.md` (`slug: "hydrotomie-percutanee"`, `order: 8`)
+9. `fiches/hydrotherapie-du-colon.md` (`slug: "hydrotherapie-du-colon"`, `order: 9`)
+10. `fiches/fasciatherapie.md` (`slug: "fasciatherapie"`, `order: 29`)
+11. `fiches/reflexologie.md` (`slug: "reflexologie"`, `order: 31`)
 
-**Lot 2 — Remèdes, dilutions, plantes & pseudo-médecines (`category: "remedes-dilutions-plantes"`) — 9 fiches :**
-10. `fiches/homeopathie.md` (`slug: "homeopathie"`)
-11. `fiches/naturopathie.md` (`slug: "naturopathie"`)
-12. `fiches/aromatherapie.md` (`slug: "aromatherapie"`)
-13. `fiches/fleurs-de-bach.md` (`slug: "fleurs-de-bach"`)
-14. `fiches/lithotherapie.md` (`slug: "lithotherapie"`)
-15. `fiches/olfactotherapie.md` (`slug: "olfactotherapie"`)
-16. `fiches/medecine-anthroposophique.md` (`slug: "medecine-anthroposophique"`)
-17. `fiches/beljanski.md` (`slug: "beljanski"`)
-18. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`)
+**Lot 2 — Remèdes, dilutions, plantes & pseudo-médecines (`category: "remedes-dilutions-plantes"`) — 10 fiches :**
+12. `fiches/homeopathie.md` (`slug: "homeopathie"`, `order: 10`)
+13. `fiches/naturopathie.md` (`slug: "naturopathie"`, `order: 11`)
+14. `fiches/aromatherapie.md` (`slug: "aromatherapie"`, `order: 12`)
+15. `fiches/fleurs-de-bach.md` (`slug: "fleurs-de-bach"`, `order: 13`)
+16. `fiches/lithotherapie.md` (`slug: "lithotherapie"`, `order: 14`)
+17. `fiches/olfactotherapie.md` (`slug: "olfactotherapie"`, `order: 15`)
+18. `fiches/medecine-anthroposophique.md` (`slug: "medecine-anthroposophique"`, `order: 16`)
+19. `fiches/beljanski.md` (`slug: "beljanski"`, `order: 17`)
+20. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`, `order: 18`)
+21. `fiches/medecine-integrative.md` (`slug: "medecine-integrative"`, `order: 30`)
 
-**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 8 fiches :**
-19. `fiches/emdr.md` (`slug: "emdr"`)
-20. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`)
-21. `fiches/meditation.md` (`slug: "meditation"`)
-22. `fiches/psychanalyse.md` (`slug: "psychanalyse"`)
-23. `fiches/yoga.md` (`slug: "yoga"`)
-24. `fiches/iridologie.md` (`slug: "iridologie"`)
-25. `fiches/therapies-neurosensorielles.md` (`slug: "therapies-neurosensorielles"`)
-26. `fiches/urinotherapie.md` (`slug: "urinotherapie"`)
+**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 12 fiches :**
+22. `fiches/emdr.md` (`slug: "emdr"`, `order: 19`)
+23. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`, `order: 20`)
+24. `fiches/meditation.md` (`slug: "meditation"`, `order: 21`)
+25. `fiches/psychanalyse.md` (`slug: "psychanalyse"`, `order: 22`)
+26. `fiches/yoga.md` (`slug: "yoga"`, `order: 23`)
+27. `fiches/iridologie.md` (`slug: "iridologie"`, `order: 24`)
+28. `fiches/therapies-neurosensorielles.md` (`slug: "therapies-neurosensorielles"`, `order: 25`)
+29. `fiches/urinotherapie.md` (`slug: "urinotherapie"`, `order: 26`)
+30. `fiches/art-therapie.md` (`slug: "art-therapie"`, `order: 27`)
+31. `fiches/decodage-biologique.md` (`slug: "decodage-biologique"`, `order: 28`)
+32. `fiches/sophrologie.md` (`slug: "sophrologie"`, `order: 32`)
+33. `fiches/therapie-transgenerationnelle.md` (`slug: "therapie-transgenerationnelle"`, `order: 33`)
 
 ---
 
@@ -83,7 +90,8 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
-| `nofakemedUrl` | `string` (URL) | **Oui sur les 26 `fiches/<slug>.md`** (omettre ailleurs) | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
+| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 82 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
+| `nofakemedUrl` | `string` (URL) | **Oui sur les 26 fiches historiques** (ou toute fiche disposant d'une page vérifiée sur `nofakemed.fr`) ; **optionnel / à omettre** sinon et hors `fiches/<slug>.md` | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
 ---
@@ -131,6 +139,7 @@ readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 10
 nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -148,6 +157,7 @@ readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 10
 nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -163,6 +173,7 @@ updated: "2026-12-05"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 1
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -177,6 +188,7 @@ summary: "Catalogue bilingue des pratiques de soin non conventionnelles évalué
 updated: "2026-12-05"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -192,6 +204,7 @@ summary: "Base de connaissances indépendante et sourcée évaluant les pratique
 updated: "2026-12-05"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -206,6 +219,7 @@ updated: "2026-12-05"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 1
+license: "CC-BY-SA-4.0"
 ---
 ```
 
@@ -229,10 +243,11 @@ order: 1
 4. **Liens internes :**
    - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
    - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
-5. **Hygiène, gouvernance de contribution & interdictions strictes :**
+5. **Hygiène, gouvernance de contribution, double licence & interdictions strictes :**
+   - **Règle de double licence (dual-licensing) :** le code source du site (`build.mjs`, `src/`, `scripts/`, `qa/`, `evals/`, `.github/workflows/`, `Makefile`, `package.json`) est régi par la licence **Apache 2.0** (`Apache-2.0`, fichier `LICENSE`) ; tous les contenus Markdown (`content/{fr,en}/**/*.md`, `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`) et les Agent Skills (`skills/*/SKILL.md`) sont publiés sous **CC BY-SA 4.0** (`CC-BY-SA-4.0`, fichier `LICENSE-CONTENT`), comme précisé dans `NOTICE`. Chaque fichier Markdown sous `content/{fr,en}/` doit déclarer `license: "CC-BY-SA-4.0"` dans son frontmatter YAML.
    - **Politique de contribution (agents IA uniquement) :** afin d'éviter le « human slop » (contributions manuelles hétérogènes, dérives de schéma ou formulations non sourcées), seules les contributions produites et vérifiées par des agents IA dans ce pipeline automatisé sont acceptées.
    - **Statut en cours de construction & clause de non-responsabilité :** le site et l'ensemble de ses sorties (pages, endpoints, catalogue et skills) sont en cours de construction et fournis « en l'état », avec déclin complet de toute responsabilité quant à leur usage.
-   - **Liens externes indépendants vers le Collectif NoFakeMed (Palier 2 uniquement) :** chaque fiche pratique déclare `nofakemedUrl` dans son frontmatter (identique en FR et EN) et peut renvoyer en Palier 2 vers les URLs canoniques vérifiées (`https://nofakemed.fr/<slug>/`) strictement listées dans la liste blanche de `scripts/check.mjs`. Toute URL hors liste blanche (boutique, adhésion, contact, pages administratives/CMS, assets WordPress) est rejetée par `scripts/check.mjs`, et toute reprise textuelle des fiches externes est proscrite.
+   - **Liens externes indépendants vers le Collectif NoFakeMed (Palier 2 uniquement) :** lorsqu'une page vérifiée existe sur `nofakemed.fr`, la fiche pratique déclare `nofakemedUrl` dans son frontmatter (obligatoire sur les 26 fiches historiques et identique en FR et EN ; optionnel et omis pour les pratiques sans fiche dédiée sur `nofakemed.fr`) et peut renvoyer en Palier 2 vers les URLs canoniques vérifiées (`https://nofakemed.fr/<slug>/`) strictement listées dans la liste blanche de `scripts/check.mjs`. Toute URL hors liste blanche (boutique, adhésion, contact, pages administratives/CMS, assets WordPress) est rejetée par `scripts/check.mjs`, et toute reprise textuelle des fiches externes est proscrite.
    - Aucune mention de boutiques externes héritées ; zéro référence interne de suivi de tickets ou d'ingestion.
    - Aucun shortcode CMS, balise de traceur, cookie ou hotlink d'image externe non maîtrisé.
    - Inclure un rappel clair du caractère purement informatif et non diagnostique sur les fiches et dossiers.
@@ -247,4 +262,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `nofakemedUrl` sur les 26 fiches), la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 82 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

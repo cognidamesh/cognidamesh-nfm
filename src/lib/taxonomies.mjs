@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 export const SITE_ROOT = 'https://nfm.cognidamesh.org';
 
 export const CATEGORIES = {

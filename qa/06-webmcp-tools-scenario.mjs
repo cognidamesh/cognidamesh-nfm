@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { registerWebMcpTools } from '../src/app.js';
 import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
@@ -167,7 +168,7 @@ export default {
         ],
         expected: [
           '3 skills, 3 catégories, 4 niveaux de preuve et endpoints complets',
-          'Prompts FR et EN non vides mentionnant https://nfm.cognidamesh.org/agent.md',
+          'Prompts FR et EN non vides mentionnant https://nfm.cognidamesh.org/AGENTS.md',
         ],
       },
       async run(ctx) {
@@ -183,8 +184,8 @@ export default {
           const out = await promptTool.execute({ language: lang });
           assert.equal(out.language, lang);
           assert.ok(out.prompt.length > 50, `Empty prompt for ${lang}`);
-          assert.equal(out.prompt.includes('https://nfm.cognidamesh.org/agent.md'), true);
-          assert.equal(out.agentGuideUrl, `${ctx.baseUrl}/agent.md`);
+          assert.equal(out.prompt.includes('https://nfm.cognidamesh.org/AGENTS.md'), true);
+          assert.equal(out.agentGuideUrl, `${ctx.baseUrl}/AGENTS.md`);
         }
         return 'list_cognidamesh_nfm_skills et get_install_prompt FR/EN validés';
       },

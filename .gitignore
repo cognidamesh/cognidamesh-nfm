@@ -1,6 +1,6 @@
 node_modules/
 dist/
 evals/results/
-recipes/results/
+qa/results/
 .DS_Store
 *.log

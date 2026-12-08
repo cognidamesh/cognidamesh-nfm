@@ -10,6 +10,7 @@ readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 9
 nofakemedUrl: "https://nofakemed.fr/hydrotherapie-du-colon/"
+license: "CC-BY-SA-4.0"
 ---
 
 ## 1. At a glance & Cognidamesh-NFM evidence level
