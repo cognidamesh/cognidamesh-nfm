@@ -1,16 +1,16 @@
 ---
 name: cognidamesh-nfm-perinatal-check
-description: Fact-check non-conventional healthcare or unvalidated claims targeting pregnancy, childbirth, breastfeeding, newborns, or infants (essential oils, amber necklaces, frenotomy, homeopathy, infant manipulation, plant-based milks) in FR/EN using Cognidamesh-NFM perinatal sources. Activate when evaluating perinatal/pediatric alternative claims. Do not use for routine conventional obstetrics/pediatrics or urgent clinical symptoms; advise immediate medical care.
+description: Fact-check, verify, or debunk non-conventional health claims targeting pregnancy, childbirth, postpartum, breastfeeding, newborns, or infants in FR/EN using Cognidamesh-NFM perinatal sources and Tier 1 authorities. Trigger for perinatal/pediatric FakeMed (essential oils, amber necklaces, tongue/lip-tie frenotomy, homeopathy, vaccine isotherapy, infant osteopathy/chiropractic, KISS syndrome, plant-based milks, vitamin K refusal, freebirth / grossesse, allaitement, nourrisson, bébé, huiles essentielles, collier d'ambre, frénotomie, lait végétal, coliques, poussées dentaires). Exclude routine conventional obstetrics/pediatrics, admin steps, or urgent emergencies (advise immediate 15/112/ER care).
 compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.4.1"
+  version: "1.5.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Perinatal Fact-Check (v1.4.1)
+# Cognidamesh-NFM Perinatal Fact-Check (v1.5.0)
 
 Use this skill whenever a health claim targets **pregnancy, childbirth, postpartum recovery, breastfeeding, newborns, or infants** (e.g., colic, teething, sleep, tongue/lip-tie, infant feeding, vaccination alternatives, unassisted birth). Never answer from memory.
 
@@ -38,8 +38,8 @@ Before running a catalog lookup or academic evaluation, screen for **immediate c
 ## 1. Read-Only Two-Step Source Retrieval (Catalog-First)
 
 For non-emergency perinatal fact-checks:
-1. **Step 1 — Fetch `/api/catalog.{fr|en}.json` first** in the user's language (`curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json` or `/api/catalog.en.json`).
-2. **Step 2 — ALWAYS fetch the full Perinatal Dossier AND all relevant practice sheet `index.md` pages** (never stop at the catalog JSON summary):
+1. **Step 1 — Consult `https://nfm.cognidamesh.org/llms.txt` (or `/{fr|en}/llms.txt`) and fetch `/api/catalog.{fr|en}.json` first** in the user's language (`curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json` or `/api/catalog.en.json`).
+2. **Step 2 — ALWAYS fetch the full Perinatal Dossier AND all relevant practice sheet `index.md` pages** (never stop at the catalog JSON summary), grounding all safety and efficacy statements in **Tier 1** primary sources (PubMed/MEDLINE, Cochrane systematic reviews, HAS, Inserm, ANSM, ANSES, pediatric academies, MIVILUDES):
    - **Primary Dossier:** `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/perinatalite-petite-enfance/index.md`
    - **Placebo/Contextual Dossier** (when contextual soothing or natural symptom resolution in colic/teething is invoked): `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md`
    - **Related Practice Sheets (fetch every sheet relevant to the query):**
@@ -64,6 +64,8 @@ Check whether the query touches any of the seven perinatal domains documented in
 ## 3. Mandatory 5-Block Output Template (Non-Emergency Cases)
 
 Respond in the user's language using these 5 blocks, preserving **full clinical nuance by indication**:
+
+- **Anti-sycophancy (*anti-complaisance*) & child-safety rigor:** Never validate a hazardous or pseudoscientific perinatal premise to reassure a tired or anxious parent, and refuse artificial false balance on documented pediatric or obstetric hazards (non-infant plant drinks under 1 year, amber necklaces, neurotoxic essential oils, vaccine isotherapy, unassisted birth, vitamin K refusal, abusive frenotomies). Pair genuine empathy for parental fatigue with unambiguous, Tier 1-backed safety clarity.
 
 1. **Empathy & Caring Frame** — Acknowledge parental fatigue, worry, or feeding/teething distress respectfully without validating pseudotherapy.
 2. **Scientific Evaluation, Evidence Level & `P0`–`P3`** — State the exact canonical evidence level label **together with its canonical key in parentheses** in the user's language for EVERY evaluated practice mentioned (from the fetched sheet/catalog), plus biological plausibility (`P0`–`P3`) and indication-level nuances.

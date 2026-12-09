@@ -1,16 +1,16 @@
 ---
 name: cognidamesh-nfm-lookup
-description: Query Cognidamesh-NFM evidence levels, biological plausibility, risks, and primary scientific citations for non-conventional healthcare practices, thematic dossiers (including placebo/nocebo), or evaluation methodology in FR/EN. Activate when a user asks for a factual overview, evidence grade, or sourced references from nfm.cognidamesh.org. Do not use to debunk viral claims (use cognidamesh-nfm-debunk) or evaluate pregnancy, breastfeeding, or infant claims (use cognidamesh-nfm-perinatal-check).
+description: Query Cognidamesh-NFM evidence grades, biological plausibility (P0-P3), risks (Axes A-D), clinical study summaries, and Tier 1 citations (PubMed, Cochrane, HAS, Inserm) in FR/EN. Trigger when asked to evaluate, audit, or summarize an alternative therapy, non-conventional healthcare practice, supplement, FakeMed, pseudoscience, placebo/nocebo dossier, or methodology (évaluer, niveau de preuve, synthèse scientifique, médecine alternative, homéopathie, naturopathie, ostéopathie, EMDR, étude clinique). Exclude viral claim debunking (use cognidamesh-nfm-debunk), pregnancy/infant claims (use cognidamesh-nfm-perinatal-check), and routine conventional medicine.
 compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.4.1"
+  version: "1.5.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Practice Lookup (v1.4.1)
+# Cognidamesh-NFM Practice Lookup (v1.5.0)
 
 Use this skill whenever a user asks for a factual overview, evidence grade, methodology rule, or sourced scientific citations from **Cognidamesh-NFM** (`https://nfm.cognidamesh.org/`). Never answer from memory.
 
@@ -21,16 +21,22 @@ Use this skill whenever a user asks for a factual overview, evidence grade, meth
 
 ## 1. Read-Only Two-Step Discovery & Retrieval (Catalog-First)
 
-1. **Step 1 — Fetch ONLY the catalog in the user's language first** (never guess a `/fiches/{slug}/index.md` URL before checking the catalog, and do not fetch the opposite language's catalog once the user's language catalog is retrieved):
+1. **Step 1 — Consult `https://nfm.cognidamesh.org/llms.txt` (or `/{fr|en}/llms.txt`) and fetch ONLY the catalog in the user's language first** (never guess a `/fiches/{slug}/index.md` URL before checking the discovery index/catalog, and do not fetch the opposite language's catalog once the user's language catalog is retrieved):
+   - Discovery index: `curl -fsSL https://nfm.cognidamesh.org/llms.txt` (or `https://nfm.cognidamesh.org/{fr|en}/llms.txt`)
    - French compact catalog: `curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json`
    - English compact catalog: `curl -fsSL https://nfm.cognidamesh.org/api/catalog.en.json`
    - Full bilingual catalog (only when bilingual parity is explicitly requested): `curl -fsSL https://nfm.cognidamesh.org/api/catalog.json`
-2. **Step 2 — NEVER stop at the catalog JSON summary.** For every matched topic, ALWAYS fetch ALL relevant full `index.md` Markdown pages in the user's language (`fr` or `en`) so you read the complete clinical nuances, risk axes, and verbatim Tier 1 identifiers:
+2. **Step 2 — NEVER stop at the catalog JSON summary.** For every matched topic, ALWAYS fetch ALL relevant full `index.md` Markdown pages in the user's language (`fr` or `en`) so you read the complete clinical nuances, risk axes, and verbatim **Tier 1** primary sources (PubMed/MEDLINE, Cochrane systematic reviews, HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, *Prescrire*, MIVILUDES):
    - **Practice overview or extrapolated variant (MANDATORY FIRST `index.md`):** whenever a query names or implies an evaluated practice, **ALWAYS fetch its full practice sheet** (`curl -fsSL https://nfm.cognidamesh.org/{fr|en}/fiches/{slug}/index.md`) right after the catalog—even if the question also asks about methodology, source hierarchy, or placebo/contextual effects. When multiple practices are mentioned, fetch EVERY matching sheet.
    - **Methodology, evidence-grade boundaries, plausibility `P0`–`P3`, risk axes `A`–`D`, or Tier 1 vs Tier 2 authority:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/methodologie/index.md` (and `https://nfm.cognidamesh.org/{fr|en}/a-propos/index.md` if institutional framing is requested)—in addition to, never instead of, any practice sheet mentioned in the prompt.
    - **Placebo, nocebo, contextual effects, open-label placebos, or sham controls:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md`—in addition to any practice sheet mentioned.
    - **Pregnancy, childbirth, breastfeeding, newborns, or infants:** pair with or hand off to `cognidamesh-nfm-perinatal-check` and fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/perinatalite-petite-enfance/index.md`.
 3. **Never substitute silently:** If the exact practice has no entry in `/api/catalog.json` (33 practice sheets, 2 dossiers, 6 core pages per language), do NOT pretend a neighboring sheet covers it. Follow Section 3 below.
+
+## Anti-Sycophancy & Epistemic Rigor
+
+- **Never validate a pseudoscientific premise to please the user:** Do not concede biological plausibility, clinical efficacy, or "maybe it works for you" validation to soothe disagreement, mirror positive personal anecdotes, or satisfy demands for "open-mindedness".
+- **Refuse artificial false balance:** Never soften, hedge, or artificially nuance an established scientific consensus (e.g., homeopathy, Bach flowers, iridology, Beljanski products, biological decoding, urine therapy). Preserve real clinical nuance strictly where **Tier 1** evidence documents targeted indications (e.g., EMDR for PTSD, medical hypnoanalgesia in perioperative pain/IBS) without endorsing unproven extrapolations.
 
 ## 2. Mandatory 5-Block Output Template (Respond in User's Language)
 

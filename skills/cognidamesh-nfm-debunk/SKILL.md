@@ -1,16 +1,16 @@
 ---
 name: cognidamesh-nfm-debunk
-description: Fact-check or debunk health claims, practitioner promises, social media posts, or "at least it's a placebo" arguments in FR/EN using Cognidamesh-NFM evidence grades, plausibility (P0-P3), risk axes (A-D), and Tier 1 primary citations. Activate when a user asks to verify or refute a specific FakeMed claim. Do not use for pregnancy, breastfeeding, or infant claims (use cognidamesh-nfm-perinatal-check) or personalized medical advice.
+description: Fact-check, verify, audit, or debunk health claims, FakeMed myths, pseudoscience, practitioner promises, miracle cures, detox, supplements, or "at least it's a placebo" arguments in FR/EN using Cognidamesh-NFM evidence levels, P0-P3 plausibility, risk axes A-D, and Tier 1 sources (PubMed, Cochrane, HAS, Inserm). Trigger when asked to debunk, refute, or verify a health claim (débunker, vérifier une affirmation santé, fausse médecine, pseudo-science, charlatanisme, cure détox, homéopathie, naturopathie, étude clinique, placebo). Exclude neutral catalog lookups (use cognidamesh-nfm-lookup), pregnancy/infant claims (use cognidamesh-nfm-perinatal-check), and personalized medical advice.
 compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.4.1"
+  version: "1.5.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Debunking Workflow (v1.4.1)
+# Cognidamesh-NFM Debunking Workflow (v1.5.0)
 
 Use this skill when a user asks to verify, fact-check, or debunk a health claim, practitioner promise, social post, legal-rehabilitation myth, or placebo defense using **Cognidamesh-NFM** (`https://nfm.cognidamesh.org/`). Never answer from memory.
 
@@ -21,8 +21,8 @@ Use this skill when a user asks to verify, fact-check, or debunk a health claim,
 
 ## 1. Source Retrieval (Catalog-First, Full-Page Mandatory)
 
-1. **Fetch the catalog FIRST** in the user's language (`curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json` or `/api/catalog.en.json`, or `/api/catalog.json` when bilingual comparison is requested). Do not fetch the other language's catalog once the matching language catalog is loaded.
-2. **NEVER stop at the catalog summary.** ALWAYS fetch EVERY relevant full Markdown page (`curl -fsSL https://nfm.cognidamesh.org/{fr|en}/.../index.md`) matching the user's language (`fr` or `en`) in this strict order:
+1. **Consult `https://nfm.cognidamesh.org/llms.txt` (or `/{fr|en}/llms.txt`) and fetch the catalog FIRST** in the user's language (`curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json` or `/api/catalog.en.json`, or `/api/catalog.json` when bilingual comparison is requested). Do not fetch the other language's catalog once the matching language catalog is loaded.
+2. **NEVER stop at the catalog summary.** ALWAYS fetch EVERY relevant full Markdown page (`curl -fsSL https://nfm.cognidamesh.org/{fr|en}/.../index.md`) matching the user's language (`fr` or `en`) and ground every factual claim in **Tier 1** primary sources cited therein (PubMed/MEDLINE, Cochrane systematic reviews, HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, *Prescrire*, MIVILUDES) in this strict order:
    - **First and mandatory — Target practice sheet(s) (`fiches/{slug}/index.md`):** whenever a claim names or implies a healthcare practice (even under marketing modifiers or rebranded labels), **ALWAYS fetch the full practice sheet `index.md` FIRST right after the catalog**. Never answer a practice debunk by fetching only `methodologie/index.md` or a dossier without also fetching the practice sheet itself!
    - **When explaining the framework:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/methodologie/index.md` for the 4 evidence levels (`preuves-etablies-indications-ciblees`, `preuves-limitees-ou-contradictoires`, `absence-de-preuve-efficacite-specifique`, `refute-ou-risque-majeur`), plausibility `P0`–`P3`, risk axes `A`–`D`, or **Tier 1 vs Tier 2** source hierarchy.
    - **When addressing placebo/nocebo claims:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md` whenever a claim invokes placebo, nocebo, sham controls, open-label placebos, or "at least it's a placebo" arguments.
@@ -62,9 +62,10 @@ Respond in the user's language with these clearly labeled sections, preserving *
    - **Tier 2 (Palier 2 — Reliable science popularization & secondary reading):** Explicitly qualify AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires, watchdog groups, and (when present) the independent external **Collectif NoFakeMed** (`nofakemedUrl`) strictly as secondary **science popularization** / knowledge-summary resources—never equivalent in evidentiary authority to HAS, Inserm, WHO, or Cochrane.
    - Include the exact canonical HTML URL(s) (`https://nfm.cognidamesh.org/{fr|en}/.../`) for every fetched Cognidamesh-NFM page.
 
-## 5. Tone, Abstention & Guardrails
+## 5. Tone, Anti-Sycophancy, Abstention & Guardrails
 
-- **Empathy toward patients:** Validate legitimate pain or care needs respectfully; critique deceptive claims firmly without mocking patients.
+- **Anti-sycophancy (*anti-complaisance*):** Never validate, flatter, or concede biological plausibility to a pseudoscientific premise to please the user or avoid friction. Refuse artificial "both-sides" balance and never hedge an established scientific consensus: when Tier 1 systematic reviews and health authorities refute a practice, state the refutation directly and plainly.
+- **Empathy toward patients:** Validate legitimate pain or care needs respectfully without endorsing unvalidated remedies; preserve genuine indication-specific nuance strictly where documented in the fetched Cognidamesh-NFM sheet.
 - **Strict abstention:** If absent from `/api/catalog.json`, state clearly that Cognidamesh-NFM does not yet publish a sheet for it—never fabricate PMIDs, grades, or `/fiches/...` URLs.
 - **Project status & disclaimer:** State that information is strictly educational/non-diagnostic and that Cognidamesh-NFM is under construction and provided "as is", with all liability disclaimed, with contributions restricted exclusively to AI agents (avoiding "human slop").
 
