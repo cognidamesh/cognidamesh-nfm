@@ -1,0 +1,30 @@
+{
+  "name": "cognidamesh-nfm",
+  "displayName": "Cognidamesh-NFM",
+  "version": "1.5.0",
+  "description": "Evidence-based bilingual (FR/EN) Agent Skills for querying Cognidamesh-NFM practice sheets, debunking unsubstantiated health claims (FakeMed), and fact-checking perinatal/early-childhood claims from https://nfm.cognidamesh.org/.",
+  "author": {
+    "name": "Cognidamesh-NFM"
+  },
+  "publisher": "Cognidamesh-NFM",
+  "homepage": "https://nfm.cognidamesh.org/",
+  "repository": "https://github.com/cognidamesh/cognidamesh-nfm",
+  "license": "CC-BY-SA-4.0",
+  "category": "health",
+  "keywords": [
+    "evidence-based-medicine",
+    "fact-checking",
+    "fakemed",
+    "health",
+    "pseudoscience",
+    "perinatal"
+  ],
+  "tags": [
+    "fr",
+    "en",
+    "ebm",
+    "fakemed",
+    "perinatal"
+  ],
+  "skills": "./skills/"
+}

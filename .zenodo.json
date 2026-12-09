@@ -1,0 +1,33 @@
+{
+  "title": "Cognidamesh-NFM: Bilingual Evidence-Based Reference on Pseudosciences and FakeMed",
+  "description": "Independent bilingual (French/English) static knowledge base, verification tooling, and Agent Skills evaluating non-conventional healthcare practices, pseudoscientific claims, and FakeMed risks from primary scientific literature and official health-authority assessments (https://nfm.cognidamesh.org/). Dual-licensed: Apache-2.0 for source code and tooling (LICENSE); CC-BY-SA-4.0 for editorial Markdown content, documentation, and Agent Skills (LICENSE-CONTENT).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Cognidamesh-NFM"
+    }
+  ],
+  "keywords": [
+    "evidence-based medicine",
+    "pseudoscience",
+    "fakemed",
+    "fact-checking",
+    "public health",
+    "perinatal health",
+    "agent skills",
+    "bilingual",
+    "french",
+    "english"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nfm.cognidamesh.org/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Dual-licensed repository (see NOTICE): Apache-2.0 applies to website source code, build pipeline, scripts, workflows, and QA tooling (LICENSE); CC-BY-SA-4.0 applies to editorial Markdown content, documentation, and Agent Skills under skills/*/SKILL.md (LICENSE-CONTENT). Project under construction, provided 'as is' with all liability disclaimed."
+}

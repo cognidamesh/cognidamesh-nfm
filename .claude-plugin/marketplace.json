@@ -1,0 +1,26 @@
+{
+  "name": "cognidamesh-nfm",
+  "version": "1.5.0",
+  "description": "Official Cognidamesh-NFM marketplace distributing bilingual (FR/EN) evidence-based healthcare fact-checking Agent Skills grounded in https://nfm.cognidamesh.org/.",
+  "owner": {
+    "name": "Cognidamesh-NFM",
+    "url": "https://nfm.cognidamesh.org/"
+  },
+  "plugins": [
+    {
+      "name": "cognidamesh-nfm",
+      "source": "./",
+      "description": "Bilingual (FR/EN) Agent Skills for evidence-based practice lookup (cognidamesh-nfm-lookup), FakeMed claim debunking (cognidamesh-nfm-debunk), and perinatal/early-childhood fact-checking (cognidamesh-nfm-perinatal-check).",
+      "category": "science-and-health",
+      "tags": [
+        "evidence-based-medicine",
+        "fact-checking",
+        "fakemed",
+        "health",
+        "pseudoscience",
+        "perinatal"
+      ],
+      "strict": true
+    }
+  ]
+}

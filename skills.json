@@ -1,0 +1,12 @@
+{
+  "skills": [
+    {
+      "source": "cognidamesh/cognidamesh-nfm",
+      "skills": [
+        "cognidamesh-nfm-lookup",
+        "cognidamesh-nfm-debunk",
+        "cognidamesh-nfm-perinatal-check"
+      ]
+    }
+  ]
+}
