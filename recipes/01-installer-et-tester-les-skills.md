@@ -17,17 +17,15 @@ Copiez-collez ce prompt tel quel dans votre session :
 
 ```text
 Lis d'abord https://nfm.cognidamesh.org/AGENTS.md et https://nfm.cognidamesh.org/skills/index.json.
-Installe dans mon répertoire de skills local (par ex. ~/.agents/skills/ ou ~/.claude/skills/ selon ton outil, sans écraser de skills existants et sans suivre de liens symboliques) les 3 skills Cognidamesh-NFM v1.4.0 :
-1. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
-2. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
-3. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
+Installe les 3 skills Cognidamesh-NFM (`cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check`) en exécutant :
+npx skills add cognidamesh/cognidamesh-nfm
 
-Vérifie que l'empreinte sha256 de chaque fichier téléchargé correspond exactement à celle publiée dans https://nfm.cognidamesh.org/skills/index.json, puis affiche le répertoire où chaque SKILL.md a été enregistré.
+Si Node.js >= 22.20.0 ou `npx` n'est pas disponible, suis la procédure d'installation manuelle dans https://nfm.cognidamesh.org/AGENTS.md à partir des URLs de https://nfm.cognidamesh.org/skills/index.json (sans écraser de skills existants et sans suivre de liens symboliques), vérifie que l'empreinte sha256 de chaque fichier téléchargé correspond exactement à index.json, puis affiche le répertoire où chaque SKILL.md a été enregistré.
 ```
 
-> **Option CLI `npx skills` (Node.js `>= 22.20.0`) :** vous pouvez également installer directement les skills depuis le dépôt GitHub public avec `npx skills add cognidamesh/cognidamesh-nfm` (installation globale) ou `npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup` (installation unitaire, voir aussi `--list` pour inspecter les skills avant installation).
+> **Option CLI unitaire :** vous pouvez également installer une seule skill depuis le dépôt GitHub public avec `npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup` (ou inspecter la liste sans installer via `npx -y skills add cognidamesh/cognidamesh-nfm --list`).
 >
-> **Option manuelle en shell :** si vous préférez lancer l'installation vous-même dans un terminal Linux/macOS, utilisez la boucle sécurisée documentée dans [`AGENTS.md`](../AGENTS.md) (elle refuse les liens symboliques, préserve vos skills existants sauf `FORCE_UPDATE=1` et contrôle chaque `sha256sum` avant de déplacer le fichier).
+> **Option manuelle en shell :** si vous préférez lancer l'installation sans `npx`, utilisez la boucle sécurisée documentée dans [`AGENTS.md`](../AGENTS.md) (elle refuse les liens symboliques, préserve vos skills existants sauf `FORCE_UPDATE=1` et contrôle chaque `sha256sum` avant de déplacer le fichier).
 
 #### Variante B — Agent sans accès terminal (interface web ou chat avec pièces jointes)
 

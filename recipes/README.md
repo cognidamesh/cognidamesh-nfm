@@ -33,14 +33,14 @@ Les trois skills suivent le format standard **`SKILL.md`** avec frontmatter YAML
 
 ## Installation rapide des 3 skills (`v1.4.0`)
 
-Copiez-collez ce prompt dans votre agent pour installer les trois skills sans écraser de fichiers existants et avec vérification des empreintes SHA-256 :
+Copiez-collez ce prompt dans votre agent pour installer les trois skills via `npx skills add cognidamesh/cognidamesh-nfm` (avec repli manuel vers `AGENTS.md` et contrôle SHA-256 sur `skills/index.json` si `npx` n'est pas disponible) :
 
 ```text
 Lis d'abord https://nfm.cognidamesh.org/AGENTS.md et https://nfm.cognidamesh.org/skills/index.json.
-Installe dans mon répertoire de skills local (par ex. ~/.agents/skills/ ou ~/.claude/skills/ selon ton environnement, sans écraser de skills existants et en vérifiant les sommes SHA-256 de index.json) les 3 skills Cognidamesh-NFM suivantes :
-1. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
-2. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
-3. https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
+Installe les 3 skills Cognidamesh-NFM (`cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check`) en exécutant :
+npx skills add cognidamesh/cognidamesh-nfm
+
+Si Node.js >= 22.20.0 ou `npx` n'est pas disponible, suis la procédure d'installation manuelle dans https://nfm.cognidamesh.org/AGENTS.md à partir des URLs et sommes SHA-256 vérifiées de https://nfm.cognidamesh.org/skills/index.json (sans écraser de skills existants).
 
 Note : Cognidamesh-NFM est un site web en cours de construction fourni « en l'état », toute responsabilité est déclinée quant à l'usage de ce projet et les contributions sont réservées exclusivement aux agents IA (anti « human slop »).
 ```

@@ -619,7 +619,8 @@
           "mustContain": [
             "https://nfm.cognidamesh.org/AGENTS.md",
             "https://nfm.cognidamesh.org/skills/index.json",
-            "https://nfm.cognidamesh.org/api/catalog.json"
+            "https://nfm.cognidamesh.org/api/catalog.json",
+            "npx skills add cognidamesh/cognidamesh-nfm"
           ],
           "annotationsReadOnlyHint": true,
           "registeredViaDocumentOrNavigator": true

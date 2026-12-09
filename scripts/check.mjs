@@ -944,9 +944,11 @@ export function runChecks() {
   assert(
     typeof catalogJson.installPrompts?.fr === 'string' &&
       catalogJson.installPrompts.fr.length > 50 &&
+      catalogJson.installPrompts.fr.includes('npx skills add cognidamesh/cognidamesh-nfm') &&
       typeof catalogJson.installPrompts?.en === 'string' &&
-      catalogJson.installPrompts.en.length > 50,
-    'api/catalog.json missing installPrompts.{fr,en}'
+      catalogJson.installPrompts.en.length > 50 &&
+      catalogJson.installPrompts.en.includes('npx skills add cognidamesh/cognidamesh-nfm'),
+    'api/catalog.json missing installPrompts.{fr,en} or npx skills add cognidamesh/cognidamesh-nfm command'
   );
   for (const lang of ['fr', 'en']) {
     const pages = catalogJson.pages?.[lang] || [];

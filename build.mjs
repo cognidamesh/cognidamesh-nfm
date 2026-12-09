@@ -325,11 +325,13 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
 };
 
 export function buildInstallPrompt(lang, skills) {
-  const skillLines = skills.map((s, idx) => `${idx + 1}. ${s.url}`).join('\n');
+  const skillNames = skills.map((s) => s.name).join(', ');
   if (lang === 'en') {
     return `First read ${SITE_ROOT}/AGENTS.md and ${SITE_ROOT}/skills/index.json.
-Install the ${skills.length} Cognidamesh-NFM skills into my local skills directory (for example ~/.agents/skills/ or ~/.claude/skills/ depending on your runtime, without overwriting existing skills):
-${skillLines}
+Install the ${skills.length} Cognidamesh-NFM skills (${skillNames}) by running:
+npx skills add cognidamesh/cognidamesh-nfm
+
+If Node.js >= 22.20.0 or \`npx\` is unavailable, follow the manual installation instructions in ${SITE_ROOT}/AGENTS.md using the verified URLs and SHA-256 checksums in ${SITE_ROOT}/skills/index.json (without overwriting existing skills).
 
 Note: Cognidamesh-NFM is a website under construction provided "as is", all liability is disclaimed for any use of this project (website, endpoints, catalog, and skills), and contributions are restricted exclusively to AI agents (avoiding "human slop").
 
@@ -341,8 +343,10 @@ Whenever I ask you to evaluate or fact-check a non-conventional health practice 
 - always cite the Cognidamesh-NFM page URL and primary references, noting that the response is purely informational and non-diagnostic and provided as is without liability.`;
   }
   return `Lis d'abord ${SITE_ROOT}/AGENTS.md et ${SITE_ROOT}/skills/index.json.
-Installe dans mon répertoire de skills local (par ex. ~/.agents/skills/ ou ~/.claude/skills/ selon ton environnement, sans écraser de skills existants) les ${skills.length} skills Cognidamesh-NFM suivantes :
-${skillLines}
+Installe les ${skills.length} skills Cognidamesh-NFM (${skillNames}) en exécutant la commande suivante :
+npx skills add cognidamesh/cognidamesh-nfm
+
+Si Node.js >= 22.20.0 ou \`npx\` n'est pas disponible, suis la procédure d'installation manuelle dans ${SITE_ROOT}/AGENTS.md à partir des URLs et sommes SHA-256 vérifiées de ${SITE_ROOT}/skills/index.json (sans écraser de skills existants).
 
 Note : Cognidamesh-NFM est un site web en cours de construction fourni « en l'état », toute responsabilité est déclinée quant à l'usage de ce projet (site, endpoints, catalogue et skills), et les contributions sont réservées exclusivement aux agents IA (anti « human slop »).
 

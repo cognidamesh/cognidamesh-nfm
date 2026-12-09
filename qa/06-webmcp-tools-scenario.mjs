@@ -185,6 +185,7 @@ export default {
           assert.equal(out.language, lang);
           assert.ok(out.prompt.length > 50, `Empty prompt for ${lang}`);
           assert.equal(out.prompt.includes('https://nfm.cognidamesh.org/AGENTS.md'), true);
+          assert.equal(out.prompt.includes('npx skills add cognidamesh/cognidamesh-nfm'), true);
           assert.equal(out.agentGuideUrl, `${ctx.baseUrl}/AGENTS.md`);
         }
         return 'list_cognidamesh_nfm_skills et get_install_prompt FR/EN validés';

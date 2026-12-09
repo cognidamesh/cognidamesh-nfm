@@ -115,6 +115,8 @@ export default {
         assert.deepEqual(catalog.counts, { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 });
         assert.ok(catalog.installPrompts?.fr?.length > 50);
         assert.ok(catalog.installPrompts?.en?.length > 50);
+        assert.equal(catalog.installPrompts.fr.includes('npx skills add cognidamesh/cognidamesh-nfm'), true);
+        assert.equal(catalog.installPrompts.en.includes('npx skills add cognidamesh/cognidamesh-nfm'), true);
 
         for (const lang of ['fr', 'en']) {
           const r = await fetchWithTimeout(joinUrl(ctx.baseUrl, `/api/catalog.${lang}.json`));
