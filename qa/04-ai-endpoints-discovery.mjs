@@ -1,7 +1,30 @@
 // SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { serializeJcs } from '../src/lib/jcs.mjs';
+import { EVIDENCE_LEVELS } from '../src/lib/taxonomies.mjs';
 import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
+
+function assertCorsAndMime(res, expectedKind, label) {
+  assert.equal(
+    res.headers.get('access-control-allow-origin'),
+    '*',
+    `Expected Access-Control-Allow-Origin: * on ${label}`
+  );
+  const ct = (res.headers.get('content-type') || '').toLowerCase();
+  if (expectedKind === 'json') {
+    assert.ok(
+      ct === 'application/json' || ct === 'application/json; charset=utf-8',
+      `Unexpected JSON Content-Type on ${label}: ${ct}`
+    );
+  } else if (expectedKind === 'markdown') {
+    assert.equal(ct, 'text/markdown; charset=utf-8', `Unexpected Markdown Content-Type on ${label}: ${ct}`);
+  } else if (expectedKind === 'text') {
+    assert.equal(ct, 'text/plain; charset=utf-8', `Unexpected text Content-Type on ${label}: ${ct}`);
+  } else if (expectedKind === 'html') {
+    assert.equal(ct, 'text/html; charset=utf-8', `Unexpected HTML Content-Type on ${label}: ${ct}`);
+  }
+}
 
 function assertLlmsFormat(txt, label) {
   const lines = txt.split(/\r?\n/);
@@ -51,6 +74,8 @@ export default {
         const aliasRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/agents.md'));
         assert.equal(agentRes.status, 200);
         assert.equal(aliasRes.status, 200);
+        assertCorsAndMime(agentRes, 'markdown', '/AGENTS.md');
+        assertCorsAndMime(aliasRes, 'markdown', '/agents.md');
         const agentMd = await agentRes.text();
         const aliasMd = await aliasRes.text();
         assert.equal(agentMd, aliasMd, '/agents.md differs from /AGENTS.md');
@@ -59,9 +84,10 @@ export default {
         for (const p of ['/llms.txt', '/fr/llms.txt', '/en/llms.txt']) {
           const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, p));
           assert.equal(res.status, 200, `Expected 200 on ${p}`);
+          assertCorsAndMime(res, 'text', p);
           assertLlmsFormat(await res.text(), p);
         }
-        return '/AGENTS.md == /agents.md et 3 fichiers llms.txt conformes';
+        return '/AGENTS.md == /agents.md et 3 fichiers llms.txt conformes (CORS + MIME)';
       },
     },
     {
@@ -82,6 +108,7 @@ export default {
       async run(ctx) {
         const catRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/api/catalog.json'));
         assert.equal(catRes.status, 200);
+        assertCorsAndMime(catRes, 'json', '/api/catalog.json');
         const catalog = await catRes.json();
         assert.equal(catalog.schemaVersion, '1.0.0');
         assert.equal(catalog.project, 'Cognidamesh-NFM');
@@ -92,6 +119,7 @@ export default {
         for (const lang of ['fr', 'en']) {
           const r = await fetchWithTimeout(joinUrl(ctx.baseUrl, `/api/catalog.${lang}.json`));
           assert.equal(r.status, 200, `Expected 200 on /api/catalog.${lang}.json`);
+          assertCorsAndMime(r, 'json', `/api/catalog.${lang}.json`);
           const lc = await r.json();
           assert.equal(lc.language, lang);
           assert.equal(lc.pages?.length, 41);
@@ -99,13 +127,15 @@ export default {
 
         const idxRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/skills/index.json'));
         assert.equal(idxRes.status, 200);
+        assertCorsAndMime(idxRes, 'json', '/skills/index.json');
         const idx = await idxRes.json();
         assert.equal(idx.skills?.length, 3);
         for (const s of idx.skills) {
           const skRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, `/skills/${s.name}/SKILL.md`));
           assert.equal(skRes.status, 200, `Expected 200 on /skills/${s.name}/SKILL.md`);
-          const body = await skRes.text();
-          const sha = createHash('sha256').update(body, 'utf8').digest('hex');
+          assertCorsAndMime(skRes, 'markdown', `/skills/${s.name}/SKILL.md`);
+          const body = Buffer.from(await skRes.arrayBuffer());
+          const sha = createHash('sha256').update(body).digest('hex');
           assert.equal(s.sha256, sha, `SHA-256 mismatch for ${s.name}`);
         }
         return 'Catalogues JSON (global + FR + EN) et 3 checksums SHA-256 vérifiés';
@@ -188,6 +218,180 @@ export default {
           );
         }
         return `${routes.length} pages HTML vérifiées (describedby + alternate text/markdown)`;
+      },
+    },
+    {
+      id: 'well-known-discovery-and-jcs',
+      title: 'Valider /.well-known/agent-skills/* (v0.2.0 + SHA-256), /.well-known/skills/* (v0.1.0) et agent-card.json (A2A JCS)',
+      manual: {
+        description: 'Vérifier HTTP 200, CORS, MIME, digests SHA-256 et canonicalisation RFC 8785 (JCS) des endpoints .well-known.',
+        commands: (baseUrl) => [
+          `curl -fsSL "${baseUrl}/.well-known/agent-skills/index.json" | head -n 30`,
+          `curl -fsSL "${baseUrl}/.well-known/skills/index.json" | head -n 30`,
+          `curl -fsSL "${baseUrl}/.well-known/agent-card.json" | head -c 300`,
+        ],
+        expected: [
+          'HTTP 200, Access-Control-Allow-Origin: * et MIME exacts',
+          'Chaque digest sha256:<hex> correspond aux octets de /.well-known/agent-skills/<id>/SKILL.md',
+          '/.well-known/agent-card.json strictement conforme RFC 8785 (JCS)',
+        ],
+      },
+      async run(ctx) {
+        const expectedNames = [
+          'cognidamesh-nfm-debunk',
+          'cognidamesh-nfm-lookup',
+          'cognidamesh-nfm-perinatal-check',
+        ];
+
+        // 1. RFC v0.2.0
+        const v2Res = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/.well-known/agent-skills/index.json'));
+        assert.equal(v2Res.status, 200);
+        assertCorsAndMime(v2Res, 'json', '/.well-known/agent-skills/index.json');
+        const v2 = await v2Res.json();
+        assert.equal(v2.$schema, 'https://schemas.agentskills.io/discovery/0.2.0/schema.json');
+        assert.deepEqual(
+          v2.skills.map((s) => s.name).sort(),
+          expectedNames
+        );
+        for (const s of v2.skills) {
+          assert.equal(s.type, 'skill-md');
+          assert.equal(s.url, `https://nfm.cognidamesh.org/.well-known/agent-skills/${s.name}/SKILL.md`);
+          const skRes = await fetchWithTimeout(
+            joinUrl(ctx.baseUrl, `/.well-known/agent-skills/${s.name}/SKILL.md`)
+          );
+          assert.equal(skRes.status, 200);
+          assertCorsAndMime(skRes, 'markdown', `/.well-known/agent-skills/${s.name}/SKILL.md`);
+          const rawBytes = Buffer.from(await skRes.arrayBuffer());
+          const actualDigest = `sha256:${createHash('sha256').update(rawBytes).digest('hex')}`;
+          assert.equal(s.digest, actualDigest, `Digest mismatch for ${s.name}`);
+        }
+
+        // 2. v0.1.0 backward-compatible
+        const v1Res = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/.well-known/skills/index.json'));
+        assert.equal(v1Res.status, 200);
+        assertCorsAndMime(v1Res, 'json', '/.well-known/skills/index.json');
+        const v1 = await v1Res.json();
+        assert.equal(v1.$schema, undefined);
+        assert.deepEqual(
+          v1.skills.map((s) => s.name).sort(),
+          expectedNames
+        );
+        for (const s of v1.skills) {
+          assert.deepEqual(s.files, ['SKILL.md']);
+          const skRes = await fetchWithTimeout(
+            joinUrl(ctx.baseUrl, `/.well-known/skills/${s.name}/SKILL.md`)
+          );
+          assert.equal(skRes.status, 200);
+          assertCorsAndMime(skRes, 'markdown', `/.well-known/skills/${s.name}/SKILL.md`);
+        }
+
+        // 3. A2A Agent Card (RFC 8785 JCS)
+        const cardRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/.well-known/agent-card.json'));
+        assert.equal(cardRes.status, 200);
+        assertCorsAndMime(cardRes, 'json', '/.well-known/agent-card.json');
+        const cardRaw = await cardRes.text();
+        const card = JSON.parse(cardRaw);
+        assert.equal(cardRaw, serializeJcs(card), 'agent-card.json is not valid RFC 8785 JCS');
+        assert.equal(card.name, 'Cognidamesh-NFM');
+        assert.equal(card.url, 'https://nfm.cognidamesh.org/');
+        assert.ok(card.capabilities && typeof card.capabilities === 'object');
+        assert.deepEqual(card.defaultInputModes, ['text/plain', 'application/json']);
+        assert.deepEqual(card.defaultOutputModes, ['text/plain', 'application/json']);
+        assert.deepEqual(
+          card.skills.map((s) => s.name).sort(),
+          expectedNames
+        );
+
+        return 'Endpoints .well-known/* (RFC v0.2.0, v0.1.0, A2A JCS) et digests SHA-256 vérifiés';
+      },
+    },
+    {
+      id: 'llms-full-corpus',
+      title: 'Valider /llms-full.txt, /fr/llms-full.txt et /en/llms-full.txt',
+      manual: {
+        description: 'Vérifier la compilation intégrale llms-full.txt (HTTP 200, CORS, text/plain; charset=utf-8, couverture complète).',
+        commands: (baseUrl) => [
+          `for p in /llms-full.txt /fr/llms-full.txt /en/llms-full.txt; do printf "%-18s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+        ],
+        expected: [
+          'HTTP 200, CORS * et text/plain; charset=utf-8 sur les 3 fichiers',
+          'Toutes les pages du catalogue (41 FR + 41 EN dans /llms-full.txt) présentes',
+        ],
+      },
+      async run(ctx) {
+        const catalog = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/api/catalog.json'))).json();
+        for (const [route, expectedPages] of [
+          ['/llms-full.txt', [...catalog.pages.fr, ...catalog.pages.en]],
+          ['/fr/llms-full.txt', catalog.pages.fr],
+          ['/en/llms-full.txt', catalog.pages.en],
+        ]) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, route));
+          assert.equal(res.status, 200, `Expected 200 on ${route}`);
+          assertCorsAndMime(res, 'text', route);
+          const body = await res.text();
+          assert.ok(body.startsWith('# '), `${route} missing H1`);
+          for (const page of expectedPages) {
+            assert.equal(body.includes(page.markdownUrl), true, `${route} missing ${page.markdownUrl}`);
+          }
+        }
+        return '3 flux /llms-full.txt vérifiés (HTTP 200, CORS *, text/plain; charset=utf-8, 82/82 pages)';
+      },
+    },
+    {
+      id: 'html-jsonld-claimreview',
+      title: 'Valider JSON-LD ClaimReview sur les 66 fiches HTML (33 FR + 33 EN)',
+      manual: {
+        description: 'Extraire <script type="application/ld+json"> de chaque fiche HTML et vérifier Schema.org ClaimReview.',
+        commands: (baseUrl) => [
+          `curl -sS "${baseUrl}/fr/fiches/emdr/" | sed -n 's/.*<script type="application\\/ld+json">\\(.*\\)<\\/script>.*/\\1/p' | node -e 'console.log(JSON.parse(require("fs").readFileSync(0,"utf8")))'`,
+        ],
+        expected: [
+          '66/66 fiches HTML contiennent exactement 1 bloc JSON-LD ClaimReview valide',
+          'ratingValue = 5 - rank (bestRating=4, worstRating=1), URL, datePublished et author conformes',
+          '0 bloc ClaimReview sur les pages non-fiches',
+        ],
+      },
+      async run(ctx) {
+        const catalog = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/api/catalog.json'))).json();
+        let checked = 0;
+        for (const lang of ['fr', 'en']) {
+          const fiches = catalog.pages[lang].filter((p) => p.section === 'fiches' && p.slug !== 'fiches');
+          for (const page of fiches) {
+            const pathPart = new URL(page.url).pathname;
+            const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, pathPart));
+            assert.equal(res.status, 200);
+            assertCorsAndMime(res, 'html', pathPart);
+            const html = await res.text();
+            const matches = Array.from(
+              html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+              (m) => m[1]
+            );
+            assert.equal(matches.length, 1, `Expected 1 JSON-LD block on ${pathPart}`);
+            const cr = JSON.parse(matches[0]);
+            const expectedRank = EVIDENCE_LEVELS[page.evidenceLevel].rank;
+            assert.equal(cr['@context'], 'https://schema.org');
+            assert.equal(cr['@type'], 'ClaimReview');
+            assert.equal(cr.url, page.url);
+            assert.equal(cr.inLanguage, lang);
+            assert.equal(cr.datePublished, page.updated);
+            assert.equal(cr.reviewRating?.ratingValue, 5 - expectedRank);
+            assert.equal(cr.reviewRating?.bestRating, 4);
+            assert.equal(cr.reviewRating?.worstRating, 1);
+            assert.equal(cr.reviewRating?.alternateName, page.evidenceLevelLabel);
+            assert.equal(cr.itemReviewed?.['@type'], 'Claim');
+            assert.equal(cr.author?.name, 'Cognidamesh-NFM');
+            checked += 1;
+          }
+        }
+        assert.equal(checked, 66, `Expected 66 practice sheets, checked ${checked}`);
+
+        for (const nonSheet of ['/', '/fr/methodologie/', '/en/dossiers/perinatalite-petite-enfance/']) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, nonSheet));
+          assert.equal(res.status, 200);
+          const html = await res.text();
+          assert.equal(html.includes('application/ld+json'), false, `Unexpected JSON-LD on ${nonSheet}`);
+        }
+        return `${checked}/66 fiches HTML validées (JSON-LD ClaimReview + CORS + text/html)`;
       },
     },
   ],

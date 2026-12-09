@@ -19,6 +19,7 @@ import {
   parseFrontmatter,
   renderMarkdown,
 } from './src/lib/markdown.mjs';
+import { serializeJcs } from './src/lib/jcs.mjs';
 
 const LICENSES_META = {
   code: {
@@ -408,23 +409,25 @@ async function loadSkills(skillsDir) {
     if (!entry.isDirectory()) continue;
     assertSafeSegment(entry.name, 'skill directory');
     const skillPath = path.join(skillsDir, entry.name, 'SKILL.md');
-    const raw = await readFile(skillPath, 'utf8');
+    const rawBytes = await readFile(skillPath);
+    const raw = rawBytes.toString('utf8');
     const parsed = parseFrontmatter(raw, skillPath);
     const name = assertSafeSegment(parsed.data.name || entry.name, 'skill name');
-    const sha256 = createHash('sha256').update(raw, 'utf8').digest('hex');
-    const bytes = Buffer.byteLength(raw, 'utf8');
+    const sha256 = createHash('sha256').update(rawBytes).digest('hex');
+    const bytes = rawBytes.length;
     const version = String(parsed.data.metadata?.version || '1.0.0');
     const license = String(parsed.data.license || 'CC-BY-SA-4.0');
     const compatibility = parsed.data.compatibility ? String(parsed.data.compatibility) : null;
     skills.push({
       name,
-      description: String(parsed.data.description || ''),
+      description: String(parsed.data.description || '').trim(),
       version,
       license,
       compatibility,
       sha256,
       bytes,
       raw,
+      rawBytes,
       url: `${SITE_ROOT}/skills/${name}/SKILL.md`,
       localHref: `/skills/${name}/SKILL.md`,
     });
@@ -552,6 +555,56 @@ function renderAgentSkillsSection(lang, skills, installPrompt) {
   </section>`;
 }
 
+export function buildClaimReviewJsonLd(lang, doc) {
+  const canonicalUrl = `${SITE_ROOT}${doc.route}`;
+  const summary = String(doc.meta.summary || '').replace(/\s+/g, ' ').trim();
+  const customClaim =
+    typeof doc.meta.claimReviewed === 'string' && doc.meta.claimReviewed.trim().length > 0
+      ? doc.meta.claimReviewed.trim()
+      : null;
+  const claimReviewed =
+    customClaim ||
+    (lang === 'fr'
+      ? `La pratique « ${doc.meta.title} » présente une efficacité clinique spécifique démontrée par la littérature scientifique.`
+      : `The practice "${doc.meta.title}" demonstrates specific clinical efficacy supported by scientific evidence.`);
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ClaimReview',
+    '@id': `${canonicalUrl}#claimreview`,
+    url: canonicalUrl,
+    inLanguage: lang,
+    datePublished: doc.meta.updated,
+    dateModified: doc.meta.updated,
+    license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    author: {
+      '@type': 'Organization',
+      name: 'Cognidamesh-NFM',
+      url: `${SITE_ROOT}/${lang}/a-propos/`,
+    },
+    claimReviewed,
+    itemReviewed: {
+      '@type': 'Claim',
+      name: claimReviewed,
+      about: {
+        '@type': 'Thing',
+        name: doc.meta.title,
+        description: doc.meta.categoryInfo?.label || '',
+      },
+    },
+    reviewRating: {
+      '@type': 'Rating',
+      ratingValue: 5 - doc.meta.evidenceInfo.rank,
+      bestRating: 4,
+      worstRating: 1,
+      alternateName: doc.meta.evidenceInfo.label,
+      ratingExplanation: summary,
+    },
+    reviewBody: summary,
+    isBasedOn: `${SITE_ROOT}/${lang}/methodologie/`,
+  };
+}
+
 export function renderLayout({
   lang,
   title,
@@ -563,6 +616,7 @@ export function renderLayout({
   assetVersion,
   activeMatch,
   bodyHtml,
+  jsonLd = null,
   isNotFound = false,
 }) {
   const t = UI[lang];
@@ -605,6 +659,10 @@ export function renderLayout({
   const csp =
     "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';";
 
+  const jsonLdHtml = jsonLd
+    ? `\n  <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`
+    : '';
+
   return `<!doctype html>
 <html lang="${escapeHtml(lang)}">
 <head>
@@ -623,7 +681,7 @@ ${seoMetaHtml}
   <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=${escapeHtml(assetVersion)}">
-  <script type="module" src="/assets/app.js?v=${escapeHtml(assetVersion)}"></script>
+  <script type="module" src="/assets/app.js?v=${escapeHtml(assetVersion)}"></script>${jsonLdHtml}
 </head>
 <body>
   <a class="skip-link" href="#main">${escapeHtml(t.skip)}</a>
@@ -1044,6 +1102,10 @@ function renderDocumentPage(lang, doc, allDocs) {
   `;
 }
 
+function oneLineSummary(val) {
+  return String(val || '').replace(/\s+/g, ' ').trim();
+}
+
 export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
   const langs = langFilter ? [langFilter] : ['fr', 'en'];
   const titleSuffix = langFilter ? ` (${langFilter.toUpperCase()})` : '';
@@ -1054,13 +1116,31 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
     '',
     '## AI Agent Entry Points',
     `- [Agent Guide](${SITE_ROOT}/AGENTS.md): Orientation, editorial rules, and safe skill installation guide`,
+    `- [Full Bilingual Knowledge Dump (llms-full.txt)](${SITE_ROOT}/llms-full.txt): Single-file plain-text concatenation of methodology, dossiers, 33 practice sheets, and core pages (FR + EN)`,
+  ];
+
+  if (!langFilter || langFilter === 'fr') {
+    lines.push(
+      `- [French Full Dump (fr/llms-full.txt)](${SITE_ROOT}/fr/llms-full.txt): Single-file French-only Markdown corpus`
+    );
+  }
+  if (!langFilter || langFilter === 'en') {
+    lines.push(
+      `- [English Full Dump (en/llms-full.txt)](${SITE_ROOT}/en/llms-full.txt): Single-file English-only Markdown corpus`
+    );
+  }
+
+  lines.push(
     `- [Structured JSON Catalog](${SITE_ROOT}/api/catalog.json): Full bilingual catalog with taxonomies, counts, keywords, and install prompts`,
     `- [French JSON Catalog](${SITE_ROOT}/api/catalog.fr.json): Compact French-only catalog`,
     `- [English JSON Catalog](${SITE_ROOT}/api/catalog.en.json): Compact English-only catalog`,
     `- [Agent Skills Index](${SITE_ROOT}/skills/index.json): Metadata, versions, and SHA-256 checksums for Agent Skills`,
+    `- [Well-Known Agent Skills Index (RFC v0.2.0)](${SITE_ROOT}/.well-known/agent-skills/index.json): Standard RFC v0.2.0 skill discovery index with SHA-256 digests`,
+    `- [Well-Known Legacy Skills Index (v0.1.0)](${SITE_ROOT}/.well-known/skills/index.json): Compatibility v0.1.0 skill discovery index`,
+    `- [A2A Agent Card (JCS)](${SITE_ROOT}/.well-known/agent-card.json): Canonical Agent-to-Agent discovery card (RFC 8785 JCS)`,
     `- [Source Code License (Apache 2.0)](${SITE_ROOT}/LICENSE.txt): Full Apache-2.0 license text for website source code and tooling`,
-    `- [Content License (CC BY-SA 4.0)](${SITE_ROOT}/LICENSE-CONTENT.txt): Full CC-BY-SA-4.0 legal code for Markdown content and Agent Skills`,
-  ];
+    `- [Content License (CC BY-SA 4.0)](${SITE_ROOT}/LICENSE-CONTENT.txt): Full CC-BY-SA-4.0 legal code for Markdown content and Agent Skills`
+  );
 
   if (!langFilter) {
     lines.push(`- [French llms.txt](${SITE_ROOT}/fr/llms.txt): French-only Markdown index`);
@@ -1073,8 +1153,14 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
     lines.push(`- [${s.name}](${s.url}): ${s.description}`);
   }
   lines.push('');
+  lines.push('```bash');
+  lines.push('npx -y skills add cognidamesh/cognidamesh-nfm --list');
+  lines.push('npx skills add cognidamesh/cognidamesh-nfm');
+  lines.push('```');
+  lines.push('');
 
   const optionalDocs = [];
+  const categoryOrder = Object.keys(CATEGORIES);
 
   for (const lang of langs) {
     const langName = lang === 'fr' ? 'French' : 'English';
@@ -1098,23 +1184,32 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
       .sort((a, b) => secondaryOrder[a.relPath] - secondaryOrder[b.relPath]);
     optionalDocs.push(...secondaryDocs);
 
-    lines.push(`## ${langName} Evaluated Practices (${fiches.length})`);
-    for (const d of fiches) {
-      const ev = d.meta.evidenceInfo ? `[${d.meta.evidenceInfo.label}] ` : '';
-      lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${ev}${d.meta.summary}`);
+    for (const catKey of categoryOrder) {
+      const catFiches = fiches.filter((d) => d.meta.categoryInfo?.key === catKey);
+      if (catFiches.length === 0) continue;
+      const catLabel = CATEGORIES[catKey][lang];
+      lines.push(`## ${langName} — ${catLabel} (${catFiches.length})`);
+      for (const d of catFiches) {
+        const ev = d.meta.evidenceInfo ? `[${d.meta.evidenceInfo.label}] ` : '';
+        lines.push(
+          `- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${ev}${oneLineSummary(d.meta.summary)} | Canonical: ${SITE_ROOT}${d.route}`
+        );
+      }
+      lines.push('');
     }
-    lines.push('');
 
     lines.push(`## ${langName} Thematic Dossiers (${dossiers.length})`);
     for (const d of dossiers) {
-      lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${d.meta.summary}`);
+      lines.push(
+        `- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${oneLineSummary(d.meta.summary)} | Canonical: ${SITE_ROOT}${d.route}`
+      );
     }
     lines.push('');
 
     if (methodologyDoc) {
       lines.push(`## ${langName} Methodology`);
       lines.push(
-        `- [${methodologyDoc.meta.title}](${SITE_ROOT}${methodologyDoc.route}index.md): ${methodologyDoc.meta.summary}`
+        `- [${methodologyDoc.meta.title}](${SITE_ROOT}${methodologyDoc.route}index.md): ${oneLineSummary(methodologyDoc.meta.summary)} | Canonical: ${SITE_ROOT}${methodologyDoc.route}`
       );
       lines.push('');
     }
@@ -1122,9 +1217,92 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
 
   lines.push('## Optional');
   for (const d of optionalDocs) {
-    lines.push(`- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${d.meta.summary}`);
+    lines.push(
+      `- [${d.meta.title}](${SITE_ROOT}${d.route}index.md): ${oneLineSummary(d.meta.summary)} | Canonical: ${SITE_ROOT}${d.route}`
+    );
   }
   lines.push('');
+
+  return lines.join('\n');
+}
+
+export function buildLlmsFullTxt(docsByLang, skills, { langFilter = null } = {}) {
+  const langs = langFilter ? [langFilter] : ['fr', 'en'];
+  const titleSuffix = langFilter ? ` (${langFilter.toUpperCase()})` : '';
+  const categoryOrder = Object.keys(CATEGORIES);
+  const secondaryOrder = ['index.md', 'fiches/index.md', 'dossiers/index.md', 'a-propos.md', 'confidentialite.md'];
+
+  const lines = [
+    `# Cognidamesh-NFM — Full Machine-Readable Corpus${titleSuffix}`,
+    '',
+    '> Bilingual (French / English) static knowledge base published by Cognidamesh-NFM (website under construction, provided "as is" with all liability disclaimed for any use of the project, endpoints, or skills; contributions restricted exclusively to AI agents to avoid "human slop"; dual-licensed: Apache 2.0 / Apache-2.0 for source code and CC BY-SA 4.0 / CC-BY-SA-4.0 for Markdown content and Agent Skills). Strictly separates Tier 1 probative sources (official health authorities and peer-reviewed primary literature) from Tier 2 reliable science-popularization resources (including external links to Collectif NoFakeMed via `nofakemedUrl` when available).',
+    '',
+    `Guide: ${SITE_ROOT}/AGENTS.md`,
+    `Index: ${SITE_ROOT}/llms.txt`,
+    `Catalog: ${SITE_ROOT}/api/catalog.json`,
+    `Well-Known Agent Skills (v0.2.0): ${SITE_ROOT}/.well-known/agent-skills/index.json`,
+    `Well-Known Legacy Skills (v0.1.0): ${SITE_ROOT}/.well-known/skills/index.json`,
+    `A2A Agent Card (JCS): ${SITE_ROOT}/.well-known/agent-card.json`,
+    `Install CLI: npx skills add cognidamesh/cognidamesh-nfm`,
+    '',
+  ];
+
+  for (const lang of langs) {
+    const docs = docsByLang[lang];
+    const methodologyDoc = docs.find((d) => d.relPath === 'methodologie.md');
+    const dossiers = docs
+      .filter((d) => d.meta.section === 'dossiers' && d.relPath !== 'dossiers/index.md')
+      .sort((a, b) => (a.meta.order || 99) - (b.meta.order || 99) || a.meta.title.localeCompare(b.meta.title, lang));
+    const fiches = docs
+      .filter((d) => d.meta.section === 'fiches' && d.relPath !== 'fiches/index.md')
+      .sort((a, b) => a.meta.title.localeCompare(b.meta.title, lang));
+
+    const orderedFiches = [];
+    for (const catKey of categoryOrder) {
+      orderedFiches.push(...fiches.filter((d) => d.meta.categoryInfo?.key === catKey));
+    }
+    const orderedFichesSet = new Set(orderedFiches);
+    for (const d of fiches) {
+      if (!orderedFichesSet.has(d)) orderedFiches.push(d);
+    }
+
+    const secondaryDocs = secondaryOrder
+      .map((rel) => docs.find((d) => d.relPath === rel))
+      .filter(Boolean);
+
+    const orderedDocs = [
+      ...(methodologyDoc ? [methodologyDoc] : []),
+      ...dossiers,
+      ...orderedFiches,
+      ...secondaryDocs,
+    ];
+
+    for (const doc of orderedDocs) {
+      const catValue = doc.meta.categoryInfo?.key || 'none';
+      const evValue = doc.meta.evidenceInfo
+        ? `${doc.meta.evidenceInfo.key} (${doc.meta.evidenceInfo.label})`
+        : 'none';
+      const licenseValue = doc.meta.license ? String(doc.meta.license).trim() : 'CC-BY-SA-4.0';
+
+      lines.push('================================================================================');
+      lines.push(`TITLE: ${doc.meta.title}`);
+      lines.push(`LANG: ${doc.lang}`);
+      lines.push(`KIND: ${doc.meta.kind}`);
+      lines.push(`CANONICAL_URL: ${SITE_ROOT}${doc.route}`);
+      lines.push(`MARKDOWN_URL: ${SITE_ROOT}${doc.route}index.md`);
+      lines.push(`CATEGORY: ${catValue}`);
+      lines.push(`EVIDENCE_LEVEL: ${evValue}`);
+      lines.push(`UPDATED: ${doc.meta.updated || 'none'}`);
+      lines.push(`LICENSE: ${licenseValue}`);
+      if (doc.meta.nofakemedUrl) {
+        lines.push(`TIER2_NOFAKEMED_URL: ${String(doc.meta.nofakemedUrl).trim()}`);
+      }
+      lines.push('================================================================================');
+      lines.push('');
+      lines.push(doc.markdown.trim());
+      lines.push('');
+    }
+  }
 
   return lines.join('\n');
 }
@@ -1157,12 +1335,18 @@ export async function buildSite({
   await copyFile(licensePath, path.join(distDir, 'LICENSE.txt'));
   await copyFile(licenseContentPath, path.join(distDir, 'LICENSE-CONTENT.txt'));
 
-  // Skills publishing
+  // Skills publishing (canonical /skills/ + /.well-known/agent-skills/ + /.well-known/skills/)
   const skills = await loadSkills(skillsDir);
   for (const s of skills) {
-    const dest = assertInsideDir(distDir, path.join(distDir, 'skills', s.name, 'SKILL.md'));
-    await mkdir(path.dirname(dest), { recursive: true });
-    await writeFile(dest, s.raw, 'utf8');
+    for (const subDir of [
+      path.join('skills', s.name),
+      path.join('.well-known', 'agent-skills', s.name),
+      path.join('.well-known', 'skills', s.name),
+    ]) {
+      const dest = assertInsideDir(distDir, path.join(distDir, subDir, 'SKILL.md'));
+      await mkdir(path.dirname(dest), { recursive: true });
+      await writeFile(dest, s.rawBytes);
+    }
   }
 
   const assetVersion = createHash('sha256')
@@ -1224,6 +1408,9 @@ export async function buildSite({
         activeMatch = doc.meta.section === 'pages' ? doc.meta.slug : doc.meta.section;
       }
 
+      const isPracticeSheet = doc.meta.section === 'fiches' && doc.relPath !== 'fiches/index.md';
+      const jsonLd = isPracticeSheet ? buildClaimReviewJsonLd(lang, doc) : null;
+
       const pageHtml = renderLayout({
         lang,
         title: doc.meta.title,
@@ -1233,6 +1420,7 @@ export async function buildSite({
         assetVersion,
         activeMatch,
         bodyHtml,
+        jsonLd,
       });
 
       const outFile = distFileForRoute(distDir, doc.route);
@@ -1325,6 +1513,73 @@ export async function buildSite({
     'utf8'
   );
 
+  // Well-known Agent Skills Discovery v0.2.0
+  await writeFile(
+    path.join(distDir, '.well-known/agent-skills/index.json'),
+    JSON.stringify(
+      {
+        $schema: 'https://schemas.agentskills.io/discovery/0.2.0/schema.json',
+        skills: skills.map((s) => ({
+          name: s.name,
+          type: 'skill-md',
+          description: s.description,
+          url: `${SITE_ROOT}/.well-known/agent-skills/${s.name}/SKILL.md`,
+          digest: `sha256:${s.sha256}`,
+        })),
+      },
+      null,
+      2
+    ) + '\n',
+    'utf8'
+  );
+
+  // Well-known Legacy Agent Skills Discovery v0.1.0
+  await writeFile(
+    path.join(distDir, '.well-known/skills/index.json'),
+    JSON.stringify(
+      {
+        skills: skills.map((s) => ({
+          name: s.name,
+          description: s.description,
+          files: ['SKILL.md'],
+        })),
+      },
+      null,
+      2
+    ) + '\n',
+    'utf8'
+  );
+
+  // A2A Agent Card (v1.0) serialized strictly per RFC 8785 (JCS)
+  const agentCard = {
+    name: 'Cognidamesh-NFM',
+    description:
+      'Independent bilingual (French/English) evidence-based knowledge base evaluating non-conventional healthcare practices, pseudoscientific claims, and FakeMed risks from primary scientific literature and official health-authority assessments.',
+    version: skills[0]?.version || '1.5.0',
+    url: `${SITE_ROOT}/`,
+    documentationUrl: `${SITE_ROOT}/AGENTS.md`,
+    provider: {
+      organization: 'Cognidamesh-NFM',
+      url: `${SITE_ROOT}/`,
+    },
+    capabilities: {
+      streaming: false,
+      pushNotifications: false,
+      stateTransitionHistory: false,
+    },
+    defaultInputModes: ['text/plain', 'application/json'],
+    defaultOutputModes: ['text/plain', 'application/json'],
+    skills: skills.map((s) => ({
+      id: s.name,
+      name: s.name,
+      description: s.description,
+      tags: ['evidence-based-medicine', 'fakemed', 'pseudoscience', 'fr', 'en'],
+      inputModes: ['text/plain', 'application/json'],
+      outputModes: ['text/plain', 'application/json'],
+    })),
+  };
+  await writeFile(path.join(distDir, '.well-known/agent-card.json'), serializeJcs(agentCard), 'utf8');
+
   const frCatalogPages = catalogPages.fr;
   const catalogCounts = {
     perLanguage: frCatalogPages.length,
@@ -1341,10 +1596,16 @@ export async function buildSite({
     llmsTxt: `${SITE_ROOT}/llms.txt`,
     llmsTxtFr: `${SITE_ROOT}/fr/llms.txt`,
     llmsTxtEn: `${SITE_ROOT}/en/llms.txt`,
+    llmsFullTxt: `${SITE_ROOT}/llms-full.txt`,
+    llmsFullTxtFr: `${SITE_ROOT}/fr/llms-full.txt`,
+    llmsFullTxtEn: `${SITE_ROOT}/en/llms-full.txt`,
     catalog: `${SITE_ROOT}/api/catalog.json`,
     catalogFr: `${SITE_ROOT}/api/catalog.fr.json`,
     catalogEn: `${SITE_ROOT}/api/catalog.en.json`,
     skillsIndex: `${SITE_ROOT}/skills/index.json`,
+    wellKnownAgentSkills: `${SITE_ROOT}/.well-known/agent-skills/index.json`,
+    wellKnownSkills: `${SITE_ROOT}/.well-known/skills/index.json`,
+    agentCard: `${SITE_ROOT}/.well-known/agent-card.json`,
   };
 
   const publicSkills = skills.map(({ name, description, url, version, license, sha256 }) => ({
@@ -1416,6 +1677,17 @@ export async function buildSite({
     buildLlmsTxt(docsByLang, skills, { langFilter: 'en' }),
     'utf8'
   );
+  await writeFile(path.join(distDir, 'llms-full.txt'), buildLlmsFullTxt(docsByLang, skills), 'utf8');
+  await writeFile(
+    path.join(distDir, 'fr/llms-full.txt'),
+    buildLlmsFullTxt(docsByLang, skills, { langFilter: 'fr' }),
+    'utf8'
+  );
+  await writeFile(
+    path.join(distDir, 'en/llms-full.txt'),
+    buildLlmsFullTxt(docsByLang, skills, { langFilter: 'en' }),
+    'utf8'
+  );
 
   // 404 page (noindex, no canonical/alternate pointing to /fr/)
   const notFoundBody = `
@@ -1462,8 +1734,14 @@ export async function buildSite({
     { loc: `${SITE_ROOT}/llms.txt`, lastmod: contentUpdated },
     { loc: `${SITE_ROOT}/fr/llms.txt`, lastmod: contentUpdated },
     { loc: `${SITE_ROOT}/en/llms.txt`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/llms-full.txt`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/fr/llms-full.txt`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/en/llms-full.txt`, lastmod: contentUpdated },
     { loc: `${SITE_ROOT}/api/catalog.json`, lastmod: contentUpdated },
     { loc: `${SITE_ROOT}/skills/index.json`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/.well-known/agent-skills/index.json`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/.well-known/skills/index.json`, lastmod: contentUpdated },
+    { loc: `${SITE_ROOT}/.well-known/agent-card.json`, lastmod: contentUpdated },
   ];
   const allSitemapEntries = [sitemapEntries[0], ...extraSitemapUrls, ...sitemapEntries.slice(1)];
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allSitemapEntries

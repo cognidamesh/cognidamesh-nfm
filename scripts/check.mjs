@@ -10,7 +10,10 @@ import {
   REQUIRED_CORE_FILES,
   SECTIONS,
   SITE_ROOT,
+  resolveCategory,
+  resolveEvidenceLevel,
 } from '../src/lib/taxonomies.mjs';
+import { serializeJcs } from '../src/lib/jcs.mjs';
 import { assertSafeSegment, parseFrontmatter } from '../src/lib/markdown.mjs';
 
 const CONTENT_DIR = path.resolve('content');
@@ -325,6 +328,13 @@ export function runChecks() {
     'CONTENT-SCHEMA.md',
     '.gitignore',
     'Makefile',
+    '.claude-plugin/marketplace.json',
+    '.claude-plugin/plugin.json',
+    '.cursor-plugin/plugin.json',
+    '.zenodo.json',
+    'gemini-extension.json',
+    'skills.json',
+    'llms-install.md',
     ...walk(path.resolve('src')).map((f) => path.join('src', f)),
     ...walk(path.resolve('scripts')).map((f) => path.join('scripts', f)),
     ...walk(QA_DIR, null, QA_DIR, ['node_modules', '.git', 'results']).map((f) =>
@@ -417,10 +427,25 @@ export function runChecks() {
 
   // 3. AI Agent guide & Skills source checks (dynamic discovery + Agent Skills contract)
   assert(existsSync('AGENTS.md'), 'Missing root AGENTS.md');
+  assert(!existsSync('SKILL.md'), 'Forbidden root ./SKILL.md detected — skills must stay under skills/<id>/SKILL.md');
   assert(
     !existsSync(LEGACY_AGENT_GUIDE_FILE),
     `Unexpected legacy root ${LEGACY_AGENT_GUIDE_FILE} — renamed to AGENTS.md`
   );
+  for (const manifestFile of [
+    '.claude-plugin/marketplace.json',
+    '.claude-plugin/plugin.json',
+    '.cursor-plugin/plugin.json',
+    '.zenodo.json',
+    'gemini-extension.json',
+    'skills.json',
+    'llms-install.md',
+  ]) {
+    assert(existsSync(manifestFile), `Missing root multi-agent manifest ${manifestFile}`);
+    if (manifestFile.endsWith('.json')) {
+      JSON.parse(readFileSync(manifestFile, 'utf8'));
+    }
+  }
   const skillDirs = readdirSync(SKILLS_DIR, { withFileTypes: true })
     .filter((e) => e.isDirectory())
     .map((e) => e.name)
@@ -429,6 +454,7 @@ export function runChecks() {
     skillDirs.length >= MIN_SKILL_COUNT,
     `Expected at least ${MIN_SKILL_COUNT} skills, found ${skillDirs.length}`
   );
+  const skillMetaByName = new Map();
   for (const name of skillDirs) {
     assertSafeSegment(name, 'skill directory');
     assert(name.length <= 64, `Skill name exceeds 64 chars: ${name}`);
@@ -455,7 +481,20 @@ export function runChecks() {
       `Skill frontmatter "license" must be "CC-BY-SA-4.0" in ${skillPath}, got "${parsed.data.license}"`
     );
     assertNoLegacyAmbiguousSourceWording(raw, skillPath);
+    skillMetaByName.set(name, {
+      name,
+      description: parsed.data.description.trim(),
+      version: parsed.data.metadata.version.trim(),
+      sha256: sha256File(skillPath),
+      bytes: readFileSync(skillPath),
+    });
   }
+  const rootSkillsJson = JSON.parse(readFileSync('skills.json', 'utf8'));
+  const listedRootSkills = (rootSkillsJson?.skills?.[0]?.skills || []).slice().sort();
+  assert(
+    JSON.stringify(listedRootSkills) === JSON.stringify(skillDirs),
+    `skills.json skill list mismatch: got ${JSON.stringify(listedRootSkills)}, expected ${JSON.stringify(skillDirs)}`
+  );
   for (const coreFile of ['AGENTS.md', 'build.mjs', 'CONTENT-SCHEMA.md']) {
     assertNoLegacyAmbiguousSourceWording(readFileSync(coreFile, 'utf8'), coreFile);
   }
@@ -536,6 +575,7 @@ export function runChecks() {
   );
 
   const expectedNoFakeMedBySlug = new Map();
+  const expectedSheetMetaByKey = new Map();
 
   for (const rel of frFiles) {
     const parsedByLang = {};
@@ -600,6 +640,19 @@ export function runChecks() {
             `Missing required frontmatter "nofakemedUrl" on practice sheet ${lang}/${rel}`
           );
         }
+        expectedSheetMetaByKey.set(`${lang}:${expectedSlug}`, {
+          lang,
+          slug: expectedSlug,
+          title: parsed.data.title.trim(),
+          summary: String(parsed.data.summary || '').replace(/\s+/g, ' ').trim(),
+          updated: updatedStr,
+          claimReviewed:
+            typeof parsed.data.claimReviewed === 'string' && parsed.data.claimReviewed.trim()
+              ? parsed.data.claimReviewed.trim()
+              : null,
+          categoryInfo: resolveCategory(parsed.data.category, lang),
+          evidenceInfo: resolveEvidenceLevel(parsed.data.evidenceLevel, lang),
+        });
         if (parsed.data.nofakemedUrl !== undefined) {
           assert(
             typeof parsed.data.nofakemedUrl === 'string' && parsed.data.nofakemedUrl.trim().length > 0,
@@ -700,10 +753,16 @@ export function runChecks() {
     'llms.txt',
     'fr/llms.txt',
     'en/llms.txt',
+    'llms-full.txt',
+    'fr/llms-full.txt',
+    'en/llms-full.txt',
     'api/catalog.json',
     'api/catalog.fr.json',
     'api/catalog.en.json',
     'skills/index.json',
+    '.well-known/agent-skills/index.json',
+    '.well-known/skills/index.json',
+    '.well-known/agent-card.json',
     'assets/style.css',
     'assets/app.js',
     'assets/logo.svg',
@@ -776,6 +835,101 @@ export function runChecks() {
       `skills/index.json sha256 mismatch for ${s.name}`
     );
   }
+
+  // Validate .well-known/agent-skills/index.json (RFC v0.2.0)
+  const wkV2Json = JSON.parse(readFileSync(path.join(DIST_DIR, '.well-known/agent-skills/index.json'), 'utf8'));
+  assert(
+    wkV2Json.$schema === 'https://schemas.agentskills.io/discovery/0.2.0/schema.json',
+    '.well-known/agent-skills/index.json invalid $schema'
+  );
+  assert(
+    Array.isArray(wkV2Json.skills) && wkV2Json.skills.length === skillDirs.length,
+    `.well-known/agent-skills/index.json must list ${skillDirs.length} skills`
+  );
+  assert(
+    JSON.stringify(wkV2Json.skills.map((s) => s.name).sort()) === JSON.stringify(skillDirs),
+    '.well-known/agent-skills/index.json skill names mismatch'
+  );
+  for (const s of wkV2Json.skills) {
+    const meta = skillMetaByName.get(s.name);
+    assert(meta, `Unknown skill in .well-known/agent-skills/index.json: ${s.name}`);
+    assert(s.type === 'skill-md', `.well-known/agent-skills/index.json ${s.name} type must be "skill-md"`);
+    assert(s.description === meta.description, `.well-known/agent-skills/index.json ${s.name} description mismatch`);
+    assert(
+      s.url === `${SITE_ROOT}/.well-known/agent-skills/${s.name}/SKILL.md`,
+      `.well-known/agent-skills/index.json ${s.name} url mismatch: ${s.url}`
+    );
+    assert(
+      s.digest === `sha256:${meta.sha256}`,
+      `.well-known/agent-skills/index.json ${s.name} digest mismatch: got ${s.digest}, expected sha256:${meta.sha256}`
+    );
+    const distWkV2Skill = path.join(DIST_DIR, '.well-known/agent-skills', s.name, 'SKILL.md');
+    assert(existsSync(distWkV2Skill), `Missing ${distWkV2Skill}`);
+    assert(
+      Buffer.compare(meta.bytes, readFileSync(distWkV2Skill)) === 0,
+      `dist/.well-known/agent-skills/${s.name}/SKILL.md byte mismatch with source`
+    );
+  }
+
+  // Validate .well-known/skills/index.json (v0.1.0 backward-compatible)
+  const wkV1Json = JSON.parse(readFileSync(path.join(DIST_DIR, '.well-known/skills/index.json'), 'utf8'));
+  assert(wkV1Json.$schema === undefined, '.well-known/skills/index.json (v0.1.0) must not declare v0.2.0 $schema');
+  assert(
+    Array.isArray(wkV1Json.skills) && wkV1Json.skills.length === skillDirs.length,
+    `.well-known/skills/index.json must list ${skillDirs.length} skills`
+  );
+  assert(
+    JSON.stringify(wkV1Json.skills.map((s) => s.name).sort()) === JSON.stringify(skillDirs),
+    '.well-known/skills/index.json skill names mismatch'
+  );
+  for (const s of wkV1Json.skills) {
+    const meta = skillMetaByName.get(s.name);
+    assert(meta, `Unknown skill in .well-known/skills/index.json: ${s.name}`);
+    assert(s.description === meta.description, `.well-known/skills/index.json ${s.name} description mismatch`);
+    assert(
+      Array.isArray(s.files) && s.files.length === 1 && s.files[0] === 'SKILL.md',
+      `.well-known/skills/index.json ${s.name} files must be ["SKILL.md"]`
+    );
+    const distWkV1Skill = path.join(DIST_DIR, '.well-known/skills', s.name, 'SKILL.md');
+    assert(existsSync(distWkV1Skill), `Missing ${distWkV1Skill}`);
+    assert(
+      Buffer.compare(meta.bytes, readFileSync(distWkV1Skill)) === 0,
+      `dist/.well-known/skills/${s.name}/SKILL.md byte mismatch with source`
+    );
+  }
+
+  // Validate .well-known/agent-card.json (A2A v1.0 + RFC 8785 JCS)
+  const agentCardRaw = readFileSync(path.join(DIST_DIR, '.well-known/agent-card.json'), 'utf8');
+  const agentCard = JSON.parse(agentCardRaw);
+  assert(
+    agentCardRaw === serializeJcs(agentCard),
+    'dist/.well-known/agent-card.json is not strictly canonicalized per RFC 8785 (JCS)'
+  );
+  assert(agentCard.name === 'Cognidamesh-NFM', 'agent-card.json name must be Cognidamesh-NFM');
+  assert(
+    typeof agentCard.description === 'string' && agentCard.description.length > 30,
+    'agent-card.json missing description'
+  );
+  assert(typeof agentCard.version === 'string' && agentCard.version.length > 0, 'agent-card.json missing version');
+  assert(agentCard.url === `${SITE_ROOT}/`, `agent-card.json url must be ${SITE_ROOT}/`);
+  assert(agentCard.capabilities && typeof agentCard.capabilities === 'object', 'agent-card.json missing capabilities');
+  assert(
+    Array.isArray(agentCard.defaultInputModes) &&
+      agentCard.defaultInputModes.includes('text/plain') &&
+      agentCard.defaultInputModes.includes('application/json'),
+    'agent-card.json defaultInputModes must include text/plain and application/json'
+  );
+  assert(
+    Array.isArray(agentCard.defaultOutputModes) &&
+      agentCard.defaultOutputModes.includes('text/plain') &&
+      agentCard.defaultOutputModes.includes('application/json'),
+    'agent-card.json defaultOutputModes must include text/plain and application/json'
+  );
+  assert(
+    Array.isArray(agentCard.skills) &&
+      JSON.stringify(agentCard.skills.map((s) => s.name).sort()) === JSON.stringify(skillDirs),
+    'agent-card.json skills must match the 3 canonical skill identifiers'
+  );
 
   const catalogJson = JSON.parse(readFileSync(path.join(DIST_DIR, 'api/catalog.json'), 'utf8'));
   assert(catalogJson.project === 'Cognidamesh-NFM', 'api/catalog.json project must be Cognidamesh-NFM');
@@ -852,6 +1006,9 @@ export function runChecks() {
   const llmsTxt = readFileSync(path.join(DIST_DIR, 'llms.txt'), 'utf8');
   const llmsTxtFr = readFileSync(path.join(DIST_DIR, 'fr/llms.txt'), 'utf8');
   const llmsTxtEn = readFileSync(path.join(DIST_DIR, 'en/llms.txt'), 'utf8');
+  const llmsFullTxt = readFileSync(path.join(DIST_DIR, 'llms-full.txt'), 'utf8');
+  const llmsFullTxtFr = readFileSync(path.join(DIST_DIR, 'fr/llms-full.txt'), 'utf8');
+  const llmsFullTxtEn = readFileSync(path.join(DIST_DIR, 'en/llms-full.txt'), 'utf8');
 
   for (const lang of ['fr', 'en']) {
     for (const page of catalogJson.pages[lang]) {
@@ -863,10 +1020,63 @@ export function runChecks() {
     agentGuideText.includes('FORCE_UPDATE') && agentGuideText.includes('[ -L '),
     'AGENTS.md missing safe install guardrails (FORCE_UPDATE / symlink check)'
   );
+  for (const tok of [
+    '/.well-known/agent-skills/index.json',
+    '/.well-known/skills/index.json',
+    '/.well-known/agent-card.json',
+    '/llms-full.txt',
+    '.claude-plugin/plugin.json',
+    '.cursor-plugin/plugin.json',
+    'gemini-extension.json',
+    'skills.json',
+    'llms-install.md',
+    '.zenodo.json',
+  ]) {
+    assert(agentGuideText.includes(tok), `AGENTS.md missing Lot 1/2 reference "${tok}"`);
+  }
 
   validateLlmsTxtFormat(llmsTxt, 'dist/llms.txt', [...catalogJson.pages.fr, ...catalogJson.pages.en]);
   validateLlmsTxtFormat(llmsTxtFr, 'dist/fr/llms.txt', catalogJson.pages.fr);
   validateLlmsTxtFormat(llmsTxtEn, 'dist/en/llms.txt', catalogJson.pages.en);
+
+  for (const [label, txt, langsExpected] of [
+    ['dist/llms.txt', llmsTxt, ['fr', 'en']],
+    ['dist/fr/llms.txt', llmsTxtFr, ['fr']],
+    ['dist/en/llms.txt', llmsTxtEn, ['en']],
+  ]) {
+    for (const marker of [
+      'npx skills add cognidamesh/cognidamesh-nfm',
+      `${SITE_ROOT}/llms-full.txt`,
+      `${SITE_ROOT}/.well-known/agent-skills/index.json`,
+      `${SITE_ROOT}/.well-known/skills/index.json`,
+      `${SITE_ROOT}/.well-known/agent-card.json`,
+      '| Canonical: https://nfm.cognidamesh.org/',
+    ]) {
+      assert(txt.includes(marker), `${label} missing enriched marker "${marker}"`);
+    }
+    for (const lang of langsExpected) {
+      for (const catKey of CANONICAL_CATEGORIES) {
+        assert(
+          txt.includes(CATEGORIES[catKey][lang]),
+          `${label} missing category heading "${CATEGORIES[catKey][lang]}"`
+        );
+      }
+    }
+  }
+
+  for (const [label, txt, expectedPages] of [
+    ['dist/llms-full.txt', llmsFullTxt, [...catalogJson.pages.fr, ...catalogJson.pages.en]],
+    ['dist/fr/llms-full.txt', llmsFullTxtFr, catalogJson.pages.fr],
+    ['dist/en/llms-full.txt', llmsFullTxtEn, catalogJson.pages.en],
+  ]) {
+    assert(txt.startsWith('# '), `${label} must start with H1`);
+    assert(txt.includes('\n> '), `${label} must include summary blockquote`);
+    for (const page of expectedPages) {
+      assert(txt.includes(`TITLE: ${page.title}`), `${label} missing TITLE: ${page.title}`);
+      assert(txt.includes(`CANONICAL_URL: ${page.url}`), `${label} missing CANONICAL_URL: ${page.url}`);
+      assert(txt.includes(`MARKDOWN_URL: ${page.markdownUrl}`), `${label} missing MARKDOWN_URL: ${page.markdownUrl}`);
+    }
+  }
 
   for (const [label, txt] of [
     ['README.md', readFileSync('README.md', 'utf8')],
@@ -874,6 +1084,9 @@ export function runChecks() {
     ['dist/llms.txt', llmsTxt],
     ['dist/fr/llms.txt', llmsTxtFr],
     ['dist/en/llms.txt', llmsTxtEn],
+    ['dist/llms-full.txt', llmsFullTxt],
+    ['dist/fr/llms-full.txt', llmsFullTxtFr],
+    ['dist/en/llms-full.txt', llmsFullTxtEn],
   ]) {
     assert(/under construction/i.test(txt), `${label} missing under-construction notice`);
     assert(/liability/i.test(txt), `${label} missing liability disclaimer`);
@@ -1101,10 +1314,78 @@ export function runChecks() {
     assert(!/\sstyle="/i.test(html), `Inline style attribute detected in dist/${relHtml}`);
 
     for (const sMatch of html.matchAll(/<script\b([^>]*)>/gi)) {
+      const attrs = sMatch[1].trim();
+      const isAllowedAssetScript = /\bsrc="\/assets\//.test(attrs);
+      const isPassiveJsonLd = attrs === 'type="application/ld+json"';
       assert(
-        /\bsrc="\/assets\//.test(sMatch[1]),
+        isAllowedAssetScript || isPassiveJsonLd,
         `Unexpected inline or non-local <script> in dist/${relHtml}: ${sMatch[0]}`
       );
+    }
+
+    const ldJsonBlocks = Array.from(
+      html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+      (m) => m[1]
+    );
+    if (ficheMatch) {
+      const [, fLang, fSlug] = ficheMatch;
+      const meta = expectedSheetMetaByKey.get(`${fLang}:${fSlug}`);
+      assert(meta, `Missing sheet metadata for ${fLang}:${fSlug}`);
+      assert(
+        ldJsonBlocks.length === 1,
+        `Expected exactly 1 JSON-LD ClaimReview block in dist/${relHtml}, found ${ldJsonBlocks.length}`
+      );
+      assert(
+        !ldJsonBlocks[0].includes('<'),
+        `Unescaped "<" detected inside JSON-LD script block in dist/${relHtml}`
+      );
+      const cr = JSON.parse(ldJsonBlocks[0]);
+      const expectedUrl = `${SITE_ROOT}/${fLang}/fiches/${fSlug}/`;
+      const expectedClaim =
+        meta.claimReviewed ||
+        (fLang === 'fr'
+          ? `La pratique « ${meta.title} » présente une efficacité clinique spécifique démontrée par la littérature scientifique.`
+          : `The practice "${meta.title}" demonstrates specific clinical efficacy supported by scientific evidence.`);
+      assert(cr['@context'] === 'https://schema.org', `Invalid @context in ${relHtml}`);
+      assert(cr['@type'] === 'ClaimReview', `Invalid @type in ${relHtml}`);
+      assert(cr['@id'] === `${expectedUrl}#claimreview`, `Invalid @id in ${relHtml}`);
+      assert(cr.url === expectedUrl, `Invalid ClaimReview url in ${relHtml}`);
+      assert(cr.inLanguage === fLang, `Invalid ClaimReview inLanguage in ${relHtml}`);
+      assert(cr.datePublished === meta.updated, `Invalid ClaimReview datePublished in ${relHtml}`);
+      assert(cr.dateModified === meta.updated, `Invalid ClaimReview dateModified in ${relHtml}`);
+      assert(cr.license === 'https://creativecommons.org/licenses/by-sa/4.0/', `Invalid license in ${relHtml}`);
+      assert(
+        cr.author?.['@type'] === 'Organization' &&
+          cr.author?.name === 'Cognidamesh-NFM' &&
+          cr.author?.url === `${SITE_ROOT}/${fLang}/a-propos/`,
+        `Invalid ClaimReview author in ${relHtml}`
+      );
+      assert(cr.claimReviewed === expectedClaim, `Invalid claimReviewed in ${relHtml}`);
+      assert(
+        cr.itemReviewed?.['@type'] === 'Claim' &&
+          cr.itemReviewed?.name === expectedClaim &&
+          cr.itemReviewed?.about?.['@type'] === 'Thing' &&
+          cr.itemReviewed?.about?.name === meta.title &&
+          cr.itemReviewed?.about?.description === meta.categoryInfo.label,
+        `Invalid ClaimReview itemReviewed in ${relHtml}`
+      );
+      assert(
+        cr.reviewRating?.['@type'] === 'Rating' &&
+          cr.reviewRating?.ratingValue === 5 - meta.evidenceInfo.rank &&
+          cr.reviewRating?.bestRating === 4 &&
+          cr.reviewRating?.worstRating === 1 &&
+          cr.reviewRating?.alternateName === meta.evidenceInfo.label &&
+          cr.reviewRating?.ratingExplanation === meta.summary,
+        `Invalid ClaimReview reviewRating in ${relHtml}`
+      );
+      assert(cr.reviewBody === meta.summary, `Invalid ClaimReview reviewBody in ${relHtml}`);
+      assert(cr.isBasedOn === `${SITE_ROOT}/${fLang}/methodologie/`, `Invalid ClaimReview isBasedOn in ${relHtml}`);
+    } else {
+      assert(
+        ldJsonBlocks.length === 0,
+        `Unexpected JSON-LD block on non-fiche page dist/${relHtml}`
+      );
+      assert(!html.includes('"ClaimReview"'), `Unexpected ClaimReview reference in dist/${relHtml}`);
     }
 
     // Unique <nav> aria-labels per page

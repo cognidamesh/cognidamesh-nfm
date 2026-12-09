@@ -21,17 +21,21 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 | Resource | URL | Format | Purpose |
 |---|---|---|---|
 | Agent guide | `https://nfm.cognidamesh.org/AGENTS.md` (lowercase mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
-| LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes |
+| LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes grouped by category, with one-line summaries and CLI install command |
+| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 33 practice sheets, and core pages |
 | Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` (compact single-language: `/api/catalog.fr.json`, `/api/catalog.en.json`) | JSON | Structured catalog (`slug`, `kind`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `summary`, `keywords`, `updated`, `readingTime`, `author`, `license`, `order`, `url`, `markdownUrl`, plus optional `nofakemedUrl` on practice sheets when a verified Collectif NoFakeMed page exists), `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), taxonomies, counts, `installPrompts`, and skill checksums |
 | Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
 | Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata, `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), versions, `sha256` checksums, and URLs of downloadable Agent Skills |
+| Well-Known Skills (RFC v0.2.0) | `https://nfm.cognidamesh.org/.well-known/agent-skills/index.json` | JSON | Standard RFC v0.2.0 Agent Skills discovery index (`type: "skill-md"`, `sha256:<hex>` digests, and skill URLs under `/.well-known/agent-skills/<id>/SKILL.md`) |
+| Well-Known Skills (v0.1.0) | `https://nfm.cognidamesh.org/.well-known/skills/index.json` | JSON | Backward-compatible v0.1.0 discovery index serving `/.well-known/skills/<id>/SKILL.md` |
+| A2A Agent Card (v1.0) | `https://nfm.cognidamesh.org/.well-known/agent-card.json` | JSON (RFC 8785 JCS) | Canonical Agent2Agent discovery card (`name`, `description`, `version`, `url`, `capabilities`, `defaultInputModes`, `defaultOutputModes`, and `skills`) |
 | Code license | `https://nfm.cognidamesh.org/LICENSE.txt` | Plain text | Full Apache License 2.0 (`Apache-2.0`) covering website source code and tooling |
 | Content license | `https://nfm.cognidamesh.org/LICENSE-CONTENT.txt` | Plain text | Full CC BY-SA 4.0 (`CC-BY-SA-4.0`) legal code covering Markdown content and Agent Skills |
 | Skill: Practice Lookup | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md` | Agent Skill (`SKILL.md`) | Query `/api/catalog.json` or `/api/catalog.{fr\|en}.json` and fetch exact practice / dossier Markdown sheets |
 | Skill: Evidence Debunk | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md` | Agent Skill (`SKILL.md`) | Evidence-based, respectful 5-step debunking workflow grounded in Cognidamesh-NFM sources |
 | Skill: Perinatal Check | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md` | Agent Skill (`SKILL.md`) | Fact-checking pregnancy, breastfeeding, and infant claims using the perinatal dossier and related practice sheets |
 
-HTML pages also advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`.
+HTML pages also advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`, and evaluated practice sheets (`/{fr|en}/fiches/<slug>/`) embed passive `<script type="application/ld+json">` `https://schema.org/ClaimReview` metadata.
 
 ## 3. Rules for AI Agents Using This Source
 
@@ -66,8 +70,9 @@ AI agents installing skills from `https://nfm.cognidamesh.org/skills/` should fo
 Requires Node.js `>= 22.20.0`:
 
 ```bash
-# Discover available skills without installing
+# Discover available skills without installing (GitHub repository or well-known HTTPS origin)
 npx -y skills add cognidamesh/cognidamesh-nfm --list
+npx -y skills@latest add https://nfm.cognidamesh.org --list
 
 # Global install (all Cognidamesh-NFM skills)
 npx skills add cognidamesh/cognidamesh-nfm
@@ -77,6 +82,16 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup
 npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-debunk
 npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-check
 ```
+
+### Multi-Agent Ecosystem Manifests (Repository Root)
+
+For automatic discovery across coding-agent ecosystems without creating a root `SKILL.md` file, the repository exposes:
+
+- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` — Claude Code plugin and marketplace manifests (`/plugin marketplace add cognidamesh/cognidamesh-nfm`).
+- `.cursor-plugin/plugin.json` — Cursor plugin manifest pointing to `./skills/`.
+- `gemini-extension.json` — Gemini CLI extension manifest referencing `AGENTS.md`.
+- `skills.json` and `llms-install.md` — Skills.sh IDE discovery and Cline/IDE installation guide.
+- `.zenodo.json` — Zenodo archival metadata aligned with dual licensing (`Apache-2.0` / `CC-BY-SA-4.0`).
 
 ### Safe install command (shell-capable agents)
 

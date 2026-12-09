@@ -24,12 +24,16 @@ function copyWorkspaceToTemp(repoRoot, tmpRoot) {
     'README.md',
     '.gitignore',
     'Makefile',
+    '.zenodo.json',
+    'gemini-extension.json',
+    'skills.json',
+    'llms-install.md',
   ];
   for (const f of files) {
     const src = path.join(repoRoot, f);
     if (existsSync(src)) cpSync(src, path.join(tmpRoot, f));
   }
-  for (const dir of ['.github', 'src', 'scripts', 'skills', 'content', 'dist']) {
+  for (const dir of ['.github', '.claude-plugin', '.cursor-plugin', 'src', 'scripts', 'skills', 'content', 'dist']) {
     const src = path.join(repoRoot, dir);
     if (existsSync(src)) cpSync(src, path.join(tmpRoot, dir), { recursive: true });
   }

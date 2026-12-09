@@ -105,13 +105,17 @@ export async function startStaticServer(distDir = DIST_DIR) {
         res.writeHead(404, {
           'Content-Type': 'text/html; charset=utf-8',
           'Content-Length': String(body.length),
+          'Access-Control-Allow-Origin': '*',
           'Cache-Control': 'no-store',
         });
         if (method === 'HEAD') res.end();
         else res.end(body);
         return;
       }
-      res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.writeHead(404, {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Access-Control-Allow-Origin': '*',
+      });
       res.end('Not Found\n');
       return;
     }
@@ -120,6 +124,7 @@ export async function startStaticServer(distDir = DIST_DIR) {
     res.writeHead(200, {
       'Content-Type': contentTypeFor(fileToServe),
       'Content-Length': String(body.length),
+      'Access-Control-Allow-Origin': '*',
       'Cache-Control': 'no-store',
     });
     if (method === 'HEAD') res.end();

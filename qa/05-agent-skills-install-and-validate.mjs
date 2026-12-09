@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
-import { spawn } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
   appendFileSync,
@@ -40,6 +40,25 @@ function runBashAsync(script, env, timeoutMs = 15000) {
   });
 }
 
+function runExecAsync(cmd, args, { cwd, env, timeoutMs = 60000 }) {
+  return new Promise((resolve, reject) => {
+    execFile(cmd, args, { cwd, env, timeout: timeoutMs }, (err, stdout, stderr) => {
+      if (err && typeof err.code !== 'number') {
+        reject(err);
+        return;
+      }
+      resolve({
+        status: err ? err.code : 0,
+        stdout: stdout || '',
+        stderr: stderr || '',
+      });
+    });
+  });
+}
+
+function stripAnsi(str) {
+  return String(str || '').replace(/\x1b\[[0-9;]*m/g, '');
+}
 function extractInstallScriptFromAgentMd(agentMd) {
   const sectionIdx = agentMd.indexOf('### Safe install command');
   assert.ok(sectionIdx !== -1, 'Missing "### Safe install command" section in AGENTS.md');
@@ -209,6 +228,55 @@ export default {
         assert.match(symRes.stderr, /symlink/i, 'Expected symlink refusal message');
 
         return 'Non-écrasement (FORCE_UPDATE=0), backup (FORCE_UPDATE=1) et blocage symlink vérifiés';
+      },
+    },
+    {
+      id: 'skills-cli-local-and-http-discovery',
+      title: 'Vérifier la découverte via npx skills (dépôt local "." et serveur HTTP local /.well-known/)',
+      manual: {
+        description: 'Exécuter npx skills add . --list et npx skills@latest add <baseUrl> --list.',
+        commands: (baseUrl) => [
+          'npx -y skills add . --list',
+          `npx -y skills@latest add ${baseUrl} --list`,
+        ],
+        expected: [
+          'Code de sortie 0 pour les deux commandes',
+          'Les 3 identifiants exacts (cognidamesh-nfm-debunk, cognidamesh-nfm-lookup, cognidamesh-nfm-perinatal-check) sont retournés',
+        ],
+      },
+      async run(ctx) {
+        const expectedSkills = [
+          'cognidamesh-nfm-debunk',
+          'cognidamesh-nfm-lookup',
+          'cognidamesh-nfm-perinatal-check',
+        ];
+        const cliEnv = { ...process.env, CI: '1', NO_COLOR: '1', DISABLE_TELEMETRY: '1' };
+
+        const localRes = await runExecAsync('npx', ['-y', 'skills', 'add', '.', '--list'], {
+          cwd: ctx.repoRoot,
+          env: cliEnv,
+        });
+        const localOut = stripAnsi(`${localRes.stdout}\n${localRes.stderr}`);
+        assert.equal(localRes.status, 0, `npx skills add . --list failed (${localRes.status}): ${localOut}`);
+        for (const name of expectedSkills) {
+          assert.equal(localOut.includes(name), true, `Local CLI --list missing skill ${name}:\n${localOut}`);
+        }
+
+        const httpRes = await runExecAsync(
+          'npx',
+          ['-y', 'skills@latest', 'add', ctx.baseUrl, '--list'],
+          {
+            cwd: ctx.repoRoot,
+            env: cliEnv,
+          }
+        );
+        const httpOut = stripAnsi(`${httpRes.stdout}\n${httpRes.stderr}`);
+        assert.equal(httpRes.status, 0, `npx skills@latest add ${ctx.baseUrl} --list failed (${httpRes.status}): ${httpOut}`);
+        for (const name of expectedSkills) {
+          assert.equal(httpOut.includes(name), true, `HTTP well-known CLI --list missing skill ${name}:\n${httpOut}`);
+        }
+
+        return 'npx skills add . --list et npx skills@latest add http://127.0.0.1:<port> --list retournent les 3 skills';
       },
     },
   ],

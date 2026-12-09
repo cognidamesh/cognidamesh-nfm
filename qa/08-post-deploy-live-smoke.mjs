@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { serializeJcs } from '../src/lib/jcs.mjs';
 import { parseFrontmatter } from '../src/lib/markdown.mjs';
 import { DEFAULT_LIVE_URL, fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
 
@@ -136,28 +138,91 @@ export default {
     },
     {
       id: 'live-next-release-parity',
-      title: 'Comparer les ajouts de la release locale non encore poussée (/fr|en/llms.txt, catalog.{fr,en}.json, sha256, installPrompts)',
+      title: 'Comparer les ajouts de la release locale non encore poussée (Lot 1 & Lot 2 : .well-known/*, llms-full.txt, ClaimReview, CORS/MIME)',
       manual: {
-        description: 'Vérifier si la production sert déjà les ajouts locaux ou signaler les différences attendues avant git push (utiliser --strict après déploiement).',
+        description: 'Vérifier si la production sert déjà les ajouts locaux (Lots 1 & 2) ou signaler les différences attendues avant git push (utiliser --strict après déploiement).',
         commands: (baseUrl) => [
-          `for p in /fr/llms.txt /en/llms.txt /api/catalog.fr.json /api/catalog.en.json; do printf "%-26s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `for p in /fr/llms.txt /en/llms.txt /api/catalog.fr.json /api/catalog.en.json /llms-full.txt /fr/llms-full.txt /en/llms-full.txt /.well-known/agent-skills/index.json /.well-known/skills/index.json /.well-known/agent-card.json; do printf "%-38s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
         ],
         expected: [
-          'Avant push : différences signalées explicitement en avertissement (404 sur endpoints v1.1, counts.fiches < 33, champs schemaVersion/installPrompts/sha256 absents)',
-          'Après déploiement (mode --strict) : HTTP 200, counts.fiches >= 33 et 0 écart',
+          'Avant push : différences signalées explicitement en avertissement (404 sur endpoints Lot 2, etc.)',
+          'Après déploiement (mode --strict) : HTTP 200, CORS *, MIME exacts, SHA-256 /.well-known/*, A2A JCS et JSON-LD ClaimReview valides',
         ],
       },
       async run(ctx) {
         const warnings = [];
-        for (const pathItem of [
-          '/fr/llms.txt',
-          '/en/llms.txt',
-          '/api/catalog.fr.json',
-          '/api/catalog.en.json',
-        ]) {
+        const checkEndpoint = async (pathItem, expectedMime) => {
           const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, pathItem));
           if (res.status !== 200) {
             warnings.push(`${pathItem} -> HTTP ${res.status} (pending deploy)`);
+            return null;
+          }
+          if (res.headers.get('access-control-allow-origin') !== '*') {
+            warnings.push(`${pathItem} missing CORS Access-Control-Allow-Origin: *`);
+          }
+          const ct = (res.headers.get('content-type') || '').toLowerCase();
+          if (expectedMime === 'json' && ct !== 'application/json' && ct !== 'application/json; charset=utf-8') {
+            warnings.push(`${pathItem} unexpected MIME: ${ct}`);
+          } else if (expectedMime === 'text' && ct !== 'text/plain; charset=utf-8') {
+            warnings.push(`${pathItem} unexpected MIME: ${ct}`);
+          }
+          return res;
+        };
+
+        for (const pathItem of [
+          '/fr/llms.txt',
+          '/en/llms.txt',
+          '/llms-full.txt',
+          '/fr/llms-full.txt',
+          '/en/llms-full.txt',
+        ]) {
+          await checkEndpoint(pathItem, 'text');
+        }
+        for (const pathItem of ['/api/catalog.fr.json', '/api/catalog.en.json']) {
+          await checkEndpoint(pathItem, 'json');
+        }
+
+        const wkV2Res = await checkEndpoint('/.well-known/agent-skills/index.json', 'json');
+        if (wkV2Res) {
+          const wkV2 = await wkV2Res.json();
+          for (const s of wkV2.skills || []) {
+            const skRes = await fetchWithTimeout(
+              joinUrl(ctx.baseUrl, `/.well-known/agent-skills/${s.name}/SKILL.md`)
+            );
+            if (skRes.status !== 200) {
+              warnings.push(`/.well-known/agent-skills/${s.name}/SKILL.md -> HTTP ${skRes.status}`);
+            } else {
+              const rawBytes = Buffer.from(await skRes.arrayBuffer());
+              const actualDigest = `sha256:${createHash('sha256').update(rawBytes).digest('hex')}`;
+              if (s.digest !== actualDigest) {
+                warnings.push(`/.well-known/agent-skills/${s.name}/SKILL.md digest mismatch`);
+              }
+            }
+          }
+        }
+
+        await checkEndpoint('/.well-known/skills/index.json', 'json');
+
+        const cardRes = await checkEndpoint('/.well-known/agent-card.json', 'json');
+        if (cardRes) {
+          const cardRaw = await cardRes.text();
+          try {
+            const cardObj = JSON.parse(cardRaw);
+            if (cardRaw !== serializeJcs(cardObj)) {
+              warnings.push('/.well-known/agent-card.json is not strictly RFC 8785 JCS canonical');
+            }
+          } catch {
+            warnings.push('/.well-known/agent-card.json invalid JSON');
+          }
+        }
+
+        for (const sheetRoute of ['/fr/fiches/homeopathie/', '/en/fiches/emdr/']) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, sheetRoute));
+          if (res.status === 200) {
+            const html = await res.text();
+            if (!html.includes('application/ld+json') || !html.includes('ClaimReview')) {
+              warnings.push(`${sheetRoute} missing JSON-LD ClaimReview (pending deploy)`);
+            }
           }
         }
 

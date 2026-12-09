@@ -442,10 +442,11 @@ async function suiteSkillsContractAndSync(record) {
   record(
     'skill-routing-cues',
     lookupDesc.includes('placebo/nocebo') &&
-      lookupDesc.includes('do not use') &&
+      (lookupDesc.includes('do not use') || lookupDesc.includes('exclude')) &&
+      lookupDesc.includes('cognidamesh-nfm-debunk') &&
       debunkDesc.includes('placebo') &&
       debunkDesc.includes('cognidamesh-nfm-perinatal-check') &&
-      perinatalDesc.includes('do not use for routine conventional'),
+      /(?:do not use for|exclude)\s+routine conventional/.test(perinatalDesc),
     'routing cues verified'
   );
 
