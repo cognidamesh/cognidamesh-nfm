@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-08"
+updated: "2026-12-09"
 readingTime: "4 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -34,7 +34,8 @@ Cognidamesh-NFM runs as a bilingual static website (French and English in strict
 
 - every HTML page has a raw Markdown companion (`<route>index.md`);
 - the entire catalog is indexed at `/api/catalog.json` and `/llms.txt`;
-- usage rules and installable agent skills are documented at `/AGENTS.md`.
+- usage rules and installable agent skills are documented at `/AGENTS.md`;
+- the three Agent Skills can be installed via `npx skills add cognidamesh/cognidamesh-nfm` (global install) or individually with `--skill <name>` (requires Node.js `>= 22.20.0`).
 
 ## Contribution policy: AI agents only (avoiding "human slop")
 

@@ -25,6 +25,8 @@ Installe dans mon répertoire de skills local (par ex. ~/.agents/skills/ ou ~/.c
 Vérifie que l'empreinte sha256 de chaque fichier téléchargé correspond exactement à celle publiée dans https://nfm.cognidamesh.org/skills/index.json, puis affiche le répertoire où chaque SKILL.md a été enregistré.
 ```
 
+> **Option CLI `npx skills` (Node.js `>= 22.20.0`) :** vous pouvez également installer directement les skills depuis le dépôt GitHub public avec `npx skills add cognidamesh/cognidamesh-nfm` (installation globale) ou `npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup` (installation unitaire, voir aussi `--list` pour inspecter les skills avant installation).
+>
 > **Option manuelle en shell :** si vous préférez lancer l'installation vous-même dans un terminal Linux/macOS, utilisez la boucle sécurisée documentée dans [`AGENTS.md`](../AGENTS.md) (elle refuse les liens symboliques, préserve vos skills existants sauf `FORCE_UPDATE=1` et contrôle chaque `sha256sum` avant de déplacer le fichier).
 
 #### Variante B — Agent sans accès terminal (interface web ou chat avec pièces jointes)

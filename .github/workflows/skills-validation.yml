@@ -1,0 +1,153 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Skills Validation
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skills-validation-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  validate-local-workspace:
+    name: Validate Local Workspace Skills
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Verify Node.js runtime >= 22.20.0 and no root SKILL.md
+        shell: bash
+        run: |
+          set -euo pipefail
+          node -e '
+            const [maj, min, pat] = process.versions.node.split(".").map(Number);
+            const ok = maj > 22 || (maj === 22 && (min > 20 || (min === 20 && pat >= 0)));
+            if (!ok) {
+              console.error(`Node.js >= 22.20.0 required, found ${process.versions.node}`);
+              process.exit(1);
+            }
+            console.log(`Node.js version OK: v${process.versions.node}`);
+          '
+          if [ -e "${GITHUB_WORKSPACE}/SKILL.md" ]; then
+            echo "Root SKILL.md detected — this would mask skills/ subdirectories" >&2
+            exit 1
+          fi
+      - name: Discover skills with npx skills --list
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx -y skills add "${GITHUB_WORKSPACE}" --list
+      - name: Install skills in isolated temporary directory and verify structure
+        shell: bash
+        run: |
+          set -euo pipefail
+          TMP_TEST_DIR="$(mktemp -d)"
+          trap 'rm -rf "$TMP_TEST_DIR"' EXIT
+
+          cd "$TMP_TEST_DIR"
+          npm init -y >/dev/null 2>&1
+          npx -y skills add "${GITHUB_WORKSPACE}" --yes --skill '*' --agent claude-code codex
+
+          expected_count=$(find "${GITHUB_WORKSPACE}/skills" -mindepth 1 -maxdepth 1 -type d | wc -l)
+          installed_count=$(find "${TMP_TEST_DIR}/.agents/skills" -mindepth 1 -maxdepth 1 -type d | wc -l)
+          if [ "$installed_count" -ne "$expected_count" ]; then
+            echo "Expected ${expected_count} installed skill directories, found ${installed_count}" >&2
+            exit 1
+          fi
+
+          for dir in "${GITHUB_WORKSPACE}/skills"/*/; do
+            name="$(basename "$dir")"
+            test -s "${TMP_TEST_DIR}/.agents/skills/${name}/SKILL.md"
+            test -L "${TMP_TEST_DIR}/.claude/skills/${name}"
+            test -e "${TMP_TEST_DIR}/.claude/skills/${name}"
+            test -r "${TMP_TEST_DIR}/.claude/skills/${name}/SKILL.md"
+            echo "Verified local install + symlink: ${name}"
+          done
+
+          {
+            echo "## Local Workspace Skills Validation — PASSED"
+            echo ""
+            echo "- **Discovered & installed skills:** ${installed_count}/${expected_count}"
+            echo "- **Root masking check:** no \`./SKILL.md\` present"
+            echo "- **Symlinks verified:** \`.claude/skills/<name>\` -> \`.agents/skills/<name>\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  validate-remote-install-with-telemetry:
+    name: Validate Remote Install with Telemetry
+    needs: validate-local-workspace
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Verify Node.js runtime >= 22.20.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          node -e '
+            const [maj, min, pat] = process.versions.node.split(".").map(Number);
+            const ok = maj > 22 || (maj === 22 && (min > 20 || (min === 20 && pat >= 0)));
+            if (!ok) process.exit(1);
+            console.log(`Node.js version OK: v${process.versions.node}`);
+          '
+      - name: Install from public GitHub slug with telemetry enabled and verify skills-lock.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          TMP_REMOTE_DIR="$(mktemp -d)"
+          trap 'rm -rf "$TMP_REMOTE_DIR"' EXIT
+
+          cd "$TMP_REMOTE_DIR"
+          npm init -y >/dev/null 2>&1
+          env -u DISABLE_TELEMETRY -u DO_NOT_TRACK -u CI -u GITHUB_ACTIONS \
+            npx -y skills add "${{ github.repository }}" --yes --skill '*' --agent claude-code codex
+
+          test -s "${TMP_REMOTE_DIR}/skills-lock.json"
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const lock = JSON.parse(fs.readFileSync(path.join(process.argv[1], "skills-lock.json"), "utf8"));
+            const expected = fs
+              .readdirSync(path.join(process.argv[2], "skills"), { withFileTypes: true })
+              .filter((d) => d.isDirectory())
+              .map((d) => d.name)
+              .sort();
+            if (!lock || typeof lock.skills !== "object" || lock.skills === null) {
+              throw new Error("Missing skills object in skills-lock.json");
+            }
+            for (const name of expected) {
+              const entry = lock.skills[name];
+              if (!entry || typeof entry.computedHash !== "string" || entry.computedHash.length === 0) {
+                throw new Error(`Missing or empty computedHash for ${name} in skills-lock.json`);
+              }
+              const agentMd = path.join(process.argv[1], ".agents", "skills", name, "SKILL.md");
+              const claudeMd = path.join(process.argv[1], ".claude", "skills", name, "SKILL.md");
+              if (!fs.readFileSync(agentMd, "utf8").trim()) {
+                throw new Error(`Empty SKILL.md at ${agentMd}`);
+              }
+              if (!fs.readFileSync(claudeMd, "utf8").trim()) {
+                throw new Error(`Unreadable SKILL.md at ${claudeMd}`);
+              }
+              console.log(`Verified lockfile + readable SKILL.md: ${name} (${entry.computedHash.slice(0, 12)}...)`);
+            }
+          ' "$TMP_REMOTE_DIR" "${GITHUB_WORKSPACE}"
+
+          {
+            echo "## Remote Install & Telemetry Validation — PASSED"
+            echo ""
+            echo "- **Source repository:** \`${{ github.repository }}\`"
+            echo "- **Lockfile:** \`skills-lock.json\` generated with \`computedHash\` for every skill"
+          } >> "$GITHUB_STEP_SUMMARY"

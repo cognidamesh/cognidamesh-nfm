@@ -104,6 +104,19 @@ const UI = {
     copyFailure: 'Copie automatique indisponible : le texte du prompt a été sélectionné pour copie manuelle.',
     promptNote:
       'Si votre agent ne peut pas exécuter de commandes ou accéder au Web directement, joignez les fichiers AGENTS.md et SKILL.md téléchargés ci-dessus.',
+    cliTitle: 'Installation via le CLI Agent Skills (Node.js >= 22.20.0)',
+    cliHelp:
+      'Installez les {n} skills en une commande ou individuellement depuis le dépôt GitHub public :',
+    cliCommands: `# Lister les skills disponibles
+npx -y skills add cognidamesh/cognidamesh-nfm --list
+
+# Installation globale (toutes les skills)
+npx skills add cognidamesh/cognidamesh-nfm
+
+# Installation unitaire
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-debunk
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-check`,
     skillDescriptions: {
       'cognidamesh-nfm-lookup':
         'Interroge /api/catalog.json (ou /api/catalog.fr.json) et charge les fiches pratiques, dossiers (périnatalité, placebo/nocebo) et la méthodologie en Markdown exact.',
@@ -236,6 +249,19 @@ const UI = {
     copyFailure: 'Automatic copy unavailable: the prompt text has been selected for manual copying.',
     promptNote:
       'If your agent cannot run shell commands or fetch URLs directly, download AGENTS.md and the SKILL.md files above and attach them to your prompt.',
+    cliTitle: 'Install via the Agent Skills CLI (Node.js >= 22.20.0)',
+    cliHelp:
+      'Install all {n} skills at once or pick a single skill from the public GitHub repository:',
+    cliCommands: `# List available skills
+npx -y skills add cognidamesh/cognidamesh-nfm --list
+
+# Global installation (all skills)
+npx skills add cognidamesh/cognidamesh-nfm
+
+# Single-skill installation
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-debunk
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-check`,
     skillDescriptions: {},
     filterSearchLabel: 'Search by name or keyword',
     filterPlaceholder: 'E.g. acupuncture, naturopathy, homeopathy, EMDR…',
@@ -517,6 +543,11 @@ function renderAgentSkillsSection(lang, skills, installPrompt) {
       </div>
       <p id="copy-status" class="copy-status" role="status" aria-live="polite" data-success="${escapeHtml(t.copySuccess)}" data-failure="${escapeHtml(t.copyFailure)}"></p>
       <p class="prompt-note">${escapeHtml(t.promptNote)}</p>
+    </div>
+    <div class="prompt-panel">
+      <h3>${escapeHtml(t.cliTitle)}</h3>
+      <p class="prompt-help">${escapeHtml(t.cliHelp.replace('{n}', String(skills.length)))}</p>
+      <pre class="bootstrap-prompt" tabindex="0" role="region" aria-label="${escapeHtml(t.cliTitle)}"><code id="cli-install-commands">${escapeHtml(t.cliCommands)}</code></pre>
     </div>
   </section>`;
 }

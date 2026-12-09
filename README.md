@@ -27,7 +27,7 @@ Every localized page under `content/fr/` has an exact 1:1 counterpart under `con
 | [`recipes/README.md`](recipes/README.md) | Step-by-step pedagogical Markdown guides (`01` through `06`) with copy-paste prompts to install and use the 3 Cognidamesh-NFM Agent Skills (compatible with Claude Code, Codex, Hermes, OpenCode, Cursor, or attachment-capable assistants). |
 | [`qa/README.md`](qa/README.md) | Technical QA suite (`01` through `08` + `scripts/run-qa.mjs`) for automated/manual local verification and post-deploy live smoke checks (strictly separate from user-facing guides in `recipes/`). |
 | [`Makefile`](Makefile) | Task shortcuts for builds, checks, evaluations, QA suites, and live smoke checks (`make help`). |
-| `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, and `live-monitor.yml`. |
+| `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, `live-monitor.yml`, and `skills-validation.yml`. |
 
 ## Quick Start & Commands
 
@@ -111,13 +111,31 @@ The production deployment at `https://nfm.cognidamesh.org/` serves dedicated ent
 - Raw Markdown per page: `https://nfm.cognidamesh.org/<route>index.md` (plus `/index.md` at root)
 - Optional browser WebMCP read-only tools registered by `src/app.js` on `document.modelContext` and `navigator.modelContext`: `search_cognidamesh_nfm`, `list_cognidamesh_nfm_skills`, and `get_install_prompt`
 
+### Installing Agent Skills via CLI (`npx skills`)
+
+Requires Node.js `>= 22.20.0`. Discover available skills, install all skills at once, or install a single skill from the public GitHub repository:
+
+```bash
+# List available skills without installing
+npx -y skills add cognidamesh/cognidamesh-nfm --list
+
+# Global installation (all Cognidamesh-NFM skills)
+npx skills add cognidamesh/cognidamesh-nfm
+
+# Individual skill installation
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-debunk
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-check
+```
+
 ## GitHub Actions & Reading CI Statuses
 
-Three workflows under `.github/workflows/` validate every change, deploy to GitHub Pages, and monitor the live site.
+Four workflows under `.github/workflows/` validate every change, validate Agent Skills discovery and installation, deploy to GitHub Pages, and monitor the live site.
 
 | Workflow | File | Triggers | Jobs & Checks | Artifacts & Summary |
 |---|---|---|---|---|
 | **CI** | `.github/workflows/ci.yml` | `push`, `pull_request`, `workflow_dispatch` | `Build & Check` (`build`, `check`), `Deterministic Evals` (`eval`), `Local QA Suite (01..07)` (`test:qa`), `Security & Hygiene` (`npm ci --ignore-scripts`, `package-lock.json` v3+/HTTPS/SHA check, `npm audit --audit-level=high`, `--scaffold-only`, PyYAML syntax check) | Job summaries plus `evals-report` and `qa-report` (14-day retention) |
+| **Skills Validation** | `.github/workflows/skills-validation.yml` | `pull_request`, `push` to `main`, `workflow_dispatch` | `validate-local-workspace` (`npx -y skills add "$GITHUB_WORKSPACE" --list` + isolated install and skill count verification) and `validate-remote-install-with-telemetry` (post-PR/push remote install from `${{ github.repository }}` with `skills-lock.json` hash checks) | Job summary with discovered skills and lockfile verification |
 | **Deploy website to GitHub Pages** | `.github/workflows/pages.yml` | `push` to `main`, `workflow_dispatch` | `Build, Check, Eval & Test QA` (gates deployment), `Deploy to GitHub Pages`, `Verify Live Deployment` (runs QA `08-post-deploy-live-smoke --strict` up to 5 attempts, 15s apart) | Live verification summary plus `pages-verify-live-report` (14-day retention) |
 | **Live Production Monitor** | `.github/workflows/live-monitor.yml` | Weekly schedule (Mondays at 07:17 UTC) and `workflow_dispatch` (optional `strict` boolean, default `false`) | `Live Smoke Check` (executes QA `08-post-deploy-live-smoke` up to 2 times, 10s apart; passes `--strict` only when `strict` input is `true`) | Live monitor summary plus `live-monitor-report` (30-day retention) |
 

@@ -61,6 +61,23 @@ AI agents installing skills from `https://nfm.cognidamesh.org/skills/` should fo
   - `~/.claude/skills/cognidamesh-nfm-debunk/SKILL.md`
   - `~/.claude/skills/cognidamesh-nfm-perinatal-check/SKILL.md`
 
+### Quick install via the Agent Skills CLI (`npx skills`)
+
+Requires Node.js `>= 22.20.0`:
+
+```bash
+# Discover available skills without installing
+npx -y skills add cognidamesh/cognidamesh-nfm --list
+
+# Global install (all Cognidamesh-NFM skills)
+npx skills add cognidamesh/cognidamesh-nfm
+
+# Single-skill install
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-lookup
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-debunk
+npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-check
+```
+
 ### Safe install command (shell-capable agents)
 
 ```bash
