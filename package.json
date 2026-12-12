@@ -16,7 +16,9 @@
     "eval:llm": "node scripts/run-evals.mjs --live",
     "eval:ab": "node scripts/run-evals.mjs --ab",
     "qa": "node scripts/run-qa.mjs",
-    "test:qa": "node scripts/run-qa.mjs --all"
+    "test:qa": "node scripts/run-qa.mjs --all",
+    "hf:export": "node scripts/export-hf-dataset.mjs",
+    "hf:publish": "bash scripts/publish-hf-dataset.sh"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.hf-dataset/
 evals/results/
 qa/results/
 .DS_Store

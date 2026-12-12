@@ -34,8 +34,9 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 | Skill: Practice Lookup | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md` | Agent Skill (`SKILL.md`) | Query `/api/catalog.json` or `/api/catalog.{fr\|en}.json` and fetch exact practice / dossier Markdown sheets |
 | Skill: Evidence Debunk | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md` | Agent Skill (`SKILL.md`) | Evidence-based, respectful 5-step debunking workflow grounded in Cognidamesh-NFM sources |
 | Skill: Perinatal Check | `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md` | Agent Skill (`SKILL.md`) | Fact-checking pregnancy, breastfeeding, and infant claims using the perinatal dossier and related practice sheets |
+| Hugging Face dataset | `https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm` | Parquet + Dataset Card | Bilingual Arrow/Parquet mirror of all practice sheets and dossiers (`default`, `fiches`, `dossiers` configs; `CC-BY-SA-4.0`) |
 
-HTML pages also advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`, and evaluated practice sheets (`/{fr|en}/fiches/<slug>/`) embed passive `<script type="application/ld+json">` `https://schema.org/ClaimReview` metadata.
+HTML pages also advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`, and evaluated practice sheets (`/{fr|en}/fiches/<slug>/`) embed passive `<script type="application/ld+json">` `https://schema.org/ClaimReview` metadata. For local dataset export and Hub synchronization, the repository provides `make hf-export` (`scripts/export-hf-dataset.mjs` + `scripts/build-hf-parquet.py`) and `make hf-publish` (`scripts/publish-hf-dataset.sh`).
 
 ## 3. Rules for AI Agents Using This Source
 

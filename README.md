@@ -22,12 +22,12 @@ Every localized page under `content/fr/` has an exact 1:1 counterpart under `con
 | `src/` | Static stylesheet (`style.css`), client JavaScript (`app.js` for practice filtering, AI prompt copy, and optional WebMCP read-only tools), SVG brand assets (`src/assets/`), and shared parser/taxonomy modules (`src/lib/markdown.mjs`, `src/lib/taxonomies.mjs`). |
 | `build.mjs` | Static site generator (`gray-matter`, `marked`) writing HTML pages, raw `<route>index.md` mirrors, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/`, `/LICENSE.txt`, `/LICENSE-CONTENT.txt`, `sitemap.xml`, `robots.txt`, `404.html`, and `CNAME` to `dist/`. |
 | [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT), [`NOTICE`](NOTICE) | Dual-licensing legal texts and boundary notice: full Apache License 2.0 (`Apache-2.0`) for source code (`LICENSE`, published as `/LICENSE.txt`), full CC BY-SA 4.0 legal code (`CC-BY-SA-4.0`) for Markdown content & Agent Skills (`LICENSE-CONTENT`, published as `/LICENSE-CONTENT.txt`), and scope notice (`NOTICE`). |
-| `scripts/` | Automation entry points: `check.mjs` (JS syntax, public hygiene, FR/EN parity, schema, broken-link, accessibility, and security checks), `run-evals.mjs`, and `run-qa.mjs`. |
+| `scripts/` | Automation entry points: `check.mjs` (JS syntax, public hygiene, FR/EN parity, schema, broken-link, accessibility, and security checks), `run-evals.mjs`, `run-qa.mjs`, `export-hf-dataset.mjs`, `build-hf-parquet.py`, and `publish-hf-dataset.sh`. |
 | [`evals/README.md`](evals/README.md) | Evaluation guide and `evals/datasets/` inventory covering deterministic verification suites, A/B skill evaluation (`--ab`), and opt-in live LLM checks. |
 | [`recipes/README.md`](recipes/README.md) | Step-by-step pedagogical Markdown guides (`01` through `06`) with copy-paste prompts to install and use the 3 Cognidamesh-NFM Agent Skills (compatible with Claude Code, Codex, Hermes, OpenCode, Cursor, or attachment-capable assistants). |
 | [`qa/README.md`](qa/README.md) | Technical QA suite (`01` through `08` + `scripts/run-qa.mjs`) for automated/manual local verification and post-deploy live smoke checks (strictly separate from user-facing guides in `recipes/`). |
 | [`Makefile`](Makefile) | Task shortcuts for builds, checks, evaluations, QA suites, and live smoke checks (`make help`). |
-| `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, `live-monitor.yml`, and `skills-validation.yml`. |
+| `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, `live-monitor.yml`, `skills-validation.yml`, and `sync-hf-dataset.yml`. |
 
 ## Quick Start & Commands
 
@@ -60,6 +60,8 @@ npm run eval:ab         # Opt-in 3-arm A/B evaluation comparing baseline vs RAG 
 npm run test:qa         # Run automated local QA scenarios 01..07 on an ephemeral HTTP server
 npm run qa -- --list
 npm run qa -- 02 --manual
+npm run hf:export       # Export bilingual Hugging Face Parquet dataset into .hf-dataset/
+npm run hf:publish      # Build, export, and publish dataset to Hugging Face Hub
 ```
 
 To verify source hygiene and JS syntax before any content is built:
@@ -82,7 +84,17 @@ make qa-02 MANUAL=1
 make smoke-live
 make smoke-live STRICT=1
 make qa-all             # Runs build + check + eval + test-qa
+make hf-export          # Export Hugging Face Parquet bundle into .hf-dataset/
+make hf-publish         # Build, export, and sync dataset to Hugging Face Hub
 ```
+
+### Hugging Face Dataset (`cognidamesh/cognidamesh-nfm`)
+
+All bilingual evaluated practice sheets and thematic dossiers are also exported as an Apache Arrow / Parquet dataset on Hugging Face: [`https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm`](https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm) (configs: `default` → `data/all.parquet`, `fiches` → `data/fiches-{fr,en}.parquet`, `dossiers` → `data/dossiers-{fr,en}.parquet`, `CC-BY-SA-4.0` content license).
+
+- Generate the staging bundle locally into `.hf-dataset/` (requires `uv` for PyArrow conversion, kept outside `dist/` and ignored by Git): `make hf-export`
+- Preview publication commands without modifying Hugging Face: `bash scripts/publish-hf-dataset.sh --dry-run`
+- Publish to Hugging Face Hub via authenticated `hf` CLI: `make hf-publish`
 
 See [`recipes/README.md`](recipes/README.md) for user-facing step-by-step Agent Skill guides and copy-paste prompts, [`evals/README.md`](evals/README.md) for evaluation suites, and [`qa/README.md`](qa/README.md) for the technical QA scenarios and full manual walkthroughs (`recipes/` is exclusively educational Markdown guides, whereas `qa/` holds the verification scripts and smoke tests).
 
@@ -130,13 +142,14 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
 
 ## GitHub Actions & Reading CI Statuses
 
-Four workflows under `.github/workflows/` validate every change, validate Agent Skills discovery and installation, deploy to GitHub Pages, and monitor the live site.
+Five workflows under `.github/workflows/` validate every change, validate Agent Skills discovery and installation, deploy to GitHub Pages, synchronize the Hugging Face dataset, and monitor the live site.
 
 | Workflow | File | Triggers | Jobs & Checks | Artifacts & Summary |
 |---|---|---|---|---|
 | **CI** | `.github/workflows/ci.yml` | `push`, `pull_request`, `workflow_dispatch` | `Build & Check` (`build`, `check`), `Deterministic Evals` (`eval`), `Local QA Suite (01..07)` (`test:qa`), `Security & Hygiene` (`npm ci --ignore-scripts`, `package-lock.json` v3+/HTTPS/SHA check, `npm audit --audit-level=high`, `--scaffold-only`, PyYAML syntax check) | Job summaries plus `evals-report` and `qa-report` (14-day retention) |
 | **Skills Validation** | `.github/workflows/skills-validation.yml` | `pull_request`, `push` to `main`, `workflow_dispatch` | `validate-local-workspace` (`npx -y skills add "$GITHUB_WORKSPACE" --list` + isolated install and skill count verification) and `validate-remote-install-with-telemetry` (post-PR/push remote install from `${{ github.repository }}` with `skills-lock.json` hash checks) | Job summary with discovered skills and lockfile verification |
 | **Deploy website to GitHub Pages** | `.github/workflows/pages.yml` | `push` to `main`, `workflow_dispatch` | `Build, Check, Eval & Test QA` (gates deployment), `Deploy to GitHub Pages`, `Verify Live Deployment` (runs QA `08-post-deploy-live-smoke --strict` up to 5 attempts, 15s apart) | Live verification summary plus `pages-verify-live-report` (14-day retention) |
+| **Sync Hugging Face Dataset** | `.github/workflows/sync-hf-dataset.yml` | `push` to `main` (`content/**`, HF export scripts), `workflow_dispatch` | `Export & Sync Hugging Face Dataset` (checks `secrets.HF_TOKEN`; skips cleanly with a notice if unset, otherwise builds, checks, exports Parquet splits, and publishes via `hf upload`) | Job summary notice or live Hugging Face dataset sync status |
 | **Live Production Monitor** | `.github/workflows/live-monitor.yml` | Weekly schedule (Mondays at 07:17 UTC) and `workflow_dispatch` (optional `strict` boolean, default `false`) | `Live Smoke Check` (executes QA `08-post-deploy-live-smoke` up to 2 times, 10s apart; passes `--strict` only when `strict` input is `true`) | Live monitor summary plus `live-monitor-report` (30-day retention) |
 
 ### How to Read a Workflow Run

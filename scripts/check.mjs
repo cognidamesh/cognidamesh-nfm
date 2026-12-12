@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
@@ -456,8 +457,27 @@ export function runChecks() {
   assert(pkgJson.license === 'Apache-2.0', `package.json "license" must be "Apache-2.0", got "${pkgJson.license}"`);
   assert(pkgJson.private === true, 'package.json "private" must remain true');
 
+  const scriptPyFiles = walk(path.resolve('scripts'))
+    .filter((f) => f.endsWith('.py'))
+    .map((f) => path.join('scripts', f));
+  const scriptShFiles = walk(path.resolve('scripts'))
+    .filter((f) => f.endsWith('.sh'))
+    .map((f) => path.join('scripts', f));
+  for (const pyFile of scriptPyFiles) {
+    execFileSync(
+      'python3',
+      ['-c', 'import ast, sys; ast.parse(open(sys.argv[1], encoding="utf-8").read(), filename=sys.argv[1])', pyFile],
+      { stdio: 'inherit' }
+    );
+  }
+  for (const shFile of scriptShFiles) {
+    execFileSync('bash', ['-n', shFile], { stdio: 'inherit' });
+  }
+
   const spdxTargets = [
     ...jsFiles,
+    ...scriptPyFiles,
+    ...scriptShFiles,
     'src/style.css',
     'Makefile',
     ...workflowFiles.map((f) => path.join('.github/workflows', f)),
@@ -1504,6 +1524,109 @@ export function runChecks() {
   console.log(
     `✓ Verified ${htmlFiles.length} built HTML pages (${checkedLinks} internal links, ${checkedAssets} assets, ${checkedAnchors} local anchors, 0 broken, a11y/security clean)`
   );
+
+  // 8. Hugging Face dataset exporter check (--jsonl-only in temp dir, never inside dist/)
+  assert(
+    !existsSync(path.join(DIST_DIR, '.hf-dataset')) && walk(DIST_DIR, '.parquet').length === 0,
+    'Hugging Face dataset artifacts must never be placed inside dist/'
+  );
+  const hfTmpDir = mkdtempSync(path.join(tmpdir(), 'nfm-hf-check-'));
+  try {
+    execFileSync(
+      'node',
+      ['scripts/export-hf-dataset.mjs', '--jsonl-only', '--out-dir', hfTmpDir],
+      { stdio: 'pipe' }
+    );
+    for (const relFile of ['README.md', 'LICENSE', 'NOTICE', 'metadata.json']) {
+      assert(existsSync(path.join(hfTmpDir, relFile)), `Missing HF export file ${relFile}`);
+      scanTextForForbidden(
+        path.join(hfTmpDir, relFile),
+        `hf-export/${relFile}`,
+        FORBIDDEN_CONTENT_LOCALHOST_PATTERNS
+      );
+    }
+    const recordsJsonlPath = path.join(hfTmpDir, 'records.jsonl');
+    assert(existsSync(recordsJsonlPath), 'Missing HF export file records.jsonl');
+    const recordsJsonlRaw = readFileSync(recordsJsonlPath, 'utf8');
+    for (const pat of FORBIDDEN_PATTERNS) {
+      assert(!pat.test(recordsJsonlRaw), `Forbidden pattern ${pat} found in hf-export/records.jsonl`);
+    }
+    for (const pat of FORBIDDEN_CONTENT_LOCALHOST_PATTERNS) {
+      assert(!pat.test(recordsJsonlRaw), `Forbidden localhost/loopback pattern ${pat} found in hf-export/records.jsonl`);
+    }
+    assert(
+      Buffer.compare(readFileSync('LICENSE-CONTENT'), readFileSync(path.join(hfTmpDir, 'LICENSE'))) === 0,
+      'HF export LICENSE does not match LICENSE-CONTENT'
+    );
+    assert(
+      Buffer.compare(readFileSync('NOTICE'), readFileSync(path.join(hfTmpDir, 'NOTICE'))) === 0,
+      'HF export NOTICE does not match NOTICE'
+    );
+
+    const hfCardRaw = readFileSync(path.join(hfTmpDir, 'README.md'), 'utf8');
+    const hfCard = parseFrontmatter(hfCardRaw, 'hf-export/README.md');
+    assert(
+      Array.isArray(hfCard.data.language) &&
+        hfCard.data.language.includes('fr') &&
+        hfCard.data.language.includes('en'),
+      'HF Dataset Card missing fr/en language metadata'
+    );
+    assert(
+      hfCard.data.license === 'cc-by-sa-4.0',
+      `HF Dataset Card license must be cc-by-sa-4.0, got ${hfCard.data.license}`
+    );
+    assert(
+      Array.isArray(hfCard.data.size_categories) && hfCard.data.size_categories.includes('n<1K'),
+      'HF Dataset Card missing size_categories n<1K'
+    );
+    const configNames = Array.isArray(hfCard.data.configs)
+      ? hfCard.data.configs.map((c) => c.config_name)
+      : [];
+    for (const reqCfg of ['default', 'fiches', 'dossiers']) {
+      assert(configNames.includes(reqCfg), `HF Dataset Card missing config "${reqCfg}"`);
+    }
+    assertNoLegacyAmbiguousSourceWording(hfCardRaw, 'hf-export/README.md');
+    assertCochraneCdsrGuardrails(hfCardRaw, 'hf-export/README.md', { strictCamOutputs: false });
+
+    const hfMeta = JSON.parse(readFileSync(path.join(hfTmpDir, 'metadata.json'), 'utf8'));
+    const expectedTotal = (ficheSlugs.length + dossierSlugs.length) * 2;
+    assert(typeof hfMeta.schemaVersion === 'string' && hfMeta.schemaVersion.length > 0, 'HF metadata missing schemaVersion');
+    assert(hfMeta.datasetId === 'cognidamesh/cognidamesh-nfm', 'HF metadata datasetId mismatch');
+    assert(hfMeta.counts?.total === expectedTotal, `HF metadata total mismatch: ${hfMeta.counts?.total} vs ${expectedTotal}`);
+    assert(
+      hfMeta.counts?.byKind?.sheet === ficheSlugs.length * 2 &&
+        hfMeta.counts?.byKind?.dossier === dossierSlugs.length * 2,
+      'HF metadata byKind counts mismatch'
+    );
+    assert(Array.isArray(hfMeta.columns) && hfMeta.columns.length === 24, 'HF metadata must declare 24 columns');
+
+    const expectedColNames = hfMeta.columns.map((c) => c.name);
+    const jsonlLines = readFileSync(path.join(hfTmpDir, 'records.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .filter(Boolean);
+    assert(jsonlLines.length === expectedTotal, `HF JSONL count mismatch: ${jsonlLines.length} vs ${expectedTotal}`);
+    for (const line of jsonlLines) {
+      const rec = JSON.parse(line);
+      assert(
+        JSON.stringify(Object.keys(rec)) === JSON.stringify(expectedColNames),
+        `HF JSONL record schema mismatch on ${rec.id}`
+      );
+      for (const reqStr of ['id', 'lang', 'kind', 'section', 'slug', 'title', 'summary', 'updated', 'reading_time', 'author', 'license', 'url', 'markdown_url', 'body_markdown', 'full_markdown', 'source_path', 'sha256']) {
+        assert(typeof rec[reqStr] === 'string' && rec[reqStr].length > 0, `HF JSONL missing ${reqStr} on ${rec.id}`);
+      }
+      assert(Array.isArray(rec.keywords), `HF JSONL keywords must be array on ${rec.id}`);
+      assert(/^[0-9a-f]{64}$/.test(rec.sha256), `HF JSONL invalid sha256 on ${rec.id}`);
+      assert(rec.source_path.startsWith('content/'), `HF JSONL invalid source_path on ${rec.id}`);
+      assertAllowedNoFakeMedUrls(rec.full_markdown, `hf-export/records.jsonl (${rec.id})`);
+      if (rec.nofakemed_url !== null) {
+        assertAllowedNoFakeMedUrls(rec.nofakemed_url, `hf-export/records.jsonl (${rec.id}.nofakemed_url)`);
+      }
+    }
+    console.log(`✓ Hugging Face dataset exporter (--jsonl-only) verified (${jsonlLines.length} records, 24 columns, Dataset Card & hygiene clean)`);
+  } finally {
+    rmSync(hfTmpDir, { recursive: true, force: true });
+  }
 }
 
 const isMain = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;

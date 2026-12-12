@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 .DEFAULT_GOAL := help
-.PHONY: help build check eval eval-ab qa-list test-qa smoke-live qa-all
+.PHONY: help build check eval eval-ab qa-list test-qa smoke-live qa-all hf-export hf-publish
 
 LIVE_URL ?= https://nfm.cognidamesh.org
 MANUAL ?=
@@ -42,3 +42,9 @@ smoke-live: ## Run post-deploy live smoke test against LIVE_URL (default https:/
 	node scripts/run-qa.mjs 08-post-deploy-live-smoke --base-url $(LIVE_URL) $(if $(STRICT),--strict,)
 
 qa-all: build check eval test-qa ## Run full local QA pipeline (build + check + eval + test-qa)
+
+hf-export: ## Export bilingual Hugging Face dataset (Parquet + Dataset Card) into .hf-dataset/
+	npm run hf:export
+
+hf-publish: ## Build, export, and publish dataset to Hugging Face Hub (cognidamesh/cognidamesh-nfm)
+	npm run hf:publish

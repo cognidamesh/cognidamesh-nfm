@@ -1,0 +1,81 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Sync Hugging Face Dataset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'scripts/export-hf-dataset.mjs'
+      - 'scripts/build-hf-parquet.py'
+      - 'scripts/publish-hf-dataset.sh'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-hf-dataset
+  cancel-in-progress: false
+
+jobs:
+  sync-hf-dataset:
+    name: Export & Sync Hugging Face Dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check HF_TOKEN secret availability
+        id: check-token
+        shell: bash
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${HF_TOKEN}" ]; then
+            echo "has_token=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::HF_TOKEN secret is not configured; skipping live Hugging Face dataset upload."
+            {
+              echo "## Sync Hugging Face Dataset — SKIPPED (No HF_TOKEN)"
+              echo ""
+              echo "- \`secrets.HF_TOKEN\` is not configured in repository settings."
+              echo "- Live upload is skipped safely while local \`make hf-publish\` handles synchronization via \`hf\` CLI."
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "has_token=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.check-token.outputs.has_token == 'true'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Setup Node.js 22
+        if: steps.check-token.outputs.has_token == 'true'
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install npm dependencies
+        if: steps.check-token.outputs.has_token == 'true'
+        run: npm ci
+
+      - name: Build static site and verify repository checks
+        if: steps.check-token.outputs.has_token == 'true'
+        run: |
+          npm run build
+          npm run check
+
+      - name: Install uv and huggingface_hub CLI
+        if: steps.check-token.outputs.has_token == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --user --upgrade uv huggingface_hub
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Export Parquet files and publish dataset to Hugging Face
+        if: steps.check-token.outputs.has_token == 'true'
+        shell: bash
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: bash scripts/publish-hf-dataset.sh
