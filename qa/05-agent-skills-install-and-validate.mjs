@@ -4,6 +4,7 @@ import { execFile, spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
   appendFileSync,
+  cpSync,
   existsSync,
   mkdirSync,
   readFileSync,
@@ -12,7 +13,7 @@ import {
 } from 'node:fs';
 import path from 'node:path';
 import { parseFrontmatter } from '../src/lib/markdown.mjs';
-import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
+import { fetchWithTimeout, joinUrl, startStaticServer } from './lib/helpers.mjs';
 
 function runBashAsync(script, env, timeoutMs = 15000) {
   return new Promise((resolve, reject) => {
@@ -262,16 +263,41 @@ export default {
           assert.equal(localOut.includes(name), true, `Local CLI --list missing skill ${name}:\n${localOut}`);
         }
 
-        const httpRes = await runExecAsync(
-          'npx',
-          ['-y', 'skills@latest', 'add', ctx.baseUrl, '--list'],
-          {
-            cwd: ctx.repoRoot,
-            env: cliEnv,
+        let discoveryBaseUrl = ctx.baseUrl;
+        let wkServer = null;
+        if (/^http:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?$/i.test(ctx.baseUrl)) {
+          const tmpWkDir = await ctx.trackTempDir('nfm-qa05-wk-');
+          cpSync(path.join(ctx.distDir, '.well-known'), path.join(tmpWkDir, '.well-known'), {
+            recursive: true,
+          });
+          wkServer = await startStaticServer(tmpWkDir);
+          const idxPath = path.join(tmpWkDir, '.well-known', 'agent-skills', 'index.json');
+          const idxRaw = readFileSync(idxPath, 'utf8');
+          writeFileSync(
+            idxPath,
+            idxRaw.replaceAll('https://nfm.cognidamesh.org', wkServer.baseUrl),
+            'utf8'
+          );
+          discoveryBaseUrl = wkServer.baseUrl;
+        }
+
+        let httpRes;
+        try {
+          httpRes = await runExecAsync(
+            'npx',
+            ['-y', 'skills@latest', 'add', discoveryBaseUrl, '--list'],
+            {
+              cwd: ctx.repoRoot,
+              env: cliEnv,
+            }
+          );
+        } finally {
+          if (wkServer) {
+            await wkServer.close();
           }
-        );
+        }
         const httpOut = stripAnsi(`${httpRes.stdout}\n${httpRes.stderr}`);
-        assert.equal(httpRes.status, 0, `npx skills@latest add ${ctx.baseUrl} --list failed (${httpRes.status}): ${httpOut}`);
+        assert.equal(httpRes.status, 0, `npx skills@latest add ${discoveryBaseUrl} --list failed (${httpRes.status}): ${httpOut}`);
         for (const name of expectedSkills) {
           assert.equal(httpOut.includes(name), true, `HTTP well-known CLI --list missing skill ${name}:\n${httpOut}`);
         }

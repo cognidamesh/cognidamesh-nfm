@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -34,7 +34,7 @@ Practices cataloged on Cognidamesh-NFM are graded across four structured levels:
 
 | Level | Display label | Operational criteria |
 |---|---|---|
-| **1** | **Established evidence (targeted indications)** | Well-conducted randomized controlled trials, converging systematic reviews (Cochrane or major peer-reviewed journals), and official health-authority guidelines showing efficacy beyond an active comparator or placebo for strictly delimited indications. |
+| **1** | **Established evidence (targeted indications)** | Well-conducted randomized controlled trials, converging systematic reviews (peer-reviewed reviews from the Cochrane Database of Systematic Reviews — CDSR — produced by independent clinical groups, or major medical journals), and official health-authority guidelines showing efficacy beyond an active comparator or placebo for strictly delimited indications. |
 | **2** | **Limited or conflicting evidence** | Trials or meta-analyses suggesting a modest signal in chronic pain or functional symptoms, alongside substantial methodological heterogeneity, blinding limitations, failure to beat sham procedures reliably, or major gaps in the claimed rationale. |
 | **3** | **No evidence of specific efficacy** | Lack of convincing randomized trials, negative or underpowered studies paired with speculative mechanisms, without a massive multi-center refutation corpus or prominent life-threatening hazards as substitute medicine. |
 | **4** | **Scientifically refuted or major hazard** | Assigned whenever at least one criterion is met: (a) converging meta-analyses and health authorities find efficacy indistinguishable from placebo alongside major physicochemical implausibility; (b) severe direct toxicity, opposition to vaccination or cancer care, official safety warnings, or documented coercive drift. |
@@ -89,15 +89,22 @@ Cognidamesh-NFM separates cited sources into **two distinct tiers** so that scie
 
 Only Tier 1 sources establish clinical facts, biological plausibility, evidence grades (levels 1 to 4), and documented medical or legal risks. They are prioritized in the following order:
 
-1. **Peer-reviewed systematic reviews and meta-analyses** with transparent methodology (notably the Cochrane Library and syntheses indexed in PubMed/MEDLINE).
+1. **Peer-reviewed systematic reviews and meta-analyses** with transparent methodology: syntheses indexed in PubMed/MEDLINE in leading medical journals and **peer-reviewed systematic reviews from the *Cochrane Database of Systematic Reviews* (CDSR) produced by independent clinical or methodological groups** (subject to verification of conflicts of interest, funding sources, and geographic or publication biases).
 2. **Official public health agency assessments and national academy statements**: French National Authority for Health (HAS), Inserm, ANSM, ANSES, the French National Academies of Medicine and Pharmacy, NICE (UK), WHO, FDA (US), NHMRC (Australia), EASAC, and MIVILUDES.
 3. **Independent peer-reviewed clinical synthesis journals** (such as *Prescrire*) and **randomized controlled trials** using double blinding or credible active/sham controls in peer-reviewed journals.
 4. **Observational studies, case series, and pharmacovigilance** (essential for capturing rare severe harms and poison control center alerts).
 5. **Statutory rules, professional council rulings, and jurisprudence** (public health codes, practice decrees, disciplinary and court rulings).
 
+#### Methodological safeguards for Cochrane resources
+
+Cognidamesh-NFM strictly distinguishes **peer-reviewed systematic reviews published in the *Cochrane Database of Systematic Reviews* (CDSR)** from other structures or outputs carrying the Cochrane name:
+
+- **Excluded from Tier 1 probative sources:** communication, networking, or summary outputs not peer-reviewed as CDSR systematic reviews (specifically thematic *Fields* including the *Cochrane Complementary Medicine Field*, their national satellites, *blogshots*, *Evidence Maps*, and outreach media), as well as raw **CENTRAL** registry records cited as evidence of efficacy without independent critical appraisal.
+- **Mandatory five-point audit for any cited CDSR review:** every retained or evaluated CDSR review is checked against five objective criteria: (1) authorship and editorial oversight by an independent clinical or methodological group, free from funding or steering by non-conventional therapy advocacy structures; (2) absence of unmanaged financial, institutional, or allegiance conflicts of interest among lead authors; (3) explicit accounting for geographic, publication, and blinding biases in included trials (such as trial corpora from specific regions or specialty journals with documented near-uniform positivity rates); (4) faithful reporting of GRADE certainty ratings and minimal clinically important differences; and (5) active editorial status (excluding or explicitly flagging withdrawn or superseded reviews).
+
 ### Tier 2 — Reliable science popularization and knowledge summaries (secondary sources)
 
-Clearly separated from official bodies and primary literature—never replacing or plagiarizing them, and **never carrying the same evidentiary authority as official health agencies such as HAS, Inserm, ANSM, ANSES, WHO, or a Cochrane systematic review**—Cognidamesh-NFM points readers to vetted secondary resources valued as **reliable sources for science popularization and summarizing established scientific knowledge**, as well as analyzing cognitive biases, therapeutic fallacies, and coercive dynamics. These sources never establish an evidence level on their own:
+Clearly separated from official bodies and primary literature—never replacing or plagiarizing them, and **never carrying the same evidentiary authority as official health agencies such as HAS, Inserm, ANSM, ANSES, WHO, or an independent peer-reviewed CDSR systematic review**—Cognidamesh-NFM points readers to vetted secondary resources valued as **reliable sources for science popularization and summarizing established scientific knowledge**, as well as analyzing cognitive biases, therapeutic fallacies, and coercive dynamics. These sources never establish an evidence level on their own:
 
 - **Association Française pour l'Information Scientifique (AFIS):** *Science et pseudo-sciences* and the health dossiers at [afis.org](https://www.afis.org/) have published accessible science-popularization articles and critical summaries of clinical trial methods and academy positions since 1968.
 - **La Tronche en Biais (ASTEC / Thomas C. Durand):** articles at [menace-theoriste.fr](https://menace-theoriste.fr/) and companion videos are a science-popularization and critical-thinking resource explaining cognitive biases, therapeutic fallacies, and how pseudomedicines spread.

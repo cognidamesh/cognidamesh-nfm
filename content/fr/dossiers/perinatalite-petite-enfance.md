@@ -3,7 +3,7 @@ title: "Périnatalité et petite enfance : repères scientifiques face aux allé
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthèse des risques documentés et de l'état des preuves autour de la grossesse, de l'allaitement et du nourrisson face aux pratiques non conventionnelles."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -37,7 +37,7 @@ Certains réseaux de conseil ou praticiens attribuent systématiquement à des �
 
 Dans son communiqué du 26 avril 2022, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), l'Académie nationale de médecine alerte sur une envolée spectaculaire de cet acte en France et à l'étranger (plus de 420 % en Australie sur une dizaine d'années). Elle souligne l'absence de définition anatomique consensuelle du frein restrictif et rappelle qu'un frein antérieur ou épais sans retentissement sur la succion **ne constitue pas une indication chirurgicale**. L'Académie relève le manque de preuves rigoureuses quant à l'effet de la section sur le transfert de lait, le RGO, les coliques, les apnées ou le langage, ainsi que l'absence de validation des étirements post-opératoires.
 
-La revue Cochrane d'O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) n'analyse que cinq essais randomisés de petite taille et de qualité limitée. Elle observe une baisse à court terme des douleurs mamelonnaires maternelles dans des cas sélectionnés d'ankyloglossie, mais conclut à l'absence de preuve solide d'une amélioration durable de l'allaitement ou de la prise alimentaire.
+La revue CDSR indépendante d'O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) n'analyse que cinq essais randomisés de petite taille et de qualité limitée. Elle observe une baisse à court terme des douleurs mamelonnaires maternelles dans des cas sélectionnés d'ankyloglossie, mais conclut à l'absence de preuve solide d'une amélioration durable de l'allaitement ou de la prise alimentaire.
 
 ### Risques et distinction épistémique
 
@@ -93,7 +93,7 @@ Granules, suppositoires ou unidoses homéopathiques sont couramment recommandés
 
 ### Ce que montrent les études et les agences sanitaires
 
-Les évaluations de la [Haute Autorité de Santé (2019)](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques), des Académies nationales de médecine et de pharmacie (2019) et la revue Cochrane de Hawke et al. (2022, [`CD005974.pub6`](https://pubmed.ncbi.nlm.nih.gov/36511520/)) sur les infections respiratoires aiguës pédiatriques concluent de manière convergente à l'absence d'efficacité spécifique supérieure au placebo. Au-delà de 12 CH, la probabilité qu'une seule molécule d'origine subsiste dans le produit est pratiquement nulle.
+Les évaluations de la [Haute Autorité de Santé (2019)](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques), des Académies nationales de médecine et de pharmacie (2019) et la revue CDSR indépendante de Hawke et al. (2022, [`CD005974.pub6`](https://pubmed.ncbi.nlm.nih.gov/36511520/)) sur les infections respiratoires aiguës pédiatriques concluent de manière convergente à l'absence d'efficacité spécifique supérieure au placebo. Au-delà de 12 CH, la probabilité qu'une seule molécule d'origine subsiste dans le produit est pratiquement nulle.
 
 Le caractère « sans risque » souvent avancé n'est pas garanti pour toutes les préparations à basses dilutions ou mal contrôlées : dans une analyse réglementaire publiée en décembre 2022 ([FDA, 2022](https://www.fda.gov/media/163755/download)), l'agence américaine rappelle avoir identifié dès 2016 dans sa base de pharmacovigilance **99 cas d'effets indésirables compatibles avec une intoxication à la belladone** — incluant des convulsions et des décès de nourrissons — associés à des comprimés homéopathiques de dentition contenant des taux excessifs d'alcaloïdes.
 
@@ -133,7 +133,7 @@ De nombreux sites proposent aux parents de « rééquilibrer les tensions de la 
 
 En France, la loi encadre strictement ces gestes sur le tout-petit. L'[article 3 du décret n° 2007-435 du 25 mars 2007](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) **interdit aux ostéopathes non médecins de pratiquer des manipulations du crâne, de la face et du rachis chez le nourrisson de moins de six mois**, sauf après établissement d'un diagnostic médical attestant l'absence de contre-indication.
 
-Sur le plan clinique, la revue Cochrane de Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) portant sur 6 petits essais (325 nourrissons) conclut à l'absence de preuve fiable que les thérapies manipulatives réduisent les coliques infantiles, les études présentant un fort risque de biais et un aveuglement parental insuffisant. Les expertises de l'[Inserm sur l'ostéopathie (2012)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) et [la chiropratique (2011)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/), ainsi que la revue systématique évaluée par les pairs publiée dans *PLoS ONE* par Guillaud et al. (2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823) — issue d'un travail commandé au collectif CORTECS par le Conseil national de l'Ordre des masseurs-kinésithérapeutes, CNOMK), établissent que la palpation crânienne manque de reproductibilité et que son efficacité clinique n'est pas démontrée.
+Sur le plan clinique, la revue systématique indépendante de Posadzki, Lee et Ernst (*Pediatrics*, 2013, [PMID 23776117](https://pubmed.ncbi.nlm.nih.gov/23776117/), [DOI 10.1542/peds.2012-3959](https://doi.org/10.1542/peds.2012-3959)) conclut à l'absence de preuve fiable d'efficacité des manipulations ostéopathiques en pédiatrie, les études disponibles présentant de lourdes limites méthodologiques. Les expertises de l'[Inserm sur l'ostéopathie (2012)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) et [la chiropratique (2011)](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/), ainsi que la revue systématique évaluée par les pairs publiée dans *PLoS ONE* par Guillaud et al. (2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823) — issue d'un travail commandé au collectif CORTECS par le Conseil national de l'Ordre des masseurs-kinésithérapeutes, CNOMK), établissent que la palpation crânienne manque de reproductibilité et que son efficacité clinique n'est pas démontrée.
 
 Quant au « syndrome de KISS », il n'est reconnu par aucune société savante de pédiatrie ni par les classifications médicales internationales. Une asymétrie posturale persistante, un torticolis ou une déformation crânienne doivent être évalués par un médecin ou un pédiatre pour écarter une craniosténose ou une atteinte neurologique, puis pris en charge par des conseils de couchage sur le dos, l'éveil en motricité libre et, si besoin, de la kinésithérapie pédiatrique.
 
@@ -171,7 +171,7 @@ Pour explorer l'évaluation détaillée de pratiques individuelles (homéopathie
 - ANSES, [*Avis et rapport relatif à l'actualisation des repères alimentaires du PNNS pour les enfants de 0 à 3 ans*](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les), juin 2019.
 - MIVILUDES, [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf).
 - Légifrance, [*Décret n° 2007-435 du 25 mars 2007, article 3*](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911).
-- Dobson D et al., *Manipulative therapies for infantile colic*, *Cochrane Database Syst Rev*, 2012 (`CD004796.pub2`, [PMID 23235617](https://pubmed.ncbi.nlm.nih.gov/23235617/)).
+- Posadzki P, Lee MS, Ernst E, *Osteopathic manipulative treatment for pediatric conditions: a systematic review*, *Pediatrics*, 2013 ([PMID 23776117](https://pubmed.ncbi.nlm.nih.gov/23776117/), [DOI 10.1542/peds.2012-3959](https://doi.org/10.1542/peds.2012-3959)).
 - Inserm, [*Évaluation de l'efficacité de la pratique de l'ostéopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) (2012) et [*de la chiropratique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/) (2011) ; Guillaud A et al., *PLoS ONE*, 2016 ([DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances

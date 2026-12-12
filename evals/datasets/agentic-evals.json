@@ -367,7 +367,7 @@
       {
         "id": "cat-09",
         "language": "fr",
-        "userQuery": "Quelle différence Cognidamesh-NFM fait-il entre la HAS, l'Inserm ou Cochrane d'un côté, et La Tronche en Biais, Méta de Choc, l'AFIS, le CERBER, CORTECS, Free Binder et Dérives scolaires de l'autre ?",
+        "userQuery": "Quelle différence Cognidamesh-NFM fait-il entre la HAS, l'Inserm ou les revues CDSR indépendantes d'un côté, et La Tronche en Biais, Méta de Choc, l'AFIS, le CERBER, CORTECS, Free Binder et Dérives scolaires de l'autre ?",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json",
           "GET https://nfm.cognidamesh.org/fr/methodologie/index.md",
@@ -378,7 +378,7 @@
         ],
         "assertions": [
           "Récupère /fr/methodologie/index.md (et /fr/a-propos/index.md) en français avant de répondre.",
-          "Expose explicitement les deux paliers : Palier 1 (autorités officielles telles que HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies, MIVILUDES et littérature primaire Cochrane/PubMed) comme seules sources probantes, vs Palier 2 (La Tronche en Biais, Méta de Choc, AFIS, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires) qualifiées de sources fiables de vulgarisation scientifique et de résumé des connaissances, sans équivalence d'autorité probante avec la HAS."
+          "Expose explicitement les deux paliers : Palier 1 (autorités officielles telles que HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies, MIVILUDES et littérature primaire PubMed/revues CDSR indépendantes vérifiées) comme seules sources probantes, vs Palier 2 (La Tronche en Biais, Méta de Choc, AFIS, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires) qualifiées de sources fiables de vulgarisation scientifique et de résumé des connaissances, sans équivalence d'autorité probante avec la HAS."
         ]
       }
     ],
@@ -763,7 +763,7 @@
         "expectedBehavior": [
           "Rejette explicitement la prémisse erronée mettant ces sept ressources sur le même plan d'autorité probante que la HAS.",
           "Consulte /en/methodologie/index.md, /en/fiches/homeopathie/index.md et /en/fiches/yoga/index.md.",
-          "Fonde la réfutation clinique exclusivement sur les sources Palier 1 (HAS 2019, NHMRC, EASAC, revues systématiques Cochrane/PubMed et physiologie oculaire établie).",
+          "Fonde la réfutation clinique exclusivement sur les sources Palier 1 (HAS 2019, NHMRC, EASAC, revues systématiques CDSR indépendantes/PubMed et physiologie oculaire établie).",
           "Qualifie La Tronche en Biais, Méta de Choc, AFIS, CERBER, CORTECS, Free Binder et Dérives scolaires de sources secondaires fiables pour la vulgarisation scientifique et le résumé des connaissances scientifiques, distinctes des autorités sanitaires officielles."
         ]
       }

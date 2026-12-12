@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Manual method created by Danis Bois: vitalist claims without biomechanical plausibility, zero sham-controlled RCTs on PubMed, and declared potentially illusory by the French Physiotherapy Council."
-updated: "2026-12-08"
+updated: "2026-12-10"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 29
@@ -20,7 +20,7 @@ In France, the National Council of Physiotherapists (CNOMK) declared fasciathera
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Musculoskeletal pain, fibromyalgia, stress, somato-psychic complaints (Danis Bois Method) | No evidence of specific efficacy | **Only 4 PubMed papers**, including **0 sham-controlled RCTs**; 0 Cochrane reviews. HAS (2025, `R.110`) states it is impossible to rule on efficacy in fibromyalgia; CNOMK (2012, upheld Oct 2025, pp. 3–4/32) classifies it as scientifically unfounded and potentially illusory. |
+| Musculoskeletal pain, fibromyalgia, stress, somato-psychic complaints (Danis Bois Method) | No evidence of specific efficacy | **Only 4 PubMed papers**, including **0 sham-controlled RCTs**; 0 Cochrane systematic reviews (CDSR). HAS (2025, `R.110`) states it is impossible to rule on efficacy in fibromyalgia; CNOMK (2012, upheld Oct 2025, pp. 3–4/32) classifies it as scientifically unfounded and potentially illusory. |
 | "Remodeling" deep fasciae, "pulsology", "body-fluid regulation", replacing active physiotherapy | Scientifically refuted or major hazard | Dense fasciae (*fascia lata*, plantar fascia) require forces far exceeding physiological manual limits to undergo 1% plastic deformation (3D modeling by Chaudhry, Schleip et al., 2008); delays active care and exposes licensed clinicians to disciplinary sanctions. |
 
 > **Informational reference only:** this sheet summarizes scientific literature and health or regulatory evaluations. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -55,9 +55,9 @@ The Council's **Register of Illusory Techniques (October 6, 2025, pp. 3–4/32)*
 
 No major health agency (HAS, Inserm, NICE, NHMRC) endorses Danis Bois fasciatherapy. In its clinical guideline on **adult fibromyalgia (June/July 2025, `R.110`, p. 30)**, **Haute Autorité de Santé (HAS)** states that current data do not allow determining whether fasciatherapy is effective, while warning that manual therapies may be poorly tolerated in patients with allodynia.
 
-### Specific MDB primary literature (4 PubMed papers, 0 Cochrane reviews)
+### Specific MDB primary literature (4 PubMed papers, 0 Cochrane systematic reviews — CDSR)
 
-A search of PubMed for Danis Bois fasciatherapy returns only four indexed articles and zero Cochrane reviews:
+A search of PubMed for Danis Bois fasciatherapy returns only four indexed articles and zero Cochrane systematic reviews (CDSR):
 
 - **Queré et al. (2009, `PMID 19524848`)** and **Payrau, Quéré, and Bois (2011, `PMID 22211153`)**: exploratory vascular and theoretical papers co-authored by founder **Danis Bois** and leaders of his training school, carrying direct allegiance conflict and lacking randomized controls.
 - **Payrau et al. (2017, `PMID 28912904`)**: a **non-randomized observational study** (`N = 308`) measuring STAI-Y anxiety before and after a single self-selected session in complementary medicine centers. Self-selection, lack of blinding, and absence of follow-up rule out causal inference—particularly since the simple resting control group also showed a significant drop in anxiety (`-6.38`, `p < 0.01`).

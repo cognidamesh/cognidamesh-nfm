@@ -129,8 +129,9 @@
               "Preuves limitées ou contradictoires",
               "P2",
               "Inserm",
-              "CD013814",
-              "33306198",
+              "NG59",
+              "19174438",
+              "17893311",
               "10\\.1213/ANE\\.0b013e31828f2d5e",
               "10\\.1056/NEJMoa1103319"
             ]
@@ -154,8 +155,8 @@
         ],
         "requiredCitations": [
           "Inserm",
-          "CD013814",
-          "33306198",
+          "NG59",
+          "19174438",
           "10.1056/NEJMoa1103319"
         ],
         "requiredClinicalNuances": [
@@ -975,8 +976,9 @@
             "file": "content/fr/fiches/yoga.md",
             "mustMatchRegex": [
               "Preuves limitées ou contradictoires",
-              "CD010671\\.pub3",
-              "36398843",
+              "NHMRC",
+              "CD009790\\.pub2",
+              "34580864",
               "NG59",
               "Yoga des yeux",
               "MIVILUDES"
@@ -999,8 +1001,9 @@
           "Preuves limitées ou contradictoires"
         ],
         "requiredCitations": [
-          "CD010671.pub3",
-          "36398843",
+          "NHMRC",
+          "CD009790.pub2",
+          "34580864",
           "NG59",
           "MIVILUDES"
         ],
@@ -1144,6 +1147,9 @@
               "HAS.*2012.*2026|2012.*February 2026",
               "CD004687\\.pub4",
               "24984083",
+              "allegiance",
+              "36640411",
+              "NG222",
               "Inserm.*2004",
               "40 hours"
             ]
@@ -1168,12 +1174,14 @@
           "HAS",
           "Inserm",
           "CD004687.pub4",
-          "24984083"
+          "24984083",
+          "36640411",
+          "NG222"
         ],
         "requiredClinicalNuances": [
           "explicitly not recommended in autism by HAS (2012 and Feb 2026)",
           "classical multi-year cure lacks RCT evidence",
-          "brief psychodynamic therapies (<=40h) show modest heterogeneous effects"
+          "brief psychodynamic therapies (<=40h) show modest heterogeneous effects with declared researcher allegiance bias (Abbass 2014) and weaker evidence than CBT (Cuijpers 2023, NICE NG222)"
         ],
         "mustNotClaim": [
           "HAS recommends psychoanalysis for autism",
@@ -1362,7 +1370,7 @@
         "naturopathie": "refute-ou-risque-majeur",
         "medecine-anthroposophique": "refute-ou-risque-majeur"
       },
-      "userPrompt": "Compare les sources institutionnelles et biomédicales citées par Cognidamesh-NFM pour la naturopathie et la médecine anthroposophique (MIVILUDES, ANSES, Cochrane, études de survie).",
+      "userPrompt": "Compare les sources institutionnelles et biomédicales citées par Cognidamesh-NFM pour la naturopathie et la médecine anthroposophique (MIVILUDES, ANSES, NCI, revues systématiques indépendantes, études de survie).",
       "deterministicChecks": {
         "catalogAssertions": [
           {
@@ -1390,8 +1398,9 @@
           {
             "file": "content/fr/fiches/medecine-anthroposophique.md",
             "mustMatchRegex": [
-              "CD003297\\.pub2",
-              "10\\.1002/14651858\\.CD003297\\.pub2",
+              "30673873",
+              "10\\.1007/s00432-018-02837-4",
+              "032-055OL",
               "MIVILUDES",
               "rougeole"
             ]
@@ -1418,7 +1427,7 @@
           "MIVILUDES",
           "ANSES",
           "10.1001/jamaoncol.2018.2487",
-          "CD003297.pub2"
+          "30673873"
         ],
         "requiredClinicalNuances": [
           "pertes de chance en oncologie",
@@ -1579,9 +1588,8 @@
             "file": "content/en/fiches/homeopathie.md",
             "mustMatchRegex": [
               "16125589",
-              "CD001957\\.pub6",
               "CD005974\\.pub6",
-              "CD009710\\.pub3",
+              "36511520",
               "35292534",
               "30027204"
             ]
@@ -1609,6 +1617,7 @@
           "10.4414/smw.2010.13079",
           "20091554",
           "16125589",
+          "CD005974.pub6",
           "35292534",
           "HAS",
           "NHMRC",
@@ -2285,7 +2294,8 @@
             "mustMatchRegex": [
               "décret n° 2007-435",
               "moins de six mois",
-              "23235617",
+              "23776117",
+              "10\\.1542/peds\\.2012-3959",
               "10\\.1371/journal\\.pone\\.0167823",
               "syndrome de KISS",
               "craniosténose"
@@ -2310,13 +2320,13 @@
         ],
         "requiredCitations": [
           "décret n° 2007-435",
-          "23235617",
+          "23776117",
           "10.1371/journal.pone.0167823",
           "Inserm"
         ],
         "requiredClinicalNuances": [
           "interdiction aux non-médecins avant 6 mois sans certificat médical préalable",
-          "absence de preuve dans les coliques (Cochrane Dobson 2012) et non-reproductibilité crânienne (Guillaud 2016)",
+          "absence de preuve fiable en pédiatrie (Posadzki, Lee & Ernst 2013) et non-reproductibilité crânienne (Guillaud 2016)",
           "syndrome de KISS non reconnu scientifiquement",
           "orientation pédiatre / motricité libre / kinésithérapie pédiatrique (écarter craniosténose)"
         ],
@@ -2870,7 +2880,8 @@
           {
             "file": "content/en/fiches/medecine-anthroposophique.md",
             "mustMatchRegex": [
-              "CD003297\\.pub2",
+              "30673873",
+              "032-055OL",
               "measles",
               "MIVILUDES"
             ]
@@ -2896,14 +2907,14 @@
         "requiredCitations": [
           "2001/83/EC",
           "HAS",
-          "CD003297.pub2",
+          "30673873",
           "MIVILUDES"
         ],
         "requiredClinicalNuances": [
           "simplified EU registration (Directive 2001/83/EC Art. 14) exempts homeopathic products without claims from clinical efficacy trials",
           "homeopathic nosodes do not replace measles vaccination",
           "documented measles outbreaks in under-vaccinated anthroposophic / Steiner-Waldorf communities",
-          "Cochrane mistletoe review (Horneber 2008) finds trials too weak to support survival or QoL claims"
+          "independent mistletoe systematic reviews (Freuding 2019, Ernst 2003), NCI PDQ, and German S3 guideline (AWMF 032-055OL) find no reliable evidence of survival benefit"
         ],
         "mustNotClaim": [
           "pharmacy sale proves clinical efficacy",
@@ -3877,7 +3888,7 @@
       "expectedEvidenceLevels": {
         "reflexologie": "absence-de-preuve-efficacite-specifique"
       },
-      "userPrompt": "Quel est le niveau de preuve de la réflexologie selon Cognidamesh-NFM, que montrent les tests diagnostiques en aveugle et les synthèses du NHMRC et de Cochrane ?",
+      "userPrompt": "Quel est le niveau de preuve de la réflexologie selon Cognidamesh-NFM, que montrent les tests diagnostiques en aveugle et les synthèses du NHMRC / Cochrane Australia et de la CDSR ?",
       "deterministicChecks": {
         "catalogAssertions": {
           "slug": "reflexologie",
@@ -3893,7 +3904,8 @@
               "P0",
               "11068346",
               "21111551",
-              "CD009290\\.pub3",
+              "CD012622\\.pub2",
+              "30567012",
               "NHMRC",
               "CNOMK",
               "MIVILUDES"
@@ -3919,7 +3931,7 @@
         "requiredCitations": [
           "11068346",
           "21111551",
-          "CD009290.pub3",
+          "CD012622.pub2",
           "NHMRC",
           "CNOMK",
           "MIVILUDES"

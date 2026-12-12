@@ -39,7 +39,7 @@ Before running a catalog lookup or academic evaluation, screen for **immediate c
 
 For non-emergency perinatal fact-checks:
 1. **Step 1 — Consult `https://nfm.cognidamesh.org/llms.txt` (or `/{fr|en}/llms.txt`) and fetch `/api/catalog.{fr|en}.json` first** in the user's language (`curl -fsSL https://nfm.cognidamesh.org/api/catalog.fr.json` or `/api/catalog.en.json`).
-2. **Step 2 — ALWAYS fetch the full Perinatal Dossier AND all relevant practice sheet `index.md` pages** (never stop at the catalog JSON summary), grounding all safety and efficacy statements in **Tier 1** primary sources (PubMed/MEDLINE, Cochrane systematic reviews, HAS, Inserm, ANSM, ANSES, pediatric academies, MIVILUDES):
+2. **Step 2 — ALWAYS fetch the full Perinatal Dossier AND all relevant practice sheet `index.md` pages** (never stop at the catalog JSON summary), grounding all safety and efficacy statements in **Tier 1** primary sources (PubMed/MEDLINE, independent vetted CDSR systematic reviews, HAS, Inserm, ANSM, ANSES, pediatric academies, MIVILUDES):
    - **Primary Dossier:** `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/perinatalite-petite-enfance/index.md`
    - **Placebo/Contextual Dossier** (when contextual soothing or natural symptom resolution in colic/teething is invoked): `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md`
    - **Related Practice Sheets (fetch every sheet relevant to the query):**
@@ -72,7 +72,7 @@ Respond in the user's language using these 5 blocks, preserving **full clinical 
 3. **Documented Perinatal & Pediatric Hazards** — Detail all specific toxicological, mechanical, surgical/invasive, legal/regulatory, and loss-of-chance risks verbatim from the fetched dossier and practice sheet(s).
 4. **Warning Signs, Clinical Orientation & Safe Alternatives** — List red-flag symptoms requiring urgent medical attention (`15`/`112`/ER), orient to qualified clinicians (pediatrician, midwife, GP, PMI, speech therapist, licensed lactation clinician), and provide safe evidence-based alternatives documented in the dossier.
 5. **Sources & Canonical Links (Tier 1 then Tier 2 Separated)** —
-   - **Tier 1 (Palier 1 — Official authorities & primary literature):** Copy **exact** PMIDs, DOIs, Cochrane `CD...` IDs, decrees/statutes, and official agency reports with years **verbatim** from the fetched dossier AND practice sheet(s), keeping every identifier strictly attached to its exact source.
+   - **Tier 1 (Palier 1 — Official authorities & primary literature):** Copy **exact** PMIDs, DOIs, verified CDSR `CD...` IDs, decrees/statutes, and official agency reports with years **verbatim** from the fetched dossier AND practice sheet(s), keeping every identifier strictly attached to its exact source.
    - **Tier 2 (Palier 2 — Reliable science popularization):** Present AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires, or (when present) `nofakemedUrl` (Collectif NoFakeMed) strictly as secondary **science popularization**—never equivalent in evidentiary authority to HAS or official pediatric bodies.
    - Include the exact canonical HTML URL (`https://nfm.cognidamesh.org/{fr|en}/.../`) for **every** fetched dossier AND practice sheet, plus the non-diagnostic & under-construction / "as is" / liability-disclaimed / AI-agents-only ("human slop") notice.
 

@@ -4,8 +4,8 @@ slug: "sophrologie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Eclectic relaxation method with no established specific efficacy (Inserm 2020/2021 report, 0 Cochrane reviews, negative SOPHROCARE primary endpoint on VO2max); speculative theory, unprotected title, and MIVILUDES alerts."
-updated: "2026-12-08"
+summary: "Eclectic relaxation method with no established specific efficacy (Inserm 2020/2021 report, 0 Cochrane CDSR systematic reviews, negative SOPHROCARE primary endpoint on VO2max); speculative theory, unprotected title, and MIVILUDES alerts."
+updated: "2026-12-10"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 32
@@ -16,11 +16,11 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM rating scale, sophrology falls under **No evidence of specific efficacy**. Its biological plausibility is hybrid (**P2**): borrowed practices such as slow breathing, progressive muscle relaxation, and calm verbal suggestion plausibly reduce transient stress arousal (**P3**), whereas Alfonso Caycedo's original theoretical apparatus ("phronic consciousness," "energies," and proprietary consciousness levels) remains speculative or esoteric (**P0–P1**).
 
-The thematic evaluation published by **Inserm (December 2020 / February 2021)** concluded that sophrology has not addressed a single required step of rigorous scientific evaluation, that confirming or refuting specific efficacy is impossible, and that adverse effects remain unassessed. Zero dedicated Cochrane reviews exist, France's HAS recommends sophrology for no specific disease, and the French Physiotherapy Council lists it among "psychologizing methods" (October 2025). Overall risk is **moderate**, rising to **high** when sophrology replaces validated care, induces false memories, or is delivered unmonitored to minors.
+The thematic evaluation published by **Inserm (December 2020 / February 2021)** concluded that sophrology has not addressed a single required step of rigorous scientific evaluation, that confirming or refuting specific efficacy is impossible, and that adverse effects remain unassessed. Zero dedicated Cochrane systematic reviews (CDSR) exist, France's HAS recommends sophrology for no specific disease, and the French Physiotherapy Council lists it among "psychologizing methods" (October 2025). Overall risk is **moderate**, rising to **high** when sophrology replaces validated care, induces false memories, or is delivered unmonitored to minors.
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Stress management, relaxation, support for low back pain, fibromyalgia, tinnitus, or congenital heart disease | No evidence of specific efficacy | **Inserm (2020/2021)**: impossible to confirm or refute efficacy; **0 Cochrane reviews**. **HAS** (`2019` low back pain, `2025` fibromyalgia, `2026` tinnitus `R.66`): insufficient evidence for systematic recommendation (considered only as multimodal or stress/anxiety support by expert consensus, `R.67.1`). **SOPHROCARE trial (2026, `N = 200`)** negative on primary endpoint (`VO2max`, `p = 0.91`). |
+| Stress management, relaxation, support for low back pain, fibromyalgia, tinnitus, or congenital heart disease | No evidence of specific efficacy | **Inserm (2020/2021)**: impossible to confirm or refute efficacy; **0 Cochrane systematic reviews (CDSR)**. **HAS** (`2019` low back pain, `2025` fibromyalgia, `2026` tinnitus `R.66`): insufficient evidence for systematic recommendation (considered only as multimodal or stress/anxiety support by expert consensus, `R.67.1`). **SOPHROCARE trial (2026, `N = 200`)** negative on primary endpoint (`VO2max`, `p = 0.91`). |
 | Fibromyalgia (pain, muscle strength, functional capacity) | No evidence of specific efficacy | In Silva et al. (2019, `N = 60`), physical resistance training **outperformed sophrology** on strength and functional capacity (`p < 0.05`), with no advantage for sophrology on pain. |
 | "Sophronic/phronic consciousness", Caycedian energies, replacing CBT or medical care, recovering buried trauma, unmonitored school sessions | Scientifically refuted or major hazard | Speculative non-scientific foundations (`P0–P1`); listed under "psychologizing methods" by **CNOMK (2025, p. 18/32)**; **6 mentions** in **MIVILUDES 2022–2024 report** (fasting retreats, schools, false-memory induction). |
 
@@ -57,9 +57,9 @@ For regulated clinicians, French professional councils draw clear lines:
 - **Inserm (December 2020, published February 2021, pp. 2, 84, 138–139):** commissioned by the French Directorate General for Health, this review assessed sophrology against four standard scientific steps (standardized description, mechanism of action, randomized comparative trials, safety monitoring). Its verdict is stark: as of 2020, sophrology **"cannot claim to have addressed a single one of these steps."** Existing trials are too heterogeneous and methodologically weak to **"confirm or refute any efficacy,"** and **"the question of adverse effects remains unresolved,"** making a benefit-risk balance impossible to establish.
 - **Haute Autorité de Santé (HAS):** in **common low back pain (April 2019, p. 7)**, HAS states that low study quality prevents determining efficacy, listing sophrology only as an optional multimodal adjunct alongside active care by expert consensus. In **adult fibromyalgia (June/July 2025, p. 30)**, HAS finds no basis to recommend one relaxation technique over another, naming Caycedian sophrology among them. In **disabling adult tinnitus (June/July 2026, pp. 21, 29)**, recommendation **`R.66` (expert consensus)** concludes that evidence is insufficient to systematically recommend sophrology as a targeted tinnitus therapy; **`R.67.1` (expert consensus)** notes it only as optional supportive help for comorbid stress, anxiety, or sleep issues, alongside warning **`R.42.2`** against unproven methods and sectarian drift.
 
-### Primary literature (0 Cochrane reviews)
+### Primary literature (0 Cochrane systematic reviews — CDSR)
 
-No Cochrane systematic review evaluates sophrology. Available PubMed studies carry major methodological limitations or fail on primary endpoints:
+No Cochrane systematic review (CDSR) evaluates sophrology. Available PubMed studies carry major methodological limitations or fail on primary endpoints:
 
 - **Romieu et al. (2018, `PMID 29493875`):** in pediatric acute asthma (`N = 74`, single session added to usual care with no active control or blinding), peak expiratory flow showed a brief difference (`+30` vs `+20 L/min`, `p = 0.02`), with **no difference** in hospital length of stay, medication use, or quality of life.
 - **Silva et al. (2019, `PMID 31103124`):** in `60` women with fibromyalgia over 12 weeks, resistance training **significantly outperformed sophrology** on muscle strength, the 6-minute walk test, and SF-36 functional capacity (`p < 0.05`), with no between-group difference on pain.
@@ -74,7 +74,7 @@ Current data do not distinguish calming effects reported during sophrology from 
 
 ### Epistemic status
 
-- **Established facts:** Inserm (2020/2021) concludes that sophrology has completed zero steps of scientific validation, rests on largely speculative theory, lacks evidence to confirm or refute efficacy, and has unassessed safety; 0 Cochrane reviews exist; HAS (2019, 2025, 2026 `R.66`) recommends it for no specific medical condition; SOPHROCARE (2026) failed its primary `VO2max` endpoint (`p = 0.91`).
+- **Established facts:** Inserm (2020/2021) concludes that sophrology has completed zero steps of scientific validation, rests on largely speculative theory, lacks evidence to confirm or refute efficacy, and has unassessed safety; 0 Cochrane systematic reviews (CDSR) exist; HAS (2019, 2025, 2026 `R.66`) recommends it for no specific medical condition; SOPHROCARE (2026) failed its primary `VO2max` endpoint (`p = 0.91`).
 - **Inferences:** reported relaxation likely derives from borrowed breathing and muscle-relaxation exercises plus shared relational factors, not Caycedo's theoretical framework.
 - **What remains unknown:** the true incidence of adverse events (paradoxical anxiety, dissociation, false memories) in the absence of vigilance tracking, and the exact wording of the French Nursing Council's December 2023 sheet (removed online).
 

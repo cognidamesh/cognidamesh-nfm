@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Cold-microfiltered seawater whose injectable drug authorization in France ended in 1982: no systemic clinical proof, infection hazards from illicit injections, and sodium overload risks."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 18
@@ -43,7 +43,7 @@ Despite that withdrawal, practices such as [percutaneous hydrotomy](/en/fiches/h
 
 Biomedical evidence is sparse and unsupportive:
 
-- **No supportive clinical trials:** no Cochrane systematic review and no large double-blind randomized controlled trial demonstrates systemic clinical benefit for oral or injected Quinton plasma compared with saline placebo or standard hydration.
+- **No supportive clinical trials:** no Cochrane systematic review (CDSR) and no large double-blind randomized controlled trial demonstrates systemic clinical benefit for oral or injected Quinton plasma compared with saline placebo or standard hydration.
 - **Equivalence in nasal sprays:** when packaged as sterile isotonic nasal spray, filtered seawater washes nasal passages mechanically just like standard sterile 0.9% saline, offering no distinct medical property from deep-ocean harvesting.
 
 It is **established** that Quinton plasma has held no injectable drug authorization in France since 1982 and that no controlled clinical evidence backs its systemic therapeutic claims. By **inference**, drinking isotonic seawater gives no medical benefit beyond hydration and minor dietary salt, while hypertonic or injected use carries clear risks. How frequently illicit non-medical injections still occur remains **unknown**.

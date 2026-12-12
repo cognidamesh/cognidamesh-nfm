@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système médical ésotérique issu de l'occultisme de Rudolf Steiner : aucune preuve clinique fiable, doctrine contraire à la biologie et foyers documentés de rougeole par sous-vaccination."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 16
@@ -20,7 +20,7 @@ Issue de l'anthroposophie fondée par Rudolf Steiner, la médecine anthroposophi
 | Indication ou allégation courante | Niveau de preuve retenu | Synthèse factuelle |
 |---|---|---|
 | Système médical global (préparations dynamisées, bains rythmiques, eurythmie curative, « rééquilibrage des corps subtils ») | Réfuté scientifiquement ou risque majeur | Fondement occulte et vitaliste incompatible avec la physiologie ; aucune preuve d'efficacité propre au-delà du placebo. |
-| Traitement anticancéreux ou adjuvant par extrait de gui (*Viscum album*, ex. Iscador, Helixor) | Réfuté scientifiquement ou risque majeur | La revue Cochrane de Horneber et al. (2008) conclut que les essais disponibles sont de trop faible qualité méthodologique pour recommander le gui en survie ou qualité de vie. |
+| Traitement anticancéreux ou adjuvant par extrait de gui (*Viscum album*, ex. Iscador, Helixor) | Réfuté scientifiquement ou risque majeur | Les synthèses indépendantes (Freuding et al., 2019 ; Ernst et al., 2003), le NCI PDQ® (2024) et la recommandation S3 allemande (`AWMF 032-055OL`, 2024) concluent à l'absence de preuve fiable de bénéfice de survie et à la faible qualité méthodologique des essais ; aucun extrait de gui n'est approuvé par la FDA contre le cancer. |
 
 - **Plausibilité biologique :** implausible (postulats sur les « corps éthérique, astral et du Moi », le karma et les influences planétaires étrangers aux sciences naturelles).
 - **Profil de risque global :** critique, combinant pertes de chance en oncologie et en pédiatrie, foyers épidémiques par refus vaccinal et risques d'emprise idéologique.
@@ -45,7 +45,7 @@ En France, aucun diplôme universitaire médical reconnu par la science ne valid
 
 Les évaluations indépendantes disponibles ne soutiennent pas les revendications anthroposophiques :
 
-- **Revue Cochrane sur le gui en oncologie (Horneber et al., 2008) :** cette synthèse de référence ([Cochrane CD003297](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)) analyse 21 essais contrôlés randomisés évaluant le *Viscum album* chez des patients atteints de cancer. La majorité des études présente des défauts méthodologiques graves (absence d'aveugle fiable en raison des réactions cutanées au point d'injection, petits effectifs, biais de sélection). Les auteurs concluent que les preuves sont faibles et insuffisantes pour déterminer si les extraits de gui améliorent la survie ou la qualité de vie.
+- **Synthèses indépendantes et agences oncologiques sur le gui (*Viscum album*) :** la revue systématique en deux parties de **Freuding et al. (2019, *J Cancer Res Clin Oncol*, sans conflit d'intérêts déclaré)** conclut à l'absence de preuve fiable d'un bénéfice de survie et relève des faiblesses méthodologiques majeures dans les essais publiés (absence d'aveugle fiable du fait des réactions cutanées locales au point d'injection, petits effectifs, biais de sélection), rejoignant les constats antérieurs d'**Ernst et al. (2003)**. Sur le plan institutionnel, le **National Cancer Institute (NCI — NIH, fiche PDQ® mise à jour en novembre 2024)** rappelle que la FDA n'a approuvé aucun extrait de gui dans le traitement du cancer et souligne la faible qualité des études disponibles ; de même, la recommandation allemande **S3 AWMF `032-055OL` (Version 2.0, mai 2024)** ne formule aucune recommandation en faveur du gui sur la survie.
 - **Épidémiologie vaccinale :** plusieurs études épidémiologiques européennes (en Allemagne, en Autriche, aux Pays-Bas ou au Royaume-Uni — résumées également dans des synthèses critiques d'Edzard Ernst et de vulgarisation de l'AFIS) documentent des **épidémies récurrentes de rougeole** centrées sur des écoles Steiner-Waldorf et des communautés anthroposophiques où la couverture vaccinale ROR reste très inférieure au seuil d'immunité collective.
 - **Enquêtes institutionnelles :** les rapports officiels de la MIVILUDES — complétés par des travaux journalistiques et universitaires — soulignent le décalage entre l'image écologique et bienveillante affichée au public et la doctrine occulte qui structure l'ensemble du réseau.
 
@@ -64,7 +64,10 @@ Il est donc **établi** que le socle théorique de la médecine anthroposophique
 
 ### Autorités sanitaires officielles et littérature scientifique primaire
 
-- **Cochrane — Horneber MA et al. (2008)** — *Mistletoe therapy in oncology*, *Cochrane Database of Systematic Reviews*, `CD003297.pub2`, DOI [`10.1002/14651858.CD003297.pub2`](https://doi.org/10.1002/14651858.CD003297.pub2) ([synthèse Cochrane](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)).
+- **Freuding M, Keinki C, Micke O, Buentzel J, Huebner J (2019)** — *Mistletoe in oncological treatment: a systematic review — Part 1: survival and safety* (`PMID 30673873`, DOI [`10.1007/s00432-018-02837-4`](https://doi.org/10.1007/s00432-018-02837-4)) et *Part 2: quality of life and toxicity of cancer treatment* (`PMID 30673872`, DOI [`10.1007/s00432-018-02838-3`](https://doi.org/10.1007/s00432-018-02838-3)), *J Cancer Res Clin Oncol*.
+- **National Cancer Institute (NCI — NIH)** — [*PDQ® Mistletoe Extracts (Health Professional Version)*](https://www.cancer.gov/about-cancer/treatment/cam/hp/mistletoe-pdq) (mise à jour novembre 2024).
+- **Leitlinienprogramm Onkologie (DKG/DKH/AWMF)** — [*S3-Leitlinie Komplementärmedizin in der Behandlung von onkologischen PatientInnen*](https://register.awmf.org/assets/guidelines/032-055OLk_S3_Komplementaermedizin-in-der-Behandlung-von-onkologischen-PatientInnen-2025-06.pdf) (AWMF `032-055OL`, Version 2.0, mai 2024).
+- **Ernst E, Schmidt K, Steuer-Vogt MK (2003)** — *Mistletoe for cancer? A systematic review of randomised clinical trials*, *Int J Cancer* (`PMID 12949804`, DOI [`10.1002/ijc.11386`](https://doi.org/10.1002/ijc.11386)).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

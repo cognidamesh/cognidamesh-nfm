@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Gentle physical activity with modest effects comparable to standard exercise for chronic low back pain; esoteric concepts are unfounded, eye yoga is refuted, and serious cultic risks are documented in some currents."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 23
@@ -21,7 +21,7 @@ By contrast, esoteric and major therapeutic claims (such as "opening chakras," "
 
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Chronic non-specific low back pain (as gentle physical exercise and mobility) | Limited or conflicting evidence | Small gains in function and pain vs no exercise at 3 months (below clinically important thresholds), with little or no difference compared with other back-focused exercise (Cochrane Wieland et al., 2022); listed among group exercise options by NICE (`NG59`). |
+| Chronic non-specific low back pain (as gentle physical exercise and mobility) | Limited or conflicting evidence | Small-to-moderate gains in pain and function vs no exercise, with no clear superiority over other structured exercise programs (NHMRC 2024–2025; WHO 2023; Chou et al., 2017; Qaseem et al., 2017; Hayden et al., 2021 / CDSR `CD009790.pub2`); listed among group exercise options by NICE (`NG59`). |
 | "Eye yoga" (myopia, presbyopia), hormonal yoga, curing serious diseases, chakra activation | Scientifically refuted or major hazard | No anatomical or physiological basis (ocular refraction depends on eye geometry and lens optics rather than muscle exercises); no clinical backing; risks of loss of chance and coercive control flagged by MIVILUDES in closed guru-led currents. |
 
 > **Informational reference only:** this sheet summarizes systematic reviews and health-authority guidance. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -48,8 +48,9 @@ In France, teaching yoga carries neither a medical or paramedical state diploma 
 
 The strongest body of controlled evidence evaluates chronic low back pain, yoga's most extensively studied clinical target.
 
-- **Cochrane review (Wieland et al., 2022, `CD010671.pub3`):** pooling 21 randomized controlled trials (2,223 adults with chronic non-specific low back pain), reviewers noted that all trials carried high risk of performance and detection bias because participants were unblinded and outcomes self-reported. At three months, compared with no exercise, yoga produced improvements in back-specific function (mean difference MD = −1.69 on the 0–24 Roland-Morris scale; low certainty) and pain (MD = −4.53 on a 0–100 scale; moderate certainty) that fell **short of minimal clinically important differences** (5 points and 15 points, respectively). Compared with back-focused exercise controls (8 trials, 912 participants), yoga showed **little or no difference** in function (MD = −0.38; moderate certainty). Adverse events (mainly increased back pain) were higher than with no exercise (risk ratio RR = 4.76; 43 per 1,000 vs 9 per 1,000), yet similar to other exercise programs (RR = 0.93; 84 per 1,000 vs 91 per 1,000).
-- **NICE Guideline `NG59` (2016/2020):** for adult low back pain and sciatica, UK guidelines include group exercise programs (covering stretching, strengthening, or yoga) as one acceptable physical activity option, without attributing unique superiority over conventional exercise.
+- **Australian NHMRC evidence review (2024, published April 2025):** conducted under the *Natural Therapies Review 2024*, this independent evaluation confirms modest improvements in pain and functional capacity for chronic low back pain compared with inactivity, but finds no proven specific superiority over other structured exercise programs (with trials mostly unblinded and exposed to performance bias).
+- **WHO (December 2023) and NICE (`NG59`, 2016/2020) guidelines:** the World Health Organization guideline on chronic primary low back pain in adults issues a conditional recommendation (low certainty) in favor of structured exercise programs, without attributing superiority to any single style. Likewise, UK NICE guidelines (`NG59`) include group exercise programs (covering stretching, strengthening, or yoga) as one acceptable physical activity option, without claiming unique efficacy over standard exercise.
+- **Independent systematic reviews and network meta-analyses:** a systematic review by Chou et al. (*Ann Intern Med*, 2017) and the American College of Physicians clinical practice guideline (Qaseem et al., 2017) report small-to-moderate effects in chronic low back pain comparable to other physical exercises across unblinded trials. The network meta-analysis by Hayden et al. (*J Physiother*, 2021) and its companion independent CDSR systematic review (`CD009790.pub2`, `PMID 34580864`) confirm that exercise therapy modestly improves pain and disability versus no treatment, with no decisive advantage for one specific modality over other structured exercise formats.
 - **"Eye yoga":** no rigorous clinical trial shows that eye exercises correct myopia, astigmatism, or presbyopia; a science-popularization article by Sébastien Point for AFIS (2019) summarizes the anatomical and optical reasons behind this lack of physiological validity.
 
 ### Specific versus contextual effects
@@ -58,7 +59,7 @@ No clinical trial has tested yoga against a credible "sham yoga" control, and la
 
 ### Epistemic status
 
-- **Established facts:** postural yoga yields modest gains in chronic low back pain compared with inactivity, with no clear advantage over other adapted physical exercises (Cochrane, 2022); chakra theories and eye yoga lack scientific validity; severe abuses and coercive control have been documented in certain sectarian groups.
+- **Established facts:** postural yoga yields modest gains in chronic low back pain compared with inactivity, with no demonstrated advantage over other adapted physical exercises (NHMRC, 2025; WHO, 2023; Hayden et al., 2021); chakra theories and eye yoga lack scientific validity; severe abuses and coercive control have been documented in certain sectarian groups.
 - **Inferences:** benefits observed in secular practice stem from gentle physical conditioning, muscular strengthening, and calm breathing rather than any esoteric doctrine.
 - **What remains unknown:** precise long-term differences between specific postural styles and tailored physical therapy regimens.
 
@@ -76,8 +77,12 @@ For safe practice, stick to secular classes framed frankly as physical exercise 
 
 ### Official health authorities and primary scientific literature
 
-- Wieland LS, Skoetz N, Pilkington K, Vempati R, D'Adamo CR, Berman BM. *Yoga for chronic non-specific low back pain*. Cochrane Database of Systematic Reviews 2022, Issue 11, `CD010671.pub3`. PMID: `36398843`. DOI: `10.1002/14651858.CD010671.pub3`. [PMC9673466 text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673466/).
-- National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (updated 2020). [NICE guidance](https://www.nice.org.uk/guidance/ng59).
+- National Health and Medical Research Council (NHMRC) / Australian Government Department of Health and Aged Care. *Natural Therapies Review 2024: Yoga evidence evaluation (Main report)*, April 2025. [PDF report](https://www.health.gov.au/sites/default/files/2025-04/natural-therapies-review-2024-yoga-evidence-evaluation.pdf).
+- World Health Organization (WHO). *WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings*, December 2023. [WHO publication](https://www.who.int/publications/i/item/9789240081789).
+- National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (updated 2020). [NICE guidance](https://www.nice.org.uk/guidance/ng59/chapter/recommendations).
+- Chou R, Deyo R, Friedly J, et al. *Nonpharmacologic Therapies for Low Back Pain: A Systematic Review for an American College of Physicians Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):493-505. PMID: `28192793`. DOI: `10.7326/M16-2459`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28192793/).
+- Qaseem A, Wilt TJ, McLean RM, Forciea MA (Clinical Guidelines Committee of the ACP). *Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):514-530. PMID: `28192789`. DOI: `10.7326/M16-2367`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28192789/).
+- Hayden JA, Ellis J, Ogilvie R, et al. *Some types of exercise are more effective than others in people with chronic low back pain: a network meta-analysis*. *J Physiother* 2021;67(4):252-262 (`PMID 34538747`, DOI: `10.1016/j.jphys.2021.09.004`); and independent CDSR systematic review *Exercise therapy for chronic low back pain*, `CD009790.pub2` (`PMID 34580864`, [PubMed record](https://pubmed.ncbi.nlm.nih.gov/34580864/)).
 
 ### Reliable science popularization and knowledge summaries
 

@@ -3,7 +3,7 @@ title: "Répertoire des pratiques évaluées"
 slug: "fiches"
 section: "fiches"
 summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
-updated: "2026-12-08"
+updated: "2026-12-10"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -16,7 +16,7 @@ Pour permettre une comparaison rapide sans sacrifier les nuances cliniques, tout
 1. **En bref et niveau de preuve** : résumé opérationnel et classement par indication selon l'échelle Cognidamesh-NFM.
 2. **Origines et promesses thérapeutiques** : contexte historique, allégations courantes et statut réglementaire.
 3. **Plausibilité biologique et cadre légal** : compatibilité des mécanismes invoqués avec les sciences biomédicales et règles d'exercice applicables.
-4. **État des preuves cliniques** : synthèse des revues systématiques (Cochrane), expertises collectives (Inserm, HAS, NICE, NHMRC) et essais contrôlés face à un placebo ou à une procédure simulée.
+4. **État des preuves cliniques** : synthèse des revues systématiques indépendantes (CDSR évaluées par les pairs et littérature PubMed/MEDLINE), expertises collectives (Inserm, HAS, NICE, NHMRC) et essais contrôlés face à un placebo ou à une procédure simulée.
 5. **Risques documentés et pertes de chance** : toxicité directe, retards au diagnostic ou aux traitements curatifs, coûts abusifs et signaux de dérive sectaire.
 6. **Sources officielles, littérature primaire et vulgarisation scientifique** : références probantes de Palier 1 (autorités sanitaires officielles et littérature scientifique primaire), suivies en Palier 2 distinct de sources fiables de vulgarisation scientifique et de synthèse des connaissances.
 

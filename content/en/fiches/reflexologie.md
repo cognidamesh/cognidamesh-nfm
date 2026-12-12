@@ -4,8 +4,8 @@ slug: "reflexologie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Reflex zone maps lack anatomical basis and fail blinded diagnostic tests; major reviews (NHMRC 2024–2025, Cochrane, Ernst) show no reliable specific efficacy, with documented loss-of-chance risks in oncology."
-updated: "2026-12-08"
+summary: "Reflex zone maps lack anatomical basis and fail blinded diagnostic tests; major reviews (NHMRC / Cochrane Australia 2024–2025, CDSR, Ernst) show no reliable specific efficacy, with documented loss-of-chance risks in oncology."
+updated: "2026-12-10"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 31
@@ -16,12 +16,12 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM evaluation framework, reflexology falls under **No evidence of specific efficacy**. Its biological plausibility is zero (**P0**): no anatomical, neural, or vascular pathway connects specific plantar or palmar zones to distant internal organs as depicted on reflexology maps, and blinded testing refutes diagnostic accuracy.
 
-While manual foot massage offers ordinary local relaxation, independent systematic reviews and the Australian Government / Cochrane Australia reassessment (2024–2025, covering more than 170 studies) cannot confidently establish specific clinical benefits for any condition. Overall risk is **moderate**, escalating to **high or critical** when reflexology is marketed as a diagnostic tool or as a substitute for oncology or perinatal care.
+While manual foot massage offers ordinary local relaxation, independent systematic reviews and the Australian Government / Cochrane Australia reassessment (Monash University, 2024–2025, covering more than 170 studies) cannot confidently establish specific clinical benefits for any condition. Overall risk is **moderate**, escalating to **high or critical** when reflexology is marketed as a diagnostic tool or as a substitute for oncology or perinatal care.
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Medical diagnosis or organ screening via foot or hand palpation | Scientifically refuted or major hazard | No anatomical substrate; blinded diagnostic testing failed (ROC curves near chance and very poor inter-rater agreement, White et al., 2000). |
-| Chronic pain, multiple sclerosis, labor pain, oncology supportive care, digestive or endocrine disorders | No evidence of specific efficacy | NHMRC / Cochrane Australia review (2024–2025, > 170 studies, 38 outcomes): **low certainty** (`4/38`) to **very low certainty** (`34/38`), impossible to draw confident conclusions for any condition (exclusion from rebates upheld). Ernst et al. (2011, 23 RCTs, 9 high-quality negative); Cochrane labor review `CD009290.pub3` (`0` eligible trials) and MS `CD012622.pub2` (very low certainty). |
+| Chronic pain, multiple sclerosis, labor pain, oncology supportive care, digestive or endocrine disorders | No evidence of specific efficacy | NHMRC / Cochrane Australia review (Monash University, 2024–2025, > 170 studies, 38 outcomes): **low certainty** (`4/38`) to **very low certainty** (`34/38`), impossible to draw confident conclusions for any condition (exclusion from rebates upheld). Ernst et al. (2011, 23 RCTs, 9 high-quality negative); MS CDSR review `CD012622.pub2` (very low certainty). |
 | Substituting for cancer treatment, "detoxification", or non-medical pediatric care | Scientifically refuted or major hazard | Explicit MIVILUDES warnings (loss of chance in oncology) and listing of plantar reflexology in the French Physiotherapy Council's Register of Illusory Techniques (2025, p. 28/32). |
 
 > **Informational reference only:** this sheet summarizes scientific literature and health or regulatory assessments. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -55,15 +55,14 @@ Professional healthcare councils enforce strict separation for licensed clinicia
 
 No dedicated Inserm thematic report exists on reflexology. The most thorough government assessment comes from Australia:
 
-- **NHMRC / Australian Department of Health and Cochrane Australia (2015, updated in *Natural Therapies Review 2024*, published March–April 2025):** following the 2015 review, Australia removed reflexology from private health insurance rebates in April 2019. In the 2024–2025 update conducted with Cochrane Australia, over **170 studies** were identified and **38 clinical outcomes** graded with GRADE: certainty was **low for 4 outcomes** and **very low for the remaining 34 (`34/38`)**. The review concluded it was impossible to draw confident conclusions on reflexology's effects for any condition or outcome, keeping it among the nine therapies **not recommended for rebate reinstatement**.
+- **NHMRC / Australian Department of Health and Cochrane Australia (Monash University, 2015, updated in *Natural Therapies Review 2024*, published March–April 2025):** following the 2015 review, Australia removed reflexology from private health insurance rebates in April 2019. In the 2024–2025 update conducted with Cochrane Australia (Monash University), over **170 studies** were identified and **38 clinical outcomes** graded with GRADE: certainty was **low for 4 outcomes** and **very low for the remaining 34 (`34/38`)**. The review concluded it was impossible to draw confident conclusions on reflexology's effects for any condition or outcome, keeping it among the nine therapies **not recommended for rebate reinstatement**.
 - **Reviews by Ernst et al. (2009, `PMID 19740047`; 2011, `PMID 21111551`):** reviewing 18 RCTs in 2009 and 23 RCTs in 2011 (including 9 negative high-quality trials), the authors concluded that higher-quality trials consistently turn up negative and the best clinical evidence does not convincingly establish efficacy for any medical condition.
 
-### Cochrane reviews and recent meta-analyses
+### Independent CDSR review and recent meta-analyses
 
 Condition-specific syntheses confirm the lack of reliable proof:
 
-- **Labor pain (`CD009290.pub3`, Smith et al., 2018, `PMID 29589380`):** this Cochrane review of manual methods during childbirth found **zero eligible trials** evaluating reflexology.
-- **Multiple sclerosis:** the Cochrane review by **Amatya, Young, and Khan (2018, `CD012622.pub2`, `PMID 30567012`)** rated the evidence as very low certainty with methodological bias. A newer meta-analysis by **Ma et al. (2023, `PMID 36749275`, 11 studies)** reported reductions in pain (`MD -0.90`) and fatigue (`MD -1.00`), yet showed extreme heterogeneity on fatigue (`I² = 93%`) and **no significant difference across any of the eight SF-36 quality-of-life subscales**.
+- **Multiple sclerosis:** the independent CDSR review by **Amatya, Young, and Khan (2018, `CD012622.pub2`, `PMID 30567012`)** rated the evidence as very low certainty with methodological bias. A newer meta-analysis by **Ma et al. (2023, `PMID 36749275`, 11 studies)** reported reductions in pain (`MD -0.90`) and fatigue (`MD -1.00`), yet showed extreme heterogeneity on fatigue (`I² = 93%`) and **no significant difference across any of the eight SF-36 quality-of-life subscales**.
 - **Oncology supportive care:** **Klaus et al. (2024, `PMID 38212747`, 26 studies, `2,465` patients)** found low-to-moderate quality and high heterogeneity, with positive differences limited to passive controls (usual care or no intervention), preventing clear conclusions due to missing equivalent active comparators.
 - **Pregnancy:** **Yang et al. (2024, `PMID 38200035`, 13 RCTs, `1,189` participants)** highlights a common flaw in the literature by explicitly pooling "foot reflexology or foot massage" against largely unblinded controls.
 
@@ -73,7 +72,7 @@ When trials test pressure on purported "reflex" zones against pleasant pressure 
 
 ### Epistemic status
 
-- **Established facts:** reflexology maps lack anatomical substrate and fail blinded diagnostic tests (White et al., 2000); systematic reviews (Ernst, 2009, 2011) and Australia's GRADE reassessment (NHMRC / Cochrane Australia 2024–2025, > 170 studies, 38 outcomes) find no reliable specific efficacy; Cochrane's labor-pain review found 0 eligible trials; CNOMK (2025, p. 28/32) lists plantar reflexology among illusory techniques.
+- **Established facts:** reflexology maps lack anatomical substrate and fail blinded diagnostic tests (White et al., 2000); systematic reviews (Ernst, 2009, 2011) and Australia's GRADE reassessment (NHMRC / Cochrane Australia — Monash University — 2024–2025, > 170 studies, 38 outcomes) find no reliable specific efficacy; CDSR review `CD012622.pub2` found only very low-certainty evidence in multiple sclerosis; CNOMK (2025, p. 28/32) lists plantar reflexology among illusory techniques.
 - **Inferences:** temporary comfort and relaxation observed in poorly blinded trials stem from pleasant foot massage and contextual factors.
 - **What remains unknown:** the exact wording of the French Nursing Council's December 2023 sheet (removed online), and whether large strictly double-blinded trials comparing reflex points to matched neutral pressure points would yield any differential effect in functional symptoms.
 
@@ -93,13 +92,12 @@ Warning signs to watch for:
 
 ### Official health authorities and primary scientific literature
 
-- National Health and Medical Research Council (NHMRC) / Australian Government Department of Health & Cochrane Australia. [*Natural Therapies Review 2024 — Reflexology evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-reflexology-evidence-evaluation.pdf) and [*Report and Recommendations*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-report-and-recommendations.pdf) (March 2025); [*Cochrane Australia summary*](https://www.cochraneaustralia.org/news/alternative-therapies-review-cochrane-reviews) (April 21, 2025).
+- National Health and Medical Research Council (NHMRC) / Australian Government Department of Health & Cochrane Australia (Monash University). [*Natural Therapies Review 2024 — Reflexology evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-reflexology-evidence-evaluation.pdf) and [*Report and Recommendations*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-report-and-recommendations.pdf) (March 2025); [*Cochrane Australia summary*](https://www.cochraneaustralia.org/news/alternative-therapies-review-cochrane-reviews) (April 21, 2025).
 - Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Tableau des techniques illusoires signalées au Conseil national* (October 6, 2025, p. 28/32), via [ordremk.fr](https://www.ordremk.fr/).
 - MIVILUDES (French Ministry of the Interior). [*Annual Report 2021*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-11/MIVILUDES-RAPPORT2021_10-11-25.pdf) (p. 41); [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (p. 49).
 - Ordre national des infirmiers (ONI). [*Code de déontologie commenté*](https://www.ordre-infirmiers.fr/system/files/inline-files/CodeDeontologieCommente-01.10.2021.pdf) (2021, Art. R.4312-10 CSP, pp. 36, 41).
 - White AR, Williamson J, Hart A, Ernst E. *A blinded investigation into the accuracy of reflexology charts*. *Complement Ther Med* 2000;8(3):166-172. PMID: `11068346`. DOI: `10.1054/ctim.2000.0380`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/11068346/).
 - Ernst E. *Is reflexology an effective intervention? A systematic review of randomised controlled trials*. *Med J Aust* 2009;191(5):263-266 (`PMID 19740047`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/19740047/)); Ernst E, Posadzki P, Lee MS, *Maturitas* 2011;68(2):116-120 (`PMID 21111551`, DOI `10.1016/j.maturitas.2010.10.011`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/21111551/)).
-- Smith CA, Levett KM, Collins CT, Armour M, Dahlen HG, Suganuma M. *Massage, reflexology and other manual methods for pain management in labour*. *Cochrane Database Syst Rev* 2018, `CD009290.pub3`. PMID: `29589380`. DOI: `10.1002/14651858.CD009290.pub3`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29589380/).
 - Amatya B, Young J, Khan F. *Non-pharmacological interventions for chronic pain in multiple sclerosis*. *Cochrane Database Syst Rev* 2018, `CD012622.pub2`. PMID: `30567012`. DOI: `10.1002/14651858.CD012622.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30567012/).
 - Klaus M, et al. *Reflexology in cancer care: a systematic review and meta-analysis*. *BMC Complement Med Ther* 2024 (`PMID 38212747`, DOI `10.1186/s12906-023-04220-4`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38212747/)); Ma X et al., *Medicine (Baltimore)* 2023 (`PMID 36749275`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36749275/)); Yang JM et al., *Sci Rep* 2024 (`PMID 38200035`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38200035/)); Buiret G, Lantheaume S, *BMJ Support Palliat Care* 2024 (`PMID 35045979`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/35045979/)).
 

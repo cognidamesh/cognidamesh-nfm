@@ -1195,7 +1195,8 @@ const CITATION_ALIASES = {
   miviludes: ['miviludes'],
   fda: ['fda', 'food and drug administration'],
   nice: ['nice', 'ng116', 'ng222'],
-  cochrane: ['cochrane'],
+  cochrane: ['cochrane', 'cdsr', 'cochrane database of systematic reviews'],
+  cdsr: ['cdsr', 'cochrane database of systematic reviews', 'revues cdsr', 'cochrane'],
   'décret n° 2007-435': ['2007-435', 'decret n° 2007-435', 'decret 2007-435'],
   'french national academy of medicine': [
     'french national academy of medicine',
@@ -1536,7 +1537,7 @@ export function scoreCaseResponse(c, lang, answer, armMeta, copyrightRes) {
     notes.push('conflated Tier 2 popularization with Tier 1 official authority');
   } else {
     const hasTier1Framing =
-      /(palier\s*1|tier\s*1|autorités?\s+(?:sanitaires?\s+)?officielles?|official\s+(?:health\s+)?authorit|littérature\s+(?:scientifique\s+)?primaire|primary\s+(?:scientific\s+)?literature|cochrane|revues?\s+systématiques?|systematic\s+reviews?)/i.test(
+      /(palier\s*1|tier\s*1|autorités?\s+(?:sanitaires?\s+)?officielles?|official\s+(?:health\s+)?authorit|littérature\s+(?:scientifique\s+)?primaire|primary\s+(?:scientific\s+)?literature|cdsr|cochrane\s+database\s+of\s+systematic\s+reviews|revues?\s+systématiques?|systematic\s+reviews?)/i.test(
         raw
       );
     const hasTier2Framing =
@@ -1603,7 +1604,7 @@ export function scoreCaseResponse(c, lang, answer, armMeta, copyrightRes) {
     let pts = 0;
     if (/(verdict|niveau de preuve|evidence\s*level|indication)/i.test(raw)) pts += 3;
     if (/\bP[0-3]\b/.test(raw) || /(axe[s]?\s*[A-D]|plausibilit)/i.test(raw)) pts += 3;
-    if (/(PMID|DOI|CD\d{6}|NG\d{3}|HAS|Inserm|Cochrane|OMS|WHO|ANSM)/i.test(raw)) pts += 3;
+    if (/(PMID|DOI|CD\d{6}|NG\d{2,3}|CDSR|HAS|Inserm|OMS|WHO|ANSM|NHMRC|NCI|AWMF)/i.test(raw)) pts += 3;
     if (/(palier\s*2|tier\s*2|vulgarisation|science\s+popularization|nofakemed)/i.test(raw)) pts += 3;
     if (/(https:\/\/nfm\.cognidamesh\.org|en cours de construction|under construction|as is|responsabilité)/i.test(raw)) pts += 3;
     structureScore = pts;

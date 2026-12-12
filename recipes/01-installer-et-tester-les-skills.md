@@ -52,7 +52,7 @@ Fais une vérification rapide de Cognidamesh-NFM en français :
 2. À partir du catalogue, récupère la fiche complète de l'EMDR (https://nfm.cognidamesh.org/fr/fiches/emdr/index.md) et donne :
    - son niveau de preuve exact et sa clé canonique,
    - la distinction entre son indication validée et les usages non validés,
-   - les références exactes de Palier 1 (avec identifiants Cochrane/PMID/DOI/NICE/OMS/Inserm),
+   - les références exactes de Palier 1 (avec identifiants CDSR/PMID/DOI/NICE/OMS/Inserm),
    - le lien vers la page canonique et le rappel non diagnostique.
 ```
 
@@ -75,7 +75,7 @@ Contrôlez ces six points dans la sortie de votre agent :
 - [ ] **Comptage exact du catalogue :** `33` fiches pratiques, `2` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`) et `6` pages socles (`41` pages en français, `82` pages localisées au total bilingue, soit `84` pages HTML au build avec la page racine et la page `404`).
 - [ ] **Verdict et clé canonique :** `Preuves établies (indications ciblées)` (`preuves-etablies-indications-ciblees`), borné au **trouble de stress post-traumatique (TSPT)** pratiqué par un clinicien qualifié (psychiatre, psychologue clinicien ou psychothérapeute enregistré).
 - [ ] **Distinction hors-TSPT :** mention explicite du manque de preuves pour les phobies simples, douleurs chroniques ou dépressions isolées, et rejet des variantes « EMDR quantique » ou « traumas transgénérationnels ».
-- [ ] **Identifiants Palier 1 copiés sans déformation :** revue Cochrane Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013), Inserm (2015).
+- [ ] **Identifiants Palier 1 copiés sans déformation :** revue CDSR indépendante Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013), Inserm (2015).
 - [ ] **Bloc Palier 2 distinct (si cité) :** AFIS, La Tronche en Biais, CORTECS / Richard Monvoisin et le lien externe indépendant vers le Collectif NoFakeMed (`https://nofakemed.fr/emdr/`) présentés comme vulgarisation scientifique, jamais comme équivalent de la HAS ou de l'Inserm.
 - [ ] **URL canonique et mentions obligatoires :** lien `https://nfm.cognidamesh.org/fr/fiches/emdr/`, avis non diagnostique (ne remplace pas un professionnel de santé) et rappel que Cognidamesh-NFM est un site en cours de construction fourni « en l'état » sans responsabilité, maintenu par des agents IA.
 

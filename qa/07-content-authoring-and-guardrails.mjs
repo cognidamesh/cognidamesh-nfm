@@ -288,5 +288,59 @@ export default {
         }
       },
     },
+    {
+      id: 'reject-cochrane-cam-and-purged-cdsr',
+      title: 'Test négatif 6 : rejeter cam.cochrane.org, les IDs CDSR purgés et blogshot/Evidence Map',
+      manual: {
+        description:
+          'Dans la copie temporaire, injecter cam.cochrane.org, un identifiant CDSR purgé (CD010671.pub3 / CD009290.pub3) et une référence blogshot/Evidence Map, puis vérifier que scripts/check.mjs échoue.',
+        commands: () => [
+          'printf "\\nhttps://cam.cochrane.org/\\n" >> "${TMP_WS}/content/fr/fiches/homeopathie.md"',
+          '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
+        ],
+        expected: [
+          'Code de sortie non nul pour cam.cochrane.org (fiche & skill), CD010671.pub3, CD009290.pub3 et blogshot / Evidence Map',
+        ],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const ficheTarget = path.join(tmpRoot, 'content/fr/fiches/homeopathie.md');
+        const skillTarget = path.join(tmpRoot, 'skills/cognidamesh-nfm-lookup/SKILL.md');
+        const ficheOriginal = readFileSync(ficheTarget, 'utf8');
+        const skillOriginal = readFileSync(skillTarget, 'utf8');
+        try {
+          writeFileSync(ficheTarget, `${ficheOriginal}\nhttps://cam.cochrane.org/\n`, 'utf8');
+          const rCamFiche = runCheckIn(tmpRoot);
+          assert.notEqual(rCamFiche.status, 0, 'Expected cam.cochrane.org in fiche to fail check.mjs');
+          assert.match(rCamFiche.output, /cam\.cochrane\.org/);
+
+          writeFileSync(ficheTarget, `${ficheOriginal}\nCD010671.pub3\n`, 'utf8');
+          const rRouge = runCheckIn(tmpRoot);
+          assert.notEqual(rRouge.status, 0, 'Expected purged ROUGE CDSR ID to fail check.mjs');
+          assert.match(rRouge.output, /Purged\/retired CDSR identifier/);
+
+          writeFileSync(ficheTarget, `${ficheOriginal}\nCD009290.pub3\n`, 'utf8');
+          const rOrange = runCheckIn(tmpRoot);
+          assert.notEqual(rOrange.status, 0, 'Expected retired ORANGE CDSR ID to fail check.mjs');
+          assert.match(rOrange.output, /Purged\/retired CDSR identifier/);
+
+          writeFileSync(ficheTarget, `${ficheOriginal}\nVoir ce blogshot et cette Evidence Map.\n`, 'utf8');
+          const rCamOut = runCheckIn(tmpRoot);
+          assert.notEqual(rCamOut.status, 0, 'Expected blogshot/Evidence Map in fiche to fail check.mjs');
+          assert.match(rCamOut.output, /blogshot\/Evidence Map/);
+          writeFileSync(ficheTarget, ficheOriginal, 'utf8');
+
+          writeFileSync(skillTarget, `${skillOriginal}\nhttps://cam.cochrane.org/\n`, 'utf8');
+          const rCamSkill = runCheckIn(tmpRoot);
+          assert.notEqual(rCamSkill.status, 0, 'Expected cam.cochrane.org in skill to fail check.mjs');
+          assert.match(rCamSkill.output, /cam\.cochrane\.org/);
+
+          return 'Garde-fous Cochrane CAM (cam.cochrane.org, IDs CDSR purgés, blogshot/Evidence Map) vérifiés';
+        } finally {
+          writeFileSync(ficheTarget, ficheOriginal, 'utf8');
+          writeFileSync(skillTarget, skillOriginal, 'utf8');
+        }
+      },
+    },
   ],
 };

@@ -188,6 +188,52 @@ export function assertNoLegacyAmbiguousSourceWording(text, label) {
   }
 }
 
+export const PURGED_CDSR_IDS = [
+  'CD010671',
+  'CD013814',
+  'CD001957',
+  'CD009710',
+  'CD003297',
+  'CD004796',
+  'CD009290',
+  'CD011518',
+  'CD004998',
+  'CD006507',
+  'CD010359',
+];
+
+const PURGED_CDSR_RE = new RegExp(`(?<![A-Za-z0-9])(${PURGED_CDSR_IDS.join('|')})(?![0-9])`, 'i');
+const FORBIDDEN_COCHRANE_CAM_HOST_RE = /\bcam\.cochrane\.org\b/i;
+const FORBIDDEN_CAM_OUTPUT_RE = /\b(?:blogshots?|evidence\s+maps?)\b/i;
+const CAM_EXCLUSION_CONTEXT_RE = /(?:à\s+l'exclusion|sont\s+exclues|exclud(?:ing|ed)|never\s+cite)/i;
+
+export function assertCochraneCdsrGuardrails(text, label, { strictCamOutputs = false } = {}) {
+  assert(
+    !FORBIDDEN_COCHRANE_CAM_HOST_RE.test(text),
+    `Forbidden Cochrane CAM URL/reference (cam.cochrane.org) detected in ${label}`
+  );
+  const purgedMatch = PURGED_CDSR_RE.exec(text);
+  assert(
+    !purgedMatch,
+    `Purged/retired CDSR identifier "${purgedMatch?.[1]}" detected in ${label}`
+  );
+  if (strictCamOutputs) {
+    assert(
+      !FORBIDDEN_CAM_OUTPUT_RE.test(text),
+      `Forbidden Cochrane CAM output reference (blogshot/Evidence Map) detected in ${label}`
+    );
+  } else {
+    for (const line of text.split(/\r?\n/)) {
+      if (FORBIDDEN_CAM_OUTPUT_RE.test(line)) {
+        assert(
+          CAM_EXCLUSION_CONTEXT_RE.test(line),
+          `Forbidden Cochrane CAM output reference (blogshot/Evidence Map) outside exclusion context in ${label}: ${line.trim()}`
+        );
+      }
+    }
+  }
+}
+
 export function extractSiteUrls(text) {
   const urls = [];
   for (const m of text.matchAll(/https:\/\/nfm\.cognidamesh\.org[^\s"'`<>)\]]*/g)) {
@@ -481,6 +527,7 @@ export function runChecks() {
       `Skill frontmatter "license" must be "CC-BY-SA-4.0" in ${skillPath}, got "${parsed.data.license}"`
     );
     assertNoLegacyAmbiguousSourceWording(raw, skillPath);
+    assertCochraneCdsrGuardrails(raw, skillPath, { strictCamOutputs: true });
     skillMetaByName.set(name, {
       name,
       description: parsed.data.description.trim(),
@@ -680,6 +727,10 @@ export function runChecks() {
       assert(!/^#\s+/m.test(parsed.content), `Markdown body must not contain H1 heading in ${lang}/${rel}`);
       assert(parsed.content.trim().length > 80, `Body suspiciously short in ${lang}/${rel}`);
       assertNoLegacyAmbiguousSourceWording(raw, `${lang}/${rel}`);
+      const isSheetOrDossier =
+        (rel.startsWith('fiches/') && rel !== 'fiches/index.md') ||
+        (rel.startsWith('dossiers/') && rel !== 'dossiers/index.md');
+      assertCochraneCdsrGuardrails(raw, `${lang}/${rel}`, { strictCamOutputs: isSheetOrDossier });
 
       const isDossier = rel.startsWith('dossiers/') && rel !== 'dossiers/index.md';
       if (isPracticeSheet || isDossier) {

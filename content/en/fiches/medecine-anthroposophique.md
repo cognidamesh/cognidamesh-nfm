@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Esoteric medical system rooted in Rudolf Steiner's occultism: unreliable mistletoe cancer evidence, doctrines incompatible with biology, and documented measles outbreaks from low vaccination."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 16
@@ -20,7 +20,7 @@ Derived from Rudolf Steiner's anthroposophy, anthroposophic medicine rests on an
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
 | Overall medical system (potentized remedies, rhythmic baths, curative eurythmy, "balancing subtle bodies") | Scientifically refuted or major hazard | Occult and vitalist doctrine incompatible with modern physiology; no specific efficacy beyond placebo. |
-| Cancer treatment or adjuvant care using mistletoe extract (*Viscum album*, e.g., Iscador, Helixor) | Scientifically refuted or major hazard | Horneber et al.'s Cochrane review (2008) concludes available trials are too weak methodologically to recommend mistletoe for survival or quality of life. |
+| Cancer treatment or adjuvant care using mistletoe extract (*Viscum album*, e.g., Iscador, Helixor) | Scientifically refuted or major hazard | Independent systematic reviews (Freuding et al., 2019; Ernst et al., 2003), NCI PDQ® (2024), and the German S3 guideline (`AWMF 032-055OL`, 2024) find no reliable evidence of survival benefit and highlight severe methodological flaws; no mistletoe extract is FDA-approved for cancer. |
 
 - **Biological plausibility:** implausible (beliefs about "etheric, astral, and Ego bodies," karma, and planetary forces stand outside natural science).
 - **Overall risk profile:** critical, combining loss of chance in oncology and pediatrics, vaccine-preventable disease outbreaks, and ideological indoctrination risks.
@@ -45,11 +45,11 @@ In France, no accredited university medical specialty validates anthroposophic m
 
 Independent evaluations do not bear out anthroposophic claims:
 
-- **Cochrane review on mistletoe in oncology (Horneber et al., 2008):** this systematic review ([Cochrane CD003297](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)) examined 21 randomized controlled trials of *Viscum album* in cancer patients. Most trials suffered from severe methodological flaws, including broken blinding (injections cause visible local skin reactions), small samples, and selection bias. Reviewers found evidence too weak and unreliable to support claims for survival or quality of life.
+- **Independent oncology reviews and guidelines on mistletoe (*Viscum album*):** the two-part systematic review by **Freuding et al. (2019, *J Cancer Res Clin Oncol*, zero declared conflicts of interest)** concludes there is no reliable evidence of survival benefit and highlights severe methodological weaknesses in published trials (including broken blinding caused by local skin reactions at injection sites, small samples, and selection bias), echoing earlier findings by **Ernst et al. (2003)**. Institutionally, the **National Cancer Institute (NCI — NIH, PDQ® updated November 2024)** notes that no mistletoe extract has FDA approval for cancer treatment and stresses the low quality of available studies; similarly, Germany's **S3 guideline AWMF `032-055OL` (Version 2.0, May 2024)** issues no recommendation supporting mistletoe for survival.
 - **Vaccination epidemiology:** European epidemiological studies (spanning Germany, Austria, the Netherlands, and the UK—also summarized in critical reviews by researcher Edzard Ernst and science-popularization dossiers by AFIS) have documented **recurring measles outbreaks** centered in Steiner-Waldorf schools and anthroposophic communities with sharply depressed MMR coverage.
 - **Institutional vigilance:** official MIVILUDES reports—complemented by journalistic and academic inquiries—point out the gulf between the gentle, eco-friendly public facade and the underlying occult doctrine.
 
-It is **established** that anthroposophic medical doctrine rests on occultism, that Cochrane found mistletoe oncology trials inadequate, and that under-vaccinated anthroposophic settings have experienced measles outbreaks. By **inference**, presenting this system under labels such as "integrative" or "alternative medicine" lends undeserved credibility to an esoteric movement that puts patients and children at preventable risk. Exact current vaccination rates across all European anthroposophic networks since expanded mandates remain **not established**.
+It is **established** that anthroposophic medical doctrine rests on occultism, that independent systematic reviews and oncology authorities find mistletoe cancer trials inadequate, and that under-vaccinated anthroposophic settings have experienced measles outbreaks. By **inference**, presenting this system under labels such as "integrative" or "alternative medicine" lends undeserved credibility to an esoteric movement that puts patients and children at preventable risk. Exact current vaccination rates across all European anthroposophic networks since expanded mandates remain **not established**.
 
 ## Documented risks, loss of chance, and vigilance
 
@@ -64,7 +64,10 @@ It is **established** that anthroposophic medical doctrine rests on occultism, t
 
 ### Official health authorities and primary scientific literature
 
-- **Cochrane — Horneber MA et al. (2008):** *Mistletoe therapy in oncology*, *Cochrane Database of Systematic Reviews*, `CD003297.pub2`, DOI [`10.1002/14651858.CD003297.pub2`](https://doi.org/10.1002/14651858.CD003297.pub2) ([Cochrane summary](https://www.cochrane.org/evidence/CD003297_mistletoe-treatment-cancer-patients)).
+- **Freuding M, Keinki C, Micke O, Buentzel J, Huebner J (2019):** *Mistletoe in oncological treatment: a systematic review — Part 1: survival and safety* (`PMID 30673873`, DOI [`10.1007/s00432-018-02837-4`](https://doi.org/10.1007/s00432-018-02837-4)) and *Part 2: quality of life and toxicity of cancer treatment* (`PMID 30673872`, DOI [`10.1007/s00432-018-02838-3`](https://doi.org/10.1007/s00432-018-02838-3)), *J Cancer Res Clin Oncol*.
+- **National Cancer Institute (NCI — NIH):** [*PDQ® Mistletoe Extracts (Health Professional Version)*](https://www.cancer.gov/about-cancer/treatment/cam/hp/mistletoe-pdq) (updated November 2024).
+- **Leitlinienprogramm Onkologie (DKG/DKH/AWMF):** [*S3-Leitlinie Komplementärmedizin in der Behandlung von onkologischen PatientInnen*](https://register.awmf.org/assets/guidelines/032-055OLk_S3_Komplementaermedizin-in-der-Behandlung-von-onkologischen-PatientInnen-2025-06.pdf) (AWMF `032-055OL`, Version 2.0, May 2024).
+- **Ernst E, Schmidt K, Steuer-Vogt MK (2003):** *Mistletoe for cancer? A systematic review of randomised clinical trials*, *Int J Cancer* (`PMID 12949804`, DOI [`10.1002/ijc.11386`](https://doi.org/10.1002/ijc.11386)).
 
 ### Reliable science popularization and knowledge summaries
 

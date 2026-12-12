@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-09"
+updated: "2026-12-10"
 readingTime: "4 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -24,7 +24,7 @@ Cognidamesh-NFM is a **website under construction**. This knowledge base remains
 
 This website carries no advertising, no affiliate links, and no sponsorship from pharmaceutical companies, insurers, private training schools, or professional lobbies. Neither media popularity nor historical tradition earns a practice an exemption from clinical scrutiny.
 
-Every clinical or safety claim is grounded exclusively in **Tier 1 probative sources**: peer-reviewed systematic reviews (Cochrane, PubMed/MEDLINE), assessments from official health authorities and national academies (HAS, Inserm, ANSM, ANSES, NICE, FDA, WHO, NHMRC, EASAC), and public monitoring bodies (MIVILUDES, poison control centers). As a clearly separated complement (**Tier 2**), the site links to **reliable sources for science popularization and summarizing scientific knowledge** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires), which provide accessible context without carrying the same evidentiary authority as official bodies such as HAS; this two-tier hierarchy is detailed on the [Methodology page](/en/methodologie/). Among these external Tier 2 resources, the site also links to **[Collectif NoFakeMed](https://nofakemed.fr/)**, an independent French medical collective not affiliated with Cognidamesh-NFM, strictly for complementary reading—never to establish an evidence level on its own and without any textual copying.
+Every clinical or safety claim is grounded exclusively in **Tier 1 probative sources**: peer-reviewed systematic reviews (independent reviews from the *Cochrane Database of Systematic Reviews*—CDSR—vetted for conflicts of interest and methodological biases, excluding thematic *Fields*, *blogshots*, *Evidence Maps*, and unfiltered CENTRAL records; publications indexed in PubMed/MEDLINE), assessments from official health authorities and national academies (HAS, Inserm, ANSM, ANSES, NICE, FDA, WHO, NHMRC, EASAC), and public monitoring bodies (MIVILUDES, poison control centers). As a clearly separated complement (**Tier 2**), the site links to **reliable sources for science popularization and summarizing scientific knowledge** (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires), which provide accessible context without carrying the same evidentiary authority as official bodies such as HAS; this two-tier hierarchy is detailed on the [Methodology page](/en/methodologie/). Among these external Tier 2 resources, the site also links to **[Collectif NoFakeMed](https://nofakemed.fr/)**, an independent French medical collective not affiliated with Cognidamesh-NFM, strictly for complementary reading—never to establish an evidence level on its own and without any textual copying.
 
 When clinical trials are missing or an indication has not been properly studied, the entry says so directly instead of guessing.
 

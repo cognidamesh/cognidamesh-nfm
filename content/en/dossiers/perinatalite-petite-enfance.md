@@ -3,7 +3,7 @@ title: "Perinatal health and early childhood: scientific bearings on unvalidated
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthesis of documented hazards and clinical evidence surrounding pregnancy, breastfeeding, and infancy across non-conventional practices."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "12 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -37,7 +37,7 @@ Some counseling networks and practitioners blame supposed "restrictive ties" (li
 
 In its April 26, 2022 statement, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), the French National Academy of Medicine warned against a sharp rise in infant frenotomies in France and abroad (over 420% in Australia across roughly a decade). The Academy noted the lack of any consensus anatomical definition of a restrictive frenulum and stressed that an anterior or thick frenulum causing no sucking impairment **is not an indication for surgery**. It highlighted the absence of rigorous evidence showing benefits for milk transfer, reflux, colic, sleep apnea, or speech, and noted that post-operative stretching protocols remain unvalidated.
 
-The Cochrane review by O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) examined five small randomized trials with methodological limitations. It reported short-term reductions in maternal nipple pain in selected cases of ankyloglossia, yet concluded there is no solid, consistent evidence of long-term breastfeeding improvement or better milk transfer.
+The independent CDSR review by O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) examined five small randomized trials with methodological limitations. It reported short-term reductions in maternal nipple pain in selected cases of ankyloglossia, yet concluded there is no solid, consistent evidence of long-term breastfeeding improvement or better milk transfer.
 
 ### Risks and epistemic breakdown
 
@@ -93,7 +93,7 @@ Homeopathic pellets, suppositories, and liquid vials are frequently sold to "pre
 
 ### What clinical reviews and regulators show
 
-Assessments by the French National Authority for Health ([HAS, 2019](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques)), the French National Academies of Medicine and Pharmacy (2019), and the Cochrane review by Hawke et al. (2022, [`CD005974.pub6`](https://pubmed.ncbi.nlm.nih.gov/36511520/)) on acute pediatric respiratory infections consistently find no specific efficacy beyond placebo. Above 12 CH dilutions, the odds of a single active source molecule remaining in a dose approach zero.
+Assessments by the French National Authority for Health ([HAS, 2019](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques)), the French National Academies of Medicine and Pharmacy (2019), and the independent CDSR review by Hawke et al. (2022, [`CD005974.pub6`](https://pubmed.ncbi.nlm.nih.gov/36511520/)) on acute pediatric respiratory infections consistently find no specific efficacy beyond placebo. Above 12 CH dilutions, the odds of a single active source molecule remaining in a dose approach zero.
 
 Nor are all products labeled homeopathic automatically harmless when poorly controlled or prepared at low dilutions: in a December 2022 regulatory review ([FDA, 2022](https://www.fda.gov/media/163755/download)), the FDA recalled its 2016 adverse-event search identifying **99 cases consistent with belladonna toxicity**—including infant seizures and deaths—linked to homeopathic teething tablets containing belladonna alkaloids far above labeled levels.
 
@@ -133,7 +133,7 @@ Parents are frequently urged to book cranial or visceral osteopathy or infant ch
 
 In France, statutory rules strictly limit manual manipulations on young infants. [Article 3 of Decree no. 2007-435 of March 25, 2007](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) **prohibits non-physician osteopaths from manipulating the skull, face, or spine of infants under six months of age** without prior medical diagnosis certifying that no contraindication exists.
 
-Clinically, the Cochrane review by Dobson et al. (2012, [`CD004796.pub2`](https://pubmed.ncbi.nlm.nih.gov/23235617/)) across six small trials (325 infants) found high risk of bias, inadequate parental blinding, and **no reliable evidence** that manipulative therapies ease infant colic. Institutional reviews by Inserm ([osteopathy, 2012](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) and [chiropractic, 2011](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/)), together with the peer-reviewed systematic review by Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)—arising from a report commissioned from CORTECS by the French National Council of Physiotherapists, CNOMK), conclude that cranial palpation lacks diagnostic reliability and clinical efficacy.
+Clinically, the independent systematic review by Posadzki, Lee, and Ernst (*Pediatrics*, 2013, [PMID 23776117](https://pubmed.ncbi.nlm.nih.gov/23776117/), [DOI 10.1542/peds.2012-3959](https://doi.org/10.1542/peds.2012-3959)) concluded that available trials have major methodological limitations and provide **no reliable evidence** for osteopathic manipulative treatment in pediatric conditions. Institutional reviews by Inserm ([osteopathy, 2012](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) and [chiropractic, 2011](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/)), together with the peer-reviewed systematic review by Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)—arising from a report commissioned from CORTECS by the French National Council of Physiotherapists, CNOMK), conclude that cranial palpation lacks diagnostic reliability and clinical efficacy.
 
 "KISS syndrome" is not recognized by pediatric medical societies or international disease classifications. Persistent head-tilt, torticollis, or cranial asymmetry requires medical evaluation by a pediatrician to rule out craniosynostosis or neurological conditions, followed by back-to-sleep positioning advice, supervised tummy time / free motor movement, and pediatric physiotherapy when indicated.
 
@@ -171,7 +171,7 @@ To review individual practices in detail (homeopathy, aromatherapy, osteopathy, 
 - ANSES, [*PNNS dietary guidelines update for children aged 0 to 3 years*](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les), June 2019.
 - MIVILUDES, [*2022–2024 Activity Report*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf).
 - Légifrance, [*Decree no. 2007-435 of March 25, 2007, Article 3*](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911).
-- Dobson D et al., *Manipulative therapies for infantile colic*, *Cochrane Database Syst Rev*, 2012 (`CD004796.pub2`, [PMID 23235617](https://pubmed.ncbi.nlm.nih.gov/23235617/)).
+- Posadzki P, Lee MS, Ernst E, *Osteopathic manipulative treatment for pediatric conditions: a systematic review*, *Pediatrics*, 2013 ([PMID 23776117](https://pubmed.ncbi.nlm.nih.gov/23776117/), [DOI 10.1542/peds.2012-3959](https://doi.org/10.1542/peds.2012-3959)).
 - Inserm, [*Evaluation of osteopathy efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) (2012) and [*chiropractic efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/) (2011); Guillaud A et al., *PLoS ONE*, 2016 ([DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)).
 
 ### Reliable science popularization and knowledge summaries

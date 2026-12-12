@@ -3,7 +3,7 @@ title: "Méthodologie d'évaluation et échelle des preuves"
 slug: "methodologie"
 section: "pages"
 summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -34,7 +34,7 @@ Les pratiques répertoriées sur Cognidamesh-NFM sont classées selon quatre niv
 
 | Niveau | Libellé affiché | Critères opérationnels |
 |---|---|---|
-| **1** | **Preuves établies (indications ciblées)** | Essais contrôlés randomisés de qualité satisfaisante, méta-analyses convergentes (Cochrane ou revues médicales majeures) et recommandations officielles d'autorités sanitaires montrant une efficacité supérieure à un contrôle actif pertinent ou au placebo pour des indications strictement délimitées. |
+| **1** | **Preuves établies (indications ciblées)** | Essais contrôlés randomisés de qualité satisfaisante, méta-analyses convergentes (revues systématiques évaluées par les pairs de la Cochrane Database of Systematic Reviews — CDSR — issues de groupes cliniques indépendants, ou revues médicales majeures) et recommandations officielles d'autorités sanitaires montrant une efficacité supérieure à un contrôle actif pertinent ou au placebo pour des indications strictement délimitées. |
 | **2** | **Preuves limitées ou contradictoires** | Essais ou méta-analyses suggérant un signal modeste dans certaines douleurs chroniques ou troubles fonctionnels, mais avec forte hétérogénéité méthodologique, limites d'aveuglement, absence de supériorité nette sur les procédures factices (*sham*) ou décalage marqué avec la théorie revendiquée. |
 | **3** | **Absence de preuve d'efficacité spécifique** | Absence d'essais randomisés probants, résultats négatifs ou échantillons trop faibles avec mécanisme spéculatif ou non démontré, sans réfutation multicentrique massive ni danger direct majeur en premier plan comme médecine de substitution. |
 | **4** | **Réfuté scientifiquement ou risque majeur** | Attribué dès qu'au moins un critère est rempli : (a) méta-analyses et agences sanitaires concluent de manière concordante à une efficacité indiscernable du placebo, couplée à une implausibilité physico-chimique majeure ; (b) toxicité directe grave, opposition vaccinale ou oncologique, alertes d'autorités sanitaires ou dérives sectaires documentées. |
@@ -89,15 +89,22 @@ Cognidamesh-NFM sépare strictement les sources en **deux paliers hiérarchisés
 
 Seules les sources de Palier 1 fondent les faits cliniques, la plausibilité biologique, l'attribution des niveaux de preuve (1 à 4) et la caractérisation des risques sanitaires ou réglementaires. Elles sont classées par ordre de priorité méthodologique :
 
-1. **Revues systématiques et méta-analyses à comité de lecture** à méthodologie transparente (notamment la collaboration Cochrane et les synthèses indexées sur PubMed/MEDLINE).
+1. **Revues systématiques et méta-analyses à comité de lecture** à méthodologie transparente : synthèses indexées sur PubMed/MEDLINE dans des revues médicales de référence et **revues systématiques évaluées par les pairs de la *Cochrane Database of Systematic Reviews* (CDSR) issues de groupes cliniques ou méthodologiques indépendants** (après contrôle des conflits d'intérêts, financements et biais géographiques des essais inclus).
 2. **Expertises collectives et positions officielles d'autorités publiques et d'académies scientifiques** : Haute Autorité de Santé (HAS), Inserm, ANSM, ANSES, Académie nationale de médecine, Académie nationale de pharmacie, NICE (Royaume-Uni), OMS, FDA (États-Unis), NHMRC (Australie), EASAC et MIVILUDES.
 3. **Revues médicales indépendantes de synthèse clinique à comité de lecture** (telle la revue *Prescrire*) et **essais contrôlés randomisés** en double aveugle ou dotés d'un contrôle actif ou simulé crédible, publiés dans des revues à comité de lecture.
 4. **Études observationnelles, séries de cas et pharmacovigilance** (indispensables pour repérer les événements indésirables graves et les bilans des Centres antipoison).
 5. **Cadre réglementaire, ordinal et jurisprudence** (Code de la santé publique, décrets d'exercice, avis ordinaux et décisions juridictionnelles).
 
+#### Vigilance méthodologique applicable aux ressources Cochrane
+
+Cognidamesh-NFM distingue strictement les **revues systématiques évaluées par les pairs publiées dans la *Cochrane Database of Systematic Reviews* (CDSR)** des autres structures ou produits associés au nom Cochrane :
+
+- **Sont exclues des sources probantes de Palier 1 :** les productions de communication, de réseautage ou de synthèse non évaluées comme revues CDSR (notamment les *Fields* thématiques dont le *Cochrane Complementary Medicine Field*, leurs antennes nationales, *blogshots*, *Evidence Maps* et supports de diffusion), ainsi que les notices brutes du registre bibliographique **CENTRAL** lorsqu'elles sont citées comme preuve d'efficacité sans analyse critique indépendante.
+- **Grille de contrôle obligatoire sur toute revue CDSR citée :** chaque revue CDSR retenue ou examinée est vérifiée sur cinq critères objectifs : (1) émanation d'un groupe clinique ou méthodologique indépendant, sans financement ni pilotage par des structures de promotion des thérapies non conventionnelles ; (2) absence de conflit d'intérêts financier, institutionnel ou d'allégeance critique non maîtrisé parmi les auteurs principaux ; (3) prise en compte explicite des biais géographiques, de publication et d'aveuglement des essais inclus (par exemple lorsque des corpus d'essais issus de certains contextes nationaux ou revues spécialisées présentent une positivité quasi systématique documentée dans la littérature méthodologique) ; (4) restitution fidèle des niveaux de certitude GRADE et des seuils de pertinence clinique ; (5) statut éditorial actif (exclusion ou signalement explicite des revues retirées ou remplacées).
+
 ### Palier 2 — Sources fiables de vulgarisation scientifique et synthèses des connaissances (sources secondaires)
 
-En complément distinct des sources officielles et de la littérature primaire — sans jamais s'y substituer, sans les recopier et **sans disposer du même niveau d'autorité probante que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou une revue systématique Cochrane** —, Cognidamesh-NFM signale des ressources reconnues pour la qualité de leur **vulgarisation scientifique**, leur capacité à **résumer les connaissances scientifiques établies** et leur analyse des biais cognitifs, des rhétoriques pseudo-médicales ou des mécanismes d'emprise. Ces sources ne fondent jamais à elles seules un niveau de preuve :
+En complément distinct des sources officielles et de la littérature primaire — sans jamais s'y substituer, sans les recopier et **sans disposer du même niveau d'autorité probante que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou une revue systématique indépendante de la CDSR** —, Cognidamesh-NFM signale des ressources reconnues pour la qualité de leur **vulgarisation scientifique**, leur capacité à **résumer les connaissances scientifiques établies** et leur analyse des biais cognitifs, des rhétoriques pseudo-médicales ou des mécanismes d'emprise. Ces sources ne fondent jamais à elles seules un niveau de preuve :
 
 - **Association Française pour l'Information Scientifique (AFIS) :** la revue *Science et pseudo-sciences* et les dossiers Santé publiés sur [afis.org](https://www.afis.org/) proposent depuis 1968 des articles de vulgarisation scientifique et des synthèses critiques accessibles sur la méthodologie des essais cliniques et les avis des académies.
 - **La Tronche en Biais (ASTEC / Thomas C. Durand) :** le site [menace-theoriste.fr](https://menace-theoriste.fr/) et la chaîne vidéo associée constituent une ressource de vulgarisation scientifique et d'esprit critique dédiée au décryptage des biais cognitifs, des sophismes thérapeutiques et de la diffusion des pseudo-médecines.

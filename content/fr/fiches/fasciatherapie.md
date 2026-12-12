@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Pratique manuelle issue de la méthode Danis Bois : fondements vitalistes sans plausibilité biomécanique, zéro essai contrôlé contre simulacre sur PubMed et qualification d'illusoire par l'Ordre des kinésithérapeutes."
-updated: "2026-12-08"
+updated: "2026-12-10"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 29
@@ -20,7 +20,7 @@ En France, le Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOM
 
 | Indication ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Douleurs musculo-squelettiques, fibromyalgie, stress, troubles somato-psychiques (Méthode Danis Bois) | Absence de preuve d'efficacité spécifique | **4 publications seulement** sur PubMed dont **0 essai contrôlé randomisé contre placebo/simulacre** ; 0 revue Cochrane. La HAS (2025, `R.110`) juge impossible de statuer sur son efficacité dans la fibromyalgie ; le CNOMK (2012, maintenu en 2025, pp. 3–4/32) la classe parmi les techniques non fondées scientifiquement et potentiellement illusoires. |
+| Douleurs musculo-squelettiques, fibromyalgie, stress, troubles somato-psychiques (Méthode Danis Bois) | Absence de preuve d'efficacité spécifique | **4 publications seulement** sur PubMed dont **0 essai contrôlé randomisé contre placebo/simulacre** ; 0 revue systématique Cochrane (CDSR). La HAS (2025, `R.110`) juge impossible de statuer sur son efficacité dans la fibromyalgie ; le CNOMK (2012, maintenu en 2025, pp. 3–4/32) la classe parmi les techniques non fondées scientifiquement et potentiellement illusoires. |
 | « Remodelage » des fascias profonds, « pulsologie », « régulation des liquides du corps », substitution à la rééducation active | Réfuté scientifiquement ou risque majeur | Les fascias denses (*fascia lata*, fascia plantaire) exigent des forces très supérieures aux capacités manuelles humaines pour subir 1 % de déformation plastique (modélisation 3D de Chaudhry, Schleip et al., 2008) ; exposition au retard de soins actifs et aux fautes disciplinaires pour les praticiens réglementés. |
 
 > **Information purement documentaire :** cette fiche résume la littérature scientifique et les avis ordinaux ou sanitaires. Elle ne remplace ni un diagnostic ni un suivi médical. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
@@ -55,9 +55,9 @@ Le **Tableau des techniques illusoires signalées au Conseil national (6 octobre
 
 Aucune agence sanitaire de référence (HAS, Inserm, NICE, NHMRC) ne recommande la fasciathérapie MDB. Dans sa recommandation sur la **fibromyalgie de l'adulte (juin/juillet 2025, R.110, p. 30)**, la **Haute Autorité de Santé (HAS)** écrit qu'en l'état actuel des données disponibles, il n'est pas possible de statuer sur l'efficacité de la fasciathérapie, tout en prévenant que certaines techniques manuelles peuvent être mal tolérées en présence d'allodynie.
 
-### Littérature primaire spécifique (4 articles PubMed, 0 revue Cochrane)
+### Littérature primaire spécifique (4 articles PubMed, 0 revue systématique Cochrane — CDSR)
 
-Une interrogation exhaustive de PubMed sur la fasciathérapie MDB ne recense que quatre publications, et aucune revue Cochrane n'existe sur le sujet :
+Une interrogation exhaustive de PubMed sur la fasciathérapie MDB ne recense que quatre publications, et aucune revue systématique Cochrane (CDSR) n'existe sur le sujet :
 
 - **Queré et al. (2009, `PMID 19524848`)** et **Payrau, Quéré et Bois (2011, `PMID 22211153`)** : il s'agit de travaux exploratoires vasculaires et théoriques co-signés par le fondateur **Danis Bois** et des responsables pédagogiques de sa méthode, marqués par un conflit d'intérêts d'allégeance direct et dépourvus de groupe témoin randomisé.
 - **Payrau et al. (2017, `PMID 28912904`)** : cette étude observationnelle **non randomisée** (`N = 308`) mesure l'anxiété (échelle STAI-Y) avant et après une séance unique choisie par des patients consultant déjà des centres de médecines complémentaires. L'auto-sélection, l'absence d'aveugle et l'absence de suivi empêchent toute conclusion causale, d'autant que le groupe témoin de simple repos enregistre lui aussi une baisse significative de l'anxiété (`-6,38`, `p < 0,01`).

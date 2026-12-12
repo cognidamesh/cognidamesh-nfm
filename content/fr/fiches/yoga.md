@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Activité physique douce aux effets modestes comparables à d'autres exercices dans la lombalgie chronique ; concepts énergétiques infondés, « yoga des yeux » réfuté et risques d'emprise documentés dans certains courants."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 23
@@ -21,7 +21,7 @@ Le yoga est classé en **Preuves limitées ou contradictoires**, ce qui impose d
 
 | Pratique ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Lombalgie chronique non spécifique (en tant qu'activité physique douce et mobilité) | Preuves limitées ou contradictoires | Faibles gains de fonction et de douleur face à l'absence d'exercice à 3 mois (souvent sous le seuil de pertinence clinique), mais aucune différence nette face à d'autres exercices du dos (Cochrane Wieland et al., 2022) ; cité parmi les options d'exercice en groupe par le NICE (`NG59`). |
+| Lombalgie chronique non spécifique (en tant qu'activité physique douce et mobilité) | Preuves limitées ou contradictoires | Effets faibles à modérés sur la douleur et la fonction face à l'absence d'exercice, mais sans supériorité nette sur d'autres exercices structurés adaptés (NHMRC 2024–2025 ; OMS 2023 ; Chou et al., 2017 ; Qaseem et al., 2017 ; Hayden et al., 2021 / CDSR `CD009790.pub2`) ; cité parmi les options d'exercice par le NICE (`NG59`). |
 | « Yoga des yeux » (myopie, presbytie), yoga hormonal, guérison de maladies graves, activation des chakras | Réfuté scientifiquement ou risque majeur | Absence totale de fondement anatomique et physiologique (la réfraction oculaire dépend de la géométrie du globe et du cristallin, non d'exercices musculaires) ; aucune preuve clinique ; risques de pertes de chance et de dérives d'emprise signalés par la MIVILUDES dans certains courants fermés. |
 
 > **Information purement documentaire :** cette fiche synthétise les revues systématiques et recommandations sanitaires disponibles. Elle ne remplace ni un diagnostic ni une prescription médicale. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
@@ -48,8 +48,9 @@ En France, l'enseignement du yoga ne relève ni d'un diplôme d'État médical o
 
 La principale évaluation systématique disponible porte sur le mal de dos chronique, indication la plus fréquemment étudiée.
 
-- **Revue Cochrane (Wieland et al., 2022, `CD010671.pub3`) :** analysant 21 essais contrôlés randomisés (2 223 adultes souffrant de lombalgie chronique non spécifique), les auteurs constatent que tous les essais présentent un risque élevé de biais de performance et de détection faute d'aveuglement des participants. À trois mois, comparé à l'absence d'exercice, le yoga produit une amélioration de la fonction dorsale (différence moyenne MD = −1,69 sur l'échelle Roland-Morris de 0 à 24 points ; certitude faible) et de la douleur (MD = −4,53 sur une échelle de 0 à 100 ; certitude modérée) jugée **cliniquement peu importante** au regard des seuils standards de pertinence clinique (respectivement 5 points et 15 points). Comparé à d'autres exercices ciblés sur le dos (8 essais, 912 participants), le yoga ne montre **peu ou pas de différence** sur la fonction (MD = −0,38 ; certitude modérée). Les effets indésirables — principalement des douleurs dorsales transitoires — sont plus fréquents qu'en l'absence d'exercice (risque relatif RR = 4,76 ; 43 cas pour 1 000 contre 9 pour 1 000), mais comparables à ceux des autres exercices physiques (RR = 0,93 ; 84 pour 1 000 contre 91 pour 1 000).
-- **Recommandations du NICE (`NG59`, 2016/2020) :** dans la lombalgie et la sciatique de l'adulte, l'agence britannique cite les programmes d'exercice en groupe (incluant gymnastique, étirements ou yoga) parmi les options acceptables de remise en mouvement, sans prêter au yoga une efficacité supérieure à d'autres activités physiques encadrées.
+- **Évaluation australienne du NHMRC (2024, publié en avril 2025) :** dans le cadre du *Natural Therapies Review 2024*, l'évaluation indépendante des preuves sur le yoga confirme des améliorations modestes sur la douleur et la capacité fonctionnelle dans la lombalgie chronique par rapport à l'inactivité, mais sans supériorité spécifique démontrée par rapport à d'autres programmes d'exercice physique structuré (les essais restant le plus souvent non aveuglés et exposés aux biais de performance).
+- **Recommandations de l'OMS (décembre 2023) et du NICE (`NG59`, 2016/2020) :** la ligne directrice mondiale de l'Organisation mondiale de la santé sur la lombalgie chronique primaire de l'adulte formule une recommandation conditionnelle (certitude faible) en faveur des programmes d'exercice structuré, sans supériorité d'un style particulier. De même, le NICE britannique (`NG59`) cite les programmes d'exercice en groupe (incluant gymnastique, étirements ou yoga) parmi les options acceptables de remise en mouvement, sans prêter au yoga une efficacité propre supérieure aux autres activités physiques encadrées.
+- **Revues systématiques et méta-analyses en réseau indépendantes :** la revue systématique de Chou et al. (*Ann Intern Med*, 2017) et la recommandation clinique de l'American College of Physicians (Qaseem et al., 2017) relèvent des effets faibles à modérés dans la lombalgie chronique, comparables aux autres exercices physiques, sur la base d'essais non aveuglés. La méta-analyse en réseau de Hayden et al. (*J Physiother*, 2021) et sa revue systématique indépendante associée de la CDSR (`CD009790.pub2`, `PMID 34580864`) confirment que l'exercice thérapeutique réduit modestement la douleur et l'incapacité face à l'absence de traitement, sans supériorité décisive d'une discipline unique sur d'autres formes d'exercice structuré.
 - **« Yoga des yeux » :** aucune étude clinique rigoureuse ne démontre que des exercices oculaires corrigent la myopie, l'astigmatisme ou la presbytie ; un article de vulgarisation scientifique de Sébastien Point pour l'AFIS (2019) résume les raisons anatomiques et optiques de cette absence de validité physiologique.
 
 ### Effets spécifiques et effets contextuels
@@ -58,7 +59,7 @@ Aucun essai n'a comparé le yoga à une pratique de « yoga factice », et le ma
 
 ### Repères épistémiques
 
-- **Faits établis :** le yoga postural produit des améliorations modestes dans la lombalgie chronique face à l'inactivité, sans supériorité sur les autres exercices physiques adaptés (Cochrane, 2022) ; les théories des chakras et du yoga des yeux n'ont aucun fondement scientifique ; des abus graves d'emprise sont documentés dans certains groupes sectaires.
+- **Faits établis :** le yoga postural produit des améliorations modestes dans la lombalgie chronique face à l'inactivité, sans supériorité démontrée sur les autres exercices physiques adaptés (NHMRC, 2025 ; OMS, 2023 ; Hayden et al., 2021) ; les théories des chakras et du yoga des yeux n'ont aucun fondement scientifique ; des abus graves d'emprise sont documentés dans certains groupes sectaires.
 - **Inférences :** les bénéfices observés en pratique laïque proviennent de l'exercice physique doux, du renforcement musculaire et de la relaxation respiratoire, indépendamment de tout corpus ésotérique.
 - **Ce qui reste inconnu :** la comparaison fine à très long terme entre styles particuliers de yoga postural et protocoles individualisés de kinésithérapie.
 
@@ -76,8 +77,12 @@ Pour une pratique sereine, privilégiez des cours laïcs présentés comme de l'
 
 ### Autorités sanitaires officielles et littérature scientifique primaire
 
-- Wieland LS, Skoetz N, Pilkington K, Vempati R, D'Adamo CR, Berman BM. *Yoga for chronic non-specific low back pain*. Cochrane Database of Systematic Reviews 2022, Issue 11, `CD010671.pub3`. PMID : `36398843`. DOI : `10.1002/14651858.CD010671.pub3`. [Texte PMC9673466](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673466/).
-- National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (mise à jour 2020). [Recommandations NICE](https://www.nice.org.uk/guidance/ng59).
+- National Health and Medical Research Council (NHMRC) / Australian Government Department of Health and Aged Care. *Natural Therapies Review 2024: Yoga evidence evaluation (Main report)*, avril 2025. [Rapport PDF](https://www.health.gov.au/sites/default/files/2025-04/natural-therapies-review-2024-yoga-evidence-evaluation.pdf).
+- Organisation mondiale de la santé (OMS). *WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings*, décembre 2023. [Publication OMS](https://www.who.int/publications/i/item/9789240081789).
+- National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (mise à jour 2020). [Recommandations NICE](https://www.nice.org.uk/guidance/ng59/chapter/recommendations).
+- Chou R, Deyo R, Friedly J, et al. *Nonpharmacologic Therapies for Low Back Pain: A Systematic Review for an American College of Physicians Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):493-505. PMID : `28192793`. DOI : `10.7326/M16-2459`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/28192793/).
+- Qaseem A, Wilt TJ, McLean RM, Forciea MA (Clinical Guidelines Committee of the ACP). *Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):514-530. PMID : `28192789`. DOI : `10.7326/M16-2367`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/28192789/).
+- Hayden JA, Ellis J, Ogilvie R, et al. *Some types of exercise are more effective than others in people with chronic low back pain: a network meta-analysis*. *J Physiother* 2021;67(4):252-262 (`PMID 34538747`, DOI : `10.1016/j.jphys.2021.09.004`) ; et revue systématique indépendante CDSR *Exercise therapy for chronic low back pain*, `CD009790.pub2` (`PMID 34580864`, [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/34580864/)).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

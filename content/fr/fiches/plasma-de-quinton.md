@@ -5,7 +5,7 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Eau de mer microfiltrée ayant perdu son statut de médicament injectable en France depuis 1982 : aucune preuve clinique systémique, risques d'infections en injection clandestine et surcharge sodée."
-updated: "2026-12-07"
+updated: "2026-12-10"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 18
@@ -43,7 +43,7 @@ Malgré ce retrait, certaines pratiques comme l'[hydrotomie percutanée](/fr/fic
 
 La littérature biomédicale est particulièrement pauvre :
 
-- **Absence d'essais cliniques probants :** aucune revue systématique Cochrane ni aucun grand essai contrôlé randomisé en double aveugle n'établit d'efficacité thérapeutique spécifique des ampoules buvables de plasma de Quinton face à un placebo salin ou à une hydratation standard.
+- **Absence d'essais cliniques probants :** aucune revue systématique Cochrane (CDSR) ni aucun grand essai contrôlé randomisé en double aveugle n'établit d'efficacité thérapeutique spécifique des ampoules buvables de plasma de Quinton face à un placebo salin ou à une hydratation standard.
 - **Équivalence en hygiène nasale :** en spray nasal stérile isotonique, l'eau de mer microfiltrée exerce une action mécanique de lavage des fosses nasales comparable à celle de tout sérum physiologique stérile (chlorure de sodium à 0,9 %), sans avantage clinique propre lié à une origine océanique particulière.
 
 Il est donc **établi** que le plasma de Quinton n'est plus un médicament injectable autorisé en France depuis 1982 et qu'aucune étude clinique contrôlée ne soutient ses allégations thérapeutiques systémiques. Par **inférence**, la prise orale d'eau de mer isotonique n'apporte rien de plus qu'une hydratation ordinaire et un faible apport en sel, tandis que l'usage hypertonique ou injectable comporte des risques précis. La fréquence réelle des injections clandestines réalisées hors cadre médical reste à ce jour **inconnue**.
