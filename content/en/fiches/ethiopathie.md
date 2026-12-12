@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Unregulated mechanistic manual method in France: zero randomized clinical trials demonstrate efficacy, and Inserm warns against cervical spine manipulation risks."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
@@ -40,19 +40,19 @@ Public promotional materials claim a remarkably broad clinical reach well beyond
 
 Collapsing infectious diseases (such as bacterial ear or urinary infections), inflammatory conditions, and internal organ disorders into joint or tissue "mechanical blocks" fixed by hand runs counter to established microbiology, immunology, and internal medicine. The discipline relies on internal deductive schemas rather than empirical clinical testing. Even for mechanical spinal complaints, no anatomical finding sets an "etiopathic lesion" apart from ordinary manual mobilization.
 
-Unlike physiotherapists (regulated health professionals), osteopaths (governed by a 2007 decree), and chiropractors (governed by a 2011 decree), **the title of etiopath holds no state recognition or statutory framework in France**. Private etiopathy schools award institutional diplomas without university accreditation or professional-council oversight.
+Unlike physiotherapists (regulated health professionals), osteopaths (governed by a 2007 decree), and chiropractors (governed by a 2011 decree), **the title of etiopath holds no state recognition or statutory framework in France**. Private etiopathy schools award institutional diplomas without university accreditation or professional-council oversight. As the French National Medical Council (**CNOM**, report on non-conventional healthcare practices, entry No. 7 "Étiopathie") notes, performing therapeutic manipulations as a non-physician under the title of etiopath without statutory authorization or medical prescription exposes practitioners to conviction for **illegal practice of medicine**.
 
 As critical science-popularization reviews have noted, some practitioners obtain an osteopath qualification alongside etiopathy to operate within a regulated framework for spinal thrusts. Yet displaying the etiopath title alone offers no regulatory guarantee of clinical triage.
 
 ## 4. State of the clinical evidence
 
-In September 2018, Inserm released a thematic evaluation led by Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Following a systematic search of international biomedical databases, the conclusion was stark: **no randomized controlled trial** assessing etiopathy had been published in peer-reviewed scientific literature.
+In September 2018, Inserm released a thematic evaluation led by Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Following a systematic search of international biomedical databases, the conclusion was stark: **no randomized controlled trial** assessing etiopathy had been published in peer-reviewed scientific literature. Outside that Inserm report, the sole PubMed record mentioning etiopathy is a critical 2013 medical column (**Nau, *Rev Med Suisse*, `PMID 24313058`**), serving strictly as a negative bibliometric marker confirming the absence of published international clinical studies.
 
 The report located only internal descriptive brochures and uncontrolled case claims incapable of separating specific treatment effects from natural symptom fluctuation or placebo responses. Without experimental validation, neither musculoskeletal nor visceral and ENT therapeutic claims can be considered substantiated.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
-Inserm's 2018 review issues an **explicit safety warning regarding cervical manipulations**. As with other manual techniques applying high-velocity thrusts to the neck, rare but severe vascular accidents—vertebral or carotid artery dissection leading to stroke—can occur, alongside aggravation of undiagnosed herniated discs or bone lesions.
+Inserm's 2018 review issues an **explicit safety warning regarding cervical manipulations**. By analogy with cross-cutting evidence on spinal manipulation (**Ernst, 2007, `PMID 17606755`**), high-velocity thrusts to the neck carry frequent transient adverse effects and a rare but severe risk of vertebral or carotid artery dissection and stroke, alongside aggravation of undiagnosed herniated discs or bone lesions. On regulatory grounds, the **CNOM** report (`cnom_psnc.pdf`) underscores the risk of illegal medical practice when therapeutic manipulations are carried out outside any authorized professional framework.
 
 **Loss of opportunity** poses an equally serious hazard. Offering manual sessions for recurrent urinary infections, pediatric ear infections, pelvic pain, or chronic gastrointestinal complaints can delay essential laboratory testing, imaging, antibiotic therapy, or surgical evaluation.
 
@@ -67,6 +67,9 @@ Key warning signs include:
 ### Official health authorities and primary scientific literature
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
+- **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
+- **Nau JY (2013)** — *[The miracles of etiopathy which cures the Parisians]* (medical chronicle documenting the absence of indexed clinical trials), *Rev Med Suisse*, 9(404):2022-2023 ([PMID: `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/)).
+- **Ernst E (2007)** — *Adverse effects of spinal manipulation: a systematic review*, *J R Soc Med*, 100(7):330-338, DOI: [`10.1177/014107680710000716`](https://doi.org/10.1177/014107680710000716) ([PMID: `17606755`](https://pubmed.ncbi.nlm.nih.gov/17606755/)).
 
 ### Reliable science popularization and knowledge summaries
 

@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Activité expressive acceptable en soins de support, mais sans efficacité spécifique démontrée dans la schizophrénie (essai MATISSE) ou la démence ; signaux modestes et fragiles dans la dépression, et risque de dérive anthroposophique."
-updated: "2026-12-08"
+updated: "2026-12-12"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 27
@@ -72,6 +72,7 @@ Dans les troubles non psychotiques et l'accompagnement en cancérologie, la litt
 - **Uttley et al. (2015, *Health Technol Assess*, `PMID 25739466` ; *BMC Psychiatry*, `PMID 26149275`) :** sur 15 essais randomisés (`n = 777`, dont 11 essais de groupe `n = 533`), l'hétérogénéité clinique empêche toute méta-analyse fiable. Les études sont majoritairement à risque de biais élevé ou limitées à des comparateurs passifs, et la modélisation économique montre que les psychothérapies verbales restent plus coût-efficaces.
 - **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`) :** cette revue systématique et méta-analyse transversale (recherche bibliographique arrêtée avant mars 2021) couvre `69` essais totalisant environ `4 200` participants âgés de 4 à 96 ans, et méta-analyse `50` études sur `217` critères (`2 766` participants). Sur ces 217 critères, **`81 %` ne montrent aucune amélioration**, `18 %` montrent une amélioration et `1 %` favorise le groupe témoin. L'ampleur d'effet moyenne reste modeste (`SMD = 0,38` en variation depuis l'inclusion, IC 95 % `0,26 à 0,51` ; `SMD = 0,19` en post-test, IC 95 % `0,12 à 0,26`) au sein d'une littérature de **qualité globale faible**.
 - **Dépression et oncologie :** chez l'adulte dépressif, **Han et al. (2024, `PMID 38606659`, 15 ECR, `n = 932`)** observe une baisse statistique des scores (`SMD = -0,73`, IC 95 % `-1,07 à -0,39`), mais uniquement sur des preuves de faible qualité à court terme. En oncologie, **Jiang et al. (2020, `PMID 32542749`, 12 études, `n = 587`)** et **Bosman et al. (2021, `PMID 33188476`, 7 études dont 4 ECR)** rapportent des baisses de l'anxiété et des gains de qualité de vie en soins de support, avec des limites méthodologiques notables (mélange d'études randomisées et non randomisées et anomalies typographiques probables sur les bornes d'intervalles de confiance imprimées dans le résumé de Jiang et al.). Enfin, la revue Cochrane sur la peur de l'accouchement (`CD013321.pub2`, 2021, `PMID 34231203`) n'isole aucune preuve propre à l'art-thérapie.
+- **Pédiatrie et adolescents en détresse psychique aiguë ou sévère :** une revue systématique dédiée (**Versitano et al., 2025, `PMID 40916845`**, 90 publications dont 67 études de cas et 23 études originales) relève une bonne acceptabilité et des réductions préliminaires des symptômes (TSPT, dépression, idées suicidaires, anxiété) dans les études originales. Ses limites sont toutefois majeures : les trois quarts du corpus reposent sur de simples études de cas (`67/90`), les durées et modalités varient fortement, et l'absence de méta-analyse comme de cotation GRADE empêche d'établir une efficacité spécifique robuste.
 
 ### Effets spécifiques et effets contextuels
 
@@ -115,6 +116,7 @@ Signaux devant alerter :
 - Han B, Jia Y, Hu G, et al. *The effects of visual art therapy on adults with depressive symptoms: A systematic review and meta-analysis*. *Int J Ment Health Nurs* 2024;33(5):1183-1196. PMID : `38606659`. DOI : `10.1111/inm.13331`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/38606659/).
 - Jiang XH, Chen XJ, Xie QQ, Feng YS, Chen S, Peng JS. *Effects of art therapy in cancer care: A systematic review and meta-analysis*. *Eur J Cancer Care* 2020;29(5):e13277 (`PMID 32542749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/32542749/)) ; Bosman JT et al., *Support Care Cancer* 2021;29(5):2289-2298 (`PMID 33188476`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33188476/)).
 - O'Connell MA, Khashan AS, Leahy-Warren P, Stewart F, O'Neill SM. *Interventions for fear of childbirth including tocophobia*. *Cochrane Database Syst Rev* 2021, `CD013321.pub2`. PMID : `34231203`. DOI : `10.1002/14651858.CD013321.pub2`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/34231203/).
+- Versitano S, Tesson S, Lee CW, Linnell S, Perkes I. *Art therapy with children and adolescents experiencing acute or severe mental health conditions: A systematic review*. *Aust N Z J Psychiatry* 2025;59(10):863-887. PMID : `40916845`. DOI : `10.1177/00048674251361731`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/40916845/).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

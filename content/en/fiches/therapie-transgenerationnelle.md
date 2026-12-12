@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Psychogenealogy, cellular memory, and family constellations: zero RCTs on psychogenealogy, germline epigenetic inheritance of human trauma unestablished, low-quality constellation evidence with 5–8% iatrogenic effects, and MIVILUDES alerts."
-updated: "2026-12-08"
+updated: "2026-12-12"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 33
@@ -79,7 +79,7 @@ Dramatic storytelling around family history, sustained facilitator attention, an
 
 The **French Senate Inquiry Report No. 480 (2013, pp. 35, 157, 257)** and **MIVILUDES reports (2021, p. 92; 2022–2024, pp. 36, 46, 52–53, 55, 112)** record concrete harms warranting high vigilance:
 
-- **Induced false memories and unfounded accusations:** in the **2022–2024 MIVILUDES Report (p. 112)**, psychogenealogy is listed among practices prone to generating **false memories** of trauma or sexual abuse that never occurred, with devastating personal, legal, and family fallout.
+- **Induced false memories and unfounded accusations:** in the **2022–2024 MIVILUDES Report (p. 112)**, psychogenealogy is listed among practices prone to generating **false memories** of trauma or sexual abuse that never occurred, with devastating personal, legal, and family fallout. In experimental memory research, a landmark review by **Otgaar et al. (*Perspect Psychol Sci*, 2019, `PMID 31584864`)** refutes the empirical existence of unconscious "repressed traumatic memories" (including under the label "dissociative amnesia"), notes the high persistence of this belief (`58%` among clinicians in cited surveys), and documents the clinical and judicial harms of therapy-induced false memories. A representative UK survey (**Patihis, *Memory*, 2026, `PMID 42663614`**, `N = 1,507`) further reports that `12%` of therapy clients recall a therapist discussing repressed memories of abuse and `8.9%` (`3.6%` of the total sample) report recovering previously unknown abuse memories in therapy—retrospective self-report data that do not isolate psychogenealogy specifically, yet illustrate the ongoing risk of memory construction.
 - **Family estrangement and guilt:** by blaming a parent or ancestor for a patient's illness or difficulties, sessions frequently encourage isolation and breakups with relatives (MIVILUDES 2021, p. 92; 2022–2024, p. 46).
 - **Infiltration into schools and youth settings:** MIVILUDES (**2022–2024, p. 55**) documents family constellations used with young people via strong emotional group techniques that create the illusion that answers emerge from participants themselves when they were actually suggested.
 - **Psychological iatrogenic harm:** 5% to 8% of participants in published constellation studies report minor-to-moderate negative effects (Konkolÿ Thege et al., 2021), with no medical or psychiatric oversight when facilitators lack clinical credentials.
@@ -104,6 +104,8 @@ Warning signs to watch for:
 - **Heard E, Martienssen RA.** *Transgenerational epigenetic inheritance: myths and mechanisms*. *Cell* 2014. PMID: `24679529`. DOI: `10.1016/j.cell.2014.02.045`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/24679529/).
 - **Yehuda R, Lehrner A.** *Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms*. *World Psychiatry* 2018. PMID: `30192087`. DOI: `10.1002/wps.20568`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30192087/).
 - **Yehuda R, Lehrner A, Bierer LM.** *The public reception of putative epigenetic mechanisms in the transgenerational effects of trauma*. *Environ Epigenet* 2018. PMID: `30038801`. DOI: `10.1093/eep/dvy018`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30038801/).
+- **Otgaar H, Howe ML, Patihis L, Merckelbach H, Lynn SJ, Lilienfeld SO, et al.** *The Return of the Repressed: The Persistent and Problematic Claims of Long-Forgotten Trauma*. *Perspect Psychol Sci* 2019;14(6):1072-1095. PMID: `31584864`. DOI: `10.1177/1745691619862306`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/31584864/).
+- **Patihis L.** *Client-reported prevalence of repressed memory recovery in therapy: a representative U.K. sample*. *Memory* 2026:1-21. PMID: `42663614`. DOI: `10.1080/09658211.2026.2714175`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42663614/).
 
 ### Reliable science popularization and knowledge summaries
 

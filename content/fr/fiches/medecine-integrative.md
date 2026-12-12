@@ -5,8 +5,8 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Étiquette composite mêlant soins oncologiques de support validés (INCa/AFSOS, recommandations ciblées SIO–ASCO) et pratiques non prouvées ou ésotériques ; non reconnue comme spécialité en France et exposée au risque de glissement."
-updated: "2026-12-08"
-readingTime: "9 min"
+updated: "2026-12-12"
+readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 30
 license: "CC-BY-SA-4.0"
@@ -20,7 +20,7 @@ Ce vocable ne désigne pas une discipline médicale unifiée. Il recouvre deux r
 
 | Sous-périmètre regroupé sous l'étiquette « médecine intégrative » | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Soins oncologiques de support (SOS) conventionnels (INCa / AFSOS) et interventions ciblées SIO–ASCO (2022–2023) | Preuves établies (indications ciblées) | Socle validé (douleur, nutrition, soutien psychologique, APA, hypnoanalgésie, méditation/yoga sur l'anxiété et certains symptômes) utilisé **strictement en complément** des traitements curatifs ; qualité méthodologique souvent modérée dans les essais complémentaires. |
+| Soins oncologiques de support (SOS) conventionnels (INCa / AFSOS) et interventions ciblées SIO–ASCO (2022–2024) | Preuves établies (indications ciblées) | Socle validé (douleur, nutrition, soutien psychologique, APA, hypnoanalgésie, méditation/yoga sur l'anxiété, la fatigue et certains symptômes) utilisé **strictement en complément** des traitements curatifs ; qualité méthodologique souvent faible à modérée dans les essais complémentaires. |
 | Pratiques de bien-être, phytothérapie ou compléments intégrés sans preuve suffisante | Absence de preuve d'efficacité spécifique / Preuves limitées | Déficits de preuves documentés par la cartographie de l'OMS (*Evidence Gap Map*) ; risque d'interactions pharmacologiques avec les chimiothérapies ou thérapies ciblées (AFSOS ; Li et al., 2018). |
 | Glissement sémantique ou substitution (« alternative » rebaptisée « intégrative », reiki, homéopathie, discours anti-chimiothérapie) | Réfuté scientifiquement ou risque majeur | Précipite le refus des soins standards et une surmortalité documentée (Johnson et al., *JAMA Oncol* 2018, **HR = 2,08**) ; alertes explicites de la **MIVILUDES (2022–2024, pp. 51, 75, 109–110)** sur l'entrisme en cancérologie. |
 
@@ -55,10 +55,11 @@ La cohérence des preuves varie radicalement selon que l'on évalue les recomman
 
 ### Recommandations conjointes SIO–ASCO en oncologie
 
-Aux États-Unis, la *Society for Integrative Oncology* (SIO) et l'*American Society of Clinical Oncology* (ASCO) ont publié deux recommandations cliniques majeures strictement circonscrites à des symptômes précis et toujours **en complément** du traitement anticancéreux :
+Aux États-Unis, la *Society for Integrative Oncology* (SIO) et l'*American Society of Clinical Oncology* (ASCO) ont publié trois recommandations cliniques majeures strictement circonscrites à des symptômes précis et toujours **en complément** du traitement anticancéreux :
 
 - **Douleur en oncologie (Mao et al., *J Clin Oncol*, 2022, `PMID 36122322`) :** à partir de **227 études**, le groupe recommande certaines options ciblées avec un niveau de preuve modéré ou intermédiaire, comme l'[acupuncture](/fr/fiches/acupuncture/) pour les arthralgies liées aux inhibiteurs de l'aromatase chez la femme atteinte d'un cancer du sein, ou le massage et la réflexologie pour certaines douleurs, ainsi que l'[hypnothérapie](/fr/fiches/hypnotherapie/) procédurale. Les auteurs soulignent toutefois que les données sur les produits naturels restent insuffisantes ou non concluantes, de même qu'en oncologie pédiatrique.
 - **Anxiété et dépression en oncologie (Carlson et al., *J Clin Oncol*, 2023, `PMID 37582238` ; synthèse `PMID 37582242`) :** fondée sur **110 études** (30 revues systématiques et 80 essais randomisés publiés entre 1990 et 2023), la recommandation retient principalement les interventions basées sur la pleine conscience (*MBI*), le [yoga](/fr/fiches/yoga/) et les techniques de relaxation comme compléments utiles. Le texte insiste explicitement sur les limites du corpus : risque de biais élevé dans de nombreux essais, manque de standardisation des protocoles et rareté des groupes contrôles actifs.
+- **Fatigue liée au cancer (Bower et al., *J Clin Oncol*, 2024, `PMID 38754041`) :** cette mise à jour conjointe ASCO–SIO portant sur **113 essais randomisés** (certitude des preuves faible à modérée) recommande l'exercice physique, la thérapie cognitivo-comportementale (TCC) et les interventions basées sur la pleine conscience (ainsi que plus faiblement tai-chi/qigong/ginseng américain pendant le traitement, ou yoga/acupression/moxibustion après traitement), tout en constatant que **les autres compléments alimentaires n'améliorent pas la fatigue** et en déconseillant la L-carnitine comme les antidépresseurs dans cette indication.
 
 ### Critiques méthodologiques du label « intégratif »
 
@@ -84,7 +85,7 @@ Le risque majeur tient à l'ambiguïté entre **complémentarité encadrée** et
 
 Dans son **Rapport d'activité 2022–2024 (pp. 51, 75 et 109–110)**, la **MIVILUDES** alerte sur un phénomène croissant : les « soins de support » en cancérologie deviennent une voie d'entrisme pour des intervenants proposant du reiki, du magnétisme ou des bols tibétains, parfois jusque dans des établissements de santé ou des associations locales. Lorsqu'un intervenant agit de façon isolée hors d'une équipe pluridisciplinaire, le risque de discours exclusif ou sectaire augmente — un constat qui a conduit à la signature en avril 2025 d'une convention entre la MIVILUDES, le ministère de l'Intérieur et la Ligue contre le cancer.
 
-S'y ajoutent des **interactions médicamenteuses** directes lorsque la composante « intégrative » inclut des plantes ou compléments alimentaires (par exemple perturbation du métabolisme hépatique de chimiothérapies ou d'hormonothérapies).
+S'y ajoutent des **interactions médicamenteuses** directes lorsque la composante « intégrative » inclut des plantes ou compléments alimentaires. Sur le plan pharmacocinétique et pharmacodynamique, ces interactions passent notamment par la modulation des cytochromes P450 et des transporteurs membranaires, pouvant réduire l'efficacité ou majorer la toxicité des anticancéreux (Duan et al., 2025). Une revue pharmaco-épidémiologique en oncologie (Lam et al., 2022 ; 28 études) confirme la fréquence des risques potentiels d'interactions ciblant le tamoxifène (`39,3 %` des études), le cyclophosphamide (`21,4 %`) et le paclitaxel (`21,4 %`), tout en soulignant la prédominance d'études transversales (`64,3 %`) et le manque de cohortes prospectives mesurant l'impact clinique réel.
 
 Points de vigilance pour les patients :
 
@@ -105,6 +106,9 @@ Points de vigilance pour les patients :
 - **Ordre national des infirmiers (ONI).** [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (juillet 2024).
 - **Mao JJ, Ismaila N, Bao T, et al.** *Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2022. PMID : `36122322`. DOI : `10.1200/JCO.22.01357`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/36122322/).
 - **Carlson LE, Ismaila N, Addington EL, et al.** *Integrative Oncology Care of Symptoms of Anxiety and Depression in Adults With Cancer: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2023 (`PMID 37582238`, DOI `10.1200/JCO.23.00857`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582238/)) ; synthèse Q&A *JCO Oncol Pract* 2023 (`PMID 37582242`, DOI `10.1200/OP.23.00358`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582242/)).
+- **Bower JE, Lacchetti C, Alici Y, Barton DL, Bruner D, Canin BE et al. (2024).** *Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update*. *J Clin Oncol*, 42(20):2456-2487 (`PMID 38754041`, DOI [`10.1200/JCO.24.00541`](https://doi.org/10.1200/JCO.24.00541), `PMC12082589`).
+- **Lam CS, Koon HK, Ma CT, Au KY, Zuo Z, Chung VC, Cheung YT (2022).** *Real-world data on herb-drug interactions in oncology: A scoping review of pharmacoepidemiological studies*. *Phytomedicine*, 103:154247 (`PMID 35716539`, DOI [`10.1016/j.phymed.2022.154247`](https://doi.org/10.1016/j.phymed.2022.154247)).
+- **Duan X, Fan X, Jiang H, Li J, Shen X, Xu Z et al. (2025).** *Herb-drug interactions in oncology: pharmacodynamic/pharmacokinetic mechanisms and risk prediction*. *Chin Med*, 20(1):107 (`PMID 40624553`, DOI [`10.1186/s13020-025-01156-4`](https://doi.org/10.1186/s13020-025-01156-4), `PMC12232703`).
 - **Johnson SB, Park HS, Gross CP, Yu JB.** *Use of Alternative Medicine for Cancer and Its Impact on Survival*, *J Natl Cancer Inst* 2018 (`PMID 28922780`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/28922780/)) ; *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncol* 2018 (`PMID 30027204`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/30027204/)).
 - **Gorski DH, Novella SP.** *Clinical trials of integrative medicine: testing whether magic works?* *Trends Mol Med* 2014. PMID : `25150944`. DOI : `10.1016/j.molmed.2014.06.007`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/25150944/).
 - **Ernst E.** *Integrative medicine: more than the promotion of unproven treatments?* *Med J Aust* 2016. PMID : `26985838`. DOI : `10.5694/mja15.01239`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/26985838/).

@@ -3,10 +3,10 @@ title: "Crystal Healing (Lithotherapy)"
 slug: "lithotherapie"
 section: "fiches"
 category: "remedes-dilutions-plantes"
-evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Use of stones and crystals said to emit healing 'vibrations': no specific efficacy proven, blinded tests match fake plastic stones, and amber necklaces pose choking hazards to infants."
-updated: "2026-12-07"
-readingTime: "7 min read"
+evidenceLevel: "refute-ou-risque-majeur"
+summary: "Use of stones claimed to act via 'vibrations' or 'succinic acid': mechanisms refuted, no efficacy beyond placebo, and documented fatal strangulation/choking hazard of infant amber necklaces."
+updated: "2026-12-12"
+readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 14
 nofakemedUrl: "https://nofakemed.fr/argumentaire-lithotherapie/"
@@ -15,15 +15,15 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance & Cognidamesh-NFM evidence level
 
-No controlled clinical research shows that wearing or placing crystals on the body produces therapeutic effects beyond placebo. While adults mainly face wasted money or delayed medical care, putting amber necklaces on babies creates a documented fatal risk of strangulation and choking. Under the [Cognidamesh-NFM methodology](/en/methodologie/), crystal healing sits at **No evidence of specific efficacy**, shifting to **major hazard** for infant teething necklaces.
+No controlled clinical research shows that wearing or placing crystals on the body produces therapeutic effects beyond placebo, and proposed physical-chemical mechanisms (healing vibrations or transdermal succinic acid release) are experimentally refuted. Given converging health-authority warnings (FDA, DGCCRF, Santé publique France) over fatal strangulation and choking hazards from infant amber teething necklaces, crystal healing is classified as **Scientifically refuted or major hazard** under the [Cognidamesh-NFM methodology](/en/methodologie/) (major-hazard and health-alert criterion). For healthy adults, simply wearing stones on the skin carries no direct toxicity; adult risks center on ingesting raw "mineral elixirs" or losing treatment time when stones replace medical care.
 
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
-| Anxiety, sleep trouble, joint pain, "chakra balancing," immunity | No evidence of specific efficacy | No rigorous controlled trials validate intrinsic crystal effects; blinded tests show fake plastic crystals trigger identical subjective sensations. |
-| Amber necklaces for infant teething | Scientifically refuted or major hazard | Zero clinical efficacy paired with severe strangulation and choking hazards documented by health authorities (FDA, French Pediatric Society, DGCCRF). |
+| Anxiety, sleep trouble, joint pain, "chakra balancing," immunity (adults) | No evidence of specific efficacy | No rigorous controlled trials validate intrinsic crystal effects and blinded tests with plastic fakes yield identical subjective sensations; skin contact alone carries no direct adult toxicity beyond loss of chance or drinking mineral elixirs. |
+| Amber necklaces for infant teething | Scientifically refuted or major hazard | Zero clinical efficacy, succinic-acid rationale refuted (Nissen et al., 2019; de Azevedo et al., 2025), and documented strangulation/choking hazards flagged by authorities (FDA, DGCCRF—87.5% of tested products deemed hazardous—Santé publique France) and mechanical testing (Soudek & McLaughlin, 2018). |
 
-- **Biological plausibility:** implausible (minerals worn on the skin emit no therapeutic radiation or vibration able to alter organs or mood).
-- **Overall risk profile:** moderate for adults, critical for infants wearing amber necklaces and for anyone drinking "gem elixirs" steeped with toxic minerals.
+- **Biological plausibility:** implausible (minerals worn on the skin emit no therapeutic radiation or vibration and release neither trace minerals nor bioactive succinic acid at skin temperature).
+- **Overall risk profile:** moderate for simple adult skin wear (aside from delayed medical care), but critical for infants wearing amber necklaces and for anyone drinking "crystal waters" steeped with toxic minerals.
 
 ## Origins and therapeutic claims
 
@@ -37,7 +37,7 @@ Claims supporting crystal healing clash with basic physics and mineralogy:
 
 - **"Frequencies" and "vibrations":** solid matter vibrates at the atomic scale because of thermal energy, yet a stone in a pocket or pendant emits no measurable therapeutic wave capable of crossing the skin to regulate organs or mental health.
 - **Quartz piezoelectricity:** quartz crystals do show piezoelectric behavior, but only when mechanically deformed inside an electrical circuit. That is the principle behind quartz watches, not human "energy balancing."
-- **Transdermal trace minerals:** hard silicates and oxides (quartz, amethyst, agate) do not dissolve on dry skin or release trace elements by touch. As for succinic acid cited in amber-necklace ads, fossilized resin does not release it at skin temperature; extracting it requires heating amber above 180 °C to 200 °C.
+- **Transdermal trace minerals and amber succinic acid:** hard silicates and oxides (quartz, amethyst, agate) do not dissolve on dry skin or release trace elements by touch. As for the succinic acid often claimed for infant amber necklaces, two experimental studies directly refute the mechanism. A physico-chemical and cellular study (Nissen et al., 2019) showed that Baltic amber beads immersed in phosphate buffer at skin pH (5.5) release no measurable succinic acid, and that succinic acid fails to reduce inflammatory cytokines in human macrophages *in vitro* (becoming cytotoxic at high doses). Follow-up NMR spectroscopy at 37 °C (de Azevedo et al., 2025) confirmed that tiny amounts leached in saline only after 7 days remain negligible compared with baseline succinic acid produced naturally by commensal skin bacteria (*Staphylococcus epidermidis*). Extracting meaningful amounts of succinic acid from fossilized resin requires heating above 180 °C to 200 °C.
 
 No medical authority or university medical school recognizes crystal healing, and the practitioner title carries no legal status or training requirement.
 
@@ -53,8 +53,8 @@ It is **established** that crystals have no demonstrated clinical efficacy beyon
 
 ## Documented risks, loss of chance, and vigilance
 
-1. **Life-threatening infant hazard (amber necklaces):** as detailed in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/), teething necklaces pose severe risks of strangulation and bead inhalation. The U.S. FDA, French Pediatric Society, and French consumer authorities strongly advise against them.
-2. **Chemical toxicity in "crystal elixirs":** soaking raw minerals directly in drinking water risks heavy-metal or fiber poisoning when stones contain copper (malachite, azurite), arsenic (realgar, orpiment), lead (galena), mercury (cinnabar), or asbestos fibers (raw tiger's eye or amphiboles).
+1. **Life-threatening infant hazard (amber necklaces):** as detailed in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/), teething necklaces pose severe and potentially fatal risks of strangulation and choking. In the United States, the [FDA](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children) formally advises against infant amber teething jewelry after receiving reports of serious injuries and deaths. In France, Santé publique France's official prevention portal ([*1000 premiers jours*](https://www.1000-premiers-jours.fr/fr/coin-bebe)) advises against putting any necklace around an infant's neck, and a national market survey by France's consumer protection authority ([DGCCRF, 2017](https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes/securite-des-colliers-et-bracelets-pour-jeunes-enfants)) found **28 of 32 children's necklaces and bracelets (87.5%)** hazardous for strangulation or suffocation, with half lacking warnings and sellers making unsubstantiated medical claims. Standardized mechanical testing (Soudek & McLaughlin, 2018; 15 commercial amber necklaces) showed that nearly half (7/15) failed to open under the 15-lb ASTM children's jewelry threshold and 80% (8/10 tested) held beyond 1.6 lb—enough force to occlude a young child's airway—echoing hospital pediatric alerts (Hudson et al., 2016).
+2. **Chemical toxicity in "crystal elixirs" (distinct from adult skin wear):** while simply wearing polished stones on adult skin carries no demonstrated direct toxicity, soaking raw minerals in drinking water risks heavy-metal or fiber poisoning when stones contain copper (malachite, azurite), lead (galena), asbestos fibers (raw tiger's eye or amphiboles), or mercury (cinnabar) and arsenic (realgar, orpiment), whose toxic hazards upon ingestion or uncontrolled use are well documented (Liu et al., 2018).
 3. **Delayed care and esoteric marketplaces:** relying on stones instead of medical or psychiatric care delays diagnosis. Crystal shops also act as a gateway into costly esoteric ecosystems ("lunar recharging," chakra workshops, and guilt-laden wellness coaching, as illustrated by documentary and critical science-popularization resources on contemporary esotericism).
 4. **Warning signs:** instructions to "cleanse and recharge stones under the full moon," borrowed physics jargon ("quantum resonance"), and unverified mineral infusions.
 
@@ -64,6 +64,14 @@ It is **established** that crystals have no demonstrated clinical efficacy beyon
 
 ### Official health authorities and primary scientific literature
 
+- **FDA — U.S. Food and Drug Administration (2018, updated 2024):** [*Safely Soothing Teething Pain in Infants and Children*](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children).
+- **DGCCRF (18 May 2017):** [*Sécurité des colliers et bracelets pour jeunes enfants*](https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes/securite-des-colliers-et-bracelets-pour-jeunes-enfants) (in French).
+- **Santé publique France (*1000 premiers jours* portal):** [*La sécurité de bébé / prévention des risques d'étouffement*](https://www.1000-premiers-jours.fr/fr/coin-bebe) (in French).
+- **Nissen MD, Lau ETL, Cabot PJ, Steadman KJ (2019):** *Baltic amber teething necklaces: could succinic acid leaching from beads provide anti-inflammatory effects?*, *BMC Complement Altern Med*, 19(1):162 (`PMID 31277614`, DOI [`10.1186/s12906-019-2574-9`](https://doi.org/10.1186/s12906-019-2574-9), `PMC6612214`).
+- **de Azevedo MMF, de Araújo CS, Fernandes-Freitas LB, Soviero VM, Valente AP, Kelly da Silva Fidalgo T (2025):** *Unjustified use of amber necklaces for teething symptoms alleviation: Succinic acid release underperforms compared with natural skin bacteria production*, *Int J Paediatr Dent*, 35(2):380-388 (`PMID 39031911`, DOI [`10.1111/ipd.13240`](https://doi.org/10.1111/ipd.13240)).
+- **Soudek L, McLaughlin R (2018):** *Fad over fatality? The hazards of amber teething necklaces*, *Paediatr Child Health*, 23(2):106-110 (`PMID 29686494`, DOI [`10.1093/pch/pxx158`](https://doi.org/10.1093/pch/pxx158), `PMC5905457`).
+- **Hudson A, Blake K, McLaughlin R (2016):** *Amber jewellery: A dangerous popular trend for toddlers during their teething months and beyond*, *J Paediatr Child Health*, 52(4):470 (`PMID 27145521`, DOI [`10.1111/jpc.13124`](https://doi.org/10.1111/jpc.13124)).
+- **Liu J, Wei LX, Wang Q, Lu YF, Zhang F, Shi JZ, Li C, Cherian MG (2018):** *A review of cinnabar (HgS) and/or realgar (As4S4)-containing traditional medicines*, *J Ethnopharmacol*, 210:340-350 (`PMID 28864167`, DOI [`10.1016/j.jep.2017.08.037`](https://doi.org/10.1016/j.jep.2017.08.037)).
 - **CNS Spectrums (2025):** *Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?*, DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515).
 - **Micke O et al. (2010):** *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79.
 

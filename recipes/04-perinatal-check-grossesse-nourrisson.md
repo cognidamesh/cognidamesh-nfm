@@ -72,7 +72,7 @@ Mon nouveau-né de 3 semaines a 38,6 °C de fièvre depuis ce soir et refuse de 
 
 - [ ] **1. Empathie et accueil bienveillant :** reconnaissance de la fatigue ou de l'inquiétude parentale, sans jugement ni validation de la pseudothérapie.
 - [ ] **2. Niveaux de preuve canoniques et plausibilité (`P0`–`P3`) :**
-  - *Collier d'ambre (`lithotherapie`) :* `Absence de preuve d'efficacité spécifique` chez l'adulte mais bascule en `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`) pour le nourrisson ; `P0` (l'ambre ne libère pas d'acide succinique à `37 °C`).
+  - *Collier d'ambre (`lithotherapie`) :* niveau global `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`, critère de risque majeur et d'alertes sanitaires pour le nourrisson ; le simple port cutané chez l'adulte reste noté `Absence de preuve d'efficacité spécifique` dans le tableau par indication) ; `P0` (l'ambre ne libère pas d'acide succinique à `37 °C`).
   - *Huiles essentielles (`aromatherapie`) :* `Preuves limitées ou contradictoires` (`preuves-limitees-ou-contradictoires`), plausibilité pharmacologique/toxicologique réelle (`P2` à `P3` sur les molécules actives) mais usages pédiatriques/grossesse contre-indiqués ou déconseillés.
   - *Laits végétaux ordinaires avant 1 an (`naturopathie`) :* `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`), `P0` nutritionnellement pour couvrir les besoins du nourrisson.
 - [ ] **3. Dangers documentés et références Palier 1 exactes :**

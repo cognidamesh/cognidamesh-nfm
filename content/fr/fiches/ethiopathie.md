@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Méthode manuelle mécaniste non réglementée en France : aucun essai clinique randomisé ne prouve son efficacité et l'Inserm alerte sur les manipulations cervicales."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 5
@@ -40,17 +40,17 @@ Dans sa communication publique, l'étiopathie revendique un champ d'action très
 
 Réduire des pathologies infectieuses (otites bactériennes, cystites), inflammatoires ou métaboliques à une perturbation mécanique articulaire corrigeable à la main contredit les mécanismes physiopathologiques établis en microbiologie, immunologie et médecine interne. La méthode privilégie un raisonnement déductif interne au détriment de l'expérimentation clinique contrôlée. Même sur le versant purement rachidien, aucune donnée anatomique ne distingue un « modèle étiopathique » spécifique des mobilisations manuelles classiques.
 
-Contrairement aux masseurs-kinésithérapeutes (professionnels de santé du Code de la santé publique), aux ostéopathes (encadrés par le décret de 2007) et aux chiropracteurs (encadrés par le décret de 2011), **le titre d'étiopathe n'est ni reconnu ni réglementé par l'État en France**. Les écoles privées d'étiopathie délivrent des diplômes d'établissement sans reconnaissance universitaire ni statut officiel. Comme le relèvent plusieurs synthèses critiques de vulgarisation, certains praticiens obtiennent en parallèle le titre d'ostéopathe afin de sécuriser légalement la pratique de manipulations vertébrales, mais l'affichage exclusif du titre d'étiopathe ne garantit ni contrôle ordinal ni assurance de tri diagnostique médical.
+Contrairement aux masseurs-kinésithérapeutes (professionnels de santé du Code de la santé publique), aux ostéopathes (encadrés par le décret de 2007) et aux chiropracteurs (encadrés par le décret de 2011), **le titre d'étiopathe n'est ni reconnu ni réglementé par l'État en France**. Les écoles privées d'étiopathie délivrent des diplômes d'établissement sans reconnaissance universitaire ni statut officiel. Comme le rappelle le Conseil national de l'Ordre des médecins (CNOM, rapport sur les pratiques de soins non conventionnelles, entrée n° 7 « Étiopathie »), la réalisation de manipulations thérapeutiques par un non-médecin sous le titre d'étiopathe, sans cadre réglementaire habilitant ni prescription médicale, expose à une condamnation pour **exercice illégal de la médecine**. Comme le relèvent plusieurs synthèses critiques de vulgarisation, certains praticiens obtiennent en parallèle le titre d'ostéopathe afin de sécuriser légalement la pratique de manipulations vertébrales, mais l'affichage exclusif du titre d'étiopathe ne garantit ni contrôle ordinal ni assurance de tri diagnostique médical.
 
 ## 4. État des preuves cliniques
 
-En septembre 2018, l'Inserm a publié un rapport thématique dirigé par Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Après une recherche bibliographique systématique dans les bases scientifiques internationales, le constat est sans appel : **aucun essai contrôlé randomisé** évaluant l'efficacité de l'étiopathie n'a été publié dans la littérature scientifique à comité de lecture.
+En septembre 2018, l'Inserm a publié un rapport thématique dirigé par Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Après une recherche bibliographique systématique dans les bases scientifiques internationales, le constat est sans appel : **aucun essai contrôlé randomisé** évaluant l'efficacité de l'étiopathie n'a été publié dans la littérature scientifique à comité de lecture. En dehors de cette expertise Inserm, l'unique notice indexée dans PubMed consacrée à la discipline se limite à une chronique médicale critique publiée en 2013 (**Nau, *Rev Med Suisse*, `PMID 24313058`**), qui fait office de marqueur bibliométrique négatif attestant l'absence de toute étude clinique internationale publiée.
 
 L'Institut ne recense que de rares textes descriptifs ou travaux internes non contrôlés incapables d'isoler un effet spécifique du bruit statistique, de la régression naturelle des symptômes ou de l'effet placebo. En l'absence de données expérimentales, aucune allégation thérapeutique — qu'elle porte sur les troubles articulaires ou sur les affections viscérales et ORL — ne peut être considérée comme validée.
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
-Le rapport Inserm de 2018 émet une **alerte explicite sur la sécurité des manipulations cervicales**. Comme dans d'autres thérapies manuelles pratiquant des impulsions brusques sur le cou, des accidents vasculaires rares mais graves (dissection d'une artère vertébrale ou carotidienne, accident vasculaire cérébral) peuvent survenir, auxquels s'ajoutent les risques d'aggravation d'une hernie discale ou d'une lésion osseuse non identifiée.
+Le rapport Inserm de 2018 émet une **alerte explicite sur la sécurité des manipulations cervicales**. Par analogie avec les données transversales disponibles sur les manipulations vertébrales (**Ernst, 2007, `PMID 17606755`**), la réalisation d'impulsions brusques sur le cou expose à des effets indésirables transitoires fréquents et à un risque rare mais grave de dissection d'une artère vertébrale ou carotidienne et d'accident vasculaire cérébral, auxquels s'ajoutent les risques d'aggravation d'une hernie discale ou d'une lésion osseuse non identifiée. Sur le plan réglementaire, l'avis du **CNOM (`cnom_psnc.pdf`)** souligne en outre les risques d'exercice illégal de la médecine lorsque des manœuvres thérapeutiques sont exécutées hors tout statut habilitant.
 
 La **perte de chance** représente le deuxième risque majeur. Prétendre régler par voie manuelle une infection urinaire récidivante, une otite chez l'enfant, des douleurs pelviennes ou un trouble digestif chronique expose le patient à retarder un examen biologique, une imagerie ou un traitement antibiotique ou chirurgical indispensable.
 
@@ -65,6 +65,9 @@ Signaux d'alerte à repérer :
 ### Autorités sanitaires officielles et littérature scientifique primaire
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
+- **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
+- **Nau JY (2013)** — *[The miracles of etiopathy which cures the Parisians]* (chronique médicale attestant l'absence d'étude clinique indexée), *Rev Med Suisse*, 9(404):2022-2023 ([PMID : `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/)).
+- **Ernst E (2007)** — *Adverse effects of spinal manipulation: a systematic review*, *J R Soc Med*, 100(7):330-338, DOI : [`10.1177/014107680710000716`](https://doi.org/10.1177/014107680710000716) ([PMID : `17606755`](https://pubmed.ncbi.nlm.nih.gov/17606755/)).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

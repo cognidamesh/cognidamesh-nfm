@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Psychogénéalogie, mémoire cellulaire et constellations familiales : zéro essai clinique sur la psychogénéalogie, épigénétique germinale non établie chez l'humain, 5 à 8 % d'effets iatrogènes en constellations et alertes MIVILUDES."
-updated: "2026-12-08"
+updated: "2026-12-12"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 33
@@ -79,7 +79,7 @@ Lors d'une séance de psychogénéalogie ou de constellation familiale, la mise 
 
 La commission d'enquête du **Sénat (Rapport n° 480, 2013, pp. 35, 157 et 257)** et les rapports de la **MIVILUDES (2021, p. 92 ; 2022–2024, pp. 36, 46, 52–53, 55 et 112)** documentent plusieurs risques concrets qui justifient une vigilance élevée :
 
-- **Induction de faux souvenirs et accusations infondées :** dans le **Rapport MIVILUDES 2022–2024 (p. 112)**, la psychogénéalogie est citée parmi les pratiques susceptibles de provoquer l'émergence artificielle de **faux souvenirs** de traumatismes ou d'abus sexuels jamais vécus, avec des conséquences personnelles, judiciaires et familiales graves.
+- **Induction de faux souvenirs et accusations infondées :** dans le **Rapport MIVILUDES 2022–2024 (p. 112)**, la psychogénéalogie est citée parmi les pratiques susceptibles de provoquer l'émergence artificielle de **faux souvenirs** de traumatismes ou d'abus sexuels jamais vécus, avec des conséquences personnelles, judiciaires et familiales graves. En psychologie scientifique de la mémoire, la revue de référence d'**Otgaar et al. (*Perspect Psychol Sci*, 2019, `PMID 31584864`)** montre l'absence de fondement empirique du concept de « souvenirs traumatiques refoulés » inconscients (y compris sous l'étiquette d'« amnésie dissociative »), relève la persistance élevée de cette croyance (`58 %` chez des cliniciens dans des enquêtes citées) et analyse les préjudices cliniques et judiciaires des faux souvenirs induits en thérapie. Une enquête représentative britannique plus récente (**Patihis, *Memory*, 2026, `PMID 42663614`**, `N = 1 507`) relève encore que parmi les consultants en thérapie, `12 %` indiquent qu'un thérapeute a évoqué des souvenirs refoulés d'abus et `8,9 %` (`3,6 %` de l'échantillon total) rapportent la « récupération » de souvenirs d'abus jusque-là inconnus — des données auto-déclaratives transversales qui n'isolent pas spécifiquement la psychogénéalogie mais illustrent la persistance du risque de construction mnésique.
 - **Rupture du cercle familial et culpabilisation :** en désignant un parent ou un aïeul comme responsable d'une maladie ou d'un blocage, ces approches encouragent fréquemment l'isolement et la rupture avec la famille (MIVILUDES 2021, p. 92 ; 2022–2024, p. 46).
 - **Entrisme en milieu scolaire et auprès des jeunes :** la MIVILUDES (**2022–2024, p. 55**) signale l'introduction des constellations familiales auprès de mineurs, en soulignant l'emploi de techniques émotionnelles fortes qui donnent aux participants l'illusion que les réponses surgissent d'eux-mêmes alors qu'elles ont été suggérées par l'animateur.
 - **Effets iatrogènes psychologiques :** 5 à 8 % des participants aux constellations évaluées dans la littérature scientifique rapportent une dégradation ou des effets négatifs mineurs à modérés après les séances (Konkolÿ Thege et al., 2021), sans suivi psychiatrique garanti lorsque l'intervenant n'est ni médecin ni psychologue.
@@ -104,6 +104,8 @@ Signaux devant alerter :
 - **Heard E, Martienssen RA.** *Transgenerational epigenetic inheritance: myths and mechanisms*. *Cell* 2014. PMID : `24679529`. DOI : `10.1016/j.cell.2014.02.045`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/24679529/).
 - **Yehuda R, Lehrner A.** *Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms*. *World Psychiatry* 2018. PMID : `30192087`. DOI : `10.1002/wps.20568`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/30192087/).
 - **Yehuda R, Lehrner A, Bierer LM.** *The public reception of putative epigenetic mechanisms in the transgenerational effects of trauma*. *Environ Epigenet* 2018. PMID : `30038801`. DOI : `10.1093/eep/dvy018`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/30038801/).
+- **Otgaar H, Howe ML, Patihis L, Merckelbach H, Lynn SJ, Lilienfeld SO, et al.** *The Return of the Repressed: The Persistent and Problematic Claims of Long-Forgotten Trauma*. *Perspect Psychol Sci* 2019;14(6):1072-1095. PMID : `31584864`. DOI : `10.1177/1745691619862306`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/31584864/).
+- **Patihis L.** *Client-reported prevalence of repressed memory recovery in therapy: a representative U.K. sample*. *Memory* 2026:1-21. PMID : `42663614`. DOI : `10.1080/09658211.2026.2714175`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/42663614/).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

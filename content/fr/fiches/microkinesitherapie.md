@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Technique de micropalpation censée lire des « mémoires cellulaires » : aucun essai probant, plausibilité nulle et qualification d'illusoire par l'Ordre des kinésithérapeutes."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6
@@ -39,11 +39,11 @@ Le praticien prétend explorer la surface du corps par de légers effleurements 
 
 Les postulats de la méthode ne résistent pas à l'examen biologique. Les cellules somatiques se renouvellent selon des rythmes propres à chaque tissu ; elles ne stockent pas de souvenirs biographiques ni la date d'un deuil ou d'une frayeur vécue in utero. De plus, aucun mécanisme sensoriel cutané ne permet à la pulpe des doigts de détecter des « traces embryologiques » spécifiques d'un événement psychologique ou toxique passé, ni de les effacer par un simple effleurement.
 
-Sur le plan réglementaire français, la situation est sans ambiguïté pour les kinésithérapeutes diplômés d'État. Après un premier avis en 2013, le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** a adopté en février 2020 l'**avis CNO n° 2020-01** précisant que la microkinésithérapie est « une méthode non fondée sur les données acquises de la science » et doit être considérée comme « illusoire et non éprouvée » au sens du Code de la santé publique (article R. 4321-87). Les masseurs-kinésithérapeutes ont donc l'interdiction déontologique de la proposer ou de la promouvoir comme un soin validé. Hors du cadre kinésithérapique, la méthode continue néanmoins d'être proposée sous forme de séances privées non remboursées, souvent hors de toute nomenclature médicale.
+Sur le plan réglementaire français, la situation est sans ambiguïté pour les kinésithérapeutes diplômés d'État. Après un premier avis en 2013, le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** a adopté en février 2020 l'**avis CNO n° 2020-01** précisant que la microkinésithérapie est « une méthode non fondée sur les données acquises de la science » et doit être considérée comme « illusoire et non éprouvée » au sens du Code de la santé publique (article R. 4321-87). Le CNOMK inscrit également explicitement la microkinésithérapie dans son **Tableau des techniques illusoires signalées au Conseil national (2022, entrée « MICROKINÉSITHÉRAPIE », `tableau_techniques_illusoires.pdf`)**, en relevant l'absence de validation scientifique des rythmes tissulaires invoqués et l'interdiction d'en faire une spécificité d'exercice. Les masseurs-kinésithérapeutes ont donc l'interdiction déontologique de la proposer ou de la promouvoir comme un soin validé. Hors du cadre kinésithérapique, la méthode continue néanmoins d'être proposée sous forme de séances privées non remboursées, souvent hors de toute nomenclature médicale.
 
 ## 4. État des preuves cliniques
 
-La microkinésithérapie brille par l'absence d'essais contrôlés randomisés indépendants publiés dans des revues biomédicales internationales de référence.
+La microkinésithérapie brille par l'absence d'essais contrôlés randomisés indépendants publiés dans des revues biomédicales internationales de référence. L'unique étude clinique indexée sur PubMed est un essai de petite taille sur le syndrome de l'intestin irritable co-signé par les fondateurs mêmes de la méthode (**Grosjean, Benini & Carayon, 2017, `PMID 28306531`**, `n = 61`, suivi d'un mois), qui n'a jamais fait l'objet d'une réplication indépendante et ne permet aucune validation scientifique.
 
 La synthèse bibliographique la plus détaillée disponible reste un travail universitaire de synthèse critique (non publié dans une revue biomédicale à comité de lecture) : le mémoire de Thibaud Rival, réalisé au CHU de Grenoble sous la direction de Nicolas Pinsault et Richard Monvoisin (2012, ressource secondaire diffusée par le CORTECS). L'auteur a passé au crible l'ensemble des 43 documents et « études » mis en avant par les promoteurs de la méthode : mémoires internes, plaquettes, communications non publiées et rares essais cliniques. Le verdict méthodologique est clair : aucune étude contrôlée randomisée de qualité acceptable ne démontre ni la fiabilité diagnostique de la micropalpation (capacité de deux praticiens à retrouver les mêmes « zones lésées » à l'aveugle) ni une efficacité thérapeutique supérieure au placebo.
 
@@ -66,7 +66,8 @@ Signaux d'alerte :
 
 ### Autorités sanitaires officielles et littérature scientifique primaire
 
-- **CNOMK (2020)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie*, 18 février 2020 (Conseil national de l'Ordre des masseurs-kinésithérapeutes, [ordremk.fr](https://www.ordremk.fr/)).
+- **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 février 2020) et *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entrée « MICROKINÉSITHÉRAPIE », `tableau_techniques_illusoires.pdf`, portail officiel : [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
+- **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI : [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID : `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

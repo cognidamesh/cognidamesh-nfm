@@ -174,7 +174,7 @@ curl -sS "http://127.0.0.1:8080/fr/fiches/" | grep -o 'data-fiche-card' | wc -l
 
 Open `http://127.0.0.1:8080/fr/fiches/` in a browser and exercise text search, category filter, evidence filter, empty state, and reset:
 - Type `homeopathie` (without accent) in `#fiches-filter`.
-- Combine category `remedes-dilutions-plantes` with evidence level `refute-ou-risque-majeur` (6 matching cards).
+- Combine category `remedes-dilutions-plantes` with evidence level `refute-ou-risque-majeur` (7 matching cards).
 - Enter a nonexistent query to trigger the empty state.
 - Click `#fiches-reset`.
 
@@ -190,7 +190,7 @@ Also open `http://127.0.0.1:8080/fr/#ai-agent-skills` and `http://127.0.0.1:8080
 **Checklist:**
 - [ ] `src/app.js` and `dist/assets/app.js` pass `node --check`; `/assets/app.js` and `/assets/style.css` return HTTP `200` with identical JS bytes.
 - [ ] All 9 DOM IDs (`#fiches-filter`, `#fiches-category`, `#fiches-evidence`, `#fiches-count`, `#fiches-reset`, `#fiches-empty`, `#install-prompt`, `#copy-prompt`, `#copy-status`) and 33 `data-fiche-card` elements exist on FR and EN.
-- [ ] Initial counter displays `33 / 33`; accent-insensitive `homeopathie` matches Homéopathie and unhides Reset; combined filter narrows to 6 cards; nonexistent query displays `0 / 33` and `#fiches-empty`; `#fiches-reset` restores `33 / 33` and hides reset/empty controls.
+- [ ] Initial counter displays `33 / 33`; accent-insensitive `homeopathie` matches Homéopathie and unhides Reset; combined filter narrows to 7 cards; nonexistent query displays `0 / 33` and `#fiches-empty`; `#fiches-reset` restores `33 / 33` and hides reset/empty controls.
 - [ ] `#copy-prompt` starts `hidden` for no-JS safety, is unhidden by `app.js`, and `#copy-status` exposes localized `data-success` and `data-failure` messages.
 
 ---
@@ -300,7 +300,7 @@ Invoke `list_cognidamesh_nfm_skills({})`, `get_install_prompt({ language: "fr" }
 
 **Checklist:**
 - [ ] All 3 tools (`search_cognidamesh_nfm`, `list_cognidamesh_nfm_skills`, `get_install_prompt`) register on both surfaces with `annotations.readOnlyHint === true`, `inputSchema.additionalProperties === false`, and defined `outputSchema`.
-- [ ] `homéopathie` (FR) and `homeopathy` (EN) return the `homeopathie` sheet with `evidenceLevel: "refute-ou-risque-majeur"`; the combined filter returns the exact 6 matching sheets.
+- [ ] `homéopathie` (FR) and `homeopathy` (EN) return the `homeopathie` sheet with `evidenceLevel: "refute-ou-risque-majeur"`; the combined filter returns the exact 7 matching sheets.
 - [ ] `frénotomie` / `amber necklace` surface `perinatalite-petite-enfance`; `SAMSON` / `open-label placebo` surface `placebo-nocebo-effets-contextuels`; `reiki quantique astral` returns `count: 0`.
 - [ ] `list_cognidamesh_nfm_skills` returns 3 skills, 3 categories, and 4 evidence levels; `get_install_prompt` returns non-empty FR and EN prompts pointing to `https://nfm.cognidamesh.org/AGENTS.md`.
 

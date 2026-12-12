@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Acceptable expressive activity in supportive care, yet no demonstrated specific efficacy in schizophrenia (MATISSE trial) or dementia; weak, low-quality signals in depression, and documented anthroposophic drift risks."
-updated: "2026-12-08"
+updated: "2026-12-12"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 27
@@ -72,6 +72,7 @@ Outside psychosis and dementia, volume of publications outpaces methodological q
 - **Uttley et al. (2015, *Health Technol Assess*, `PMID 25739466`; *BMC Psychiatry*, `PMID 26149275`):** across 15 RCTs (`n = 777`, including 11 group trials `n = 533`), clinical heterogeneity blocked quantitative pooling. Most trials carried high risk of bias or passive controls, and economic modeling found verbal talking therapies more cost-effective.
 - **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`):** this cross-condition systematic review (searches predating March 2021) spanned `69` trials (~`4,200` participants aged 4 to 96) and pooled `50` studies across `217` outcomes (`2,766` participants). Across those 217 outcomes, **`81%` showed no improvement**, `18%` improved, and `1%` favored controls. Average effect sizes remained small (`SMD = 0.38` for change from baseline, 95% CI `0.26 to 0.51`; `SMD = 0.19` post-test, 95% CI `0.12 to 0.26`) amidst **low overall study quality**.
 - **Depression and oncology:** in adults with depressive symptoms, **Han et al. (2024, `PMID 38606659`, 15 RCTs, `n = 932`)** found reduced symptom scores (`SMD = -0.73`, 95% CI `-1.07 to -0.39`) based on low-quality, short-term trials. In oncology supportive care, **Jiang et al. (2020, `PMID 32542749`, 12 studies, `n = 587`)** and **Bosman et al. (2021, `PMID 33188476`, 7 studies including 4 RCTs)** reported modest anxiety and quality-of-life gains, tempered by mixed non-randomized designs and apparent sign typographical errors in the published confidence intervals of Jiang et al.'s abstract. Cochrane's review on fear of childbirth (`CD013321.pub2`, 2021, `PMID 34231203`) isolated no standalone art-therapy effect.
+- **Children and adolescents with acute or severe mental health conditions:** a systematic review (**Versitano et al., 2025, `PMID 40916845`**, 90 publications including 67 case studies and 23 original studies) reports high acceptability and preliminary reductions in PTSD, depressive, suicidal ideation, and anxiety symptoms across original studies. Major limitations remain: three-quarters of the corpus consist of simple case studies (`67/90`), session doses and durations vary widely, and the lack of meta-analysis or GRADE certainty rating leaves the authors' broader conclusions methodologically fragile.
 
 ### Specific versus contextual effects
 
@@ -115,6 +116,7 @@ Warning signs to watch for:
 - Han B, Jia Y, Hu G, et al. *The effects of visual art therapy on adults with depressive symptoms: A systematic review and meta-analysis*. *Int J Ment Health Nurs* 2024;33(5):1183-1196. PMID: `38606659`. DOI: `10.1111/inm.13331`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/38606659/).
 - Jiang XH, Chen XJ, Xie QQ, Feng YS, Chen S, Peng JS. *Effects of art therapy in cancer care: A systematic review and meta-analysis*. *Eur J Cancer Care* 2020;29(5):e13277 (`PMID 32542749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/32542749/)); Bosman JT et al., *Support Care Cancer* 2021;29(5):2289-2298 (`PMID 33188476`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33188476/)).
 - O'Connell MA, Khashan AS, Leahy-Warren P, Stewart F, O'Neill SM. *Interventions for fear of childbirth including tocophobia*. *Cochrane Database Syst Rev* 2021, `CD013321.pub2`. PMID: `34231203`. DOI: `10.1002/14651858.CD013321.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/34231203/).
+- Versitano S, Tesson S, Lee CW, Linnell S, Perkes I. *Art therapy with children and adolescents experiencing acute or severe mental health conditions: A systematic review*. *Aust N Z J Psychiatry* 2025;59(10):863-887. PMID: `40916845`. DOI: `10.1177/00048674251361731`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40916845/).
 
 ### Reliable science popularization and knowledge summaries
 

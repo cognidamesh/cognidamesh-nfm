@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Micropalpation technique claiming to read and erase cellular memories: no valid clinical trials, zero biological plausibility, and ruled illusory by the French Physiotherapy Council."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -39,11 +39,11 @@ Practitioners run both hands lightly over the skin ("micropalpation") to locate 
 
 The core biological claims fail basic scientific scrutiny. Somatic cells turn over continuously according to tissue biology; they do not store biographical records or calendar dates of grief and prenatal fright. Nor does human tactile sensation possess any mechanism to read specific historical or toxic events through clothing or skin and wipe them clean with a brief touch.
 
-In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
+In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. The CNOMK also explicitly lists microkinesitherapy in its **Register of Illusory Techniques (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`)**, noting the lack of scientific validation for purported tissue rhythms and barring practitioners from claiming it as a practice specialty. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
 
 ## 4. State of the clinical evidence
 
-Microkinesitherapy lacks independent randomized controlled trials in reputable peer-reviewed biomedical journals.
+Microkinesitherapy lacks independent randomized controlled trials in reputable peer-reviewed biomedical journals. The sole clinical study indexed on PubMed is a small trial on irritable bowel syndrome co-authored by the method's own founders (**Grosjean, Benini, and Carayon, 2017, `PMID 28306531`**, `n = 61`, one-month follow-up), which has never been independently replicated and provides no scientific validation.
 
 The most detailed bibliographic synthesis available is a secondary academic critical review (not published in a peer-reviewed biomedical journal): Thibaud Rival's 2012 thesis at Grenoble University Hospital under Nicolas Pinsault and Richard Monvoisin (hosted via CORTECS). Rival audited all 43 documents and studies cited by the method's founders: internal theses, brochures, conference abstracts, and a handful of clinical papers. None met basic methodological standards capable of demonstrating either inter-examiner diagnostic agreement under blind testing or clinical efficacy beyond placebo.
 
@@ -66,7 +66,8 @@ Warning signs to watch for:
 
 ### Official health authorities and primary scientific literature
 
-- **CNOMK (2020)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie*, 18 February 2020 (French National Council of Physiotherapists, [ordremk.fr](https://www.ordremk.fr/)).
+- **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 February 2020) and *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`, official CNOMK portal: [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
+- **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI: [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID: `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).
 
 ### Reliable science popularization and knowledge summaries
 

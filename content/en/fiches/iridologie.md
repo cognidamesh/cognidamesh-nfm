@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pseudoscientific method claiming to diagnose internal organ health from the iris; zero diagnostic accuracy in blinded studies and high risk of missed diagnoses or harmful false positives."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
@@ -37,7 +37,7 @@ Today, iridology is rarely sold in isolation; it routinely serves as an initial 
 
 Iridology holds zero biological plausibility. Adult iris pigmentation and stromal fiber architecture are genetically set and remain remarkably stable throughout adulthood—so stable that biometric iris recognition relies on that permanence for identity verification.
 
-No neural, vascular, or lymphatic pathway projects distal organ pathology onto fixed sectors of the iris to etch new spots or lines when an organ becomes inflamed. Genuine medical eye signs must not be confused with iridology charts: for instance, the Kayser–Fleischer ring seen in Wilson disease is a copper deposit in the peripheral **cornea** (not an iris map lesion), and uveitis or iris melanomas reflect specific ocular or systemic inflammatory pathology diagnosed by trained physicians.
+No neural, vascular, or lymphatic pathway projects distal organ pathology onto fixed sectors of the iris to etch new spots or lines when an organ becomes inflamed. A peer-reviewed ophthalmologic position paper published in 2026 (**Iuliano, Veritti, & Lanzetta, *Graefes Arch Clin Exp Ophthalmol*, `PMID 42347992`**—a peer-reviewed paper by the Italian patients and ophthalmologists association APMO, distinct from a statutory regulatory authority) reiterates this complete lack of pathophysiological rationale, diagnostic accuracy, and reproducibility, including in light of the latest government review. Genuine medical eye signs must not be confused with iridology charts: for instance, the Kayser–Fleischer ring seen in Wilson disease is a copper deposit in the peripheral **cornea** (not an iris map lesion), and uveitis or iris melanomas reflect specific ocular or systemic inflammatory pathology diagnosed by trained physicians.
 
 ### Legal framework in France
 
@@ -48,6 +48,7 @@ No medical school or health agency recognizes iridology. Under Article L. 4161-1
 Testing iridology's diagnostic claims is straightforward: experienced iridologists examine standardized eye photographs of patients with confirmed disease alongside healthy controls without knowing which is which.
 
 - **Systematic review by Edzard Ernst (2000, *Archives of Ophthalmology*):** reviewing all controlled evaluations, Ernst concluded that blinded studies consistently demonstrate **iridology has no diagnostic validity** and warn of direct and indirect harm to patients through false diagnoses, unnecessary expenses, anxiety, and delayed medical care.
+- **Prospective blinded case-control study by Münstedt et al. (2005, *J Altern Complement Med*, `PMID 15992238`):** across `110` participants (`68` confirmed cancers and `42` controls), an experienced iridologist correctly identified only **`3` of `68` diagnoses** (`4%` sensitivity), failing completely to detect malignancies (although only one practitioner was tested, the result aligns fully with Simon et al. and Knipschild).
 - **Paul Knipschild trial (1988, *BMJ*):** five leading Dutch iridologists blindly examined color stereo slides of the right iris from 39 patients with confirmed gall bladder disease (gallstones) and 39 age- and sex-matched healthy controls. None outperformed random chance, and inter-observer consistency was virtually nonexistent.
 - **Simon, Worthen, and Mitas trial (1979, *JAMA*):** three ophthalmologists and three iridologists blindly evaluated eye slides from 143 subjects (95 free of kidney disease and 48 with marked renal impairment, mean plasma creatinine 6.5 mg/dL). Iridology failed completely to separate patients from controls, generating massive numbers of false positives and false negatives.
 
@@ -63,7 +64,7 @@ When clients feel an iridologist "got things right," the impression stems from o
 
 ## Documented risks, loss of chance, and vigilance
 
-Although photographing the eye is physically non-invasive, iridology carries a **high risk of loss of chance**. A false-negative reassurance can lull someone with early renal, hepatic, metabolic, or cancerous disease into postponing proper blood tests, imaging, and medical care.
+Although photographing the eye is physically non-invasive, iridology carries a **high risk of loss of chance**. A false-negative reassurance can lull someone with early renal, hepatic, metabolic, or cancerous disease into postponing proper blood tests, imaging, and medical care—an ethical and clinical hazard of diagnostic delay and misinformation also emphasized in the 2026 ophthalmologic position paper (**Iuliano et al., `PMID 42347992`**).
 
 Conversely, false positives manufacture needless anxiety and serve as commercial pretexts to sell expensive supplements, "detox" protocols, unjustified elimination diets, and repeat follow-up visits. Science-popularization and critical-thinking analyses (including La Tronche en Biais, 2021) illustrate how iridology can operate as a commercial funnel for naturopathic regimens while skirting medical-practice laws.
 
@@ -76,6 +77,8 @@ High-definition slit-lamp cameras, technical vocabulary, and detailed colored ir
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID: `10636425`. DOI: `10.1001/archopht.118.1.120`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID: `3147081`. DOI: `10.1136/bmj.297.6663.1578`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID: `480560`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/480560/).
+- Münstedt K, El-Safadi S, Brück F, Zygmunt M, Hackethal A, Tinneberg HR. *Can iridology detect susceptibility to cancer? A prospective case-controlled study*. *J Altern Complement Med* 2005;11(3):515-519. PMID: `15992238`. DOI: `10.1089/acm.2005.11.515`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/15992238/).
+- Iuliano L, Veritti D, Lanzetta P. *Iridology: Biological plausibility, clinical evidence, and implications for ophthalmic practice: A position paper of the Associazione Pazienti Malattie Oculari (APMO)*. *Graefes Arch Clin Exp Ophthalmol* 2026;264(10):3027-3035. PMID: `42347992`. DOI: `10.1007/s00417-026-07342-w`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42347992/).
 
 ### Reliable science popularization and knowledge summaries
 

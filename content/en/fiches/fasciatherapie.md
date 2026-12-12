@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Manual method created by Danis Bois: vitalist claims without biomechanical plausibility, zero sham-controlled RCTs on PubMed, and declared potentially illusory by the French Physiotherapy Council."
-updated: "2026-12-10"
+updated: "2026-12-12"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 29
@@ -69,7 +69,7 @@ Fasciatherapy promoters often cite English-language literature on *myofascial re
 
 - **Ajimsha et al. (2015, `PMID 25603749`)** notes substantial methodological heterogeneity across trials.
 - **Chen et al. (2021, `PMID 33984499`, 8 RCTs, `n = 386`)** found no significant improvement in low back pain (`SMD = -0.12`, `p = 0.32`), quality of life (`p = 0.62`), or lumbar mobility (`p = 0.09 to 0.34`), alongside a modest statistically significant drop in disability (`SMD = -0.35`, 95% CI `-0.68 to -0.02`, `p = 0.04`, `n = 284`).
-- **Guo et al. (2023, `PMID 36305079`, 13 studies, `n = 601`)** found null effects on pain, range of motion, and `NDI` disability in chronic neck pain, observing changes only in pressure pain thresholds.
+- **Guo et al. (2023, `PMID 36305079`, 13 studies, `n = 601`)** found null effects on pain, range of motion, and `NDI` disability in chronic neck pain, observing changes only in pressure pain thresholds. Still within conventional myofascial release rather than the Danis Bois method, a subsequent meta-analysis of 10 trials in chronic neck pain (**Overmann et al., 2024, `PMID 38290198`**, `n = 549`) found only modest effects on pain and no effect on pressure pain thresholds, calling for standardized protocols.
 - **Ughreja et al. (2021, `PMID 34507243`, 6 studies, `n = 279`)** reported low-to-moderate evidence in fibromyalgia by pooling randomized and non-randomized studies.
 
 ### Specific versus contextual effects
@@ -105,7 +105,7 @@ Warning signs to watch for:
 - Queré N, Noël E, Lieutaud A, d'Alessio P. *Fasciatherapy combined with pulsology touch induces changes in blood turbulence potentially beneficial for vascular endothelium*. *J Bodyw Mov Ther* 2009;13(3):239-245 (`PMID 19524848`, DOI `10.1016/j.jbmt.2008.06.012`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/19524848/)); Payrau B, Quéré N, Bois D, *Int J Ther Massage Bodywork* 2011;4(4):10-21 (`PMID 22211153`, DOI `10.3822/ijtmb.v4i4.84`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/22211153/)).
 - Payrau B, Quéré N, Breton E, Payrau C. *Fasciatherapy and Reflexology Compared to Hypnosis and Music Therapy in Daily Stress Management*. *Int J Ther Massage Bodywork* 2017;10(3):4-13. PMID: `28912904`. DOI: `10.3822/ijtmb.v10i3.368`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28912904/).
 - Batool SA, Shakil-Ul-Rehman S, Tariq Z, Ikram M. *Effects of fasciatherapy versus fascial manipulation on pain, range of motion and function in patients with chronic neck pain*. *BMC Musculoskelet Disord* 2023;24(1):789. PMID: `37798756`. DOI: `10.1186/s12891-023-06769-0`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37798756/).
-- Comparative reviews on conventional myofascial release (MFR): Ajimsha MS et al., *J Bodyw Mov Ther* 2015 (`PMID 25603749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/25603749/)); Chen Z et al., *Complement Ther Med* 2021 (`PMID 33984499`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33984499/)); Ughreja RA et al., *Complement Ther Clin Pract* 2021 (`PMID 34507243`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/34507243/)); Guo Y et al., *Clin Rehabil* 2023 (`PMID 36305079`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36305079/)).
+- Comparative reviews on conventional myofascial release (MFR): Ajimsha MS et al., *J Bodyw Mov Ther* 2015 (`PMID 25603749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/25603749/)); Chen Z et al., *Complement Ther Med* 2021 (`PMID 33984499`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33984499/)); Ughreja RA et al., *Complement Ther Clin Pract* 2021 (`PMID 34507243`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/34507243/)); Guo Y et al., *Clin Rehabil* 2023 (`PMID 36305079`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36305079/)); Overmann L, Schleip R, Anheyer D, Michalak J, *Effectiveness of myofascial release for adults with chronic neck pain: a meta-analysis*, *Physiotherapy* 2024;123:56-68 (`PMID 38290198`, DOI [`10.1016/j.physio.2023.12.002`](https://doi.org/10.1016/j.physio.2023.12.002), [PubMed](https://pubmed.ncbi.nlm.nih.gov/38290198/)).
 
 ### Reliable science popularization and knowledge summaries
 

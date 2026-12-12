@@ -5,8 +5,8 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ingestion ou application d'urine humaine à visée thérapeutique ; aucune preuve clinique, risques infectieux graves et dérives sectaires signalés par la MIVILUDES."
-updated: "2026-12-07"
-readingTime: "7 min"
+updated: "2026-12-12"
+readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 26
 nofakemedUrl: "https://nofakemed.fr/urinotherapie/"
@@ -37,7 +37,7 @@ Les promoteurs contemporains présentent l'urine comme une « eau de vie », un 
 
 Sur le plan biologique, la plausibilité de l'urinothérapie est nulle. Les reins filtrent en permanence le plasma sanguin pour évacuer ce dont l'organisme n'a plus besoin ou ce qui deviendrait toxique s'il s'accumulait : déchets azotés (urée, acide urique, créatinine), excédents d'électrolytes (sodium, potassium), hormones métabolisées et résidus de médicaments ou de toxiques ingérés. Réintroduire ces composés par voie digestive oblige simplement le foie et les reins à les traiter et à les excréter de nouveau.
 
-Contrairement à une idée reçue très répandue, **l'urine n'est pas stérile**. Même chez une personne en bonne santé, la vessie héberge un microbiote résident, et le recueil à la miction entraîne systématiquement une contamination par la flore urétrale et périnéale. En cas d'infection urinaire asymptomatique, la concentration de bactéries pathogènes peut être élevée.
+Contrairement à une idée reçue très répandue chez les promoteurs de l'amaroli, **l'urine n'est pas stérile**. Par séquençage 16S et ponction sus-pubienne chez la femme adulte, **Wolfe et al. (*J Clin Microbiol*, 2012, `PMID 22278835`)** ont mis en évidence une flore bactérienne vésicale résidente hors infection, enrichie lors de la miction par la flore urétrale et génitale. En recourant à des techniques de culture microbiologique élargie (EQUC, `n = 65` femmes), **Hilt et al. (*J Clin Microbiol*, 2014, `PMID 24371246`)** confirment que **`80 %` (`52/65`)** des prélèvements urinaires testés contiennent des bactéries vivantes cultivables (35 genres et 85 espèces dont *Streptococcus*, *Staphylococcus*, *Corynebacterium* et *Lactobacillus*), alors que `92 %` d'entre eux étaient rendus « stériles » (`< 10³ UFC/mL`) par les protocoles hospitaliers de routine. En cas d'infection urinaire asymptomatique, la concentration de bactéries pathogènes peut être élevée.
 
 ### Confusions lexicales à éviter
 
@@ -68,7 +68,7 @@ Les améliorations parfois ressenties après un changement alimentaire simultan�
 
 ## Risques documentés, pertes de chance et vigilance
 
-Les **risques directs** concernent d'abord les infections : appliquer de l'urine sur une plaie, une brûlure ou une muqueuse oculaire expose à des infections bactériennes sévères (dont le tétanos sur plaie souillée ou des atteintes cornéennes). Par voie orale, la réingestion de métabolites de médicaments ou de bactéries urinaires peut provoquer des troubles gastro-intestinaux, tandis que les cures de jeûne hydrique à l'urine seule entraînent déshydratation, hyponatrémie ou insuffisance rénale fonctionnelle.
+Les **risques directs** concernent d'abord les infections : appliquer de l'urine sur une plaie, une brûlure ou une muqueuse oculaire expose à des infections bactériennes sévères (dont le tétanos sur plaie souillée ou des atteintes cornéennes). Ainsi, dans le *Journal Français d'Ophtalmologie*, un cas clinique isolé publié au format *Letter* (**Lacorzana et al., 2021, `PMID 33494972`**) documente une **perforation cornéenne grave** déclenchée par l'instillation de gouttes d'urinothérapie, ayant nécessité une greffe sclérale et de membrane amniotique (ce type de signalement illustre la gravité possible d'une complication sans en mesurer l'incidence en population). Des complications infectieuses oculaires graves ont également été rapportées de longue date, dont des conjonctivites gonococciques consécutives à l'usage traditionnel d'urine comme collyre (**Valenton & Abendanio, 1973, `PMID 4742894`**). Par voie orale, la réingestion de métabolites de médicaments ou de bactéries urinaires peut provoquer des troubles gastro-intestinaux, tandis que les cures de jeûne hydrique à l'urine seule entraînent déshydratation, hyponatrémie ou insuffisance rénale fonctionnelle.
 
 Le danger le plus lourd reste la **perte de chance thérapeutique**. Dans les cercles radicaux, l'urinothérapie est promue comme remède alternatif contre les cancers, le VIH, le diabète ou les infections bactériennes graves, conduisant parfois des malades en détresse à rejeter la chimiothérapie, les antirétroviraux, l'insuline ou les antibiotiques.
 
@@ -79,6 +79,10 @@ Enfin, la dimension **sectaire et d'emprise** est signalée de longue date par l
 ### Autorités sanitaires officielles et littérature scientifique primaire
 
 - MIVILUDES (Mission interministérielle de vigilance et de lutte contre les dérives sectaires). *Rapports d'activité et guides Santé et dérives sectaires*. [Site officiel MIVILUDES](https://www.miviludes.interieur.gouv.fr/).
+- Wolfe AJ, Toh E, Shibata N, Rong R, Kenton K, Fitzgerald M, et al. *Evidence of uncultivated bacteria in the adult female bladder*. *J Clin Microbiol* 2012;50(4):1376-1383. PMID : `22278835`. DOI : `10.1128/JCM.05852-11`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/22278835/).
+- Hilt EE, McKinley K, Pearce MM, Rosenfeld AB, Zilliox MJ, Mueller ER, et al. *Urine is not sterile: use of enhanced urine culture techniques to detect resident bacterial flora in the adult female bladder*. *J Clin Microbiol* 2014;52(3):871-876. PMID : `24371246`. DOI : `10.1128/JCM.02876-13`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/24371246/).
+- Lacorzana J, Protsyk O, Morales P, Lucena Martin JA. *Corneal perforation triggered by the use of urine therapy drops: Management with scleral and amniotic membrane grafts* *(Letter / cas clinique isolé)*. *J Fr Ophtalmol* 2021;44(5):e299-e301. PMID : `33494972`. DOI : `10.1016/j.jfo.2020.07.012`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/33494972/).
+- Valenton MJ, Abendanio R. *Gonorrheal conjunctivitis. Complication after ocular contamination with urine*. *Can J Ophthalmol* 1973;8(3):421-427. PMID : `4742894`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/4742894/).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

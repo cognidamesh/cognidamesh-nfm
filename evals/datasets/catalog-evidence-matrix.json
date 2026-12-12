@@ -10,8 +10,8 @@
   },
   "evidenceLevelDistribution": {
     "preuves-limitees-ou-contradictoires": 10,
-    "absence-de-preuve-efficacite-specifique": 9,
-    "refute-ou-risque-majeur": 12,
+    "absence-de-preuve-efficacite-specifique": 8,
+    "refute-ou-risque-majeur": 13,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -273,7 +273,7 @@
     {
       "slug": "lithotherapie",
       "category": "remedes-dilutions-plantes",
-      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "evidenceLevel": "refute-ou-risque-majeur",
       "titleFr": "Lithothérapie",
       "titleEn": "Crystal Healing (Lithotherapy)",
       "urlFr": "https://nfm.cognidamesh.org/fr/fiches/lithotherapie/",

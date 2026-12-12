@@ -5,7 +5,7 @@ section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Méthode pseudo-scientifique prétendant lire l'état des organes dans l'iris ; efficacité diagnostique nulle dans tous les essais en aveugle et risque élevé d'erreurs médicales."
-updated: "2026-12-07"
+updated: "2026-12-12"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -37,7 +37,7 @@ Aujourd'hui, l'iridologie est rarement proposée seule : elle sert très souvent
 
 Sur le plan biologique, la plausibilité de l'iridologie est nulle. L'architecture stromale et la pigmentation de l'iris sont déterminées génétiquement avant l'âge adulte et restent remarquablement stables tout au long de la vie, une stabilité si fiable qu'elle fonde précisément la biométrie par reconnaissance irienne.
 
-Aucune voie nerveuse, vasculaire ou lymphatique ne relie topographiquement le foie, les reins, le côlon ou les vertèbres à des secteurs fixes de l'iris pour y graver de nouvelles taches ou fibres à chaque inflammation. Il faut toutefois éviter toute confusion avec des signes médicaux réels examinés en ophtalmologie : par exemple, l'anneau de Kayser-Fleischer dans la maladie de Wilson correspond à un dépôt de cuivre visible à la périphérie de la **cornée** (et non sur les cartes d'iridologie), et certaines uvéites ou mélanomes iriens traduisent des pathologies oculaires ou inflammatoires spécifiques étudiées par des médecins spécialistes.
+Aucune voie nerveuse, vasculaire ou lymphatique ne relie topographiquement le foie, les reins, le côlon ou les vertèbres à des secteurs fixes de l'iris pour y graver de nouvelles taches ou fibres à chaque inflammation. Une prise de position ophtalmologique publiée en 2026 (**Iuliano, Veritti et Lanzetta, *Graefes Arch Clin Exp Ophthalmol*, `PMID 42347992`** — texte à comité de lecture émanant de l'association italienne de patients et d'ophtalmologistes APMO, distinct d'une agence réglementaire) récapitule cette absence totale de rationnel physiopathologique et de reproductibilité diagnostique, y compris au regard de la plus récente évaluation gouvernementale. Il faut toutefois éviter toute confusion avec des signes médicaux réels examinés en ophtalmologie : par exemple, l'anneau de Kayser-Fleischer dans la maladie de Wilson correspond à un dépôt de cuivre visible à la périphérie de la **cornée** (et non sur les cartes d'iridologie), et certaines uvéites ou mélanomes iriens traduisent des pathologies oculaires ou inflammatoires spécifiques étudiées par des médecins spécialistes.
 
 ### Cadre légal en France
 
@@ -48,6 +48,7 @@ L'iridologie n'est reconnue par aucune faculté de médecine ni aucune agence sa
 La valeur diagnostique de l'iridologie a fait l'objet d'évaluations expérimentales simples et décisives, puisqu'il suffit de présenter à des iridologues reconnus des photographies d'iris de patients malades et de témoins sains sans leur révéler l'identité des sujets.
 
 - **Revue systématique d'Edzard Ernst (2000, *Archives of Ophthalmology*) :** passant en revue l'ensemble des études contrôlées disponibles, l'auteur conclut que tous les essais menés en aveugle démontrent **l'absence totale d'utilité diagnostique** de l'iridologie et mettent en évidence des risques directs et indirects pour les patients (faux diagnostics, dépenses inutiles, anxiété, retards de soins).
+- **Étude prospective cas-témoins en aveugle de Münstedt et al. (2005, *J Altern Complement Med*, `PMID 15992238`) :** portant sur `110` participants (`68` cancers confirmés et `42` témoins), l'évaluation montre qu'un iridologue expérimenté n'identifie correctement que **`3` diagnostics sur `68`** (sensibilité de **`4 %`**), échouant totalement à dépister les tumeurs malignes (bien qu'un seul praticien ait été testé, ce résultat concorde pleinement avec ceux de Simon et al. et de Knipschild).
 - **Essai de Paul Knipschild (1988, *BMJ*) :** cinq iridologues néerlandais réputés ont examiné en aveugle des diapositives stéréoscopiques en couleur de l'œil droit de 39 patients atteints d'une pathologie vésiculaire confirmée (lithiase biliaire) et de 39 témoins sains appariés par âge et par sexe. Aucun des cinq praticiens n'a fait mieux que le tirage au sort, et l'accord entre leurs diagnostics respectifs était presque inexistant.
 - **Essai de Simon, Worthen et Mitas (1979, *JAMA*) :** trois ophtalmologues et trois iridologues ont évalué en aveugle les photographies oculaires de 143 patients (95 sujets sans atteinte rénale et 48 patients souffrant d'insuffisance rénale marquée, avec créatinine plasmatique moyenne à 6,5 mg/dL). L'iridologie a échoué totalement à distinguer les malades des témoins sains, produisant un nombre massif de faux positifs comme de faux négatifs.
 
@@ -63,7 +64,7 @@ Si certains clients ont l'impression que le praticien a « vu juste » lors d'un
 
 ## Risques documentés, pertes de chance et vigilance
 
-Bien que la prise de photographie oculaire ne soit pas invasive, l'iridologie engendre un **risque élevé de perte de chance**. Un faux négatif peut rassurer à tort une personne porteuse d'une affection rénale, hépatique, métabolique ou tumorale débutante, retardant le recours à des examens biologiques et d'imagerie fiables.
+Bien que la prise de photographie oculaire ne soit pas invasive, l'iridologie engendre un **risque élevé de perte de chance**. Un faux négatif peut rassurer à tort une personne porteuse d'une affection rénale, hépatique, métabolique ou tumorale débutante, retardant le recours à des examens biologiques et d'imagerie fiables — un risque éthique et clinique de retard diagnostique et de désinformation de nouveau souligné dans la prise de position ophtalmologique d'**Iuliano et al. (2026, `PMID 42347992`)**.
 
 À l'inverse, un faux positif alimente une anxiété inutile et sert souvent de justification commerciale à des prescriptions coûteuses : compléments alimentaires, cures « détox », régimes d'éviction injustifiés ou consultations répétées. Des analyses de vulgarisation critique (notamment La Tronche en Biais, 2021) illustrent comment l'iridologie peut servir de produit d'appel commercial pour vendre des protocoles naturopathiques ou contourner l'interdiction d'exercice illégal de la médecine.
 
@@ -76,6 +77,8 @@ Le recours à un appareil optique haute définition, à un vocabulaire anatomiqu
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID : `10636425`. DOI : `10.1001/archopht.118.1.120`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID : `3147081`. DOI : `10.1136/bmj.297.6663.1578`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID : `480560`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/480560/).
+- Münstedt K, El-Safadi S, Brück F, Zygmunt M, Hackethal A, Tinneberg HR. *Can iridology detect susceptibility to cancer? A prospective case-controlled study*. *J Altern Complement Med* 2005;11(3):515-519. PMID : `15992238`. DOI : `10.1089/acm.2005.11.515`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/15992238/).
+- Iuliano L, Veritti D, Lanzetta P. *Iridology: Biological plausibility, clinical evidence, and implications for ophthalmic practice: A position paper of the Associazione Pazienti Malattie Oculari (APMO)*. *Graefes Arch Clin Exp Ophthalmol* 2026;264(10):3027-3035. PMID : `42347992`. DOI : `10.1007/s00417-026-07342-w`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/42347992/).
 
 ### Vulgarisation scientifique fiable et synthèses des connaissances
 

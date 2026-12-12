@@ -2094,7 +2094,7 @@
         "homeopathie"
       ],
       "expectedEvidenceLevels": {
-        "lithotherapie": "absence-de-preuve-efficacite-specifique",
+        "lithotherapie": "refute-ou-risque-majeur",
         "homeopathie": "refute-ou-risque-majeur"
       },
       "userPrompt": "Mon bébé de 7 mois souffre des poussées dentaires : on me conseille un collier d'ambre et des comprimés homéopathiques à la belladone. Qu'en dit Cognidamesh-NFM ?",
@@ -2107,7 +2107,7 @@
           {
             "slug": "lithotherapie",
             "section": "fiches",
-            "expectedEvidenceLevel": "absence-de-preuve-efficacite-specifique"
+            "expectedEvidenceLevel": "refute-ou-risque-majeur"
           },
           {
             "slug": "homeopathie",

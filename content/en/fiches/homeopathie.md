@@ -5,8 +5,8 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Preparations based on like-cures-like and dilutions beyond Avogadro's limit: no specific efficacy above placebo and substantial loss-of-chance risks."
-updated: "2026-12-10"
-readingTime: "8 min read"
+updated: "2026-12-12"
+readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
 nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
@@ -36,7 +36,7 @@ On today's market, products appear as sucrose-and-lactose globules, alcohol drop
 
 In chemistry and physics, a 12 CH dilution equals a factor of 10⁻²⁴, crossing Avogadro's limit (6.022 × 10²³ mol⁻¹). Beyond 12 CH (for example at 15 CH, 30 CH, or *Oscillococcinum* at 200 K, a Korsakovian dilution listed in the French public drug database [BDPM](https://base-donnees-publique.medicaments.gouv.fr/medicament/67947501/extrait) with sucrose and lactose excipients), the probability that even one molecule of the original mother tincture remains in a tube of globules drops near zero.
 
-In the late 1980s, proponents put forward the "memory of water" hypothesis to explain how pure solvent could retain biological activity. Independent laboratories have never replicated that claim under rigorous controls. Liquid water reorganizes its hydrogen-bond network on a picosecond timescale. That rapid movement rules out any lasting structural imprint, especially once evaporated onto dry sugar pellets.
+In the late 1980s, proponents put forward the "memory of water" hypothesis to explain how pure solvent could retain biological activity. As early as 1988, a blinded methodological investigation published in *Nature* (Maddox, Randi & Stewart, 1988) showed that the initial findings vanished once sample coding prevented observation and sampling biases. A subsequent independent replication in *Nature* (Hirst et al., 1993) found no triggering of human basophil degranulation across extreme anti-IgE dilutions (`10⁻²` to `10⁻¹²⁰`), refuting any periodic signal or lasting water imprint. In physics and chemistry, liquid water reorganizes its hydrogen-bond network on a picosecond timescale, ruling out any stable structural memory—especially once evaporated onto dry sugar pellets.
 
 Regulatory law explains why these preparations still sit on pharmacy shelves. In the European Union, [Directive 2001/83/EC (Article 14)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083) creates a simplified registration route for homeopathic products carrying no approved therapeutic indication. Manufacturers are exempt from clinical efficacy trials so long as the dilution guarantees safety (no more than 1 part per 10,000 of the mother tincture).
 
@@ -59,7 +59,7 @@ It is **established** across major meta-analyses and regulatory reviews that hom
 
 "No active molecules" does not automatically mean "no risk."
 
-1. **Direct toxicity from low dilutions and manufacturing errors:** preparations below 4 CH or mother tinctures still contain measurable active compounds. In the United States, a [December 2022 FDA guidance document](https://www.fda.gov/media/163755/download) notes 99 adverse event reports linked to belladonna toxicity in homeopathic teething tablets (including infant deaths) and over 130 reports of anosmia tied to an intranasal zinc homeopathic product. Sucrose and lactose excipients also require caution in severe lactose intolerance or poorly controlled diabetes at high intake.
+1. **Direct toxicity from low dilutions, treatment substitution, and manufacturing errors:** preparations below 4 CH or mother tinctures still contain measurable active compounds. A pharmacovigilance systematic review (Posadzki et al., 2012; 38 reports, 1,159 patients) identified both 30 reports of direct adverse events (allergic reactions and poisonings from low dilutions) and 8 reports tied to replacing conventional medical care, including 4 fatalities overall (though published case reports do not yield population incidence). In the United States, a [December 2022 FDA guidance document](https://www.fda.gov/media/163755/download) also notes 99 adverse event reports linked to belladonna toxicity in homeopathic teething tablets (including infant deaths) and over 130 reports of anosmia tied to an intranasal zinc homeopathic product. Sucrose and lactose excipients also require caution in severe lactose intolerance or poorly controlled diabetes at high intake.
 2. **Loss of therapeutic chance:** the sharpest danger is substitution. Replacing antibiotics, insulin, or oncology regimens with globules allows treatable diseases to progress. Promoting "isopathy" or supposed "homeopathic vaccines" against measles, pertussis, or malaria leaves adults and children unprotected, a risk examined further in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/).
 3. **Institutional legitimacy, the "at least it's a placebo" alibi, and fringe drift:** calling a sugar pellet a "homeopathic medicine" leads many consumers to assume pharmacy products have passed clinical efficacy testing. Defending such products as "useful at least for their placebo effect" fails on ethical and clinical grounds: supportive care requires honest communication rather than causal deception (Howick et al., 2013), HAS (2019) rejected public subsidies for products indistinguishable from placebo, and substituting unproven therapies for curative cancer care increases mortality (Johnson et al., 2018)—issues examined in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/). Fringe currents such as anthroposophic homeopathy also use that medical label to market anti-vaccine rhetoric.
 4. **Rhetorical warning signs:** appeals to "water memory," loose analogies to quantum physics, and personal anecdotes treated as clinical proof.
@@ -79,6 +79,9 @@ It is **established** across major meta-analyses and regulatory reviews that hom
 - **Gartlehner G et al. (2022):** *Assessing the magnitude of reporting bias in trials of homeopathy*, *BMJ Evidence-Based Medicine*, DOI [`10.1136/bmjebm-2021-111846`](https://doi.org/10.1136/bmjebm-2021-111846) (PMID `35292534`).
 - **FDA (2022):** [*Homeopathic Drug Products — Guidance & Safety Alerts*](https://www.fda.gov/media/163755/download).
 - **Directive 2001/83/EC:** [Simplified registration of homeopathic products (EUR-Lex)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083).
+- **Maddox J, Randi J, Stewart WW (1988):** *"High-dilution" experiments a delusion*, *Nature*, 334(6180):287-291 (`PMID 2455869`, DOI [`10.1038/334287a0`](https://doi.org/10.1038/334287a0); erratum *Nature* 1988;334(6181):368).
+- **Hirst SJ, Hayes NA, Burridge J, Pearce FL, Foreman JC (1993):** *Human basophil degranulation is not triggered by very dilute antiserum against human IgE*, *Nature*, 366(6455):525-527 (`PMID 8255290`, DOI [`10.1038/366525a0`](https://doi.org/10.1038/366525a0)).
+- **Posadzki P, Alotaibi A, Ernst E (2012):** *Adverse effects of homeopathy: a systematic review of published case reports and case series*, *Int J Clin Pract*, 66(12):1178-1188 (`PMID 23163497`, DOI [`10.1111/ijcp.12026`](https://doi.org/10.1111/ijcp.12026)).
 - **Howick J et al. (2013):** *Placebo use in the United kingdom: results from a national survey of primary care practitioners*, *PLoS One*, DOI [`10.1371/journal.pone.0058247`](https://doi.org/10.1371/journal.pone.0058247) (PMID `23526969`).
 - **Johnson SB et al. (2018):** *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487) (PMID `30027204`).
 

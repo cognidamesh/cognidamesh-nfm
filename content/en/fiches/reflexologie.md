@@ -5,7 +5,7 @@ section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Reflex zone maps lack anatomical basis and fail blinded diagnostic tests; major reviews (NHMRC / Cochrane Australia 2024–2025, CDSR, Ernst) show no reliable specific efficacy, with documented loss-of-chance risks in oncology."
-updated: "2026-12-10"
+updated: "2026-12-12"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 31
@@ -63,7 +63,7 @@ No dedicated Inserm thematic report exists on reflexology. The most thorough gov
 Condition-specific syntheses confirm the lack of reliable proof:
 
 - **Multiple sclerosis:** the independent CDSR review by **Amatya, Young, and Khan (2018, `CD012622.pub2`, `PMID 30567012`)** rated the evidence as very low certainty with methodological bias. A newer meta-analysis by **Ma et al. (2023, `PMID 36749275`, 11 studies)** reported reductions in pain (`MD -0.90`) and fatigue (`MD -1.00`), yet showed extreme heterogeneity on fatigue (`I² = 93%`) and **no significant difference across any of the eight SF-36 quality-of-life subscales**.
-- **Oncology supportive care:** **Klaus et al. (2024, `PMID 38212747`, 26 studies, `2,465` patients)** found low-to-moderate quality and high heterogeneity, with positive differences limited to passive controls (usual care or no intervention), preventing clear conclusions due to missing equivalent active comparators.
+- **Oncology supportive care:** **Klaus et al. (2024, `PMID 38212747`, 26 studies, `2,465` patients)** found low-to-moderate quality and high heterogeneity, with positive differences limited to passive controls (usual care or no intervention), preventing clear conclusions due to missing equivalent active comparators. In oncology mental health, a meta-analysis of 15 randomized trials (**Tian et al., 2023, `PMID 36434907`**, `1,356` patients) reported contradictory findings across stress, anxiety, depression, and quality of life, with low-to-very-low GRADE certainty preventing any clinical recommendation.
 - **Pregnancy:** **Yang et al. (2024, `PMID 38200035`, 13 RCTs, `1,189` participants)** highlights a common flaw in the literature by explicitly pooling "foot reflexology or foot massage" against largely unblinded controls.
 
 ### Specific versus contextual effects
@@ -99,7 +99,7 @@ Warning signs to watch for:
 - White AR, Williamson J, Hart A, Ernst E. *A blinded investigation into the accuracy of reflexology charts*. *Complement Ther Med* 2000;8(3):166-172. PMID: `11068346`. DOI: `10.1054/ctim.2000.0380`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/11068346/).
 - Ernst E. *Is reflexology an effective intervention? A systematic review of randomised controlled trials*. *Med J Aust* 2009;191(5):263-266 (`PMID 19740047`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/19740047/)); Ernst E, Posadzki P, Lee MS, *Maturitas* 2011;68(2):116-120 (`PMID 21111551`, DOI `10.1016/j.maturitas.2010.10.011`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/21111551/)).
 - Amatya B, Young J, Khan F. *Non-pharmacological interventions for chronic pain in multiple sclerosis*. *Cochrane Database Syst Rev* 2018, `CD012622.pub2`. PMID: `30567012`. DOI: `10.1002/14651858.CD012622.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30567012/).
-- Klaus M, et al. *Reflexology in cancer care: a systematic review and meta-analysis*. *BMC Complement Med Ther* 2024 (`PMID 38212747`, DOI `10.1186/s12906-023-04220-4`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38212747/)); Ma X et al., *Medicine (Baltimore)* 2023 (`PMID 36749275`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36749275/)); Yang JM et al., *Sci Rep* 2024 (`PMID 38200035`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38200035/)); Buiret G, Lantheaume S, *BMJ Support Palliat Care* 2024 (`PMID 35045979`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/35045979/)).
+- Klaus M, et al. *Reflexology in cancer care: a systematic review and meta-analysis*. *BMC Complement Med Ther* 2024 (`PMID 38212747`, DOI `10.1186/s12906-023-04220-4`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38212747/)); Tian EJ, Veziari Y, Leach MJ, Kumar S, *The effectiveness of reflexology on mental health in cancer patients: A systematic review and meta-analysis of randomised controlled trials*, *Complement Ther Clin Pract* 2023;50:101708 (`PMID 36434907`, DOI [`10.1016/j.ctcp.2022.101708`](https://doi.org/10.1016/j.ctcp.2022.101708), [PubMed](https://pubmed.ncbi.nlm.nih.gov/36434907/)); Ma X et al., *Medicine (Baltimore)* 2023 (`PMID 36749275`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36749275/)); Yang JM et al., *Sci Rep* 2024 (`PMID 38200035`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/38200035/)); Buiret G, Lantheaume S, *BMJ Support Palliat Care* 2024 (`PMID 35045979`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/35045979/)).
 
 ### Reliable science popularization and knowledge summaries
 
