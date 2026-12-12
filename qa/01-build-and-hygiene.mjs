@@ -13,7 +13,7 @@ const TRACKER_OR_FONT_PATTERNS = [
   /fonts\.gstatic\.com/i,
   /doubleclick\.net/i,
   /connect\.facebook\.net/i,
-  /matomo/i,
+  /\bmatomo\b/i,
   /plausible\.io/i,
   /hotjar\.com/i,
   /segment\.com/i,
