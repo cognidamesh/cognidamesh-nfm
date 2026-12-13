@@ -6,9 +6,13 @@ on:
     branches: [main]
     paths:
       - 'content/**'
+      - 'LICENSE-CONTENT'
+      - 'NOTICE'
+      - 'build.mjs'
       - 'scripts/export-hf-dataset.mjs'
       - 'scripts/build-hf-parquet.py'
       - 'scripts/publish-hf-dataset.sh'
+      - '.github/workflows/sync-hf-dataset.yml'
   workflow_dispatch:
 
 permissions:
@@ -29,16 +33,29 @@ jobs:
         shell: bash
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          REPO_NAME: ${{ github.repository }}
         run: |
           set -euo pipefail
           if [ -z "${HF_TOKEN}" ]; then
+            if [ "${REPO_NAME}" = "cognidamesh/cognidamesh-nfm" ]; then
+              echo "::error::HF_TOKEN secret is missing on canonical repository cognidamesh/cognidamesh-nfm; Hugging Face dataset synchronization failed."
+              {
+                echo "## Sync Hugging Face Dataset — FAILED (Missing HF_TOKEN)"
+                echo ""
+                echo "- **Status:** FAILED"
+                echo "- **Repository:** \`${REPO_NAME}\`"
+                echo "- \`secrets.HF_TOKEN\` is required on the canonical repository to synchronize [cognidamesh/cognidamesh-nfm](https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm)."
+              } >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
             echo "has_token=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::HF_TOKEN secret is not configured; skipping live Hugging Face dataset upload."
+            echo "::notice::HF_TOKEN secret is not configured on fork ${REPO_NAME}; skipping live Hugging Face dataset upload."
             {
-              echo "## Sync Hugging Face Dataset — SKIPPED (No HF_TOKEN)"
+              echo "## Sync Hugging Face Dataset — SKIPPED (Fork without HF_TOKEN)"
               echo ""
-              echo "- \`secrets.HF_TOKEN\` is not configured in repository settings."
-              echo "- Live upload is skipped safely while local \`make hf-publish\` handles synchronization via \`hf\` CLI."
+              echo "- **Status:** SKIPPED"
+              echo "- **Repository:** \`${REPO_NAME}\`"
+              echo "- \`secrets.HF_TOKEN\` is not configured on this fork; live Hugging Face upload is skipped safely."
             } >> "$GITHUB_STEP_SUMMARY"
           else
             echo "has_token=true" >> "$GITHUB_OUTPUT"
@@ -70,8 +87,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m pip install --user --upgrade uv huggingface_hub
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          python3 -m venv "$RUNNER_TEMP/hf-venv"
+          "$RUNNER_TEMP/hf-venv/bin/pip" install --upgrade pip uv huggingface_hub
+          echo "$RUNNER_TEMP/hf-venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/hf-venv/bin/uv" --version
+          "$RUNNER_TEMP/hf-venv/bin/hf" version
 
       - name: Export Parquet files and publish dataset to Hugging Face
         if: steps.check-token.outputs.has_token == 'true'
@@ -79,3 +99,16 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: bash scripts/publish-hf-dataset.sh
+
+      - name: Write publication summary
+        if: success() && steps.check-token.outputs.has_token == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            echo "## Sync Hugging Face Dataset — OK"
+            echo ""
+            echo "- **Status:** OK"
+            echo "- **Dataset:** [https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm](https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm)"
+            echo "- **GitHub SHA:** \`${GITHUB_SHA}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -61,7 +61,7 @@ npm run test:qa         # Run automated local QA scenarios 01..07 on an ephemera
 npm run qa -- --list
 npm run qa -- 02 --manual
 npm run hf:export       # Export bilingual Hugging Face Parquet dataset into .hf-dataset/
-npm run hf:publish      # Build, export, and publish dataset to Hugging Face Hub
+npm run hf:publish      # Manual fallback: build, export, and publish dataset to Hugging Face Hub
 ```
 
 To verify source hygiene and JS syntax before any content is built:
@@ -85,16 +85,16 @@ make smoke-live
 make smoke-live STRICT=1
 make qa-all             # Runs build + check + eval + test-qa
 make hf-export          # Export Hugging Face Parquet bundle into .hf-dataset/
-make hf-publish         # Build, export, and sync dataset to Hugging Face Hub
+make hf-publish         # Manual fallback: build, export, and sync dataset to Hugging Face Hub
 ```
 
 ### Hugging Face Dataset (`cognidamesh/cognidamesh-nfm`)
 
 All bilingual evaluated practice sheets and thematic dossiers are also exported as an Apache Arrow / Parquet dataset on Hugging Face: [`https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm`](https://huggingface.co/datasets/cognidamesh/cognidamesh-nfm) (configs: `default` → `data/all.parquet`, `fiches` → `data/fiches-{fr,en}.parquet`, `dossiers` → `data/dossiers-{fr,en}.parquet`, `CC-BY-SA-4.0` content license).
 
-- Generate the staging bundle locally into `.hf-dataset/` (requires `uv` for PyArrow conversion, kept outside `dist/` and ignored by Git): `make hf-export`
-- Preview publication commands without modifying Hugging Face: `bash scripts/publish-hf-dataset.sh --dry-run`
-- Publish to Hugging Face Hub via authenticated `hf` CLI: `make hf-publish`
+- **Primary automatic synchronization on `main`:** handled by GitHub Actions (`.github/workflows/sync-hf-dataset.yml` via `secrets.HF_TOKEN`) on every push to `main` touching `content/**`, `LICENSE-CONTENT`, `NOTICE`, `build.mjs`, the HF export scripts, or the workflow itself (as well as `workflow_dispatch`).
+- **Local export & preview:** generate the staging bundle locally into `.hf-dataset/` (requires `uv` for PyArrow conversion, kept outside `dist/` and ignored by Git) with `make hf-export`, and preview publication commands without modifying Hugging Face with `bash scripts/publish-hf-dataset.sh --dry-run`.
+- **Manual fallback publication:** `make hf-publish` remains available as a manual fallback command via authenticated `hf` CLI if CI recovery is ever needed.
 
 See [`recipes/README.md`](recipes/README.md) for user-facing step-by-step Agent Skill guides and copy-paste prompts, [`evals/README.md`](evals/README.md) for evaluation suites, and [`qa/README.md`](qa/README.md) for the technical QA scenarios and full manual walkthroughs (`recipes/` is exclusively educational Markdown guides, whereas `qa/` holds the verification scripts and smoke tests).
 
@@ -149,7 +149,7 @@ Five workflows under `.github/workflows/` validate every change, validate Agent 
 | **CI** | `.github/workflows/ci.yml` | `push`, `pull_request`, `workflow_dispatch` | `Build & Check` (`build`, `check`), `Deterministic Evals` (`eval`), `Local QA Suite (01..07)` (`test:qa`), `Security & Hygiene` (`npm ci --ignore-scripts`, `package-lock.json` v3+/HTTPS/SHA check, `npm audit --audit-level=high`, `--scaffold-only`, PyYAML syntax check) | Job summaries plus `evals-report` and `qa-report` (14-day retention) |
 | **Skills Validation** | `.github/workflows/skills-validation.yml` | `pull_request`, `push` to `main`, `workflow_dispatch` | `validate-local-workspace` (`npx -y skills add "$GITHUB_WORKSPACE" --list` + isolated install and skill count verification) and `validate-remote-install-with-telemetry` (post-PR/push remote install from `${{ github.repository }}` with `skills-lock.json` hash checks) | Job summary with discovered skills and lockfile verification |
 | **Deploy website to GitHub Pages** | `.github/workflows/pages.yml` | `push` to `main`, `workflow_dispatch` | `Build, Check, Eval & Test QA` (gates deployment), `Deploy to GitHub Pages`, `Verify Live Deployment` (runs QA `08-post-deploy-live-smoke --strict` up to 5 attempts, 15s apart) | Live verification summary plus `pages-verify-live-report` (14-day retention) |
-| **Sync Hugging Face Dataset** | `.github/workflows/sync-hf-dataset.yml` | `push` to `main` (`content/**`, HF export scripts), `workflow_dispatch` | `Export & Sync Hugging Face Dataset` (checks `secrets.HF_TOKEN`; skips cleanly with a notice if unset, otherwise builds, checks, exports Parquet splits, and publishes via `hf upload`) | Job summary notice or live Hugging Face dataset sync status |
+| **Sync Hugging Face Dataset** | `.github/workflows/sync-hf-dataset.yml` | `push` to `main` (`content/**`, `LICENSE-CONTENT`, `NOTICE`, `build.mjs`, HF export scripts & workflow), `workflow_dispatch` | `Export & Sync Hugging Face Dataset` (primary automatic sync on `main` via `secrets.HF_TOKEN`; fails explicitly if missing on `cognidamesh/cognidamesh-nfm`, skips with notice on forks; builds, checks, installs `uv` and `huggingface_hub` in `$RUNNER_TEMP/hf-venv`, exports Parquet splits, and publishes via `hf upload`) | Job summary with dataset URL, GitHub SHA, and sync status (`OK` / fork skip / missing-secret error) |
 | **Live Production Monitor** | `.github/workflows/live-monitor.yml` | Weekly schedule (Mondays at 07:17 UTC) and `workflow_dispatch` (optional `strict` boolean, default `false`) | `Live Smoke Check` (executes QA `08-post-deploy-live-smoke` up to 2 times, 10s apart; passes `--strict` only when `strict` input is `true`) | Live monitor summary plus `live-monitor-report` (30-day retention) |
 
 ### How to Read a Workflow Run

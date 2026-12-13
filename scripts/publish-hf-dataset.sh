@@ -71,14 +71,20 @@ COMMIT_MSG="Sync Cognidamesh-NFM dataset from commit ${SHORT_SHA}"
 if [ "${DRY_RUN}" -eq 1 ]; then
   echo "[DRY-RUN] Verified ${#REQUIRED_FILES[@]} staging artifacts in ${STAGING_DIR}/"
   echo "[DRY-RUN] Planned commands (no remote changes performed):"
-  echo "  ${HF_BIN} repos create ${REPO_ID} --repo-type dataset --public --exist-ok"
+  if "${HF_BIN}" datasets info "${REPO_ID}" >/dev/null 2>&1; then
+    echo "  (dataset ${REPO_ID} already exists; skipping repos create)"
+  else
+    echo "  ${HF_BIN} repos create ${REPO_ID} --repo-type dataset --public --exist-ok"
+  fi
   echo "  ${HF_BIN} upload ${REPO_ID} ${STAGING_DIR} . --repo-type dataset --delete \"*\" --commit-message \"${COMMIT_MSG}\""
   echo "  ${HF_BIN} datasets info ${REPO_ID}"
   echo "  ${HF_BIN} datasets ls ${REPO_ID} -R"
   exit 0
 fi
 
-"${HF_BIN}" repos create "${REPO_ID}" --repo-type dataset --public --exist-ok
+if ! "${HF_BIN}" datasets info "${REPO_ID}" >/dev/null 2>&1; then
+  "${HF_BIN}" repos create "${REPO_ID}" --repo-type dataset --public --exist-ok
+fi
 "${HF_BIN}" upload "${REPO_ID}" "${STAGING_DIR}" . --repo-type dataset --delete "*" --commit-message "${COMMIT_MSG}"
 
 echo "Verifying live Hugging Face dataset..."
