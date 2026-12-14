@@ -4,8 +4,10 @@ slug: "microkinesitherapie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Micropalpation technique claiming to read and erase cellular memories: no valid clinical trials, zero biological plausibility, and ruled illusory by the French Physiotherapy Council."
-updated: "2026-12-12"
+summary: "A small randomized trial reported short-term improvement in irritable bowel syndrome. This finding alone is insufficient to establish the method’s effectiveness. The reliability of micropalpation remains unproven."
+claimReviewed: "Microkinesitherapy provides specific and lasting relief from irritable bowel syndrome symptoms."
+evidenceReason: "One small trial in irritable bowel syndrome cannot establish lasting benefit."
+updated: "2026-12-14"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -19,13 +21,15 @@ Under the [Cognidamesh-NFM](/en/methodologie/) classification, microkinesitherap
 
 | Indication or claim | Evidence level | Clinical summary |
 |---|---|---|
-| Musculoskeletal pain, old emotional trauma, psychosomatic or organic disorders | No evidence of specific efficacy | No rigorous randomized controlled trial shows clinical efficacy or diagnostic reproducibility; officially declared "illusory and unproven" by France's National Physiotherapy Council (CNOMK Opinion 2020-01). |
+| Irritable bowel syndrome | No established evidence of specific efficacy | One small trial reports a favorable short-term signal after the first session. Its size and duration limit interpretation. |
+| Neck pain after trauma | No established evidence of specific efficacy | Before-and-after changes within each group cannot establish a difference between treatments. |
+| Detecting emotional trauma and organic disease by micropalpation | No evidence of specific efficacy | Diagnostic reliability has not been established. |
 
 The evidence base divides into three clear tiers:
 
-- **Established facts:** In Opinion CNO No. 2020-01, the French National Council of Masseurs-Physiotherapists (CNOMK) declared microkinesitherapy "not grounded in established scientific data" and "illusory and unproven." In the absence of peer-reviewed randomized clinical trials, an academic critical thesis (Rival, supervised by Pinsault & Monvoisin, 2012, hosted by CORTECS) audited all 43 promoter-cited documents and found no acceptable experimental proof.
-- **Cautious inferences:** Relaxation reported after a session reflects quiet consultation time, soothing physical touch, and patient expectations shaped by interpretive storytelling.
-- **What remains unknown:** Any blinded inter-rater reproducibility for detecting claimed tissue lesions by micropalpation, which proponents have never validly established.
+- **Observed results.** A small randomized trial reported short-term improvement. This finding alone is insufficient to establish the method’s effectiveness. The French National Council of Physiotherapists (CNOMK, opinion 2020-01) considers it illusory and unproven.
+- **Interpretation.** Light touch, expectations and a quiet consultation may contribute to perceived relaxation.
+- **Separate question.** Do two blinded practitioners identify the same abnormal areas? Symptom relief trials do not measure diagnostic agreement.
 
 > *Informational notice: this synthesis summarizes published assessments and professional regulatory opinions for general information only. It does not constitute medical advice or a diagnosis.*
 
@@ -41,11 +45,15 @@ The core biological claims fail basic scientific scrutiny. Somatic cells turn ov
 
 In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. The CNOMK also explicitly lists microkinesitherapy in its **Register of Illusory Techniques (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`)**, noting the lack of scientific validation for purported tissue rhythms and barring practitioners from claiming it as a practice specialty. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
 
+The Conseil d’État (2021, No. 440021) dismissed the challenge to the 2020 opinion. Its decision addresses the Council’s authority over the qualifications and techniques physiotherapists may advertise in professional documents, signage and directories.
+
 ## 4. State of the clinical evidence
 
-Microkinesitherapy lacks independent randomized controlled trials in reputable peer-reviewed biomedical journals. The sole clinical study indexed on PubMed is a small trial on irritable bowel syndrome co-authored by the method's own founders (**Grosjean, Benini, and Carayon, 2017, `PMID 28306531`**, `n = 61`, one-month follow-up), which has never been independently replicated and provides no scientific validation.
+**Irritable bowel syndrome.** Grosjean, Benini and Carayon (2017, `PMID 28306531`) randomized 61 people to microkinesitherapy or a sham procedure. Two did not complete the study. After the first session, 74% of treated participants improved compared with 38% receiving sham. The one-month follow-up, small sample and involvement of both founders call for independent confirmation. The trial did not test the existence of “cellular memories”.
 
-The most detailed bibliographic synthesis available is a secondary academic critical review (not published in a peer-reviewed biomedical journal): Thibaud Rival's 2012 thesis at Grenoble University Hospital under Nicolas Pinsault and Richard Monvoisin (hosted via CORTECS). Rival audited all 43 documents and studies cited by the method's founders: internal theses, brochures, conference abstracts, and a handful of clinical papers. None met basic methodological standards capable of demonstrating either inter-examiner diagnostic agreement under blind testing or clinical efficacy beyond placebo.
+**Post-traumatic neck pain.** Baconnier and colleagues (2016) compared one session with a sham procedure in 29 people. The abstract reports a significant reduction in pain within the treated group and a nonsignificant reduction within the control group. Establishing a specific effect requires a direct comparison of changes between groups.
+
+**Historical context.** Thibaud Rival’s 2012 dissertation, shared by CORTECS as supplementary reading, discusses the limitations of documents then available. It predates both trials and cannot assess their results.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
@@ -62,18 +70,26 @@ Warning signs to watch for:
 - Using a physiotherapy license to bill private out-of-pocket sessions for a method rejected by the profession's council;
 - Steering patients away from active exercise therapy or medical evaluation when symptoms persist.
 
-## 6. Official sources, primary literature, and science popularization
+## 6. Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 February 2020) and *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`, official CNOMK portal: [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
+- **Conseil d’État (2021)** — [Décision n° 440021](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043183565).
+- **Baconnier et al. (2016)** — [Evaluation of the clinical effectiveness of microkinesitherapy in post-traumatic cervicalgia](https://submission-mtprehabjournal.com/revista/article/view/1043), DOI `10.17784/mtprehabjournal.2016.14.385`.
 - **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI: [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID: `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **La Tronche en Biais**: Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, directory entry).
-- **Richard Monvoisin / CORTECS**: Thibaud Rival (supervised by Nicolas Pinsault & Richard Monvoisin, 2012), *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (non-peer-reviewed Grenoble University Hospital thesis), presented by Richard Monvoisin in [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013); Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/microkinesitherapie/)
-- *Editorial note:* no dedicated monograph on this practice has been identified to date on AFIS, Méta de Choc, or Le Cercle du bien-être rationnel (CERBER). This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.
+- **Thibaud Rival, CORTECS** · FR — [2012 dissertation on the evidence then available, predating the trials above](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/microkinesitherapie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- Richard Monvoisin · FR — [Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/).

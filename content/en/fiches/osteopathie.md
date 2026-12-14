@@ -4,8 +4,10 @@ slug: "osteopathie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Heterogeneous manual practice: modest outcomes at best in back pain, cranial and visceral branches lacking diagnostic or clinical validity, and strict infant safeguards."
-updated: "2026-12-12"
+summary: "Benefits for back pain are modest and inconsistent. No specific benefit of craniosacral therapy has been established for infant colic. Pediatric safety data remain incomplete."
+claimReviewed: "Osteopathic manipulation provides a clinically meaningful improvement in function over sham treatment for adults with low back pain."
+evidenceReason: "In low back pain, differences in function versus sham are small or uncertain."
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 4
@@ -21,7 +23,8 @@ Under the [Cognidamesh-NFM](/en/methodologie/) framework, osteopathy is classifi
 |---|---|---|
 | Spinal pain (nonspecific low back pain) | Limited or conflicting evidence | Efficacy judged "at best modest" by Inserm (2012); in the LC-OSTEO trial (*JAMA Intern Med*, 2021), the gap versus sham fell far short of clinical relevance. |
 | Cranial / craniosacral and visceral osteopathy | Scientifically refuted or no evidence | Near-zero inter-rater diagnostic reliability and no credible proof of clinical efficacy (Inserm, 2012; peer-reviewed systematic review by Guillaud et al., *PLoS ONE*, 2016). |
-| Infant colic, plagiocephaly, ear infections, asthma, infertility | Scientifically refuted or major hazard | No established specific efficacy; infant cranial and spinal manipulations are tightly restricted by French decree. |
+| Infant crying, colic and sleep | Limited or conflicting evidence | Trials covering several manual therapies suggest less reported crying. Effects on sleep remain uncertain. Specific benefit from craniosacral therapy for colic is unproven. |
+| Plagiocephaly, ear infections, asthma, fertility | No evidence of specific efficacy | Specific benefit remains unproven. Delayed medical care can cause harm. |
 
 This synthesis separates three tiers of knowledge:
 
@@ -41,7 +44,9 @@ During the twentieth century, cranial osteopathy (founded by William Garner Suth
 
 Mobilizing stiff joints or tight soft tissue can ease local discomfort and modulate pain signaling, giving musculoskeletal techniques a partial physiological basis similar to conventional manual physiotherapy. By contrast, cranial and visceral osteopathy clash with established anatomy and biomechanics. Adult cranial sutures fuse and do not oscillate in a palpable "craniosacral rhythm"; independent studies show practitioners cannot reliably agree on the rhythms they claim to feel. Likewise, the notion that gentle abdominal palpation clears "tissue memories" or corrects organ mobility to cure systemic illness remains unsubstantiated, with the systematic review by **Guillaud et al. (2018, `PMID 29452579`)** confirming the lack of diagnostic reliability in visceral osteopathy.
 
-In France, **Decree No. 2007-435 of 25 March 2007** sharply bounds the practice of non-physician osteopaths. They may perform only external manual musculoskeletal and myofascial manipulations aimed at functional complaints, excluding organic conditions or symptoms requiring diagnostic testing. Article 3 bans gynecological-obstetric manipulations and pelvic exams, and mandates a **prior medical certificate of non-contraindication** before non-physicians perform any cervical spine manipulation or any cranial, facial, or spinal manipulation on infants under six months old. In Belgium, the official Belgian Health Care Knowledge Centre report (**KCE Reports 148B**, De Gendt et al., 2010) also highlighted widespread public confusion over professional status: `44%` of surveyed users thought they were consulting a physician, whereas `99%` of osteopaths are not physicians.
+In France, **Decree No. 2007-435 of 25 March 2007** governs osteopathic practice. It provides for external manual musculoskeletal and myofascial procedures for functional problems. Article 3, section I prohibits gynecological and obstetric manipulations and internal pelvic examinations. Section II requires a **physician’s prior medical assessment confirming no contraindication** before cervical spine manipulation at any age and before skull, face or spine manipulation in infants under six months. Section III exempts physicians and other health professionals authorized to perform those procedures within their professional scope and applicable rules from sections I and II.
+
+In Belgium, the Belgian Health Care Knowledge Centre report (**KCE Reports 148B**, De Gendt and colleagues, 2010) found that 44% of surveyed users thought they were seeing a physician, while 99% of osteopaths were not physicians.
 
 ## 4. State of the clinical evidence
 
@@ -51,10 +56,13 @@ In 2021, the large French hospital-based LC-OSTEO trial (Nguyen et al., *JAMA In
 
 For cranial osteopathy, the peer-reviewed systematic review by Albin Guillaud, Nelly Darbois, Richard Monvoisin, and Nicolas Pinsault (*PLoS ONE*, 2016—arising from a report commissioned by the French National Council of Physiotherapists, CNOMK, from researchers at the CORTECS collective) scrutinized both diagnostic reliability and clinical outcomes. Cranial diagnostic assessments failed reproducibility tests, and no low-bias trial demonstrated specific clinical benefit. For visceral osteopathy, the same team's systematic review (**Guillaud et al., 2018, `PMID 29452579`**, 8 diagnostic studies and 6 clinical trials) reached the same verdict: zero diagnostic reliability and no solid proof of clinical efficacy, with the lowest-bias trial proving negative on its primary outcome.
 
-In infants and children, clinical reviews and health authorities converge on the absence of validated benefit:
+**Craniosacral therapy.** Ceballos-Laita and colleagues (2024, `PMID 38540643`) included 15 randomized trials, 7 of them in the quantitative synthesis. They found no convincing clinical benefit in the conditions assessed, including headaches, neck pain, low back pain and infant colic. This finding applies to that particular technique.
+
+Pediatric evidence varies by technique, symptom and age. See also [Perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/).
 
 - The systematic review by **Posadzki, Lee, and Ernst (2013, *Pediatrics*, `PMID 23776117`**, 17 trials) concluded that pediatric osteopathic manipulative treatment lacks proven efficacy: four of five high-quality trials were negative and none of the rare positive findings were independently replicated.
-- In unsettled, excessively crying infants, a meta-analysis by **Carnes et al. (2018, *BMJ Open*, `PMID 29371279`)** reported a roughly `1 h 16` daily reduction in parent-reported crying but no effect on global improvement or sleep, amid methodological concerns over parental blinding.
+- **Update by Posadzki and colleagues (2022, `PMID 35956072`).** The authors included 13 pediatric trials, of which 4 could be pooled. Certainty is low to very low and adverse event reporting remains incomplete. In preterm infants the evidence did not show a convincing reduction in length of hospital stay.
+- **Infant crying.** Carnes and colleagues (2018, `PMID 29371279`) assessed several manual therapies. Parents reported an average of 1.27 fewer hours of crying per day (95% CI 0.36 to 2.19 fewer hours). Parental blinding was difficult. Findings for sleep were inconclusive and no effect was observed on global improvement. The reduction in crying cannot be attributed to osteopathy alone.
 - Regarding positional plagiocephaly in infants, the clinical memo by the **Haute Autorité de santé (HAS) and French National Pediatric Council (CNPP, February 2020)** notes that scientific evidence does not support recommending osteopathy, limiting any pediatric option at most to second-line care alongside physiotherapy.
 - In a formal statement issued on **3 December 2024**, the **French National Academy of Medicine** warned against "visceral and cranial" osteopathy in newborns as devoid of established scientific basis, efficacy, or safety proof, and condemned promotional advertising inside maternity wards.
 
@@ -68,13 +76,13 @@ As with [chiropractic](/en/fiches/chiropraxie/), forceful cervical spine manipul
 
 Practical warning signs include:
 
-- Performing cervical thrusts or treating an infant under six months without requesting prior medical clearance where legally required;
+- Cervical manipulation, or manipulation of the skull, face or spine in an infant under six months, without the prior assessment required where Article 3, section II applies.
 - Marketing sessions for infections, endocrine conditions, asthma, or neurodevelopmental disorders;
 - Attributing physical illness to "buried emotional trauma stored in fascia."
 
-## 6. Official sources, primary literature, and science popularization
+## 6. Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **Inserm (2012)** — [*Évaluation de l'efficacité de la pratique de l'ostéopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/).
 - **French National Academy of Medicine (3 December 2024)** — [*Communiqué : L'ostéopathie « viscérale et crânienne » chez le nouveau-né : une pratique qui interroge*](https://www.academie-medecine.fr/losteopathie-viscerale-et-cranienne-chez-le-nouveau-ne-une-pratique-qui-interroge/).
@@ -84,21 +92,37 @@ Practical warning signs include:
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2016)** — *Reliability of Diagnosis and Clinical Efficacy of Cranial Osteopathy: A Systematic Review*, *PLoS ONE*, DOI: `10.1371/journal.pone.0167823` (PMID: 27936211).
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2018)** — *Reliability of diagnosis and clinical efficacy of visceral osteopathy: a systematic review*, *BMC Complement Altern Med*, 18(1):65, DOI: [`10.1186/s12906-018-2098-8`](https://doi.org/10.1186/s12906-018-2098-8) ([PMID: `29452579`](https://pubmed.ncbi.nlm.nih.gov/29452579/)).
 - **Bagagiolo D, Rosa D, Borrelli F (2022)** — *Efficacy and safety of osteopathic manipulative treatment: an overview of systematic reviews*, *BMJ Open*, 12(4):e053468, DOI: [`10.1136/bmjopen-2021-053468`](https://doi.org/10.1136/bmjopen-2021-053468) ([PMID: `35414546`](https://pubmed.ncbi.nlm.nih.gov/35414546/)).
+- **Ceballos-Laita et al. (2024)** — [Is Craniosacral Therapy Effective? A Systematic Review and Meta-Analysis, PMID `38540643`](https://pubmed.ncbi.nlm.nih.gov/38540643/).
+- **Posadzki et al. (2022)** — [Osteopathic Manipulative Treatment for Pediatric Conditions, updated review, PMID `35956072`](https://pubmed.ncbi.nlm.nih.gov/35956072/).
 - **Posadzki P, Lee MS, Ernst E (2013)** — *Osteopathic manipulative treatment for pediatric conditions: a systematic review*, *Pediatrics*, 132(1):140-152, DOI: [`10.1542/peds.2012-3959`](https://doi.org/10.1542/peds.2012-3959) ([PMID: `23776117`](https://pubmed.ncbi.nlm.nih.gov/23776117/)).
 - **Carnes D, Mars TS, Mullinger B, Froud R, Underwood M (2010)** — *Adverse events and manual therapy: a systematic review*, *Man Ther*, 15(4):355-363, DOI: [`10.1016/j.math.2009.12.006`](https://doi.org/10.1016/j.math.2009.12.006) ([PMID: `20097115`](https://pubmed.ncbi.nlm.nih.gov/20097115/)).
 - **Carnes D, Plunkett A, Ellwood J, Miles C (2018)** — *Manual therapy for unsettled, distressed and excessively crying infants: a systematic review and meta-analyses*, *BMJ Open*, 8(1):e019040, DOI: [`10.1136/bmjopen-2017-019040`](https://doi.org/10.1136/bmjopen-2017-019040) ([PMID: `29371279`](https://pubmed.ncbi.nlm.nih.gov/29371279/)).
 - **Happle C, Wetzke M, Hermann EJ, Krauss JK, Hartmann H, Lücke T (2009)** — *['Cases against KiSS': a diagnostic algorithm for children with torticollis]*, *Klin Padiatr*, 221(7):430-435, DOI: [`10.1055/s-0029-1243162`](https://doi.org/10.1055/s-0029-1243162) ([PMID: `20013566`](https://pubmed.ncbi.nlm.nih.gov/20013566/)).
-- **French Decree No. 2007-435 of 25 March 2007** on acts and conditions of osteopathy practice (Légifrance, NOR: SANH0721330D).
+- **French Decree No. 2007-435 of 25 March 2007** — [Article 3, sections I–III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911).
 - **Bang H, Ni L, Davis CE (2004)** — *Assessment of blinding in clinical trials*, *Controlled Clinical Trials*, DOI: [`10.1016/j.cct.2003.10.016`](https://doi.org/10.1016/j.cct.2003.10.016) (PMID: 15020033).
 - **Hohenschurz-Schmidt D et al. (2024)** — *Placebo analgesia in physical and psychological interventions: Systematic review and meta-analysis of three-armed trials*, *European Journal of Pain*, DOI: [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID: 37985188).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*)**: Jean Brissonnet, [*L'ostéopathie, médecine holistique ou outil thérapeutique*](https://www.afis.org/L-osteopathie-medecine-holistique-ou-outil-therapeutique) (2004) and [*Les professionnels de santé et l'ostéopathie*](https://www.afis.org/Les-professionnels-de-sante-et-l-osteopathie) (2012).
-- **La Tronche en Biais**: Acermendax & Collectif COSE, [*Faut-il dire adieu à l'ostéopathie ?*](https://menace-theoriste.fr/faut-il-dire-adieu-a-losteopathie-tenl-150/) (2025); [*Que vaut vraiment l'ostéopathie ?*](https://menace-theoriste.fr/que-vaut-vraiment-losteopathie/) (2026); [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025).
-- **Méta de Choc**: Élisabeth Feytit & Thibault, [*De l'ostéopathie à la spiritualité New Age*](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/) (2019).
-- **Le Cercle du bien-être rationnel (CERBER)**: Dedicated [*Ostéopathie*](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/) sheet and [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
-- **Richard Monvoisin / CORTECS**: Guillaud, Darbois, Pinsault, Monvoisin, *Rapport CORTECS–CNOMK sur l'ostéopathie crânienne* (2016, accessible via [cortecs.org](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/)); Richard Monvoisin, [*Les ostéos tombent sur un os*](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/) (2021) and [*Nouvelle revue systématique sur la thérapie ostéopathique cranio-sacrée*](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/) (2024).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding argument (osteopathy and chiropractic) on nofakemed.fr (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/)
+- **Richard Monvoisin** · FR — [Can patients feel a statistically significant difference?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
+- **Richard Monvoisin** · FR — [Commentary on the 2024 craniosacral review, with no additional independent data](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Position paper (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- La Menace Théoriste · FR — [Faut-il dire adieu à l'ostéopathie ?](https://menace-theoriste.fr/faut-il-dire-adieu-a-losteopathie-tenl-150/).
+- La Menace Théoriste · FR — [Ostéopathie + crâne de bébé = Danger](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/).
+
+**Personal accounts**
+
+- Méta de Choc · FR — [De l'ostéopathie à la spiritualité New Age](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/).
+
+**Undue influence and marketing**
+
+- CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).

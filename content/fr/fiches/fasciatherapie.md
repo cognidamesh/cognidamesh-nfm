@@ -4,8 +4,10 @@ slug: "fasciatherapie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Pratique manuelle issue de la méthode Danis Bois : fondements vitalistes sans plausibilité biomécanique, zéro essai contrôlé contre simulacre sur PubMed et qualification d'illusoire par l'Ordre des kinésithérapeutes."
-updated: "2026-12-12"
+summary: "La méthode Danis Bois ne dispose pas de preuves d’un bénéfice propre sur la douleur. La HAS juge les données insuffisantes dans la fibromyalgie. Un toucher même léger peut être douloureux en cas d’allodynie."
+claimReviewed: "La fasciathérapie selon Danis Bois soulage les douleurs de la fibromyalgie par un effet propre à son toucher."
+evidenceReason: "Dans la fibromyalgie, les études sur d’autres techniques ne valident pas la méthode Danis Bois."
+updated: "2026-12-14"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 29
@@ -16,11 +18,11 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, la fasciathérapie (Méthode Danis Bois) reçoit la note **Absence de preuve d'efficacité spécifique**. Sa plausibilité biologique est nulle (**P0**) : ni la détection manuelle d'un « mouvement interne » des tissus ni la déformation plastique des fascias denses par un toucher doux ne sont compatibles avec les lois de la biomécanique et de la physiologie.
 
-En France, le Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK) a déclaré la fasciathérapie non conforme aux données acquises de la science et potentiellement illusoire dès 2012, une position maintenue dans son tableau d'octobre 2025. La littérature indexée spécifique sur PubMed se réduit à quatre articles sans aucun essai contrôlé randomisé contre simulacre. Le risque global est **modéré**, mais s'élève en cas de retard d'une rééducation active validée ou d'aggravation douloureuse chez des patients souffrant d'allodynie.
+Le Conseil national de l’Ordre des masseurs-kinésithérapeutes (CNOMK) a jugé la méthode insuffisamment éprouvée en 2012, position maintenue dans son tableau de 2025. Le risque global est **modéré**. Une allodynie peut rendre le toucher douloureux. Le remplacement d’une rééducation active peut aussi retarder des soins utiles.
 
 | Indication ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Douleurs musculo-squelettiques, fibromyalgie, stress, troubles somato-psychiques (Méthode Danis Bois) | Absence de preuve d'efficacité spécifique | **4 publications seulement** sur PubMed dont **0 essai contrôlé randomisé contre placebo/simulacre** ; 0 revue systématique Cochrane (CDSR). La HAS (2025, `R.110`) juge impossible de statuer sur son efficacité dans la fibromyalgie ; le CNOMK (2012, maintenu en 2025, pp. 3–4/32) la classe parmi les techniques non fondées scientifiquement et potentiellement illusoires. |
+| Douleurs musculo-squelettiques, fibromyalgie, stress, troubles somato-psychiques (méthode Danis Bois) | Absence de preuve d’efficacité spécifique | Les études sélectionnées n’isolent pas le bénéfice de la méthode par rapport à un toucher simulé crédible. La HAS juge les données insuffisantes dans la fibromyalgie. |
 | « Remodelage » des fascias profonds, « pulsologie », « régulation des liquides du corps », substitution à la rééducation active | Réfuté scientifiquement ou risque majeur | Les fascias denses (*fascia lata*, fascia plantaire) exigent des forces très supérieures aux capacités manuelles humaines pour subir 1 % de déformation plastique (modélisation 3D de Chaudhry, Schleip et al., 2008) ; exposition au retard de soins actifs et aux fautes disciplinaires pour les praticiens réglementés. |
 
 > **Information purement documentaire :** cette fiche résume la littérature scientifique et les avis ordinaux ou sanitaires. Elle ne remplace ni un diagnostic ni un suivi médical. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
@@ -43,7 +45,7 @@ L'hypothèse d'une modification mécanique directe des fascias profonds par un t
 
 La fasciathérapie **n'est reconnue ni comme profession de santé, ni comme spécialité, ni comme titre ou diplôme** par le ministère français chargé de la santé. Sur le plan déontologique, le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** a adopté à l'unanimité l'**Avis CNO n° 2012-03 du 22 juin 2012** :
 
-- l'utilisation des termes « fasciathérapeute » ou « fasciathérapie » par un masseur-kinésithérapeute constitue une **faute disciplinaire** (articles R. 4321-123 à R. 4321-125 du Code de la santé publique) ;
+- se prévaloir d’une qualification de « fasciathérapeute » ou en « fasciathérapie » sur les documents professionnels, les annuaires ou les plaques peut justifier une sanction disciplinaire. Le Conseil d’État (2014, points 4 à 8) a confirmé la compétence du CNOMK sur ces mentions,
 - aucune étude scientifique référencée ne permet d'affirmer que la « pulsologie », la « biomécanique sensorielle » ou l'« accordage somato-psychique » reposent sur les données actuelles de la science (article R. 4321-80) ;
 - ces procédés sont insuffisamment éprouvés et **potentiellement illusoires** (article R. 4321-87).
 
@@ -53,15 +55,17 @@ Le **Tableau des techniques illusoires signalées au Conseil national (6 octobre
 
 ### Avis des agences sanitaires
 
-Aucune agence sanitaire de référence (HAS, Inserm, NICE, NHMRC) ne recommande la fasciathérapie MDB. Dans sa recommandation sur la **fibromyalgie de l'adulte (juin/juillet 2025, R.110, p. 30)**, la **Haute Autorité de Santé (HAS)** écrit qu'en l'état actuel des données disponibles, il n'est pas possible de statuer sur l'efficacité de la fasciathérapie, tout en prévenant que certaines techniques manuelles peuvent être mal tolérées en présence d'allodynie.
+Dans sa recommandation sur la **fibromyalgie de l’adulte (2025, R.110, p. 30)**, la Haute Autorité de santé (HAS) juge les données insuffisantes pour statuer sur l’efficacité de la fasciathérapie. L’argumentaire (p. 181) mentionne deux études randomisées sous ce terme général. Avant d’attribuer leurs résultats à la méthode Danis Bois, il faut vérifier la technique employée. L’allodynie peut rendre certaines thérapies manuelles difficiles à tolérer.
 
-### Littérature primaire spécifique (4 articles PubMed, 0 revue systématique Cochrane — CDSR)
+### Quels travaux portent sur la méthode Danis Bois ?
 
-Une interrogation exhaustive de PubMed sur la fasciathérapie MDB ne recense que quatre publications, et aucune revue systématique Cochrane (CDSR) n'existe sur le sujet :
+Sélection au 13 décembre 2026 des articles indexés dans PubMed décrivant la méthode, son mécanisme allégué ou une comparaison clinique sous le nom de « fasciatherapy ». Les essais de relâchement myofascial sont traités séparément. Cette liste illustre les limites des comparaisons disponibles, sans prétention d’exhaustivité.
 
-- **Queré et al. (2009, `PMID 19524848`)** et **Payrau, Quéré et Bois (2011, `PMID 22211153`)** : il s'agit de travaux exploratoires vasculaires et théoriques co-signés par le fondateur **Danis Bois** et des responsables pédagogiques de sa méthode, marqués par un conflit d'intérêts d'allégeance direct et dépourvus de groupe témoin randomisé.
+- **Queré, Noël, Lieutaud et d’Alessio (2009, `PMID 19524848`)** ont étudié des paramètres vasculaires. La première autrice indiquait une affiliation à une école de fasciathérapie. **Payrau, Quéré et Bois (2011, `PMID 22211153`)** ont ensuite étudié le mécanisme proposé. Le fondateur Danis Bois ne cosigne que le second texte. Ces travaux mécanistiques ne démontrent pas de bénéfice clinique sur la douleur.
 - **Payrau et al. (2017, `PMID 28912904`)** : cette étude observationnelle **non randomisée** (`N = 308`) mesure l'anxiété (échelle STAI-Y) avant et après une séance unique choisie par des patients consultant déjà des centres de médecines complémentaires. L'auto-sélection, l'absence d'aveugle et l'absence de suivi empêchent toute conclusion causale, d'autant que le groupe témoin de simple repos enregistre lui aussi une baisse significative de l'anxiété (`-6,38`, `p < 0,01`).
 - **Batool et al. (2023, `PMID 37798756`)** : ce petit essai mené à Lahore (`n = 52`, participants âgés de 18 à 40 ans) compare l'ajout de « fascia therapy » ou de « fascial manipulation » à une kinésithérapie conventionnelle sur trois semaines, **sans groupe placebo ni bras sans thérapie manuelle**. Aucune différence significative n'apparaît entre les deux groupes sur la douleur (`NPRS`), le handicap cervical (`NDI`) ni la plupart des amplitudes articulaires (`p >= 0,05`), hormis deux mesures d'extension et d'inclinaison cervicale.
+
+**Étude à suivre.** Le protocole FasciaFrance `NCT04812678` décrit une évaluation de la méthode dans la lombalgie chronique. Un protocole précise la comparaison prévue. Il ne permet pas de conclure sur le résultat.
 
 ### Distinction avec le relâchement myofascial conventionnel (*myofascial release*)
 
@@ -74,12 +78,12 @@ Les promoteurs de la fasciathérapie s'appuient parfois sur la littérature angl
 
 ### Effets spécifiques et effets contextuels
 
-Dans l'état actuel des connaissances, la détente parfois ressentie après une séance de fasciathérapie s'explique par la lenteur du toucher cutané, le calme de la salle, l'écoute du praticien et les attentes du patient. Ces facteurs contextuels sont communs à toutes les approches manuelles passives (voir le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)). Aucun essai contrôlé contre toucher simulacre ne démontre d'effet propre attribuable à la méthode Danis Bois.
+Le toucher lent, l’écoute et les attentes peuvent contribuer à la détente ressentie. Les travaux sélectionnés ne permettent pas de quantifier la part respective de ces [effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et d’un éventuel effet propre à la méthode.
 
 ### Repères épistémiques
 
-- **Faits établis :** le CNOMK juge la fasciathérapie non conforme aux données scientifiques et potentiellement illusoire (2012, confirmé en octobre 2025, pp. 3–4/32) ; la HAS (2025) indique qu'il est impossible de statuer sur son efficacité dans la fibromyalgie ; seuls 4 articles PubMed portent sur la MDB, sans aucun ECR contre simulacre ; la biomécanique (Chaudhry et al., 2008) réfute la déformation plastique des fascias denses par toucher doux.
-- **Inférences :** les améliorations subjectives rapportées tiennent au toucher relaxant, à l'attention relationnelle et aux effets contextuels partagés avec un massage calme ou le repos.
+- **Faits établis.** Le CNOMK ne reconnaît pas cette qualification. La HAS ne peut conclure à l’efficacité dans la fibromyalgie. La modélisation de Chaudhry et coll. (2008) indique que les forces exercées par un toucher léger sont insuffisantes pour déformer durablement les fascias denses.
+- **Interprétation.** Des facteurs communs au massage et au repos peuvent participer aux améliorations subjectives.
 - **Ce qui reste inconnu :** le résultat qu'obtiendrait un essai clinique indépendant en double insu comparant la fasciathérapie MDB à un toucher simulacre sur des critères objectifs validés, ainsi que le contenu exact de la fiche informative publiée puis retirée par l'Ordre des infirmiers fin 2023.
 
 ## Risques documentés, pertes de chance et vigilance
@@ -94,11 +98,14 @@ Points de vigilance :
 - mise en avant d'un diplôme d'État de kinésithérapeute ou d'infirmier pour légitimer une pratique désavouée par les ordres professionnels ;
 - remplacement de l'exercice physique actif ou d'un bilan médical par des séances manuelles passives prolongées.
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Avis CNO n° 2012-03 du 22 juin 2012 relatif à la « fasciathérapie »* (p. 2) ; *Tableau des techniques illusoires signalées au Conseil national* (6 octobre 2025, pp. 3–4/32), consultables via [ordremk.fr](https://www.ordremk.fr/).
+- **Conseil d’État (2014)** — [Avis du CNOMK du 22 juin 2012, points 4–8](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000029868808/).
+- **HAS (2025)** — [Fibromyalgie de l’adulte, argumentaire, p. 181](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_argumentaire.pdf#page=181).
+- **FasciaFrance** — [Protocole / Protocol NCT04812678](https://cdn.clinicaltrials.gov/large-docs/78/NCT04812678/Prot_SAP_000.pdf).
 - Haute Autorité de Santé (HAS). [*Fibromyalgie de l'adulte : conduite diagnostique et stratégie thérapeutique*](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_recommandations.pdf) (juin/juillet 2025, `R.110`, p. 30).
 - Ordre national des infirmiers (ONI). [*Code de déontologie commenté*](https://www.ordre-infirmiers.fr/system/files/inline-files/CodeDeontologieCommente-01.10.2021.pdf) (2021, art. R.4312-10 CSP, p. 36) ; [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (juillet 2024).
 - Chaudhry H, Schleip R, Ji Z, Bukiet B, Maney M, Findley T. *Three-dimensional mathematical model for deformation of human fasciae in manual therapy*. *J Am Osteopath Assoc* 2008;108(8):379-390. PMID : `18723456`. DOI : `10.7556/jaoa.2008.108.8.379`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/18723456/).
@@ -107,11 +114,8 @@ Points de vigilance :
 - Batool SA, Shakil-Ul-Rehman S, Tariq Z, Ikram M. *Effects of fasciatherapy versus fascial manipulation on pain, range of motion and function in patients with chronic neck pain*. *BMC Musculoskelet Disord* 2023;24(1):789. PMID : `37798756`. DOI : `10.1186/s12891-023-06769-0`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37798756/).
 - Revues comparatives sur le relâchement myofascial (MFR) conventionnel : Ajimsha MS et al., *J Bodyw Mov Ther* 2015 (`PMID 25603749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/25603749/)) ; Chen Z et al., *Complement Ther Med* 2021 (`PMID 33984499`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33984499/)) ; Ughreja RA et al., *Complement Ther Clin Pract* 2021 (`PMID 34507243`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/34507243/)) ; Guo Y et al., *Clin Rehabil* 2023 (`PMID 36305079`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/36305079/)) ; Overmann L, Schleip R, Anheyer D, Michalak J, *Effectiveness of myofascial release for adults with chronic neck pain: a meta-analysis*, *Physiotherapy* 2024;123:56-68 (`PMID 38290198`, DOI [`10.1016/j.physio.2023.12.002`](https://doi.org/10.1016/j.physio.2023.12.002), [PubMed](https://pubmed.ncbi.nlm.nih.gov/38290198/)).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS, la MIVILUDES ou le CNOMK) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CORTECS / Nelly Darbois :** [*L'insubmersible canard de bain : la fasciathérapie « méthode Danis Bois »*](https://cortecs.org/superieur/linsubmersible-canard-de-bain-la-fasciatherapie-methode-danis-bois/) (14 février 2015, présentant également son mémoire universitaire de 2012 dirigé par R. Monvoisin et S. Bernelle).
-- **AFIS (*Science et pseudo-sciences*) :** [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles — note de lecture*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de) sur l'ouvrage de Nicolas Pinsault et Richard Monvoisin (2 octobre 2014).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : aucune fiche dédiée publiée à ce jour.
-- *Note documentaire :* aucune monographie dédiée à la fasciathérapie n'a été recensée sur Méta de Choc ou Le Cercle du bien-être rationnel (CERBER). L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.
+- **Nelly Darbois, CORTECS** · FR — [Échange critique sur la méthode Danis Bois (2015)](https://cortecs.org/superieur/linsubmersible-canard-de-bain-la-fasciatherapie-methode-danis-bois/).

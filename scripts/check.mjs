@@ -16,6 +16,7 @@ import {
 } from '../src/lib/taxonomies.mjs';
 import { serializeJcs } from '../src/lib/jcs.mjs';
 import { assertSafeSegment, parseFrontmatter } from '../src/lib/markdown.mjs';
+import { checkEditorial } from './check-editorial.mjs';
 
 const CONTENT_DIR = path.resolve('content');
 const SKILLS_DIR = path.resolve('skills');
@@ -687,7 +688,7 @@ export function runChecks() {
       if (isPracticeSheet) {
         isPracticeSheetRel = true;
         sheetSlug = expectedSlug;
-        for (const key of ['category', 'evidenceLevel']) {
+        for (const key of ['category', 'evidenceLevel', 'claimReviewed', 'evidenceReason']) {
           assert(
             typeof parsed.data[key] === 'string' && parsed.data[key].trim().length > 0,
             `Missing frontmatter "${key}" on practice sheet ${lang}/${rel}`
@@ -713,10 +714,8 @@ export function runChecks() {
           title: parsed.data.title.trim(),
           summary: String(parsed.data.summary || '').replace(/\s+/g, ' ').trim(),
           updated: updatedStr,
-          claimReviewed:
-            typeof parsed.data.claimReviewed === 'string' && parsed.data.claimReviewed.trim()
-              ? parsed.data.claimReviewed.trim()
-              : null,
+          claimReviewed: parsed.data.claimReviewed,
+          evidenceReason: parsed.data.evidenceReason,
           categoryInfo: resolveCategory(parsed.data.category, lang),
           evidenceInfo: resolveEvidenceLevel(parsed.data.evidenceLevel, lang),
         });
@@ -756,16 +755,16 @@ export function runChecks() {
       if (isPracticeSheet || isDossier) {
         const h2Re =
           lang === 'fr'
-            ? /^## (?:6\.\s+)?Sources officielles, littérature primaire et vulgarisation scientifique$/m
-            : /^## (?:6\.\s+)?Official sources, primary literature, and science popularization$/m;
+            ? /^## (?:6\.\s+)?Sources et lectures complémentaires$/m
+            : /^## (?:6\.\s+)?Sources and further reading$/m;
         const h3Tier1Re =
           lang === 'fr'
-            ? /^### Autorités sanitaires officielles et littérature scientifique primaire$/m
-            : /^### Official health authorities and primary scientific literature$/m;
+            ? /^### Évaluations, études et textes officiels$/m
+            : /^### Evidence reviews, studies and official documents$/m;
         const h3Tier2Re =
           lang === 'fr'
-            ? /^### Vulgarisation scientifique fiable et synthèses des connaissances$/m
-            : /^### Reliable science popularization and knowledge summaries$/m;
+            ? /^### Lectures complémentaires et vulgarisation scientifique$/m
+            : /^### Further reading and science communication$/m;
         const framingNeedle =
           lang === 'fr'
             ? "sans disposer du même niveau d'autorité probante"
@@ -806,6 +805,7 @@ export function runChecks() {
     assert(ratio >= 0.45 && ratio <= 1.8, `Abnormal EN/FR byte ratio (${ratio.toFixed(2)}) for ${rel}`);
   }
   console.log('✓ Content hygiene, frontmatter schema, FR/EN metadata parity, and length ratios passed');
+  checkEditorial([...ficheSlugs.map((s) => `fiches/${s}`), ...dossierSlugs.map((s) => `dossiers/${s}`)]);
 
   // 5. Built dist checks
   assert(existsSync(DIST_DIR), 'dist/ does not exist — run npm run build first');
@@ -1164,7 +1164,7 @@ export function runChecks() {
     assert(/under construction/i.test(txt), `${label} missing under-construction notice`);
     assert(/liability/i.test(txt), `${label} missing liability disclaimer`);
     assert(/AI\s+agents/i.test(txt), `${label} missing AI-agents-only contribution policy`);
-    assert(/human slop/i.test(txt), `${label} missing "human slop" rationale`);
+    if (label.startsWith('dist/')) assert(!/human slop/i.test(txt), `Remove pejorative wording from ${label}`);
     assert(/Apache\s+2\.0/i.test(txt), `${label} missing Apache 2.0 dual-license mention`);
     assert(/CC\s+BY-SA\s+4\.0/i.test(txt), `${label} missing CC BY-SA 4.0 dual-license mention`);
   }
@@ -1294,7 +1294,7 @@ export function runChecks() {
         `Missing liability disclaimer in dist/${page}`
       );
       assert(/AI\s+agents/i.test(content), `Missing AI-agents-only policy in dist/${page}`);
-      assert(/human slop/i.test(content), `Missing "human slop" notice in dist/${page}`);
+      assert(!/human slop/i.test(content), `Remove pejorative wording from dist/${page}`);
     } else {
       assert(content.includes('/fr/a-propos/#licences-et-reutilisation'), `Missing /fr/a-propos/#licences-et-reutilisation link in dist/${page}`);
       assert(content.includes('/fr/a-propos/'), `Missing /fr/a-propos/ link in dist/${page}`);
@@ -1304,7 +1304,7 @@ export function runChecks() {
         `Missing liability disclaimer in dist/${page}`
       );
       assert(/agents?\s+IA/i.test(content), `Missing AI-agents-only policy in dist/${page}`);
-      assert(/human slop/i.test(content), `Missing "human slop" notice in dist/${page}`);
+      assert(!/human slop/i.test(content), `Remove pejorative wording from dist/${page}`);
     }
   }
 
@@ -1414,11 +1414,7 @@ export function runChecks() {
       );
       const cr = JSON.parse(ldJsonBlocks[0]);
       const expectedUrl = `${SITE_ROOT}/${fLang}/fiches/${fSlug}/`;
-      const expectedClaim =
-        meta.claimReviewed ||
-        (fLang === 'fr'
-          ? `La pratique « ${meta.title} » présente une efficacité clinique spécifique démontrée par la littérature scientifique.`
-          : `The practice "${meta.title}" demonstrates specific clinical efficacy supported by scientific evidence.`);
+      const expectedClaim = meta.claimReviewed;
       assert(cr['@context'] === 'https://schema.org', `Invalid @context in ${relHtml}`);
       assert(cr['@type'] === 'ClaimReview', `Invalid @type in ${relHtml}`);
       assert(cr['@id'] === `${expectedUrl}#claimreview`, `Invalid @id in ${relHtml}`);
@@ -1444,10 +1440,9 @@ export function runChecks() {
       );
       assert(
         cr.reviewRating?.['@type'] === 'Rating' &&
-          cr.reviewRating?.ratingValue === 5 - meta.evidenceInfo.rank &&
-          cr.reviewRating?.bestRating === 4 &&
-          cr.reviewRating?.worstRating === 1 &&
-          cr.reviewRating?.alternateName === meta.evidenceInfo.label &&
+          cr.reviewRating?.ratingValue === meta.evidenceReason &&
+          cr.reviewRating?.bestRating === undefined &&
+          cr.reviewRating?.worstRating === undefined &&
           cr.reviewRating?.ratingExplanation === meta.summary,
         `Invalid ClaimReview reviewRating in ${relHtml}`
       );
@@ -1598,7 +1593,7 @@ export function runChecks() {
         hfMeta.counts?.byKind?.dossier === dossierSlugs.length * 2,
       'HF metadata byKind counts mismatch'
     );
-    assert(Array.isArray(hfMeta.columns) && hfMeta.columns.length === 24, 'HF metadata must declare 24 columns');
+    assert(Array.isArray(hfMeta.columns) && hfMeta.columns.length === 26, 'HF metadata must declare 26 columns');
 
     const expectedColNames = hfMeta.columns.map((c) => c.name);
     const jsonlLines = readFileSync(path.join(hfTmpDir, 'records.jsonl'), 'utf8')
@@ -1615,6 +1610,9 @@ export function runChecks() {
       for (const reqStr of ['id', 'lang', 'kind', 'section', 'slug', 'title', 'summary', 'updated', 'reading_time', 'author', 'license', 'url', 'markdown_url', 'body_markdown', 'full_markdown', 'source_path', 'sha256']) {
         assert(typeof rec[reqStr] === 'string' && rec[reqStr].length > 0, `HF JSONL missing ${reqStr} on ${rec.id}`);
       }
+      const review = expectedSheetMetaByKey.get(`${rec.lang}:${rec.slug}`);
+      assert(rec.claim_reviewed === (review?.claimReviewed ?? null) && rec.evidence_reason === (review?.evidenceReason ?? null),
+        `Clinical scope mismatch in export for ${rec.id}`);
       assert(Array.isArray(rec.keywords), `HF JSONL keywords must be array on ${rec.id}`);
       assert(/^[0-9a-f]{64}$/.test(rec.sha256), `HF JSONL invalid sha256 on ${rec.id}`);
       assert(rec.source_path.startsWith('content/'), `HF JSONL invalid source_path on ${rec.id}`);
@@ -1623,7 +1621,7 @@ export function runChecks() {
         assertAllowedNoFakeMedUrls(rec.nofakemed_url, `hf-export/records.jsonl (${rec.id}.nofakemed_url)`);
       }
     }
-    console.log(`✓ Hugging Face dataset exporter (--jsonl-only) verified (${jsonlLines.length} records, 24 columns, Dataset Card & hygiene clean)`);
+    console.log(`✓ Hugging Face dataset exporter (--jsonl-only) verified (${jsonlLines.length} records, 26 columns, Dataset Card & hygiene clean)`);
   } finally {
     rmSync(hfTmpDir, { recursive: true, force: true });
   }

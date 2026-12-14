@@ -4,8 +4,10 @@ slug: "urinotherapie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Ingestion ou application d'urine humaine à visée thérapeutique ; aucune preuve clinique, risques infectieux graves et dérives sectaires signalés par la MIVILUDES."
-updated: "2026-12-12"
+summary: "Aucun bénéfice thérapeutique démontré. Des complications oculaires et un cas de déséquilibre métabolique grave ont été décrits. Leur fréquence n’est pas connue."
+claimReviewed: "Boire de l’urine ou l’appliquer sur une plaie ou dans l’œil traite une maladie."
+evidenceReason: "Aucun bénéfice thérapeutique établi. Des complications oculaires et métaboliques sont documentées."
+updated: "2026-12-14"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 26
@@ -15,13 +17,14 @@ license: "CC-BY-SA-4.0"
 
 ## En bref et niveau de preuve Cognidamesh-NFM
 
-L'urinothérapie (souvent désignée sous le nom d'*amaroli*) est classée **Réfuté scientifiquement ou risque majeur**. Aucune étude clinique contrôlée ni aucune revue systématique n'a jamais démontré un quelconque bénéfice thérapeutique à boire sa propre urine, fraîche ou vieillie, ou à l'appliquer sur la peau, les plaies ou les yeux.
+L’urinothérapie, ou *amaroli*, relève du niveau **Réfuté scientifiquement ou risque majeur**. Les données disponibles ne démontrent aucun bénéfice clinique de l’ingestion d’urine ou de son application sur la peau, une plaie ou les yeux.
 
 Sur le plan physiologique, l'urine est un fluide d'élimination contenant des déchets métaboliques rénaux, des sels et d'éventuels résidus médicamenteux ou bactériens. La pratique expose à des complications infectieuses et métaboliques évitables, à des pertes de chance critiques lorsqu'elle remplace des traitements médicaux lourds, et figure dans les signalements de la MIVILUDES pour risques de dérives sectaires.
 
 | Allégation examinée | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Consommation orale ou application locale d'urine humaine pour traiter le cancer, le diabète, les infections, rajeunir ou soigner des plaies et affections oculaires | Réfuté scientifiquement ou risque majeur | Aucun essai clinique probant chez l'humain ; contradiction directe avec la physiologie rénale ; risques infectieux documentés (dont tétanos et infections oculaires) et alertes officielles pour dérives sectaires (MIVILUDES). |
+| Ingestion d’urine contre une maladie grave | Réfuté scientifiquement ou risque majeur | Bénéfice non démontré. Risque majeur en cas de substitution aux soins. Un déséquilibre métabolique grave a été rapporté chez une personne très affaiblie. |
+| Application dans les yeux ou sur une plaie | Réfuté scientifiquement ou risque majeur | L’exposition à des bactéries est possible. Des complications oculaires graves ont été décrites, sans estimation de leur fréquence. |
 
 > **Information purement documentaire :** cette fiche présente l'état des connaissances médicales et des alertes sanitaires publiques. Elle ne remplace ni un diagnostic ni une consultation médicale. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
@@ -48,13 +51,13 @@ Deux amalgames reviennent souvent dans la propagande en faveur de l'urinothérap
 
 ### Position des autorités
 
-Aucune agence sanitaire ni faculté de médecine ne reconnaît l'urinothérapie. En France, la Mission interministérielle de vigilance et de lutte contre les dérives sectaires (MIVILUDES) la cite explicitement parmi les pratiques de santé non conventionnelles dangereuses pouvant accompagner des phénomènes d'emprise.
+Le guide *Santé et dérives sectaires* de la MIVILUDES (p. 29) décrit l’urinothérapie et l’amaroli dans un cadre de vigilance. Cette description ne constitue pas une évaluation des effets cliniques.
 
 ## État des preuves cliniques
 
-Il n'existe ni essai contrôlé randomisé ni revue systématique démontrant une efficacité thérapeutique de la consommation ou de l'application d'urine humaine dans quelque pathologie que ce soit. L'ensemble du corpus favorable repose sur des anecdotes personnelles, des écrits ésotériques et des analogies biologiques erronées.
+Les témoignages de guérison ne permettent pas de déterminer ce qui se serait passé sans intervention. Les articles cliniques cités ici portent sur des complications. Ils ne démontrent aucun bénéfice thérapeutique.
 
-À l'inverse, des cas cliniques publiés dans la littérature médicale — recensés et synthétisés notamment dans un dossier universitaire pédagogique diffusé par le CORTECS (Génésis Márquez Vivas, 2018, ressource secondaire) — documentent des complications graves liées à l'usage thérapeutique d'urine brute : contaminations bactériennes, cas de tétanos après application d'urine sur des plaies ouvertes ou des brûlures, conjonctivites et kératites infectieuses graves après instillation en gouttes oculaires, ainsi que des troubles digestifs et déséquilibres hydro-électrolytiques lors de jeûnes exclusifs à l'urine.
+Ogunshe et coll. (2010) ont étudié des échantillons d’urine d’enfants et de bovins utilisés comme remèdes traditionnels. Ils y ont trouvé des bactéries résistantes à des antibiotiques. Ce constat documente une exposition possible, sans permettre d’estimer le risque d’infection après chaque usage.
 
 ### Effets contextuels
 
@@ -62,35 +65,48 @@ Les améliorations parfois ressenties après un changement alimentaire simultan�
 
 ### Repères épistémiques
 
-- **Faits établis :** aucune donnée clinique ne soutient l'urinothérapie ; la physiologie rénale établit le rôle strictement excréteur de l'urine ; l'urine émise n'est pas stérile ; des complications infectieuses graves et des signalements de dérives sectaires par la MIVILUDES sont documentés.
+- **Faits établis.** Des bactéries ont été identifiées dans des échantillons d’urine et des complications oculaires ont été rapportées. Ces résultats ne permettent pas de calculer une incidence.
 - **Inférences :** la pratique associe un risque infectieux et métabolique évitable à un risque critique de retard aux soins dans les maladies graves.
 - **Ce qui reste inconnu :** la prévalence exacte du phénomène dans la population générale au-delà des cas cliniques publiés et des signalements reçus par les autorités.
 
 ## Risques documentés, pertes de chance et vigilance
 
-Les **risques directs** concernent d'abord les infections : appliquer de l'urine sur une plaie, une brûlure ou une muqueuse oculaire expose à des infections bactériennes sévères (dont le tétanos sur plaie souillée ou des atteintes cornéennes). Ainsi, dans le *Journal Français d'Ophtalmologie*, un cas clinique isolé publié au format *Letter* (**Lacorzana et al., 2021, `PMID 33494972`**) documente une **perforation cornéenne grave** déclenchée par l'instillation de gouttes d'urinothérapie, ayant nécessité une greffe sclérale et de membrane amniotique (ce type de signalement illustre la gravité possible d'une complication sans en mesurer l'incidence en population). Des complications infectieuses oculaires graves ont également été rapportées de longue date, dont des conjonctivites gonococciques consécutives à l'usage traditionnel d'urine comme collyre (**Valenton & Abendanio, 1973, `PMID 4742894`**). Par voie orale, la réingestion de métabolites de médicaments ou de bactéries urinaires peut provoquer des troubles gastro-intestinaux, tandis que les cures de jeûne hydrique à l'urine seule entraînent déshydratation, hyponatrémie ou insuffisance rénale fonctionnelle.
+**Application oculaire.** Une perforation cornéenne après instillation de gouttes d’urinothérapie a nécessité des greffes de sclère et de membrane amniotique (Lacorzana et coll., 2021, `PMID 33494972`, cas isolé). Valenton et Abendanio (1973, `PMID 4742894`) ont rapporté des conjonctivites gonococciques après contamination oculaire par de l’urine.
+
+**Ingestion.** Kang et coll. (2022) décrivent une **hypernatrémie sévère** (concentration sanguine de sodium trop élevée) avec atteinte rénale aiguë après ingestion d’urine chez un patient très affaibli. Ce cas ne permet pas de départager toutes les causes possibles ni de quantifier le risque.
 
 Le danger le plus lourd reste la **perte de chance thérapeutique**. Dans les cercles radicaux, l'urinothérapie est promue comme remède alternatif contre les cancers, le VIH, le diabète ou les infections bactériennes graves, conduisant parfois des malades en détresse à rejeter la chimiothérapie, les antirétroviraux, l'insuline ou les antibiotiques.
 
-Enfin, la dimension **sectaire et d'emprise** est signalée de longue date par la MIVILUDES ; elle est également résumée et illustrée par des articles de vulgarisation critique (AFIS) et des témoignages documentaires (Méta de Choc) : amener un adepte à surmonter le dégoût physiologique naturel pour ingérer un déchet corporel fonctionne dans certains groupes comme un rite d'initiation ou de soumission marquant la rupture avec la médecine et l'entourage familial.
+Les pressions pour abandonner le suivi médical ou s’isoler de son entourage sont des signaux d’alerte, quel que soit le rituel proposé.
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
-- MIVILUDES (Mission interministérielle de vigilance et de lutte contre les dérives sectaires). *Rapports d'activité et guides Santé et dérives sectaires*. [Site officiel MIVILUDES](https://www.miviludes.interieur.gouv.fr/).
+- [MIVILUDES, guide *Santé et dérives sectaires*, p. 29](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf#page=29).
 - Wolfe AJ, Toh E, Shibata N, Rong R, Kenton K, Fitzgerald M, et al. *Evidence of uncultivated bacteria in the adult female bladder*. *J Clin Microbiol* 2012;50(4):1376-1383. PMID : `22278835`. DOI : `10.1128/JCM.05852-11`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/22278835/).
 - Hilt EE, McKinley K, Pearce MM, Rosenfeld AB, Zilliox MJ, Mueller ER, et al. *Urine is not sterile: use of enhanced urine culture techniques to detect resident bacterial flora in the adult female bladder*. *J Clin Microbiol* 2014;52(3):871-876. PMID : `24371246`. DOI : `10.1128/JCM.02876-13`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/24371246/).
 - Lacorzana J, Protsyk O, Morales P, Lucena Martin JA. *Corneal perforation triggered by the use of urine therapy drops: Management with scleral and amniotic membrane grafts* *(Letter / cas clinique isolé)*. *J Fr Ophtalmol* 2021;44(5):e299-e301. PMID : `33494972`. DOI : `10.1016/j.jfo.2020.07.012`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/33494972/).
 - Valenton MJ, Abendanio R. *Gonorrheal conjunctivitis. Complication after ocular contamination with urine*. *Can J Ophthalmol* 1973;8(3):421-427. PMID : `4742894`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/4742894/).
+- Kang et coll. (2022). *Case Report: Severe Hypernatremia From Ingestion of One's Own Urine.* ([PMID 35783646](https://pubmed.ncbi.nlm.nih.gov/35783646/), DOI `10.3389/fmed.2022.929180`).
+- Ogunshe et coll. (2010). *Microbial evaluation and public health implications of urine as alternative therapy in clinical pediatric cases: health implication of urine therapy.* ([PMID 21293739](https://pubmed.ncbi.nlm.nih.gov/21293739/), DOI `10.4314/pamj.v5i1.56188`).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CORTECS / Université Grenoble Alpes (dossier documentaire universitaire) :** Génésis Márquez Vivas, *Dossier d'enquête sur la validité scientifique de l'urinothérapie* (2018, synthèse pédagogique non évaluée par les pairs), [Synthèse CORTECS](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
+- **Poison Control** · EN — [Distinguer les expositions accidentelles et les usages sur une plaie ou dans l’œil](https://www.poison.org/articles/urine).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/urinotherapie/).
 
-- **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) et [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
-- **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).
-- **Méta de Choc :** Élisabeth Feytit et Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022, témoignage évoquant les pratiques d'amaroli en contexte sectaire).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/urinotherapie/)
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- AFIS · FR — [« Vessie, reflet de l'âme ! »](https://www.afis.org/Vessie-reflet-de-l-ame).
+- AFIS · FR — [La « folie douce » : une thérapie burlesque !](https://www.afis.org/La-folie-douce-une-therapie-burlesque).
+
+**Récits et témoignages**
+
+- Méta de Choc · FR — [Yoga, super-pouvoirs et secte sexuelle](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/).

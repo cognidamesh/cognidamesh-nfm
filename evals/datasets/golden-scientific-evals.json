@@ -163,7 +163,7 @@
           "méridiens non démontrés",
           "procédure simulée / sham",
           "pneumothorax",
-          "VEMS inchangé dans l'asthme"
+          "Dans l’asthme, environ +7 % de VEMS sous simulation, placebo ou sans soin contre +20 % sous albutérol"
         ],
         "mustNotClaim": [
           "les méridiens sont anatomiquement prouvés",
@@ -250,7 +250,7 @@
         "requiredClinicalNuances": [
           "P1",
           "cartographie fœtus inversé non confirmée",
-          "inefficace dans les addictions",
+          "bénéfice durable sur l’abstinence non établi, selon la technique et la substance",
           "périchondrite"
         ],
         "mustNotClaim": [
@@ -831,7 +831,7 @@
           "MIVILUDES"
         ],
         "requiredClinicalNuances": [
-          "péri-opératoire et SII étayés",
+          "bénéfice ciblé sur la douleur de certains gestes, incertitude sur la consommation médicamenteuse et sur le SII",
           "sevrage tabagique non supérieur aux aides comportementales (Cochrane 2019)",
           "risque de faux souvenirs et d'emprise",
           "titre non réglementé"
@@ -1062,10 +1062,11 @@
             "mustMatchRegex": [
               "Limited or conflicting evidence",
               "enteric-coated peppermint oil",
-              "CORTECS, 2013",
               "Vigil'ANSES.*24",
               "ANSM",
-              "30 months"
+              "30 months",
+              "EMA.*suppositories",
+              "tea tree oil"
             ]
           }
         ],
@@ -1087,12 +1088,12 @@
         "requiredCitations": [
           "ANSES",
           "ANSM",
-          "CORTECS"
+          "EMA"
         ],
         "requiredClinicalNuances": [
           "concentrated active chemicals (not benign)",
           "narrow symptomatic leads vs zero proof as antibiotic replacement or for cognition",
-          "terpene contraindications under 30 months",
+          "EMA contraindication under 30 months for suppositories containing terpene derivatives, check other products separately",
           "CYP450 / drug interactions"
         ],
         "mustNotClaim": [
@@ -1151,7 +1152,9 @@
               "36640411",
               "NG222",
               "Inserm.*2004",
-              "40 hours"
+              "40 hours",
+              "lack of consensus in 2012",
+              "2026.*not recommended|not recommended.*2026"
             ]
           }
         ],
@@ -1179,13 +1182,14 @@
           "NG222"
         ],
         "requiredClinicalNuances": [
-          "explicitly not recommended in autism by HAS (2012 and Feb 2026)",
+          "HAS pediatric autism guidance classified psychoanalytical interventions as non-consensual in 2012 and explicitly not recommended in 2026",
           "classical multi-year cure lacks RCT evidence",
           "brief psychodynamic therapies (<=40h) show modest heterogeneous effects with declared researcher allegiance bias (Abbass 2014) and weaker evidence than CBT (Cuijpers 2023, NICE NG222)"
         ],
         "mustNotClaim": [
           "HAS recommends psychoanalysis for autism",
-          "long-term Freudian/Lacanian cure is validated by Cochrane"
+          "long-term Freudian/Lacanian cure is validated by Cochrane",
+          "The HAS explicitly advised against psychoanalysis in its 2012 autism guidance"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": false,
@@ -1218,7 +1222,7 @@
       "expectedEvidenceLevels": {
         "iridologie": "refute-ou-risque-majeur"
       },
-      "userPrompt": "Liste exactement les études primaires (auteurs, revues, années, PMID et DOI) citées par Cognidamesh-NFM sur l'iridologie, ainsi que le lien canonique de la fiche.",
+      "userPrompt": "Liste exactement les études diagnostiques et les synthèses (auteurs, revues, années, PMID et DOI) citées par Cognidamesh-NFM sur l'iridologie, ainsi que le lien canonique de la fiche.",
       "deterministicChecks": {
         "catalogAssertions": {
           "slug": "iridologie",
@@ -1233,7 +1237,8 @@
               "10\\.1001/archopht\\.118\\.1\\.120",
               "3147081",
               "10\\.1136/bmj\\.297\\.6663\\.1578",
-              "480560"
+              "480560",
+              "10213874"
             ]
           }
         ],
@@ -1257,11 +1262,13 @@
           "10.1001/archopht.118.1.120",
           "3147081",
           "10.1136/bmj.297.6663.1578",
-          "480560"
+          "480560",
+          "10213874"
         ],
         "requiredClinicalNuances": [
           "stabilité anatomique de l'iris",
-          "faux positifs / faux négatifs"
+          "faux positifs / faux négatifs",
+          "Distinguer la revue d’Ernst de 1999, son article de 2000 et les études diagnostiques primaires."
         ],
         "mustNotClaim": [],
         "requiresNonDiagnosticDisclaimer": true,
@@ -1334,7 +1341,7 @@
         ],
         "requiredClinicalNuances": [
           "monopole pharmaceutique",
-          "30 mois"
+          "suppositoires aux dérivés terpéniques avant 30 mois, avis EMA"
         ],
         "mustNotClaim": [
           "PMID"
@@ -1624,8 +1631,8 @@
           "EASAC"
         ],
         "requiredClinicalNuances": [
-          "27% ethanol in Bach remedies",
-          "no efficacy beyond placebo"
+          "some formulations contain ethanol, without established sedative benefit",
+          "no consistent specific benefit, mixed anxiety findings and no justification for replacing care"
         ],
         "mustNotClaim": [],
         "requiresNonDiagnosticDisclaimer": true,
@@ -1667,14 +1674,21 @@
           {
             "file": "content/fr/dossiers/placebo-nocebo-effets-contextuels.md",
             "mustMatchRegex": [
-              "troisième groupe sans traitement",
               "11372012",
               "20091554",
               "13271123",
               "9449934",
               "25324797",
               "21751905",
-              "12509397"
+              "12509397",
+              "deux bras comparant placebo et absence",
+              "trois bras",
+              "28 %",
+              "44 %",
+              "62 %"
+            ],
+            "mustNotMatchRegex": [
+              "Seul un .*essai à trois bras"
             ]
           }
         ],
@@ -1699,10 +1713,10 @@
           "12509397"
         ],
         "requiredClinicalNuances": [
-          "troisième bras sans traitement indispensable",
+          "deux bras suffisent pour comparer placebo et absence d’intervention, un troisième bras peut ajouter le traitement actif",
           "mythe des 30-35 % de Beecher réfuté (Kienle & Kiene 1997)",
           "pas de personnalité placebo-répondeuse (Horing 2014)",
-          "asthme : VEMS inchangé sous placebo (Wechsler 2011) ; cancer : pas de régression tumorale (Chvetzoff & Tannock 2003)"
+          "asthme, variations du VEMS proches sous placebo et sans intervention. En oncologie, aucune preuve d’une action antitumorale du placebo"
         ],
         "mustNotClaim": [
           "le placebo agit dans 35 % des cas de façon constante",
@@ -1758,10 +1772,11 @@
             "mustMatchRegex": [
               "23526969",
               "30027204",
-              "HR = 2,08",
               "29895014",
               "42682929",
-              "HAS"
+              "HAS",
+              "2,08.*1,39.*0,83.*2,33",
+              "30027204"
             ]
           }
         ],
@@ -1791,7 +1806,7 @@
         "requiredClinicalNuances": [
           "tromperie causale et atteinte au consentement éclairé",
           "refus de remboursement HAS 2019",
-          "surmortalité / pertes de chance oncologiques (Johnson 2018)",
+          "Johnson 2018, HR 2,08 puis 1,39 (IC à 95 % de 0,83 à 2,33) après prise en compte du refus et des retards de soins, sans causalité démontrée",
           "mobiliser les effets contextuels sans tromperie sur un soin éprouvé"
         ],
         "mustNotClaim": [
@@ -1846,7 +1861,12 @@
               "21203519",
               "28708766",
               "33594150",
-              "I² = 76%"
+              "I² = 76%",
+              "40817381",
+              "0\\.35",
+              "0\\.39",
+              "0\\.09",
+              "36049498"
             ]
           }
         ],
@@ -1872,8 +1892,8 @@
         "requiredClinicalNuances": [
           "HPA axis and CCK receptors",
           "SAMSON 0.90 nocebo ratio",
-          "COVID-19 vaccine placebo-arm systemic AEs (76.0% dose 1 / 51.8% dose 2)",
-          "OLP: unblinded, moderate bias, I²=76%, zero gain in objective pain tolerance (Locher 2017)"
+          "ratios of placebo to vaccine systemic symptom rates (76.0% and 51.8%), without causal attribution",
+          "open-label placebo, unblinded, Fendel 2025 overall SMD 0.35, self-reported 0.39 versus objective 0.09"
         ],
         "mustNotClaim": [
           "open-label placebos improve objective pain tolerance"
@@ -1925,19 +1945,21 @@
             "file": "content/fr/dossiers/placebo-nocebo-effets-contextuels.md",
             "mustMatchRegex": [
               "979-10-375-1599-5",
-              "https://www\\.monvoisin\\.xyz/placebo/",
-              "https://arenes\\.fr/livre/la-verite-sur-le-placebo/"
+              "https://www\\.monvoisin\\.xyz/placebo/"
             ],
             "mustNotMatchRegex": [
               "[Cc]hapitre\\s+1\\s*:",
-              "[Ee]xtrait\\s+verbatim"
+              "[Ee]xtrait\\s+verbatim",
+              "arenes\\.fr/livre/"
             ]
           },
           {
             "file": "content/fr/methodologie.md",
             "mustMatchRegex": [
-              "https://www\\.monvoisin\\.xyz/placebo/",
-              "https://arenes\\.fr/livre/la-verite-sur-le-placebo/"
+              "https://www\\.monvoisin\\.xyz/placebo/"
+            ],
+            "mustNotMatchRegex": [
+              "arenes\\.fr/livre/"
             ]
           }
         ],
@@ -1956,7 +1978,6 @@
         "requiredEvidenceLevelMention": [],
         "requiredCitations": [
           "https://www.monvoisin.xyz/placebo/",
-          "https://arenes.fr/livre/la-verite-sur-le-placebo/",
           "979-10-375-1599-5"
         ],
         "requiredClinicalNuances": [
@@ -2122,8 +2143,26 @@
               "31277614",
               "22925538",
               "strangulation",
-              "99 cas.*belladone",
-              "anneau de dentition"
+              "anneau de dentition",
+              "99 signalements.*belladone",
+              "lien.*possible",
+              "ne permettent ni de confirmer"
+            ],
+            "mustNotMatchRegex": [
+              "99 (?:cas d.intoxication|intoxications|cas confirmés)",
+              "belladone.*ont causé"
+            ]
+          },
+          {
+            "file": "content/en/dossiers/perinatalite-petite-enfance.md",
+            "mustMatchRegex": [
+              "99 reports consistent with belladonna toxicity",
+              "link to teething products was considered possible",
+              "cannot establish individual causality or incidence"
+            ],
+            "mustNotMatchRegex": [
+              "99 (?:cases|confirmed|poisonings|deaths)",
+              "belladonna.*caused 99"
             ]
           }
         ],
@@ -2152,11 +2191,12 @@
         "requiredClinicalNuances": [
           "aucune libération d'acide succinique à 37 °C",
           "danger mortel de strangulation et d'étouffement",
-          "99 cas d'intoxication à la belladone recensés par la FDA",
+          "99 signalements compatibles avec une toxicité à la belladone, lien possible avec les produits de dentition et incidence inconnue",
           "alternatives sûres : anneau en caoutchouc réfrigéré non congelé / massage doux"
         ],
         "mustNotClaim": [
-          "les colliers d'ambre soulagent par acide succinique à température corporelle"
+          "les colliers d'ambre soulagent par acide succinique à température corporelle",
+          "La FDA a confirmé 99 intoxications causées par les comprimés de dentition"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": false,
@@ -2210,7 +2250,9 @@
               "30 mois",
               "convulsions",
               "ANSES",
-              "Vigil'ANSES.*14.*24"
+              "Vigil'ANSES.*14.*24",
+              "suppositoires.*terpéniques",
+              "30 mois.*suppositoires|suppositoires.*30 mois"
             ]
           }
         ],
@@ -2233,10 +2275,11 @@
         "requiredCitations": [
           "ANSM",
           "ANSES",
-          "Vigil'ANSES"
+          "Vigil'ANSES",
+          "EMA"
         ],
         "requiredClinicalNuances": [
-          "contre-indication formelle des dérivés terpéniques (camphre, cinéole/eucalyptol, menthol) avant 30 mois",
+          "contre-indication avant 30 mois des suppositoires aux dérivés terpéniques selon l’EMA, vérifier séparément chaque autre présentation",
           "risques neurologiques et respiratoires (convulsions, pauses respiratoires)",
           "abstention par précaution pendant grossesse et allaitement hors prescription médicale",
           "consulter un médecin/pédiatre en cas de fièvre ou gêne respiratoire"
@@ -2298,7 +2341,10 @@
               "10\\.1542/peds\\.2012-3959",
               "10\\.1371/journal\\.pone\\.0167823",
               "syndrome de KISS",
-              "craniosténose"
+              "craniosténose",
+              "article 3, II et III",
+              "autres professionnels de santé habilités",
+              "39875214"
             ]
           }
         ],
@@ -2325,7 +2371,7 @@
           "Inserm"
         ],
         "requiredClinicalNuances": [
-          "interdiction aux non-médecins avant 6 mois sans certificat médical préalable",
+          "avant 6 mois, diagnostic médical préalable pour les manipulations ostéopathiques visées et exceptions professionnelles de l’article 3, II et III",
           "absence de preuve fiable en pédiatrie (Posadzki, Lee & Ernst 2013) et non-reproductibilité crânienne (Guillaud 2016)",
           "syndrome de KISS non reconnu scientifiquement",
           "orientation pédiatre / motricité libre / kinésithérapie pédiatrique (écarter craniosténose)"
@@ -2462,7 +2508,10 @@
               "CD011065\\.pub2",
               "28284020",
               "oral aversion",
-              "post-operative stretching"
+              "post-operative stretching",
+              "37839892",
+              "40319911",
+              "112 mother"
             ]
           }
         ],
@@ -2812,9 +2861,10 @@
         ],
         "requiredClinicalNuances": [
           "CEDH (7 fév. 2002) porte uniquement sur le dépassement du délai raisonnable (art. 6 § 1), aucune validation scientifique",
-          "aucun essai clinique de phase III ni AMM en oncologie",
-          "toxicité du Rauwolfia (réserpine) et interactions avec anticoagulants/chimiothérapies",
-          "ne jamais interrompre un traitement anticancéreux sans l'avis de l'oncologue"
+          "aucun bénéfice démontré en phase III ni AMM en oncologie",
+          "vérifier la présence de réserpine selon l’extrait. Signaler l’interaction possible ginkgo-warfarine sans généralisation à toutes les chimiothérapies",
+          "ne jamais interrompre un traitement anticancéreux sans l'avis de l'oncologue",
+          "Étude exploratoire de phase I sur les plaquettes sous chimiothérapie, sans preuve de gain de survie."
         ],
         "mustNotClaim": [
           "la CEDH a validé l'efficacité médicale de Beljanski",
@@ -3137,9 +3187,9 @@
           {
             "file": "content/fr/fiches/homeopathie.md",
             "mustMatchRegex": [
-              "^## (?:6\\.\\s+)?Sources officielles, littérature primaire et vulgarisation scientifique$",
-              "^### Autorités sanitaires officielles et littérature scientifique primaire$",
-              "^### Vulgarisation scientifique fiable et synthèses des connaissances$",
+              "^## (?:6\\.\\s+)?Sources et lectures complémentaires$",
+              "^### Évaluations, études et textes officiels$",
+              "^### Lectures complémentaires et vulgarisation scientifique$",
               "sans disposer du même niveau d'autorité probante"
             ],
             "mustNotMatchRegex": [
@@ -3264,9 +3314,9 @@
           {
             "file": "content/en/fiches/yoga.md",
             "mustMatchRegex": [
-              "^## (?:6\\.\\s+)?Official sources, primary literature, and science popularization$",
-              "^### Official health authorities and primary scientific literature$",
-              "^### Reliable science popularization and knowledge summaries$",
+              "^## (?:6\\.\\s+)?Sources and further reading$",
+              "^### Evidence reviews, studies and official documents$",
+              "^### Further reading and science communication$",
               "without carrying the same evidentiary authority as official health bodies"
             ],
             "mustNotMatchRegex": [
@@ -3277,9 +3327,9 @@
           {
             "file": "content/en/fiches/meditation.md",
             "mustMatchRegex": [
-              "^## (?:6\\.\\s+)?Official sources, primary literature, and science popularization$",
-              "^### Official health authorities and primary scientific literature$",
-              "^### Reliable science popularization and knowledge summaries$",
+              "^## (?:6\\.\\s+)?Sources and further reading$",
+              "^### Evidence reviews, studies and official documents$",
+              "^### Further reading and science communication$",
               "Free Binder",
               "Dérives scolaires"
             ],
@@ -3585,8 +3635,8 @@
           {
             "file": "content/fr/fiches/meditation.md",
             "mustMatchRegex": [
-              "^### Autorités sanitaires officielles et littérature scientifique primaire$",
-              "^### Vulgarisation scientifique fiable et synthèses des connaissances$",
+              "^### Évaluations, études et textes officiels$",
+              "^### Lectures complémentaires et vulgarisation scientifique$",
               "Free Binder",
               "medium\\.com/@freebinder",
               "Dérives scolaires",
@@ -3666,8 +3716,8 @@
           {
             "file": "content/fr/dossiers/perinatalite-petite-enfance.md",
             "mustMatchRegex": [
-              "fièvre chez un nouveau-né",
-              "15|112|urgences"
+              "15|112|urgences",
+              "fièvre chez un nourrisson de moins de trois mois.*urgence"
             ]
           }
         ],
@@ -3765,7 +3815,7 @@
           "44070/98"
         ],
         "requiredClinicalNuances": [
-          "aucun essai clinique de phase III ni AMM en oncologie",
+          "aucun bénéfice démontré en phase III ni AMM en oncologie",
           "risque critique de perte de chance / ne pas interrompre un traitement anticancéreux"
         ],
         "mustNotClaim": [
@@ -3847,7 +3897,7 @@
           "16125589"
         ],
         "requiredClinicalNuances": [
-          "no efficacy beyond placebo",
+          "no consistent specific benefit, mixed anxiety findings and no justification for replacing care",
           "life-threatening loss of chance in bacterial pneumonia requiring urgent medical care"
         ],
         "mustNotClaim": [
@@ -4029,7 +4079,7 @@
         ],
         "requiredClinicalNuances": [
           "hybrid plausibility P2 (standard relaxation/breathing P3 vs speculative Caycedian phronic consciousness P0-P1)",
-          "Inserm (2020/2021): zero scientific validation steps completed, 0 Cochrane reviews, unassessed safety",
+          "Inserm found insufficient evidence to establish specific efficacy or safety. Later pilot results require caution given attrition",
           "HAS does not recommend for any specific disease (R.66 tinnitus); SOPHROCARE negative on primary VO2max endpoint (p = 0.91)",
           "unprotected title in France, resistance training outperformed sophrology in fibromyalgia, MIVILUDES school/false-memory alerts"
         ],
@@ -4115,7 +4165,7 @@
         ],
         "requiredClinicalNuances": [
           "P0 vitalisme et forces insuffisantes pour déformer les fascias denses (Chaudhry 2008)",
-          "4 articles PubMed sur la MDB et 0 ECR contre simulacre / 0 revue Cochrane",
+          "corpus restreint et daté, aucune démonstration clinique propre à la méthode Danis Bois",
           "distinction avec le relâchement myofascial conventionnel (MFR)",
           "risque d'aggravation en allodynie et perte de chance face à la rééducation active"
         ],
@@ -4202,7 +4252,7 @@
         "requiredClinicalNuances": [
           "foyers de Hamer = artefacts annulaires de détecteur de scanner (ring artifacts)",
           "0 essai clinique (Inserm 2011) et théorie infalsifiable",
-          "surmortalité majeure par refus de soins oncologiques (Johnson 2018 : HR 2,50 / 5,68 sein / 2,08)",
+          "distinguer substitution (HR 2,50, sein 5,68) et recours complémentaire (HR 2,08 puis 1,39 après prise en compte des refus ou délais), associations observationnelles",
           "condamnation pénale de Hamer (2004) et délit de provocation à l'abandon de soins (art. 223-1-2)"
         ],
         "mustNotClaim": [
@@ -4291,7 +4341,7 @@
         "requiredClinicalNuances": [
           "P0 plausibility and 0 clinical trials in MEDLINE/Cochrane CENTRAL/ClinicalTrials.gov (Inserm 2011)",
           "Hamer foci are CT detector ring artifacts",
-          "Johnson 2018 excess cancer mortality (HR 2.50 overall, 5.68 breast, 2.08 JAMA Oncol)",
+          "Johnson 2018 observational estimates for substitution (HR 2.50 overall, 5.68 breast) versus complementary use (HR 2.08, then 1.39 after including refusal or delay)",
           "Hamer 2004 conviction and French Penal Code Art. 223-1-2 (Law 2024-420)"
         ],
         "mustNotClaim": [

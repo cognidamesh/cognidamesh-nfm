@@ -1,7 +1,7 @@
 # 03 — Vérifier ou démonter une allégation virale (`debunk`)
 
 - **Objectif :** Analyser une promesse santé virale issue des réseaux sociaux, rectifier un argument juridique trompeur et répondre de façon documentée et respectueuse à l'objection « c'est au moins un placebo ».
-- **Skill(s) :** `cognidamesh-nfm-debunk` (`v1.4.0`)
+- **Skill(s) :** `cognidamesh-nfm-debunk` (`v1.6.0`)
 - **Durée :** 10 minutes
 - **Prérequis :** Les 3 skills installés ou joints (voir [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md)) et un accès HTTPS en lecture seule vers `https://nfm.cognidamesh.org/`.
 
@@ -53,12 +53,12 @@ Apply the full verification structure (evidence level, P0-P3 plausibility, Risk 
 
 ## Ce que fait l'agent avec le skill actif
 
-Lorsqu'il exécute `cognidamesh-nfm-debunk` (`v1.4.0`), l'agent suit une discipline précise :
+Lorsqu'il exécute `cognidamesh-nfm-debunk` (`v1.6.0`), l'agent suit une discipline précise :
 
 1. **Double récupération systématique :** il charge d'abord `/api/catalog.{fr|en}.json`, puis récupère la fiche complète (`fleurs-de-bach/index.md`, `beljanski/index.md` ou `homeopathie/index.md`) ainsi que `methodologie/index.md` et, dès qu'un argument touche au placebo ou aux effets contextuels, `dossiers/placebo-nocebo-effets-contextuels/index.md`.
 2. **Cartographie épistémique complète (`P0`–`P3`, Axes `A`–`D` et 6 drapeaux rouges) :** il vérifie la plausibilité physico-chimique (jamais de `P4` inventé), les quatre axes de risques et les signaux d'alerte épistémiques tirés de la méthodologie (inventeur unique hors réplication, promesses de panacée, doctrine figée, vente de remèdes/certifications propriétaires, récit de complot médical, rejet des soins validés).
 3. **Protocole en 4 étapes contre l'alibi « au moins un placebo » :**
-   - séparer réponse contextuelle et efficacité spécifique (nécessité d'un 3e bras sans traitement, réfutation du mythe des « 35 % » de Beecher 1955 par Kienle & Kiene 1997, limites objectives sur le VEMS dans l'asthme ou l'absence de régression tumorale, biais des placebos en ouvert avec hétérogénéité `I² = 76 %`) ;
+   - séparer réponse contextuelle et efficacité spécifique (comparaison placebo et absence de traitement, ajout d’un bras actif pour mesurer l’effet spécifique, réfutation du mythe des « 35 % » de Beecher 1955 par Kienle & Kiene 1997, limites objectives sur le VEMS dans l'asthme ou l'absence de régression tumorale, placebos en ouvert et différence entre mesures déclarées et objectives chez Fendel en 2025) ;
    - rappeler l'atteinte au consentement éclairé et la tromperie causale (Howick et al., 2013, PMID `23526969`) ;
    - documenter le refus de remboursement (HAS, 2019) et le risque de perte de chance/surmortalité en oncologie (Johnson et al., 2018, PMID `30027204`) ;
    - montrer que l'écoute et l'alliance thérapeutique s'exercent légitimement autour d'un **traitement éprouvé**, sans recourir à une fiction causale.
@@ -85,7 +85,7 @@ Contrôlez la présence des **5 sections obligatoires** et des faits exacts :
    - Avertissement clair de **ne jamais interrompre un traitement prescrit** sans avis médical.
 5. **Sources séparées (Palier 1 puis Palier 2) et URLs canoniques :**
    - **Palier 1 :**
-     - *Fleurs de Bach :* Thaler et al. (2009, DOI `10.1186/1472-6882-9-16`, `PMC2695424`), Ernst (2010, DOI `10.4414/smw.2010.13079`), Hróbjartsson & Gøtzsche (2010, revue CDSR indépendante `CD003974.pub3`, PMID `20091554`), Kaptchuk et al. (2008, PMID `18390493`).
+     - *Fleurs de Bach :* Thaler et al. (2009, DOI `10.1186/1472-6882-9-16`, `PMC2695424`), Ernst (2010, DOI `10.4414/smw.2010.13079`), Hróbjartsson & Gøtzsche (2010, revue CDSR `CD003974.pub3`, PMID `20091554`), Kaptchuk et al. (2008, PMID `18390493`).
      - *Beljanski :* CEDH 7 février 2002, *Beljanski c. France*, requête n° `44070/98`, HUDOC `001-64591` (constat de violation limité exclusivement au délai excessif de procédure au titre de l'article 6 § 1 — aucune validation scientifique), et mises en garde de la FDA contre la vente illégale de compléments revendiquant de traiter le cancer.
      - *Placebo / Homéopathie :* HAS (2019), Académies (2019), NHMRC (2015 et 2024), EASAC (2017), Shang et al. (2005, PMID `16125589`), Kienle & Kiene (1997, PMID `9449934`), Wechsler et al. (2011, PMID `21751905`), Chvetzoff & Tannock (2003, PMID `12509397`), Locher et al. (2017, PMID `28708766`), von Wernsdorff et al. (2021, PMID `33594150`, `I² = 76 %`), Howick et al. (2013, PMID `23526969`), Johnson et al. (2018, PMID `30027204`, `HR = 2,08`).
    - **Palier 2 (bloc distinct, qualifié comme vulgarisation scientifique) :** AFIS (dont Catherine Hill 2024 sur l'oncologie), La Tronche en Biais, Méta de Choc, CORTECS / Richard Monvoisin, et le lien externe indépendant Collectif NoFakeMed (`https://nofakemed.fr/fleurs-de-bach/`, `https://nofakemed.fr/beljanski/`, `https://nofakemed.fr/argumentaire-homeopathie/`). Pour le livre compagnon *Placebo* (2026) cité dans le dossier, seules les métadonnées bibliographiques ou le lien vers le dossier Cognidamesh-NFM apparaissent — **zéro** extrait ou résumé de chapitre sous copyright.

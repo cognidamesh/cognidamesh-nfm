@@ -4,8 +4,10 @@ slug: "emdr"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
-summary: "Psychothérapie validée dans le trouble de stress post-traumatique ; le rôle spécifique des mouvements oculaires reste débattu et les usages hors trauma manquent de preuves."
-updated: "2026-12-12"
+summary: "L’EMDR fait partie des psychothérapies recommandées pour le trouble de stress post-traumatique. Les indications varient avec l’âge. Le rôle propre des mouvements oculaires reste débattu."
+claimReviewed: "L’EMDR pratiquée par un clinicien formé réduit les symptômes de stress post-traumatique chez l’adulte."
+evidenceReason: "Le bénéfice concerne le trouble de stress post-traumatique traité selon un protocole évalué."
+updated: "2026-12-14"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 19
@@ -21,7 +23,8 @@ Ce statut favorable ne s'étend pas aux promesses généralistes. Dès que la m�
 
 | Indication ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Trouble de stress post-traumatique chez l'adulte (et chez l'enfant ou l'adolescent en seconde intention) | Preuves établies (indications ciblées) | Recommandée en 1re ligne par l'OMS (2013), la HAS (2007), le NICE (`NG116`, 2018) et soutenue par les méta-analyses (Bisson et al., 2013 ; Lewis et al., 2020 ; Wright et al., 2024), avec une efficacité comparable aux TCC centrées sur le trauma et de nombreuses limites méthodologiques (Cuijpers et al., 2020 ; APA en 2e palier conditionnel 2019/2025 ; preuves pédiatriques faibles). |
+| Trouble de stress post-traumatique de l’adulte | Preuves établies (indications ciblées) | Bénéfice du protocole par rapport à une liste d’attente ou aux soins usuels. L’OMS inclut l’EMDR dans une recommandation conditionnelle (2023). Le NICE distingue les traumatismes liés au combat. |
+| TSPT chez l’enfant ou l’adolescent | Preuves établies (indications ciblées) | L’OMS recommande fortement un ensemble d’options incluant l’EMDR. Le NICE la réserve aux 7–17 ans plus de trois mois après le traumatisme en l’absence de réponse ou d’engagement dans une TCC centrée sur celui-ci. |
 | Phobies simples, dépression isolée, douleurs chroniques, troubles somatiques | Preuves limitées ou contradictoires / Absence de preuve d'efficacité spécifique | Données cliniques insuffisantes ou trop hétérogènes pour recommander la méthode en première intention. |
 | « Traumas transgénérationnels », « EMDR quantique », soins par coachs non cliniciens | Réfuté scientifiquement ou risque majeur | Concepts sans appui empirique exposant à des dérives commerciales et à l'induction de faux souvenirs. |
 
@@ -52,7 +55,7 @@ Les essais contrôlés randomisés et revues systématiques disponibles confirme
 - **Revue Cochrane (Bisson et al., 2013, `CD003388.pub4`) :** portant sur 70 études et 4 761 adultes souffrant de TSPT chronique, cette méta-analyse conclut que les TCC individuelles centrées sur le trauma (différence moyenne standardisée SMD = −1,62, IC 95 % −2,03 à −1,21 sur 28 études, n = 1 256) et l'EMDR (SMD = −1,17, IC 95 % −2,04 à −0,30 sur 6 études, n = 183) réduisent nettement les symptômes évalués par un clinicien face à la liste d'attente ou aux soins usuels. Les auteurs soulignent toutefois un niveau de preuve GRADE jugé très faible en raison de petits effectifs dans le sous-groupe EMDR, d'une forte hétérogénéité et de risques de biais élevés ou incertains, ainsi que d'un taux d'abandon plus élevé dans les groupes actifs.
 - **Méta-analyses récentes chez l'adulte et évaluation hors TSPT :** la mise à jour méthodologique de l'équipe de Bisson (**Lewis et al., 2020, `PMID 32284821`**, 114 ECR, `n = 8 171`, approche GRADE) confirme l'EMDR et les TCC centrées sur le traumatisme (CPT, CT, PE) comme traitements psychologiques de première ligne du TSPT adulte, tout en rappelant l'impossibilité d'aveugler patients et thérapeutes et l'hétérogénéité du risque de biais entre essais. Une méta-analyse sur données individuelles (**Wright et al., 2024, `PMID 38173121`**, 8 ECR, `n = 346` ; 7 essais éligibles sur 15 n'ayant pu fournir leurs données) ne retrouve aucune différence significative entre l'EMDR et les autres psychothérapies comparées (TCC-T, relaxation, EFT) sur la sévérité du TSPT (`β = -0,24`), la réponse (`β = 0,86`), la rémission (`β = 1,05`) ou le taux d'abandon (`β = -0,25`), avec quelques signaux exploratoires de sévérité post-test plus élevée chez les participants sans emploi et d'abandon plus élevé chez les hommes sous EMDR. Parallèlement, la méta-analyse indépendante de **Cuijpers et al. (2020, `PMID 32043428`**, 76 ECR) montre un effet élevé de l'EMDR face aux contrôles dans le TSPT (`g = 0,93`, IC 95 % `0,67–1,18`), mais assorti d'une forte hétérogénéité (`I² = 72 %`), d'un biais de publication probable et de **seuls 4 essais sur 27 à faible risque de biais** — niveau auquel l'avantage apparent sur les autres thérapies (`g = 0,36`) disparaît ; hors TSPT (phobies, anxiété d'examen, autres troubles mentaux), les données demeurent insuffisantes ou à haut risque de biais.
 - **Données chez l'enfant, l'adolescent et dans les troubles psychiatriques sévères :** chez l'enfant et l'adolescent exposés à un traumatisme, la revue Cochrane de **Gillies et al. (2016, `CD012371`, `PMID 27726123`**, 51 ECR) observe une baisse du risque de TSPT à court terme toutes thérapies confondues (`OR = 0,51`, certitude très faible) sans maintien démontré à long terme, un léger avantage des TCC sur les symptômes à court terme face au regroupement EMDR/thérapies de jeu/soutien (`SMD = -0,24`, certitude modérée, sans écart diagnostique `OR = 0,74`), et ne dispose que de 2 essais EMDR contre contrôle et 2 contre TCC, empêchant toute conclusion propre à l'EMDR pédiatrique. Dans le TSPT pédiatrique, la méta-analyse en réseau de **Xiang et al. (2021, `PMID 34599050`**, 56 ECR, `n = 5 327`) situe l'EMDR au-dessus des groupes témoins en post-traitement et au suivi, mais derrière la CPT, la thérapie comportementale et la TCC individuelle centrée sur le trauma, avec une certitude des preuves majoritairement faible à très faible. Enfin, chez les adultes souffrant de troubles psychiatriques sévères associés à un TSPT, la revue Cochrane de **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** ne s'appuie que sur un unique ECR EMDR face à la liste d'attente (`n = 83`, données asymétriques, `MD = -12,31`, certitude très faible) et face à la TF-CBT (`n = 88`, `MD = -1,69`, certitude très faible), sans hausse détectée d'effets indésirables (`n = 102`, `RR = 0,21`, certitude faible), ce qui reste insuffisant pour conclure.
-- **Recommandations officielles (OMS, HAS, NICE, APA, Inserm) :** les recommandations de l'**Organisation mondiale de la santé (OMS, 2013)** retiennent la TCC centrée sur le trauma et l'EMDR comme interventions psychologiques de première ligne pour le TSPT chez l'adulte et l'enfant. En France, le guide ALD n° 23 de la **Haute Autorité de Santé (HAS, juin 2007, pp. 17–18)** — document clinique non réactualisé depuis sur ce volet — retient également la TCC centrée sur le traumatisme ou l'EMDR comme traitements psychothérapiques de choix de l'état de stress post-traumatique (15 à 20 séances individuelles), tandis que l'**Inserm (2015)** cite l'EMDR comme approche reconnue dans le TSPT lorsqu'elle est délivrée par des professionnels qualifiés. Au Royaume-Uni, le **NICE (`NG116`, 2018)** recommande l'EMDR chez l'adulte présentant un TSPT non lié au combat (en privilégiant la TCC centrée sur le trauma pour les traumatismes militaires) et la propose en option chez les 7 à 17 ans en cas d'échec ou de refus de la TCC centrée sur le trauma. À la différence de l'OMS et du guide américain VA/DoD, les recommandations cliniques de l'**American Psychological Association (APA, 2019, actualisées en février 2025 ; `PMID 31305099`)** placent l'EMDR en **recommandation conditionnelle de second palier**, en retrait des recommandations fortes accordées à la CPT, à l'exposition prolongée et à la TCC centrée sur le trauma, en raison d'une qualité d'essais jugée plus variable.
+- **Recommandations.** L’OMS (2023) retient l’EMDR et les TCC centrées sur le traumatisme. La recommandation est conditionnelle chez l’adulte et forte en pédiatrie pour l’ensemble des options, avec une certitude modérée dans les deux cas. Elle ne hiérarchise pas ces psychothérapies. En France, le guide HAS de 2007 et l’Inserm en 2015 citent l’EMDR pour le TSPT. Le NICE (NG116, §§ 1.6.13 et 1.6.18–19) préconise de la proposer aux adultes plus de trois mois après un traumatisme sans lien avec le combat et de l’envisager entre un et trois mois selon leur préférence. Le critère de deuxième intention concerne les jeunes dans les conditions indiquées au tableau. L’American Psychological Association (2019, `PMID 31305099`) formule une recommandation conditionnelle pour l’EMDR.
 
 ### Effets spécifiques et effets contextuels
 
@@ -60,13 +63,15 @@ La comparaison directe avec les TCC centrées sur le trauma ne montre pas de sup
 
 ### Repères épistémiques
 
-- **Faits établis :** l'EMDR réduit les symptômes du TSPT par rapport à l'absence de prise en charge structurée, avec des résultats proches des TCC centrées sur le trauma dans les recommandations de l'OMS et du NICE.
+- **Faits établis.** L’EMDR réduit les symptômes du TSPT comparativement à une liste d’attente ou aux soins usuels. Un bénéfice sur le TSPT ne permet pas de conclure à un effet sur une maladie associée.
 - **Inférences :** la composante active principale tient très probablement à l'exposition imaginaire sécurisée et à la charge en mémoire de travail plutôt qu'à une propriété neurologique singulière du balayage oculaire.
 - **Ce qui reste inconnu :** la part exacte attribuable aux stimulations bilatérales face à une exposition appariée sur de très grands essais rigoureusement contrôlés, et l'intérêt clinique réel hors du TSPT.
 
 ## Risques documentés, pertes de chance et vigilance
 
-Bien conduite par un professionnel de santé mentale dans le cadre d'un TSPT identifié, l'EMDR présente un profil de risque faible à modéré. Des réactions émotionnelles aiguës, une fatigue intense, des cauchemars ou une hausse transitoire de l'anxiété surviennent parfois après les séances, ce qui exige un repérage clinique attentif chez les patients présentant des troubles dissociatifs ou psychiatriques sévères. Sur ce point, le guide ALD de la **HAS (juin 2007, pp. 17–18)** précise explicitement que **« l'EMDR est contre-indiquée en cas de pathologie psychotique »**, et la revue Cochrane de **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** souligne que les données disponibles sur les troubles psychiatriques sévères associés à un TSPT reposent sur un seul essai de très faible certitude, insuffisant pour établir efficacité ou tolérance comparative.
+Bien conduite par un professionnel de santé mentale dans le cadre d'un TSPT identifié, l'EMDR présente un profil de risque faible à modéré. Des réactions émotionnelles aiguës, une fatigue intense, des cauchemars ou une hausse transitoire de l'anxiété surviennent parfois après les séances, ce qui exige un repérage clinique attentif chez les patients présentant des troubles dissociatifs ou psychiatriques sévères. Sur ce point, le guide ALD de la **HAS (juin 2007, pp. 17–18)** précise explicitement que **« l'EMDR est contre-indiquée en cas de pathologie psychotique »**, et la revue Cochrane de **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** souligne que les données alors disponibles sur les troubles psychiatriques sévères associés à un TSPT reposent sur un seul essai de très faible certitude, insuffisant pour établir efficacité ou tolérance comparative.
+
+**TSPT associé à un trouble psychotique.** La réserve du guide de 2007 et le bilan de 2017 précèdent la synthèse de Mason et coll. (2026) sur les thérapies centrées sur le traumatisme et l’essai RE.PROCESS (Burger et coll., 2026). À six mois, l’EMDR a davantage réduit les symptômes de TSPT qu’une liste d’attente (différence ajustée de −11,74 points sur l’échelle CAPS-5, IC à 95 % de −18,04 à −5,44). L’essai n’a pas montré de bénéfice sur la psychose elle-même. Ces résultats en milieu spécialisé demandent confirmation et une évaluation clinique individuelle de la tolérance.
 
 Le danger augmente fortement dès que l'intervention sort du cadre médical ou psychologique réglementé. Un accompagnement centré à tort sur l'EMDR peut retarder la mise en place d'un traitement pharmacologique ou d'une prise en charge spécialisée lors d'une dépression majeure, d'un trouble bipolaire ou d'une psychose.
 
@@ -74,9 +79,11 @@ Un autre risque documenté concerne l'emprise relationnelle et la création de *
 
 Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement des yeux comme une technique instantanée effaçant toute souffrance, ou qui associent l'EMDR à des notions ésotériques (« mémoires cellulaires », « physique quantique »).
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l’éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - Bisson JI, Roberts NP, Andrew M, Cooper R, Lewis C. *Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults*. Cochrane Database of Systematic Reviews 2013, Issue 12, `CD003388.pub4`. PMID : `24338345`. DOI : `10.1002/14651858.CD003388.pub4`. [Résumé Cochrane](https://www.cochrane.org/evidence/CD003388_psychological-therapies-chronic-post-traumatic-stress-disorder-ptsd-adults).
 - Wright SL, Karyotaki E, Cuijpers P, Bisson J, Papola D, Witteveen A, et al. *EMDR v. other psychological therapies for PTSD: a systematic review and individual participant data meta-analysis*. *Psychol Med* 2024;54(8):1580-1588. PMID : `38173121`. DOI : `10.1017/S0033291723003446`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/38173121/).
@@ -91,12 +98,28 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 - National Institute for Health and Care Excellence (NICE). *Post-traumatic stress disorder (`NG116`)*, 2018. [Recommandations NICE](https://www.nice.org.uk/guidance/ng116/chapter/recommendations).
 - Organisation mondiale de la santé (OMS). *Guidelines for the management of conditions that are specifically related to stress*, 2013. [Publication OMS](https://www.who.int/publications/i/item/guidelines-for-the-management-of-conditions-that-are-specifically-related-to-stress).
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose* (volet relatif à l'EMDR et aux psychothérapies encadrées), 2015. [Rapport Inserm](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
+- Mason et coll. (2026). *The effectiveness and tolerability of trauma-focused interventions for trauma symptoms in individuals who have psychosis: A systematic review and meta-analysis.* ([PMID 42284952](https://pubmed.ncbi.nlm.nih.gov/42284952/), DOI `10.1016/j.schres.2026.06.008`).
+- Burger et coll. (2026). *Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial.* ([PMID 43000852](https://pubmed.ncbi.nlm.nih.gov/43000852/), DOI `10.1017/S0033291726106291`).
+- [OMS, interventions psychologiques pour le TSPT de l’adulte (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---adults).
+- [OMS, interventions psychologiques pour le TSPT des enfants et adolescents (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---children-and-adolescents).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Nicolas Gauvrit, [*L'EMDR : ça marche... même si on ne bouge pas les yeux !*](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux) (2008) ; Jacques Van Rillaer, [*L'impact psychologique des traumatismes et son traitement*](https://www.afis.org/L-impact-psychologique-des-traumatismes-et-son-traitement) (2011) ; Céline Paeye et Hugues Delmas, [*La PNL et les mouvements oculaires*](https://www.afis.org/La-programmation-neuro-linguistique-et-les-mouvements-oculaires) (2024) ; [*L'évaluation des psychothérapies et les dérives psychothérapeutiques*](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques) (2013).
-- **La Tronche en Biais :** Thomas C. Durand, [*Que vaut vraiment l'EMDR ? [PSNC]*](https://www.youtube.com/watch?v=A2dtPkT1qKg) (2024).
-- **CORTECS / Richard Monvoisin :** Brigitte Axelrad, [*Impacts de la psycho-pop*](https://cortecs.org/la-zetetique/psychologie-impacts-de-la-psycho-pop-par-brigitte-axelrad/) (2011) ; Richard Monvoisin, [*Best of dossiers étudiants mai 2023*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-mai-2023/) (2023).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/emdr/)
+- **CN2R** · FR — [Déroulement des séances. Le parallèle avec le sommeil paradoxal reste hypothétique](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
+- **Inserm, Canal Détox** · FR — [EMDR et stress post-traumatique](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- AFIS · FR — [L'EMDR : ça marche... même si on ne bouge pas les yeux ! (2008)](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux).
+
+**Méthode et notes de lecture**
+
+- AFIS · FR — [L'évaluation des psychothérapies et les dérives psychothérapeutiques](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques).

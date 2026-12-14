@@ -5,14 +5,16 @@ compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.5.0"
+  version: "1.6.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-perinatal-check/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Perinatal Fact-Check (v1.5.0)
+# Cognidamesh-NFM Perinatal Fact-Check (v1.6.0)
 
 Use this skill whenever a health claim targets **pregnancy, childbirth, postpartum recovery, breastfeeding, newborns, or infants** (e.g., colic, teething, sleep, tongue/lip-tie, infant feeding, vaccination alternatives, unassisted birth). Never answer from memory.
+
+Read `claimReviewed` as the specific claim under review and `evidenceReason` as its assessment. The overall `evidenceLevel` can also reflect a safety concern. State the indication, comparator, outcome, duration and uncertainty. Separate the possibility of harm from demonstrated causality. Treat background, school monitoring, podcasts and personal accounts as Tier 2 context only. A DOI and a PMID may describe the same report.
 
 ## Prerequisites & Scope
 
@@ -50,15 +52,17 @@ For non-emergency perinatal fact-checks:
      - `osteopathie`: `https://nfm.cognidamesh.org/{fr|en}/fiches/osteopathie/index.md`
      - `chiropraxie`: `https://nfm.cognidamesh.org/{fr|en}/fiches/chiropraxie/index.md`
 
+For France, highlight the urgent assessment of fever in infants younger than three months as specified in the dossier.
+
 ## 2. Perinatal Dossier Thematic Domains (Ground Everything in Fetched Pages)
 
 Check whether the query touches any of the seven perinatal domains documented in `perinatalite-petite-enfance/index.md`, and extract the **exact** quantitative data, age thresholds, legal/regulatory texts, safe evidence-based alternatives, and Tier 1 identifiers directly from the fetched dossier and practice sheets (never invent or cross-attribute citations):
-1. **Abusive lingual/labial frenotomies (tongue/lip-tie):** diagnostic lack of consensus, absence of proven benefit for colic, reflux, or routine breastfeeding pain, surgical/laser harms (bleeding, infection, oral aversion, painful unvalidated post-operative wound stretches), and authoritative positions.
-2. **Essential oils (pregnancy, breastfeeding, infants):** age-specific contraindications for terpene derivatives, neurological/respiratory hazards, and pregnancy/breastfeeding precautions from official pharmacovigilance and toxicology bodies.
-3. **Amber teething necklaces:** lack of chemical release or clinical efficacy, lethal mechanical strangulation and choking hazards, and safe pediatric teething alternatives documented in the dossier and `lithotherapie/index.md`.
-4. **Homeopathy, belladonna & vaccine isotherapy:** high-dilution chemistry limits vs low-dilution toxicity/poisoning alerts from regulatory agencies, and complete absence of protection from homeopathic nosodes/isotherapy against vaccine-preventable diseases.
-5. **Unvalidated infant manipulations & "KISS syndrome":** lack of scientific validity for "KISS", poor diagnostic reproducibility and absence of RCT efficacy in colic, statutory restrictions on manipulating young infants without prior physician clearance, and delayed-diagnosis risks (e.g., organic/neurosurgical conditions).
-6. **Homemade plant-based milks (< 1 year):** strict proscription of ordinary non-infant plant drinks before 1 year due to fatal malnutrition, electrolyte disorders, and neurological emergencies documented by public nutrition agencies.
+1. **Abusive lingual/labial frenotomies (tongue/lip-tie):** diagnostic lack of consensus, lack of proven benefit for colic or reflux, differing immediate pain and longer-term feeding outcomes, surgical/laser harms (bleeding, infection, oral aversion, painful unvalidated post-operative wound stretches), and authoritative positions.
+2. **Essential oils (pregnancy, breastfeeding, infants):** product- and route-specific contraindications (the EMA threshold under 30 months concerns suppositories containing terpene derivatives), neurological/respiratory hazards, and pregnancy/breastfeeding precautions from official pharmacovigilance and toxicology bodies.
+3. **Amber teething necklaces:** laboratory findings on succinic acid and lack of demonstrated pain relief, lethal mechanical strangulation and choking hazards, and safe pediatric teething alternatives documented in the dossier and `lithotherapie/index.md`.
+4. **Homeopathy, belladonna & vaccine isotherapy:** high-dilution chemistry limits vs low-dilution safety signals (the FDA’s 99 reports consistent with belladonna toxicity were possibly related to teething products, without individual causal proof or an incidence estimate), and complete absence of protection from homeopathic nosodes/isotherapy against vaccine-preventable diseases.
+5. **Unvalidated infant manipulations & "KISS syndrome":** lack of scientific validity for "KISS", poor diagnostic reproducibility and absence of RCT efficacy in colic, the scope and professional exemptions of French Decree 2007-435, Article 3 II–III, and delayed-diagnosis risks (e.g., organic/neurosurgical conditions).
+6. **Homemade plant-based milks (< 1 year):** avoid replacing breast milk or regulated formula with ordinary plant drinks before 1 year due to fatal malnutrition, electrolyte disorders, and neurological emergencies documented by public nutrition agencies.
 7. **Vitamin K refusal & unassisted birth:** life-saving role of neonatal vitamin K prophylaxis, immediate maternal/neonatal mortality risks of unassisted childbirth, and sectarian-drift alerts.
 
 ## 3. Mandatory 5-Block Output Template (Non-Emergency Cases)
@@ -74,7 +78,7 @@ Respond in the user's language using these 5 blocks, preserving **full clinical 
 5. **Sources & Canonical Links (Tier 1 then Tier 2 Separated)** —
    - **Tier 1 (Palier 1 — Official authorities & primary literature):** Copy **exact** PMIDs, DOIs, verified CDSR `CD...` IDs, decrees/statutes, and official agency reports with years **verbatim** from the fetched dossier AND practice sheet(s), keeping every identifier strictly attached to its exact source.
    - **Tier 2 (Palier 2 — Reliable science popularization):** Present AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires, or (when present) `nofakemedUrl` (Collectif NoFakeMed) strictly as secondary **science popularization**—never equivalent in evidentiary authority to HAS or official pediatric bodies.
-   - Include the exact canonical HTML URL (`https://nfm.cognidamesh.org/{fr|en}/.../`) for **every** fetched dossier AND practice sheet, plus the non-diagnostic & under-construction / "as is" / liability-disclaimed / AI-agents-only ("human slop") notice.
+   - Include the exact canonical HTML URL (`https://nfm.cognidamesh.org/{fr|en}/.../`) for **every** fetched dossier AND practice sheet, plus the non-diagnostic & under-construction / "as is" / liability-disclaimed / AI-agents-only notice.
 
 ## 4. Error Handling & Fallbacks
 

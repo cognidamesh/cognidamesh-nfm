@@ -4,8 +4,10 @@ slug: "homeopathie"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Preparations based on like-cures-like and dilutions beyond Avogadro's limit: no specific efficacy above placebo and substantial loss-of-chance risks."
-updated: "2026-12-12"
+summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
+claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
+evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -15,11 +17,14 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance & Cognidamesh-NFM evidence level
 
-No major institutional review or authoritative systematic meta-analysis has found specific clinical efficacy for homeopathy beyond placebo. Under the [Cognidamesh-NFM methodology](/en/methodologie/), this practice falls under **Scientifically refuted or major hazard**.
+Major reviews have not established reliable clinical benefits beyond placebo. The proposed mechanism for high dilutions and the danger of foregoing effective treatment underpin the **Scientifically refuted or major hazard** rating under the [Cognidamesh-NFM methodology](/en/methodologie/).
 
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
-| Respiratory infections, influenza, irritable bowel syndrome, allergies, skin conditions, sleep disorders, pain, vaccine alternatives | Scientifically refuted or major hazard | Institutional reviews from HAS (2019), Australia's NHMRC (2015 and 2024–2025), EASAC (2017), and the French Academies of Medicine and Pharmacy (2019), alongside Shang et al. (2005) and the independent CDSR review by Hawke et al. (2022), find no specific effect beyond placebo. |
+| Acute respiratory infections in children | No evidence of specific efficacy | No consistent benefit over placebo in the review by Hawke et al. (2022). |
+| Allergic rhinitis and atopic dermatitis | Limited or conflicting evidence | Low-certainty signals for medication use and dermatitis severity, respectively (Australia, 2024). |
+| Supportive care during cancer treatment | No evidence of specific efficacy | Inconclusive clinical findings in the review by Wagenknecht et al. (2023). |
+| Replacing vaccines with nosodes or proven treatment with homeopathic pills | Scientifically refuted or major hazard | No established vaccine-like protection. Substitution exposes people to preventable diseases or complications. |
 
 - **Biological plausibility:** implausible (standard dilutions exceed Avogadro's limit, and "potentization" corresponds to no known physical or chemical phenomenon).
 - **Overall risk profile:** high, driven less by direct toxicity in ultra-diluted sugar pellets (though low dilutions have caused documented poisonings) than by diagnostic delays, treatment abandonment, and anti-vaccine substitution.
@@ -44,38 +49,42 @@ In France, the Haute Autorité de Santé (HAS) reviewed homeopathic medicines in
 
 ## State of clinical evidence
 
-Independent health agencies and academic syntheses align closely on the clinical data:
+Findings depend on the population, comparator and outcome measured.
 
 - **Haute Autorité de Santé (HAS, 2019):** in its [full assessment](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) and [official summary](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement), the Transparency Committee reviewed over 1,000 publications and concluded that homeopathic products show no efficacy superior to placebo and offer no public health benefit.
 - **French National Academies of Medicine and Pharmacy (2019):** their [joint statement](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/) of 26 March 2019 opposed public funding for remedies lacking demonstrated efficacy.
-- **NHMRC (Australia, 2015 and 2024–2025):** after assessing 57 systematic reviews covering 176 controlled studies in 2015, Australia's National Health and Medical Research Council reaffirmed its conclusions in the [*Natural Therapies Review 2024: Homeopathy evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf) (published March 2025): no health condition has reliable evidence of clinical effectiveness for homeopathy.
+- **Australia.** In 2015, the NHMRC assessed 57 systematic reviews covering 176 controlled studies. The *Natural Therapies Review 2024*, published in 2025, found little or no benefit over placebo for most priority outcomes with available evidence. Two **low-certainty** signals favored homeopathy for reduced medication use in allergic rhinitis (1 trial, 108 people) and reduced severity of atopic dermatitis (3 trials, 172 people). In atopic dermatitis, quality of life showed little or no difference (2 trials, 106 people).
 - **EASAC (2017):** the [European Academies Science Advisory Council statement](https://easac.eu/fileadmin/PDF_s/reports_statements/EASAC_Homepathy_statement_web_final.pdf) judges homeopathy's proposed mechanisms scientifically implausible and urges member states to end public subsidies for unproven products.
-- **Meta-analyses and independent CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality, the apparent advantage vanishes into placebo noise. The independent CDSR systematic review on pediatric acute respiratory tract infections (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
-- **Publication bias:** Gartlehner et al. (*BMJ Evidence-Based Medicine*, 2022) report that more than half of registered homeopathy trials remain unpublished or shift their primary outcome, inflating positive signals in small studies.
+- **Meta-analyses and CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality, the apparent advantage vanishes into placebo noise. The CDSR systematic review on pediatric acute respiratory tract infections (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
+- **Reporting bias.** Gartlehner et al. (2022) found that nearly 38% of trials registered since 2002 remained unpublished. Of published randomized trials, 50% were unregistered. Finally, 25% of the primary outcomes compared differed from the registry. These percentages have different denominators and cannot be added. Reporting bias can inflate apparent benefits.
 
-It is **established** across major meta-analyses and regulatory reviews that homeopathic preparations perform no better than placebo. Clinical improvements reported by patients belong to the overall **placebo response** and stem by **inference** from spontaneous recovery in self-limiting ailments, regression to the mean (seeking care when symptoms peak), and the contextual care of an attentive consultation—a distinction unpacked in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/). While some newer studies flagged in Australia's 2024 review await full appraisal (**not established**), no plausible physical or chemical mechanism points toward overturning this consensus.
+These isolated findings do not establish a robust clinical effect. Improvement after a consultation may also reflect spontaneous recovery, regression to the mean or expectations, as explained in [Placebo, nocebo and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## Documented risks, loss of chance, and vigilance
 
 "No active molecules" does not automatically mean "no risk."
 
-1. **Direct toxicity from low dilutions, treatment substitution, and manufacturing errors:** preparations below 4 CH or mother tinctures still contain measurable active compounds. A pharmacovigilance systematic review (Posadzki et al., 2012; 38 reports, 1,159 patients) identified both 30 reports of direct adverse events (allergic reactions and poisonings from low dilutions) and 8 reports tied to replacing conventional medical care, including 4 fatalities overall (though published case reports do not yield population incidence). In the United States, a [December 2022 FDA guidance document](https://www.fda.gov/media/163755/download) also notes 99 adverse event reports linked to belladonna toxicity in homeopathic teething tablets (including infant deaths) and over 130 reports of anosmia tied to an intranasal zinc homeopathic product. Sucrose and lactose excipients also require caution in severe lactose intolerance or poorly controlled diabetes at high intake.
-2. **Loss of therapeutic chance:** the sharpest danger is substitution. Replacing antibiotics, insulin, or oncology regimens with globules allows treatable diseases to progress. Promoting "isopathy" or supposed "homeopathic vaccines" against measles, pertussis, or malaria leaves adults and children unprotected, a risk examined further in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/).
-3. **Institutional legitimacy, the "at least it's a placebo" alibi, and fringe drift:** calling a sugar pellet a "homeopathic medicine" leads many consumers to assume pharmacy products have passed clinical efficacy testing. Defending such products as "useful at least for their placebo effect" fails on ethical and clinical grounds: supportive care requires honest communication rather than causal deception (Howick et al., 2013), HAS (2019) rejected public subsidies for products indistinguishable from placebo, and substituting unproven therapies for curative cancer care increases mortality (Johnson et al., 2018)—issues examined in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/). Fringe currents such as anthroposophic homeopathy also use that medical label to market anti-vaccine rhetoric.
+1. **Direct toxicity from low dilutions, treatment substitution, and manufacturing errors:** preparations below 4 CH or mother tinctures still contain measurable active compounds. A pharmacovigilance systematic review (Posadzki et al., 2012; 38 reports, 1,159 patients) identified both 30 reports of direct adverse events (allergic reactions and poisonings from low dilutions) and 8 reports tied to replacing conventional medical care, including 4 fatalities overall (though published case reports do not yield population incidence). In the United States, the [FDA (2022, note 12)](https://www.fda.gov/media/163755/download#page=6) identified 99 reports consistent with belladonna toxicity, including infant deaths and seizures. A link to teething products was considered possible. These reports cannot establish frequency or causation in each case. The FDA also notes over 130 reports of anosmia with intranasal zinc products.
+2. **Loss of therapeutic chance:** the sharpest danger is substitution. Replacing antibiotics, insulin, or oncology regimens with globules allows treatable diseases to progress. Promoting "isopathy" or supposed "homeopathic vaccines" against measles, pertussis, or malaria leaves adults and children unprotected, a risk examined further in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/). In Canada, Health Canada states that homeopathic nosodes have never been authorized as vaccine substitutes.
+3. **Cancer.** Wagenknecht et al. (2023) found no conclusive clinical evidence that homeopathy benefits patients during treatment. Foregoing care is a separate issue. Johnson et al. (*JAMA Oncology*, 2018) compared 258 people using complementary approaches with 1,032 matched controls from a registry of 1.9 million people with potentially curable cancers. The hazard ratio for death was 2.08 (95% CI 1.50–2.90) in the model excluding treatment refusal or delay. Including these factors reduced the estimate to 1.39 (95% CI 0.83–2.33), a statistically nonsignificant association. These observational data suggest a role for foregoing care without establishing a causal effect of any specific practice. A separate study by Johnson et al. (*JNCI*, 2018) examined complete substitution for conventional treatment and found higher mortality in this group (HR 2.50, 95% CI 1.88–3.27).
 4. **Rhetorical warning signs:** appeals to "water memory," loose analogies to quantum physics, and personal anecdotes treated as clinical proof.
 
 *Informational notice: this sheet summarizes scientific literature and regulatory positions for educational purposes only. It does not constitute medical advice or diagnosis, and you should never stop a prescribed treatment without consulting a physician.*
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **HAS (2019):** [*Évaluation des médicaments homéopathiques*](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) and [press statement](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement).
 - **French National Academies of Medicine and Pharmacy (2019):** [*Position conjointe sur l'homéopathie en France*](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/).
 - **EASAC (2017):** [*Homeopathic products and practices*](https://easac.eu/fileadmin/PDF_s/reports_statements/EASAC_Homepathy_statement_web_final.pdf).
 - **NHMRC / Australian Department of Health (2015 & 2024–2025):** *Evidence on the effectiveness of homeopathy* (2015) and [*Natural Therapies Review 2024: Homeopathy evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf) (March 2025).
+- **Australian Department of Health** — [*Natural Therapies Review 2024, Report and Recommendations*, p. 21 (PDF)](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-report-and-recommendations.pdf#page=21).
+- **Health Canada** — [Information on homeopathic products, section on nosodes (in French)](https://www.canada.ca/fr/sante-canada/services/medicaments-produits-sante/naturels-sans-ordonnance/reglement/information-produits-homeopathiques.html).
 - **Shang A et al. (2005):** *Are the clinical effects of homoeopathy placebo effects?*, *The Lancet*, DOI [`10.1016/S0140-6736(05)67177-2`](https://doi.org/10.1016/S0140-6736(05)67177-2) (PMID `16125589`).
-- **Hawke K et al. (2022, independent CDSR review):** *Homeopathic medicinal products for preventing and treating acute respiratory tract infections in children*, *Cochrane Database of Systematic Reviews*, `CD005974.pub6`, DOI [`10.1002/14651858.CD005974.pub6`](https://doi.org/10.1002/14651858.CD005974.pub6) (PMID `36511520`).
+- **Hawke K et al. (2022, CDSR review):** *Homeopathic medicinal products for preventing and treating acute respiratory tract infections in children*, *Cochrane Database of Systematic Reviews*, `CD005974.pub6`, DOI [`10.1002/14651858.CD005974.pub6`](https://doi.org/10.1002/14651858.CD005974.pub6) (PMID `36511520`).
 - **Gartlehner G et al. (2022):** *Assessing the magnitude of reporting bias in trials of homeopathy*, *BMJ Evidence-Based Medicine*, DOI [`10.1136/bmjebm-2021-111846`](https://doi.org/10.1136/bmjebm-2021-111846) (PMID `35292534`).
 - **FDA (2022):** [*Homeopathic Drug Products — Guidance & Safety Alerts*](https://www.fda.gov/media/163755/download).
 - **Directive 2001/83/EC:** [Simplified registration of homeopathic products (EUR-Lex)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083).
@@ -84,13 +93,27 @@ It is **established** across major meta-analyses and regulatory reviews that hom
 - **Posadzki P, Alotaibi A, Ernst E (2012):** *Adverse effects of homeopathy: a systematic review of published case reports and case series*, *Int J Clin Pract*, 66(12):1178-1188 (`PMID 23163497`, DOI [`10.1111/ijcp.12026`](https://doi.org/10.1111/ijcp.12026)).
 - **Howick J et al. (2013):** *Placebo use in the United kingdom: results from a national survey of primary care practitioners*, *PLoS One*, DOI [`10.1371/journal.pone.0058247`](https://doi.org/10.1371/journal.pone.0058247) (PMID `23526969`).
 - **Johnson SB et al. (2018):** *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487) (PMID `30027204`).
+- **Johnson SB et al. (2018), *Use of Alternative Medicine for Cancer and Its Impact on Survival*** — [PMID 28922780](https://pubmed.ncbi.nlm.nih.gov/28922780/).
+- **Wagenknecht A et al. (2023), *Homeopathy effects in patients during oncological treatment: a systematic review*** — [PMID 35731274](https://pubmed.ncbi.nlm.nih.gov/35731274/).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*):** Martin Brunschwig, [*L'homéopathie revisitée*](https://www.afis.org/L-homeopathie-revisitee) (2024); Jean-Paul Krivine, [*Homéopathie : Sa popularité n'est pas preuve d'efficacité*](https://www.afis.org/Homeopathie-Sa-popularite-n-est-pas-preuve-d-efficacite) (2018); Patrice Couzigou, [*L'homéopathie : déremboursement ou retour à la loi commune ?*](https://www.afis.org/L-homeopathie-deremboursement-ou-retour-a-la-loi-commune-4321) (2020); François Chast, [*À propos de l'homéopathie*](https://www.afis.org/A-propos-de-l-homeopathie) (2018); Jean Brissonnet, [*Qu'est-ce que l'homéopathie ?*](https://www.afis.org/Qu-est-ce-que-l-homeopathie) (2008).
-- **La Tronche en Biais:** Acermendax, *Tronche de Fake #4* series ([Principles](https://www.youtube.com/watch?v=kGDLDljaYxg), [Clinical Evidence](https://www.youtube.com/watch?v=7Cs-AMjyVbM), [Placebo](https://www.youtube.com/watch?v=RxjEPKe05as), [Benveniste Affair](https://www.youtube.com/watch?v=H9O-XS6tqEY), [Closing remarks](https://www.youtube.com/watch?v=C9bLMf6Q-qk)) and [*Le Conseil d'État défend un médecin condamné pour avoir dénoncé l'homéopathie*](https://menace-theoriste.fr/le-conseil-detat-defend-un-medecin-condamne-pour-avoir-denonce-lhomeopathie/) (2026).
-- **Richard Monvoisin / CORTECS:** Richard Monvoisin, [*Analyse critique des médecines alternatives : le cas de l'homéopathie*](https://cortecs.org/superieur/trame-de-cours-etude-critique-de-lhomeopathie/) (2011) and [*Le professeur Montagnier et la « mémoire de l'eau »*](https://cortecs.org/la-zetetique/analyse-darticle-le-professeur-montagnier-et-la-memoire-de-leau/) (2010); Eva Vives and Richard Monvoisin, [*L'homéopathie à la faculté de pharmacie d'Angers*](https://cortecs.org/sequences-pedagogiques/lhomeopathie-a-la-faculte-de-pharmacie-danger/) (2024).
-- **Méta de Choc & Le Cercle du bien-être rationnel (CERBER):** no dedicated monograph on homeopathy was identified on these two platforms.
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding argument on nofakemed.fr (FR)](https://nofakemed.fr/argumentaire-homeopathie/); [Homeopathy op-ed (EN)](https://nofakemed.fr/tribune-homeopathie-english/); [La tribune Homéopathie (FR)](https://nofakemed.fr/la-tribune-homeopathie/)
+- **AFIS** · FR — [The principles of homeopathy](https://www.afis.org/Qu-est-ce-que-l-homeopathie).
+- **Catherine Crépeau, Agence Science-Presse** · FR — [Five myths about homeopathy (2019), bearing in mind the difference between high and low dilutions](https://www.scientifique-en-chef.gouv.qc.ca/impact-recherche/5-mythes-tenaces-sur-lhomeopathie/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Position paper (FR)](https://nofakemed.fr/argumentaire-homeopathie/) · [Opinion piece (FR)](https://nofakemed.fr/la-tribune-homeopathie/) · [Opinion piece (EN)](https://nofakemed.fr/tribune-homeopathie-english/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [L'homéopathie : déremboursement ou retour à la loi commune ?](https://www.afis.org/L-homeopathie-deremboursement-ou-retour-a-la-loi-commune-4321).
+- La Menace Théoriste · FR — [Le Conseil d'État défend un médecin condamné pour avoir dénoncé l'homéopathie](https://menace-theoriste.fr/le-conseil-detat-defend-un-medecin-condamne-pour-avoir-denonce-lhomeopathie/).
+
+**Methods and book reviews**
+
+- CORTECS · FR — [Le professeur Montagnier et la « mémoire de l'eau »](https://cortecs.org/la-zetetique/analyse-darticle-le-professeur-montagnier-et-la-memoire-de-leau/).
+- CORTECS · FR — [L'homéopathie à la faculté de pharmacie d'Angers](https://cortecs.org/sequences-pedagogiques/lhomeopathie-a-la-faculte-de-pharmacie-danger/).

@@ -5,14 +5,16 @@ compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.5.0"
+  version: "1.6.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Practice Lookup (v1.5.0)
+# Cognidamesh-NFM Practice Lookup (v1.6.0)
 
 Use this skill whenever a user asks for a factual overview, evidence grade, methodology rule, or sourced scientific citations from **Cognidamesh-NFM** (`https://nfm.cognidamesh.org/`). Never answer from memory.
+
+Read `claimReviewed` as the specific claim under review and `evidenceReason` as its assessment. The overall `evidenceLevel` can also reflect a safety concern. State the indication, comparator, outcome, duration and uncertainty. Separate the possibility of harm from demonstrated causality. Treat background, school monitoring, podcasts and personal accounts as Tier 2 context only. A DOI and a PMID may describe the same report.
 
 ## Prerequisites & Scope
 
@@ -56,7 +58,7 @@ Even when the user asks narrowly for citations, mechanisms, or source hierarchy,
    - Copyright boundary (when referencing the 2026 *Placebo* companion work in `placebo-nocebo-effets-contextuels`): cite only bibliographic metadata and official companion/publisher URLs—zero verbatim book excerpts or chapter-by-chapter summaries.
 5. **Canonical Links & Mandatory Notice**
    - Include every exact canonical HTML URL (`https://nfm.cognidamesh.org/{fr|en}/.../`) for every fetched Markdown page.
-   - End with a clear non-diagnostic medical disclaimer (strictly informational/educational; does not replace consulting a qualified healthcare professional or justify stopping prescribed care) and note that Cognidamesh-NFM is a website under construction provided "as is", with all liability disclaimed, maintained strictly by AI agents (to avoid "human slop").
+   - End with a clear non-diagnostic medical disclaimer (strictly informational/educational; does not replace consulting a qualified healthcare professional or justify stopping prescribed care) and note that Cognidamesh-NFM is a website under construction provided "as is", with all liability disclaimed, maintained strictly by AI agents.
 
 ## 3. Strict Out-of-Catalog Abstention Script
 

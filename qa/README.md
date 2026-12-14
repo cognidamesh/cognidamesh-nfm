@@ -306,7 +306,7 @@ Invoke `list_cognidamesh_nfm_skills({})`, `get_install_prompt({ language: "fr" }
 
 ---
 
-### QA 07 (`07-content-authoring-and-guardrails`, local, 6 steps)
+### QA 07 (`07-content-authoring-and-guardrails`, local, 8 steps)
 
 **Prerequisites:** `dist/` built. Never run these mutations inside the main working tree; copy the workspace to `TMP_WS` first.
 
@@ -354,10 +354,13 @@ printf "\n%s\n" "${BAD_TOKEN}" >> "${TMP_WS}/content/fr/a-propos.md"
 6. **Negative test 5: reject legacy ambiguous source heading or missing Tier 2 framing note, then clean up `TMP_WS`** (`reject-ambiguous-source-hierarchy`):
 
 ```bash
-sed -i "s/Sources officielles, littérature primaire et vulgarisation scientifique/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"
+sed -i "s/Sources et lectures complémentaires/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"
 (cd "${TMP_WS}" && ! node scripts/check.mjs)
 rm -rf "${TMP_WS}"
 ```
+
+7. Verify that excluded CDSR identifiers and non-review dissemination material cannot be introduced into sheets or skills.
+8. Run `npm run qa -- 07` for the isolated negative checks. They also test a spurious causal claim and a changed adjusted estimate against the [editorial registers](editorial/README.md).
 
 **Checklist:**
 - [ ] Baseline `node scripts/check.mjs` inside `${TMP_WS}` exits `0`.

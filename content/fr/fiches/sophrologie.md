@@ -4,8 +4,10 @@ slug: "sophrologie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Méthode de relaxation éclectique sans efficacité spécifique établie (rapport Inserm 2020/2021, 0 revue systématique Cochrane CDSR, essai SOPHROCARE négatif sur la VO2max) ; théorie spéculative, titre non protégé et alertes MIVILUDES."
-updated: "2026-12-10"
+summary: "Des études rapportent un soulagement à court terme, mais l’attribution prévisible des groupes et les pertes de suivi limitent les conclusions. L’effet spécifique de la méthode reste incertain."
+claimReviewed: "La sophrologie possède un effet spécifique démontré sur l’anxiété ou la douleur chronique."
+evidenceReason: "Les essais sur l’anxiété et la douleur isolent mal l’apport propre de la technique."
+updated: "2026-12-14"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 32
@@ -16,11 +18,13 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, la sophrologie relève du niveau **Absence de preuve d'efficacité spécifique**. Sa plausibilité biologique est hybride (**P2**) : les exercices empruntés de respiration lente, de relâchement musculaire et de suggestion calme modulent de façon plausible le stress perçu (**P3**), mais l'édifice théorique propre à Alfonso Caycedo (« conscience sophronique », « énergies » et niveaux de conscience) demeure spéculatif voire ésotérique (**P0–P1**).
 
-L'expertise thématique publiée par l'**Inserm (décembre 2020 / février 2021)** établit que la discipline n'a abordé aucune des étapes d'une validation scientifique rigoureuse, qu'il est impossible d'affirmer ou d'infirmer une efficacité propre, et que la question des effets indésirables reste en suspens. Il n'existe aucune revue systématique Cochrane (CDSR) dédiée, la HAS ne recommande la sophrologie pour traiter aucune pathologie spécifique, et le CNOMK la classe parmi les « méthodes psychologisantes » (octobre 2025). Le risque global est **modéré**, devenant **élevé** en cas de substitution à des soins validés, d'induction de faux souvenirs ou d'intervention non encadrée auprès des mineurs.
+Le rapport de l’**Inserm (2020/2021)** ne permet pas de trancher sur l’efficacité propre de la sophrologie ou sa sécurité. Des améliorations de scores d’anxiété à court terme méritent d’être distinguées de la validation de la théorie de Caycedo. Le risque augmente lorsque les séances remplacent des soins éprouvés.
 
 | Indication ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Gestion du stress, détente, accompagnement de la lombalgie, de la fibromyalgie, des acouphènes ou des cardiopathies congénitales | Absence de preuve d'efficacité spécifique | **Inserm (2020/2021)** : impossible d'affirmer ou d'infirmer une efficacité ; **0 revue systématique Cochrane (CDSR)**. **HAS** (`2019` lombalgie, `2025` fibromyalgie, `2026` acouphènes `R.66`) : données insuffisantes pour recommander spécifiquement (envisagée uniquement en appui multimodal ou pour gérer le stress/anxiété associés par accord d'experts, `R.67.1`). Essai **SOPHROCARE (2026, `N = 200`)** négatif sur son critère principal (`VO2max`, `p = 0,91`). |
+| Anxiété et douleur chronique | Absence de preuve d’efficacité spécifique | Amélioration possible à court terme. L’attribution alternée des groupes dans l’étude sur l’anxiété et les pertes de suivi dans l’étude sur la douleur rendent les résultats fragiles. |
+| Lombalgie, acouphènes | Absence de preuve d’efficacité spécifique | Un soutien pour gérer la détresse associée n’implique pas que la sophrologie traite la cause du symptôme (HAS, 2019 et 2026). |
+| Cardiopathies congénitales | Absence de preuve d’efficacité spécifique | Aucune différence significative sur le critère principal, la VO2max, dans SOPHROCARE (2026, 200 participants, p = 0,91). |
 | Fibromyalgie (douleur, force musculaire, capacité fonctionnelle) | Absence de preuve d'efficacité spécifique | Dans Silva et al. (2019, `N = 60`), l'entraînement physique en résistance est **supérieur à la sophrologie** sur la force et la capacité fonctionnelle (`p < 0,05`), sans avantage de la sophrologie sur la douleur. |
 | « Conscience sophronique / phronique », énergies caycédiennes, substitution aux TCC ou soins médicaux, recherche de traumatismes enfouis, interventions scolaires non encadrées | Réfuté scientifiquement ou risque majeur | Fondements spéculatifs non scientifiques (`P0–P1`) ; classée dans les « méthodes psychologisantes » par le **CNOMK (2025, p. 18/32)** ; **6 mentions** dans le rapport **MIVILUDES 2022–2024** (stages de jeûne, milieu scolaire, induction de faux souvenirs). |
 
@@ -57,16 +61,17 @@ Auprès des professions de santé réglementées, la vigilance ordinale est expl
 - **Inserm (décembre 2020, publié en février 2021, pp. 2, 84, 138–139) :** commandité par la Direction générale de la santé, ce rapport thématique évalue la sophrologie selon les quatre étapes scientifiques attendues (description standardisée, mécanisme d'action, essais randomisés comparatifs, évaluation des effets nocifs). Le verdict est sévère : en 2020, la sophrologie **« ne peut prétendre avoir abordé une seule de ces étapes »**. Les rares études disponibles sont trop hétérogènes et méthodologiquement insuffisantes pour **« affirmer ou infirmer une quelconque efficacité »**, et **« la question des effets indésirables reste en suspens »**, empêchant d'établir la balance bénéfices/risques.
 - **Haute Autorité de Santé (HAS) :** dans la **lombalgie commune (avril 2019, p. 7)**, la HAS indique qu'en l'absence d'étude de bonne qualité, il n'est pas possible de statuer sur l'efficacité de la sophrologie (envisagée uniquement par accord d'experts en combinaison multimodale avec une prise en charge active). Dans la **fibromyalgie de l'adulte (juin/juillet 2025, p. 30)**, elle conclut à l'impossibilité de statuer sur le choix d'une méthode de relaxation par rapport à une autre, citant la sophrologie de Caycedo. Dans les **acouphènes invalidants chez l'adulte (juin/juillet 2026, pp. 21 et 29)**, la recommandation **`R.66` (accord d'experts)** précise que les données probantes sont insuffisantes pour recommander systématiquement la sophrologie dans le traitement spécifique des acouphènes ; elle n'est envisagée en **`R.67.1` (accord d'experts)** qu'en appui complémentaire pour gérer le stress, l'anxiété ou le sommeil associés, parallèlement à la mise en garde **`R.42.2`** contre les pratiques sans fondement et les dérives sectaires.
 
-### Littérature primaire (0 revue systématique Cochrane — CDSR)
+### Essais et études observationnelles
 
-Aucune revue systématique Cochrane (CDSR) n'est consacrée à la sophrologie. Les quelques études publiées sur PubMed présentent des limites majeures ou des résultats négatifs sur leurs critères principaux :
+Les comparateurs, la durée de suivi et les critères mesurés diffèrent d’une indication à l’autre.
 
 - **Romieu et al. (2018, `PMID 29493875`) :** essai dans l'asthme aigu pédiatrique (`N = 74`, une séance ajoutée aux soins usuels sans contrôle actif ni aveugle). Une hausse ponctuelle du débit expiratoire de pointe est relevée (`+30` vs `+20 L/min`, `p = 0,02`), mais sans aucune différence sur la durée d'hospitalisation, les doses de médicaments ni la qualité de vie.
 - **Silva et al. (2019, `PMID 31103124`) :** chez `60` femmes atteintes de fibromyalgie suivies 12 semaines, l'entraînement physique en résistance se montre **significativement supérieur à la sophrologie** sur la force musculaire, le test de marche de 6 minutes et la capacité fonctionnelle SF-36 (`p < 0,05`), sans différence entre groupes sur la douleur.
-- **van Rangelrooij et al. (2020, `PMID 33210278`) :** essai sur l'anxiété en soins primaires sur quatre semaines marqué par un conflit d'intérêts d'allégeance direct, le premier auteur codirigeant l'Académie internationale de sophrologie caycédienne aux côtés de Natalia Caycedo-Desprez (également co-auteure).
-- **Grevin et al. (2020, `PMID 32362565`) :** série observationnelle sur les acouphènes (`n = 140`) dépourvue de groupe témoin, ne permettant pas d'isoler d'effet spécifique face aux thérapies cognitivo-comportementales validées.
+- **van Rangelrooij et coll. (2020, `PMID 33210278`).** Les scores d’anxiété après quatre semaines évoluent plus favorablement dans le programme de sophrologie que dans le groupe recevant des conseils de santé (70 participants, 65 suivis jusqu’au terme). Le protocole décrit une attribution alternée des participants, donc potentiellement prévisible malgré le terme « randomisé » du titre. Le lien des auteurs avec l’Académie internationale de sophrologie caycédienne invite également à une réplication indépendante.
+- **Grevin et al. (2020, `PMID 32362565`) :** série observationnelle sur les acouphènes (`n = 140`) dépourvue de groupe témoin, ne permettant pas d'isoler d'effet spécifique face aux thérapies cognitivo-comportementales validées. Le NICE (NG155) propose des interventions psychologiques pour la détresse liée aux acouphènes. Ce texte ne valide pas la sophrologie comme traitement du symptôme auditif.
 - **Moreau et al. (2026, essai SOPHROCARE `NCT03999320`, `PMID 42052946`) :** essai randomisé mené chez `200` patients de 13 à 25 ans atteints de cardiopathie congénitale (huit séances à distance contre soins usuels). Le **critère principal à 12 mois est négatif** : aucune différence sur la `VO2max` (`-0,11`, IC 95 % `-2,02 à 1,79`, `p = 0,91`). Une amélioration exploratoire de sous-scores psychologiques SF-36 apparaît dans le sous-groupe 18–25 ans face aux soins usuels, sans comparateur actif équivalent.
 - **Sibilia et al. (2024, `PMID 37769800`) :** confirme le très faible niveau de données probantes dans les rhumatismes inflammatoires chroniques.
+- **Chatfield et coll. (2026).** Sur 100 personnes réparties au hasard, 17 ont terminé l’intervention de huit semaines et le suivi, contre 26 dans le groupe témoin. Des améliorations, notamment de l’anxiété et du retentissement fonctionnel de la douleur chronique, sont rapportées. Les nombreuses pertes de suivi rendent ces résultats exploratoires.
 
 ### Effets spécifiques et effets contextuels
 
@@ -74,7 +79,7 @@ Aucune revue systématique Cochrane (CDSR) n'est consacrée à la sophrologie. L
 
 ### Repères épistémiques
 
-- **Faits établis :** l'Inserm (2020/2021) conclut que la sophrologie n'a franchi aucune étape de validation scientifique, que sa théorie reste largement spéculative, qu'il est impossible de conclure à une efficacité et que la sécurité n'est pas documentée ; il existe 0 revue systématique Cochrane (CDSR) dédiée ; la HAS (2019, 2025, 2026 `R.66`) ne la recommande pour aucune pathologie spécifique ; l'essai SOPHROCARE (2026) échoue sur son critère principal (`p = 0,91`).
+- **Faits établis.** Dans SOPHROCARE, le critère principal n’a pas montré d’amélioration significative. Dans l’anxiété et la douleur chronique, les limites des études empêchent d’attribuer avec confiance les effets observés à la sophrologie elle-même.
 - **Inférences :** la détente ressentie en séance provient des techniques empruntées (respiration, relaxation musculaire, suggestion calme) et des facteurs relationnels partagés, sans spécificité caycédienne.
 - **Ce qui reste inconnu :** l'incidence réelle des effets indésirables (anxiété paradoxale, dissociation, faux souvenirs) en l'absence de système de vigilance, ainsi que le contenu exact de la fiche informative publiée puis retirée en ligne par l'Ordre des infirmiers fin 2023.
 
@@ -91,13 +96,13 @@ Signaux d'alerte :
 - exploration ou « libération » de souvenirs traumatiques supposés enfouis par un intervenant sans formation clinique réglementée ;
 - démarchage non encadré auprès d'établissements scolaires ou d'entreprises.
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - Inserm. [*Évaluation de l'efficacité et de la sécurité de la sophrologie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-la-sophrologie-2020/) (rapport thématique DGS, décembre 2020 / février 2021, pp. 2, 84, 138–139 ; S. Ben Khedher Balbolia, A. Ali, C. Hassler, C. Barry, B. Falissard).
 - Haute Autorité de Santé (HAS). [*Prise en charge du patient présentant une lombalgie commune*](https://www.has-sante.fr/upload/docs/application/pdf/2019-04/fm_lombalgie_v2_2.pdf) (avril 2019, p. 7) ; [*Fibromyalgie de l'adulte*](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_recommandations.pdf) (juin/juillet 2025, p. 30) ; [*Acouphènes invalidants chez l'adulte*](https://www.has-sante.fr/upload/docs/application/pdf/2026-07/dir6/acouphenes_recommandations.pdf) (juin/juillet 2026, `R.42.2`, `R.66`, `R.67.1`, pp. 21, 29).
-- Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Tableau des techniques illusoires signalées au Conseil national* (6 octobre 2025, p. 18/32), consultable via [ordremk.fr](https://www.ordremk.fr/).
+- [CNOMK, tableau des techniques illusoires signalées au Conseil national (2025, p. 18)](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/).
 - MIVILUDES (Ministère de l'Intérieur). [*Rapport d'activité 2021*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-11/MIVILUDES-RAPPORT2021_10-11-25.pdf) (pp. 93, 111) ; [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 49, 51, 52, 55, 112).
 - Ministère de l'Éducation nationale / DGESCO. [*Note de cadrage pour une culture commune en faveur du développement des compétences psychosociales à l'école*](https://eduscol.education.gouv.fr/sites/default/files/document/notecadragepour-culture-commune-developpement-cpspdf-126395.pdf) (avril 2026, p. 5).
 - Ordre national des infirmiers (ONI). [*Code de déontologie commenté*](https://www.ordre-infirmiers.fr/system/files/inline-files/CodeDeontologieCommente-01.10.2021.pdf) (2021, art. R.4312-10 CSP, pp. 36, 41).
@@ -107,15 +112,30 @@ Signaux d'alerte :
 - Grevin P, Ohresser M, Kossowski M, et al. *First assessment of sophrology for the treatment of subjective tinnitus*. *Eur Ann Otorhinolaryngol Head Neck Dis* 2020;137(3):195-199. PMID : `32362565`. DOI : `10.1016/j.anorl.2020.03.007`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/32362565/).
 - Moreau J, Neyraud C, Huguet H, et al. (SOPHROCARE, `NCT03999320`). *Remote sophrology in congenital heart disease: the SOPHROCARE randomized controlled trial*. *Eur J Cardiovasc Nurs* 2026;25(7):1386-1398. PMID : `42052946`. DOI : `10.1093/eurjcn/zvag115`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/42052946/).
 - Sibilia J, et al. *Mind-body practices in chronic inflammatory arthritis*. *Joint Bone Spine* 2024;91(3):105645. PMID : `37769800`. DOI : `10.1016/j.jbspin.2023.105645`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37769800/).
+- Chatfield et coll. (2026). *A Pilot Study Assessing the Feasibility, Acceptability and Potential Impact of an 8-Week Sophrology Intervention for People With Chronic Pain in the UK.* ([PMID 42189101](https://pubmed.ncbi.nlm.nih.gov/42189101/), DOI `10.1111/jep.70474`).
+- [van Rangelrooij et coll., méthode d’attribution des groupes (2020, p. 3 du PDF)](https://actaspsiquiatria.es/index.php/actas/article/download/528/791/808#page=3).
+- [NICE, NG155, prise en charge de la détresse associée aux acouphènes](https://www.nice.org.uk/guidance/ng155/chapter/Recommendations).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS, la MIVILUDES ou le CNOMK) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CORTECS / Richard Monvoisin :** Gwladys Demazure, Albin Guillaud et Richard Monvoisin, [*La sophrologie caycédienne, entre conte new age et pseudoscience*](https://cortecs.org/superieur/la-sophrologie-caycedienne-entre-conte-new-age-et-pseudoscience/) (9 avril 2018 — examen de 168 références ne relevant que deux études contrôlées fortement biaisées).
-- **AFIS (*Science et pseudo-sciences*) :** Gwladys Demazure, Albin Guillaud et Richard Monvoisin, [*Les fondements de la sophrologie : entre conte New Age et pseudo-science*](https://www.afis.org/Les-fondements-de-la-sophrologie-entre-conte-New-Age-et-pseudo-science) (24 mai 2018) ; Christophe Adourian, [*Sophrologie, une pseudoscience qui s'invite sur les bancs des écoles ?*](https://www.afis.org/Sophrologie-une-pseudoscience-qui-s-invite-sur-les-bancs-des-ecoles) (2024).
-- **Dérives scolaires :** dossier [*Sophrologie*](https://derives-scolaires.fr/sophrologie/).
-- **La Tronche en Biais / La Menace Théoriste :** [*La sophrologie : un ésotérisme masqué*](https://menace-theoriste.fr/sophrologie-esoterisme-masque/).
-- **Le Cercle du bien-être rationnel (CERBER) :** fiche [*Sophrologie*](https://cercle-bien-etre-rationnel.fr/autres/sophrologie/).
-- **Méta de Choc :** [*Formations bullshit : comment les éviter ?*](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) et [*Le business des croyances en entreprise*](https://metadechoc.fr/podcast/le-business-des-croyances-en-entreprise/).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : aucune fiche dédiée publiée à ce jour.
+- **Demazure, Guillaud & Monvoisin, AFIS** · FR — [Les fondements de la sophrologie de Caycedo](https://www.afis.org/Les-fondements-de-la-sophrologie-entre-conte-New-Age-et-pseudo-science).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- CORTECS · FR — [La sophrologie caycédienne, entre conte new age et pseudoscience](https://cortecs.org/superieur/la-sophrologie-caycedienne-entre-conte-new-age-et-pseudoscience/).
+
+**Veille éducative**
+
+- AFIS · FR — [Sophrologie, une pseudoscience qui s'invite sur les bancs des écoles ?](https://www.afis.org/Sophrologie-une-pseudoscience-qui-s-invite-sur-les-bancs-des-ecoles).
+- Dérives scolaires · FR — [Sophrologie](https://derives-scolaires.fr/sophrologie/).
+
+**Emprise et pratiques commerciales**
+
+- Méta de Choc · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/).
+- Méta de Choc · FR — [Le business des croyances en entreprise](https://metadechoc.fr/podcast/le-business-des-croyances-en-entreprise/).

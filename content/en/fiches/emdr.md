@@ -4,8 +4,10 @@ slug: "emdr"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-etablies-indications-ciblees"
-summary: "Psychotherapy validated for post-traumatic stress disorder; the specific role of eye movements remains debated, and claims outside trauma lack solid clinical backing."
-updated: "2026-12-12"
+summary: "EMDR is among the psychotherapies recommended for post-traumatic stress disorder. Indications vary by age. The specific role of eye movements remains debated."
+claimReviewed: "EMDR delivered by a trained clinician reduces post-traumatic stress symptoms in adults."
+evidenceReason: "Benefit is established for post-traumatic stress disorder treated with a tested protocol."
+updated: "2026-12-14"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 19
@@ -21,7 +23,8 @@ That endorsement does not transfer to broad wellness marketing. When practitione
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Post-traumatic stress disorder in adults (and second-line in children/adolescents) | Established evidence (targeted indications) | Recommended first-line by WHO (2013), HAS (2007), and NICE (`NG116`, 2018) and supported by meta-analyses (Bisson et al., 2013; Lewis et al., 2020; Wright et al., 2024), with outcomes comparable to trauma-focused CBT alongside notable study-quality limits (Cuijpers et al., 2020; APA 2019/2025 conditional recommendation; weak pediatric evidence). |
+| Post-traumatic stress disorder in adults | Established evidence (targeted indications) | The protocol shows benefit over waiting lists or usual care. WHO includes EMDR in a conditional recommendation (2023). NICE distinguishes combat-related trauma. |
+| PTSD in children or adolescents | Established evidence (targeted indications) | WHO strongly recommends a set of options including EMDR. NICE considers it at ages 7–17 more than three months after trauma only when the child does not respond to or engage with trauma-focused CBT. |
 | Simple phobias, isolated depression, chronic pain, somatic conditions | Limited or conflicting evidence / No evidence of specific efficacy | Clinical evidence remains insufficient or too heterogeneous to support first-line use. |
 | "Transgenerational trauma", "quantum EMDR", sessions run by unlicensed coaches | Scientifically refuted or major hazard | Unfounded concepts carrying risks of commercial exploitation and false-memory induction. |
 
@@ -52,7 +55,7 @@ Randomized controlled trials and systematic reviews confirm clinically meaningfu
 - **Cochrane review (Bisson et al., 2013, `CD003388.pub4`):** analyzing 70 trials (4,761 adults with chronic PTSD), reviewers found individual trauma-focused CBT (SMD −1.62, 95% CI −2.03 to −1.21; 28 studies, n = 1,256) and EMDR (SMD −1.17, 95% CI −2.04 to −0.30; 6 studies, n = 183) outperformed waitlist or usual care on clinician-rated PTSD symptoms. However, the authors rated overall GRADE certainty as very low due to small EMDR subgroup sizes, high or unclear risk of bias, unexplained heterogeneity, and higher dropout rates in active arms.
 - **Recent adult meta-analyses and non-PTSD indications:** the methodological update by Bisson's group (**Lewis et al., 2020, `PMID 32284821`**, 114 RCTs, `n = 8,171`, GRADE approach) confirms EMDR and trauma-focused CBT (CPT, CT, PE) as first-line psychological treatments for adult PTSD, while noting the impossibility of blinding patients or therapists and variable risk of bias across trials. An individual participant data meta-analysis (**Wright et al., 2024, `PMID 38173121`**, 8 RCTs, `n = 346`; 7 of 15 eligible trials unable to supply IPD) found no statistically significant difference between EMDR and compared psychotherapies (TF-CBT, relaxation, EFT) on PTSD severity (`β = -0.24`), response (`β = 0.86`), remission (`β = 1.05`), or dropout (`β = -0.25`), with exploratory analyses suggesting higher post-test severity among unemployed participants and higher dropout among men in EMDR. In a broader review of 76 RCTs, **Cuijpers et al. (2020, `PMID 32043428`)** found a large effect for EMDR versus controls in PTSD (`g = 0.93`, 95% CI `0.67–1.18`), offset by high heterogeneity (`I² = 72%`), probable publication bias, and **only 4 of 27 trials at low risk of bias**—at which point the apparent edge over other therapies (`g = 0.36`) disappeared; outside PTSD (phobias, test anxiety, and other mental health conditions), evidence remains insufficient or at high risk of bias.
 - **Pediatric PTSD and severe mental illness:** in trauma-exposed children and adolescents, the Cochrane review by **Gillies et al. (2016, `CD012371`, `PMID 27726123`**, 51 RCTs) found short-term PTSD risk reduction across therapies (`OR = 0.51`, very low certainty) without proven long-term maintenance, a slight short-term symptom advantage for CBT over pooled EMDR/play/supportive therapies (`SMD = -0.24`, moderate certainty; no diagnostic difference, `OR = 0.74`, very low certainty), and only 2 EMDR trials against controls and 2 against CBT, precluding firm conclusions for pediatric EMDR. In a network meta-analysis of pediatric PTSD (**Xiang et al., 2021, `PMID 34599050`**, 56 RCTs, `n = 5,327`), EMDR outperformed controls post-treatment and at follow-up, but ranked behind CPT, behavioral therapy, and individual trauma-focused CBT, with mostly low to very low certainty. In adults with severe mental illness and comorbid PTSD, the Cochrane review by **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** identified only a single EMDR RCT against waitlist (`n = 83`, skewed data, `MD = -12.31`, very low certainty) and against TF-CBT (`n = 88`, `MD = -1.69`, very low certainty), with no detected increase in adverse events (`n = 102`, `RR = 0.21`, low certainty)—insufficient to establish efficacy or comparative differences.
-- **Official guidelines (WHO, HAS, NICE, APA, Inserm):** **World Health Organization (WHO, 2013)** stress-related guidelines recommend trauma-focused CBT and EMDR as first-line psychological interventions for PTSD in adults and youth. In France, the **Haute Autorité de Santé (HAS, June 2007, ALD No. 23 physician guide, pp. 17–18)**—a clinical guide not updated since on this section—likewise lists trauma-focused CBT or EMDR as treatments of choice for PTSD (15–20 individual sessions), while **Inserm (2015)** cites EMDR as a recognized PTSD psychotherapy within regulated practice. In the UK, **NICE Guideline `NG116` (2018)** recommends EMDR for non-combat adult PTSD (preferring trauma-focused CBT for combat trauma) and as an option for ages 7 to 17 when trauma-focused CBT fails or is declined. By contrast with WHO and the US VA/DoD guideline, the **American Psychological Association (APA, 2019, updated February 2025; `PMID 31305099`)** assigns EMDR a **conditional (second-tier) recommendation**, behind strong recommendations for CPT, prolonged exposure, and trauma-focused CBT, citing moderate overall strength of evidence and more variable trial quality.
+- **Guidelines.** WHO (2023) includes EMDR and trauma-focused CBT. Its recommendation is conditional in adults and strong in children and adolescents for the set of options, with moderate certainty in both cases. It does not rank these psychotherapies. In France, the 2007 HAS guide and Inserm in 2015 list EMDR for PTSD. NICE (NG116, §§ 1.6.13 and 1.6.18–19) recommends offering EMDR to adults more than three months after non-combat trauma and considering it at one to three months according to preference. Second-line use applies to young people under the conditions in the table. The American Psychological Association (2019, `PMID 31305099`) conditionally recommends EMDR.
 
 ### Specific versus contextual effects
 
@@ -60,13 +63,15 @@ Head-to-head comparisons with trauma-focused CBT show no lasting clinical superi
 
 ### Epistemic status
 
-- **Established facts:** EMDR lowers PTSD symptoms compared with no structured care, achieving results broadly comparable to trauma-focused CBT in WHO and NICE guidelines.
+- **Established facts.** EMDR reduces PTSD symptoms compared with a waiting list or usual care. A benefit for PTSD does not establish an effect on a co-occurring condition.
 - **Inferences:** the active therapeutic engine likely resides in safe cognitive exposure and working-memory distraction rather than a unique physiological property of lateral eye sweeps.
 - **What remains unknown:** the exact incremental contribution of bilateral stimulation compared with tightly matched imaginal exposure in large, low-bias trials, and clinical utility outside PTSD.
 
 ## Documented risks, loss of chance, and vigilance
 
-When a licensed mental-health clinician delivers EMDR for diagnosed PTSD, direct risks are low to moderate. Temporary emotional distress, vivid dreams, fatigue, or transient anxiety spikes can occur between exposure sessions, requiring careful pacing for patients with severe dissociation or unstable psychiatric conditions. Notably, the French **HAS guide (June 2007, pp. 17–18)** explicitly states that **EMDR is contraindicated in patients with psychotic disorders** (*"l'EMDR est contre-indiquée en cas de pathologie psychotique"*), and the Cochrane review by **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** highlights that evidence in PTSD with severe mental illness rests on a single very-low-certainty trial, insufficient to confirm safety or comparative efficacy.
+When a licensed mental-health clinician delivers EMDR for diagnosed PTSD, direct risks are low to moderate. Temporary emotional distress, vivid dreams, fatigue, or transient anxiety spikes can occur between exposure sessions, requiring careful pacing for patients with severe dissociation or unstable psychiatric conditions. Notably, the French **HAS guide (June 2007, pp. 17–18)** explicitly states that **EMDR is contraindicated in patients with psychotic disorders** (*"l'EMDR est contre-indiquée en cas de pathologie psychotique"*), and the Cochrane review by **Sin et al. (2017, `CD011464.pub2`, `PMID 28116752`)** highlights that the evidence then available in PTSD with severe mental illness rests on a single very-low-certainty trial, insufficient to confirm safety or comparative efficacy.
+
+**PTSD with a psychotic disorder.** The 2007 caution and the 2017 assessment predate Mason et al.’s 2026 review of trauma-focused interventions and the RE.PROCESS trial (Burger et al., 2026). At six months, EMDR reduced PTSD symptoms more than a waiting list (adjusted CAPS-5 difference −11.74 points, 95% CI −18.04 to −5.44). The trial showed no benefit for psychosis itself. These specialist-setting results require replication and individual clinical assessment of tolerability.
 
 Risk escalates sharply outside regulated care. Relying solely on EMDR, or an uncertified variant, for major depression, bipolar disorder, psychosis, or somatic illness can delay necessary medication and specialist follow-up.
 
@@ -74,9 +79,11 @@ A documented psychological hazard involves **false-memory induction** and therap
 
 Warning signs include promises to erase trauma instantly through eye movements alone, or blending the protocol with pseudoscientific jargon such as "cellular memory" or "quantum healing."
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - Bisson JI, Roberts NP, Andrew M, Cooper R, Lewis C. *Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults*. Cochrane Database of Systematic Reviews 2013, Issue 12, `CD003388.pub4`. PMID: `24338345`. DOI: `10.1002/14651858.CD003388.pub4`. [Cochrane summary](https://www.cochrane.org/evidence/CD003388_psychological-therapies-chronic-post-traumatic-stress-disorder-ptsd-adults).
 - Wright SL, Karyotaki E, Cuijpers P, Bisson J, Papola D, Witteveen A, et al. *EMDR v. other psychological therapies for PTSD: a systematic review and individual participant data meta-analysis*. *Psychol Med* 2024;54(8):1580-1588. PMID: `38173121`. DOI: `10.1017/S0033291723003446`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/38173121/).
@@ -91,12 +98,28 @@ Warning signs include promises to erase trauma instantly through eye movements a
 - National Institute for Health and Care Excellence (NICE). *Post-traumatic stress disorder (`NG116`)*, 2018. [NICE recommendations](https://www.nice.org.uk/guidance/ng116/chapter/recommendations).
 - World Health Organization (WHO). *Guidelines for the management of conditions that are specifically related to stress*, 2013. [WHO publication](https://www.who.int/publications/i/item/guidelines-for-the-management-of-conditions-that-are-specifically-related-to-stress).
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose* (section covering EMDR and clinical regulation), 2015. [Inserm report](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
+- Mason et al. (2026). *The effectiveness and tolerability of trauma-focused interventions for trauma symptoms in individuals who have psychosis: A systematic review and meta-analysis.* ([PMID 42284952](https://pubmed.ncbi.nlm.nih.gov/42284952/), DOI `10.1016/j.schres.2026.06.008`).
+- Burger et al. (2026). *Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial.* ([PMID 43000852](https://pubmed.ncbi.nlm.nih.gov/43000852/), DOI `10.1017/S0033291726106291`).
+- [WHO, psychological interventions for adult PTSD (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---adults).
+- [WHO, psychological interventions for PTSD in children and adolescents (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---children-and-adolescents).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Nicolas Gauvrit, [*L'EMDR : ça marche... même si on ne bouge pas les yeux !*](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux) (2008); Jacques Van Rillaer, [*L'impact psychologique des traumatismes et son traitement*](https://www.afis.org/L-impact-psychologique-des-traumatismes-et-son-traitement) (2011); Céline Paeye & Hugues Delmas, [*La PNL et les mouvements oculaires*](https://www.afis.org/La-programmation-neuro-linguistique-et-les-mouvements-oculaires) (2024); [*L'évaluation des psychothérapies et les dérives psychothérapeutiques*](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques) (2013).
-- **La Tronche en Biais :** Thomas C. Durand, [*Que vaut vraiment l'EMDR ? [PSNC]*](https://www.youtube.com/watch?v=A2dtPkT1qKg) (2024).
-- **CORTECS / Richard Monvoisin :** Brigitte Axelrad, [*Impacts de la psycho-pop*](https://cortecs.org/la-zetetique/psychologie-impacts-de-la-psycho-pop-par-brigitte-axelrad/) (2011); Richard Monvoisin, [*Best of dossiers étudiants mai 2023*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-mai-2023/) (2023).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/emdr/)
+- **CN2R** · FR — [What a session involves. The REM sleep analogy remains hypothetical](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **National Center for PTSD** · EN — [Patient guide to EMDR for PTSD](https://www.ptsd.va.gov/understand_tx/emdr.asp).
+- **Inserm, Canal Détox** · FR — [EMDR and post-traumatic stress](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/emdr/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [L'EMDR : ça marche... même si on ne bouge pas les yeux ! (2008)](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux).
+
+**Methods and book reviews**
+
+- AFIS · FR — [L'évaluation des psychothérapies et les dérives psychothérapeutiques](https://www.afis.org/L-evaluation-des-psychotherapies-et-les-derives-psychotherapeutiques).

@@ -54,6 +54,11 @@ export default {
           assert.match(html, /<title>[^<]+<\/title>/, `Missing <title> on ${route}`);
           assert.match(html, /<h1\b[^>]*>[\s\S]*?<\/h1>/, `Missing <h1> on ${route}`);
           assert.equal(html.includes('class="wip-banner"'), true, `Missing .wip-banner on ${route}`);
+          if (route !== '/') {
+            assert.match(html, /id="home-search" hidden/);
+            assert.match(html, /aria-controls="home-matches"/);
+            assert.equal((html.match(/data-fiche-card/g) ?? []).length, 33);
+          }
         }
         return '/, /fr/ et /en/ vérifiés (HTTP 200, lang, title, h1, wip-banner)';
       },
@@ -132,25 +137,31 @@ export default {
         ],
         expected: [
           'Dossier périnatalité : mentionne vitamine K, frénotomie/frenotomy, syndrome de KISS',
-          'Dossier placebo/nocebo : cite les références primaires (Hróbjartsson, SAMSON, Beecher) et les URLs officielles (monvoisin.xyz/placebo/, arenes.fr/livre/la-verite-sur-le-placebo/)',
+          'Dossier placebo/nocebo : cite les références primaires (Hróbjartsson, SAMSON, Beecher) et le site compagnon (monvoisin.xyz/placebo/) sans lien marchand',
         ],
       },
       async run(ctx) {
         const periFr = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/dossiers/perinatalite-petite-enfance/'))).text();
         const periEn = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/en/dossiers/perinatalite-petite-enfance/'))).text();
+        function checkTopics(html) {
+          const list = html.match(/<ol class="dossier-topics">(.+?)<\/ol>/)?.[1];
+          assert.equal((list?.match(/<li>/g) ?? []).length, 6);
+        }
+        checkTopics(periFr);
+        checkTopics(periEn);
         assert.match(periFr, /vitamine\s*K/i, 'FR perinatal dossier missing vitamin K');
         assert.match(periFr, /fr[ée]notomie/i, 'FR perinatal dossier missing frenotomy');
         assert.match(periEn, /vitamin\s*K/i, 'EN perinatal dossier missing vitamin K');
         assert.match(periEn, /frenotomy/i, 'EN perinatal dossier missing frenotomy');
         assert.equal(
-          periFr.includes('Autorités sanitaires officielles et littérature scientifique primaire') &&
-            periFr.includes('Vulgarisation scientifique fiable et synthèses des connaissances'),
+          periFr.includes('Évaluations, études et textes officiels') &&
+            periFr.includes('Lectures complémentaires et vulgarisation scientifique'),
           true,
           'FR perinatal dossier missing Tier 1 / Tier 2 canonical headings'
         );
         assert.equal(
-          periEn.includes('Official health authorities and primary scientific literature') &&
-            periEn.includes('Reliable science popularization and knowledge summaries'),
+          periEn.includes('Evidence reviews, studies and official documents') &&
+            periEn.includes('Further reading and science communication'),
           true,
           'EN perinatal dossier missing Tier 1 / Tier 2 canonical headings'
         );
@@ -161,27 +172,29 @@ export default {
         ]) {
           const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
           assert.match(html, /Hróbjartsson/i, `${route} missing Hróbjartsson reference`);
+          checkTopics(html);
+          assert.match(html, /<details class="background-reading"><summary>/);
           assert.match(html, /SAMSON/, `${route} missing SAMSON trial reference`);
           assert.match(html, /Beecher/, `${route} missing Beecher reference`);
           assert.equal(html.includes('https://www.monvoisin.xyz/placebo/'), true, `${route} missing monvoisin.xyz link`);
-          assert.equal(html.includes('https://arenes.fr/livre/la-verite-sur-le-placebo/'), true, `${route} missing arenes.fr link`);
+          assert.equal(html.includes('https://arenes.fr/livre/la-verite-sur-le-placebo/'), false, `${route} unexpected publisher link`);
           if (route.startsWith('/fr/')) {
             assert.equal(
-              html.includes('Autorités sanitaires officielles et littérature scientifique primaire') &&
-                html.includes('Vulgarisation scientifique fiable et synthèses des connaissances'),
+              html.includes('Évaluations, études et textes officiels') &&
+                html.includes('Lectures complémentaires et vulgarisation scientifique'),
               true,
               `${route} missing Tier 1 / Tier 2 canonical headings`
             );
           } else {
             assert.equal(
-              html.includes('Official health authorities and primary scientific literature') &&
-                html.includes('Reliable science popularization and knowledge summaries'),
+              html.includes('Evidence reviews, studies and official documents') &&
+                html.includes('Further reading and science communication'),
               true,
               `${route} missing Tier 1 / Tier 2 canonical headings`
             );
           }
         }
-        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets, sourçés et hiérarchisés (Palier 1 / Palier 2)';
+        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets, sourcés et hiérarchisés (Palier 1 / Palier 2)';
       },
     },
     {

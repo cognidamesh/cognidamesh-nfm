@@ -131,6 +131,16 @@ export function renderMarkdown(mdText, { lang = 'fr' } = {}) {
     },
   });
 
-  const html = marked.parse(mdText);
+  // Only fold the final background section. Keep the primary bibliography visible.
+  const label = lang === 'en' ? 'Background and personal accounts' : 'Contexte et témoignages';
+  const tokens = marked.lexer(mdText);
+  const last = tokens.findLastIndex((t) => t.type === 'heading');
+  let html;
+  if (tokens[last]?.depth === 4 && tokens[last].text === label) {
+    html = marked.parser(tokens.slice(0, last));
+    html += `<details class="background-reading"><summary>${escapeHtml(label)}</summary>\n${marked.parser(tokens.slice(last + 1))}</details>\n`;
+  } else {
+    html = marked.parser(tokens);
+  }
   return { html, headings };
 }

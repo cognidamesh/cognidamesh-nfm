@@ -4,8 +4,10 @@ slug: "microkinesitherapie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Technique de micropalpation censée lire des « mémoires cellulaires » : aucun essai probant, plausibilité nulle et qualification d'illusoire par l'Ordre des kinésithérapeutes."
-updated: "2026-12-12"
+summary: "Un petit essai randomisé a rapporté une amélioration à court terme dans le syndrome de l’intestin irritable. Il ne suffit pas à établir l’efficacité de la méthode. La fiabilité de la micropalpation reste à démontrer."
+claimReviewed: "La microkinésithérapie procure un soulagement spécifique et durable des symptômes du syndrome de l’intestin irritable."
+evidenceReason: "Un petit essai sur l’intestin irritable ne suffit pas à démontrer un bénéfice durable."
+updated: "2026-12-14"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6
@@ -19,13 +21,15 @@ Selon la méthodologie [Cognidamesh-NFM](/fr/methodologie/), la microkinésithé
 
 | Indication ou allégation | Niveau de preuve | Synthèse clinique |
 |---|---|---|
-| Douleurs musculo-squelettiques, traumatismes émotionnels, maladies organiques ou psychosomatiques | Absence de preuve d'efficacité spécifique | Aucun essai contrôlé randomisé rigoureux ne démontre d'efficacité clinique ni même de reproductibilité diagnostique ; déclarée « illusoire et non éprouvée » par le CNOMK (Avis 2020-01). |
+| Syndrome de l’intestin irritable | Absence de preuve d’efficacité spécifique établie | Un petit essai rapporte un signal favorable à court terme après la première séance. Sa durée et son effectif limitent la portée de cette observation. |
+| Douleurs cervicales après traumatisme | Absence de preuve d’efficacité spécifique établie | L’évolution avant et après intervention dans chaque groupe ne suffit pas à démontrer une différence entre traitements. |
+| Micropalpation des traumatismes émotionnels et maladies organiques | Absence de preuve d’efficacité spécifique | La fiabilité diagnostique de ce procédé n’est pas établie. |
 
 Le bilan des connaissances s'établit ainsi :
 
-- **Ce qui est établi :** Par son avis CNO n° 2020-01, le Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK) qualifie la microkinésithérapie de « méthode non fondée sur les données acquises de la science », « illusoire et non éprouvée ». En l'absence d'essai clinique randomisé publié dans une revue à comité de lecture, un mémoire universitaire critique (Rival, dir. Pinsault & Monvoisin, 2012, diffusé par le CORTECS) a recensé l'ensemble des 43 documents mis en avant par ses promoteurs sans y trouver de preuve expérimentale recevable.
-- **Inférences prudentes :** Les sensations de détente rapportées après une séance découlent du calme de la consultation, du contact tactile léger et des attentes du patient face à un récit interprétatif.
-- **Ce qui reste inconnu :** L'existence d'une quelconque reproductibilité inter-observateur de la micropalpation testée en aveugle indépendant, que les promoteurs n'ont jamais démontrée de façon rigoureuse.
+- **Résultats observés.** Un petit essai randomisé a rapporté une amélioration à court terme. Il ne suffit pas à établir l’efficacité de la méthode. Le Conseil national de l’Ordre des masseurs-kinésithérapeutes (CNOMK, avis 2020-01) la juge illusoire et non éprouvée.
+- **Interprétation.** Le contact léger, les attentes et le calme de la consultation peuvent contribuer à la détente ressentie.
+- **Question distincte.** À l’aveugle, deux praticiens repèrent-ils les mêmes zones anormales ? Les essais de soulagement des symptômes ne mesurent pas cet accord diagnostique.
 
 > *Mention informative : cette fiche synthétise les données scientifiques et les avis ordinaux disponibles à titre purement informatif. Elle ne constitue ni un avis médical ni un diagnostic.*
 
@@ -41,11 +45,15 @@ Les postulats de la méthode ne résistent pas à l'examen biologique. Les cellu
 
 Sur le plan réglementaire français, la situation est sans ambiguïté pour les kinésithérapeutes diplômés d'État. Après un premier avis en 2013, le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** a adopté en février 2020 l'**avis CNO n° 2020-01** précisant que la microkinésithérapie est « une méthode non fondée sur les données acquises de la science » et doit être considérée comme « illusoire et non éprouvée » au sens du Code de la santé publique (article R. 4321-87). Le CNOMK inscrit également explicitement la microkinésithérapie dans son **Tableau des techniques illusoires signalées au Conseil national (2022, entrée « MICROKINÉSITHÉRAPIE », `tableau_techniques_illusoires.pdf`)**, en relevant l'absence de validation scientifique des rythmes tissulaires invoqués et l'interdiction d'en faire une spécificité d'exercice. Les masseurs-kinésithérapeutes ont donc l'interdiction déontologique de la proposer ou de la promouvoir comme un soin validé. Hors du cadre kinésithérapique, la méthode continue néanmoins d'être proposée sous forme de séances privées non remboursées, souvent hors de toute nomenclature médicale.
 
+Le Conseil d’État (2021, n° 440021) a rejeté le recours contre l’avis de 2020. Sa décision concerne notamment la compétence de l’Ordre pour encadrer les qualifications et techniques que les kinésithérapeutes peuvent mentionner sur les documents professionnels, plaques et annuaires.
+
 ## 4. État des preuves cliniques
 
-La microkinésithérapie brille par l'absence d'essais contrôlés randomisés indépendants publiés dans des revues biomédicales internationales de référence. L'unique étude clinique indexée sur PubMed est un essai de petite taille sur le syndrome de l'intestin irritable co-signé par les fondateurs mêmes de la méthode (**Grosjean, Benini & Carayon, 2017, `PMID 28306531`**, `n = 61`, suivi d'un mois), qui n'a jamais fait l'objet d'une réplication indépendante et ne permet aucune validation scientifique.
+**Syndrome de l’intestin irritable.** Grosjean, Benini et Carayon (2017, `PMID 28306531`) ont réparti 61 personnes au hasard entre microkinésithérapie et simulation. Deux n’ont pas terminé l’étude. Après la première séance, les auteurs ont observé une amélioration chez 74 % des participants traités contre 38 % sous simulation. Le suivi d’un mois, le faible effectif et la participation des deux fondateurs à l’étude appellent une confirmation indépendante. L’essai ne teste pas l’existence de « mémoires cellulaires ».
 
-La synthèse bibliographique la plus détaillée disponible reste un travail universitaire de synthèse critique (non publié dans une revue biomédicale à comité de lecture) : le mémoire de Thibaud Rival, réalisé au CHU de Grenoble sous la direction de Nicolas Pinsault et Richard Monvoisin (2012, ressource secondaire diffusée par le CORTECS). L'auteur a passé au crible l'ensemble des 43 documents et « études » mis en avant par les promoteurs de la méthode : mémoires internes, plaquettes, communications non publiées et rares essais cliniques. Le verdict méthodologique est clair : aucune étude contrôlée randomisée de qualité acceptable ne démontre ni la fiabilité diagnostique de la micropalpation (capacité de deux praticiens à retrouver les mêmes « zones lésées » à l'aveugle) ni une efficacité thérapeutique supérieure au placebo.
+**Cervicalgie post-traumatique.** Baconnier et coll. (2016) ont comparé une séance à une simulation chez 29 personnes. Le résumé rapporte une baisse significative de la douleur dans le groupe traité et une baisse non significative dans le groupe témoin. Il faudrait une comparaison directe des évolutions pour conclure à un effet propre du geste.
+
+**Repère historique.** Le mémoire de Thibaud Rival (2012), diffusé par le CORTECS comme lecture complémentaire, analyse les limites des documents alors disponibles. Il précède les deux essais et ne peut en évaluer les résultats.
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
@@ -62,18 +70,26 @@ Signaux d'alerte :
 - Utilisation d'un titre de kinésithérapeute pour facturer des séances privées « hors nomenclature » d'une pratique désavouée par l'Ordre ;
 - Refus d'orienter vers une rééducation active ou un bilan médical devant des symptômes persistants.
 
-## 6. Sources officielles, littérature primaire et vulgarisation scientifique
+## 6. Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 février 2020) et *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entrée « MICROKINÉSITHÉRAPIE », `tableau_techniques_illusoires.pdf`, portail officiel : [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
+- **Conseil d’État (2021)** — [Décision n° 440021](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043183565).
+- **Baconnier et al. (2016)** — [Evaluation of the clinical effectiveness of microkinesitherapy in post-traumatic cervicalgia](https://submission-mtprehabjournal.com/revista/article/view/1043), DOI `10.17784/mtprehabjournal.2016.14.385`.
 - **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI : [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID : `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **La Tronche en Biais** : Acermendax, [*Liste de pseudo-médecines*](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (2020, entrée de répertoire).
-- **Richard Monvoisin / CORTECS** : Thibaud Rival (dir. Nicolas Pinsault & Richard Monvoisin, 2012), *Une méthodologie d'approche des pratiques non conventionnelles : application par l'analyse critique de la microkinésithérapie* (mémoire universitaire non évalué par les pairs, Université / CHU de Grenoble), présenté par Richard Monvoisin dans [*Esprit critique & kinésithérapie : deux mémoires défrayent la chronique*](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/) (2013) ; Richard Monvoisin, [*Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre*](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/) (2022).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/microkinesitherapie/)
-- *Note documentaire :* aucune ressource monographique dédiée à cette pratique n'a été recensée à ce jour sur l'AFIS, Méta de Choc ou Le Cercle du bien-être rationnel (CERBER). L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.
+- **Thibaud Rival, CORTECS** · FR — [Mémoire de 2012 sur les travaux alors disponibles, antérieur aux essais cités plus haut](https://cortecs.org/publications-recherche/esprit-critique-a-kinesitherapie-deux-memoires-defrayent-la-chronique/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/microkinesitherapie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- Richard Monvoisin · FR — [Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/).

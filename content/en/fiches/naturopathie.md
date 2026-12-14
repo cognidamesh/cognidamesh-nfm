@@ -4,8 +4,10 @@ slug: "naturopathie"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Vitalist and humorist doctrine lacking state recognition in France. It mixes ordinary lifestyle advice with refuted claims, loss-of-chance risks, and sectarian alerts."
-updated: "2026-12-12"
+summary: "Lifestyle advice can help. Clinical evidence does not support alkaline regimens or vitalism. Forgoing effective treatment or following a highly restrictive diet can cause harm."
+claimReviewed: "Naturopathic alkaline regimens correct diet-induced “tissue acidosis” and prevent cancer."
+evidenceReason: "Alkaline regimens have no proven cancer prevention benefit. Restrictive diets can cause deficiencies."
+updated: "2026-12-14"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 11
@@ -21,6 +23,7 @@ As an autonomous theoretical and therapeutic system, naturopathy has no scientif
 |---|---|---|
 | Prevention or cure of chronic, autoimmune, infectious, or cancerous diseases; organ "detoxification"; "acid-base rebalancing" | Scientifically refuted or major hazard | No clinical trials validate naturopathic doctrine; humoral "clogging" and dietary "tissue acidosis" conflict with human physiology. |
 | General advice on physical activity, sleep, and balanced nutrition | Not specific to the practice | Standard public health recommendations (WHO, national nutrition guidelines) require no naturopathic framework. |
+| Program combining diet, exercise and supplements | Limited or conflicting evidence | Lower **estimated** 10-year cardiovascular risk in one trial at high risk of bias. The study does not demonstrate fewer heart attacks. |
 
 - **Biological plausibility:** implausible to speculative (vitalism and humoral theory conflict with modern physiology; ordinary lifestyle advice makes biological sense but belongs to preventive medicine).
 - **Overall risk profile:** critical, due to unregulated practice in France, recurring MIVILUDES cultic-drift reports, extreme fasts, and treatment delays in oncology and pediatrics.
@@ -35,7 +38,7 @@ In practice, consultations often open with a "vitality assessment" relying on un
 
 Core naturopathic concepts break down when checked against basic physiology:
 
-- **"Tissue acidosis" and alkaline diets:** in healthy humans, arterial blood pH stays tightly buffered between 7.35 and 7.45 through lung ventilation and kidney excretion. Food alters urine pH, not blood or tissue pH. True metabolic acidosis happens in severe organ failure or diabetic ketoacidosis—medical emergencies unrelated to eating meat or dairy. Moreover, a *BMJ Open* systematic review (Fenton & Huang, 2016; 8,278 records screened, zero randomized trials) found no evidence supporting an alkaline diet or alkaline water to treat or prevent cancer.
+- **“Tissue acidosis” and alkaline regimens.** The lungs and kidneys help maintain normal arterial pH between 7.35 and 7.45. Diet can change urine pH without indicating generalized acidification of the body. Respiratory acidosis results from CO₂ retention. Metabolic acidosis involves a primary fall in bicarbonate, for example from gastrointestinal losses, diabetic ketoacidosis or kidney failure (Jung et al., 2019). These conditions provide no clinical basis for alkaline regimens. Fenton and Huang (2016) screened 8,278 records and found no randomized trial or evidence to justify promoting an alkaline diet or water against cancer.
 - **"Clogging" and "detox cures":** the liver, kidneys, lungs, and digestive tract continuously process and clear metabolic byproducts and xenobiotics. Juice cleanses, laxative purges, and enemas do not enhance or replace those organs, and a critical literature review (Klein & Kiat, 2015) found zero randomized controlled trials validating commercial "detox" diets in humans.
 
 Under French law, **the title of naturopath is neither regulated nor recognized by the state**. Anyone can set up a practice without medical or paramedical training. Private schools grant internal certificates carrying no university standing or scientific accreditation, and [WHO training benchmarks (2010)](https://www.who.int/publications/i/item/9789241599658) provide only a descriptive international reference that confers neither state recognition in France nor clinical validation of naturopathic dogmas. Legal therapeutic nutrition counseling in France belongs to physicians and state-registered dietitians (Article L. 4371-1 of the Public Health Code), and diagnosing or prescribing outside a medical license can trigger prosecution for illegal practice of medicine or pharmacy.
@@ -44,13 +47,14 @@ Under French law, **the title of naturopath is neither regulated nor recognized 
 
 Naturopathy is not a single standardized intervention suited to one unified trial, yet institutional scrutiny of its claims and real-world impact is stark:
 
-- **Australian government evidence evaluation (NHMRC, published March 2025):** in its systematic [*Natural Therapies Review 2024 — Naturopathy evidence evaluation*](https://www.health.gov.au/resources/publications/natural-therapies-review-2024-naturopathy-evidence-evaluation?language=en) ([full PDF report](https://health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-naturopathy-evidence-evaluation.pdf); 16 eligible studies out of more than 6,300 screened records), Australia found **no high-certainty evidence** across any of the 14 conditions assessed. Available data are low to very low certainty—little to no effect on multiple sclerosis (1 study, n = 30) or cardiovascular risk factors / type 2 diabetes (1 study, n = 246), an uncertain modest signal in PCOS (1 study, n = 122 combining lifestyle and herbal interventions), very low certainty for most outcomes, and **44 critical or important clinical outcomes with zero studies**.
+- **Australian evaluation.** The *Natural Therapies Review 2024*, published in 2025, included 16 studies from over 6,300 records. There was no high-certainty evidence for any of the 14 conditions examined. Findings suggest little or no effect in multiple sclerosis (30 participants) and uncertain benefit in polycystic ovary syndrome (122 participants, lifestyle measures and herbs). No study addressed 44 critical or important outcomes.
+- **Cardiovascular risk.** In the Canadian trial by Seely et al. (2013), 246 people were randomized and 207 completed follow-up. At one year, estimated ten-year cardiovascular risk was 7.74% in the group also receiving lifestyle, dietary and supplementation advice versus 10.81% in the control group. This is the **same trial** assessed in section 4.15 of the Australian report, which rated it at high risk of bias. The score does not measure actual heart attacks or isolate an effect of vitalism.
 - **Fasting, restrictive regimens, and "detox" claims in cancer care:** the collective review by France's [NACRe network / INCa (November 2017)](https://www.reseaunacre.eu/le-reseau-nacre/publications/rapport-nacre-jeune-regimes-restrictifs-cancer-2017) concludes that no clinical data show any benefit from fasting or restrictive diets in oncology, while warning of severe malnutrition and sarcopenia. Recent meta-analyses confirm that negative verdict: Ferro et al. (2023; 9 studies including 5 RCTs) found no reduction in chemotherapy toxicities (`RR = 1.10`, 95% CI `0.77–1.59`) or neutropenia (`RR = 1.33`, 95% CI `0.90–1.97`); Drexler et al. (2023; 8 studies, 379 patients) found that short-term fasting fails to improve quality of life while exposing patients to harmful involuntary weight loss; and an updated systematic review through March 2025 (Maes et al., 2025; 9 studies, 354 patients) confirmed no anticancer benefit or reduction in clinical toxicities from intermittent fasting. Likewise, alkaline diets lack any randomized trial or protective association (Fenton & Huang, 2016; the sole eligible cohort found no link with bladder cancer, `OR = 1.15`, 95% CI `0.86–1.55`), and commercial detox diets lack any randomized clinical trial (Klein & Kiat, 2015).
 - **MIVILUDES (2022–2024 activity report):** France's Interministerial Mission of Vigilance and Combat against Sectarian Aberrations ([official PDF report](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf)) documents rising reports in the "health and wellness" sector. It singles out naturopathic excesses such as claims that fasting cures severe illnesses, guilt-inducing rhetoric, abandonment of chemotherapy, and unregulated training networks.
 - **EFSA and ANSES:** the European Food Safety Authority has rejected "detox" health claims. France's ANSES regularly flags nutrivigilance hazards from concentrated supplements and warns against restrictive diets or [feeding infants beverages other than breast milk and regulated infant formula](https://www.anses.fr/fr/content/risques-lies-a-lalimentation-des-nourrissons-avec-des-boissons-autres-que-le-lait) (alongside the [June 2019 PNNS 0–3 years dietary guidelines update](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les)), highlighting severe and sometimes irreversible nutritional deficiencies caused by ordinary plant-based drinks.
-- **Cancer survival risks:** a U.S. registry study by Johnson et al. (*JAMA Oncology*, 2018) found that patients with curable cancers who use complementary therapies while refusing or delaying standard treatments experience significantly higher mortality.
+- **Foregoing cancer care.** Johnson et al. (*JAMA Oncology*, 2018) compared 258 people using complementary approaches with 1,032 matched controls from a registry of 1.9 million people with potentially curable cancers. The hazard ratio for death was 2.08 (95% CI 1.50–2.90) in the model excluding treatment refusal or delay. Including these factors reduced the estimate to 1.39 (95% CI 0.83–2.33), a statistically nonsignificant association. These observational data suggest a role for foregoing care without establishing a causal effect of any specific practice. A separate study by Johnson et al. (*JNCI*, 2018) examined complete substitution for conventional treatment and found higher mortality in this group (HR 2.50, 95% CI 1.88–3.27).
 
-It is **established** that naturopathy's foundational tenets (humoral clogging, detoxification, food-induced blood acidosis) are scientifically unfounded and that the sector concentrates serious safety alerts from public authorities. When clients feel better after an appointment, that improvement stems by **inference** from natural recovery and regression to the mean, ordinary health habits (regular sleep, exercise, cutting back on alcohol and ultra-processed foods) already backed by preventive medicine, and the contextual effects of an unhurried consultation—processes detailed in our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/). What share of practitioners stick to benign lifestyle coaching rather than crossing into dangerous protocols or illegal medical practice remains **unknown**, as no official registry exists.
+Trials of combined programs do not validate claims about “detoxification” or tissue acidification. Improvements may also reflect lifestyle changes, the natural course of symptoms or [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/). The proportion of practitioners who offer only general advice remains unknown.
 
 ## Documented risks, loss of chance, and vigilance
 
@@ -61,12 +65,14 @@ It is **established** that naturopathy's foundational tenets (humoral clogging, 
 
 *Informational notice: this sheet summarizes scientific and regulatory evidence for educational purposes only. It does not replace medical care or advice from a physician or state-registered dietitian.*
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **MIVILUDES (2025):** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (sections on health and naturopathic deviations, in French).
-- **NHMRC / Australian Government Department of Health and Aged Care (2023, published March 2025):** [*Natural Therapies Review 2024 — Naturopathy evidence evaluation*](https://www.health.gov.au/resources/publications/natural-therapies-review-2024-naturopathy-evidence-evaluation?language=en) ([full PDF report](https://health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-naturopathy-evidence-evaluation.pdf)).
+- **NHMRC / Australian Government Department of Health and Aged Care (2023, published March 2025):** [*Natural Therapies Review 2024 — Naturopathy evidence evaluation*](https://www.health.gov.au/resources/publications/natural-therapies-review-2024-naturopathy-evidence-evaluation?language=en) ([report, section 4.15](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-naturopathy-evidence-evaluation.pdf#page=74)).
+- **Seely D et al. (2013), *Naturopathic medicine for the prevention of cardiovascular disease: a randomized clinical trial*** — [PMID 23630244](https://pubmed.ncbi.nlm.nih.gov/23630244/).
+- **Jung B et al. (2019), *Diagnosis and management of metabolic acidosis: guidelines from a French expert panel*** — [PMID 31418093](https://pubmed.ncbi.nlm.nih.gov/31418093/).
 - **NACRe Network / French National Cancer Institute — INCa (November 2017):** [*Jeûne, régimes restrictifs et cancer : revue systématique des données scientifiques et analyse socio-anthropologique sur la place du jeûne en cancérologie*](https://www.reseaunacre.eu/le-reseau-nacre/publications/rapport-nacre-jeune-regimes-restrictifs-cancer-2017) (in French).
 - **ANSES (2013 / 2019):** [*Risques liés à l'alimentation des nourrissons avec des boissons autres que le lait maternel et les substituts du lait*](https://www.anses.fr/fr/content/risques-lies-a-lalimentation-des-nourrissons-avec-des-boissons-autres-que-le-lait) and [*PNNS dietary guidelines update for children aged 0 to 3 years*](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les) (June 2019, in French).
 - **WHO / OMS (2010):** [*Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in naturopathy*](https://www.who.int/publications/i/item/9789241599658).
@@ -78,15 +84,32 @@ It is **established** that naturopathy's foundational tenets (humoral clogging, 
 - **Klein AV, Kiat H (2015):** *Detox diets for toxin elimination and weight management: a critical review of the evidence*, *J Hum Nutr Diet*, 28(6):675-686 (`PMID 25522674`, DOI [`10.1111/jhn.12286`](https://doi.org/10.1111/jhn.12286)).
 - **Downey L, Tyree PT, Huebner CE, Lafferty WE (2010):** *Pediatric vaccination and vaccine-preventable disease acquisition: associations with care by complementary and alternative medicine providers*, *Matern Child Health J*, 14(6):922-930 (`PMID 19760163`, DOI [`10.1007/s10995-009-0519-5`](https://doi.org/10.1007/s10995-009-0519-5), `PMC2924961`).
 - **Johnson SB et al. (2018):** *Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers*, *JAMA Oncology*, DOI [`10.1001/jamaoncol.2018.2487`](https://doi.org/10.1001/jamaoncol.2018.2487).
+- **Johnson SB et al. (2018), *Use of Alternative Medicine for Cancer and Its Impact on Survival*** — [PMID 28922780](https://pubmed.ncbi.nlm.nih.gov/28922780/).
 - **Faasse K, Petrie KJ (2013):** *The nocebo effect: patient expectations and medication side effects*, *Postgrad Med J*, DOI [`10.1136/postgradmedj-2012-131730`](https://doi.org/10.1136/postgradmedj-2012-131730) (PMID `23842213`).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*):** Bertrand Deleporte, [*Naturopathie*](https://www.afis.org/Naturopathie) (2025); Séverine Gratia, [*Naturopathie : l'imposture scientifique*](https://www.afis.org/Naturopathie-l-imposture-scientifique) (2026) and [*Acidose et « déséquilibre acido-basique » : un nouveau fléau ?*](https://www.afis.org/Acidose-et-desequilibre-acido-basique-un-nouveau-fleau) (2023).
-- **La Tronche en Biais:** Acermendax, [*La physiopathie™*](https://menace-theoriste.fr/physiopathie/) (2017) and [*Le discours de Thierry Casasnovas est-il dangereux ?*](https://menace-theoriste.fr/11820-2/) (2021); Mathieu Repiquet, [*Pungao : entre FakeMed et mésinformation médicale*](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/) (2021).
-- **Méta de Choc:** Élisabeth Feytit, [*Formations bullshit : comment les éviter ?*](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (2026).
-- **Le Cercle du bien-être rationnel (CERBER):** cross-cutting analyses in [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/) and [*Massage métamorphique*](https://cercle-bien-etre-rationnel.fr/massages/metamorphique/).
-- **Richard Monvoisin / CORTECS:** Sohan Tricoire, twelve-part series [*Regard critique sur la naturopathie*](https://cortecs.org/science-croyances/regard-critique-sur-la-naturopathie/) (2023), including [*Les cinq piliers de la naturopathie*](https://cortecs.org/science-croyances/les-cinq-piliers-de-la-naturopathie/), [*Les principaux dangers de la naturopathie*](https://cortecs.org/science-croyances/les-principaux-dangers-de-la-naturopathie/), and [*Naturopathie et exercices illégaux de la médecine et de la diététique*](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/naturopathie/); [Naturopathy argument (FR)](https://nofakemed.fr/argumentaire-naturopathie/)
+- **Sohan Tricoire, CORTECS** · FR — [The foundations of naturopathy](https://cortecs.org/science-croyances/regard-critique-sur-la-naturopathie/).
+- **CORTECS** · FR — [Examples of risks, to read alongside the safety warnings above](https://cortecs.org/science-croyances/les-principaux-dangers-de-la-naturopathie/).
+- **Inserm, Canal Détox** · FR — [Which fasting protocols have been studied in cancer?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/).
+- **Julie Pacorel, AFP Factuel** · FR — [Investigating claims that fasting cures cancer](https://factuel.afp.com/doc.afp.com.34HP8J9).
+- **AFP Factuel** · FR — [Alkaline diets and cancer](https://factuel.afp.com/doc.afp.com.34NB77D).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/naturopathie/) · [Position paper (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [Acidose et « déséquilibre acido-basique » : un nouveau fléau ?](https://www.afis.org/Acidose-et-desequilibre-acido-basique-un-nouveau-fleau).
+- La Menace Théoriste · FR — [Le discours de Thierry Casasnovas est-il dangereux ?](https://menace-theoriste.fr/11820-2/).
+- La Menace Théoriste · FR — [Pungao : entre FakeMed et mésinformation médicale](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/).
+- CORTECS · FR — [Naturopathie et exercices illégaux de la médecine et de la diététique](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/).
+
+**Undue influence and marketing**
+
+- Méta de Choc · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/).
+- CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).

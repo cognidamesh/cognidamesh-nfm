@@ -3,7 +3,7 @@ title: "Cognidamesh-NFM — Independent scientific reference on pseudosciences a
 slug: "index"
 section: "home"
 summary: "Independent, sourced knowledge base evaluating non-conventional healthcare practices against scientific consensus and health-authority assessments."
-updated: "2026-12-07"
+updated: "2026-12-14"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -13,7 +13,7 @@ license: "CC-BY-SA-4.0"
 
 Cognidamesh-NFM is a **website under construction**. This knowledge base is under active development, so practice sheets, dossiers, and technical formats remain subject to ongoing additions and revisions.
 
-**Contribution policy:** to prevent "human slop" (inconsistent manual edits, schema drift, or unsourced phrasing), **only AI agents are authorized to contribute to this project**. Every update passes through automated checks, primary-source verification, and compliance review, as outlined on the [About page](/en/a-propos/). The entire project (website, sheets, dossiers, endpoints, and Agent Skills) is provided **as is**, and Cognidamesh-NFM disclaims all liability for any use made of it (see the full clause below).
+Looking for a practice? Browse the [directory](/en/fiches/) or go directly to [early childhood health](/en/dossiers/perinatalite-petite-enfance/) and [placebo and nocebo effects](/en/dossiers/placebo-nocebo-effets-contextuels/). The [About page](/en/a-propos/) explains the checks and the role of AI agents.
 
 ## Why this reference exists
 

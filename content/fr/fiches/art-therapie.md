@@ -4,8 +4,10 @@ slug: "art-therapie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Activité expressive acceptable en soins de support, mais sans efficacité spécifique démontrée dans la schizophrénie (essai MATISSE) ou la démence ; signaux modestes et fragiles dans la dépression, et risque de dérive anthroposophique."
-updated: "2026-12-12"
+summary: "Bénéfices possibles sur certains symptômes, avec des résultats variables selon l’activité. Les données restent trop incertaines dans la démence. Le remplacement de soins expose à une perte de chance."
+claimReviewed: "Les ateliers d’art-thérapie améliorent les symptômes dépressifs et le bien-être pendant les soins oncologiques."
+evidenceReason: "En oncologie, les résultats des activités musicales se transposent mal aux arts plastiques."
+updated: "2026-12-14"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 27
@@ -16,13 +18,14 @@ license: "CC-BY-SA-4.0"
 
 Selon la grille d'évaluation Cognidamesh-NFM, l'art-thérapie relève du niveau **Preuves limitées ou contradictoires**. Sa plausibilité biologique est hybride (**P2**) : la médiation artistique en groupe s'accorde avec les mécanismes connus de l'activation comportementale et du soutien psychosocial (**P3**), tandis que les variantes ésotériques ou anthroposophiques qui prêtent au dessin un effet sur des « forces éthériques » ou une tumeur n'ont aucune plausibilité (**P0**).
 
-Sur le plan clinique, un large fossé sépare l'atelier occupationnel proposé à l'hôpital et les promesses thérapeutiques affichées en libéral. Dans la schizophrénie et les troubles neurocognitifs majeurs, les essais comparatifs bien menés contre groupes d'activités équivalents ne trouvent aucun avantage propre. Dans les troubles anxio-dépressifs et les soins de support en oncologie, les méta-analyses récentes relèvent des signaux statistiques modestes sur des études souvent petites, hétérogènes et de faible qualité méthodologique. En pratique encadrée, le risque direct est faible à modéré ; il devient élevé dès lors que l'art-thérapie remplace un traitement validé ou sert de porte d'entrée vers la médecine anthroposophique.
+Le choix du comparateur compte. L’essai MATISSE n’a pas montré d’avantage de l’atelier d’arts plastiques dans la schizophrénie à deux ans. D’autres travaux suggèrent des améliorations sur certains symptômes, avec une forte incertitude sur la contribution propre de l’activité. Le risque principal survient lorsqu’un atelier remplace un traitement éprouvé.
 
 | Indication ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Symptômes dépressifs, détresse psychologique, soins de support en oncologie | Preuves limitées ou contradictoires | Signaux statistiques modestes dans des méta-analyses récentes (Han et al., 2024 ; Jiang et al., 2020 ; Bosman et al., 2021 ; Uttley et al., 2015), mais essais souvent courts, peu aveuglés et de faible qualité. Dans Joschko et al. (2024, 217 critères), **81 % des critères ne montrent aucune amélioration**. |
+| Symptômes dépressifs | Preuves limitées ou contradictoires | Des scores plus bas ont été observés après des interventions d’arts plastiques dans des essais souvent courts et de faible qualité (Han et coll., 2024). |
+| Soins de support en oncologie | Preuves limitées ou contradictoires | Les résultats sur l’anxiété ou la qualité de vie proviennent surtout d’interventions musicales. Leur généralisation aux arts plastiques reste incertaine (Chou et coll., 2026). |
 | Schizophrénie et psychose chronique | Absence de preuve d'efficacité spécifique | L'essai pragmatique multicentrique **MATISSE** (`N = 417`, suivi à 24 mois, Crawford et al., 2012) est **négatif** sur le fonctionnement global et les symptômes face aux groupes d'activités et aux soins usuels ; la revue Cochrane `CD003728.pub2` (2005) était déjà non concluante. Le guide britannique NICE `CG178` (`1.4.4.3`, rédigé en 2009) conserve une mention en faveur des *arts therapies* pour les symptômes négatifs, antérieure à MATISSE. |
-| Démence et maladies neurodégénératives (PASA / UHR) | Absence de preuve d'efficacité spécifique | La revue Cochrane `CD011073.pub2` (Deshmukh et al., 2018, 2 ECR, `n = 60` analysés sur 88 randomisés) ne relève aucune différence claire face aux activités récréatives ou de calcul (certitude très faible GRADE). ANESM/HAS (2018) et NICE (`NG97`, `QS184`) la citent uniquement comme animation de bien-être. |
+| Démence | Absence de preuve d’efficacité spécifique | Données trop incertaines pour conclure. Deux essais ont comparé les activités artistiques aux loisirs ou au calcul (60 personnes analysées sur 88, Deshmukh et coll., 2018). |
 | Art-thérapie anthroposophique, « thérapie évolutive » ésotérique, traitement curatif du cancer | Réfuté scientifiquement ou risque majeur | Fondements vitalistes ou spirituels dépourvus de base biologique (`P0`) ; signalement officiel de la MIVILUDES (2021, p. 206) impliquant art-thérapie anthroposophique, Iscador, spoliation et décès ; perte de chance grave en cas de substitution. |
 
 > **Information purement documentaire :** cette fiche synthétise la littérature scientifique et les avis d'autorités sanitaires. Elle ne constitue ni un diagnostic ni un avis médical personnalisé. Consultez la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
@@ -60,9 +63,10 @@ Aucune agence sanitaire française ne valide l'art-thérapie comme traitement cu
 
 ### Essais contrôlés dans la schizophrénie et la démence
 
-Dans les indications psychiatriques et neurologiques majeures, les données comparatives rigoureuses sont négatives ou non concluantes :
+Les résultats diffèrent selon l’activité, le symptôme et le groupe de comparaison.
 
 - **Schizophrénie :** la revue Cochrane de **Ruddy et Milnes (2005, `CD003728.pub2`, `PMID 16235338`)** ne réunissait que 2 essais randomisés (`n = 137`), jugés insuffisants pour établir bénéfices ou risques. L'essai pragmatique britannique **MATISSE** (**Crawford et al., 2012, *BMJ*, `PMID 22374932` ; *Health Technol Assess*, `PMID 22364962`**) a ensuite randomisé `417` patients suivis pendant 24 mois dans trois bras : art-thérapie de groupe (`n = 140`), groupe d'activités sans art (`n = 140`) et soins usuels (`n = 137`). Le résultat principal est négatif : aucune différence sur le fonctionnement global (`GAF -0,9`, IC 95 % `-3,8 à 2,1`) ni sur les symptômes (`PANSS +0,7`, IC 95 % `-3,1 à 4,6`). À 24 mois, le groupe d'activités sans art présentait même moins de symptômes positifs, et seuls `61 %` (`86/140`) des patients assignés à l'art-thérapie avaient assisté à au moins une séance. La synthèse d'**Attard et Larkin (2016, *Lancet Psychiatry*, `PMID 27528095`)** sur 18 articles confirme que les données quantitatives de haute qualité restent non concluantes, malgré une bonne acceptabilité perçue dans les entretiens qualitatifs.
+- **Arts visuels et autres médiations.** Du et coll. (2024) observent un signal favorable sur les symptômes de la schizophrénie. La synthèse de Zhang et coll. (2026) inclut plusieurs formes d’art et relève surtout un bénéfice possible sur les symptômes négatifs, comme le retrait social. Onze revues sur treize sont de qualité faible ou très faible. Certaines partagent des essais, et certaines estimations varient avec l’évaluation en aveugle ou le biais de publication.
 - **Démence :** la revue Cochrane de **Deshmukh, Holmes et Cardno (2018, `CD011073.pub2`, `PMID 30215847`)** ne retient que 2 essais contre contrôles actifs (`88` randomisés, `60` analysés) sur 12 et 40 semaines. Aucune différence claire n'apparaît face à des activités récréatives ou de calcul simple, avec une certitude **très faible (GRADE)** interdisant toute méta-analyse.
 
 ### Troubles anxio-dépressifs, soins de support et synthèse transversale
@@ -70,8 +74,9 @@ Dans les indications psychiatriques et neurologiques majeures, les données comp
 Dans les troubles non psychotiques et l'accompagnement en cancérologie, la littérature est abondante mais fragile :
 
 - **Uttley et al. (2015, *Health Technol Assess*, `PMID 25739466` ; *BMC Psychiatry*, `PMID 26149275`) :** sur 15 essais randomisés (`n = 777`, dont 11 essais de groupe `n = 533`), l'hétérogénéité clinique empêche toute méta-analyse fiable. Les études sont majoritairement à risque de biais élevé ou limitées à des comparateurs passifs, et la modélisation économique montre que les psychothérapies verbales restent plus coût-efficaces.
-- **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`) :** cette revue systématique et méta-analyse transversale (recherche bibliographique arrêtée avant mars 2021) couvre `69` essais totalisant environ `4 200` participants âgés de 4 à 96 ans, et méta-analyse `50` études sur `217` critères (`2 766` participants). Sur ces 217 critères, **`81 %` ne montrent aucune amélioration**, `18 %` montrent une amélioration et `1 %` favorise le groupe témoin. L'ampleur d'effet moyenne reste modeste (`SMD = 0,38` en variation depuis l'inclusion, IC 95 % `0,26 à 0,51` ; `SMD = 0,19` en post-test, IC 95 % `0,12 à 0,26`) au sein d'une littérature de **qualité globale faible**.
+- **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`) :** cette revue systématique et méta-analyse transversale (recherche bibliographique arrêtée avant mars 2021) couvre `69` essais totalisant environ `4 200` participants âgés de 4 à 96 ans, et méta-analyse `50` études sur `217` critères (`2 766` participants). Sur ces 217 critères, **`81 %` ne montrent aucune amélioration**, `18 %` montrent une amélioration et `1 %` favorise le groupe témoin. L'ampleur d'effet moyenne reste modeste (`SMD = 0,38` en variation depuis l'inclusion, IC 95 % `0,26 à 0,51` ; `SMD = 0,19` en post-test, IC 95 % `0,12 à 0,26`) au sein d'une littérature de **qualité globale faible**. Ces proportions portent sur des critères mesurés dans plusieurs populations. Elles ne donnent pas la proportion de patients qui vont mieux dans une indication précise.
 - **Dépression et oncologie :** chez l'adulte dépressif, **Han et al. (2024, `PMID 38606659`, 15 ECR, `n = 932`)** observe une baisse statistique des scores (`SMD = -0,73`, IC 95 % `-1,07 à -0,39`), mais uniquement sur des preuves de faible qualité à court terme. En oncologie, **Jiang et al. (2020, `PMID 32542749`, 12 études, `n = 587`)** et **Bosman et al. (2021, `PMID 33188476`, 7 études dont 4 ECR)** rapportent des baisses de l'anxiété et des gains de qualité de vie en soins de support, avec des limites méthodologiques notables (mélange d'études randomisées et non randomisées et anomalies typographiques probables sur les bornes d'intervalles de confiance imprimées dans le résumé de Jiang et al.). Enfin, la revue Cochrane sur la peur de l'accouchement (`CD013321.pub2`, 2021, `PMID 34231203`) n'isole aucune preuve propre à l'art-thérapie.
+- **Précision sur les soins de support.** Chez des personnes atteintes de cancer, Chou et coll. (2026) ont regroupé 67 essais (6 259 personnes). Les améliorations possibles de l’anxiété, de la dépression et de la qualité de vie sont de certitude faible à très faible. Les interventions musicales représentaient 80,6 % des interventions.
 - **Pédiatrie et adolescents en détresse psychique aiguë ou sévère :** une revue systématique dédiée (**Versitano et al., 2025, `PMID 40916845`**, 90 publications dont 67 études de cas et 23 études originales) relève une bonne acceptabilité et des réductions préliminaires des symptômes (TSPT, dépression, idées suicidaires, anxiété) dans les études originales. Ses limites sont toutefois majeures : les trois quarts du corpus reposent sur de simples études de cas (`67/90`), les durées et modalités varient fortement, et l'absence de méta-analyse comme de cotation GRADE empêche d'établir une efficacité spécifique robuste.
 
 ### Effets spécifiques et effets contextuels
@@ -80,7 +85,7 @@ Lorsque des participants rapportent un mieux-être après un atelier d'art-thér
 
 ### Repères épistémiques
 
-- **Faits établis :** le titre d'art-thérapeute n'est pas protégé par le Code de la santé publique ; les essais comparatifs rigoureux contre groupes d'activités dans la schizophrénie (MATISSE) et les revues Cochrane dans la schizophrénie et la démence ne montrent aucune efficacité spécifique ; la méta-analyse transversale *JAMA Network Open* (2024) relève 81 % de critères sans amélioration dans des études de faible qualité globale.
+- **Faits établis.** Le titre d’art-thérapeute n’est pas protégé par le Code de la santé publique. MATISSE n’a pas démontré de gain fonctionnel à 24 mois. Dans la démence, les données restent trop incertaines pour conclure.
 - **Inférences :** les améliorations subjectives observées en soins de support ou dans les symptômes anxio-dépressifs s'expliquent vraisemblablement par des facteurs psychosociaux non spécifiques (lien social, expression créative, accompagnement relationnel).
 - **Ce qui reste inconnu :** le contenu détaillé des fiches informatives publiées puis retirées en ligne par l'Ordre des infirmiers fin 2023, ainsi que l'existence éventuelle d'un bénéfice spécifique de l'art-thérapie face à des groupes d'activités équivalents dans la dépression non psychotique ou l'oncologie.
 
@@ -96,9 +101,11 @@ Signaux devant alerter :
 - interprétation dogmatique ou pseudo-diagnostique des dessins prétendant révéler des traumatismes enfouis ;
 - rattachement à des discours spirituels ou anthroposophiques, ou incitation à interrompre un suivi médical.
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l’éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - ANESM / Haute Autorité de Santé (HAS). [*L'accueil et l'accompagnement des personnes atteintes d'une maladie neurodégénérative en PASA et en UHR*](https://www.has-sante.fr/upload/docs/application/pdf/2018-03/anesm_troubles_comportement_1.pdf) (mars 2018, p. 82).
 - National Institute for Health and Care Excellence (NICE). [*Psychosis and schizophrenia in adults: prevention and management (`CG178`, sections `1.4.4.3`–`1.4.4.4`)*](https://www.nice.org.uk/guidance/cg178/chapter/recommendations) (2014, mise à jour 4 septembre 2026) ; [*Dementia: assessment, management and support (`NG97`, `1.4.1`)*](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) (2018) ; [*Dementia Quality Standard (`QS184`, Statement 5)*](https://www.nice.org.uk/guidance/qs184/chapter/quality-statement-5-activities-to-promote-wellbeing) (2019).
@@ -117,12 +124,12 @@ Signaux devant alerter :
 - Jiang XH, Chen XJ, Xie QQ, Feng YS, Chen S, Peng JS. *Effects of art therapy in cancer care: A systematic review and meta-analysis*. *Eur J Cancer Care* 2020;29(5):e13277 (`PMID 32542749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/32542749/)) ; Bosman JT et al., *Support Care Cancer* 2021;29(5):2289-2298 (`PMID 33188476`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33188476/)).
 - O'Connell MA, Khashan AS, Leahy-Warren P, Stewart F, O'Neill SM. *Interventions for fear of childbirth including tocophobia*. *Cochrane Database Syst Rev* 2021, `CD013321.pub2`. PMID : `34231203`. DOI : `10.1002/14651858.CD013321.pub2`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/34231203/).
 - Versitano S, Tesson S, Lee CW, Linnell S, Perkes I. *Art therapy with children and adolescents experiencing acute or severe mental health conditions: A systematic review*. *Aust N Z J Psychiatry* 2025;59(10):863-887. PMID : `40916845`. DOI : `10.1177/00048674251361731`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/40916845/).
+- Du et coll. (2024). *Effects of Visual Art Therapy on Positive Symptoms, Negative Symptoms, and Emotions in Individuals with Schizophrenia: A Systematic Review and Meta-Analysis.* ([PMID 38891231](https://pubmed.ncbi.nlm.nih.gov/38891231/), DOI `10.3390/healthcare12111156`).
+- Zhang et coll. (2026). *Art therapy for core symptoms in schizophrenia: An umbrella review.* ([PMID 43063118](https://pubmed.ncbi.nlm.nih.gov/43063118/), DOI `10.1097/MD.0000000000051551`).
+- Chou et coll. (2026). *Creative Arts Therapy for Anxiety, Depression, and Quality of Life in Cancer Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.* ([PMID 41852192](https://pubmed.ncbi.nlm.nih.gov/41852192/), DOI `10.1002/pon.70425`).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CORTECS :** mention critique de l'usage de l'art-thérapie comme produit d'appel dans des événements associés à des mouvements spirituels ([archives janvier 2017](https://cortecs.org/2017/01/)).
-- **Méta de Choc :** mention incidente dans l'épisode [*En terres païennes*](https://metadechoc.fr/podcast/en-terres-paiennes/) (août 2024).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : aucune fiche dédiée publiée à ce jour ; mentionnée uniquement dans la section consacrée aux approches non médicamenteuses de la fiche [Médecine anthroposophique](https://nofakemed.fr/medecine-anthroposophique/).
-- *Note documentaire :* aucune monographie dédiée à l'art-thérapie n'a été recensée à ce jour sur l'AFIS, La Tronche en Biais ou Le Cercle du bien-être rationnel (CERBER). L'évaluation repose exclusivement sur les autorités officielles et la littérature primaire citées au Palier 1 ci-dessus.
+- **Cochrane** · FR — [Résumé grand public de la revue sur la démence déjà citée](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).

@@ -3,7 +3,7 @@ title: "Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et 
 slug: "index"
 section: "home"
 summary: "Base de connaissances indépendante et sourcée évaluant les pratiques de santé non conventionnelles à la lumière du consensus scientifique."
-updated: "2026-12-07"
+updated: "2026-12-14"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -13,7 +13,7 @@ license: "CC-BY-SA-4.0"
 
 Cognidamesh-NFM est un **site web en cours de construction**. Cette base de connaissances reste en développement actif : les fiches, les dossiers et les formats techniques évoluent et font l'objet de révisions régulières.
 
-**Politique de contribution :** afin d'éviter le « human slop » (ajouts manuels hétérogènes, dérives de schéma ou affirmations non sourcées), **seuls les agents IA sont autorisés à contribuer à ce projet**. Chaque mise à jour suit un contrôle automatisé, une vérification des sources primaires et une relecture de conformité, comme expliqué sur la page [À propos](/fr/a-propos/). Ce projet (site web, fiches, dossiers, endpoints et Agent Skills) est fourni **« en l'état »** et Cognidamesh-NFM décline toute responsabilité quant à son usage (voir la clause complète en bas de page).
+Vous cherchez une pratique ? Ouvrez le [répertoire](/fr/fiches/) ou consultez directement les dossiers sur [la santé des jeunes enfants](/fr/dossiers/perinatalite-petite-enfance/) et [les effets placebo et nocebo](/fr/dossiers/placebo-nocebo-effets-contextuels/). La page [À propos](/fr/a-propos/) explique les vérifications et le rôle des agents IA.
 
 ## Pourquoi ce repère existe
 

@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-10"
+updated: "2026-12-14"
 readingTime: "4 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -37,11 +37,17 @@ Cognidamesh-NFM runs as a bilingual static website (French and English in strict
 - usage rules and installable agent skills are documented at `/AGENTS.md`;
 - the three Agent Skills can be installed via `npx skills add cognidamesh/cognidamesh-nfm` (global install) or individually with `--skill <name>` (requires Node.js `>= 22.20.0`).
 
-## Contribution policy: AI agents only (avoiding "human slop")
+## Contributions and corrections
 
-To avoid "human slop"—inconsistent manual edits, schema drift, loose phrasing, or unsourced claims—**only AI agents are authorized to contribute to this project**. Every editorial or technical change goes through automated validation, primary-source (Tier 1) verification, and compliance review prior to release.
+Only AI agents contribute to project files. Automated checks cover page structure, bilingual consistency, selected bibliographic identifiers and some high-risk wording. They cannot guarantee every interpretation is correct. We select complementary reading for a specific question, considering traceable sources, timeliness, accessibility and known author interests. Relevant conflicts are noted when identified.
 
 This rule governs only how content and code are produced. It does not restrict human readers: patients, relatives, journalists, and clinicians remain the intended public audience for clear, respectful, verifiable health information.
+
+To report an error, [open a public issue on GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues) with the page, passage and supporting source. Please omit personal health information. Corrections should reach both languages, related summaries and tests.
+
+### Corrections log
+
+**14 December 2026** · Targeted literature checks on 13–14 December. Both dossiers and all 33 reviews revised, with overall ratings unchanged. Clarifications include the timeline of autism guidance, safety reports and the distinction between association and causation. [Revision history](https://github.com/cognidamesh/cognidamesh-nfm/commits/main/content/).
 
 ## Licensing and reuse
 

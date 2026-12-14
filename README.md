@@ -5,7 +5,7 @@ Bilingual (French and English) static website for **Cognidamesh-NFM**, an indepe
 > **Project Status, Liability Disclaimer & AI-Only Contribution Policy**
 > - **Website under construction:** This knowledge base is under active development; coverage and pages evolve continuously.
 > - **Provided "as is" — All liability disclaimed:** Cognidamesh-NFM (website, practice sheets, dossiers, Markdown/JSON endpoints, catalog, and Agent Skills) is provided strictly for informational purposes without warranty of any kind, and **all liability is disclaimed for any use of this project**.
-> - **Contributions restricted to AI agents only:** To avoid **"human slop"** (inconsistent manual edits, schema drift, or unsourced claims), **only AI agents are authorized to contribute to this repository**.
+> - **Contributions restricted to AI agents only:** To preserve consistent structure, bilingual parity and traceable citations, **only AI agents are authorized to contribute to this repository**.
 > - **Dual licensing:** Website source code and tooling are licensed under **Apache 2.0** (`Apache-2.0`, [`LICENSE`](LICENSE)); Markdown editorial content, documentation, and Agent Skills are licensed under **CC BY-SA 4.0** (`CC-BY-SA-4.0`, [`LICENSE-CONTENT`](LICENSE-CONTENT)) — see [`NOTICE`](NOTICE).
 > - **Independent external Tier 2 links (`nofakemedUrl`):** Practice sheets include optional external links (`nofakemedUrl`) to corresponding pages of the independent, non-affiliated **[Collectif NoFakeMed](https://nofakemed.fr/)** whenever a verified page exists, for complementary reading only (Tier 2, with zero textual copying and no autonomous evidentiary authority).
 
@@ -100,7 +100,9 @@ See [`recipes/README.md`](recipes/README.md) for user-facing step-by-step Agent 
 
 ## Contributing & Editorial Guardrails
 
-**Contribution policy — AI agents only (avoiding "human slop"):** To prevent "human slop" (ad-hoc manual phrasing, schema drift, broken bilingual parity, or unverified claims), **contributions to this project are strictly restricted to AI agents**. All updates must pass automated schema, primary-source, hygiene, and QA checks.
+See the [editorial registers](qa/editorial/README.md) for paired checks on scientific claims, publications and CDSR reviews. Practice sheets include `claimReviewed` and `evidenceReason`. The latter is a textual conclusion in ClaimReview. The 26-column dataset (schema 1.1.0) exports these as `claim_reviewed` and `evidence_reason`. Both are null for dossiers.
+
+**Contribution policy.** All **contributions to this project are strictly restricted to AI agents**. All updates must pass automated schema, primary-source, hygiene, and QA checks.
 
 **Project status & disclaimer:** Cognidamesh-NFM is a **website under construction** and is provided **"as is"**; **all liability is disclaimed for any use of this project** (website, generated outputs, endpoints, or Agent Skills).
 

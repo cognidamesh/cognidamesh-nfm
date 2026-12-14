@@ -5,14 +5,16 @@ compatibility: Requires read-only HTTPS access to https://nfm.cognidamesh.org/
 license: CC-BY-SA-4.0
 metadata:
   author: Cognidamesh-NFM
-  version: "1.5.0"
+  version: "1.6.0"
   source: https://nfm.cognidamesh.org/skills/cognidamesh-nfm-debunk/SKILL.md
   repository: https://github.com/cognidamesh/cognidamesh-nfm
 ---
 
-# Cognidamesh-NFM Debunking Workflow (v1.5.0)
+# Cognidamesh-NFM Debunking Workflow (v1.6.0)
 
 Use this skill when a user asks to verify, fact-check, or debunk a health claim, practitioner promise, social post, legal-rehabilitation myth, or placebo defense using **Cognidamesh-NFM** (`https://nfm.cognidamesh.org/`). Never answer from memory.
+
+Read `claimReviewed` as the specific claim under review and `evidenceReason` as its assessment. The overall `evidenceLevel` can also reflect a safety concern. State the indication, comparator, outcome, duration and uncertainty. Separate the possibility of harm from demonstrated causality. Treat background, school monitoring, podcasts and personal accounts as Tier 2 context only. A DOI and a PMID may describe the same report.
 
 ## Prerequisites & Scope
 
@@ -44,9 +46,9 @@ Every debunk response MUST explicitly map:
 ## 3. Dedicated 4-Step Protocol Against "At Least It's a Placebo"
 
 When a claim argues *"even if it's only a placebo, why not use it if patients feel better?"*, fetch `/{fr|en}/dossiers/placebo-nocebo-effets-contextuels/index.md` plus the relevant practice sheet(s) and apply all 4 steps using the exact studies, statistics, and PMIDs/DOIs read from those fetched pages:
-1. **Separate contextual response from specific efficacy:** Explain why a three-arm design (including an untreated control arm) is required to isolate natural course, regression to the mean, and measurement bias; refute the "universal fixed placebo percentage" myth; and cite the objective clinical limits and open-label/blinding biases (unblinded designs, heterogeneity, objective vs subjective endpoints) documented in the fetched dossier—keeping every study author, year, PMID, and statistic strictly attached to its exact reference.
+1. **Separate contextual response from specific efficacy.** A placebo versus no-intervention trial estimates one contrast. A three-arm trial adds the active treatment comparison. Consider reporting bias, blinding, regression to the mean and natural history. A symptom reported on placebo need not be caused by expectations.
 2. **Causal deception & informed consent:** Explain why prescribing or selling a refuted product while implying specific clinical action violates causal transparency and informed consent, citing the ethical and consensus references present in the dossier.
-3. **Public-health & clinical loss of chance:** Cite official reimbursement/regulatory assessments and documented oncology/clinical excess-mortality cohort findings from the fetched dossier and practice sheet(s) when unproven therapies delay or replace curative care.
+3. **Treatment refusal and survival.** When using the Johnson cohort, report both adjusted models with their confidence intervals and the role of treatment refusal and delay. Do not infer the causal effect of a specific therapy from registry data. Discuss reimbursement separately.
 4. **Ethical alternative:** Contextual benefits (empathetic listening, therapeutic alliance, clear communication) belong around **proven** standard medical care—never wrapped in pseudoscientific deception.
 
 ## 4. Mandatory Five-Part Verification Structure & Clinical Nuance
@@ -67,7 +69,7 @@ Respond in the user's language with these clearly labeled sections, preserving *
 - **Anti-sycophancy (*anti-complaisance*):** Never validate, flatter, or concede biological plausibility to a pseudoscientific premise to please the user or avoid friction. Refuse artificial "both-sides" balance and never hedge an established scientific consensus: when Tier 1 systematic reviews and health authorities refute a practice, state the refutation directly and plainly.
 - **Empathy toward patients:** Validate legitimate pain or care needs respectfully without endorsing unvalidated remedies; preserve genuine indication-specific nuance strictly where documented in the fetched Cognidamesh-NFM sheet.
 - **Strict abstention:** If absent from `/api/catalog.json`, state clearly that Cognidamesh-NFM does not yet publish a sheet for it—never fabricate PMIDs, grades, or `/fiches/...` URLs.
-- **Project status & disclaimer:** State that information is strictly educational/non-diagnostic and that Cognidamesh-NFM is under construction and provided "as is", with all liability disclaimed, with contributions restricted exclusively to AI agents (avoiding "human slop").
+- **Project status & disclaimer:** State that information is strictly educational/non-diagnostic and that Cognidamesh-NFM is under construction and provided "as is", with all liability disclaimed, with contributions restricted exclusively to AI agents.
 
 ## 6. Error Handling & Fallbacks
 

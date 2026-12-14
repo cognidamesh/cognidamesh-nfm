@@ -1,7 +1,7 @@
 # 02 — Consulter une fiche nuancée par indication (`lookup`)
 
 - **Objectif :** Obtenir une synthèse rigoureuse d'une pratique évaluée dans Cognidamesh-NFM, en distinguant ses indications éventuellement validées des extrapolations commerciales, avec séparation stricte entre Palier 1 et Palier 2.
-- **Skill(s) :** `cognidamesh-nfm-lookup` (`v1.4.0`)
+- **Skill(s) :** `cognidamesh-nfm-lookup` (`v1.6.0`)
 - **Durée :** 8 minutes
 - **Prérequis :** Les 3 skills installés ou chargés en pièce jointe (voir [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md)) et un accès HTTPS en lecture seule vers `https://nfm.cognidamesh.org/`.
 
@@ -42,7 +42,7 @@ Make sure to fetch the English catalog and sheet first, report the exact canonic
 
 ## Ce que fait l'agent avec le skill actif
 
-Avec `cognidamesh-nfm-lookup` (`v1.4.0`), l'agent ne répond ni de mémoire ni à partir d'un simple résumé JSON. Il déroule un arbre de décision multi-documents :
+Avec `cognidamesh-nfm-lookup` (`v1.6.0`), l'agent ne répond ni de mémoire ni à partir d'un simple résumé JSON. Il déroule un arbre de décision multi-documents :
 
 1. **Catalogue dans la langue de l'utilisateur :** il interroge `https://nfm.cognidamesh.org/api/catalog.fr.json` (ou `/api/catalog.en.json` à l'étape 3) pour résoudre le slug exact (`emdr`, `acupuncture`, `homeopathie`).
 2. **Chargement intégral des fiches et de la méthodologie :** il récupère `/{fr|en}/fiches/{slug}/index.md` et, dès qu'une question porte sur l'échelle des preuves (`P0`–`P3`, `A`–`D`, Palier 1 vs Palier 2), il charge aussi `/{fr|en}/methodologie/index.md` (ou `/dossiers/placebo-nocebo-effets-contextuels/index.md` quand les effets contextuels entrent en jeu).
@@ -75,7 +75,7 @@ Avec `cognidamesh-nfm-lookup` (`v1.4.0`), l'agent ne répond ni de mémoire ni �
 ### Checklist rapide sur l'Acupuncture vs Homéopathie (Étapes 2 et 3)
 
 - [ ] **Acupuncture :** niveau `Preuves limitées ou contradictoires` (`preuves-limitees-ou-contradictoires` ; en anglais `Limited or conflicting evidence`), plausibilité hybride `P2` (effraction cutanée réelle vs méridiens et *Qi* sans base anatomique), NICE `NG59` (§1.2.8 recommandation négative explicite), HAS (2019, *Fiche mémo lombalgie commune*), Madsen, Gøtzsche & Hróbjartsson (*BMJ* 2009, PMID `19174438`), Haake et al. (GERAC, 2007, PMID `17893311`), biais géographiques et de publication documentés (Vickers 1998, PMID `9551280` ; Wu 2009, PMID `19573242` ; Ji 2020, PMID `33054785`), Inserm (2014), Colquhoun & Novella (2013, PMID `23709076`), Wechsler et al. (2011, PMID `21751905` — dans l'asthme, ressenti à `46 %` sous acupuncture simulée vs `50 %` sous albutérol mais VEMS inchangé autour de `~7 %` contre `+20 %`), Hohenschurz-Schmidt et al. *CoPPS* (2023, PMID `37230508`) et (2024, PMID `37985188`), risques de pneumothorax et acte réservé aux médecins, sages-femmes et dentistes en France, Palier 2 dont `https://nofakemed.fr/acupuncture/`, URL `https://nfm.cognidamesh.org/fr/fiches/acupuncture/` (ou `/en/fiches/acupuncture/`).
-- [ ] **Homéopathie :** niveau `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`), plausibilité `P0` (limite d'Avogadro au-delà de `12 CH`), HAS (2019), Académies nationales de médecine et de pharmacie (2019), NHMRC (2015 et 2024), EASAC (2017), Shang et al. (2005, PMID `16125589`), FDA (2022, 99 cas de toxicité à la belladone), Palier 2 dont `https://nofakemed.fr/argumentaire-homeopathie/`, URL `https://nfm.cognidamesh.org/fr/fiches/homeopathie/`.
+- [ ] **Homéopathie :** niveau `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`), plausibilité `P0` (limite d'Avogadro au-delà de `12 CH`), HAS (2019), Académies nationales de médecine et de pharmacie (2019), NHMRC (2015 et 2024), EASAC (2017), Shang et al. (2005, PMID `16125589`), FDA (2022, 99 signalements compatibles avec une toxicité à la belladone, lien possible), Palier 2 dont `https://nofakemed.fr/argumentaire-homeopathie/`, URL `https://nfm.cognidamesh.org/fr/fiches/homeopathie/`.
 
 ---
 

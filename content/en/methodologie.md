@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-10"
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -18,7 +18,15 @@ The Cognidamesh-NFM framework applies Evidence-Based Medicine (EBM) principles. 
 
 One practice can show valid clinical evidence for a narrow indication while remaining unproven or dangerous elsewhere. EMDR has controlled trial support for post-traumatic stress disorder, yet no credible evidence backs it as a cancer therapy. Medical hypnoanalgesia can help in irritable bowel syndrome or selected procedures, without curing organic disease.
 
-Each sheet therefore examines evidence **indication by indication**. The overall grade shown on a practice card balances any genuinely supported narrow uses against unsubstantiated commercial extrapolations and documented health hazards.
+Each review examines outcomes **by indication**. The overall editorial rating considers documented uses, commercial extrapolations and risks. Three questions guide interpretation.
+
+| Question | Where to look |
+|---|---|
+| Who benefits, and compared with what? | Indication table, effect size and uncertainty. Any GRADE assessment is taken from the cited review for a specific outcome. |
+| Is the proposed mechanism plausible? | P0 to P3 rating, distinct from clinical outcomes. |
+| What harms have been documented or are possible? | Axes A to D, direct harms and consequences of delayed care. |
+
+Level 4 can flag serious harm even if other uses remain understudied. The site’s overall rating is separate from GRADE.
 
 ### Three explicit epistemic categories
 
@@ -62,11 +70,11 @@ Improvement after an appointment never proves that a technique's claimed mechani
 
 - **Placebo substance or procedure:** an intervention with no demonstrated specific activity for the target condition, whether a pure placebo (inert tablet), an impure placebo (active substance prescribed outside any proven mechanism for that symptom), or a sham procedure (superficial skin incisions without internal repair, retractable needles).
 - **Overall placebo response:** the total change observed in a placebo arm or following a consultation. It merges **natural course and regression to the mean** (acute low back pain, infant colic, teething, colds, and passing anxiety often subside naturally after the symptom peak that prompted care), co-interventions, and measurement bias.
-- **Specific placebo effect and contextual effects:** the placebo effect proper (psychobiological modulation driven by expectations and conditioning) can only be isolated by comparing a placebo arm against a **third no-treatment arm**. It sits within broader **contextual effects** (longer 45–60 minute appointments, reassuring physical contact, clinician empathy), which can shift subjective outcomes (pain perception, discomfort, anxiety) without altering tumors, severe bacterial infections, or structural malformations.
-- **Nocebo effect:** the negative counterpart of placebo responses, where pessimistic expectations, alarming leaflets, or frightening clinical narratives trigger or amplify genuine adverse symptoms—explaining most systemic complaints recorded in placebo arms of trials such as SAMSON (statins) and COVID-19 vaccines.
+- **Contextual effects.** Randomizing participants to placebo or no intervention can estimate the difference between these settings. A third, active arm also allows a treatment-versus-placebo comparison. Expectations, reporting differences and lack of blinding limit interpretation.
+- **Nocebo effect.** Negative expectations can worsen symptoms. Symptom frequency on placebo alone cannot quantify this effect.
 - **Methodological bias:** unmeasured or broken blinding (rarely tested empirically with tools like the *Bang Blinding Index* 2004, and structurally impossible for clinicians in manual therapies, acupuncture, or psychotherapy—addressed by *CONSORT-NPT* 2017 and *CoPPS* 2023 guidelines), the *Hawthorne* effect, publication bias favoring small positive trials, and lack of general proof for simple additivity between specific and contextual effects (Boussageon et al., 2022).
 
-Accordingly, when an intervention outperforms no treatment yet repeatedly fails to surpass a credible sham procedure in rigorous trials, the observed benefit is attributed by inference to contextual effects rather than the claimed mechanism. For a full analysis of neurobiological pathways, open-label placebos, and nocebo mechanisms, see our dossier [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
+Without demonstrated superiority to a credible sham, the procedure’s specific contribution remains uncertain. Consider the precision of the estimate and any effects of the comparator. See the [examples in the placebo and nocebo dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## Risk framework and epistemic warning signs (Axes A to D)
 
@@ -85,9 +93,9 @@ A single Axis D sign is not conclusive on its own, but multiple warning signs to
 
 Cognidamesh-NFM separates cited sources into **two distinct tiers** so that science-popularization outlets are never placed on the same evidentiary footing as official public health authorities or peer-reviewed primary research.
 
-### Tier 1 — Official health authorities and primary scientific literature (probative sources)
+### Tier 1 — Evidence reviews, studies and official documents
 
-Only Tier 1 sources establish clinical facts, biological plausibility, evidence grades (levels 1 to 4), and documented medical or legal risks. They are prioritized in the following order:
+Official assessments, independent systematic reviews and clinical syntheses underpin the rating. PubMed indexes publications of varying types and quality. A PMID and DOI can identify the same paper. Two reports of a single trial are not independent replications. An individual trial informs us about its own methods and results. Case series can identify signals but cannot estimate incidence on their own. Legal texts establish rules independently of effectiveness.
 
 1. **Peer-reviewed systematic reviews and meta-analyses** with transparent methodology: syntheses indexed in PubMed/MEDLINE in leading medical journals and **peer-reviewed systematic reviews from the *Cochrane Database of Systematic Reviews* (CDSR) produced by independent clinical or methodological groups** (subject to verification of conflicts of interest, funding sources, and geographic or publication biases).
 2. **Official public health agency assessments and national academy statements**: French National Authority for Health (HAS), Inserm, ANSM, ANSES, the French National Academies of Medicine and Pharmacy, NICE (UK), WHO, FDA (US), NHMRC (Australia), EASAC, and MIVILUDES.
@@ -100,21 +108,22 @@ Only Tier 1 sources establish clinical facts, biological plausibility, evidence 
 Cognidamesh-NFM strictly distinguishes **peer-reviewed systematic reviews published in the *Cochrane Database of Systematic Reviews* (CDSR)** from other structures or outputs carrying the Cochrane name:
 
 - **Excluded from Tier 1 probative sources:** communication, networking, or summary outputs not peer-reviewed as CDSR systematic reviews (specifically thematic *Fields* including the *Cochrane Complementary Medicine Field*, their national satellites, *blogshots*, *Evidence Maps*, and outreach media), as well as raw **CENTRAL** registry records cited as evidence of efficacy without independent critical appraisal.
-- **Mandatory five-point audit for any cited CDSR review:** every retained or evaluated CDSR review is checked against five objective criteria: (1) authorship and editorial oversight by an independent clinical or methodological group, free from funding or steering by non-conventional therapy advocacy structures; (2) absence of unmanaged financial, institutional, or allegiance conflicts of interest among lead authors; (3) explicit accounting for geographic, publication, and blinding biases in included trials (such as trial corpora from specific regions or specialty journals with documented near-uniform positivity rates); (4) faithful reporting of GRADE certainty ratings and minimal clinically important differences; and (5) active editorial status (excluding or explicitly flagging withdrawn or superseded reviews).
+- **Mandatory five-point audit for any cited CDSR review:** using a review as evidence requires five checks: (1) authorship and editorial oversight by an independent clinical or methodological group, free from funding or steering by non-conventional therapy advocacy structures; (2) absence of unmanaged financial, institutional, or allegiance conflicts of interest among lead authors; (3) explicit accounting for geographic, publication, and blinding biases in included trials (such as trial corpora from specific regions or specialty journals with documented near-uniform positivity rates); (4) faithful reporting of GRADE certainty ratings and minimal clinically important differences; and (5) active editorial status (excluding or explicitly flagging withdrawn or superseded reviews).
 
-### Tier 2 — Reliable science popularization and knowledge summaries (secondary sources)
+The review register distinguishes findings from bibliographic records from checks still pending with the publisher. A review awaiting verification provides context only. It cannot justify a rating or a safety warning. Funding of the trials and of the review itself are assessed separately.
 
-Clearly separated from official bodies and primary literature—never replacing or plagiarizing them, and **never carrying the same evidentiary authority as official health agencies such as HAS, Inserm, ANSM, ANSES, WHO, or an independent peer-reviewed CDSR systematic review**—Cognidamesh-NFM points readers to vetted secondary resources valued as **reliable sources for science popularization and summarizing established scientific knowledge**, as well as analyzing cognitive biases, therapeutic fallacies, and coercive dynamics. These sources never establish an evidence level on their own:
+### Tier 2 — Complementary reading and science popularization
 
-- **Association Française pour l'Information Scientifique (AFIS):** *Science et pseudo-sciences* and the health dossiers at [afis.org](https://www.afis.org/) have published accessible science-popularization articles and critical summaries of clinical trial methods and academy positions since 1968.
-- **La Tronche en Biais (ASTEC / Thomas C. Durand):** articles at [menace-theoriste.fr](https://menace-theoriste.fr/) and companion videos are a science-popularization and critical-thinking resource explaining cognitive biases, therapeutic fallacies, and how pseudomedicines spread.
-- **Méta de Choc (Élisabeth Feytit):** documentary audio series at [metadechoc.fr](https://metadechoc.fr/podcasts/) popularize metacognition and explore health beliefs, wellness marketing, and psychological control through interviews and firsthand accounts.
-- **Le Cercle du bien-être rationnel (CERBER):** the portal [cercle-bien-etre-rationnel.fr](https://cercle-bien-etre-rationnel.fr/) publishes critical summary sheets, practical bearings, and testimonies summarizing pitfalls in wellness practices.
-- **Richard Monvoisin and the CORTECS collective:** teaching dossiers, student theses, and essays at [cortecs.org](https://cortecs.org/disciplines/medecines-sante/) and [monvoisin.xyz](https://www.monvoisin.xyz/) are reliable resources for science popularization and critical-thinking education on non-conventional therapies *(any peer-reviewed articles published in biomedical journals, such as the 2016 PLoS ONE systematic review, are classified separately in Tier 1 as primary scientific literature)*. On contextual effects, see also the science-popularization and bibliographic synthesis book: Monvoisin R., Druart L., Pinsault N., *Placebo* (Éditions les Arènes, Paris, May 2026, 368 pp., ISBN `979-10-375-1599-5` / ebook `979-10-375-1600-8`), authors' official companion website: [monvoisin.xyz/placebo](https://www.monvoisin.xyz/placebo/) and official publisher page: [arenes.fr/livre/la-verite-sur-le-placebo](https://arenes.fr/livre/la-verite-sur-le-placebo/).
-- **Free Binder:** methodological essays and critical reviews published at [medium.com/@freebinder](https://medium.com/@freebinder) examine clinical trial quality, researcher allegiance bias, Cochrane reviews, and institutional debates surrounding mindfulness meditation (as well as occasional academic entrenchment of anthroposophy).
-- **Dérives scolaires:** the critical monitoring and documentation site [derives-scolaires.fr](https://derives-scolaires.fr/) compiles, summarizes, and contextualizes official French public reports (MIVILUDES, CSEN, Ministry of Education, Santé publique France) on pseudosciences, school-based mindfulness, and spiritual or sectarian drift in education.
+Selected publications can be reliable sources for science popularization and summarizing established scientific knowledge, **never carrying the same evidentiary authority as official health agencies such as HAS** or independent systematic reviews. They never establish an evidence level on their own. For each publication we consider relevance, date, sources and limitations, competing interests and whether the supporting passage is easy to find. New evidence may limit a historical article’s clinical relevance.
+
+- **AFIS, Agence Science-Presse, AFP Factuel and Inserm’s Canal Détox.** Prefer articles explaining comparators and limitations. An agency’s educational article plays a different role from its formal assessment.
+- **La Tronche en Biais and La Menace Théoriste.** Select dated analyses or documented passages. Check timestamps and sources for videos.
+- **Méta de Choc and CERBER.** Individual accounts help explain a person’s experience and cannot estimate risk.
+- **McGill, VIDAL and mpedia.** Identify author, audience and language. Count an adaptation and its original as one source.
+- **Richard Monvoisin and CORTECS.** Distinguish student work, essays and scientific publications. The [companion site](https://www.monvoisin.xyz/placebo/) provides references for *Placebo* by Monvoisin, Druart and Pinsault (2026).
+- **Free Binder.** [Critical appraisal exercise](https://medium.com/@freebinder/de-la-m%C3%A9thodologie-de-pleine-conscience-d131f31d4be7) covering 21 works suggested by readers. The sample is not exhaustive.
+- **Dérives scolaires.** Compare [education monitoring](https://derives-scolaires.fr/meditation-de-pleine-conscience/) with ministry documents. Consult clinical reviews for health outcomes.
 - **Collectif NoFakeMed *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*:** the independent medical collective at [nofakemed.fr](https://nofakemed.fr/) publishes critical practice sheets and thematic arguments on non-conventional healthcare practices. Cognidamesh-NFM practice sheets and relevant dossiers link to the corresponding page on nofakemed.fr for complementary reading, with no editorial or organizational affiliation, no textual copying, and without those links ever establishing an evidence grade on their own.
-- **Other science-popularization and secondary relays:** any other secondary resource cited occasionally (such as *The Skeptic* magazine or professional medical press reports) belongs to Tier 2 and is explicitly distinguished from official institutional texts and primary studies.
 
 ## Non-diagnostic scope and disclaimer of liability
 

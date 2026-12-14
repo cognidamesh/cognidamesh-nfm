@@ -4,8 +4,10 @@ slug: "ethiopathie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Unregulated mechanistic manual method in France: zero randomized clinical trials demonstrate efficacy, and Inserm warns against cervical spine manipulation risks."
-updated: "2026-12-12"
+summary: "In 2018, Inserm found no reliable evidence establishing the effectiveness or safety of etiopathy. Neck manipulation carries potential for serious harm. The title of etiopath is unregulated in France."
+claimReviewed: "Etiopathic manipulation provides specific benefits for back pain or digestive disorders."
+evidenceReason: "Available evaluations do not establish specific benefits for back pain or digestive symptoms."
+updated: "2026-12-14"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
@@ -19,13 +21,13 @@ Under the [Cognidamesh-NFM](/en/methodologie/) classification, etiopathy is rate
 
 | Indication or claim | Evidence level | Clinical summary |
 |---|---|---|
-| Back pain, digestive issues, sinusitis, ear infections, urinary infections, gynecological complaints | No evidence of specific efficacy | Inserm (2018) found zero published randomized controlled clinical trials in the international scientific literature able to establish efficacy. |
+| Back pain, digestive disorders, sinusitis, ear infections, urinary tract infections, gynecological problems | No evidence of specific efficacy | In 2018, Inserm found no reliable evidence validating etiopathic diagnosis or clinical benefit. |
 | Unscreened cervical spine manipulation | Refuted or major hazard (safety alert) | Explicit safety warning from Inserm (2018) regarding rare but severe arterial dissections and strokes after neck thrusts. |
 
 Three tiers summarize the record:
 
 - **Established facts:** Inserm's 2018 collective review established that no methodologically valid controlled clinical trial supports etiopathy, highlighted serious vascular risks from cervical manipulations, and noted that the title is neither recognized nor regulated by the French state.
-- **Cautious inferences:** Absent controlled trials against sham procedures or usual care, symptom relief reported after sessions is attributable to natural recovery in benign self-limiting complaints and contextual effects of hands-on attention.
+- **Possible explanations.** Natural symptom fluctuations, regression toward usual levels after a flare, concurrent care and the clinical setting may contribute to reported improvements. The contribution of each remains unknown.
 - **What remains unknown:** Comparative efficacy in any clinical indication as well as the actual incidence of vascular or diagnostic harms in private practice.
 
 > *Informational notice: this synthesis summarizes published clinical research and regulatory texts for general information only. It is not medical advice or a diagnosis and cannot replace consultation with a licensed healthcare professional.*
@@ -40,15 +42,15 @@ Public promotional materials claim a remarkably broad clinical reach well beyond
 
 Collapsing infectious diseases (such as bacterial ear or urinary infections), inflammatory conditions, and internal organ disorders into joint or tissue "mechanical blocks" fixed by hand runs counter to established microbiology, immunology, and internal medicine. The discipline relies on internal deductive schemas rather than empirical clinical testing. Even for mechanical spinal complaints, no anatomical finding sets an "etiopathic lesion" apart from ordinary manual mobilization.
 
-Unlike physiotherapists (regulated health professionals), osteopaths (governed by a 2007 decree), and chiropractors (governed by a 2011 decree), **the title of etiopath holds no state recognition or statutory framework in France**. Private etiopathy schools award institutional diplomas without university accreditation or professional-council oversight. As the French National Medical Council (**CNOM**, report on non-conventional healthcare practices, entry No. 7 "Étiopathie") notes, performing therapeutic manipulations as a non-physician under the title of etiopath without statutory authorization or medical prescription exposes practitioners to conviction for **illegal practice of medicine**.
+In France, **the title of etiopath is unregulated**. The Ministry of Health addressed the status of the practice in its reply to the Senate on 3 September 2020. A private-school diploma alone does not authorize procedures restricted to a regulated health profession. The French National Medical Council (CNOM, report on non-conventional healthcare practices, entry No. 7) describes the risk of illegal practice of medicine.
 
-As critical science-popularization reviews have noted, some practitioners obtain an osteopath qualification alongside etiopathy to operate within a regulated framework for spinal thrusts. Yet displaying the etiopath title alone offers no regulatory guarantee of clinical triage.
+In a case decided on 17 July 1987, the Cour de cassation dismissed an appeal by a practitioner holding a physiotherapy diploma and a foreign etiopathy diploma who assessed symptoms and performed manipulations on self-referred patients without a prescription. The ruling addresses particular acts under the law then in force. It cannot establish clinical benefit.
 
 ## 4. State of the clinical evidence
 
-In September 2018, Inserm released a thematic evaluation led by Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Following a systematic search of international biomedical databases, the conclusion was stark: **no randomized controlled trial** assessing etiopathy had been published in peer-reviewed scientific literature. Outside that Inserm report, the sole PubMed record mentioning etiopathy is a critical 2013 medical column (**Nau, *Rev Med Suisse*, `PMID 24313058`**), serving strictly as a negative bibliometric marker confirming the absence of published international clinical studies.
+In September 2018, Inserm reviewed the medical literature and documents supplied by etiopaths. Its authors found no compelling evidence on diagnostic validity, effectiveness or safety. This finding reflects the evidence available at the time. It does not constitute a comprehensive review of subsequent publications.
 
-The report located only internal descriptive brochures and uncontrolled case claims incapable of separating specific treatment effects from natural symptom fluctuation or placebo responses. Without experimental validation, neither musculoskeletal nor visceral and ENT therapeutic claims can be considered substantiated.
+**PubMed search on December 14, 2026.** The only match was a commentary without a controlled trial (PMID 24313058). To update the search, check PubMed titles and abstracts for `etiopathy`, `etiopathie` and `étiopathie`. Check that the intervention corresponds to Trédaniel’s manual method. Separate studies with control groups and clinical outcomes from descriptions of practice. Observations before and after a session cannot isolate the effect of manipulation.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
@@ -62,21 +64,32 @@ Key warning signs include:
 - Claims to cure ENT, urinary, or gynecological infections manually without medical diagnostics;
 - Rhetoric dismissing conventional medical diagnosis and treatment as merely "masking symptoms."
 
-## 6. Official sources, primary literature, and science popularization
+## 6. Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
 - **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
-- **Nau JY (2013)** — *[The miracles of etiopathy which cures the Parisians]* (medical chronicle documenting the absence of indexed clinical trials), *Rev Med Suisse*, 9(404):2022-2023 ([PMID: `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/)).
+- **French Ministry of Health** — [Reply to Senate question No. 10338, 3 September 2020](https://www.senat.fr/questions/base/2019/qSEQ190510338.html).
+- **Cour de cassation** — [Criminal chamber, 17 July 1987](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007519581).
 - **Ernst E (2007)** — *Adverse effects of spinal manipulation: a systematic review*, *J R Soc Med*, 100(7):330-338, DOI: [`10.1177/014107680710000716`](https://doi.org/10.1177/014107680710000716) ([PMID: `17606755`](https://pubmed.ncbi.nlm.nih.gov/17606755/)).
 
-### Reliable science popularization and knowledge summaries
+**Historical context.** [Jean-Yves Nau’s 2013 column, PMID `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/). This medical commentary does not test the practice’s efficacy.
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+### Further reading and science communication
 
-- **AFIS (*Science et pseudo-sciences*)**: [*Qu'est-ce que l'étiopathie ? (1)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1) and [*(2)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2) (2004); Jean Brissonnet, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de-2330) (2014).
-- **La Tronche en Biais**: Acermendax, [*L'étiopathie, est-ce bien rationnel ?*](https://menace-theoriste.fr/etiopathie/) (2015) and [*Que vaut vraiment l'ETIOPATHIE ?*](https://www.youtube.com/watch?v=A2Bwllq1hzA) (2024).
-- **Richard Monvoisin / CORTECS**: Richard Monvoisin & Nicolas Pinsault, [*La kinésithérapie : entre la poire et le faux mage*](https://www.monvoisin.xyz/la-kinesitherapie-entre-la-poire-et-le-faux-mage/) (2020); Richard Monvoisin, [*Un étiopathe peut en cacher un autre*](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/) (2023).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/ethiopathie/)
-- *Editorial note:* no dedicated coverage of etiopathy has been identified to date on Méta de Choc or Le Cercle du bien-être rationnel (CERBER).
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
+
+- **Inserm** · FR — [Summary of the assessment cited in Tier 1](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/ethiopathie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [Qu'est-ce que l'étiopathie ? (1)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1).
+- AFIS · FR — [Qu’est-ce que l’étiopathie ? (2)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2).
+- La Menace Théoriste · FR — [L'étiopathie, est-ce bien rationnel ?](https://menace-theoriste.fr/etiopathie/).
+- Richard Monvoisin · FR — [Un étiopathe peut en cacher un autre](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/).

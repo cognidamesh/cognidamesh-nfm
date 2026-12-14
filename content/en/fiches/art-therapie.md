@@ -4,8 +4,10 @@ slug: "art-therapie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Acceptable expressive activity in supportive care, yet no demonstrated specific efficacy in schizophrenia (MATISSE trial) or dementia; weak, low-quality signals in depression, and documented anthroposophic drift risks."
-updated: "2026-12-12"
+summary: "Possible benefits for some symptoms vary by activity. Evidence in dementia remains too uncertain for a conclusion. Replacing established care can cause harm."
+claimReviewed: "Art therapy workshops improve depressive symptoms and well-being during cancer care."
+evidenceReason: "In cancer care, findings for music interventions may not apply to visual arts."
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 27
@@ -16,13 +18,14 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM rating scale, art therapy receives the **Limited or conflicting evidence** classification. Its biological plausibility is hybrid (**P2**): structured creative group engagement fits recognized mechanisms of behavioral activation and psychosocial support (**P3**), whereas esoteric or anthroposophic variants claiming to influence "etheric forces" or tumors have zero plausibility (**P0**).
 
-Clinically, a wide gap separates supervised hospital workshops from private-practice marketing claims. In schizophrenia and dementia, well-controlled trials using equivalent activity groups find no specific clinical advantage. Across depressive symptoms and oncology supportive care, recent meta-analyses report modest statistical signals built largely on small, heterogeneous, low-quality studies. Within supervised institutional settings, direct harm is low to moderate; overall risk turns high whenever art therapy replaces validated care or serves as a gateway to anthroposophic medicine.
+The comparison group matters. MATISSE did not find an advantage of visual art workshops for schizophrenia at two years. Other studies suggest improvements in some symptoms, with substantial uncertainty about the specific contribution of the activity. The main risk arises when a workshop replaces established care.
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Depressive symptoms, psychological distress, oncology supportive care | Limited or conflicting evidence | Modest statistical signals in recent meta-analyses (Han et al., 2024; Jiang et al., 2020; Bosman et al., 2021; Uttley et al., 2015), mostly from short, unblinded, low-quality trials. In Joschko et al. (2024, 217 outcomes), **81% of outcomes showed no improvement**. |
+| Depressive symptoms | Limited or conflicting evidence | Lower scores were observed after visual arts interventions in trials often limited by short follow-up and low quality (Han et al., 2024). |
+| Supportive cancer care | Limited or conflicting evidence | Findings on anxiety or quality of life mostly come from music interventions. Their applicability to visual arts remains uncertain (Chou et al., 2026). |
 | Schizophrenia and chronic psychosis | No evidence of specific efficacy | The multicenter pragmatic **MATISSE** trial (`N = 417`, 24-month follow-up, Crawford et al., 2012) was **negative** on global functioning and symptoms vs activity controls and usual care; Cochrane review `CD003728.pub2` (2005) was inconclusive. UK NICE `CG178` (`1.4.4.3`, drafted in 2009) still lists arts therapies for negative symptoms, predating MATISSE. |
-| Dementia and neurodegenerative disorders | No evidence of specific efficacy | Cochrane review `CD011073.pub2` (Deshmukh et al., 2018, 2 RCTs, `n = 60` analyzed of 88 randomized) found no clear difference vs recreational or arithmetic activities (very low GRADE certainty). ANESM/HAS (2018) and NICE (`NG97`, `QS184`) list art solely as a wellbeing leisure activity. |
+| Dementia | No evidence of specific efficacy | Evidence is too uncertain to draw a conclusion. Two trials compared art with recreational or arithmetic activities (60 of 88 participants analyzed, Deshmukh et al., 2018). |
 | Anthroposophic art therapy, esoteric "evolutionary therapy", curative cancer claims | Scientifically refuted or major hazard | Vitalist or spiritual premises without biological basis (`P0`); official MIVILUDES alert (2021, p. 206) involving anthroposophic art therapy, Iscador, financial spoliation, and death; severe loss of chance when replacing standard care. |
 
 > **Informational reference only:** this sheet summarizes scientific literature and health-authority evaluations. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -60,9 +63,10 @@ No French health agency endorses art therapy as a curative medical or psychiatri
 
 ### Controlled trials in schizophrenia and dementia
 
-In severe psychiatric and neurodegenerative conditions, rigorous comparative trials are negative or inconclusive:
+Findings differ by activity, symptom and comparison group.
 
 - **Schizophrenia:** the Cochrane review by **Ruddy and Milnes (2005, `CD003728.pub2`, `PMID 16235338`)** found only 2 RCTs (`n = 137`) and concluded that benefits or harms remained unclear. The UK pragmatic **MATISSE** trial (**Crawford et al., 2012, *BMJ*, `PMID 22374932`; *Health Technol Assess*, `PMID 22364962`**) then randomized `417` participants across three arms over 24 months: group art therapy (`n = 140`), activity control groups (`n = 140`), and usual care (`n = 137`). Outcomes were null on both global functioning (`GAF -0.9`, 95% CI `-3.8 to 2.1`) and symptom scores (`PANSS +0.7`, 95% CI `-3.1 to 4.6`). At 24 months, the non-art activity group showed fewer positive symptoms, and only `61%` (`86/140`) of participants assigned to art therapy attended at least one session. A narrative review by **Attard and Larkin (2016, *Lancet Psychiatry*, `PMID 27528095`)** across 18 papers confirmed inconclusive high-quality quantitative evidence alongside perceived qualitative acceptability.
+- **Visual arts and other activities.** Du et al. (2024) report favorable findings for symptoms of schizophrenia. Zhang et al. (2026) cover several art forms and find a possible benefit mainly for negative symptoms, such as social withdrawal. Eleven of thirteen reviews were of low or critically low quality. Some shared trials and some estimates were sensitive to blinded assessment or publication bias.
 - **Dementia:** the Cochrane review by **Deshmukh, Holmes, and Cardno (2018, `CD011073.pub2`, `PMID 30215847`)** included only 2 active-controlled RCTs (`88` randomized, `60` analyzed) lasting 12 and 40 weeks. Neither showed a clear advantage over recreational or calculation tasks, with **very low GRADE certainty** precluding meta-analysis.
 
 ### Mood symptoms, supportive care, and cross-condition synthesis
@@ -70,8 +74,9 @@ In severe psychiatric and neurodegenerative conditions, rigorous comparative tri
 Outside psychosis and dementia, volume of publications outpaces methodological quality:
 
 - **Uttley et al. (2015, *Health Technol Assess*, `PMID 25739466`; *BMC Psychiatry*, `PMID 26149275`):** across 15 RCTs (`n = 777`, including 11 group trials `n = 533`), clinical heterogeneity blocked quantitative pooling. Most trials carried high risk of bias or passive controls, and economic modeling found verbal talking therapies more cost-effective.
-- **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`):** this cross-condition systematic review (searches predating March 2021) spanned `69` trials (~`4,200` participants aged 4 to 96) and pooled `50` studies across `217` outcomes (`2,766` participants). Across those 217 outcomes, **`81%` showed no improvement**, `18%` improved, and `1%` favored controls. Average effect sizes remained small (`SMD = 0.38` for change from baseline, 95% CI `0.26 to 0.51`; `SMD = 0.19` post-test, 95% CI `0.12 to 0.26`) amidst **low overall study quality**.
+- **Joschko et al. (2024, *JAMA Network Open*, `PMID 39264631`):** this cross-condition systematic review (searches predating March 2021) spanned `69` trials (~`4,200` participants aged 4 to 96) and pooled `50` studies across `217` outcomes (`2,766` participants). Across those 217 outcomes, **`81%` showed no improvement**, `18%` improved, and `1%` favored controls. Average effect sizes remained small (`SMD = 0.38` for change from baseline, 95% CI `0.26 to 0.51`; `SMD = 0.19` post-test, 95% CI `0.12 to 0.26`) amidst **low overall study quality**. These percentages refer to outcomes across several populations. They cannot tell us the proportion of patients improving in any one condition.
 - **Depression and oncology:** in adults with depressive symptoms, **Han et al. (2024, `PMID 38606659`, 15 RCTs, `n = 932`)** found reduced symptom scores (`SMD = -0.73`, 95% CI `-1.07 to -0.39`) based on low-quality, short-term trials. In oncology supportive care, **Jiang et al. (2020, `PMID 32542749`, 12 studies, `n = 587`)** and **Bosman et al. (2021, `PMID 33188476`, 7 studies including 4 RCTs)** reported modest anxiety and quality-of-life gains, tempered by mixed non-randomized designs and apparent sign typographical errors in the published confidence intervals of Jiang et al.'s abstract. Cochrane's review on fear of childbirth (`CD013321.pub2`, 2021, `PMID 34231203`) isolated no standalone art-therapy effect.
+- **Supportive care.** In cancer patients, Chou et al. (2026) synthesized 67 trials (6,259 people). Possible improvements in anxiety, depression and quality of life have low to very low certainty. Music accounted for 80.6% of interventions.
 - **Children and adolescents with acute or severe mental health conditions:** a systematic review (**Versitano et al., 2025, `PMID 40916845`**, 90 publications including 67 case studies and 23 original studies) reports high acceptability and preliminary reductions in PTSD, depressive, suicidal ideation, and anxiety symptoms across original studies. Major limitations remain: three-quarters of the corpus consist of simple case studies (`67/90`), session doses and durations vary widely, and the lack of meta-analysis or GRADE certainty rating leaves the authors' broader conclusions methodologically fragile.
 
 ### Specific versus contextual effects
@@ -80,7 +85,7 @@ When patients feel calmer or more engaged after an art session, current evidence
 
 ### Epistemic status
 
-- **Established facts:** the art-therapist title is unprotected in French health law; rigorous activity-controlled trials in schizophrenia (MATISSE) and Cochrane reviews in schizophrenia and dementia show no specific clinical efficacy; the 2024 *JAMA Network Open* meta-analysis found no improvement on 81% of evaluated outcomes and low overall trial quality.
+- **Established facts.** France’s Public Health Code does not protect the title of art therapist. MATISSE showed no functional benefit at 24 months. In dementia, evidence remains too uncertain to draw conclusions.
 - **Inferences:** subjective wellbeing reported in supportive care or mood symptoms likely reflects shared psychosocial factors (social connection, creative engagement, attentive facilitation) rather than a disease-specific mechanism.
 - **What remains unknown:** the exact text of the French Nursing Council's December 2023 information sheet (since removed from public access), and whether rigorously matched activity controls leave any specific art-therapy effect in non-psychotic depression or oncology.
 
@@ -96,9 +101,11 @@ Warning signs to watch for:
 - dogmatic diagnostic readings of drawings claiming to uncover buried trauma;
 - spiritual or anthroposophic framing, or discouragement of standard medical care.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - ANESM / Haute Autorité de Santé (HAS). [*L'accueil et l'accompagnement des personnes atteintes d'une maladie neurodégénérative en PASA et en UHR*](https://www.has-sante.fr/upload/docs/application/pdf/2018-03/anesm_troubles_comportement_1.pdf) (March 2018, p. 82).
 - National Institute for Health and Care Excellence (NICE). [*Psychosis and schizophrenia in adults: prevention and management (`CG178`, `1.4.4.3`–`1.4.4.4`)*](https://www.nice.org.uk/guidance/cg178/chapter/recommendations) (2014, updated September 4, 2026); [*Dementia: assessment, management and support (`NG97`, `1.4.1`)*](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) (2018); [*Dementia Quality Standard (`QS184`, Statement 5)*](https://www.nice.org.uk/guidance/qs184/chapter/quality-statement-5-activities-to-promote-wellbeing) (2019).
@@ -117,12 +124,12 @@ Warning signs to watch for:
 - Jiang XH, Chen XJ, Xie QQ, Feng YS, Chen S, Peng JS. *Effects of art therapy in cancer care: A systematic review and meta-analysis*. *Eur J Cancer Care* 2020;29(5):e13277 (`PMID 32542749`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/32542749/)); Bosman JT et al., *Support Care Cancer* 2021;29(5):2289-2298 (`PMID 33188476`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/33188476/)).
 - O'Connell MA, Khashan AS, Leahy-Warren P, Stewart F, O'Neill SM. *Interventions for fear of childbirth including tocophobia*. *Cochrane Database Syst Rev* 2021, `CD013321.pub2`. PMID: `34231203`. DOI: `10.1002/14651858.CD013321.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/34231203/).
 - Versitano S, Tesson S, Lee CW, Linnell S, Perkes I. *Art therapy with children and adolescents experiencing acute or severe mental health conditions: A systematic review*. *Aust N Z J Psychiatry* 2025;59(10):863-887. PMID: `40916845`. DOI: `10.1177/00048674251361731`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40916845/).
+- Du et al. (2024). *Effects of Visual Art Therapy on Positive Symptoms, Negative Symptoms, and Emotions in Individuals with Schizophrenia: A Systematic Review and Meta-Analysis.* ([PMID 38891231](https://pubmed.ncbi.nlm.nih.gov/38891231/), DOI `10.3390/healthcare12111156`).
+- Zhang et al. (2026). *Art therapy for core symptoms in schizophrenia: An umbrella review.* ([PMID 43063118](https://pubmed.ncbi.nlm.nih.gov/43063118/), DOI `10.1097/MD.0000000000051551`).
+- Chou et al. (2026). *Creative Arts Therapy for Anxiety, Depression, and Quality of Life in Cancer Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.* ([PMID 41852192](https://pubmed.ncbi.nlm.nih.gov/41852192/), DOI `10.1002/pon.70425`).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **CORTECS:** critical note on art therapy used as a promotional entry point at spiritual movement events ([January 2017 archive](https://cortecs.org/2017/01/)).
-- **Méta de Choc:** passing discussion in [*En terres païennes*](https://metadechoc.fr/podcast/en-terres-paiennes/) (August 2024).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: no dedicated sheet published to date; mentioned only within the non-drug section of [Anthroposophic Medicine (FR)](https://nofakemed.fr/medecine-anthroposophique/).
-- *Editorial note:* no dedicated monograph on art therapy has been identified to date on AFIS, La Tronche en Biais, or Le Cercle du bien-être rationnel (CERBER). This evaluation rests exclusively on the official authorities and primary literature cited in Tier 1 above.
+- **Cochrane** · FR — [Plain-language summary of the dementia review cited above](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).

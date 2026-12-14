@@ -3,13 +3,13 @@ title: "Répertoire des pratiques évaluées"
 slug: "fiches"
 section: "fiches"
 summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
-updated: "2026-12-10"
+updated: "2026-12-14"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
 ---
 
-## Organisation d'une fiche pratique
+## Comment lire une fiche
 
 Pour permettre une comparaison rapide sans sacrifier les nuances cliniques, toutes les fiches du répertoire suivent une architecture identique en six parties :
 
@@ -18,9 +18,11 @@ Pour permettre une comparaison rapide sans sacrifier les nuances cliniques, tout
 3. **Plausibilité biologique et cadre légal** : compatibilité des mécanismes invoqués avec les sciences biomédicales et règles d'exercice applicables.
 4. **État des preuves cliniques** : synthèse des revues systématiques indépendantes (CDSR évaluées par les pairs et littérature PubMed/MEDLINE), expertises collectives (Inserm, HAS, NICE, NHMRC) et essais contrôlés face à un placebo ou à une procédure simulée.
 5. **Risques documentés et pertes de chance** : toxicité directe, retards au diagnostic ou aux traitements curatifs, coûts abusifs et signaux de dérive sectaire.
-6. **Sources officielles, littérature primaire et vulgarisation scientifique** : références probantes de Palier 1 (autorités sanitaires officielles et littérature scientifique primaire), suivies en Palier 2 distinct de sources fiables de vulgarisation scientifique et de synthèse des connaissances.
+6. **Sources et lectures complémentaires** : références probantes de Palier 1 (évaluations, études et textes officiels), suivies en Palier 2 distinct de sources fiables de vulgarisation scientifique et de synthèse des connaissances.
 
-## Catégories et niveaux de preuve
+## Que signifie le classement ?
+
+Le motif indiqué sous chaque résumé précise l’usage ou le risque qui a guidé le classement. Un même niveau peut avoir plusieurs causes. Pour la [lithothérapie](/fr/fiches/lithotherapie/), le danger des colliers d’ambre chez le nourrisson pèse dans le niveau 4. Le tableau de la fiche évalue séparément les autres usages.
 
 Les filtres ci-dessus permettent de trier le catalogue par mot-clé, par grande famille de pratiques (pratiques manuelles et aiguilles ; remèdes, dilutions et plantes ; approches psychocorporelles et sensorielles) et par niveau de preuve global :
 

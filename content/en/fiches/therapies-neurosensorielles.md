@@ -4,8 +4,10 @@ slug: "therapies-neurosensorielles"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Commercial sound or sensory programs (Tomatis method, auditory integration training) marketed for autism or learning disorders; no clinical efficacy shown in controlled trials and loss-of-chance risks."
-updated: "2026-12-12"
+summary: "No reliable benefit of auditory integration training for language in autistic children. French HAS guidance explicitly advises against Tomatis in this setting. The main risk is delayed access to appropriate care."
+claimReviewed: "Auditory integration training, including the Tomatis method, improves language in autistic children."
+evidenceReason: "No reliable benefit of auditory integration training for language in autistic children."
+updated: "2026-12-14"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 25
@@ -21,7 +23,8 @@ Marketed to families for autism spectrum disorder (ASD), dyslexia, speech delays
 
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Tomatis method, auditory integration training (AIT), "neurosensory reprogramming" for ASD, speech delay, dyslexia, or ADHD | No evidence of specific efficacy *(not recommended by HAS for ASD)* | No demonstrated benefit on language or autism symptoms in the Cochrane review (Sinha et al., 2011), the AHRQ review (Weitlauf et al., 2017), or the double-blind Tomatis trial (Corbett et al., 2008); unfavorable reimbursement opinion (French National Academy of Medicine, Pialoux, 1993); excluded by AAP (2012) and HAS (2012 and February 2026). |
+| Tomatis method and auditory integration training (AIT) in autistic children | No evidence of specific efficacy | No demonstrated language benefit. HAS (2026, § 3.1.3) explicitly advises against these interventions in autistic children. NICE (CG170, § 1.6.2) advises against AIT for speech or language difficulties in autistic children and young people. |
+| “Reprogramming” claims for dyslexia or ADHD | No evidence of specific efficacy | Autism trials cannot answer these questions. The evidence reviewed here does not establish a specific benefit in these conditions. |
 
 > **Informational reference only:** this sheet summarizes scientific evidence and public health guidelines. It does not replace medical diagnosis or specialist speech-language care. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -49,7 +52,7 @@ Controlled clinical trials of these auditory interventions consistently return n
 
 - **Cochrane review on sound therapies for ASD (Sinha et al., 2011, `CD003681.pub3`):** this review identified 6 randomized controlled trials of AIT and 1 trial of the Tomatis method, totaling 182 participants aged 3 to 39 years. Five trials enrolled fewer than 20 participants, allocation concealment was inadequate across every study, and 20 disparate outcome measures prevented meaningful meta-analysis. Three AIT trials found no advantage over controls, two small trials sharing a common author (n = 35 combined) reported disputed subgroup gains, and reviewers concluded there is **no evidence supporting AIT or other sound therapies** for autism spectrum disorders.
 - **Double-blind randomized trial of Tomatis therapy (Corbett, Shickman, & Ferrer, 2008):** this placebo-controlled crossover trial evaluated filtered Tomatis recordings against unmodified control music on language skills in children with autism. Although most children improved somewhat over the study period, **language gains were unrelated to treatment**: in the first cohort, average change reached 17.41% during active Tomatis sessions versus 24.84% during placebo listening.
-- **HAS Autism Guidelines (2012 and February 12, 2026 update) and pediatric guidance:** France's Haute Autorité de Santé recommends early validated developmental and behavioral interventions (incorporating speech therapy, occupational support, and structured educational care) and does not endorse auditory integration training or unvalidated sensory therapies. Likewise, the **American Academy of Pediatrics** (**Zimmer & Desch, *Pediatrics*, 2012, `PMID 22641765`**) states that no universally accepted diagnostic framework exists for a standalone diagnosis of "sensory processing disorder" and recommends informing parents that evidence for sensory integration therapies remains limited and inconclusive—consistent with the **French National Academy of Medicine's** 1993 rejection of Tomatis reimbursement (**Pialoux, 1993, `PMID 8319112`**).
+- **Autism in children.** In 2026 HAS specifically lists Tomatis among auditory integration practices that are not recommended (§ 3.1.3, p. 28, grade B carried over from 2012). NICE guidance (CG170, § 1.6.2) addresses speech and language difficulties. Likewise, the **American Academy of Pediatrics** (**Zimmer & Desch, *Pediatrics*, 2012, `PMID 22641765`**) states that no universally accepted diagnostic framework exists for a standalone diagnosis of "sensory processing disorder" and recommends informing parents that evidence for sensory integration therapies remains limited and inconclusive—consistent with the **French National Academy of Medicine's** 1993 rejection of Tomatis reimbursement (**Pialoux, 1993, `PMID 8319112`**).
 - **AHRQ systematic review and comparative ASD syntheses (Weitlauf et al., 2017; Case-Smith et al., 2015; Piller et al., 2026):** the independent AHRQ systematic review by **Weitlauf et al. (*Pediatrics*, 2017, `PMID 28562287`**, 24 studies with only `3` at low risk of bias) confirms that auditory integration interventions do not improve language in ASD (low strength of evidence), while sensory integration shows only modest short-term signals (`< 6 months`, low strength of evidence) and data remain insufficient or inconsistent for other modalities with unknown durability. Similarly, **Case-Smith, Weaver, and Fristad (*Autism*, 2015, `PMID 24477447`**, 19 studies through 2012) distinguish structured clinical sensory integration (signals on Goal Attainment Scaling in 2 small RCTs) from isolated passive sensory techniques (weighted vests, therapy balls), which show no demonstrated efficacy. A recent occupational-therapy update (**Piller et al., *Am J Occup Ther*, 2026, `PMID 41324442`**, 12 studies including 4 RCTs) evaluates trademarked *Ayres Sensory Integration®* occupational therapy (distinct from commercial auditory Tomatis, Bérard, or Padovan methods); published in a professional association journal (AOTA) using Johns Hopkins appraisal rather than GRADE, its more optimistic findings must be weighed against the independent 2017 AHRQ review.
 - **Persisting primitive reflexes (Provazník et al., 2026):** in children without neurodevelopmental disorders, a systematic review by **Provazník et al. (*Acta Psychol*, 2026, `PMID 42061063`**, 14 studies, no meta-analysis) notes negative correlations with certain motor and academic measures alongside intervention data explicitly described by the authors as **limited and heterogeneous**; it provides no justification for commercial "primitive reflex integration" programs or the Padovan method marketed for autism and excluded by HAS (February 2026).
 
@@ -59,23 +62,25 @@ In childhood, spontaneous gains in speech or attention naturally unfold over mon
 
 ### Epistemic status
 
-- **Established facts:** the Cochrane review by Sinha et al. (2011) and the double-blind trial by Corbett et al. (2008) find no evidence that Tomatis therapy or AIT improves language or autism symptoms; HAS (2012, 2026) exclusively prioritizes validated developmental and behavioral interventions.
+- **Established facts.** Corbett et al. (2008) and the review by Sinha et al. (2011) do not establish language benefits in autism. Guidance on listening programs cannot be applied to all individualized occupational therapy.
 - **Inferences:** improvements reported in uncontrolled family testimonials stem from natural developmental maturation and concurrent educational or speech-language support.
 - **What remains unknown:** whether newer modified sound variants offer any targeted benefit for dyslexia or tinnitus, given the absence of large independent randomized trials.
 
 ## Documented risks, loss of chance, and vigilance
 
-Passive headphone listening carries no direct pharmacological toxicity, though poorly calibrated volume or sudden frequency shifts can cause auditory discomfort or sensory overload in sound-sensitive children.
+Hearing risk depends on both sound level and exposure duration, as WHO explains. A 2004 technical report by the American Speech-Language-Hearing Association (ASHA) describes levels reached by specific auditory integration devices. Those older measurements cannot quantify risk for all current headphones. Discomfort or sensory overload can occur, especially in children who are sensitive to sounds.
 
 The central harm is **financial and developmental loss of chance**. Audio-psycho-phonology and "sensory reprogramming" programs often require dozens of hours of repeated sessions, equipment rentals, and private assessments costing hundreds to thousands of euros. Time and family budgets diverted toward unvalidated listening cycles reduce resources available for proven early interventions (speech therapy, occupational therapy, structured parent coaching) during sensitive developmental windows.
 
-Families navigating the stress of a speech delay or an ASD diagnosis are vulnerable to **pseudoscientific framing**. As science-popularization and critical-thinking resources (Méta de Choc, CORTECS) summarize, technical-looking hardware ("electronic ear," bone-conduction headsets) paired with neuroscience-sounding jargon ("neuro-auditory integration," "cortical rebalancing," "Mozart effect") blurs boundaries with genuine clinical neuropsychology and speech-language pathology.
+Complex equipment and neurological terminology do not establish clinical efficacy. Assessing a program requires identifying the intended benefit for the child, follow-up duration and the comparison with interventions suited to the child’s needs.
 
 Before paying for any sensory program for a child, consult the child's pediatrician, child psychiatrist, or licensed speech-language therapist, and check whether the intervention appears in public health-authority guidelines.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - Sinha Y, Silove N, Hayen A, Williams K. *Auditory integration training and other sound therapies for autism spectrum disorders (ASD)*. Cochrane Database of Systematic Reviews 2011, Issue 12, `CD003681.pub3`. PMID: `22161380`. DOI: `10.1002/14651858.CD003681.pub3`. [PMC7173755 text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173755/).
 - Corbett BA, Shickman K, Ferrer E. *Brief report: the effects of Tomatis sound therapy on language in children with autism*. *Journal of Autism and Developmental Disorders* 2008;38(3):562-566. PMID: `17610057`. DOI: `10.1007/s10803-007-0413-1`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/17610057/).
@@ -87,13 +92,16 @@ Before paying for any sensory program for a child, consult the child's pediatric
 - Piller A, Glennon TJ, Andelin L, Auld-Wright K, McHugh Conlin J, Teng K, et al. *Occupational Therapy Interventions Using Ayres Sensory Integration® for Children and Youth (2015-2024): A Systematic Review*. *Am J Occup Ther* 2026;80(1). PMID: `41324442`. DOI: `10.5014/ajot.2025.051130`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/41324442/).
 - Ziring PR, Brazdziunas D, Cooley WC, Kastner TA, Kummer ME, González de Pijem L, et al. (American Academy of Pediatrics, Committee on Children with Disabilities). *The treatment of neurologically impaired children using patterning*. *Pediatrics* 1999;104(5 Pt 1):1149-1151 (`PMID 10545565`, [PubMed record](https://pubmed.ncbi.nlm.nih.gov/10545565/); reaffirmed in 2018 and administratively retired in December 2022).
 - Provazník A, Musálek M, Bob P, Větrovský T, Malambo C, Silva AF, et al. *Persisting primitive reflexes and motor and cognitive development in children: A systematic review*. *Acta Psychol (Amst)* 2026;266:106915. PMID: `42061063`. DOI: `10.1016/j.actpsy.2026.106915`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42061063/).
+- [HAS, interventions not recommended for autism in children, § 3.1.3, p. 28 (2026)](https://has-sante.fr/upload/docs/application/pdf/2026-02/reco463_recommandation_tsa_mel.pdf#page=28).
+- [NICE, autism in under 19s, CG170, § 1.6.2](https://www.nice.org.uk/guidance/cg170/chapter/recommendations).
+- [WHO, safe listening, sound level and duration of exposure](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening).
+- [ASHA, *Auditory Integration Training*, technical report (2004)](https://www.asha.org/policy/TR2004-00260/).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026, overview of HAS autism guideline standards).
-- **Méta de Choc :** Élisabeth Feytit & Stéphanie Aubertin, [*Contes et légendes de l'intelligence*](https://metadechoc.fr/podcast/contes-et-legendes-de-lintelligence/) (2020, critical examination of educational and commercial neuromyths).
-- **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Best of dossiers étudiants décembre 2022*](https://www.monvoisin.xyz/best-of-dossiers-etudiants-zetetique-promo-decembre-2022/) (2023).
-- **Dérives scolaires:** [*Méthode Quertant ou Training Neuro-Sensoriel (TNS)*](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/therapies-neurosensorielles/)
+- **Dérives scolaires** · FR — [Monitoring the claims of the Quertant method in education](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
+- **Autisme Info Service** · FR — [The Tomatis method in French autism guidance](https://www.autismeinfoservice.fr/actualites/autisme/).
+- **Maison de l’autisme** · FR — [Choosing interventions for a child](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/therapies-neurosensorielles/).

@@ -4,8 +4,10 @@ slug: "beljanski"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Plant extracts and RNA fragments sold outside medical channels with cancer claims: no phase III clinical trials, no oncology marketing approval, and critical loss-of-chance risks."
-updated: "2026-12-12"
+summary: "There is no established benefit for cancer survival or remission. An exploratory trial of RNA fragments studied platelet recovery. Forgoing oncology treatment poses a major risk."
+claimReviewed: "Beljanski products can replace cancer treatment and improve survival."
+evidenceReason: "No proven survival benefit. Replacing cancer treatment risks losing a chance of recovery."
+updated: "2026-12-14"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 17
@@ -20,9 +22,10 @@ No phase III randomized clinical trial in humans has shown that extracts sold un
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
 | Treatment or prevention of cancers (prostate, breast, pancreas, etc.), HIV/AIDS, or autoimmune disorders (*Pao pereira*, *Rauwolfia vomitoria*, RNA fragments, Ginkgo V) | Scientifically refuted or major hazard | No independent phase III randomized controlled trial demonstrates improved survival or remission in humans; no approval as an oncology drug. |
+| Platelet recovery during chemotherapy | Limited or conflicting evidence | An exploratory phase I trial without a placebo group studied RNA fragments. This blood count outcome does not establish an effect on cancer progression. |
 
 - **Biological plausibility:** implausible to speculative (the overarching model of universal "selective destabilization of cancerous DNA" via the *Oncotest* assay is not accepted in molecular oncology, and *in vitro* cell killing does not prove clinical safety or efficacy).
-- **Overall risk profile:** critical. Direct pharmacological hazards (*Rauwolfia*) and chemotherapy interactions compound the lethal loss of chance when cancer patients abandon proven care.
+- **Critical overall risk.** The main danger is foregoing effective cancer treatment. Adverse effects and interactions depend on the actual ingredients and other medicines taken.
 
 ## Origins and therapeutic claims
 
@@ -42,25 +45,27 @@ Neither European regulators nor the U.S. Food and Drug Administration authorize 
 
 ## State of clinical evidence
 
-Unlike approved cancer drugs, Beljanski products lack credible clinical backing:
+Findings depend on the product studied and the outcome measured.
 
-- **No phase III trials and preclinical ceiling:** zero phase I, II, or III human clinical trials are registered on ClinicalTrials.gov or indexed on PubMed for "Beljanski," *Pao pereira*, or *Rauwolfia vomitoria*. Studies cited by promoters remain confined to cell lines and mouse xenografts (such as Yu et al., 2013), while independent animal testing of BLR RNA fragments by Berger and Zeller (1983) showed no usable protection against cytostatic bone-marrow toxicity. No independent randomized trial has ever demonstrated gains in survival or remission in human cancer patients.
-- **Critical oncology summary (science popularization):** as epidemiologist Catherine Hill summarizes in a science-popularization article for AFIS ([*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie), 2024), promoting compounds on the strength of preclinical experiments and personal testimonials without human comparative trials misleads seriously ill patients.
+- **RNA fragments and platelets.** Levin et al. (2010) followed successive groups of patients whose platelet counts had fallen during chemotherapy. In this phase I study without a randomized comparison, the authors reported faster recovery with certain fragments. The supplier funded the study and employed a coauthor. The design cannot isolate the effect of the fragments.
+- **Survival and remission.** The research identified on herbal extracts and RNA fragments establishes no benefit on either outcome. A rising platelet count cannot establish tumor regression.
 
 It is **established** that no phase III clinical trial proves anticancer efficacy for Beljanski products in humans, that they hold no oncology drug approval, and that the 2002 ECHR judgment concerned procedural delay alone. By **inference**, marketing these supplements to cancer patients exploits a confusion between early laboratory tests and clinical proof, generating severe loss-of-chance risks. Their complete human pharmacokinetics and exact interaction rates with modern cancer therapies remain **unknown**.
 
 ## Documented risks, loss of chance, and vigilance
 
-1. **Pharmacological toxicity and drug interactions:** *Rauwolfia vomitoria* contains active alkaloids, notably **reserpine**, a potent cardiovascular drug rather than a benign herb. As the Cochrane review by Nur and Adams (2016) notes, reserpine was phased out of routine psychiatric practice in favor of safer drugs because of its irreversible pharmacological potency and adverse effects (low blood pressure, severe depression, and extrapyramidal symptoms). An updated Cochrane review (Shamon & Perez, 2016; 4 trials, 237 patients) confirms its marked blood-pressure-lowering activity on systolic pressure (`WMD -7.92` mmHg, 95% CI `-14.05` to `-1.78`). Concentrated *Ginkgo biloba* extracts can also interact with blood thinners and potentially interfere with enzymes metabolizing chemotherapy or targeted drugs.
-2. **Critical loss of chance:** pitching supplements as "natural and side-effect-free" encourages vulnerable patients to refuse, stop, or delay surgery, radiation, chemotherapy, or immunotherapy. In a large U.S. cohort of curable cancers (Johnson et al., *JAMA Oncology*, 2018; n = 1,901,815), using unproven complementary therapies was accompanied by higher refusal of standard treatments (radiotherapy `53.0%` vs `2.3%`, chemotherapy `34.1%` vs `3.2%`, surgery `7.0%` vs `0.1%`) and lower five-year overall survival (`82.2%` vs `86.6%`; `HR = 2.08`, 95% CI `1.50–2.90`), an excess risk driven by refusing or delaying standard care (`HR = 1.39`, 95% CI `0.83–2.33` after adjustment). When alternative approaches completely replace curative cancer treatments, mortality rises sharply (`HR = 2.50`, 95% CI `1.88–3.27` across studied cancers; `HR = 5.68` in breast cancer and `HR = 4.57` in colorectal cancer; Johnson et al., *JNCI*, 2018).
+1. **Check the ingredients.** Reserpine, found in *Rauwolfia vomitoria* root, can lower blood pressure (Shamon and Perez, 2016). A laboratory study supported by the Beljanski Foundation used an extract from which this alkaloid had been removed. The composition of each extract must be verified before attributing reserpine effects to it. Tan et al. (2021) identified a bleeding signal when *Ginkgo biloba* was taken with warfarin. This finding cannot be generalized to cancer drugs. Tell the treating team about each product.
+2. **Foregoing care.** Johnson et al. (*JAMA Oncology*, 2018) compared 258 people using complementary approaches with 1,032 matched controls from a registry of 1.9 million people with potentially curable cancers. Five-year survival was 82.2% versus 86.6%. The hazard ratio for death was 2.08 (95% CI 1.50–2.90) in the model excluding treatment refusal or delay. Including these factors reduced the estimate to 1.39 (95% CI 0.83–2.33), a statistically nonsignificant association. These observational data suggest a role for foregoing care without establishing a causal effect of any specific practice. A separate study by Johnson et al. (*JNCI*, 2018) examined complete substitution for conventional treatment and found higher mortality in this group (HR 2.50, 95% CI 1.88–3.27).
 3. **High ongoing cost and advocacy networks:** shipped internationally as dietary supplements, these regimens impose steep recurring expenses sustained by activist online support groups.
 4. **Warning signs:** spinning a procedural court ruling into medical validation, casting the founder as a "persecuted scientist suppressed by pharma lobbies," and presenting cell-culture studies to patients as clinical proof.
 
 *Informational notice: this sheet summarizes scientific and regulatory evidence for educational purposes only. It does not constitute medical advice or a prescription. Never alter or discontinue cancer or antiviral treatment without speaking to your oncologist or physician.*
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **European Court of Human Rights (7 February 2002):** *Beljanski v. France*, Application No. 44070/98, [HUDOC 001-64591](https://hudoc.echr.coe.int/eng?i=001-64591) (violation found solely regarding unreasonable length of proceedings under Article 6 § 1).
 - **FDA — Center for Food Safety and Applied Nutrition (1996):** [*New Dietary Ingredient (NDI) Notification Report — Rpt/NDI 5: Bark extract of the Pao Pereira tree, Geissospermum vellosii (Pao V™), Natural Source International, Ltd., docket FDA-1996-S-0502*](https://www.fda.gov/media/160660/download) (p. 1, entry `[7]`).
@@ -71,12 +76,24 @@ It is **established** that no phase III clinical trial proves anticancer efficac
 - **Shamon SD, Perez MI (2016):** *Blood pressure-lowering efficacy of reserpine for primary hypertension*, *Cochrane Database Syst Rev*, 12(12):CD007655 (`CD007655.pub3`, `PMID 27997978`, DOI [`10.1002/14651858.CD007655.pub3`](https://doi.org/10.1002/14651858.CD007655.pub3), `PMC6464022`).
 - **Berger M, Zeller WJ (1983):** *[No effect of particular r-RNA fragments on cytostatic-induced myelosuppression in a rat transplanted tumor model]*, *Arzneimittelforschung*, 33(10):1477-1478 (`PMID 6686049`).
 - **Yu J, Drisko J, Chen Q (2013):** *Inhibition of pancreatic cancer and potentiation of gemcitabine effects by the extract of Pao Pereira*, *Oncol Rep*, 30(1):149-156 (`PMID 23674070`, DOI [`10.3892/or.2013.2461`](https://doi.org/10.3892/or.2013.2461)).
+- **Levin RD et al. (2010)** — *Dose escalation study of an anti-thrombocytopenic agent in patients with chemotherapy induced thrombocytopenia*, BMC Cancer. [PMID 20955619](https://pubmed.ncbi.nlm.nih.gov/20955619/), [DOI 10.1186/1471-2407-10-565](https://doi.org/10.1186/1471-2407-10-565).
+- **Preclinical study of a reserpine-free Rauwolfia extract** — [PMC3898180](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898180/).
+- **Tan CSS et al. (2021), *Warfarin and food, herbal or dietary supplement interactions: A systematic review*** — [PMID 32478963](https://pubmed.ncbi.nlm.nih.gov/32478963/).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*):** Catherine Hill, [*Impostures en cancérologie*](https://www.afis.org/Impostures-en-cancerologie) (2024); Louis-Marie Houdebine, [*Arguments pseudo-scientifiques pour justifier un saccage*](https://www.afis.org/Arguments-pseudo-scientifiques-pour-justifier-un-saccage) (2011).
-- **Richard Monvoisin / CORTECS:** Sohan Tricoire, [*Naturopathie et médecine : une relation ambiguë*](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/) (2023).
-- **La Tronche en Biais, Méta de Choc, and Le Cercle du bien-être rationnel (CERBER):** no dedicated monograph on Beljanski products was identified across these three sources.
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/beljanski/)
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/beljanski/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Methods and book reviews**
+
+- AFIS · FR — [Impostures en cancérologie](https://www.afis.org/Impostures-en-cancerologie).
+
+**Archives and commentary**
+
+- CORTECS · FR — [Naturopathie et médecine : une relation ambiguë](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/).

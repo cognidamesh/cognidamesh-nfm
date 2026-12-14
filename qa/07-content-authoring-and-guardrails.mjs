@@ -246,7 +246,7 @@ export default {
         description:
           'Dans la copie temporaire, réinjecter un ancien titre inversé ou supprimer la phrase de cadrage Palier 2 et vérifier que scripts/check.mjs échoue.',
         commands: () => [
-          'sed -i "s/Sources officielles, littérature primaire et vulgarisation scientifique/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"',
+          'sed -i "s/Sources et lectures complémentaires/Ressources rationnelles \\& références primaires/" "${TMP_WS}/content/fr/fiches/homeopathie.md"',
           '(cd "${TMP_WS}" && ! node scripts/check.mjs)',
         ],
         expected: [
@@ -263,7 +263,7 @@ export default {
           writeFileSync(
             frTarget,
             frOriginal.replace(
-              '## Sources officielles, littérature primaire et vulgarisation scientifique',
+              '## Sources et lectures complémentaires',
               '## Ressources rationnelles & références primaires'
             ),
             'utf8'
@@ -340,6 +340,38 @@ export default {
           writeFileSync(ficheTarget, ficheOriginal, 'utf8');
           writeFileSync(skillTarget, skillOriginal, 'utf8');
         }
+      },
+    },
+    {
+      id: 'reject-distorted-results',
+      title: 'Rejeter une causalité inventée et un chiffre modifié dans une seule langue',
+      manual: {
+        description: 'Dans une copie isolée, ajouter une causalité injustifiée, puis modifier le risque ajusté de Johnson.',
+        commands: () => ['npm run qa -- 07-content-authoring-and-guardrails'],
+        expected: ['Les deux mutations sont rejetées alors que les mots-clés et les références sont toujours présents.'],
+      },
+      async run(ctx) {
+        const files = [
+          ['fr/dossiers/perinatalite-petite-enfance.md',
+            (s) => s.replace('99 signalements compatibles', '99 intoxications confirmées, 99 signalements compatibles'),
+            /Do not turn safety reports/],
+          ['en/fiches/medecine-integrative.md', (s) => s.replace('1.39', '1.93'), /inconsistent clinical result/],
+        ];
+        for (const [file, mutate, reason] of files) {
+          const target = path.join(ctx.state.tmpRoot, 'content', file);
+          const original = readFileSync(target, 'utf8');
+          try {
+            const changed = mutate(original);
+            assert.notEqual(changed, original);
+            writeFileSync(target, changed, 'utf8');
+            const result = runCheckIn(ctx.state.tmpRoot);
+            assert.notEqual(result.status, 0);
+            assert.match(result.output, reason);
+          } finally {
+            writeFileSync(target, original, 'utf8');
+          }
+        }
+        return 'Causalité injustifiée et risque ajusté erroné rejetés';
       },
     },
   ],

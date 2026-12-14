@@ -4,8 +4,10 @@ slug: "yoga"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Gentle physical activity with modest effects comparable to standard exercise for chronic low back pain; esoteric concepts are unfounded, eye yoga is refuted, and serious cultic risks are documented in some currents."
-updated: "2026-12-12"
+summary: "For chronic low back pain, results depend on outcome and comparator. Superiority over stretching is unproven. Claims of cures and coercion in some groups warrant caution."
+claimReviewed: "Postural yoga is more effective than other suitable exercise for chronic low back pain."
+evidenceReason: "For chronic low back pain, yoga has shown no clear advantage over other adapted exercises."
+updated: "2026-12-14"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 23
@@ -15,14 +17,15 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-Yoga receives the **Limited or conflicting evidence** rating, which makes separating secular physical exercise from pseudoscientific or coercive practices indispensable. Practiced as gentle physical conditioning combining stretching, core strengthening, and slow breathing, postural yoga yields small-to-modest improvements in **chronic non-specific low back pain** compared with inactivity, yet shows **no meaningful superiority over other forms of structured exercise**.
+Postural yoga is rated **Limited or conflicting evidence**. An adapted program may help some people with **chronic nonspecific low back pain** remain active. Findings vary by comparison activity and by whether the outcome is pain, physical function or disability.
 
 By contrast, esoteric and major therapeutic claims (such as "opening chakras," "detoxifying organs through twists," "hormonal yoga," or curing cancer) have no physiological basis. "Eye yoga" marketed to cure myopia or presbyopia is anatomically and clinically refuted. Closed spiritual groups and intensive retreats can also expose participants to musculoskeletal injuries and **severe sectarian drift** (coercive control, sexual abuse, dietary deprivation) documented by France's MIVILUDES and illustrated by independent documentary accounts.
 
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Chronic non-specific low back pain (as gentle physical exercise and mobility) | Limited or conflicting evidence | Small-to-moderate gains in pain and function vs no exercise, with no clear superiority over other structured exercise programs (NHMRC 2024–2025; WHO 2023; Chou et al., 2017; Qaseem et al., 2017; Hayden et al., 2021 / CDSR `CD009790.pub2`); listed among group exercise options by NICE (`NG59`). |
-| "Eye yoga" (myopia, presbyopia), hormonal yoga, curing serious diseases, chakra activation | Scientifically refuted or major hazard | No anatomical or physiological basis (ocular refraction depends on eye geometry and lens optics rather than muscle exercises); no clinical backing; risks of loss of chance and coercive control flagged by MIVILUDES in closed guru-led currents. |
+| Chronic nonspecific low back pain | Limited or conflicting evidence | There may be little or no difference in physical function versus inactive controls (Australian report). No superiority over stretching was shown (Sherman et al., 2011). |
+| Eye exercises for myopia | No evidence of specific efficacy | Little or no benefit in a review of trials subject to bias (Lin et al., 2024). |
+| Curing serious diseases, activating chakras | Scientifically refuted or major hazard | No clinical validation of these claims. Abandoning care and coercion in some groups are separate risks. |
 
 > **Informational reference only:** this sheet summarizes systematic reviews and health-authority guidance. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -48,20 +51,21 @@ In France, teaching yoga carries neither a medical or paramedical state diploma 
 
 The strongest body of controlled evidence evaluates chronic low back pain, yoga's most extensively studied clinical target.
 
-- **Australian NHMRC evidence review (2024, published April 2025):** conducted under the *Natural Therapies Review 2024*, this independent evaluation confirms modest improvements in pain and functional capacity for chronic low back pain compared with inactivity, but finds no proven specific superiority over other structured exercise programs (with trials mostly unblinded and exposed to performance bias).
-- **WHO (December 2023) and NICE (`NG59`, 2016/2020) guidelines:** the World Health Organization guideline on chronic primary low back pain in adults issues a conditional recommendation (low certainty) in favor of structured exercise programs, without attributing superiority to any single style. Likewise, UK NICE guidelines (`NG59`) include group exercise programs (covering stretching, strengthening, or yoga) as one acceptable physical activity option, without claiming unique efficacy over standard exercise.
-- **Independent systematic reviews and network meta-analyses:** a systematic review by Chou et al. (*Ann Intern Med*, 2017) and the American College of Physicians clinical practice guideline (Qaseem et al., 2017) report small-to-moderate effects in chronic low back pain comparable to other physical exercises across unblinded trials. The network meta-analysis by Hayden et al. (*J Physiother*, 2021) and its companion independent CDSR systematic review (`CD009790.pub2`, `PMID 34580864`) confirm that exercise therapy modestly improves pain and disability versus no treatment, with no decisive advantage for one specific modality over other structured exercise formats.
+- **Australian evaluation.** For low back pain the *Natural Therapies Review 2024* (NHMRC) compares yoga with no intervention, waiting lists or usual care. At 6–12 weeks there may be little or no difference in physical function (5 trials, 710 people, mean difference 1.57 points out of 100, 95% CI −0.19 to 3.34, low certainty, [table on PDF p. 105](https://www.health.gov.au/sites/default/files/2025-04/natural-therapies-review-2024-yoga-evidence-evaluation.pdf#page=105)). Trials with active comparators were catalogued, but the synthesis does not assess yoga against other exercise ([limitations on PDF p. 134](https://www.health.gov.au/sites/default/files/2025-04/natural-therapies-review-2024-yoga-evidence-evaluation.pdf#page=134)).
+- **Guidelines.** WHO (2023) conditionally recommends structured exercise for chronic primary low back pain in adults (low certainty). NICE (NG59) discusses group programs including mind–body approaches adapted to needs, capabilities and preferences, without favoring one discipline.
+- **Direct comparisons.** Among 228 adults, Sherman et al. (2011) found no superiority of yoga over stretching. Saper et al. (2017) demonstrated noninferiority of a standardized yoga program versus physical therapy for pain and function at twelve weeks. This conclusion depends on the prespecified noninferiority margins.
+- **Independent systematic reviews and network meta-analyses:** a systematic review by Chou et al. (*Ann Intern Med*, 2017) and the American College of Physicians clinical practice guideline (Qaseem et al., 2017) report small-to-moderate effects in chronic low back pain comparable to other physical exercises across unblinded trials. The network meta-analysis by Hayden et al. (*J Physiother*, 2021) and its companion CDSR systematic review (`CD009790.pub2`, `PMID 34580864`) confirm that exercise therapy modestly improves pain and disability versus no treatment, with no decisive advantage for one specific modality over other structured exercise formats.
 - **Oncology and cancer-related fatigue (Cramer et al., 2017, `CD010802.pub2`; Messer et al., 2025, `CD015520`):** in women with breast cancer, the Cochrane review by **Cramer et al. (2017, `CD010802.pub2`, `PMID 28045199`**, 24 RCTs, `n = 2,166`) found modest short-term gains versus no therapy in quality of life (`SMD = 0.22`, asymmetric funnel plot), fatigue (`SMD = -0.48`), and sleep (`SMD = -0.25`, moderate certainty), with no sustained medium-term effect (low certainty), no difference compared with other physical exercises (3 trials, `n = 233`, very low certainty), and inadequate safety reporting *(for transparency, all 6 authors are affiliated with the Dept. of Internal and Integrative Medicine at Kliniken Essen-Mitte or ARCCIM at UTS; the review was conducted within the independent Cochrane Breast Cancer Group with nuanced conclusions)*. More recently, across cancer-related fatigue, the Cochrane review by **Messer et al. (2025, `CD015520`, `PMID 40421669`**, 21 RCTs, `n = 2,041`) rates evidence during anticancer treatment as very uncertain (`SMD = 0.07` short-term, very low certainty) while finding a probable modest short-term benefit after treatment (`SMD = -0.26`, 5 RCTs, `n = 602`, moderate certainty), very uncertain medium-term evidence, and zero long-term data.
 - **Asthma, epilepsy, schizophrenia, and pregnancy:** in asthma, the Cochrane review by **Yang et al. (2016, `CD010346.pub2`, `PMID 27115477`**, 15 RCTs, `n = 1,048`, only 1 of 15 at low risk of bias across all domains) reported modest gains in subjective quality of life (`MD = 0.57` on AQLQ, moderate certainty) and symptom scores, but **no statistically significant effect on objective lung function measured by FEV1** (`MD = +0.04 L`, 95% CI `-0.10 to +0.19`, `I² = 68%`, 7 trials). In drug-resistant epilepsy, **Panebianco, Sridharan, and Ramaratnam (2017, `CD001524.pub3`, `PMID 28982217`**, 2 unblinded trials, `n = 50`) concluded that low trial quality and tiny sample size prevent any reliable conclusion on seizure control. In schizophrenia, **Broderick et al. (2015, `CD010554.pub2`, `PMID 26488850`**, 8 short-term RCTs `< 6 months`, `n = 457`) judged the low-to-moderate quality evidence too fragile to establish superiority over standard care (with safety data reported in just 1 trial). In pregnancy, a meta-analysis by **Corrigan et al. (*BMC Pregnancy Childbirth*, 2022, `PMID 35337282`**, 29 studies including non-randomized quasi-experimental designs, `n = 2,217`) noted statistical signals for anxiety (`SMD = -0.91`), depression (`SMD = -0.47`), perceived stress (`SMD = -1.03`), and labor duration (`MD = -117.75 min`), but with **low to very low GRADE certainty across all evaluated outcomes**.
-- **"Eye yoga":** no rigorous clinical trial shows that eye exercises correct myopia, astigmatism, or presbyopia; a science-popularization article by Sébastien Point for AFIS (2019) summarizes the anatomical and optical reasons behind this lack of physiological validity.
+- **“Eye yoga.”** Lin et al. (2024) found little or no benefit of eye exercises in preventing or controlling myopia. Risk of bias limits confidence in the results. Those trials did not assess presbyopia.
 
 ### Specific versus contextual effects
 
-No clinical trial has tested yoga against a credible "sham yoga" control, and lack of blinding readily inflates subjective ratings relative to waitlist controls. Whenever studies compare yoga against matched active exercise programs, any putative yoga-specific advantage vanishes.
+Lack of blinding and differences in attention between groups can influence self-reported outcomes. Supervised stretching controls for shared features of exercise programs more effectively than a waiting list.
 
 ### Epistemic status
 
-- **Established facts:** postural yoga yields modest gains in chronic low back pain compared with inactivity, with no demonstrated advantage over other adapted physical exercises (NHMRC, 2025; WHO, 2023; Hayden et al., 2021); chakra theories and eye yoga lack scientific validity; severe abuses and coercive control have been documented in certain sectarian groups.
+- **Established facts.** The direct comparison with stretching showed no superiority of yoga. The Australian review does not address this comparison. MIVILUDES documents coercive practices in some groups.
 - **Inferences:** benefits observed in secular practice stem from gentle physical conditioning, muscular strengthening, and calm breathing rather than any esoteric doctrine.
 - **What remains unknown:** precise long-term differences between specific postural styles and tailored physical therapy regimens.
 
@@ -71,20 +75,24 @@ Like any physical exercise, yoga carries **direct mechanical risks**: sprains, m
 
 **Medical loss of chance** occurs if yoga is sold as a substitute for targeted physical therapy, proper ophthalmological care (in the case of "eye yoga"), or medical treatment in oncology or inflammatory rheumatology.
 
-The most severe hazard involves **sectarian drift and coercive abuse** inside closed spiritual currents (*kundalini* groups, tantric circles, or retreats centered on charismatic gurus). Official MIVILUDES reports document family isolation, victim-blaming ("physical stiffness reflects unresolved emotional guilt"), food or sleep deprivation, financial exploitation, and sexual abuse; these patterns are further illustrated by documentary accounts and critical summaries (CERBER, Méta de Choc).
+MIVILUDES describes **coercive practices** in some groups identifying with yoga (p. 56 of the cited report). Pressure to cut off family and friends, escalating financial demands or deprivation are warning signs. Reports do not establish how frequent such practices are in postural yoga classes.
+
+In France, 2026 guidance on psychosocial skills (p. 5) rules out traditional yoga in schools and distinguishes its use as a physical education activity.
 
 For safe practice, stick to secular classes framed frankly as physical exercise and relaxation, adapted to your joint capacity, free of spiritual pressure or medical cure promises.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - National Health and Medical Research Council (NHMRC) / Australian Government Department of Health and Aged Care. *Natural Therapies Review 2024: Yoga evidence evaluation (Main report)*, April 2025. [PDF report](https://www.health.gov.au/sites/default/files/2025-04/natural-therapies-review-2024-yoga-evidence-evaluation.pdf).
 - World Health Organization (WHO). *WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings*, December 2023. [WHO publication](https://www.who.int/publications/i/item/9789240081789).
 - National Institute for Health and Care Excellence (NICE). *Low back pain and sciatica in over 16s: assessment and management (`NG59`)*, 2016 (updated 2020). [NICE guidance](https://www.nice.org.uk/guidance/ng59/chapter/recommendations).
 - Chou R, Deyo R, Friedly J, et al. *Nonpharmacologic Therapies for Low Back Pain: A Systematic Review for an American College of Physicians Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):493-505. PMID: `28192793`. DOI: `10.7326/M16-2459`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28192793/).
 - Qaseem A, Wilt TJ, McLean RM, Forciea MA (Clinical Guidelines Committee of the ACP). *Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline*. *Ann Intern Med* 2017;166(7):514-530. PMID: `28192789`. DOI: `10.7326/M16-2367`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28192789/).
-- Hayden JA, Ellis J, Ogilvie R, et al. *Some types of exercise are more effective than others in people with chronic low back pain: a network meta-analysis*. *J Physiother* 2021;67(4):252-262 (`PMID 34538747`, DOI: `10.1016/j.jphys.2021.09.004`); and independent CDSR systematic review *Exercise therapy for chronic low back pain*, `CD009790.pub2` (`PMID 34580864`, [PubMed record](https://pubmed.ncbi.nlm.nih.gov/34580864/)).
+- Hayden JA, Ellis J, Ogilvie R, et al. *Some types of exercise are more effective than others in people with chronic low back pain: a network meta-analysis*. *J Physiother* 2021;67(4):252-262 (`PMID 34538747`, DOI: `10.1016/j.jphys.2021.09.004`); and CDSR systematic review *Exercise therapy for chronic low back pain*, `CD009790.pub2` (`PMID 34580864`, [PubMed record](https://pubmed.ncbi.nlm.nih.gov/34580864/)).
 - Cramer H, Lauche R, Klose P, Lange S, Langhorst J, Dobos GJ. *Yoga for improving health-related quality of life, mental health and cancer-related symptoms in women diagnosed with breast cancer*. *Cochrane Database Syst Rev* 2017;1(1):`CD010802.pub2`. PMID: `28045199`. DOI: `10.1002/14651858.CD010802.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28045199/) *(transparency note: all 6 authors are affiliated with the Dept. of Internal and Integrative Medicine at Kliniken Essen-Mitte or ARCCIM at UTS; conducted within the Cochrane Breast Cancer Group)*.
 - Messer S, Oeser A, Wagner C, Wender A, Cryns N, Scherer RW, et al. *Yoga for fatigue in people with cancer*. *Cochrane Database Syst Rev* 2025;5(5):`CD015520`. PMID: `40421669`. DOI: `10.1002/14651858.CD015520`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40421669/).
 - Yang ZY, Zhong HB, Mao C, Yuan JQ, Huang YF, Wu XY, et al. *Yoga for asthma*. *Cochrane Database Syst Rev* 2016;4(4):`CD010346.pub2`. PMID: `27115477`. DOI: `10.1002/14651858.CD010346.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27115477/).
@@ -93,15 +101,30 @@ For safe practice, stick to secular classes framed frankly as physical exercise 
 - Broderick J, Knowles A, Chadwick J, Vancampfort D. *Yoga versus standard care for schizophrenia*. *Cochrane Database Syst Rev* 2015;2015(10):`CD010554.pub2`. PMID: `26488850`. DOI: `10.1002/14651858.CD010554.pub2`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26488850/).
 - Swain TA, McGwin G. *Yoga-Related Injuries in the United States From 2001 to 2014*. *Orthop J Sports Med* 2016;4(11):2325967116671703. PMID: `27896293`. DOI: `10.1177/2325967116671703`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27896293/).
 - Corrigan L, Moran P, McGrath N, Eustace-Cook J, Daly D. *The characteristics and effectiveness of pregnancy yoga interventions: a systematic review and meta-analysis*. *BMC Pregnancy Childbirth* 2022;22(1):250. PMID: `35337282`. DOI: `10.1186/s12884-022-04474-9`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35337282/).
+- Sherman et al. (2011). *A randomized trial comparing yoga, stretching, and a self-care book for chronic low back pain.* ([PMID 22025101](https://pubmed.ncbi.nlm.nih.gov/22025101/), DOI `10.1001/archinternmed.2011.524`).
+- Saper et al. (2017). *Yoga, Physical Therapy, or Education for Chronic Low Back Pain: A Randomized Noninferiority Trial.* ([PMID 28631003](https://pubmed.ncbi.nlm.nih.gov/28631003/), DOI `10.7326/M16-2579`).
+- Lin et al. (2024). *Eye exercises for myopia prevention and control: a comprehensive systematic review and meta-analysis of controlled trials.* ([PMID 37740051](https://pubmed.ncbi.nlm.nih.gov/37740051/), DOI `10.1038/s41433-023-02739-x`).
+- [MIVILUDES activity report on groups identifying with yoga, p. 56](https://www.miviludes.interieur.gouv.fr/sites/default/files/publications/francais/PDF%20POUR%20LE%20WEB%20%28JT2024%29.pdf#page=56).
+- [French Ministry of Education, guidance on developing psychosocial skills (2026), p. 5](https://eduscol.education.gouv.fr/sites/default/files/document/notecadragepour-culture-commune-developpement-cpspdf-126395.pdf#page=5).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Yoga des yeux : circulez, y'a rien à voir...*](https://www.afis.org/Yoga-des-yeux-circulez-y-a-rien-a-voir) (2019).
-- **La Tronche en Biais :** Acermendax, [*Pseudosciences dans le monde de l'enseignement*](https://menace-theoriste.fr/pseudosciences-dans-le-monde-de-lenseignement-un-temoignage/) (2023).
-- **Méta de Choc :** Élisabeth Feytit & Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022); Élisabeth Feytit & John Antonakis, [*Emprise psychologique : mode d'emploi*](https://metadechoc.fr/podcast/emprise-psychologique-mode-demploi/) (2026).
-- **Le Cercle du bien-être rationnel (CERBER) :** [*Déborah — Prof de yoga*](https://cercle-bien-etre-rationnel.fr/temoignages/deborah-prof-de-yoga/).
-- **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Kumaré*](https://www.monvoisin.xyz/kumare/) (2023).
-- **Dérives scolaires:** [*Yoga*](https://derives-scolaires.fr/yoga/) (2026 update); [*Note de cadrage : ce que l'école ne doit plus faire au nom des CPS*](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/) (2026).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/yoga/)
+- **Sébastien Point, AFIS** · FR — [Optics and the Bates method, for eye yoga only](https://www.afis.org/Yoga-des-yeux-circulez-y-a-rien-a-voir).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/yoga/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Education monitoring**
+
+- La Menace Théoriste · FR — [Pseudosciences dans le monde de l'enseignement](https://menace-theoriste.fr/pseudosciences-dans-le-monde-de-lenseignement-un-temoignage/).
+- Dérives scolaires · FR — [Yoga](https://derives-scolaires.fr/yoga/).
+- Dérives scolaires · FR — [Note de cadrage : ce que l'école ne doit plus faire au nom des CPS](https://derives-scolaires.fr/note-de-cadrage-ce-que-lecole-ne-doit-plus-faire-au-nom-des-cps/).
+
+**Personal accounts**
+
+- Méta de Choc · FR — [Yoga, super-pouvoirs et secte sexuelle](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/).
+- CERBER · FR — [Déborah — Prof de yoga](https://cercle-bien-etre-rationnel.fr/temoignages/deborah-prof-de-yoga/).

@@ -4,8 +4,10 @@ slug: "decodage-biologique"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "System derived from Hamer's method and Total Biology: zero clinical trials on PubMed or ClinicalTrials.gov (Inserm 2011), refuted biological and radiological premises, and critical risk of treatment abandonment."
-updated: "2026-12-08"
+summary: "No demonstrated anticancer benefit. The proposed explanations contradict tumor biology. The major risk is foregoing treatment."
+claimReviewed: "Resolving a psychological conflict can cure cancer according to Hamer’s method."
+evidenceReason: "Resolving a conflict does not cure cancer. Delaying care can compromise survival."
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 28
@@ -16,13 +18,13 @@ license: "CC-BY-SA-4.0"
 
 Biological decoding—along with its offshoots ("biodecoding," "Total Biology of Living Beings," "biological deprogramming," and "Germanic New Medicine")—receives the **Scientifically refuted or major hazard** classification. Its biological plausibility is zero (**P0**) and its overall risk rating is **critical**.
 
-A thematic review published by France's national health research institute **Inserm in 2011** established that zero clinical trials and zero efficacy or safety data exist in international biomedical literature. Ryke Geerd Hamer's supposed "biological laws" contradict physiology, pathology, and microbiology, while the brain CT rings billed as "Hamer foci" are ordinary detector ring artifacts. Most importantly, urging patients to halt standard medical treatment exposes them, particularly in oncology, to fatal loss of chance, documented across cancer survival cohorts, **MIVILUDES** annual reports, a **French Senate** inquiry, and criminal convictions.
+A thematic review published by France's national health research institute **Inserm in 2011** identified no clinical trials of this approach in the sources searched at that time. Ryke Geerd Hamer's supposed "biological laws" contradict physiology, pathology, and microbiology, while the brain CT rings billed as "Hamer foci" are ordinary detector ring artifacts. Most importantly, urging patients to halt standard medical treatment exposes them, particularly in oncology, to fatal loss of chance, documented across cancer survival cohorts, **MIVILUDES** annual reports, a **French Senate** inquiry, and criminal convictions.
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Explaining or curing cancer and organic disease by resolving a "psychic conflict" (5 biological laws) | Scientifically refuted or major hazard | Directly contradicts tumor biology, infectious disease medicine, and genetics (**P0**); **0 clinical trials** in MEDLINE, Cochrane CENTRAL (Inserm 2011, 27 pp.), or ClinicalTrials.gov. |
+| Explaining or curing cancer by resolving a psychological conflict | Scientifically refuted or major hazard | The five proposed laws contradict tumor biology (**P0**). Inserm found no clinical trials in its 2011 review. |
 | Interpreting concentric CT rings as brain "Hamer foci" | Scientifically refuted or major hazard | In radiology, concentric rings are **ring artifacts** caused by a miscalibrated or faulty CT detector channel (Li et al., 2025; MIVILUDES 2021, p. 90). |
-| Refusing or abandoning standard oncology care in favor of unproven approaches | Scientifically refuted or major hazard | Major excess mortality in US cancer cohorts (Johnson et al., *JNCI* 2018: overall **HR = 2.50**, **5.68** in breast cancer; *JAMA Oncol* 2018: **HR = 2.08**). Repeated MIVILUDES alerts and criminal convictions. |
+| Forgoing cancer treatment | Scientifically refuted or major hazard | Exclusive use of alternative methods was associated with higher mortality. For complementary approaches, the association became uncertain after adjustment for treatment refusal and delay (Johnson et al., 2018). Neither cohort isolates biological decoding. |
 
 > **Informational reference only:** this sheet summarizes scientific literature, public-authority reports, and published court decisions. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -59,18 +61,20 @@ Biological decoding corresponds to no recognized state diploma or medical specia
 
 ## State of clinical evidence
 
-### Inserm thematic review (2011) and trial registries
+### Scope of the 2011 Inserm assessment
 
-In its thematic evaluation published on 1 March 2011 (27 pages), an **Inserm** team (Dufaure, Barry, and Falissard) systematically searched **MEDLINE/PubMed** (through Q3 2011), **Cochrane CENTRAL**, and **Google Scholar** using terms covering *Total Biology*, *Sabbah C.*, *biological reprogramming*, *recall healing*, and *Ryke Geerd Hamer*. They found **zero clinical trials and zero efficacy or safety data**. An additional check of **ClinicalTrials.gov** likewise shows zero registered clinical trials on biological decoding, Total Biology, or Hamer's method.
+In 2011, **Inserm** researchers Dufaure, Barry and Falissard searched MEDLINE/PubMed, CENTRAL and Google Scholar using terms including *Biologie totale*, *Sabbah C.*, *déprogrammation biologique*, *recall healing* and *Ryke Geerd Hamer*. They found **no clinical trials** assessing efficacy or safety. This finding applies to the 2011 search.
 
-The only PubMed-indexed paper discussing Hamer's system (**Ventegodt, Andersen, and Merrick, 2005, `PMID 15702221`**) is a theoretical opinion essay with no experimental or clinical data. Even those authors, who favor holistic approaches, note in their abstract that Hamer's third, fourth, and fifth laws and his rejection of metastases are untenable (Inserm 2011, pp. 5, 25). Inserm concluded that the doctrine's premises lack credibility and pose a major risk of diverting patients away from proven care pathways.
+The paper reviewed by Inserm discussing Hamer's system (**Ventegodt, Andersen, and Merrick, 2005, `PMID 15702221`**) is a theoretical opinion essay with no experimental or clinical data. Even those authors, who favor holistic approaches, note in their abstract that Hamer's third, fourth, and fifth laws and his rejection of metastases are untenable (Inserm 2011, pp. 5, 25). Inserm concluded that the doctrine's premises lack credibility and pose a major risk of diverting patients away from proven care pathways.
+
+Galicia Pacheco et al. (2026) found no consistent association between psychological stress and cancer incidence across 19 prospective studies (very low certainty). Addressing distress in people with cancer is a separate question, discussed by the National Cancer Institute. The German Cancer Society (2026) warns about the risks of abandoning treatment for Hamer’s methods.
 
 ### Documented impact of refusing standard cancer therapy
 
-While no clinical trials test biological decoding itself, large oncology cohorts measure the lethal consequences of foregoing standard treatments for unproven alternatives:
+Two US observational studies examine different situations. Neither measures the specific effect of biological decoding.
 
 - **Johnson et al. (*J Natl Cancer Inst*, 2018, `PMID 28922780`):** using the US National Cancer Database, the authors identified 281 patients with non-metastatic breast, prostate, lung, or colorectal cancer who chose alternative medicine as their sole therapy. In a 2:1 Cox regression analysis matching **280 alternative-medicine patients against 560 patients** receiving standard care, exclusive alternative therapy carried an overall mortality hazard ratio of **2.50** (95% CI `1.88 to 3.27`). Excess mortality reached **HR = 5.68** (95% CI `3.22 to 10.04`) in breast cancer, **HR = 4.57** (95% CI `1.66 to 12.61`) in colorectal cancer, and **HR = 2.17** (95% CI `1.42 to 3.32`) in lung cancer.
-- **Johnson et al. (*JAMA Oncol*, 2018, `PMID 30027204`):** across 1,901,815 patients with curable cancers, the 258 patients using unproven complementary therapies had sharply higher refusal rates for surgery (`7.0%` vs `0.1%`), chemotherapy (`34.1%` vs `3.2%`), radiotherapy (`53.0%` vs `2.3%`), and hormone therapy (`33.7%` vs `2.8%`). Five-year overall survival dropped to `82.2%` versus `86.6%` (`HR = 2.08`, 95% CI `1.50 to 2.90`), an excess risk fully mediated by refusal or delay of standard treatment.
+- **Johnson et al. (*JAMA Oncol*, 2018, `PMID 30027204`).** From 1,901,815 records, researchers compared 258 complementary medicine users with 1,032 matched controls. Refusal rates were higher for surgery (7.0% vs 0.1%), chemotherapy (34.1% vs 3.2%), radiotherapy (53.0% vs 2.3%) and hormone therapy (33.7% vs 2.8%). Five-year survival was 82.2% vs 86.6%. The hazard ratio for death changed from **2.08** (95% CI 1.50 to 2.90) to **1.39** (0.83 to 2.33) after including treatment delay or refusal in the model. The residual association is uncertain. This is consistent with treatment refusal playing a role, without establishing complete mediation.
 
 ### Contextual effects and therapeutic confusion
 
@@ -78,7 +82,7 @@ When someone feels brief relief during a biological decoding session, that feeli
 
 ### Epistemic status
 
-- **Established facts:** zero clinical trials support biological decoding, Total Biology, or Hamer's method (Inserm 2011); "Hamer foci" are CT detector ring artifacts; Ryke Geerd Hamer received a final conviction in France (2004) and Claude Sabbah a first-instance conviction (2015); refusing standard cancer care for unproven alternatives causes documented excess mortality.
+- **Established facts.** Inserm’s 2011 search did not identify trials of this method. CT rings can be explained by artifacts. US cohorts document associations between treatment decisions and survival.
 - **Inferences:** shifting commercial labels ("biodecoding," "psychobiology," "cellular deprogramming") repackage the same doctrinal core derived from Hamer and Sabbah.
 - **What remains unknown:** the exact number of non-clinician practitioners advertising these methods in France outside commercial directories, and the full wording of the French Nursing Council's December 2023 information sheet (since removed from online access).
 
@@ -96,9 +100,9 @@ Immediate red flags for patients and families:
 - readings of brain CT or MRI scans pointing to circular detector artifacts as emotional "foci";
 - discouragement of surgery, chemotherapy, radiotherapy, or vaccination.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **Inserm.** Dufaure I., Barry C., Falissard B. [*Évaluation de l'efficacité de la pratique de la Biologie totale des êtres vivants et de la déprogrammation biologique*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-biologie-totale-des-etres-vivants-et-de-la-deprogrammation-biologique-2011/), thematic report, 1 March 2011 (27 pages).
 - **MIVILUDES (French Ministry of the Interior).** [*Santé et dérives sectaires*](https://www.ordre-infirmiers.fr/system/files/2025-04/guide_sante_mars_2018_web.pdf) (March 2018, pp. 14–16, 22, 174); [*Annual Report 2021*](https://miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-11/MIVILUDES-RAPPORT2021_10-11-25.pdf) (pp. 89–92); [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 51, 53).
@@ -110,13 +114,25 @@ Immediate red flags for patients and families:
 - **Ventegodt S, Andersen NJ, Merrick J.** *Rationality and irrationality in Ryke Geerd Hamer's system for holistic treatment of metastatic cancer*. *ScientificWorldJournal* 2005;5:93-102. PMID: `15702221`. DOI: `10.1100/tsw.2005.16`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/15702221/).
 - **Li N, Yin Y, Zhao J, Xia J.** *Computed tomography ring artifact correction method with super-pixel segmentation and adaptive relative total variation*. *Quant Imaging Med Surg* 2025;15(4):2889-2904. PMID: `40235753`. DOI: `10.21037/qims-24-1102`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40235753/) (peer-reviewed radiology analysis of CT ring artifacts arising from detector calibration errors).
 - **Anthropologie & Santé.** [*Le décodage biologique. Diffusion d'une nouvelle médecine non-conventionnelle contre le cancer*](https://journals.openedition.org/anthropologiesante/539) (peer-reviewed sociological study on OpenEdition).
+- Galicia Pacheco et al. (2026). *The relationship between psychological stress and cancer incidence: a systematic review and meta-analysis.* ([PMID 41332309](https://pubmed.ncbi.nlm.nih.gov/41332309/), DOI `10.1080/17437199.2025.2590491`).
+- [National Cancer Institute, Stress and Cancer](https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet).
+- [German Cancer Society, statement on Hamer’s method (2026, German)](https://www.krebsgesellschaft.de/media/positionen/alle-wissenschaftlichen-stellungnahmen/neue-germanische-medizin-2).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*):** Valentin Ruggeri, [*« Décodage biologique » : peut-on déprogrammer les maladies ?*](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies) (*SPS* No. 350, 2025); [*La « méthode Hamer »*](https://www.afis.org/La-methode-Hamer) (2007); [*La « biologie totale » sous la loupe*](https://www.afis.org/La-biologie-totale-sous-la-loupe) (2007).
-- **CORTECS:** [*La médecine et ses « alternatives », quelques outils d'autodéfense pour militant.es*](https://cortecs.org/la-zetetique/la-medecine-et-ses-qalternativesq-quelques-outils-dautodefense-pour-militant-es) (2013).
-- **UNADFI & CCMM (victim-support and watchdog associations):** UNADFI, [*Que sait-on de ? La Nouvelle Médecine Germanique (Méthode Hamer)*](https://www.unadfi.org/actualites/groupes-et-mouvances/que-sait-on-de-la-nouvelle-medecine-germanique-methode-hamer/) (2014) and [*L'ordre des infirmiers se positionne contre les dérives en santé*](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/lordre-des-infirmiers-se-positionne-contre-les-derives-en-sante/) (10 January 2024); CCMM, [*Le décodage biologique dans le viseur de la Miviludes*](https://www.ccmm.asso.fr/le-decodage-biologique-dans-le-viseur-de-la-mivilude/) (2011) and [*Audition de la présidente du CCMM au Sénat*](https://www.ccmm.asso.fr/audition-de-la-presidente-du-ccmm/) (2013).
-- **Radiopaedia (collaborative radiology educational resource):** [*Ring artifact on CT*](https://radiopaedia.org/cases/ring-artifact-on-ct) (educational visual illustration of CT scanner ring artifacts).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: no dedicated sheet published to date on `nofakemed.fr`.
+- **Valentin Ruggeri, AFIS** · FR — [Different forms of biological decoding](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Methods and book reviews**
+
+- CORTECS · FR — [La médecine et ses « alternatives », quelques outils d'autodéfense pour militant.es](https://cortecs.org/la-zetetique/la-medecine-et-ses-qalternativesq-quelques-outils-dautodefense-pour-militant-es).
+
+**Undue influence and marketing**
+
+- UNADFI · FR — [Que sait-on de ? La Nouvelle Médecine Germanique (Méthode Hamer)](https://www.unadfi.org/actualites/groupes-et-mouvances/que-sait-on-de-la-nouvelle-medecine-germanique-methode-hamer/).
+- CCMM · FR — [Le décodage biologique dans le viseur de la Miviludes](https://www.ccmm.asso.fr/le-decodage-biologique-dans-le-viseur-de-la-mivilude/).

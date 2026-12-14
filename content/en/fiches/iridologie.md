@@ -4,8 +4,10 @@ slug: "iridologie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Pseudoscientific method claiming to diagnose internal organ health from the iris; zero diagnostic accuracy in blinded studies and high risk of missed diagnoses or harmful false positives."
-updated: "2026-12-12"
+summary: "No reliable diagnostic performance has been demonstrated for the conditions studied. False reassurance may delay medical care."
+claimReviewed: "Mapping the iris can detect cancer and kidney disease."
+evidenceReason: "Blinded tests refute diagnosis from iris maps. False reassurance may delay evaluation."
+updated: "2026-12-14"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
@@ -17,11 +19,11 @@ license: "CC-BY-SA-4.0"
 
 Iridology is classified under **Scientifically refuted or major hazard**. The practice claims that a fixed topographical map of the eye's iris reveals the health of internal organs—such as the liver, kidneys, or digestive tract—as well as predispositions to chronic disease or cancer.
 
-Every blinded controlled trial and systematic review conducted to date reaches the same verdict: iridology performs no better than chance, and agreement between practitioners is near zero. Lacking any anatomical or physiological basis, it exposes patients to dangerous diagnostic errors (reassuring false negatives or anxiety-inducing false positives) and frequently acts as a non-medical intake tool that risks crossing into unlawful practice of medicine.
+Blinded studies do not establish that iridology can reliably distinguish people with disease from controls. An individual answer can be correct by chance. Errors can cause needless anxiety or delay diagnosis.
 
 | Claim examined | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Screening or diagnosing systemic, renal, biliary, digestive, or cancerous conditions from the iris | Scientifically refuted or major hazard | Performance indistinguishable from random guessing in blinded evaluations (Simon et al., 1979; Knipschild, 1988) and complete lack of diagnostic validity confirmed by systematic review (Ernst, 2000). |
+| Screening using iris maps | Scientifically refuted or major hazard | No reliable diagnostic performance demonstrated for the conditions studied. In one cancer study, one practitioner correctly identified 3 of 68 cases (Münstedt et al., 2005). |
 
 > **Informational reference only:** this sheet summarizes scientific evidence and clinical evaluations. It does not constitute medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -45,10 +47,10 @@ No medical school or health agency recognizes iridology. Under Article L. 4161-1
 
 ## State of clinical evidence
 
-Testing iridology's diagnostic claims is straightforward: experienced iridologists examine standardized eye photographs of patients with confirmed disease alongside healthy controls without knowing which is which.
+To assess reliability, investigators compare judgments made by iridologists unaware of the diagnosis with reference tests. Australia’s *Natural Therapies Review 2024* includes five studies (1,197 participants). Protocols vary by condition and task. Low-certainty evidence does not indicate reliable detection of the kidney and gallbladder conditions or cancers studied.
 
-- **Systematic review by Edzard Ernst (2000, *Archives of Ophthalmology*):** reviewing all controlled evaluations, Ernst concluded that blinded studies consistently demonstrate **iridology has no diagnostic validity** and warn of direct and indirect harm to patients through false diagnoses, unnecessary expenses, anxiety, and delayed medical care.
-- **Prospective blinded case-control study by Münstedt et al. (2005, *J Altern Complement Med*, `PMID 15992238`):** across `110` participants (`68` confirmed cancers and `42` controls), an experienced iridologist correctly identified only **`3` of `68` diagnoses** (`4%` sensitivity), failing completely to detect malignancies (although only one practitioner was tested, the result aligns fully with Simon et al. and Knipschild).
+- **Ernst (1999 and 2000).** The 1999 systematic review (`PMID 10213874`) identified four case-control studies, most of which argued against diagnostic validity. The 2000 article (`PMID 10636425`) discusses usefulness and harms. These are separate publications.
+- **Münstedt et al. (2005, `PMID 15992238`).** In a blinded assessment, one experienced iridologist examined 110 people, including 68 confirmed cancer cases and 42 controls. He correctly diagnosed **3 of 68 cancers** (4% sensitivity). This estimate applies to one practitioner in this protocol.
 - **Paul Knipschild trial (1988, *BMJ*):** five leading Dutch iridologists blindly examined color stereo slides of the right iris from 39 patients with confirmed gall bladder disease (gallstones) and 39 age- and sex-matched healthy controls. None outperformed random chance, and inter-observer consistency was virtually nonexistent.
 - **Simon, Worthen, and Mitas trial (1979, *JAMA*):** three ophthalmologists and three iridologists blindly evaluated eye slides from 143 subjects (95 free of kidney disease and 48 with marked renal impairment, mean plasma creatinine 6.5 mg/dL). Iridology failed completely to separate patients from controls, generating massive numbers of false positives and false negatives.
 
@@ -58,7 +60,7 @@ When clients feel an iridologist "got things right," the impression stems from o
 
 ### Epistemic status
 
-- **Established facts:** blinded trials (Simon et al., 1979; Knipschild, 1988) and Ernst's systematic review (2000) refute iridology's diagnostic utility; adult iris structure is anatomically stable.
+- **Established facts.** Blinded trials have not demonstrated reliable diagnostic performance in the conditions studied. Occasional correct answers do not establish reliable screening.
 - **Inferences:** perceived accuracy during sessions derives from the Barnum effect, interview clues, and medical-looking staging.
 - **What remains unknown:** no open scientific question remains regarding the validity of traditional iridology charts.
 
@@ -70,21 +72,31 @@ Conversely, false positives manufacture needless anxiety and serve as commercial
 
 High-definition slit-lamp cameras, technical vocabulary, and detailed colored iris charts borrow the visual authority of ophthalmology without its scientific rigor. Any persistent physical symptom requires validated clinical examination and laboratory or imaging workup by a qualified physician.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID: `10636425`. DOI: `10.1001/archopht.118.1.120`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID: `3147081`. DOI: `10.1136/bmj.297.6663.1578`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID: `480560`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/480560/).
 - Münstedt K, El-Safadi S, Brück F, Zygmunt M, Hackethal A, Tinneberg HR. *Can iridology detect susceptibility to cancer? A prospective case-controlled study*. *J Altern Complement Med* 2005;11(3):515-519. PMID: `15992238`. DOI: `10.1089/acm.2005.11.515`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/15992238/).
 - Iuliano L, Veritti D, Lanzetta P. *Iridology: Biological plausibility, clinical evidence, and implications for ophthalmic practice: A position paper of the Associazione Pazienti Malattie Oculari (APMO)*. *Graefes Arch Clin Exp Ophthalmol* 2026;264(10):3027-3035. PMID: `42347992`. DOI: `10.1007/s00417-026-07342-w`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42347992/).
+- Ernst (1999). *Iridology: A systematic review.* ([PMID 10213874](https://pubmed.ncbi.nlm.nih.gov/10213874/), DOI `10.1159/000021201`).
+- [Australian Government, *Natural Therapies Review 2024*, iridology](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-iridology-evidence-evaluation.pdf#page=7).
+- [NIDDK, Wilson disease, eye signs](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Iridologie : de la poudre aux yeux*](https://www.afis.org/Iridologie-de-la-poudre-aux-yeux) (2020); Valentin Ruggeri, [*Qu'est-ce que l'iridologie ?*](https://www.afis.org/Qu-est-ce-que-l-iridologie) (2024).
-- **La Tronche en Biais :** Mathieu Repiquet, [Critical investigation into an iridology practice — La Tronche en Biais (2021)](https://menace-theoriste.fr/julien-allaire-et-larnaque-iridologique/).
-- **CORTECS / Richard Monvoisin :** Sohan Tricoire, [*En pratique, la naturopathie, ça donne quoi ?*](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/) (2023).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/iridologie/)
+- **Valentin Ruggeri, AFIS** · FR — [Comparing iris charts with anatomy](https://www.afis.org/Qu-est-ce-que-l-iridologie).
+- **NIDDK** · EN — [Wilson disease, a clinical sign in the cornea](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/iridologie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Methods and book reviews**
+
+- CORTECS · FR — [En pratique, la naturopathie, ça donne quoi ?](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/).

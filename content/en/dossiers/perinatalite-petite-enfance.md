@@ -3,7 +3,7 @@ title: "Perinatal health and early childhood: scientific bearings on unvalidated
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthesis of documented hazards and clinical evidence surrounding pregnancy, breastfeeding, and infancy across non-conventional practices."
-updated: "2026-12-12"
+updated: "2026-12-14"
 readingTime: "18 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -14,7 +14,9 @@ license: "CC-BY-SA-4.0"
 
 This dossier summarizes documentary evidence grounded in peer-reviewed medical literature and official public health authorities, complemented at the end by reliable science-popularization and critical-thinking resources. **It provides general educational information only and never constitutes medical advice or diagnosis.**
 
-Exhaustion during the early months, pregnancy discomfort, infant crying, and breastfeeding difficulties are genuine, stressful experiences. Parents facing them deserve attentive support from licensed clinicians: general practitioners, midwives, pediatricians, public maternal-child health clinics, speech therapists, or pediatric physiotherapists. Fever in a newborn, breathing difficulty, prolonged feeding refusal, signs of dehydration, or acute warning symptoms during pregnancy require prompt medical or emergency evaluation.
+Breastfeeding difficulties, exhaustion and persistent crying deserve attention. A midwife, physician or maternal and child health team can help.
+
+**In France, a fever in an infant under three months requires urgent medical assessment.** Breathing difficulty, signs of dehydration or a worsening general condition also require urgent assessment. See [French national health insurance guidance](https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter). Seek prompt medical advice for faintness during pregnancy.
 
 ## Why pregnancy, breastfeeding, and the first two years demand heightened caution
 
@@ -31,15 +33,17 @@ The six sections below review the practices most commonly marketed to expectant 
 
 ### What is claimed
 
-Some counseling networks and practitioners blame supposed "restrictive ties" (lingual—often labeled "posterior"—or labial) for a wide catalog of infant issues: painful nursing, poor weight gain, gastroesophageal reflux, colic, sleep apnea, later speech delays, or difficulty accepting solid foods. Surgical snipping with scissors (frenotomy) or laser ablation (frenectomy), frequently paired with forced wound-stretching exercises several times a day, is promoted almost routinely.
+Some practitioners attribute breastfeeding pain, poor weight gain, colic, gastroesophageal reflux (GER) or future speech problems to tongue or lip ties. Frenotomy involves dividing the frenulum. Frenectomy involves removing tissue. Either scissors or a laser may be used. The appearance of a frenulum alone cannot tell us how well a baby feeds.
 
 ### What clinical reviews and medical academies show
 
 In its April 26, 2022 statement, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), the French National Academy of Medicine warned against a sharp rise in infant frenotomies in France and abroad (over 420% in Australia across roughly a decade). The Academy noted the lack of any consensus anatomical definition of a restrictive frenulum and stressed that an anterior or thick frenulum causing no sucking impairment **is not an indication for surgery**. It highlighted the absence of rigorous evidence showing benefits for milk transfer, reflux, colic, sleep apnea, or speech, and noted that post-operative stretching protocols remain unvalidated.
 
-The independent CDSR review by O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) examined five small randomized trials with methodological limitations. It reported short-term reductions in maternal nipple pain in selected cases of ankyloglossia, yet concluded there is no solid, consistent evidence of long-term breastfeeding improvement or better milk transfer.
+The CDSR review by O'Shea et al. (2017, [`CD011065.pub2`](https://pubmed.ncbi.nlm.nih.gov/28284020/)) examined five small randomized trials with methodological limitations. It reported short-term reductions in maternal nipple pain in selected cases of ankyloglossia, yet concluded there is no solid, consistent evidence of long-term breastfeeding improvement or better milk transfer.
 
-International evidence reviews and specialty societies align with that caution:
+Two trials address different questions. [Dinh et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40319911/) compared frenotomy with a sham procedure in 112 mother–infant pairs. They found no significant immediate difference in maternal pain or LATCH feeding scores. [FROSTTIE, 2023](https://pubmed.ncbi.nlm.nih.gov/37839892/) examined continued breastfeeding at three months. At that point 67 of 76 infants (88%) in the frenotomy plus support group and 75 of 87 (86%) in the support group were receiving breast milk. The adjusted risk ratio was 1.02 (95% CI 0.90 to 1.16). Early stopping (169 infants out of 870 planned) and surgery in the control group limit the comparison with breastfeeding support alone.
+
+Assessing a feed helps identify when specialist input may be useful.
 
 - Systematic reviews commissioned by the US Agency for Healthcare Research and Quality (AHRQ) confirm how weak the clinical data remain: across 29 studies, Francis et al. (2015, [PMID 25941303](https://pubmed.ncbi.nlm.nih.gov/25941303/)) rated the overall strength of evidence supporting frenotomy for breastfeeding outcomes as low to insufficient, noting small sample sizes, short follow-up, and no direct comparison against skilled lactation support; for non-breastfeeding outcomes (speech, bottle feeding, or later diet), Chinnadurai et al. (2015, [PMID 25941312](https://pubmed.ncbi.nlm.nih.gov/25941312/)) likewise judged the evidence insufficient.
 - On diagnostic reliability, a prospective series by Madlon-Kay et al. (2008, `n = 148` newborns, [PMID 17276561](https://pubmed.ncbi.nlm.nih.gov/17276561/)) found that the ATLFF anatomical score left `55.2%` (`79/143`) of newborns unclassifiable, with only moderate inter-rater agreement (`kappa = 0.44`).
@@ -50,7 +54,7 @@ International evidence reviews and specialty societies align with that caution:
 Even though the cut looks quick, the Academy of Medicine warns parents about rare but documented complications: bleeding, collateral tissue injury, airway obstruction, local infection, refusal to nurse, and **oral aversion** that worsens breastfeeding cessation. Repeated painful stretching of the healing wound adds avoidable distress and can delay practical lactation support (latch adjustment by a midwife or qualified clinician) or diagnosis of genuine reflux or food allergy.
 
 - **Established fact:** Outside severe symptomatic ankyloglossia with documented functional impairment after skilled breastfeeding support has failed, routine or preventive infant frenotomies lack solid scientific backing.
-- **Inference:** Most labial or "posterior tie" cuts performed for colic, reflux, or prevention stem from commercial overdiagnosis.
+- **Inference.** Operating based on appearance alone or to prevent nonspecific symptoms risks overdiagnosis. The cited studies cannot quantify how often it occurs.
 - **Unknown:** Exact rates of persistent oral aversion and fibrotic scarring remain poorly quantified due to the absence of national follow-up registries.
 
 ## 2. Essential oils during pregnancy, breastfeeding, and infancy
@@ -61,19 +65,21 @@ Marketed as gentle relief for morning sickness, infant colds, teething, or restl
 
 ### What toxicological data show
 
-Far from mild, an essential oil is a concentrated extract of dozens to hundreds of biologically active chemicals (terpenes, phenols, ketones) absorbed readily through skin, lungs, and the placenta, and transferred into breast milk.
+Essential oils contain concentrated active substances. Risk varies with the product, its concentration, the route of exposure and the child's age. [ANSES](https://www.anses.fr/fr/article/huiles-essentielles-risques-precautions) advises against their use in children and during pregnancy. Seek professional advice before using them while breastfeeding.
 
-France's medicines agency ([ANSM](https://archive.ansm.sante.fr/var/ansm_site/storage/original/application/93d26212c7868fc37b1b479b489873c0.pdf)) strictly contraindicates products containing terpene derivatives (camphor, cineole/eucalyptol, menthol, thujone) in children under 30 months and in any child with a history of febrile seizures or epilepsy, due to serious neurological hazards (seizures, drowsiness, respiratory pauses). During pregnancy and breastfeeding, ANSM's June 16, 2022 public health campaign ([*"Enceinte, les médicaments c'est pas n'importe comment"*](https://ansm.sante.fr/actualites/enceinte-les-medicaments-cest-pas-nimporte-comment-lansm-relance-sa-campagne-dinformation-et-de-prevention)) more broadly advises avoiding self-medication without consulting a physician or pharmacist. The food and environmental health agency ([ANSES](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante)—including its collective assessment on household essential-oil sprays and diffusers, saisine `2018-SA-0145` / `AIR2018SA0145Ra`, 2020, which logged `1,432` symptomatic poison-control cases including 140 respiratory events, 32 under normal use, alongside secondary emissions of formaldehyde and secondary organic aerosols when diffusing terpenes, as well as toxicovigilance bulletins Vigil'ANSES no. 14, June 2021 on tea tree/*Melaleuca*, and no. 24, December 2024) notes that young children account for the largest share of accidental exposures and that sprays or diffusers can trigger airway irritation or breathing trouble even under normal household use.
+The [European Medicines Agency](https://www.ema.europa.eu/fr/documents/referral/questions-and-answers-review-suppositories-containing-terpenic-derivatives_fr.pdf#page=2) concluded that **suppositories containing terpene derivatives** (including camphor, cineole or eucalyptol, and menthol) are contraindicated under 30 months of age, in children with a history of febrile seizures or epilepsy, and in those with recent anorectal lesions. This decision covers rectal products. Check the specific contraindications in the leaflet for any other formulation.
+
+During pregnancy and breastfeeding, ANSM's June 16, 2022 public health campaign ([*"Enceinte, les médicaments c'est pas n'importe comment"*](https://ansm.sante.fr/actualites/enceinte-les-medicaments-cest-pas-nimporte-comment-lansm-relance-sa-campagne-dinformation-et-de-prevention)) more broadly advises avoiding self-medication without consulting a physician or pharmacist. The food and environmental health agency ([ANSES](https://www.anses.fr/fr/article/huiles-essentielles-risques-precautions)—including its collective assessment on household essential-oil sprays and diffusers, saisine `2018-SA-0145` / `AIR2018SA0145Ra`, 2020, which logged `1,432` symptomatic poison-control cases including 140 respiratory events, 32 under normal use, alongside secondary emissions of formaldehyde and secondary organic aerosols when diffusing terpenes, as well as toxicovigilance bulletins Vigil'ANSES no. 14, June 2021 on tea tree/*Melaleuca*, and no. 24, December 2024) notes that young children account for the largest share of accidental exposures and that sprays or diffusers can trigger airway irritation or breathing trouble even under normal household use.
 
 Pediatric toxicology reports show how rapidly acute poisoning develops:
 
-- ingestion of small doses of camphor—fatalities have been reported from `500 mg` (`5 mL` of a 10% preparation), with seizures and deaths occurring more frequently at `750` to `1,000 mg`—calls for immediate hospital triage in young children (Love et al., 2004, [PMID 15219304](https://pubmed.ncbi.nlm.nih.gov/15219304/));
-- at the Toronto poison control center, Flaman et al. (2001, [PMID 20084213](https://pubmed.ncbi.nlm.nih.gov/20084213/)) documented `251` unintentional pediatric exposures (including 50 to eucalyptus oil and 18 to camphorated oil), involving lethargy, coma, and seizures;
+- Love et al. (2004, [PMID 15219304](https://pubmed.ncbi.nlm.nih.gov/15219304/)) describe seizures and deaths following camphor ingestion in young children.
+- Among 251 calls to the Toronto poison centre for accidental ingestion, [Flaman et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2804512/) recorded two cases of seizures and two of drowsiness. Comas described in their literature review came from other reports.
 - more recently, Dudipala et al. (2021, [PMID 33531768](https://pubmed.ncbi.nlm.nih.gov/33531768/)) described three children who experienced first-onset seizures—including one case of status epilepticus—within 15 to 25 minutes of ingesting eucalyptus oil.
 
 ### Risks and epistemic breakdown
 
-- **Established fact:** Terpene derivatives carry proven risks of seizures and breathing trouble in infants; ANSM and ANSES advise against or contraindicate essential oils during pregnancy, breastfeeding, and early childhood unless medically prescribed.
+- **Established fact.** Some exposures can cause seizures. The 30-month regulatory threshold cited here applies to the specified suppositories. It does not guarantee safety for older children or for other products.
 - **Inference:** Calling aromatherapy a harmless option for babies reverses its actual pharmacological risk-benefit ratio.
 - **Unknown:** Safe fetal exposure thresholds for most commercial essential oils have never been established in humans, warranting strict avoidance as a precaution.
 
@@ -93,8 +99,8 @@ To comfort teething discomfort safely, pediatricians recommend a firm rubber tee
 
 ### Epistemic breakdown
 
-- **Established fact:** Amber necklaces have no plausible analgesic mechanism at 37 °C, no clinical efficacy, and expose infants to preventable, potentially fatal strangulation and bead aspiration.
-- **Inference:** Perceived improvement comes from the intermittent, self-limiting course of teething episodes.
+- **Established fact.** The [review by Cota et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35648980/) found insufficient evidence of pain relief. Strangulation is documented. Tension tests measure necklace strength and cannot estimate accident rates.
+- **Inference.** Changes in pain over time or the attention a child receives may contribute to perceived relief.
 - **Unknown:** Near-miss home incidents that do not lead to emergency visits remain uncounted.
 
 ## 4. Homeopathy in perinatal and pediatric care
@@ -105,15 +111,15 @@ Homeopathic pellets, suppositories, and liquid vials are frequently sold to "pre
 
 ### What clinical reviews and regulators show
 
-Assessments by the French National Authority for Health ([HAS, 2019](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques)), the [French National Academies of Medicine and Pharmacy (March 28, 2019)](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/), the European Academies' Science Advisory Council ([EASAC, September 2017](https://easac.eu/publications/details/homeopathic-products-and-practices)), and the independent CDSR review by Hawke et al. (2022, [`CD005974.pub6`](https://pubmed.ncbi.nlm.nih.gov/36511520/)) on acute pediatric respiratory infections consistently find implausible mechanisms, no specific efficacy beyond placebo, and real risks from delayed diagnosis or treatment. Above 12 CH dilutions, the odds of a single active source molecule remaining in a dose approach zero.
+Assessments by the French National Authority for Health ([HAS, 2019](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques)), the [French National Academies of Medicine and Pharmacy (March 28, 2019)](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/), the European Academies' Science Advisory Council ([EASAC, September 2017](https://easac.eu/publications/details/homeopathic-products-and-practices)) do not establish specific clinical benefits supporting the claimed uses. Hawke et al. (2022, [CD005974.pub6](https://pubmed.ncbi.nlm.nih.gov/36511520/)) found no consistent effect on the prevention or treatment of acute respiratory infections in children. Their review did not evaluate preparation for childbirth or teething pain. Four included trials received support from manufacturers of homeopathic products. This information about the trials does not establish how the review was funded.
 
-Nor are all products labeled homeopathic automatically harmless when poorly controlled or prepared at low dilutions: in a December 2022 regulatory review ([FDA, 2022](https://www.fda.gov/media/163755/download)), the FDA recalled its 2016 adverse-event search identifying **99 cases consistent with belladonna toxicity**—including infant seizures and deaths—linked to homeopathic teething tablets containing belladonna alkaloids far above labeled levels.
+The [FDA, footnote 12, 2022](https://www.fda.gov/media/163755/download#page=6) identified **99 reports consistent with belladonna toxicity**, including infant seizures and deaths. A link to teething products was considered possible. These reports cannot establish individual causality or incidence. Separately, testing showed inconsistent alkaloid levels, prompting a [US recall](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/standard-homeopathic-company-issues-nationwide-recall-hylands-baby-teething-tablets-and-hylands-baby).
 
 ### Loss of chance and epistemic breakdown
 
 The main everyday danger is delayed care for bacterial infections (ear infections, urinary tract infections, pneumonia) or promoting "nosode" dilutions as substitutes for mandatory or recommended childhood vaccines.
 
-- **Established fact:** Homeopathic preparations show no specific efficacy beyond placebo in obstetrics or pediatrics; poorly controlled belladonna teething tablets caused severe infant poisonings.
+- **Established fact.** The safety signal for belladonna teething tablets warrants a warning. It cannot establish that the tablets caused each reported event.
 - **Inference:** Treating minor self-limiting symptoms with sugar pellets encourages unnecessary medicalization while risking dangerous delays during real infections.
 - **Unknown:** Exact rates of delayed antibiotic therapy or missed vaccinations linked to homeopathic counseling in France are not tracked nationally.
 
@@ -121,11 +127,11 @@ The main everyday danger is delayed care for bacterial infections (ear infection
 
 ### What is claimed
 
-Some radical naturopathic voices promote restrictive diets or fasting during pregnancy, substituting standard plant-based drinks (almond, rice, soy, chestnut, oat) for infant formula, skipping newborn vitamin K prophylaxis or screening tests, giving birth completely unassisted ("freebirth" or "sovereign birth"), or administering maternal vaginal secretions orally to babies delivered by cesarean section ("vaginal seeding").
+Some radical naturopathic voices promote restrictive diets or fasting during pregnancy, substituting standard plant-based drinks (almond, rice, soy, chestnut, oat) for infant formula, skipping newborn vitamin K prophylaxis or screening tests, giving birth completely unassisted ("freebirth" or "sovereign birth"), or transferring maternal vaginal fluids to the skin, mouth or nose of babies delivered by cesarean section ("vaginal seeding").
 
 ### What public health data show
 
-In its June 2019 update of dietary guidelines for children aged 0 to 3 ([ANSES PNNS 0–3 years](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les)), updating its foundational February 2013 opinion (saisine `2011-SA-0261`), ANSES states unambiguously that **ordinary plant-based beverages must never replace breast milk or regulated infant formula** before age one. Even for vegan households or infants with cow's-milk protein allergy, only regulated, nutritionally complete infant formulas—including hydrolyzed rice-protein or soy-protein infant formulas specifically engineered for babies—are safe. Feeding regular plant drinks can cause severe protein-energy malnutrition, iron, calcium, vitamin B12, iodine, and vitamin D deficiencies, hyponatremia, growth failure, or death within weeks.
+In its June 2019 update of dietary guidelines for children aged 0 to 3 ([ANSES PNNS 0–3 years](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les)), updating its foundational February 2013 opinion (saisine [2011-SA-0261](https://www.anses.fr/system/files/NUT2011sa0261.pdf?download=1)), ANSES states unambiguously that **ordinary plant-based beverages must never replace breast milk or regulated infant formula** before age one. Even for vegan households or infants with cow's-milk protein allergy, only regulated, nutritionally complete infant formulas—including hydrolyzed rice-protein or soy-protein infant formulas specifically engineered for babies—are safe. Feeding regular plant drinks can cause severe protein-energy malnutrition, iron, calcium, vitamin B12, iodine, and vitamin D deficiencies, hyponatremia, growth failure, or death within weeks.
 
 Clinical series and pediatric nutrition societies illustrate how severe this nutritional gap is:
 
@@ -137,8 +143,8 @@ France's interministerial mission against sectarian drifts ([MIVILUDES 2022–20
 
 ### Epistemic breakdown
 
-- **Established fact:** Ordinary plant-based drinks before age one cause severe, potentially fatal malnutrition (ANSES 2019); MIVILUDES warns against life-threatening dangers from unassisted childbirth promotion and restrictive perinatal naturopathy.
-- **Inference:** Idealizing "pure nature" around birth turns normal medical vulnerability into preventable nutritional, infectious, and obstetric emergencies.
+- **Established fact.** Before age one, replacing breast milk or regulated infant formula with ordinary plant-based drinks can cause severe nutritional deficiencies.
+- **Inference.** Support that acknowledges past experiences may help families discuss birth plans and prepare for emergencies.
 - **Unknown:** The exact number of unassisted births influenced by online coaching in French-speaking regions remains unrecorded.
 
 ## 6. Pediatric manipulations: cranial osteopathy, chiropractic, and "KISS syndrome"
@@ -149,7 +155,7 @@ Parents are frequently urged to book cranial or visceral osteopathy or infant ch
 
 ### Legal boundaries and scientific evidence
 
-In France, statutory rules strictly limit manual manipulations on young infants. [Article 3 of Decree no. 2007-435 of March 25, 2007](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) **prohibits non-physician osteopaths from manipulating the skull, face, or spine of infants under six months of age** without prior medical diagnosis certifying that no contraindication exists.
+In France, [Article 3, II and III of Decree 2007-435](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911) requires a prior diagnosis by a physician confirming the absence of contraindications before an osteopath manipulates the skull, face or spine of an infant under six months old. Physicians and other health professionals authorized to perform those acts within their regulated scope of practice are exempt.
 
 Clinically, the independent systematic review by Posadzki, Lee, and Ernst (*Pediatrics*, 2013, [PMID 23776117](https://pubmed.ncbi.nlm.nih.gov/23776117/), [DOI 10.1542/peds.2012-3959](https://doi.org/10.1542/peds.2012-3959)) concluded that available trials have major methodological limitations and provide **no reliable evidence** for osteopathic manipulative treatment in pediatric conditions. Their 2022 update covering 13 randomized trials published between 2012 and 2021 (Posadzki et al., 2022, [PMID 35956072](https://pubmed.ncbi.nlm.nih.gov/35956072/)) confirmed that GRADE certainty remains low to very low: in preterm infants, osteopathy showed no significant effect on length of hospital stay (`SMD = -0.03`, 95% CI `-0.44` to `0.39`), and the sole trial at low risk of bias showed no benefit for exclusive breastfeeding at one month. Institutional reviews by Inserm ([osteopathy, 2012](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) and [chiropractic, 2011](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/)), the Belgian Health Care Knowledge Centre report ([KCE Reports 148B, 2010](https://kce.fgov.be/fr/publications/tous-les-rapports/etat-des-lieux-de-losteopathie-et-de-la-chiropraxie-en-belgique)), together with the peer-reviewed systematic review by Guillaud et al. (*PLoS ONE*, 2016, [DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)—arising from a report commissioned from CORTECS by the French National Council of Physiotherapists, CNOMK), conclude that cranial palpation lacks diagnostic reliability and clinical efficacy.
 
@@ -160,11 +166,13 @@ Pediatric spinal manual therapies raise the same lack of proven efficacy alongsi
 
 French pediatric guidelines have grown firmer in response. In their official February 5, 2020 [practice brief on positional cranial deformities and sudden unexpected infant death](https://www.has-sante.fr/jcms/p_3151574/fr/prevention-des-deformations-craniennes-positionnelles-dcp-et-mort-inattendue-du-nourrisson), the French National Authority for Health (HAS) and the National Professional Council of Pediatrics (CNPP) reaffirmed the benign course of positional plagiocephaly and the imperative of exclusive back-sleeping—which cut sudden unexpected infant deaths by `76%` since the 1990s ([HAS press release, March 5, 2020](https://www.has-sante.fr/jcms/p_3160772/fr/prevenir-la-plagiocephalie-sans-augmenter-le-risque-de-mort-inattendue-du-nourrisson))—and stated that no preventive care intervention is necessary and that *"scientific data do not support recommending osteopathy"* (mentioned at the time only as a possible second-line adjunct alongside physiotherapy). Five years later, in an official April 25, 2025 statement, the executive board of the [French Pediatric Society (SFP)](https://www.sfpediatrie.com/actualites/osteopathie-nouveau-nes-nourrissons-non-indication-contre-indication) noted the near-doubling of osteopaths in France (from roughly 20,000 in 2014 to nearly 40,000 in 2024), cited two negative French randomized trials (2021, 2025), and called for moving from non-indication to formal contraindication of osteopathy in newborns and infants, including for skull shape or breastfeeding.
 
+[Genelot et al., 2025](https://pubmed.ncbi.nlm.nih.gov/39875214/) studied the prevention of positional skull deformities. At four months, there was no significant difference between groups, but only 65 of 101 enrolled infants could be analyzed. [Ceballos-Laita et al., 2024](https://pubmed.ncbi.nlm.nih.gov/38540643/) specifically reviewed craniosacral therapy. Their conclusions do not extend to all pediatric physical therapy.
+
 "KISS syndrome" is not recognized by pediatric medical societies or international disease classifications. A clinical report by Happle et al. (2009, [PMID 20013566](https://pubmed.ncbi.nlm.nih.gov/20013566/)) illustrates the concrete risk of misdiagnosis: two infants presenting with torticollis caused by posterior fossa brain tumors were initially labeled as having "KISS syndrome," delaying accurate diagnosis for months. Persistent head-tilt, torticollis, or cranial asymmetry requires medical evaluation by a pediatrician to rule out craniosynostosis or neurological conditions, followed by back-to-sleep positioning advice, supervised tummy time / free motor movement, and pediatric physiotherapy when indicated.
 
 ### Epistemic breakdown
 
-- **Established fact:** Manipulating the skull, face, or spine of babies under six months by non-physicians requires prior medical clearance under French law; controlled reviews find no reliable efficacy of cranial osteopathy or "KISS" treatments for infant colic or plagiocephaly.
+- **Established fact.** French law specifies exemptions. Legal authorization does not establish a clinical benefit of cranial manipulation for colic or plagiocephaly.
 - **Inference:** Perceived improvement after appointments typically reflects natural colic resolution around three to four months of age plus parental reassurance.
 - **Unknown:** Actual compliance with the statutory medical-clearance requirement in private practice is not documented by national audits.
 
@@ -173,17 +181,21 @@ French pediatric guidelines have grown firmer in response. In their official Feb
 | Topic evaluated | Plausibility of claimed mechanism | Main documented hazard | Validated clinical pathway |
 |---|---|---|---|
 | **Routine / "preventive" frenotomy** | Speculative outside severe tongue-tie | Oral aversion, bleeding, overtreatment | Lactation support (midwife, physician); rare targeted surgery |
-| **Unprescribed essential oils** | Real pharmacological toxicity | Seizures, respiratory distress, skin burns | Avoid during pregnancy, breastfeeding, and young childhood |
+| **Essential oils** | Exposure varies by route | Seizures, airway irritation | Avoid self-medication. Terpene-containing suppositories contraindicated under 30 months |
 | **Amber teething necklaces** | None at 37 °C | Strangulation, choking, bead aspiration | Chilled firm rubber teething ring, gentle gum massage |
-| **Pediatric homeopathy** | Implausible | Delayed infection care; belladonna toxicity | Pediatric assessment, evidence-based fever/infection treatment |
-| **Extreme naturopathy / plant drinks** | None | Severe malnutrition, hyponatremia, birth emergencies | Breast milk or regulated infant formula; skilled obstetric care |
+| **Pediatric homeopathy** | Depends on dilution | Delayed care, belladonna safety signal | Urgent assessment for fever under three months |
+| **Milk replacement before age one** | Inadequate nutrients | Severe malnutrition, hyponatremia | Breast milk or regulated formula |
+| **Unassisted birth** | Studies of motivations do not measure mortality | Delayed emergency care | Plan for skilled birth attendance |
+| **Newborn care** | No established benefit of vaginal seeding | Infection transmission, bleeding if vitamin K is declined | Discuss prevention with the maternity team |
 | **Cranial osteopathy / "KISS"** | Implausible (cranial) | Missed diagnosis (craniosynostosis), neck risks | Pediatrician exam, tummy time, pediatric physiotherapy |
 
-To review individual practices in detail (homeopathy, aromatherapy, osteopathy, chiropractic, naturopathy, lithotherapy), visit the [evaluated practices directory](/en/fiches/) and the [Cognidamesh-NFM methodology](/en/methodologie/).
+Related reviews — [Aromatherapy](/en/fiches/aromatherapie/), [Crystal healing](/en/fiches/lithotherapie/), [Homeopathy](/en/fiches/homeopathie/), [Naturopathy](/en/fiches/naturopathie/), [Osteopathy](/en/fiches/osteopathie/) and [Chiropractic](/en/fiches/chiropraxie/).
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - French National Academy of Medicine, [*Coup de frein à la frénotomie linguale chez les nouveau-nés et les nourrissons !*](https://www.academie-medecine.fr/coup-de-frein-a-la-frenotomie-linguale-chez-les-nouveau-nes-et-les-nourrissons/), April 26, 2022 statement.
 - O'Shea JE et al., *Frenotomy for tongue-tie in newborn infants*, *Cochrane Database of Systematic Reviews*, 2017 (`CD011065.pub2`, [PMID 28284020](https://pubmed.ncbi.nlm.nih.gov/28284020/)).
@@ -194,13 +206,16 @@ To review individual practices in detail (homeopathy, aromatherapy, osteopathy, 
 - LeFort Y, Evans A, Livingstone V et al. (Academy of Breastfeeding Medicine, ABM), *Academy of Breastfeeding Medicine Position Statement on Ankyloglossia in Breastfeeding Dyads*, *Breastfeed Med*, 2021;16(4):278-281 ([PMID 33852342](https://pubmed.ncbi.nlm.nih.gov/33852342/), [DOI 10.1089/bfm.2021.29179.ylf](https://doi.org/10.1089/bfm.2021.29179.ylf)).
 - National Institute for Health and Care Excellence (NICE), [*Division of ankyloglossia (tongue-tie) for breastfeeding*](https://www.nice.org.uk/guidance/ipg149), Interventional procedures guidance `IPG149` / `HealthTech guidance 95` (`HTG95`), December 14, 2005.
 - Australian Dental Association (ADA), [*Policy Statement 2.13 - Ankyloglossia and Oral Frena*](https://www.ada.org.au/policy-statement-2-13-ankyloglossia-and-oral-frena).
+- Knight et al., FROSTTIE, breastfeeding at three months, 2023 ([PMID 37839892](https://pubmed.ncbi.nlm.nih.gov/37839892/)).
+- Dinh et al., frenotomy versus sham, 2025 ([PMID 40319911](https://pubmed.ncbi.nlm.nih.gov/40319911/)).
 - Madlon-Kay DJ, Ricke LA, Baker NJ, DeFor TA, *Case series of 148 tongue-tied newborn babies evaluated with the assessment tool for lingual frenulum function*, *Midwifery*, 2008;24(3):353-7 ([PMID 17276561](https://pubmed.ncbi.nlm.nih.gov/17276561/), [DOI 10.1016/j.midw.2006.02.005](https://doi.org/10.1016/j.midw.2006.02.005)).
-- ANSM, [*Contraindication of terpene derivatives in children under 30 months*](https://archive.ansm.sante.fr/var/ansm_site/storage/original/application/93d26212c7868fc37b1b479b489873c0.pdf) and pregnancy campaign [*"Enceinte, les médicaments c'est pas n'importe comment"*](https://ansm.sante.fr/actualites/enceinte-les-medicaments-cest-pas-nimporte-comment-lansm-relance-sa-campagne-dinformation-et-de-prevention) (June 16, 2022).
-- ANSES, [*Essential oils: health risks*](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante), collective assessment on household essential-oil sprays and diffusers (saisine `2018-SA-0145` / `AIR2018SA0145Ra`, 2020), and Vigil'ANSES bulletins no. 14 (June 2021) and no. 24 (December 2024).
+- EMA, [suppositories containing terpenic derivatives](https://www.ema.europa.eu/fr/documents/referral/questions-and-answers-review-suppositories-containing-terpenic-derivatives_fr.pdf#page=2). ANSM, pregnancy campaign [*"Enceinte, les médicaments c'est pas n'importe comment"*](https://ansm.sante.fr/actualites/enceinte-les-medicaments-cest-pas-nimporte-comment-lansm-relance-sa-campagne-dinformation-et-de-prevention) (June 16, 2022).
+- ANSES, [*Essential oils: health risks*](https://www.anses.fr/fr/article/huiles-essentielles-risques-precautions), collective assessment on household essential-oil sprays and diffusers (saisine `2018-SA-0145` / `AIR2018SA0145Ra`, 2020), and Vigil'ANSES bulletins no. 14 (June 2021) and no. 24 (December 2024).
 - Love JN, Sammon M, Smereck J, *Are one or two dangerous? Camphor exposure in toddlers*, *J Emerg Med*, 2004;27(1):49-54 ([PMID 15219304](https://pubmed.ncbi.nlm.nih.gov/15219304/), [DOI 10.1016/j.jemermed.2004.02.010](https://doi.org/10.1016/j.jemermed.2004.02.010)).
 - Flaman Z, Pellechia-Clarke S, Bailey B, McGuigan M, *Unintentional exposure of young children to camphor and eucalyptus oils*, *Paediatr Child Health*, 2001;6(2):80-3 ([PMID 20084213](https://pubmed.ncbi.nlm.nih.gov/20084213/), [DOI 10.1093/pch/6.2.80](https://doi.org/10.1093/pch/6.2.80)).
 - Dudipala SC, Mandapuram P, Ch LK, *Eucalyptus Oil-Induced Seizures in Children: Case Reports and Review of the Literature*, *J Neurosci Rural Pract*, 2021;12(1):112-115 ([PMID 33531768](https://pubmed.ncbi.nlm.nih.gov/33531768/), [DOI 10.1055/s-0040-1721199](https://doi.org/10.1055/s-0040-1721199)).
 - US FDA, [*Safely Soothing Teething Pain in Infants and Children*](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children) (updated 2024) and [*Homeopathic Drug Products: FDA Regulatory Review*](https://www.fda.gov/media/163755/download) (December 2022).
+- Cota et al., benefits and risks of amber necklaces, 2022 ([PMID 35648980](https://pubmed.ncbi.nlm.nih.gov/35648980/)). [FDA, teething tablet recall](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/standard-homeopathic-company-issues-nationwide-recall-hylands-baby-teething-tablets-and-hylands-baby).
 - DGCCRF, [*Sécurité des colliers et bracelets pour jeunes enfants*](https://www.economie.gouv.fr/dgccrf/securite-des-colliers-et-bracelets-pour-jeunes-enfants), May 18, 2017 (2011 and 2015 inspections).
 - Nissen MD et al., *Baltic amber teething necklaces: could succinic acid leaching from beads provide anti-inflammatory effects?*, *BMC Complement Altern Med*, 2019 ([PMID 31277614](https://pubmed.ncbi.nlm.nih.gov/31277614/)).
 - de Azevedo MMF, de Araújo CS, Fernandes-Freitas LB et al., *Unjustified use of amber necklaces for teething symptoms alleviation: Succinic acid release underperforms compared with natural skin bacteria production*, *Int J Paediatr Dent*, 2025;35(2):380-388 ([PMID 39031911](https://pubmed.ncbi.nlm.nih.gov/39031911/), [DOI 10.1111/ipd.13240](https://doi.org/10.1111/ipd.13240)).
@@ -208,7 +223,7 @@ To review individual practices in detail (homeopathy, aromatherapy, osteopathy, 
 - Cox C, Petrie N, Hurley KF, *Infant Strangulation from an Amber Teething Necklace*, *CJEM*, 2017;19(5):400-403 ([PMID 27503268](https://pubmed.ncbi.nlm.nih.gov/27503268/), [DOI 10.1017/cem.2016.342](https://doi.org/10.1017/cem.2016.342)).
 - Taillefer A et al., *Infants wearing teething necklaces*, *Archives de Pédiatrie*, 2012 ([PMID 22925538](https://pubmed.ncbi.nlm.nih.gov/22925538/)).
 - French National Authority for Health (HAS), [*Evaluation of homeopathic medicines*](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques), 2019; French National Academies of Medicine and Pharmacy, [*L'homéopathie en France : position de l'Académie nationale de médecine et de l'Académie nationale de pharmacie*](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/), March 28, 2019 statement; European Academies' Science Advisory Council (EASAC), [*Homeopathic products and practices: assessing the evidence and ensuring consistency in regulating medical claims in the EU*](https://easac.eu/publications/details/homeopathic-products-and-practices), September 2017; Hawke K et al., *Cochrane Database Syst Rev*, 2022 (`CD005974.pub6`, [PMID 36511520](https://pubmed.ncbi.nlm.nih.gov/36511520/)).
-- ANSES, [*PNNS dietary guidelines update for children aged 0 to 3 years*](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les), June 2019, and *Opinion on risks associated with non-human-milk and non-infant-formula beverages in infants from birth to 1 year*, saisine `2011-SA-0261`, February 5, 2013.
+- ANSES, [*PNNS dietary guidelines update for children aged 0 to 3 years*](https://www.anses.fr/fr/content/avis-et-rapport-de-lanses-relatif-a-lactualisation-des-reperes-alimentaires-du-pnns-pour-les), June 2019, and *Opinion on risks associated with non-human-milk and non-infant-formula beverages in infants from birth to 1 year*, saisine `2011-SA-0261`, February 5, 2013. [Anses, 2011-SA-0261](https://www.anses.fr/system/files/NUT2011sa0261.pdf?download=1).
 - Lemale J, Mas E, Jung C, Bellaiche M, Tounian P (GFHGNP / SFP), *Vegan diet in children and adolescents. Recommendations from the French-speaking Pediatric Hepatology, Gastroenterology and Nutrition Group (GFHGNP)*, *Arch Pediatr*, 2019;26(7):442-450 ([PMID 31615715](https://pubmed.ncbi.nlm.nih.gov/31615715/), [DOI 10.1016/j.arcped.2019.09.001](https://doi.org/10.1016/j.arcped.2019.09.001)).
 - Le Louer B, Lemale J, Garcette K et al., *Severe nutritional deficiencies in young infants with inappropriate plant milk consumption*, *Arch Pediatr*, 2014;21(5):483-8 ([PMID 24726668](https://pubmed.ncbi.nlm.nih.gov/24726668/), [DOI 10.1016/j.arcped.2014.02.027](https://doi.org/10.1016/j.arcped.2014.02.027)).
 - Merritt RJ, Fleet SE, Fifi A et al. (NASPGHAN Committee on Nutrition), *North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Position Paper: Plant-based Milks*, *J Pediatr Gastroenterol Nutr*, 2020;71(2):276-281 ([PMID 32732790](https://pubmed.ncbi.nlm.nih.gov/32732790/), [DOI 10.1097/MPG.0000000000002799](https://doi.org/10.1097/MPG.0000000000002799)).
@@ -228,14 +243,38 @@ To review individual practices in detail (homeopathy, aromatherapy, osteopathy, 
 - Belgian Health Care Knowledge Centre (KCE), [*Osteopathy and chiropractic in Belgium*](https://kce.fgov.be/fr/publications/tous-les-rapports/etat-des-lieux-de-losteopathie-et-de-la-chiropraxie-en-belgique), *KCE Reports 148B*, 2010 (DOI `10.57598/R148B`).
 - Happle C, Wetzke M, Hermann EJ et al., *['Cases against KiSS': a diagnostic algorithm for children with torticollis]*, *Klin Padiatr*, 2009;221(7):430-5 ([PMID 20013566](https://pubmed.ncbi.nlm.nih.gov/20013566/), [DOI 10.1055/s-0029-1243162](https://doi.org/10.1055/s-0029-1243162)).
 - Inserm, [*Evaluation of osteopathy efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/) (2012) and [*chiropractic efficacy*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-la-chiropratique-2011/) (2011); Guillaud A et al., *PLoS ONE*, 2016 ([DOI 10.1371/journal.pone.0167823](https://doi.org/10.1371/journal.pone.0167823)).
+- Genelot et al., prevention of positional skull deformities, 2025 ([PMID 39875214](https://pubmed.ncbi.nlm.nih.gov/39875214/)).
+- Ceballos-Laita et al., review of craniosacral therapy, 2024 ([PMID 38540643](https://pubmed.ncbi.nlm.nih.gov/38540643/)).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS:** Boris Gourévitch, [*Que penser des jus végétaux pour l'alimentation des nourrissons et des jeunes enfants ?*](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes) (2022); Sébastien Point, [*Thérapie cranio-sacrée : un petit air de rien*](https://www.afis.org/Therapie-cranio-sacree-un-petit-air-de-rien) (2018); Kévin Moris, [*Tout est chimique dans les produits naturels*](https://www.afis.org/Tout-est-chimique-dans-les-produits-naturels) (2023); Valentin Ruggeri, [*Au pire, ça ne peut pas faire de mal ?*](https://www.afis.org/Au-pire-ca-ne-peut-pas-faire-de-mal) (2025).
-- **La Tronche en Biais:** [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025); [*Ema Krusi et le business de la « naissance souveraine » : issue dramatique*](https://menace-theoriste.fr/ema-krusi-et-le-business-de-la-naissance-souveraine-issue-dramatique/) (2026).
-- **Méta de Choc:** Élisabeth Feytit and Marie-Ange Barbier, [*Comment le New Age cible les femmes*](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/) (2023); Élisabeth Feytit and Béatrice Kammerer, [*Éducation positive ? Vraiment ?*](https://metadechoc.fr/podcast/education-positive-vraiment/) (2021).
-- **Le Cercle du bien-être rationnel (CERBER):** [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/); [*Ostéopathie*](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/).
-- **Richard Monvoisin and CORTECS:** [*CORTECS–CNOMK report on cranial osteopathy*](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/) (2016); [*Décortiqué: "Pourquoi l'ostéopathie peut faire du bien à votre bébé ?"*](https://cortecs.org/archives/decortique-l-pourquoi-losteopathie-peut-faire-du-bien-a-votre-bebe-r-france-info-janvier-2011/) (2011); Richard Monvoisin, [*Une gorgée de flore vaginale pour le bébé ?*](https://www.monvoisin.xyz/une-gorgee-de-flore-vaginale-pour-le-bebe-tous-vos-retours/) (2024).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Perinatal health op-ed on nofakemed.fr (FR)](https://nofakemed.fr/la-tribune-perinatalite/); [Argument on unjustified frenectomies on nofakemed.fr (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
+- **Boris Gourévitch, AFIS** · FR — [Plant drinks and infant formula](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes).
+- **mpedia** · FR — [What to assess before a procedure for breastfeeding pain](https://www.mpedia.fr/art-quand-allaiter-fait-mal/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Opinion piece (FR)](https://nofakemed.fr/la-tribune-perinatalite/) · [Frenectomies, 2022 position paper (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Methods and book reviews**
+
+- AFIS · FR — [Tout est chimique dans les produits naturels](https://www.afis.org/Tout-est-chimique-dans-les-produits-naturels).
+- CORTECS · FR — [Décortiqué : « Pourquoi l'ostéopathie peut faire du bien à votre bébé ? »](https://cortecs.org/archives/decortique-l-pourquoi-losteopathie-peut-faire-du-bien-a-votre-bebe-r-france-info-janvier-2011/).
+
+**Personal accounts**
+
+- AFIS · FR — [Au pire, ça ne peut pas faire de mal ?](https://www.afis.org/Au-pire-ca-ne-peut-pas-faire-de-mal).
+
+**Archives and commentary**
+
+- La Menace Théoriste · FR — [Ostéopathie + crâne de bébé = Danger](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/).
+- La Menace Théoriste · FR — [Ema Krusi et le business de la « naissance souveraine » : issue dramatique](https://menace-theoriste.fr/ema-krusi-et-le-business-de-la-naissance-souveraine-issue-dramatique/).
+- CERBER · FR — [Ostéopathie](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/).
+- Richard Monvoisin · FR — [Une gorgée de flore vaginale pour le bébé ?](https://www.monvoisin.xyz/une-gorgee-de-flore-vaginale-pour-le-bebe-tous-vos-retours/).
+
+**Undue influence and marketing**
+
+- Méta de Choc · FR — [Comment le New Age cible les femmes](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/).
+- CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).

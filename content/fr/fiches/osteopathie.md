@@ -4,8 +4,10 @@ slug: "osteopathie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Pratique manuelle hétérogène : efficacité au mieux modeste sur les douleurs vertébrales, branches crânienne et viscérale dépourvues de validité, et encadrement strict chez le nourrisson."
-updated: "2026-12-12"
+summary: "Pour les douleurs du dos, les bénéfices sont modestes et variables. Aucun bénéfice spécifique établi de la thérapie craniosacrée dans les coliques du nourrisson. Les données de sécurité pédiatrique restent incomplètes."
+claimReviewed: "Les manipulations ostéopathiques améliorent les capacités fonctionnelles des adultes lombalgiques davantage qu’un traitement simulé, dans une mesure cliniquement utile."
+evidenceReason: "Dans la lombalgie, les écarts de capacité fonctionnelle face à une simulation sont modestes ou incertains."
+updated: "2026-12-14"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 4
@@ -21,7 +23,8 @@ Selon l'échelle [Cognidamesh-NFM](/fr/methodologie/), l'ostéopathie reçoit la
 |---|---|---|
 | Douleurs vertébrales (lombalgies non spécifiques) | Preuves limitées ou contradictoires | Efficacité « au mieux modeste » (Inserm 2012) ; dans l'essai LC-OSTEO (*JAMA Intern Med*, 2021), l'écart face au placebo reste inférieur au seuil de pertinence clinique. |
 | Ostéopathie crânienne / cranio-sacrée et viscérale | Réfuté scientifiquement ou absence de preuve | Reproductibilité diagnostique quasi nulle et absence d'efficacité clinique démontrée (Inserm, 2012 ; revue systématique évaluée par les pairs Guillaud et al., *PLoS ONE*, 2016). |
-| Coliques du nourrisson, plagiocéphalie, otites, asthme, fertilité | Réfuté scientifiquement ou risque majeur | Aucune efficacité spécifique établie ; manipulations crâniennes et cervicales du nourrisson strictement encadrées par décret. |
+| Pleurs, coliques et sommeil du nourrisson | Preuves limitées ou contradictoires | Des essais sur plusieurs thérapies manuelles suggèrent une réduction des pleurs rapportés. Effet sur le sommeil incertain. Bénéfice spécifique de la thérapie craniosacrée non établi dans les coliques. |
+| Plagiocéphalie, otites, asthme, fertilité | Absence de preuve d’efficacité spécifique | Bénéfice propre non établi. Un retard de prise en charge médicale peut être préjudiciable. |
 
 Cette synthèse distingue :
 
@@ -41,7 +44,9 @@ L'ostéopathie a été créée en 1874 aux États-Unis par le médecin Andrew Ta
 
 Mobiliser un muscle ou une articulation douloureuse peut détendre les tissus péri-articulaires et moduler localement les signaux nociceptifs : ce versant possède une plausibilité partielle comparable à celle de la thérapie manuelle conventionnelle. En revanche, les fondements des branches crânienne et viscérale contredisent les connaissances anatomiques et physiques. Chez l'adulte, les sutures crâniennes s'ossifient et ne permettent pas de micro-mouvements palpables à l'origine d'un « rythme cranio-sacré » ; aucune étude indépendante n'a montré que deux praticiens perçoivent le même rythme sur un même sujet. De même, l'idée qu'une palpation abdominale libère des « mémoires tissulaires » ou restaure la mobilité d'organes pour traiter des maladies systémiques est spéculative, la revue systématique de **Guillaud et al. (2018, `PMID 29452579`)** confirmant l'absence de fiabilité diagnostique de l'ostéopathie viscérale.
 
-En France, le **décret n° 2007-435 du 25 mars 2007** encadre strictement le champ des ostéopathes non médecins. Ils ne sont autorisés qu'à pratiquer des manipulations musculo-squelettiques et myo-fasciales exclusivement manuelles et externes, dans le seul but de prévenir ou de remédier à des troubles fonctionnels, à l'exclusion des pathologies organiques et en présence de symptômes justifiant des examens paracliniques. L'article 3 du décret interdit aux ostéopathes non médecins d'effectuer les manipulations gynéco-obstétricales et les touchers pelviens, et impose un **certificat médical de non-contre-indication** avant toute manipulation du rachis cervical ou toute manipulation du crâne, de la face et du rachis chez le nourrisson de moins de six mois. En Belgique, le rapport officiel du Centre fédéral d'expertise des soins de santé (**KCE Reports 148B**, De Gendt et al., 2010) révèle parallèlement une forte confusion statutaire : `44 %` des usagers interrogés pensaient consulter un médecin alors que `99 %` des ostéopathes ne le sont pas.
+En France, le **décret n° 2007-435 du 25 mars 2007** encadre l’exercice de l’ostéopathie. Il prévoit des manipulations musculo-squelettiques et myofasciales, manuelles et externes, sur les troubles fonctionnels. L’article 3, I interdit les manipulations gynéco-obstétricales et les touchers pelviens. Le II impose un **diagnostic établi par un médecin attestant l’absence de contre-indication** avant toute manipulation du rachis cervical ainsi qu’avant les manipulations du crâne, de la face et du rachis chez les nourrissons de moins de six mois. Le III excepte de ces deux dispositions les médecins et les autres professionnels de santé habilités à réaliser ces actes dans le respect des règles de leur profession.
+
+En Belgique, le rapport du Centre fédéral d’expertise des soins de santé (**KCE Reports 148B**, De Gendt et coll., 2010) relevait que 44 % des usagers interrogés pensaient consulter un médecin, alors que 99 % des ostéopathes n’étaient pas médecins.
 
 ## 4. État des preuves cliniques
 
@@ -51,10 +56,13 @@ En 2021, un grand essai clinique français mené à l'hôpital Cochin (étude LC
 
 Concernant la branche crânienne, la revue systématique évaluée par les pairs réalisée par Albin Guillaud, Nelly Darbois, Richard Monvoisin et Nicolas Pinsault (*PLoS ONE*, 2016 — issue d'un rapport commandé par le Conseil national de l'Ordre des masseurs-kinésithérapeutes, CNOMK, à des chercheurs du collectif CORTECS) a évalué l'ensemble des études disponibles sur la reproductibilité diagnostique et l'efficacité thérapeutique. Les procédures diagnostiques crâniennes se révèlent non fiables et non reproductibles d'un examinateur à l'autre, et aucune étude exempte de biais majeur ne prouve une efficacité clinique spécifique. Pour l'ostéopathie viscérale, la revue systématique de la même équipe (**Guillaud et al., 2018, `PMID 29452579`**, 8 études diagnostiques et 6 essais cliniques) aboutit au même constat : aucune fiabilité diagnostique ni preuve solide d'efficacité clinique, l'essai le moins biaisé étant négatif sur son critère principal.
 
-Chez le nourrisson et l'enfant, la littérature et les autorités convergent sur l'absence de validation :
+**Thérapie craniosacrée.** Ceballos-Laita et coll. (2024, `PMID 38540643`) ont inclus 15 essais randomisés, dont 7 dans la synthèse quantitative. Ils n’ont pas observé de bénéfice clinique convaincant dans les indications étudiées, notamment les céphalées, les cervicalgies, la lombalgie et les coliques du nourrisson. Ce constat concerne cette technique particulière.
+
+Chez l’enfant, il faut distinguer les techniques, les symptômes et les âges étudiés. Voir aussi le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/).
 
 - La revue systématique de **Posadzki, Lee et Ernst (2013, *Pediatrics*, `PMID 23776117`**, 17 essais) conclut que l'efficacité des manipulations ostéopathiques en pédiatrie demeure non démontrée : quatre des cinq essais de haute qualité sont négatifs et aucune des rares études positives n'a été confirmée par une réplication indépendante.
-- Chez les nourrissons agités ou souffrant de pleurs excessifs, la méta-analyse de **Carnes et al. (2018, *BMJ Open*, `PMID 29371279`)** rapporte une diminution d'environ `1 h 16` par jour des pleurs déclarés mais aucun effet sur l'amélioration globale ni sur le sommeil, avec des incertitudes méthodologiques liées à l'aveuglement des parents.
+- **Mise à jour de Posadzki et coll. (2022, `PMID 35956072`).** Les auteurs ont retenu 13 essais pédiatriques, dont 4 ont pu être regroupés. La certitude est faible à très faible et le recueil des effets indésirables reste incomplet. Chez les prématurés, les données ne montrent pas de réduction convaincante de la durée d’hospitalisation.
+- **Pleurs du nourrisson.** Carnes et coll. (2018, `PMID 29371279`) ont étudié plusieurs thérapies manuelles. Les parents ont rapporté en moyenne 1,27 heure de pleurs de moins par jour (IC à 95 % de 0,36 à 2,19 heures de moins). L’aveuglement des parents était difficile. Les résultats sont incertains pour le sommeil et aucun effet n’a été observé sur l’amélioration globale. La réduction des pleurs ne peut être attribuée à l’ostéopathie seule.
 - Concernant la plagiocéphalie positionnelle du nourrisson, la fiche mémo de la **Haute Autorité de santé (HAS) et du Conseil national professionnel de pédiatrie (CNPP, février 2020)** précise que les données scientifiques ne permettent pas de recommander l'ostéopathie, cantonnant un éventuel recours pédiatrique à la deuxième intention en association avec la kinésithérapie.
 - Dans un communiqué du **3 décembre 2024**, l'**Académie nationale de médecine** alerte sur l'application au nouveau-né de pratiques d'ostéopathie « viscérale et crânienne », jugées sans fondement scientifique avéré ni démonstration d'efficacité et de sécurité, et dénonce leur promotion publicitaire au sein des maternités.
 
@@ -68,13 +76,13 @@ Les **pertes de chance** apparaissent surtout lorsque des symptômes digestifs, 
 
 Signaux d'alerte à surveiller :
 
-- Manipulation cervicale ou prise en charge d'un bébé de moins de six mois par un non-médecin sans demande préalable de certificat médical ;
+- Manipulation cervicale ou manipulation du crâne, de la face ou du rachis d’un nourrisson de moins de six mois sans le diagnostic préalable requis lorsque l’article 3, II s’applique.
 - Revendications portant sur des maladies infectieuses, endocriniennes, respiratoires ou des troubles du développement ;
 - Discours attribuant les symptômes physiques à des « blocages émotionnels enfouis dans les tissus ».
 
-## 6. Sources officielles, littérature primaire et vulgarisation scientifique
+## 6. Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - **Inserm (2012)** — [*Évaluation de l'efficacité de la pratique de l'ostéopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-losteopathie-2012/).
 - **Académie nationale de médecine (3 décembre 2024)** — [*Communiqué : L'ostéopathie « viscérale et crânienne » chez le nouveau-né : une pratique qui interroge*](https://www.academie-medecine.fr/losteopathie-viscerale-et-cranienne-chez-le-nouveau-ne-une-pratique-qui-interroge/).
@@ -84,21 +92,37 @@ Signaux d'alerte à surveiller :
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2016)** — *Reliability of Diagnosis and Clinical Efficacy of Cranial Osteopathy: A Systematic Review*, *PLoS ONE*, DOI : `10.1371/journal.pone.0167823` (PMID : 27936211).
 - **Guillaud A, Darbois N, Monvoisin R, Pinsault N (2018)** — *Reliability of diagnosis and clinical efficacy of visceral osteopathy: a systematic review*, *BMC Complement Altern Med*, 18(1):65, DOI : [`10.1186/s12906-018-2098-8`](https://doi.org/10.1186/s12906-018-2098-8) ([PMID : `29452579`](https://pubmed.ncbi.nlm.nih.gov/29452579/)).
 - **Bagagiolo D, Rosa D, Borrelli F (2022)** — *Efficacy and safety of osteopathic manipulative treatment: an overview of systematic reviews*, *BMJ Open*, 12(4):e053468, DOI : [`10.1136/bmjopen-2021-053468`](https://doi.org/10.1136/bmjopen-2021-053468) ([PMID : `35414546`](https://pubmed.ncbi.nlm.nih.gov/35414546/)).
+- **Ceballos-Laita et al. (2024)** — [Is Craniosacral Therapy Effective? A Systematic Review and Meta-Analysis, PMID `38540643`](https://pubmed.ncbi.nlm.nih.gov/38540643/).
+- **Posadzki et al. (2022)** — [Osteopathic Manipulative Treatment for Pediatric Conditions, updated review, PMID `35956072`](https://pubmed.ncbi.nlm.nih.gov/35956072/).
 - **Posadzki P, Lee MS, Ernst E (2013)** — *Osteopathic manipulative treatment for pediatric conditions: a systematic review*, *Pediatrics*, 132(1):140-152, DOI : [`10.1542/peds.2012-3959`](https://doi.org/10.1542/peds.2012-3959) ([PMID : `23776117`](https://pubmed.ncbi.nlm.nih.gov/23776117/)).
 - **Carnes D, Mars TS, Mullinger B, Froud R, Underwood M (2010)** — *Adverse events and manual therapy: a systematic review*, *Man Ther*, 15(4):355-363, DOI : [`10.1016/j.math.2009.12.006`](https://doi.org/10.1016/j.math.2009.12.006) ([PMID : `20097115`](https://pubmed.ncbi.nlm.nih.gov/20097115/)).
 - **Carnes D, Plunkett A, Ellwood J, Miles C (2018)** — *Manual therapy for unsettled, distressed and excessively crying infants: a systematic review and meta-analyses*, *BMJ Open*, 8(1):e019040, DOI : [`10.1136/bmjopen-2017-019040`](https://doi.org/10.1136/bmjopen-2017-019040) ([PMID : `29371279`](https://pubmed.ncbi.nlm.nih.gov/29371279/)).
 - **Happle C, Wetzke M, Hermann EJ, Krauss JK, Hartmann H, Lücke T (2009)** — *['Cases against KiSS': a diagnostic algorithm for children with torticollis]*, *Klin Padiatr*, 221(7):430-435, DOI : [`10.1055/s-0029-1243162`](https://doi.org/10.1055/s-0029-1243162) ([PMID : `20013566`](https://pubmed.ncbi.nlm.nih.gov/20013566/)).
-- **Décret n° 2007-435 du 25 mars 2007** relatif aux actes et aux conditions d'exercice de l'ostéopathie (Légifrance, NOR : SANH0721330D).
+- **Décret n° 2007-435 du 25 mars 2007** — [Article 3, I à III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006726911).
 - **Bang H, Ni L, Davis CE (2004)** — *Assessment of blinding in clinical trials*, *Controlled Clinical Trials*, DOI : [`10.1016/j.cct.2003.10.016`](https://doi.org/10.1016/j.cct.2003.10.016) (PMID : 15020033).
 - **Hohenschurz-Schmidt D et al. (2024)** — *Placebo analgesia in physical and psychological interventions: Systematic review and meta-analysis of three-armed trials*, *European Journal of Pain*, DOI : [`10.1002/ejp.2205`](https://doi.org/10.1002/ejp.2205) (PMID : 37985188).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **AFIS (*Science et pseudo-sciences*)** : Jean Brissonnet, [*L'ostéopathie, médecine holistique ou outil thérapeutique*](https://www.afis.org/L-osteopathie-medecine-holistique-ou-outil-therapeutique) (2004) et [*Les professionnels de santé et l'ostéopathie*](https://www.afis.org/Les-professionnels-de-sante-et-l-osteopathie) (2012).
-- **La Tronche en Biais** : Acermendax & Collectif COSE, [*Faut-il dire adieu à l'ostéopathie ?*](https://menace-theoriste.fr/faut-il-dire-adieu-a-losteopathie-tenl-150/) (2025) ; [*Que vaut vraiment l'ostéopathie ?*](https://menace-theoriste.fr/que-vaut-vraiment-losteopathie/) (2026) ; [*Ostéopathie + crâne de bébé = Danger*](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/) (2025).
-- **Méta de Choc** : Élisabeth Feytit & Thibault, [*De l'ostéopathie à la spiritualité New Age*](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/) (2019).
-- **Le Cercle du bien-être rationnel (CERBER)** : Fiche dédiée [*Ostéopathie*](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/) et [*Ciblage des femmes*](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
-- **Richard Monvoisin / CORTECS** : Guillaud, Darbois, Pinsault, Monvoisin, *Rapport CORTECS–CNOMK sur l'ostéopathie crânienne* (2016, accessible via [cortecs.org](https://cortecs.org/medecines-sante/evaluation-des-pratiques-utilisees-par-des-kinesitherapeutes-losteopathie-cranienne/)) ; Richard Monvoisin, [*Les ostéos tombent sur un os*](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/) (2021) et [*Nouvelle revue systématique sur la thérapie ostéopathique cranio-sacrée*](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/) (2024).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Argumentaire : Ostéopathie et chiropraxie sur nofakemed.fr](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/)
+- **Richard Monvoisin** · FR — [Une différence statistique est-elle perceptible pour le patient ?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
+- **Richard Monvoisin** · FR — [Commentaire sur la revue craniosacrée de 2024, sans données indépendantes supplémentaires](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Argumentaire (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- La Menace Théoriste · FR — [Faut-il dire adieu à l'ostéopathie ?](https://menace-theoriste.fr/faut-il-dire-adieu-a-losteopathie-tenl-150/).
+- La Menace Théoriste · FR — [Ostéopathie + crâne de bébé = Danger](https://menace-theoriste.fr/osteopathie-crane-de-bebe-danger-un-temoignage/).
+
+**Récits et témoignages**
+
+- Méta de Choc · FR — [De l'ostéopathie à la spiritualité New Age](https://metadechoc.fr/podcast/de-losteopathie-a-la-spiritualite-new-age/).
+
+**Emprise et pratiques commerciales**
+
+- CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).

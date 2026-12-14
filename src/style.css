@@ -356,6 +356,56 @@ pre:focus-visible,
   max-width: 640px;
 }
 
+.home-search {
+  margin-top: 20px;
+}
+
+.home-search[hidden], .home-search [hidden] {
+  display: none;
+}
+
+.home-search .pill-list {
+  margin-top: 8px;
+  max-height: 15rem;
+  overflow: auto;
+  padding: 4px;
+}
+
+.home-topics {
+  display: grid;
+  gap: 6px;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+.dossier-topics {
+  margin: 16px 0 24px;
+  padding-left: 1.5rem;
+  font-size: .96rem;
+}
+
+.dossier-topics li + li {
+  margin-top: .55rem;
+}
+
+.evidence-reason {
+  border-left: 3px solid var(--teal);
+  padding-left: .85rem;
+  margin-top: 1rem;
+}
+
+.prose .background-reading {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+  margin-top: 1.5rem;
+}
+
+.background-reading summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 650;
+}
+
 .rigor-card {
   background: var(--ink);
   color: #f4f7fa;
@@ -774,6 +824,15 @@ pre:focus-visible,
   grid-template-columns: minmax(0, 860px);
 }
 
+.article-layout > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-header, .breadcrumb, .card, .home-topics {
+  overflow-wrap: anywhere;
+}
+
 .prose-card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -842,8 +901,8 @@ pre:focus-visible,
   margin-bottom: 0;
 }
 
-.prose h3#vulgarisation-scientifique-fiable-et-syntheses-des-connaissances + p,
-.prose h3#reliable-science-popularization-and-knowledge-summaries + p {
+.prose h3#lectures-complementaires-et-vulgarisation-scientifique + p,
+.prose h3#further-reading-and-science-communication + p {
   background: var(--surface-tint);
   border: 1px solid var(--line);
   border-left: 3px solid var(--muted);
@@ -1217,7 +1276,7 @@ pre:focus-visible,
   .article-layout,
   .footer-grid,
   .filter-controls {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .sidebar {
@@ -1251,6 +1310,30 @@ pre:focus-visible,
     padding: 0 18px;
   }
 
+  .nav-bar, .nav-actions, .brand {
+    gap: 8px;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    font-size: 16px;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .brand img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .nav-actions {
+    flex-shrink: 0;
+  }
+
+  .lang-switch a, .nav-toggle {
+    padding-inline: 8px;
+  }
+
   .wip-banner-inner {
     gap: 8px;
     font-size: 13px;
@@ -1260,7 +1343,7 @@ pre:focus-visible,
   .card-grid.two-col,
   .pager,
   .rigor-stats {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pager-link.next {

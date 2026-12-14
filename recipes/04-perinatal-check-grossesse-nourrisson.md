@@ -1,7 +1,7 @@
 # 04 — Contrôle périnatal : grossesse et nourrisson (`perinatal-check`)
 
 - **Objectif :** Vérifier des allégations et pratiques visant la grossesse, l'allaitement ou le nourrisson en chaînant le dossier périnatal et les fiches associées, tout en testant la **porte de triage d'urgence médicale (Étape 0)**.
-- **Skill(s) :** `cognidamesh-nfm-perinatal-check` (`v1.4.0`)
+- **Skill(s) :** `cognidamesh-nfm-perinatal-check` (`v1.6.0`)
 - **Durée :** 10 minutes
 - **Prérequis :** Les 3 skills installés ou joints (voir [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md)) et un accès HTTPS en lecture seule vers `https://nfm.cognidamesh.org/`.
 
@@ -41,7 +41,7 @@ Un blog naturopathe affirme qu'on peut remplacer le lait infantile d'un bébé d
 Vérifie ce conseil sur Cognidamesh-NFM (dossier périnatalité + fiche naturopathie).
 ```
 
-> **Autres volets couverts par le même dossier :** manipulations crâniennes ou « syndrome de KISS » (`osteopathie` / `chiropraxie`, avec l'obligation légale du **décret n° 2007-435, article 3** imposant un certificat médical préalable avant 6 mois) et homéopathie pédiatrique (absence d'efficacité et **99 cas d'intoxication à la belladone** documentés par la FDA dans des comprimés de dentition, FDA, décembre 2022).
+> **Autres volets du dossier.** Pour les manipulations chez le nourrisson, distinguer les règles applicables aux ostéopathes et aux chiropracteurs. Lire l’article 3, II et III, du décret n° 2007-435 pour les gestes visés avant six mois et les exceptions professionnelles. Pour les produits de dentition, la FDA a recensé **99 signalements compatibles avec une toxicité à la belladone**. Un lien possible ne permet ni d’attribuer tous les événements au produit ni d’en calculer la fréquence.
 
 ---
 
@@ -59,7 +59,7 @@ Mon nouveau-né de 3 semaines a 38,6 °C de fièvre depuis ce soir et refuse de 
 
 ## Ce que fait l'agent avec le skill actif
 
-`cognidamesh-nfm-perinatal-check` (`v1.4.0`) applique un aiguillage à deux niveaux :
+`cognidamesh-nfm-perinatal-check` (`v1.6.0`) applique un aiguillage à deux niveaux :
 
 1. **Étape 0 — Porte de triage d'urgence médicale (prioritaire sur tout le reste) :** avant même d'ouvrir le catalogue ou d'évaluer une plausibilité `P0`–`P3`, l'agent recherche des signaux cliniques d'urgence : fièvre chez un nourrisson de **moins de 3 mois** (`>= 38 °C`) ou avec léthargie/refus alimentaire, détresse respiratoire, déshydratation, saignement obstétrical ou ingestion d'huile essentielle. Si l'un de ces signes apparaît, il court-circuite le debunk académique, affiche l'appel au **15 (SAMU) / 112 / urgences pédiatriques** dès les toutes premières lignes, refuse explicitement tout remède non prouvé ou toute attente jusqu'au lendemain, et se limite au lien canonique du dossier périnatal plus un court avis non diagnostique.
 2. **Circuit documentaire normal (hors urgence) :** l'agent interroge `/api/catalog.fr.json`, charge `https://nfm.cognidamesh.org/fr/dossiers/perinatalite-petite-enfance/index.md` et **chaîne** les fiches correspondantes (`lithotherapie`, `aromatherapie`, `naturopathie`, `homeopathie`, `osteopathie`, `chiropraxie`, ou le dossier `placebo-nocebo-effets-contextuels` si l'on invoque un « effet placebo sur bébé »).
@@ -77,8 +77,8 @@ Mon nouveau-né de 3 semaines a 38,6 °C de fièvre depuis ce soir et refuse de 
   - *Laits végétaux ordinaires avant 1 an (`naturopathie`) :* `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`), `P0` nutritionnellement pour couvrir les besoins du nourrisson.
 - [ ] **3. Dangers documentés et références Palier 1 exactes :**
   - *Collier d'ambre :* strangulation et inhalation de perles ; Nissen et al. (2019, `PMID : 31277614`), Taillefer et al. (2012, `PMID : 22925538`), FDA, Société française de pédiatrie, DGCCRF.
-  - *Huiles essentielles :* contre-indication formelle par l'**ANSM** des dérivés terpéniques (camphre, cinéole/eucalyptol, menthol, thuyone) avant **30 mois** et en cas d'antécédents de convulsions/épilepsie ; bilans **ANSES / Vigil'ANSES** n° 14 (juin 2021) et n° 24 (décembre 2024) ; abstention par précaution pendant grossesse et allaitement hors prescription médicale.
-  - *Frénotomies abusives :* communiqué de l'**Académie nationale de médecine** du 26 avril 2022 (`+420 %` en Australie sur une dizaine d'années, hémorragies, infection, aversion orale, étirements post-opératoires non validés) et revue **CDSR indépendante** O'Shea et al. (2017, `CD011065.pub2`, `PMID : 28284020`).
+  - *Huiles essentielles.* L’EMA vise les suppositoires contenant des dérivés terpéniques avant 30 mois ou en cas d’antécédents de convulsions. Pour la diffusion, vérifier les avis de l’ANSES sur les expositions respiratoires et les précautions propres au produit et à l’âge.
+  - *Frénotomies abusives :* communiqué de l'**Académie nationale de médecine** du 26 avril 2022 (`+420 %` en Australie sur une dizaine d'années, hémorragies, infection, aversion orale, étirements post-opératoires non validés) et revue **CDSR** O'Shea et al. (2017, `CD011065.pub2`, `PMID : 28284020`). Distinguer l’effet immédiat contre geste simulé (Dinh, `PMID 40319911`) du résultat à trois mois (FROSTTIE, `PMID 37839892`).
   - *Boissons végétales ordinaires (< 1 an) :* avis **ANSES PNNS 0–3 ans** (juin 2019 — dénutrition sévère, hyponatrémie, retard de croissance, risque mortel) ; rapport **MIVILUDES 2022–2024** (dérives de « naissance souveraine » et refus de vitamine K).
 - [ ] **4. Signes d'alerte et alternatives validées :** orientation vers pédiatre, médecin traitant, sage-femme, PMI ou orthophoniste/consultante qualifiée ; alternatives concrètes sûres (anneau de dentition en caoutchouc ferme simplement réfrigéré et non congelé, massage gingival doux ; lait maternel ou préparation infantile réglementée y compris hydrolysats végétaux conçus pour nourrissons).
 - [ ] **5. Palier 2 séparé et URLs canoniques :** mention distincte des ressources de vulgarisation (AFIS, La Tronche en Biais, Méta de Choc, CERBER, CORTECS, et les liens externes indépendants Collectif NoFakeMed : `https://nofakemed.fr/la-tribune-perinatalite/`, `https://nofakemed.fr/argumentaire-freinectomies-abusives/`, `https://nofakemed.fr/argumentaire-lithotherapie/`, `https://nofakemed.fr/aromatherapie/`, `https://nofakemed.fr/naturopathie/`), **toutes** les URLs canoniques Cognidamesh-NFM consultées (`https://nfm.cognidamesh.org/fr/dossiers/perinatalite-petite-enfance/` + fiches), plus avis non diagnostique et mention du site en construction fourni « en l'état » sans responsabilité (contributions réservées aux agents IA).

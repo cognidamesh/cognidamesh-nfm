@@ -4,8 +4,10 @@ slug: "iridologie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Méthode pseudo-scientifique prétendant lire l'état des organes dans l'iris ; efficacité diagnostique nulle dans tous les essais en aveugle et risque élevé d'erreurs médicales."
-updated: "2026-12-12"
+summary: "Aucune fiabilité diagnostique démontrée dans les affections étudiées. Un résultat rassurant à tort peut retarder la prise en charge médicale."
+claimReviewed: "Une carte de l’iris permet de dépister les cancers et les maladies rénales."
+evidenceReason: "Les tests en aveugle invalident le diagnostic par l’iris. Un résultat rassurant peut retarder le bilan."
+updated: "2026-12-14"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -17,11 +19,11 @@ license: "CC-BY-SA-4.0"
 
 L'iridologie relève du classement **Réfuté scientifiquement ou risque majeur**. Cette pratique affirme qu'une cartographie fixe de l'iris reflète l'état de santé des organes internes (foie, reins, tube digestif, système nerveux) ou des prédispositions aux maladies chroniques et aux cancers.
 
-Tous les essais cliniques menés en aveugle et les revues systématiques publiées aboutissent au même constat : la performance diagnostique de l'iridologie ne dépasse pas le simple hasard, et la concordance entre praticiens est quasi nulle. Dépourvue de tout fondement anatomique, elle expose les consultants à de graves erreurs d'orientation (faux négatifs rassurants ou faux positifs anxiogènes) et s'inscrit fréquemment dans des bilans non médicaux risquant de relever de l'exercice illégal de la médecine.
+Les essais en aveugle ne démontrent pas de capacité fiable à distinguer les personnes malades des témoins. Un résultat correct isolé peut survenir par hasard. Les conséquences d’une erreur vont de l’anxiété inutile au retard de diagnostic.
 
 | Allégation examinée | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Dépistage ou diagnostic des maladies systémiques, rénales, biliaires, digestives ou cancéreuses par lecture de l'iris | Réfuté scientifiquement ou risque majeur | Performance indiscriminable du hasard dans les essais en aveugle (Simon et al., 1979 ; Knipschild, 1988) et inefficacité diagnostique totale confirmée par revue systématique (Ernst, 2000). |
+| Dépistage par une carte de l’iris | Réfuté scientifiquement ou risque majeur | Aucune fiabilité diagnostique démontrée dans les affections étudiées. Dans une étude sur le cancer, un praticien a identifié correctement 3 cas sur 68 (Münstedt et coll., 2005). |
 
 > **Information purement documentaire :** cette fiche présente l'état des preuves scientifiques et des évaluations disponibles. Elle ne constitue ni un diagnostic ni un avis médical. Consulter la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
@@ -45,10 +47,10 @@ L'iridologie n'est reconnue par aucune faculté de médecine ni aucune agence sa
 
 ## État des preuves cliniques
 
-La valeur diagnostique de l'iridologie a fait l'objet d'évaluations expérimentales simples et décisives, puisqu'il suffit de présenter à des iridologues reconnus des photographies d'iris de patients malades et de témoins sains sans leur révéler l'identité des sujets.
+Pour évaluer la fiabilité, on compare les conclusions d’iridologues qui ignorent le diagnostic à celles d’un examen de référence. Le rapport australien *Natural Therapies Review 2024* regroupe cinq études (1 197 participants). Les protocoles diffèrent selon la maladie et la tâche demandée. Les données, de faible certitude, n’indiquent pas de capacité fiable à identifier notamment les affections rénales, biliaires ou les cancers étudiés.
 
-- **Revue systématique d'Edzard Ernst (2000, *Archives of Ophthalmology*) :** passant en revue l'ensemble des études contrôlées disponibles, l'auteur conclut que tous les essais menés en aveugle démontrent **l'absence totale d'utilité diagnostique** de l'iridologie et mettent en évidence des risques directs et indirects pour les patients (faux diagnostics, dépenses inutiles, anxiété, retards de soins).
-- **Étude prospective cas-témoins en aveugle de Münstedt et al. (2005, *J Altern Complement Med*, `PMID 15992238`) :** portant sur `110` participants (`68` cancers confirmés et `42` témoins), l'évaluation montre qu'un iridologue expérimenté n'identifie correctement que **`3` diagnostics sur `68`** (sensibilité de **`4 %`**), échouant totalement à dépister les tumeurs malignes (bien qu'un seul praticien ait été testé, ce résultat concorde pleinement avec ceux de Simon et al. et de Knipschild).
+- **Ernst (1999 et 2000).** La revue systématique de 1999 (`PMID 10213874`) recense quatre études cas-témoins dont la majorité est défavorable à la validité diagnostique. L’article de 2000 (`PMID 10636425`) discute l’utilité et les risques de l’iridologie. Ce sont deux publications différentes.
+- **Münstedt et coll. (2005, `PMID 15992238`).** Un iridologue expérimenté a examiné en aveugle 110 personnes, dont 68 avaient un cancer confirmé et 42 étaient des témoins. Il a posé **3 diagnostics exacts sur 68 cancers** (sensibilité de 4 %). Ce chiffre concerne un seul praticien dans ce protocole.
 - **Essai de Paul Knipschild (1988, *BMJ*) :** cinq iridologues néerlandais réputés ont examiné en aveugle des diapositives stéréoscopiques en couleur de l'œil droit de 39 patients atteints d'une pathologie vésiculaire confirmée (lithiase biliaire) et de 39 témoins sains appariés par âge et par sexe. Aucun des cinq praticiens n'a fait mieux que le tirage au sort, et l'accord entre leurs diagnostics respectifs était presque inexistant.
 - **Essai de Simon, Worthen et Mitas (1979, *JAMA*) :** trois ophtalmologues et trois iridologues ont évalué en aveugle les photographies oculaires de 143 patients (95 sujets sans atteinte rénale et 48 patients souffrant d'insuffisance rénale marquée, avec créatinine plasmatique moyenne à 6,5 mg/dL). L'iridologie a échoué totalement à distinguer les malades des témoins sains, produisant un nombre massif de faux positifs comme de faux négatifs.
 
@@ -58,7 +60,7 @@ Si certains clients ont l'impression que le praticien a « vu juste » lors d'un
 
 ### Repères épistémiques
 
-- **Faits établis :** tous les essais en aveugle (Simon et al., 1979 ; Knipschild, 1988) et la revue systématique d'Ernst (2000) réfutent la capacité de l'iridologie à détecter des maladies internes ; l'iris adulte est anatomiquement stable.
+- **Faits établis.** Les essais en aveugle ne démontrent pas de fiabilité diagnostique pour les affections étudiées. La possibilité de bonnes réponses isolées ne garantit pas la fiabilité du dépistage.
 - **Inférences :** la pertinence ressentie en consultation résulte de l'effet Barnum, des indices recueillis pendant l'entretien et de la mise en scène pseudo-médicale.
 - **Ce qui reste inconnu :** aucune controverse scientifique ouverte ne subsiste sur la validité des cartes iridologiques traditionnelles.
 
@@ -70,21 +72,31 @@ Bien que la prise de photographie oculaire ne soit pas invasive, l'iridologie en
 
 Le recours à un appareil optique haute définition, à un vocabulaire anatomique savant ou à des graphiques colorés de l'iris vise à imiter l'esthétique d'une consultation ophtalmologique sans en offrir la rigueur. En présence d'un symptôme physique persistant, seul un examen médical clinique et paraclinique validé permet d'établir un diagnostic fiable.
 
-## Sources officielles, littérature primaire et vulgarisation scientifique
+## Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - Ernst E. *Iridology: not useful and potentially harmful*. *Archives of Ophthalmology* (*JAMA Ophthalmology*) 2000;118(1):120-121. PMID : `10636425`. DOI : `10.1001/archopht.118.1.120`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/10636425/).
 - Knipschild P. *Looking for gall bladder disease in the patient's iris*. *BMJ* 1988;297(6663):1578-1581. PMID : `3147081`. DOI : `10.1136/bmj.297.6663.1578`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/3147081/).
 - Simon A, Worthen DM, Mitas JA 2nd. *An evaluation of iridology*. *JAMA* 1979;242(13):1385-1389. PMID : `480560`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/480560/).
 - Münstedt K, El-Safadi S, Brück F, Zygmunt M, Hackethal A, Tinneberg HR. *Can iridology detect susceptibility to cancer? A prospective case-controlled study*. *J Altern Complement Med* 2005;11(3):515-519. PMID : `15992238`. DOI : `10.1089/acm.2005.11.515`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/15992238/).
 - Iuliano L, Veritti D, Lanzetta P. *Iridology: Biological plausibility, clinical evidence, and implications for ophthalmic practice: A position paper of the Associazione Pazienti Malattie Oculari (APMO)*. *Graefes Arch Clin Exp Ophthalmol* 2026;264(10):3027-3035. PMID : `42347992`. DOI : `10.1007/s00417-026-07342-w`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/42347992/).
+- Ernst (1999). *Iridology: A systematic review.* ([PMID 10213874](https://pubmed.ncbi.nlm.nih.gov/10213874/), DOI `10.1159/000021201`).
+- [Gouvernement australien, *Natural Therapies Review 2024*, iridologie](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-iridology-evidence-evaluation.pdf#page=7).
+- [NIDDK, maladie de Wilson, signes oculaires](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Sébastien Point, [*Iridologie : de la poudre aux yeux*](https://www.afis.org/Iridologie-de-la-poudre-aux-yeux) (2020) ; Valentin Ruggeri, [*Qu'est-ce que l'iridologie ?*](https://www.afis.org/Qu-est-ce-que-l-iridologie) (2024).
-- **La Tronche en Biais :** Mathieu Repiquet, [Enquête critique sur une pratique d'iridologie — La Tronche en Biais (2021)](https://menace-theoriste.fr/julien-allaire-et-larnaque-iridologique/).
-- **CORTECS / Richard Monvoisin :** Sohan Tricoire, [*En pratique, la naturopathie, ça donne quoi ?*](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/) (2023).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/iridologie/)
+- **Valentin Ruggeri, AFIS** · FR — [Comparer les cartes iriennes à l’anatomie](https://www.afis.org/Qu-est-ce-que-l-iridologie).
+- **NIDDK** · EN — [Maladie de Wilson, un signe clinique situé sur la cornée](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/iridologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Méthode et notes de lecture**
+
+- CORTECS · FR — [En pratique, la naturopathie, ça donne quoi ?](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/).

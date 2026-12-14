@@ -90,7 +90,7 @@ export function searchCatalog(
 
     const kw = Array.isArray(p.keywords) ? p.keywords.join(' ') : '';
     const hayNorm = normalizeText(
-      `${p.slug} ${p.title} ${p.summary || ''} ${kw} ${p.category || ''} ${p.categoryLabel || ''} ${p.evidenceLevel || ''} ${p.evidenceLevelLabel || ''}`
+      `${p.slug} ${p.title} ${p.summary || ''} ${p.evidenceReason || ''} ${kw} ${p.category || ''} ${p.categoryLabel || ''} ${p.evidenceLevel || ''} ${p.evidenceLevelLabel || ''}`
     );
     const hayWords = hayNorm ? hayNorm.split(' ') : [];
     return qTokens.every((tok) => matchesToken(tok, hayNorm, hayWords));
@@ -344,11 +344,14 @@ if (typeof document !== 'undefined') {
   const filterCount = document.getElementById('fiches-count');
   const filterReset = document.getElementById('fiches-reset');
   const filterEmpty = document.getElementById('fiches-empty');
+  const homeSearch = document.getElementById('home-search');
+  const homeMatches = document.getElementById('home-matches');
   const cards = Array.from(document.querySelectorAll('[data-fiche-card]'));
 
   if (cards.length > 0 && (filterInput || categorySelect || evidenceSelect)) {
     const updateFilter = () => {
       const qTokens = tokenize(filterInput ? filterInput.value.trim() : '');
+      if (homeMatches) homeMatches.hidden = !qTokens.length;
       const cat = categorySelect ? categorySelect.value : '';
       const ev = evidenceSelect ? evidenceSelect.value : '';
       let visible = 0;
@@ -369,6 +372,7 @@ if (typeof document !== 'undefined') {
       }
 
       if (filterCount) {
+        if (homeSearch) filterCount.hidden = !qTokens.length;
         const template = filterCount.dataset.template || '{n} / {total}';
         filterCount.textContent = template
           .replace('{n}', String(visible))
@@ -398,6 +402,7 @@ if (typeof document !== 'undefined') {
     }
 
     updateFilter();
+    if (homeSearch) homeSearch.hidden = false;
   }
 
   // Copy-to-clipboard for AI agent skill installation prompt

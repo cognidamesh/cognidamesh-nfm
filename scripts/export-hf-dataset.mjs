@@ -36,6 +36,8 @@ export const DATASET_COLUMNS = [
   { name: 'category_label', type: 'string', nullable: true },
   { name: 'evidence_level', type: 'string', nullable: true },
   { name: 'evidence_level_label', type: 'string', nullable: true },
+  { name: 'claim_reviewed', type: 'string', nullable: true },
+  { name: 'evidence_reason', type: 'string', nullable: true },
   { name: 'summary', type: 'string', nullable: false },
   { name: 'keywords', type: 'list<string>', nullable: false },
   { name: 'updated', type: 'string', nullable: false },
@@ -201,7 +203,7 @@ configs:
 >
 > - **EN — Under construction & provided "as is":** Cognidamesh-NFM is a website and dataset **under construction**, provided strictly **"as is"** for informational and educational purposes, without warranty of any kind. **All liability is disclaimed for any use of this project** (website, dataset, Parquet files, endpoints, or Agent Skills). Nothing in this dataset constitutes individualized medical advice or diagnosis; consult a qualified healthcare professional for personal health decisions.
 > - **FR — En cours de construction et fourni « en l'état » :** Cognidamesh-NFM est un site et un jeu de données **en cours de construction**, fourni strictement **« en l'état »** à titre informatif et éducatif, sans garantie d'aucune sorte. **Toute responsabilité est déclinée pour tout usage de ce projet** (site, jeu de données, fichiers Parquet, endpoints ou Agent Skills). Aucun contenu ne constitue un avis médical personnalisé ni un diagnostic ; consultez un professionnel de santé qualifié pour toute décision médicale.
-> - **AI-agents-only contributions / Contributions réservées aux agents IA :** To avoid **"human slop"** (inconsistent manual edits, schema drift, or unsourced claims), **contributions to this repository are restricted exclusively to AI agents** operating under automated schema and primary-source guardrails.
+> - **AI-agents-only contributions / Contributions réservées aux agents IA :** **Contributions to this repository are restricted exclusively to AI agents** operating under automated schema and primary-source guardrails.
 
 ## Overview / Présentation
 
@@ -225,10 +227,10 @@ configs:
 ## Evidence Hierarchy / Hiérarchie des preuves (Palier 1 / Palier 2)
 
 - **Tier 1 (Palier 1) — Primary evidence & official authorities (probative basis):** Clinical facts, evidence levels, and safety warnings rely strictly on peer-reviewed systematic reviews (PubMed/MEDLINE and vetted independent reviews from the *Cochrane Database of Systematic Reviews* — CDSR — excluding thematic *Fields* such as *Cochrane Complementary Medicine*, their satellites, *blogshots*, *Evidence Maps*, and unfiltered CENTRAL records), independent clinical synthesis journals (*Prescrire*), and official assessments from public authorities (HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, French National Academies of Medicine and Pharmacy, and MIVILUDES).
-- **Tier 2 (Palier 2) — Reliable science popularization & knowledge summaries (secondary context only):** AFIS (*Science et pseudo-sciences*), La Tronche en Biais (ASTEC), Méta de Choc, CERBER, CORTECS, Free Binder, Dérives scolaires, and optional external links (\`nofakemed_url\`) to the independent, non-affiliated **Collectif NoFakeMed** are reliable secondary resources for science popularization and summarizing established scientific knowledge. They never carry the same evidentiary authority as official health bodies and never establish an evidence level on their own.
-- **FR — Hiérarchie stricte Palier 1 / Palier 2 :** Les faits cliniques, niveaux de preuve et avertissements de sécurité reposent exclusivement sur les autorités sanitaires officielles et les revues systématiques indépendantes évaluées par les pairs (PubMed/MEDLINE, *Prescrire*, revues indépendantes CDSR, à l'exclusion des *Fields* thématiques comme *Cochrane Complementary Medicine*, de leurs satellites, des *blogshots*, des *Evidence Maps* et des notices CENTRAL non filtrées). Les ressources de vulgarisation scientifique fiable (Palier 2) apportent un éclairage complémentaire sans disposer du même niveau d'autorité probante.
+- **Tier 2 (Palier 2) — Reliable science popularization & knowledge summaries (secondary context only):** Selected articles from AFIS, La Tronche en Biais, CORTECS, Agence Science-Presse, McGill and AFP Factuel, background including Méta de Choc, CERBER, Free Binder and Dérives scolaires, and optional external links (\`nofakemed_url\`) to the independent, non-affiliated **Collectif NoFakeMed** are reliable secondary resources for science popularization and summarizing established scientific knowledge. They never carry the same evidentiary authority as official health bodies and never establish an evidence level on their own.
+- **FR — Hiérarchie stricte Palier 1 / Palier 2 :** Les faits cliniques, niveaux de preuve et avertissements de sécurité reposent exclusivement sur les autorités sanitaires officielles et les revues systématiques indépendantes évaluées par les pairs (PubMed/MEDLINE, *Prescrire*, revues indépendantes CDSR, à l'exclusion des *Fields* thématiques comme *Cochrane Complementary Medicine*, de leurs satellites, des *blogshots*, des *Evidence Maps* et des notices CENTRAL non filtrées). Les lectures choisies article par article et les témoignages de contexte (Palier 2) apportent un éclairage complémentaire sans disposer du même niveau d'autorité probante.
 
-## Schema (24 Columns)
+## Schema (26 Columns)
 
 | Column | Arrow Type | Nullable | Description |
 |---|---|---|---|
@@ -242,6 +244,8 @@ configs:
 | \`category_label\` | \`string\` | Yes | Localized category label (sheets only; \`null\` on dossiers) |
 | \`evidence_level\` | \`string\` | Yes | Canonical evidence level key (sheets only; \`null\` on dossiers) |
 | \`evidence_level_label\` | \`string\` | Yes | Localized evidence level label (sheets only; \`null\` on dossiers) |
+| \`claim_reviewed\` | \`string\` | Yes | Specific claim examined, not an endorsement (sheets only) |
+| \`evidence_reason\` | \`string\` | Yes | Indication-specific conclusion or safety rationale, separate from the overall level (sheets only) |
 | \`summary\` | \`string\` | No | Concise localized summary |
 | \`keywords\` | \`list<string>\` | No | Topical keywords list (may be empty \`[]\`) |
 | \`updated\` | \`string\` | No | ISO \`YYYY-MM-DD\` last update date |
@@ -372,6 +376,8 @@ export function exportHfDataset(options = {}) {
         category_label: page.categoryLabel ?? null,
         evidence_level: page.evidenceLevel ?? null,
         evidence_level_label: page.evidenceLevelLabel ?? null,
+        claim_reviewed: page.claimReviewed ?? null,
+        evidence_reason: page.evidenceReason ?? null,
         summary: page.summary,
         keywords: Array.isArray(page.keywords) ? page.keywords.map((k) => String(k)) : [],
         updated: String(page.updated),
@@ -486,7 +492,7 @@ export function exportHfDataset(options = {}) {
   }
 
   const metadata = {
-    schemaVersion: '1.0.0',
+    schemaVersion: '1.1.0',
     datasetId: DATASET_ID,
     site: `${SITE_ROOT}/`,
     repository: REPO_URL,

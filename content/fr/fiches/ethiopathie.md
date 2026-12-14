@@ -4,8 +4,10 @@ slug: "ethiopathie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Méthode manuelle mécaniste non réglementée en France : aucun essai clinique randomisé ne prouve son efficacité et l'Inserm alerte sur les manipulations cervicales."
-updated: "2026-12-12"
+summary: "L’Inserm n’a identifié en 2018 aucune donnée probante sur l’efficacité ou la sécurité de l’étiopathie. Les manipulations cervicales exposent à de possibles complications graves. En France, le titre n’est pas réglementé."
+claimReviewed: "Les manipulations d’étiopathie apportent un bénéfice spécifique dans les douleurs du dos ou les troubles digestifs."
+evidenceReason: "Les évaluations disponibles ne démontrent pas d’effet propre sur le dos ou la digestion."
+updated: "2026-12-14"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 5
@@ -19,13 +21,13 @@ L'étiopathie est classée selon la grille [Cognidamesh-NFM](/fr/methodologie/) 
 
 | Indication ou allégation | Niveau de preuve | Synthèse clinique |
 |---|---|---|
-| Douleurs rachidiennes, troubles digestifs, sinusites, otites, infections urinaires, troubles gynécologiques | Absence de preuve d'efficacité spécifique | L'Inserm (2018) constate l'absence totale d'essais cliniques comparatifs randomisés publiés dans la littérature scientifique internationale permettant d'évaluer la méthode. |
+| Douleurs rachidiennes, troubles digestifs, sinusites, otites, infections urinaires, troubles gynécologiques | Absence de preuve d’efficacité spécifique | En 2018, l’Inserm n’a identifié aucune donnée probante validant le diagnostic étiopathique ou le bénéfice clinique. |
 | Manipulations cervicales sans bilan médical | Réfuté ou risque majeur (alerte sécurité) | Alerte explicite de l'Inserm (2018) sur les accidents vasculaires et dissections artérielles associés aux manipulations du cou. |
 
 Trois niveaux d'analyse résument l'état du dossier :
 
 - **Ce qui est établi :** L'expertise collective Inserm de 2018 confirme qu'aucune étude clinique contrôlée méthodologiquement valide ne démontre l'efficacité de l'étiopathie, souligne les risques graves liés aux manipulations cervicales et relève que la profession n'est ni reconnue ni réglementée par l'État en France.
-- **Inférences prudentes :** Faute d'essais comparatifs contre placebo ou soins usuels, les améliorations ressenties par certains patients après une consultation s'expliquent par l'évolution spontanée de troubles bénins et les effets contextuels de la prise en charge manuelle.
+- **Explications possibles.** L’évolution spontanée des symptômes, le retour vers leur niveau habituel après une poussée, les soins associés et le contexte de la consultation peuvent contribuer au mieux-être rapporté. La part de chaque facteur est inconnue.
 - **Ce qui reste inconnu :** L'efficacité comparative de l'étiopathie dans une indication clinique quelconque ainsi que la fréquence réelle des incidents vasculaires ou infectieux liés à son exercice en cabinet privé.
 
 > *Mention informative : cette fiche présente une synthèse documentée de la littérature médicale et du cadre réglementaire à titre strictement informatif. Elle ne remplace ni un diagnostic ni une consultation médicale.*
@@ -40,13 +42,15 @@ Dans sa communication publique, l'étiopathie revendique un champ d'action très
 
 Réduire des pathologies infectieuses (otites bactériennes, cystites), inflammatoires ou métaboliques à une perturbation mécanique articulaire corrigeable à la main contredit les mécanismes physiopathologiques établis en microbiologie, immunologie et médecine interne. La méthode privilégie un raisonnement déductif interne au détriment de l'expérimentation clinique contrôlée. Même sur le versant purement rachidien, aucune donnée anatomique ne distingue un « modèle étiopathique » spécifique des mobilisations manuelles classiques.
 
-Contrairement aux masseurs-kinésithérapeutes (professionnels de santé du Code de la santé publique), aux ostéopathes (encadrés par le décret de 2007) et aux chiropracteurs (encadrés par le décret de 2011), **le titre d'étiopathe n'est ni reconnu ni réglementé par l'État en France**. Les écoles privées d'étiopathie délivrent des diplômes d'établissement sans reconnaissance universitaire ni statut officiel. Comme le rappelle le Conseil national de l'Ordre des médecins (CNOM, rapport sur les pratiques de soins non conventionnelles, entrée n° 7 « Étiopathie »), la réalisation de manipulations thérapeutiques par un non-médecin sous le titre d'étiopathe, sans cadre réglementaire habilitant ni prescription médicale, expose à une condamnation pour **exercice illégal de la médecine**. Comme le relèvent plusieurs synthèses critiques de vulgarisation, certains praticiens obtiennent en parallèle le titre d'ostéopathe afin de sécuriser légalement la pratique de manipulations vertébrales, mais l'affichage exclusif du titre d'étiopathe ne garantit ni contrôle ordinal ni assurance de tri diagnostique médical.
+En France, **le titre d’étiopathe n’est pas réglementé**. La réponse du ministère de la Santé au Sénat du 3 septembre 2020 rappelle le statut de la pratique. Un diplôme d’établissement privé n’autorise pas à lui seul les actes réservés à une profession de santé. Le Conseil national de l’Ordre des médecins (CNOM, rapport sur les pratiques de soins non conventionnelles, entrée n° 7) décrit le risque d’exercice illégal de la médecine.
+
+Dans un cas jugé le 17 juillet 1987, la Cour de cassation a rejeté le pourvoi d’un titulaire d’un diplôme de kinésithérapie et d’un diplôme étranger d’étiopathie qui évaluait les troubles et pratiquait des manipulations sur des patients venus sans prescription. Ce jugement porte sur les actes et le cadre juridique de l’époque. Il ne permet pas de mesurer un bénéfice clinique.
 
 ## 4. État des preuves cliniques
 
-En septembre 2018, l'Inserm a publié un rapport thématique dirigé par Bruno Falissard (*Évaluation de l'efficacité et de la sécurité de l'étiopathie*). Après une recherche bibliographique systématique dans les bases scientifiques internationales, le constat est sans appel : **aucun essai contrôlé randomisé** évaluant l'efficacité de l'étiopathie n'a été publié dans la littérature scientifique à comité de lecture. En dehors de cette expertise Inserm, l'unique notice indexée dans PubMed consacrée à la discipline se limite à une chronique médicale critique publiée en 2013 (**Nau, *Rev Med Suisse*, `PMID 24313058`**), qui fait office de marqueur bibliométrique négatif attestant l'absence de toute étude clinique internationale publiée.
+En septembre 2018, l’Inserm a examiné la littérature médicale et les documents fournis par des étiopathes. Ses auteurs n’ont pas identifié de données probantes sur la validité du diagnostic, l’efficacité ou la sécurité de la méthode. Cette conclusion est datée. Elle ne constitue pas un inventaire exhaustif des publications ultérieures.
 
-L'Institut ne recense que de rares textes descriptifs ou travaux internes non contrôlés incapables d'isoler un effet spécifique du bruit statistique, de la régression naturelle des symptômes ou de l'effet placebo. En l'absence de données expérimentales, aucune allégation thérapeutique — qu'elle porte sur les troubles articulaires ou sur les affections viscérales et ORL — ne peut être considérée comme validée.
+**Recherche PubMed du 14 décembre 2026.** Une seule notice retrouvée, une chronique sans essai contrôlé (PMID 24313058). Pour actualiser cette recherche, chercher dans PubMed les termes `etiopathy`, `etiopathie` et `étiopathie` dans les titres et résumés, puis vérifier que l’intervention correspond à la méthode manuelle de Trédaniel. Distinguer les études avec groupe témoin et critères cliniques des descriptions de pratique. Des observations avant et après une séance ne suffisent pas à isoler l’effet du geste.
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
@@ -60,21 +64,32 @@ Signaux d'alerte à repérer :
 - Promesse de guérir des infections ORL, urinaires ou gynécologiques sans examen médical ni traitement ;
 - Discours dénigrant systématiquement la médecine conventionnelle comme étant limitée aux « symptômes » ou aux médicaments.
 
-## 6. Sources officielles, littérature primaire et vulgarisation scientifique
+## 6. Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
 
 - **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
 - **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
-- **Nau JY (2013)** — *[The miracles of etiopathy which cures the Parisians]* (chronique médicale attestant l'absence d'étude clinique indexée), *Rev Med Suisse*, 9(404):2022-2023 ([PMID : `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/)).
+- **Ministère de la Santé** — [Réponse au Sénat, question n° 10338, 3 septembre 2020](https://www.senat.fr/questions/base/2019/qSEQ190510338.html).
+- **Cour de cassation** — [Chambre criminelle, 17 juillet 1987](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007519581).
 - **Ernst E (2007)** — *Adverse effects of spinal manipulation: a systematic review*, *J R Soc Med*, 100(7):330-338, DOI : [`10.1177/014107680710000716`](https://doi.org/10.1177/014107680710000716) ([PMID : `17606755`](https://pubmed.ncbi.nlm.nih.gov/17606755/)).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+**Contexte historique.** [Chronique de Jean-Yves Nau, 2013, PMID `24313058`](https://pubmed.ncbi.nlm.nih.gov/24313058/). Ce texte de presse médicale ne teste pas l’efficacité de la pratique.
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+### Lectures complémentaires et vulgarisation scientifique
 
-- **AFIS (*Science et pseudo-sciences*)** : [*Qu'est-ce que l'étiopathie ? (1)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1) et [*(2)*](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2) (2004) ; Jean Brissonnet, [*Tout ce que vous n'avez jamais voulu savoir sur les thérapies manuelles*](https://www.afis.org/Tout-ce-que-vous-n-avez-jamais-voulu-savoir-sur-les-therapies-manuelles-note-de-2330) (2014).
-- **La Tronche en Biais** : Acermendax, [*L'étiopathie, est-ce bien rationnel ?*](https://menace-theoriste.fr/etiopathie/) (2015) et [*Que vaut vraiment l'ETIOPATHIE ?*](https://www.youtube.com/watch?v=A2Bwllq1hzA) (2024).
-- **Richard Monvoisin / CORTECS** : Richard Monvoisin & Nicolas Pinsault, [*La kinésithérapie : entre la poire et le faux mage*](https://www.monvoisin.xyz/la-kinesitherapie-entre-la-poire-et-le-faux-mage/) (2020) ; Richard Monvoisin, [*Un étiopathe peut en cacher un autre*](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/) (2023).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/ethiopathie/)
-- *Note documentaire :* aucune ressource dédiée spécifiquement à l'étiopathie n'a été identifiée à ce jour sur Méta de Choc ni sur Le Cercle du bien-être rationnel (CERBER).
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
+
+- **Inserm** · FR — [Résumé de l’évaluation citée au palier 1](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/ethiopathie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- AFIS · FR — [Qu'est-ce que l'étiopathie ? (1)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1).
+- AFIS · FR — [Qu’est-ce que l’étiopathie ? (2)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2).
+- La Menace Théoriste · FR — [L'étiopathie, est-ce bien rationnel ?](https://menace-theoriste.fr/etiopathie/).
+- Richard Monvoisin · FR — [Un étiopathe peut en cacher un autre](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/).

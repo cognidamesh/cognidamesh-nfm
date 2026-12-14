@@ -1,7 +1,7 @@
 {
   "name": "cognidamesh-nfm",
   "displayName": "Cognidamesh-NFM",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Evidence-based bilingual (FR/EN) Agent Skills for querying Cognidamesh-NFM practice sheets, debunking unsubstantiated health claims (FakeMed), and fact-checking perinatal/early-childhood claims from https://nfm.cognidamesh.org/.",
   "author": {
     "name": "Cognidamesh-NFM",

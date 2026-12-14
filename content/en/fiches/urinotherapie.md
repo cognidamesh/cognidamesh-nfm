@@ -4,8 +4,10 @@ slug: "urinotherapie"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Ingesting or applying human urine for therapeutic purposes; zero controlled clinical evidence, serious infection risks, and documented sectarian drift flagged by French authorities."
-updated: "2026-12-12"
+summary: "No demonstrated therapeutic benefit. Eye complications and a case of severe metabolic imbalance have been reported. Their frequency is unknown."
+claimReviewed: "Drinking urine or applying it to a wound or eye treats disease."
+evidenceReason: "No established treatment benefit. Eye injuries and metabolic complications have been reported."
+updated: "2026-12-14"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -15,13 +17,14 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-Urine therapy (often promoted under the Sanskrit name *amaroli*) is classified under **Scientifically refuted or major hazard**. No randomized controlled trial or systematic review has ever demonstrated any clinical benefit from drinking one's own fresh or aged urine, or from applying it to skin, open wounds, or eyes.
+Urine therapy, or *amaroli*, is rated **Scientifically refuted or major hazard**. Available evidence does not establish a clinical benefit of drinking urine or applying it to skin, wounds or eyes.
 
 Physiologically, urine is a renal waste fluid carrying metabolic excretion products, excess salts, and potential drug residues or bacteria. Using it medicinally exposes individuals to preventable infections and metabolic disturbances, creates critical loss-of-chance hazards when substituted for effective medical treatments, and appears in French government warnings (MIVILUDES) regarding sectarian control.
 
 | Claim examined | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Oral ingestion or topical application of human urine to treat cancer, diabetes, infections, aging, wounds, or eye conditions | Scientifically refuted or major hazard | Zero clinical trials supporting efficacy in humans; direct contradiction with renal physiology; documented infection hazards (including tetanus and severe eye infections) and sectarian-drift warnings (MIVILUDES). |
+| Drinking urine to treat serious illness | Scientifically refuted or major hazard | No demonstrated benefit. Replacing treatment carries serious risk. Severe metabolic imbalance was reported in a debilitated patient. |
+| Applying urine to eyes or wounds | Scientifically refuted or major hazard | Bacterial exposure is possible. Serious eye complications have been reported, without a frequency estimate. |
 
 > **Informational reference only:** this sheet summarizes medical knowledge and public-health warnings. It does not replace medical diagnosis or clinical care. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -48,13 +51,13 @@ Proponents frequently rely on two misleading comparisons:
 
 ### Regulatory standing
 
-No medical school or public-health agency endorses urine therapy. In France, the interministerial agency monitoring sectarian abuses (MIVILUDES) explicitly flags urine therapy among dangerous alternative health practices linked to psychological coercion.
+The French MIVILUDES guide *Santé et dérives sectaires* (p. 29) describes urine therapy and amaroli in the context of monitoring coercive practices. It does not evaluate clinical effects.
 
 ## State of clinical evidence
 
-Neither randomized trials nor systematic reviews support drinking or applying human urine for any medical condition. Favorable claims rest entirely on personal anecdotes, esoteric literature, and flawed biological metaphors.
+Recovery stories cannot tell us what would have happened without intervention. The clinical reports cited here describe complications and establish no therapeutic benefit.
 
-By contrast, clinical case reports in the medical literature—compiled and summarized in an educational university dossier hosted by CORTECS (Génésis Márquez Vivas, 2018, a secondary synthesis)—document serious complications from raw urine application: bacterial wound contamination, tetanus following urine dressings on open wounds or burns, severe conjunctivitis and infectious keratitis from urine eye drops, gastrointestinal upset, and electrolyte imbalance during urine-only fasts.
+Ogunshe et al. (2010) studied child and cattle urine samples used as traditional remedies and found antibiotic-resistant bacteria. This finding documents potential exposure without estimating the probability of infection after use.
 
 ### Contextual factors
 
@@ -62,35 +65,48 @@ Perceived improvement reported by followers who simultaneously alter their diet,
 
 ### Epistemic status
 
-- **Established facts:** no clinical evidence supports urine therapy; renal physiology establishes urine as an excretory waste fluid; voided urine is non-sterile; severe infectious complications and MIVILUDES sectarian-risk warnings are documented.
+- **Established facts.** Bacteria have been identified in urine samples and eye complications have been reported. These observations cannot establish incidence.
 - **Inferences:** the practice combines avoidable infectious and metabolic hazards with severe loss-of-chance risks in life-threatening illness.
 - **What remains unknown:** exact prevalence of the practice in the general population beyond published clinical case reports and official complaints.
 
 ## Documented risks, loss of chance, and vigilance
 
-**Direct clinical risks** center on infection and metabolic stress. Applying urine to cuts, burns, or the eyes introduces bacteria capable of causing tetanus on contaminated wounds or sight-threatening corneal infections. Notably, an isolated clinical case report published as a *Letter* in the *Journal Français d'Ophtalmologie* (**Lacorzana et al., 2021, `PMID 33494972`**) documents a **severe corneal perforation** triggered by urine-therapy eye drops that required scleral and amniotic membrane grafts (illustrating potential severity without measuring population incidence). Severe infectious eye complications have also been documented historically, including gonorrheal conjunctivitis following the use of urine as traditional eye drops (**Valenton & Abendanio, 1973, `PMID 4742894`**). Ingesting urine reintroduces excreted drug metabolites and urinary pathogens, while urine-only fasting triggers dehydration, electrolyte disorders, and acute kidney stress.
+**Eye exposure.** A corneal perforation following use of urine therapy drops required scleral and amniotic membrane grafts (Lacorzana et al., 2021, `PMID 33494972`, single case). Valenton and Abendanio (1973, `PMID 4742894`) reported gonococcal conjunctivitis after ocular contamination with urine.
+
+**Ingestion.** Kang et al. (2022) describe **severe hypernatremia** (high blood sodium) with acute kidney injury after a severely debilitated patient drank his own urine. A single case cannot disentangle all contributing factors or quantify risk.
 
 The gravest danger is **therapeutic loss of chance**. In radical wellness circles, urine therapy is pitched as an alternative cure for cancer, HIV, diabetes, or serious bacterial infections—persuading vulnerable patients to abandon chemotherapy, antiretrovirals, insulin, or antibiotics.
 
-Finally, **coercive control and sectarian dynamics** have long been flagged by France's official monitoring body MIVILUDES; they are also summarized and illustrated by science-popularization articles (AFIS) and documentary testimonies (Méta de Choc): persuading followers to overcome natural physiological disgust and ingest bodily waste often operates inside closed groups as an initiation rite signaling submission and severance from conventional medicine and family.
+Pressure to abandon medical follow-up or become isolated from family and friends is a warning sign, whatever the proposed ritual.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
-- MIVILUDES (Interministerial Mission for Monitoring and Combating Sectarian Abuses). *Annual reports and Health & Sectarian Drift guides*. [Official MIVILUDES portal](https://www.miviludes.interieur.gouv.fr/).
+- [MIVILUDES, *Santé et dérives sectaires* guide, p. 29, in French](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf#page=29).
 - Wolfe AJ, Toh E, Shibata N, Rong R, Kenton K, Fitzgerald M, et al. *Evidence of uncultivated bacteria in the adult female bladder*. *J Clin Microbiol* 2012;50(4):1376-1383. PMID: `22278835`. DOI: `10.1128/JCM.05852-11`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22278835/).
 - Hilt EE, McKinley K, Pearce MM, Rosenfeld AB, Zilliox MJ, Mueller ER, et al. *Urine is not sterile: use of enhanced urine culture techniques to detect resident bacterial flora in the adult female bladder*. *J Clin Microbiol* 2014;52(3):871-876. PMID: `24371246`. DOI: `10.1128/JCM.02876-13`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/24371246/).
 - Lacorzana J, Protsyk O, Morales P, Lucena Martin JA. *Corneal perforation triggered by the use of urine therapy drops: Management with scleral and amniotic membrane grafts* *(Letter / isolated clinical case report)*. *J Fr Ophtalmol* 2021;44(5):e299-e301. PMID: `33494972`. DOI: `10.1016/j.jfo.2020.07.012`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33494972/).
 - Valenton MJ, Abendanio R. *Gonorrheal conjunctivitis. Complication after ocular contamination with urine*. *Can J Ophthalmol* 1973;8(3):421-427. PMID: `4742894`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/4742894/).
+- Kang et al. (2022). *Case Report: Severe Hypernatremia From Ingestion of One's Own Urine.* ([PMID 35783646](https://pubmed.ncbi.nlm.nih.gov/35783646/), DOI `10.3389/fmed.2022.929180`).
+- Ogunshe et al. (2010). *Microbial evaluation and public health implications of urine as alternative therapy in clinical pediatric cases: health implication of urine therapy.* ([PMID 21293739](https://pubmed.ncbi.nlm.nih.gov/21293739/), DOI `10.4314/pamj.v5i1.56188`).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **CORTECS / Université Grenoble Alpes (educational university dossier):** Génésis Márquez Vivas, *Dossier d'enquête sur la validité scientifique de l'urinothérapie* (2018, non-peer-reviewed student synthesis), [CORTECS synthesis](https://cortecs.org/superieur/best-of-les-meilleurs-dossiers-z-du-semestre-25-decembre-2017/).
+- **Poison Control** · EN — [Accidental exposure, wounds and contact with the eye](https://www.poison.org/articles/urine).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/urinotherapie/).
 
-- **AFIS (*Science et pseudo-sciences*) :** Brigitte Axelrad, [*« Vessie, reflet de l'âme ! »*](https://www.afis.org/Vessie-reflet-de-l-ame) (2015) and [*La « folie douce » : une thérapie burlesque !*](https://www.afis.org/La-folie-douce-une-therapie-burlesque) (2010).
-- **La Tronche en Biais :** Acermendax, [*Une Épidémie Révélatrice*](https://menace-theoriste.fr/une-epidemie-revelatrice/) (2020).
-- **Méta de Choc :** Élisabeth Feytit & Geoffrey, [*Yoga, super-pouvoirs et secte sexuelle*](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (2022, testimony detailing *amaroli* inside a coercive group).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/urinotherapie/)
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [« Vessie, reflet de l'âme ! »](https://www.afis.org/Vessie-reflet-de-l-ame).
+- AFIS · FR — [La « folie douce » : une thérapie burlesque !](https://www.afis.org/La-folie-douce-une-therapie-burlesque).
+
+**Personal accounts**
+
+- Méta de Choc · FR — [Yoga, super-pouvoirs et secte sexuelle](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/).

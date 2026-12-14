@@ -4,8 +4,10 @@ slug: "therapie-transgenerationnelle"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Psychogenealogy, cellular memory, and family constellations: zero RCTs on psychogenealogy, germline epigenetic inheritance of human trauma unestablished, low-quality constellation evidence with 5–8% iatrogenic effects, and MIVILUDES alerts."
-updated: "2026-12-12"
+summary: "Biological inheritance of specific memories is unproven. Evidence on family constellations remains weak. False memories and family estrangement are concerns."
+claimReviewed: "Specific ancestral traumas are inherited as biological memories and can be identified through psychogenealogy."
+evidenceReason: "Transmission of specific memories is unproven. Suggestion can induce false memories."
+updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 33
@@ -20,9 +22,9 @@ A strict boundary separates these commercial therapies from established biology 
 
 | Sub-practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Psychogenealogy, "anniversary syndrome," and "cellular memory" explaining or curing illness | Scientifically refuted or major hazard | **0 randomized controlled trials** in PubMed or ClinicalTrials.gov; unfalsifiable deterministic model built on date-selection bias; **MIVILUDES alerts (2021, p. 92; 2022–2024, pp. 36, 112)**. |
+| Psychogenealogy, “anniversary syndrome” and “cellular memory” | Scientifically refuted or major hazard | No clinical validation in the evidence reviewed here. Retrospective selection of dates favors apparent coincidences. MIVILUDES warnings (2021, p. 92 and 2022–2024, pp. 36, 112). |
 | Epigenetics proving germline inheritance of ancestral psychological trauma | Scientifically refuted or major hazard | Near-complete mammalian epigenetic reprogramming between generations (Heard & Martienssen, *Cell* 2014); germline epigenetic inheritance of trauma unestablished in humans (Horsthemke, *Nat Commun* 2018; Yehuda & Lehrner, *World Psychiatry* 2018). |
-| Family constellations in non-clinical general populations | No evidence of specific efficacy / Weak signal with iatrogenic risk | Systematic review by Konkolÿ Thege et al. (2021, `PMID 33528854`): overall evidence quantity and quality **low** (waitlist trials without blinding), with **5% to 8% negative effects** in 4 of 7 studies assessing harm; MIVILUDES alerts (2022–2024, pp. 36, 46, 55). |
+| Family constellations in nonclinical populations | No evidence of specific efficacy | Low-quality studies and possible adverse effects. The 2024 trial failed to show a significant difference in changes between groups. |
 
 > **Informational reference only:** this sheet summarizes scientific literature, official public reports, and legal frameworks. It does not replace individualized medical or psychological care. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -42,7 +44,7 @@ On the biological side, invoking **epigenetics** to validate transgenerational t
 
 - **Mammalian epigenetic reprogramming:** in *Cell*, **Heard and Martienssen (2014, `PMID 24679529`)** show that epigenetic marks (DNA methylation, histone modifications) undergo two near-complete waves of erasure and reprogramming across mammalian generations. While transgenerational epigenetic inheritance occurs in plants and nematodes (*C. elegans*), extrapolating it to ancestral human emotions or traumas lacks empirical support.
 - **No proven germline inheritance in humans:** in *Nature Communications*, geneticist **Bernhard Horsthemke (2018, `PMID 30061690`)** notes that germline transgenerational epigenetic inheritance has not been established in humans, where apparent family patterns are thoroughly confounded by shared genetics, shared environment, and cultural transmission.
-- **Intergenerational transmission versus transgenerational therapy:** **Yehuda and Lehrner (*World Psychiatry*, 2018, `PMID 30192087`)** and **Yehuda, Lehrner, and Bierer (*Environ Epigenet*, 2018, `PMID 30038801`)** carefully separate developmental and psychosocial transmission (maternal *in utero* stress exposure, parenting behavior, socioeconomic context), which are legitimate topics in psychology, from sensationalized public claims that ancestral trauma travels through the germline.
+- **Intergenerational transmission versus transgenerational therapy:** **Yehuda and Lehrner (*World Psychiatry*, 2018, `PMID 30192087`)** and **Yehuda, Lehrner, and Bierer (*Environ Epigenet*, 2018, `PMID 30038801`)** carefully separate developmental and psychosocial transmission (maternal *in utero* stress exposure, parenting behavior, socioeconomic context), which are legitimate topics in psychology, from sensationalized public claims that ancestral trauma travels through the germline. The scoping review by Zhou et al. (2023) examines the effects of early adversity in humans. An association between parental exposure and a child’s stress response cannot establish transmission of specific memories through germ cells.
 
 Statistically, the "anniversary syndrome" relies on **selection and confirmation bias** akin to the birthday paradox: across an extended family tree spanning dozens of ancestors, births, marriages, and deaths, matching calendar dates occur by chance whenever an interpreter searches backward for patterns. In family constellations (**P1**), theatrical group staging induces strong emotion that feels meaningful to participants without uncovering hidden family truth.
 
@@ -54,16 +56,18 @@ By contrast, as the **2022–2024 MIVILUDES Report (p. 53)** stresses, titles su
 
 ## State of clinical evidence
 
-### Psychogenealogy: complete absence of clinical trials
+### Psychogenealogy and clinical evidence
 
-No randomized controlled trial evaluates psychogenealogy or genosociogram therapy in PubMed or ClinicalTrials.gov. The lone French nursing-journal record indexed on PubMed (**Reid, *Soins Psychiatr*, 2016, `PMID 27157193`**) is a descriptive historical overview with no clinical trial data.
+Reid’s article (*Soins Psychiatr*, 2016, `PMID 27157193`) describes the history of psychogenealogy. It does not test the efficacy of genosociograms. Findings on family constellations cannot be transferred to that practice.
 
 ### Family constellations: low-quality evidence and negative effects
 
-Only family constellations have undergone systematic peer-reviewed appraisal:
+Two reviews by the same team partly overlap. Their sample sizes should not be added together.
 
 - **Konkolÿ Thege, Petroll, Rivas, and Scholtens (*Fam Process*, 2021, `PMID 33528854`):** screening 4,197 records yielded just **12 studies** across 10 independent samples (`n = 568` total). An exploratory meta-analysis of 5 general psychopathology studies calculated a pooled effect size (*Hedges' g* = `0.531`, 95% CI `0.387 to 0.676`). Yet the authors explicitly conclude that **overall quantity and quality of evidence remain low**, and report that in **4 of 7 studies** assessing harms, **5% to 8% of participants** experienced minor-to-moderate negative effects potentially linked to the intervention.
+- **Konkolÿ Thege et al., updated review (2021).** The update in *Psychotherapeut* includes 14 studies (11 independent samples, 590 participants). Nine assessed adverse effects. Six reported mild to moderate negative effects in 5% to 9% of participants in the studies concerned. This is not a generalizable incidence estimate.
 - **Heidelberg group trials (Weinhold et al., 2013, `PMID 23957767`; Hunger et al., 2014, `PMID 24251855`; Hunger et al., 2015, `PMID 25264190`):** these papers examine the same **non-clinical general population cohort** (`n = 208` attending three-day seminars compared against a passive waitlist, followed by an uncontrolled 8–12 month follow-up on `n = 104`). Without participant blinding or an active group-attention control, self-reported scores do not establish specific therapeutic efficacy.
+- **Konkolÿ Thege and Szabó trial (2024).** The authors randomized 80 people to evaluate a one-day variant adapted during the pandemic. Improvements within the intervention group at one and six months did not translate into significant differences in change between groups. Low power and protocol adaptations limit interpretation.
 
 ### Contextual factors and group suggestibility
 
@@ -71,7 +75,7 @@ Dramatic storytelling around family history, sustained facilitator attention, an
 
 ### Epistemic status
 
-- **Established facts:** no clinical trials validate psychogenealogy or cellular memory; germline epigenetic inheritance of ancestral psychological trauma is not established in humans; family-constellation studies are overall low quality (waitlist controls in non-clinical cohorts) and report 5% to 8% potential iatrogenic effects in 4 of 7 studies checking harms; MIVILUDES warns of induced false memories and family ruptures.
+- **Established facts.** Germline transmission of ancestral traumatic memories has not been demonstrated in humans. Overall study quality on constellations is low. MIVILUDES warns about induction of false memories and family estrangement.
 - **Inferences:** while family history and upbringing shape mental health, deterministic psychogenealogical rules and constellation stagings rely on confirmation bias and group suggestion.
 - **What remains unknown:** the precise share of biological intergenerational epigenetic mechanisms (distinct from shared environment and parental behavior) in human stress vulnerability.
 
@@ -82,7 +86,7 @@ The **French Senate Inquiry Report No. 480 (2013, pp. 35, 157, 257)** and **MIVI
 - **Induced false memories and unfounded accusations:** in the **2022–2024 MIVILUDES Report (p. 112)**, psychogenealogy is listed among practices prone to generating **false memories** of trauma or sexual abuse that never occurred, with devastating personal, legal, and family fallout. In experimental memory research, a landmark review by **Otgaar et al. (*Perspect Psychol Sci*, 2019, `PMID 31584864`)** refutes the empirical existence of unconscious "repressed traumatic memories" (including under the label "dissociative amnesia"), notes the high persistence of this belief (`58%` among clinicians in cited surveys), and documents the clinical and judicial harms of therapy-induced false memories. A representative UK survey (**Patihis, *Memory*, 2026, `PMID 42663614`**, `N = 1,507`) further reports that `12%` of therapy clients recall a therapist discussing repressed memories of abuse and `8.9%` (`3.6%` of the total sample) report recovering previously unknown abuse memories in therapy—retrospective self-report data that do not isolate psychogenealogy specifically, yet illustrate the ongoing risk of memory construction.
 - **Family estrangement and guilt:** by blaming a parent or ancestor for a patient's illness or difficulties, sessions frequently encourage isolation and breakups with relatives (MIVILUDES 2021, p. 92; 2022–2024, p. 46).
 - **Infiltration into schools and youth settings:** MIVILUDES (**2022–2024, p. 55**) documents family constellations used with young people via strong emotional group techniques that create the illusion that answers emerge from participants themselves when they were actually suggested.
-- **Psychological iatrogenic harm:** 5% to 8% of participants in published constellation studies report minor-to-moderate negative effects (Konkolÿ Thege et al., 2021), with no medical or psychiatric oversight when facilitators lack clinical credentials.
+- **Adverse psychological effects.** Some studies report increased distress after sessions. Its frequency and the intervention’s contribution remain uncertain. Commercial workshops do not guarantee psychiatric follow-up.
 
 Warning signs to watch for:
 
@@ -90,9 +94,9 @@ Warning signs to watch for:
 - attempts to "recover" forgotten memories of abuse through a genosociogram or group role-play;
 - pressure to sever ties with family members or abandon validated medical or psychotherapeutic care.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
 
 - **MIVILUDES (French Ministry of the Interior).** [*Santé et dérives sectaires*](https://www.ordre-infirmiers.fr/system/files/2025-04/guide_sante_mars_2018_web.pdf) (March 2018, p. 174); [*Annual Report 2021*](https://miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-11/MIVILUDES-RAPPORT2021_10-11-25.pdf) (p. 92); [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 36, 46, 52–53, 55, 112).
 - **French Senate (Parliamentary Inquiry).** Mézard J. (rapporteur), [*L'influence des mouvements à caractère sectaire dans le domaine de la santé*](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf), Report No. 480, 2013 (pp. 35, 157, 257).
@@ -106,14 +110,33 @@ Warning signs to watch for:
 - **Yehuda R, Lehrner A, Bierer LM.** *The public reception of putative epigenetic mechanisms in the transgenerational effects of trauma*. *Environ Epigenet* 2018. PMID: `30038801`. DOI: `10.1093/eep/dvy018`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30038801/).
 - **Otgaar H, Howe ML, Patihis L, Merckelbach H, Lynn SJ, Lilienfeld SO, et al.** *The Return of the Repressed: The Persistent and Problematic Claims of Long-Forgotten Trauma*. *Perspect Psychol Sci* 2019;14(6):1072-1095. PMID: `31584864`. DOI: `10.1177/1745691619862306`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/31584864/).
 - **Patihis L.** *Client-reported prevalence of repressed memory recovery in therapy: a representative U.K. sample*. *Memory* 2026:1-21. PMID: `42663614`. DOI: `10.1080/09658211.2026.2714175`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42663614/).
+- Konkolÿ Thege & Szabó (2024). *The efficacy of pandemic-adjusted family/systemic constellation therapy in improving psychopathological symptoms: A randomized controlled trial.* ([PMID 39053295](https://pubmed.ncbi.nlm.nih.gov/39053295/), DOI `10.1016/j.jpsychires.2024.07.027`).
+- Zhou et al. (2023). *Biological Embedding of Early-Life Adversity and a Scoping Review of the Evidence for Intergenerational Epigenetic Transmission of Stress and Trauma in Humans.* ([PMID 37628690](https://pubmed.ncbi.nlm.nih.gov/37628690/), DOI `10.3390/genes14081639`).
+- [Konkolÿ Thege et al., updated systematic review of family constellations, *Psychotherapeut* 66 (2021), 487–495](https://doi.org/10.1007/s00278-021-00521-6).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*):** Nicolas Gaillard, [*Les illusions de la psychogénéalogie*](https://www.afis.org/Les-illusions-de-la-psychogenealogie) (*SPS* No. 344, 28 March 2023); [*La psychogénéalogie peut-elle sortir de son statut de pseudo-science grâce à l'épigénétique ?*](https://www.afis.org/La-psychogenealogie-peut-elle-sortir-de-son-statut-de-pseudo-science-grace-a-l); [*Quelques thérapies folkloriques d'inspiration psychanalytique*](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique).
-- **CORTECS:** [*Compilation de ressources critiques sur la psychogénéalogie*](https://cortecs.org/non-classe/compilation-de-ressources-critiques-sur-la-psychogenealogie/) (2014); [*Psychologie — TP Psychogénéalogie sur France Culture*](https://cortecs.org/superieur/tp-psychogenealogie-sur-france-culture/) (2010).
-- **La Tronche en Biais (*La Menace Théoriste*):** [*Constellations familiales : Imposture à l'université ?*](https://menace-theoriste.fr/constellations-familiales-imposture-a-luniversite/) (15 July 2025); [*Université sous emprise : le cas Fabrice Berna*](https://menace-theoriste.fr/universite-sous-emprise-le-cas-fabrice-berna/) (28 September 2025).
-- **Méta de Choc:** Élisabeth Feytit, [*Psychogénéalogie et constellations familiales*](https://metadechoc.fr/podcast/psychogenealogie-et-constellations-familiales) (February 2024).
-- **UNADFI & Dérives scolaires:** UNADFI, [*Les constellations familiales, une méthode en vogue sous surveillance*](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/les-constellations-familiales-une-methode-en-vogue-sous-surveillance), [*La psychogénéalogie, une pseudo-science adoubée*](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/la-psychogenealogie-une-pseudo-science-adoubee), and [*L'ordre des infirmiers se positionne contre les dérives en santé*](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/lordre-des-infirmiers-se-positionne-contre-les-derives-en-sante/) (10 January 2024); Dérives scolaires, [*Écopsychologie*](https://derives-scolaires.fr/lecopsychologie/) (family constellations section, September 2024).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: no dedicated sheet published to date on `nofakemed.fr`.
+- **AFIS** · FR — [Review of Nicolas Gaillard’s book on apparent coincidences in dates](https://www.afis.org/Les-illusions-de-la-psychogenealogie).
+- **AFIS** · FR — [Epigenetics and psychogenealogy claims](https://www.afis.org/La-psychogenealogie-peut-elle-sortir-de-son-statut-de-pseudo-science-grace-a-l).
+- **Agence Science-Presse** · FR — [A 2015 media case study, the limits of an isolated result](https://www.sciencepresse.qc.ca/actualite/2015/09/17/trauma-transmis-genetiquement).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- AFIS · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique).
+- La Menace Théoriste · FR — [Constellations familiales : Imposture à l'université ?](https://menace-theoriste.fr/constellations-familiales-imposture-a-luniversite/).
+
+**Methods and book reviews**
+
+- CORTECS · FR — [Compilation de ressources critiques sur la psychogénéalogie](https://cortecs.org/non-classe/compilation-de-ressources-critiques-sur-la-psychogenealogie/).
+- CORTECS · FR — [Psychologie — TP Psychogénéalogie sur France Culture](https://cortecs.org/superieur/tp-psychogenealogie-sur-france-culture/).
+
+**Undue influence and marketing**
+
+- UNADFI · FR — [Les constellations familiales, une méthode en vogue sous surveillance](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/les-constellations-familiales-une-methode-en-vogue-sous-surveillance).
+- UNADFI · FR — [La psychogénéalogie, une pseudo-science adoubée](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/la-psychogenealogie-une-pseudo-science-adoubee).

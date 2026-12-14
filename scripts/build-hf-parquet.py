@@ -22,6 +22,8 @@ SCHEMA = pa.schema(
         pa.field("category_label", pa.string(), nullable=True),
         pa.field("evidence_level", pa.string(), nullable=True),
         pa.field("evidence_level_label", pa.string(), nullable=True),
+        pa.field("claim_reviewed", pa.string(), nullable=True),
+        pa.field("evidence_reason", pa.string(), nullable=True),
         pa.field("summary", pa.string(), nullable=False),
         pa.field("keywords", pa.list_(pa.string()), nullable=False),
         pa.field("updated", pa.string(), nullable=False),
@@ -141,6 +143,8 @@ def validate_records(records: list[dict]) -> None:
             "category_label",
             "evidence_level",
             "evidence_level_label",
+            "claim_reviewed",
+            "evidence_reason",
             "nofakemed_url",
         ):
             val = rec[opt_str]

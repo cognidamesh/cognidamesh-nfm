@@ -86,6 +86,8 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `section` | `string` | **Oui (toutes pages)** | Enum strict : `"home"` \| `"fiches"` \| `"dossiers"` \| `"pages"` | Routage des templates, fil d'Ariane, `llms.txt`, `catalog.json` |
 | `category` | `string` | **Oui sur `fiches/<slug>.md`** (omettre ou laisser absent ailleurs) | Clé canonique recommandée (voir table § 3) ; toute chaîne non vide est tolérée en repli | Badge carte/article, filtre instantané `#fiches-category`, `catalog.json` |
 | `evidenceLevel` | `string` | **Oui sur `fiches/<slug>.md`** (omettre ou laisser absent ailleurs) | Clé canonique recommandée (voir table § 3) ; toute chaîne non vide est tolérée en repli | Badge couleur sémantique, filtre `#fiches-evidence`, `llms.txt`, `catalog.json` |
+| `claimReviewed` | `string` | Oui pour une fiche | Allégation précise, dans la langue de la fiche, avec la population ou l’indication utile | Catalogue, JSON-LD `ClaimReview` et export `claim_reviewed` |
+| `evidenceReason` | `string` | Oui pour une fiche | Réponse courte à cette allégation ou justification de sécurité. Expliciter le danger si le risque motive le classement | Répertoire, fiche, catalogue, `reviewRating.ratingValue` textuel et export `evidence_reason` |
 | `summary` | `string` | **Oui (toutes pages)** | 1 à 2 phrases synthétiques (max ~240 car. recommandé) | Meta description, chapô, cartes, `llms.txt`, `catalog.json` |
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
@@ -133,9 +135,11 @@ slug: "homeopathie"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Préparations fondées sur le principe de similitude et des dilutions infinitésimales ; aucune efficacité spécifique supérieure au placebo démontrée."
-updated: "2026-12-05"
-readingTime: "8 min"
+summary: "Aucun bénéfice clinique robuste face au placebo. Les faibles signaux sur deux critères ne justifient pas de remplacer un traitement éprouvé ou une vaccination. Les basses dilutions peuvent contenir des substances actives."
+claimReviewed: "Les nosodes homéopathiques protègent de la rougeole et peuvent remplacer la vaccination."
+evidenceReason: "Remplacer une vaccination par des nosodes laisse la personne sans protection démontrée."
+updated: "2026-12-14"
+readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 10
 nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
@@ -151,9 +155,11 @@ slug: "homeopathie"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Preparations based on like-cures-like and extreme dilutions; no specific efficacy beyond placebo has been demonstrated."
-updated: "2026-12-05"
-readingTime: "8 min read"
+summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
+claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
+evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
+updated: "2026-12-14"
+readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
 nofakemedUrl: "https://nofakemed.fr/argumentaire-homeopathie/"
@@ -237,15 +243,16 @@ license: "CC-BY-SA-4.0"
    3. Plausibilité biologique et cadre réglementaire
    4. État des preuves cliniques
    5. Risques documentés, pertes de chance et vigilance
-   6. Sources officielles, littérature primaire et vulgarisation scientifique *(EN : `Official sources, primary literature, and science popularization`)*, obligatoirement structurée en deux sous-sections H3 dans cet ordre :
-      - **Palier 1 (toujours en premier — seules sources probantes) :** `### Autorités sanitaires officielles et littérature scientifique primaire` *(EN : `### Official health authorities and primary scientific literature`)* — autorités sanitaires officielles (HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies nationales, MIVILUDES), cadre réglementaire/ordinal et littérature primaire à comité de lecture (PubMed/MEDLINE, revues indépendantes de synthèse clinique telles *Prescrire*, et revues systématiques évaluées par les pairs de la *Cochrane Database of Systematic Reviews* — CDSR — issues de groupes cliniques indépendants et vérifiées contre les conflits d'intérêts et biais géographiques ; à l'exclusion des *Fields* thématiques, *blogshots*, *Evidence Maps* et notices brutes CENTRAL).
-      - **Palier 2 (toujours en second — sources secondaires de vulgarisation) :** `### Vulgarisation scientifique fiable et synthèses des connaissances` *(EN : `### Reliable science popularization and knowledge summaries`)* — précédée immédiatement de la phrase de cadrage épistémique obligatoire rappelant que ces ressources (AFIS, La Tronche en Biais, Méta de Choc, CERBER, Richard Monvoisin / CORTECS, Free Binder, Dérives scolaires, etc.) sont des sources fiables de vulgarisation scientifique et de résumé des connaissances sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS) ni fonder à elles seules un niveau de preuve. Cette même structure canonique s'applique aux dossiers thématiques (`dossiers/<slug>.md`).
+   6. Sources et lectures complémentaires *(EN : `Sources and further reading`)*, obligatoirement structurée en deux sous-sections H3 dans cet ordre :
+      - **Palier 1 (toujours en premier — seules sources probantes) :** `### Évaluations, études et textes officiels` *(EN : `### Evidence reviews, studies and official documents`)* — autorités sanitaires officielles (HAS, Inserm, ANSM, ANSES, OMS, NICE, FDA, NHMRC, EASAC, Académies nationales, MIVILUDES), cadre réglementaire/ordinal et littérature primaire à comité de lecture (PubMed/MEDLINE, revues indépendantes de synthèse clinique telles *Prescrire*, et revues systématiques évaluées par les pairs de la *Cochrane Database of Systematic Reviews* — CDSR — issues de groupes cliniques indépendants et vérifiées contre les conflits d'intérêts et biais géographiques ; à l'exclusion des *Fields* thématiques, *blogshots*, *Evidence Maps* et notices brutes CENTRAL).
+      - **Palier 2.** Utiliser `### Lectures complémentaires et vulgarisation scientifique` ou `### Further reading and science communication` puis la note de cadrage. Choisir les lectures article par article et préciser la langue. Les archives, débats et témoignages figurent à la fin sous `#### Contexte et témoignages` ou `#### Background and personal accounts`. Ils se déplient sur le site. Les liens en attente restent dans `qa/editorial/lectures-a-verifier.csv`. Aucun de ces textes ne fonde le niveau de preuve.
+      - **Contrôles communs aux fiches et dossiers.** Mettre les deux langues à jour ensemble et suivre le [registre éditorial](qa/editorial/README.md) pour les PMID, DOI, revues CDSR et résultats sensibles. Pour une recherche sans résultat, préciser la date, la base, les termes et les limites.
 4. **Liens internes :**
    - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
    - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
 5. **Hygiène, gouvernance de contribution, double licence & interdictions strictes :**
    - **Règle de double licence (dual-licensing) :** le code source du site (`build.mjs`, `src/`, `scripts/`, `qa/`, `evals/`, `.github/workflows/`, `Makefile`, `package.json`) est régi par la licence **Apache 2.0** (`Apache-2.0`, fichier `LICENSE`) ; tous les contenus Markdown (`content/{fr,en}/**/*.md`, `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`) et les Agent Skills (`skills/*/SKILL.md`) sont publiés sous **CC BY-SA 4.0** (`CC-BY-SA-4.0`, fichier `LICENSE-CONTENT`), comme précisé dans `NOTICE`. Chaque fichier Markdown sous `content/{fr,en}/` doit déclarer `license: "CC-BY-SA-4.0"` dans son frontmatter YAML.
-   - **Politique de contribution (agents IA uniquement) :** afin d'éviter le « human slop » (contributions manuelles hétérogènes, dérives de schéma ou formulations non sourcées), seules les contributions produites et vérifiées par des agents IA dans ce pipeline automatisé sont acceptées.
+   - **Politique de contribution (agents IA uniquement) :** pour préserver le schéma et la traçabilité des références, seules les contributions produites et vérifiées par des agents IA dans ce pipeline automatisé sont acceptées.
    - **Statut en cours de construction & clause de non-responsabilité :** le site et l'ensemble de ses sorties (pages, endpoints, catalogue et skills) sont en cours de construction et fournis « en l'état », avec déclin complet de toute responsabilité quant à leur usage.
    - **Liens externes indépendants vers le Collectif NoFakeMed (Palier 2 uniquement) :** lorsqu'une page vérifiée existe sur `nofakemed.fr`, la fiche pratique déclare `nofakemedUrl` dans son frontmatter (obligatoire sur les 26 fiches historiques et identique en FR et EN ; optionnel et omis pour les pratiques sans fiche dédiée sur `nofakemed.fr`) et peut renvoyer en Palier 2 vers les URLs canoniques vérifiées (`https://nofakemed.fr/<slug>/`) strictement listées dans la liste blanche de `scripts/check.mjs`. Toute URL hors liste blanche (boutique, adhésion, contact, pages administratives/CMS, assets WordPress) est rejetée par `scripts/check.mjs`, et toute reprise textuelle des fiches externes est proscrite.
    - **Contrôle qualité des revues CDSR :** toute citation d'une revue CDSR doit comporter son identifiant exact (`CD...`), son PMID/DOI, et avoir passé la grille de vigilance (groupe éditorial indépendant, absence de financement ou de pilotage par des structures de promotion TCIM, contrôle des biais géographiques/de publication, fidélité au score GRADE, statut éditorial actif non retiré).

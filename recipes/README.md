@@ -1,6 +1,6 @@
 # Guides pratiques Cognidamesh-NFM (`recipes/`)
 
-Ce dossier rassemble des **guides Markdown pas-à-pas accompagnés de prompts prêts à copier-coller** pour installer et utiliser les trois Agent Skills **Cognidamesh-NFM** (`v1.4.0`).
+Ce dossier rassemble des **guides Markdown pas-à-pas accompagnés de prompts prêts à copier-coller** pour installer et utiliser les trois Agent Skills **Cognidamesh-NFM** (`v1.6.0`).
 
 > **Statut du projet, clause de non-responsabilité et politique de contribution**
 > - **Site web en cours de construction :** le catalogue et les fiches évoluent en continu ; aucune exhaustivité n'est garantie.
@@ -31,7 +31,7 @@ Les trois skills suivent le format standard **`SKILL.md`** avec frontmatter YAML
 
 ---
 
-## Installation rapide des 3 skills (`v1.4.0`)
+## Installation rapide des 3 skills (`v1.6.0`)
 
 Copiez-collez ce prompt dans votre agent pour installer les trois skills via `npx skills add cognidamesh/cognidamesh-nfm` (avec repli manuel vers `AGENTS.md` et contrôle SHA-256 sur `skills/index.json` si `npx` n'est pas disponible) :
 
@@ -63,7 +63,7 @@ Pour la commande shell complète (vérification de liens symboliques et contrôl
 
 | Guide | Skill(s) ciblé(s) | Cas d'usage couvert | Durée estimée |
 |---|---|---|---|
-| [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md) | Les 3 skills (`v1.4.0`) | Installation avec ou sans shell, test `/api/catalog.fr.json` + chargement d'une fiche `index.md` | 5 min |
+| [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md) | Les 3 skills (`v1.6.0`) | Installation avec ou sans shell, test `/api/catalog.fr.json` + chargement d'une fiche `index.md` | 5 min |
 | [02 — Consulter une fiche nuancée par indication](02-lookup-fiche-pratique-nuancee.md) | `cognidamesh-nfm-lookup` | EMDR (TSPT vs hors-TSPT), acupuncture vs homéopathie, variantes FR/EN, séparation Palier 1 / Palier 2 et `nofakemedUrl` | 8 min |
 | [03 — Vérifier ou démonter une allégation virale](03-debunk-allegation-reseaux-sociaux.md) | `cognidamesh-nfm-debunk` | Promesses sur les réseaux sociaux (fleurs de Bach, Beljanski) et objection « c'est au moins un placebo » | 10 min |
 | [04 — Contrôle périnatal (grossesse et nourrisson)](04-perinatal-check-grossesse-nourrisson.md) | `cognidamesh-nfm-perinatal-check` | Collier d'ambre, huiles essentielles, frénotomies abusives, laits végétaux, plus la porte d'urgence médicale (Étape 0) | 10 min |

@@ -4,8 +4,10 @@ slug: "auriculotherapie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Stimulation de points du pavillon de l'oreille selon l'hypothèse d'un « fœtus inversé » : inefficace dans les addictions et insuffisamment étayée dans la douleur ou l'anxiété."
-updated: "2026-12-12"
+summary: "Certaines stimulations de l’oreille peuvent réduire l’anxiété avant une opération. Les données ne valident ni la carte de Nogier ni une aide durable au sevrage tabagique."
+claimReviewed: "Le choix des points selon la carte de Nogier permet de soulager spécifiquement les douleurs chroniques."
+evidenceReason: "Le soulagement de la douleur lié au choix précis des points reste à démontrer."
+updated: "2026-12-14"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -19,14 +21,16 @@ Selon la grille [Cognidamesh-NFM](/fr/methodologie/), l'auriculothérapie relèv
 
 | Indication ou allégation | Niveau de preuve | Synthèse clinique |
 |---|---|---|
-| Sevrage tabagique et addictions | Absence de preuve ou réfutation | L'Inserm (2013) conclut à des essais globalement négatifs ou impossibles à interpréter favorablement. |
-| Anxiété préopératoire et douleur peropératoire en complément | Absence de preuve d'efficacité spécifique | Quelques petits essais préliminaires positifs relevés par l'Inserm (2013), trop fragiles méthodologiquement pour établir une efficacité propre. |
+| Sevrage tabagique | Données incertaines à long terme | Résultats encourageants pour certaines techniques, dont l’acupression. La persistance de l’abstinence et l’équivalence aux aides validées restent à établir. |
+| Dépendance à la cocaïne | Absence de preuve d’efficacité spécifique | Les essais sur l’acupuncture auriculaire ne montrent pas d’avantage fiable sur une simulation ou l’absence de traitement. |
+| Anxiété avant une opération | Certitude modérée pour le score à court terme | Scores plus faibles qu’après stimulation simulée, avec des résultats très variables entre essais. |
+| Douleur pendant une opération | Preuves limitées | Des essais suggèrent un bénéfice d’appoint sans valider le choix précis des points. |
 | Troubles fonctionnels, allergies, pathologies chroniques | Absence de preuve d'efficacité spécifique | Données cliniques insuffisantes et absence de validation indépendante des cartes réflexes. |
 
 Le bilan des connaissances se structure ainsi :
 
-- **Ce qui est établi :** L'Inserm (2013) conclut que l'auriculothérapie n'a pas démontré d'efficacité dans le traitement des addictions, que la majorité des essais disponibles souffrent de limites méthodologiques importantes et que son rationnel physiologique reste faiblement étayé.
-- **Inférences prudentes :** Les rares signaux favorables rapportés en contexte péri-opératoire s'expliquent vraisemblablement par des défauts d'aveuglement, les attentes des patients ou une contre-stimulation locale non spécifique sans lien avec la carte auriculaire.
+- **Résultats observés.** L’Inserm (2013) ne trouvait pas de preuve convaincante dans les addictions. Les synthèses ultérieures distinguent les substances, les modes de stimulation et la durée du suivi.
+- **Interprétation.** La stimulation sensorielle, les attentes et les conditions d’aveuglement peuvent influencer le ressenti. La part de chaque facteur reste difficile à isoler.
 - **Ce qui reste inconnu :** L'existence d'une efficacité spécifique et reproductible liée au choix précis d'un point auriculaire comparé à des points neutres dans des essais multicentriques en double aveugle rigoureux.
 
 > *Mention informative : cette fiche résume l'état des données scientifiques publiées à titre purement informatif. Elle ne remplace ni un avis médical personnalisé ni un diagnostic clinique.*
@@ -49,7 +53,13 @@ En France, la pose d'aiguilles relève juridiquement de l'exercice médical ou d
 
 L'évaluation de référence en langue française reste l'expertise réalisée par l'Inserm en 2013 à la demande du ministère chargé de la Santé. L'analyse portait sur une quarantaine d'essais contrôlés randomisés publiés jusqu'alors dans les domaines de la douleur, de l'anxiété et des addictions.
 
-Les résultats sur le sevrage tabagique et les dépendances sont nets : les études disponibles montrent soit une absence d'efficacité supérieure au placebo, soit des protocoles trop défaillants pour conclure. Dans la dépendance à la cocaïne (7 essais, 1 433 participants), la revue Cochrane indépendante de **Gates, Smith et Foxcroft (2006, `CD005192.pub2`, `PMID 16437523`)** ne retrouve aucune preuve d'efficacité de l'acupuncture auriculaire face au simulacre ou à l'absence d'intervention. Une revue systématique plus récente sur les addictions (**Lee, 2022, `PMID 35179436`**, 36 essais) confirme que la quasi-totalité des travaux reste exposée à un risque de biais modéré à élevé, seuls 4 essais sur 36 (`11,1 %`) présentant une qualité méthodologique satisfaisante. Sur les autres indications, l'Inserm relève que la grande majorité des essais souffrent de biais majeurs : effectifs réduits, absence d'aveuglement du praticien, hétérogénéité des points piqués et difficultés à concevoir un groupe contrôle crédible. Dès 1984, un essai contrôlé croisé portant sur 36 patients souffrant de douleurs chroniques (**Melzack & Katz, *JAMA*, `PMID 6363735`**) ne relevait aucune supériorité des points auriculaires théoriques face à des points témoins ou à l'absence de stimulation. Trois études suggèrent un effet d'appoint dans la douleur peropératoire et trois autres dans l'anxiété préopératoire, mais cet ensemble préliminaire reste trop mince et trop fragile pour valider l'efficacité clinique de la discipline ou la spécificité de ses points.
+**Tabac.** En 2024, l’OMS (§ 3.6) jugeait les données insuffisantes pour recommander ou déconseiller les approches complémentaires et préconisait de maintenir les aides éprouvées. La méta-analyse en réseau de Ou et coll. (2026, 36 essais, 3 608 personnes, 14 interventions) rapporte des taux d’arrêt plus élevés avec l’acupression auriculaire qu’avec un placebo ou une intervention minimale. La plupart des comparaisons sont indirectes. Une réduction du nombre de cigarettes diffère d’une abstinence durable. L’absence de différence significative avec les médicaments ne prouve pas l’équivalence.
+
+**Autres dépendances.** Pour la cocaïne, Gates, Smith et Foxcroft (2006, `CD005192.pub2`, `PMID 16437523`, 7 essais, 1 433 participants) n’ont pas établi d’avantage de l’acupuncture auriculaire face à une simulation ou à l’absence d’intervention. Toutes addictions confondues, Lee (2022, `PMID 35179436`) juge satisfaisante la qualité de 4 essais sur 36.
+
+**Anxiété avant une opération.** Usichenko et coll. (2022) ont réuni 15 essais, dont 8 comparaient la stimulation auriculaire à une simulation chez 701 personnes. L’anxiété était plus faible après stimulation (différence moyenne standardisée de −0,72, IC à 95 % de −1,09 à −0,36, certitude modérée). Les effets variaient fortement entre les essais (I² de 80 %). La spécificité de la cartographie de Nogier reste à démontrer.
+
+**Douleur.** L’Inserm relevait trois essais suggérant un bénéfice d’appoint pendant une opération. Pour la douleur chronique, l’essai croisé de Melzack et Katz (1984, `PMID 6363735`, 36 personnes) n’a pas montré d’avantage des points théoriques sur les points témoins ou l’absence de stimulation.
 
 Des travaux plus anciens fréquemment cités par les défenseurs de la méthode — tel l'essai monocentrique sur les douleurs neuropathiques cancéreuses publié par **Alimi et al. (2003, *J Clin Oncol*, `PMID 14615440`, `n = 90`)**, invoqué pour une baisse de `36 %` de la douleur contre `2 %` sous placebo — présentent des limites d'inclusion, de randomisation et d'aveuglement relevées par l'expertise Inserm (2013) ainsi que par des analyses méthodologiques critiques vulgarisées dans *Science et pseudo-sciences* (AFIS), et n'ont pas fait l'objet d'une réplication multicentrique indépendante.
 
@@ -65,11 +75,16 @@ Plusieurs points doivent inciter à la prudence :
 - L'association de la technique à des bilans du pouls, des « fréquences électromagnétiques » ou des appareils de détection énergétique non validés ;
 - La promesse d'un arrêt définitif du tabac ou du traitement de maladies chroniques en une ou deux séances.
 
-## 6. Sources officielles, littérature primaire et vulgarisation scientifique
+## 6. Sources et lectures complémentaires
 
-### Autorités sanitaires officielles et littérature scientifique primaire
+### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l’éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **Inserm (2013)** — [*Évaluation de l'efficacité de la pratique de l'auriculothérapie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lauriculotherapie-2013/) (rapport thématique complet disponible sur la page officielle de l'Inserm).
+- **Usichenko et al. (2022)** — [Auricular stimulation for preoperative anxiety, PMID `34781116`](https://pubmed.ncbi.nlm.nih.gov/34781116/).
+- **WHO (2024)** — [Clinical treatment guideline for tobacco cessation in adults, § 3.6](https://www.ncbi.nlm.nih.gov/books/NBK604665/).
+- **Ou et al. (2026)** — [Efficacy of auricular therapy for smoking cessation, PMID `42964821`](https://pubmed.ncbi.nlm.nih.gov/42964821/).
 - **Organisation mondiale de la santé (OMS/WHO) (1991)** — [*Report on the Working Group on Auricular Acupuncture Nomenclature, Lyon, France, 28–30 November 1990 (WHO/TRM/91.2)*](https://iris.who.int/handle/10665/60870).
 - **Gates S, Smith LA, Foxcroft DR (2006)** — *Auricular acupuncture for cocaine dependence*, *Cochrane Database Syst Rev*, `CD005192.pub2`, DOI : [`10.1002/14651858.CD005192.pub2`](https://doi.org/10.1002/14651858.CD005192.pub2) ([PMID : `16437523`](https://pubmed.ncbi.nlm.nih.gov/16437523/)).
 - **Melzack R, Katz J (1984)** — *Auriculotherapy fails to relieve chronic pain. A controlled crossover study*, *JAMA*, 251(8):1041-1043 ([PMID : `6363735`](https://pubmed.ncbi.nlm.nih.gov/6363735/)).
@@ -77,12 +92,19 @@ Plusieurs points doivent inciter à la prudence :
 - **Tan JY, Molassiotis A, Wang T, Suen LK (2014)** — *Adverse events of auricular therapy: a systematic review*, *Evid Based Complement Alternat Med*, 2014:506758, DOI : [`10.1155/2014/506758`](https://doi.org/10.1155/2014/506758) ([PMID : `25435890`](https://pubmed.ncbi.nlm.nih.gov/25435890/)).
 - **Lee EJ (2022)** — *Effects of auriculotherapy on addiction: a systematic review*, *J Addict Dis*, 40(3):415-427, DOI : [`10.1080/10550887.2021.2016011`](https://doi.org/10.1080/10550887.2021.2016011) ([PMID : `35179436`](https://pubmed.ncbi.nlm.nih.gov/35179436/)).
 
-### Vulgarisation scientifique fiable et synthèses des connaissances
+### Lectures complémentaires et vulgarisation scientifique
 
-*Les ressources ci-dessous sont des sources fiables de vulgarisation scientifique, de résumé des connaissances et d'analyse critique. Elles apportent un éclairage pédagogique et contextuel sans disposer du même niveau d'autorité probante que les autorités sanitaires officielles (telles que la HAS, l'Inserm, l'ANSM, l'ANSES, l'OMS ou la MIVILUDES) ni que la littérature scientifique primaire à comité de lecture, et ne fondent jamais à elles seules le niveau de preuve de cette synthèse.*
+*Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **AFIS (*Science et pseudo-sciences*)** : [*Vrai et faux placebo*](https://www.afis.org/Vrai-et-faux-placebo) (2005, analyse critique de l'essai Alimi) ; Gilbert Lagrue, [*Sevrage tabagique et pseudo-sciences*](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences) (2004) ; [*Ésotérisme et New Age au « congrès mondial de l'hypnose » à Paris*](https://www.afis.org/Esoterisme-et-New-Age-au-congres-mondial-de-l-hypnose-a-Paris) (2015).
-- **La Tronche en Biais** : Acermendax, [*Médecines complémentaires à l'Université : une conférence en pleine dérive*](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/) (2025).
-- **Richard Monvoisin / CORTECS** : Richard Monvoisin, [*Nadia Volf : mon oreille saigne à distance*](https://www.monvoisin.xyz/nadia-volf-mon-oreille-saigne-a-distance/) (2024).
-- **Collectif NoFakeMed** *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* : [Fiche correspondante sur nofakemed.fr](https://nofakemed.fr/auriculotherapie/)
-- *Note documentaire :* aucune ressource dédiée spécifiquement à l'auriculothérapie n'a été recensée à ce jour sur Méta de Choc ni sur Le Cercle du bien-être rationnel (CERBER).
+- **AFIS** · FR — [L’essai Alimi et le choix d’un témoin](https://www.afis.org/Vrai-et-faux-placebo).
+- **AFIS** · FR — [Histoire des promesses de sevrage tabagique](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/auriculotherapie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l’efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- La Menace Théoriste · FR — [Médecines complémentaires à l'Université : une conférence en pleine dérive](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/).
+- Richard Monvoisin · FR — [Nadia Volf : mon oreille saigne à distance](https://www.monvoisin.xyz/nadia-volf-mon-oreille-saigne-a-distance/).

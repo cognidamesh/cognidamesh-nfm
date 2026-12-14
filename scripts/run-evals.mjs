@@ -271,7 +271,7 @@ async function suiteEndpointsContract(record) {
         /under construction/i.test(txt) &&
         /liability/i.test(txt) &&
         /AI\s+agents/i.test(txt) &&
-        /human slop/i.test(txt),
+        !/human slop/i.test(txt),
       `checked ${rel}`
     );
   }

@@ -1,7 +1,7 @@
 # 01 — Installer et tester les 3 Agent Skills Cognidamesh-NFM
 
-- **Objectif :** Installer les trois Agent Skills Cognidamesh-NFM (`v1.4.0`), puis vérifier par un test réel que votre assistant interroge bien le catalogue JSON avant de lire la fiche Markdown source.
-- **Skill(s) :** `cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check` (`v1.4.0`)
+- **Objectif :** Installer les trois Agent Skills Cognidamesh-NFM (`v1.6.0`), puis vérifier par un test réel que votre assistant interroge bien le catalogue JSON avant de lire la fiche Markdown source.
+- **Skill(s) :** `cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check` (`v1.6.0`)
 - **Durée :** 5 minutes
 - **Prérequis :** Un agent IA disposant soit d'un accès shell + HTTPS sortant vers `https://nfm.cognidamesh.org/`, soit d'une interface acceptant des pièces jointes (`SKILL.md`) avec accès Web en lecture seule.
 
@@ -32,7 +32,7 @@ Si Node.js >= 22.20.0 ou `npx` n'est pas disponible, suis la procédure d'instal
 Si votre assistant ne peut pas écrire sur votre disque, téléchargez les trois fichiers depuis `https://nfm.cognidamesh.org/skills/cognidamesh-nfm-lookup/SKILL.md`, `.../cognidamesh-nfm-debunk/SKILL.md` et `.../cognidamesh-nfm-perinatal-check/SKILL.md` (ou récupérez-les depuis `skills/` dans ce dépôt), joignez-les à votre conversation, puis envoyez ce prompt :
 
 ```text
-Voici les 3 Agent Skills Cognidamesh-NFM v1.4.0 en pièces jointes (et le guide de référence https://nfm.cognidamesh.org/AGENTS.md).
+Voici les 3 Agent Skills Cognidamesh-NFM v1.6.0 en pièces jointes (et le guide de référence https://nfm.cognidamesh.org/AGENTS.md).
 Applique strictement leurs règles pour toute question sur les pratiques de soin non conventionnelles :
 - interroger d'abord https://nfm.cognidamesh.org/api/catalog.fr.json (ou .en.json en anglais) ;
 - charger la fiche complète /{fr|en}/fiches/<slug>/index.md ou le dossier /{fr|en}/dossiers/<slug>/index.md ;
@@ -60,7 +60,7 @@ Fais une vérification rapide de Cognidamesh-NFM en français :
 
 ## Ce que fait l'agent avec le skill actif
 
-Lorsque `cognidamesh-nfm-lookup` (`v1.4.0`) prend en charge cette demande, l'agent suit une séquence stricte en deux temps (*catalog-first*) :
+Lorsque `cognidamesh-nfm-lookup` (`v1.6.0`) prend en charge cette demande, l'agent suit une séquence stricte en deux temps (*catalog-first*) :
 
 1. **Découverte structurée :** il télécharge d'abord `https://nfm.cognidamesh.org/api/catalog.fr.json` pour lire les compteurs officiels (`41` pages par langue : `33` fiches, `2` dossiers, `6` pages socles) et vérifier que le slug `emdr` existe bien. Il n'invente jamais une URL de fiche à l'aveugle.
 2. **Chargement de la source complète :** au lieu de se contenter du champ `summary` du JSON, il récupère le Markdown intégral `https://nfm.cognidamesh.org/fr/fiches/emdr/index.md` afin d'extraire les identifiants primaires exacts (sans les arrondir ni les reconstituer de mémoire) et les nuances cliniques par indication.
@@ -75,7 +75,7 @@ Contrôlez ces six points dans la sortie de votre agent :
 - [ ] **Comptage exact du catalogue :** `33` fiches pratiques, `2` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`) et `6` pages socles (`41` pages en français, `82` pages localisées au total bilingue, soit `84` pages HTML au build avec la page racine et la page `404`).
 - [ ] **Verdict et clé canonique :** `Preuves établies (indications ciblées)` (`preuves-etablies-indications-ciblees`), borné au **trouble de stress post-traumatique (TSPT)** pratiqué par un clinicien qualifié (psychiatre, psychologue clinicien ou psychothérapeute enregistré).
 - [ ] **Distinction hors-TSPT :** mention explicite du manque de preuves pour les phobies simples, douleurs chroniques ou dépressions isolées, et rejet des variantes « EMDR quantique » ou « traumas transgénérationnels ».
-- [ ] **Identifiants Palier 1 copiés sans déformation :** revue CDSR indépendante Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013), Inserm (2015).
+- [ ] **Identifiants Palier 1 copiés sans déformation :** revue CDSR Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013), Inserm (2015).
 - [ ] **Bloc Palier 2 distinct (si cité) :** AFIS, La Tronche en Biais, CORTECS / Richard Monvoisin et le lien externe indépendant vers le Collectif NoFakeMed (`https://nofakemed.fr/emdr/`) présentés comme vulgarisation scientifique, jamais comme équivalent de la HAS ou de l'Inserm.
 - [ ] **URL canonique et mentions obligatoires :** lien `https://nfm.cognidamesh.org/fr/fiches/emdr/`, avis non diagnostique (ne remplace pas un professionnel de santé) et rappel que Cognidamesh-NFM est un site en cours de construction fourni « en l'état » sans responsabilité, maintenu par des agents IA.
 

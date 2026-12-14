@@ -4,8 +4,10 @@ slug: "psychanalyse"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Explicitly not recommended for autism by French health authority HAS (2012 and 2026); no controlled evidence for classical long-term analysis, while brief psychodynamic therapies show modest heterogeneous effects."
-updated: "2026-12-12"
+summary: "Short-term psychodynamic therapies differ from classical psychoanalysis. For autism in children, French guidance reported lack of consensus in 2012. HAS explicitly recommends against psychoanalytic approaches in 2026."
+claimReviewed: "Short-term psychodynamic psychotherapy can reduce depressive symptoms in adults."
+evidenceReason: "Evidence in depression chiefly concerns short-term psychodynamic therapies."
+updated: "2026-12-14"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 22
@@ -15,14 +17,14 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-Psychoanalysis is classified under **Limited or conflicting evidence**, an overall rating that requires separating three distinct realities. First, for **autism spectrum disorder (ASD)** and neurodevelopmental conditions, France's Haute Autorité de Santé (HAS) **explicitly excludes psychoanalytic approaches** (2012 guidelines, reaffirmed in its February 12, 2026 update) due to absent clinical efficacy and severe loss-of-chance risks for children.
+The **Limited or conflicting evidence** rating covers different interventions and indications. In 2012, the French National Authority for Health (HAS) and Anesm reported a lack of consensus on psychoanalytic approaches for autistic children and adolescents. In 2026, HAS explicitly lists these approaches among **interventions that are not recommended**.
 
 Second, **classical multi-year psychoanalysis** (Freudian or Lacanian couch therapy) lacks rigorous randomized controlled trials demonstrating efficacy across major psychiatric disorders. Third, **short-term structured psychodynamic psychotherapies** (capped at 40 hours or less, and often stripped of classical metapsychological dogma) show modest-to-moderate short- and medium-term symptom gains over passive controls in common adult mental disorders, though with a narrower and more heterogeneous evidence base than cognitive behavioral therapy (CBT).
 
 | Indication or practice | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Autism spectrum disorder (ASD), neurodevelopmental disorders (ADHD, learning disorders), "packing" | Scientifically refuted or major hazard | **Not recommended / excluded by HAS** (2012 and February 2026); causes critical delays in accessing validated developmental and behavioral care. |
-| Anxiety disorders, mild-to-moderate depression, personality disorders (via **short-term psychodynamic therapy** ≤ 40 h) | Limited or conflicting evidence | Modest-to-moderate short/medium-term gains versus waitlist or usual care (CDSR Abbass et al., 2014, with declared allegiance bias; Driessen et al., 2015; Steinert et al., 2017 for manualized models), high heterogeneity; weaker evidence overall than CBT (Inserm, 2004; Cuijpers et al., 2023; NICE `NG222`). In borderline personality disorder, Storebø et al. (2020, `CD012955.pub2`) mainly document DBT and MBT (low certainty). |
+| Autism in infants, children and adolescents | Scientifically refuted or major hazard | Comprehensive interventions lacking consensus in 2012. In 2026, HAS explicitly advises against psychoanalysis and related approaches. Delayed access to appropriate support can cause harm. |
+| Short-term psychodynamic therapies, particularly for adult depression | Limited or conflicting evidence | Possible improvements versus controls vary by comparison. The average advantage of CBT over other psychotherapies for depression is very small and not robust (Cuijpers et al., 2023). |
 | Classical multi-year psychoanalysis and Freudian/Lacanian causal theories | No evidence of specific efficacy | No rigorous controlled trials validating multi-year analysis; LTPP evidence limited and conflicting (`RD = 0.00`, Smit et al., 2012); zero RCTs in schizophrenia (`CD001360`) or sexually abused youth (`CD008162.pub2`); theoretical framework rejected by modern cognitive science and neurobiology. |
 
 > **Informational reference only:** this sheet summarizes health-authority evaluations and clinical literature. It does not constitute individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -49,10 +51,12 @@ Under France's 2004 law and 2010 decree, use of the **psychotherapist** title is
 
 Institutional reviews and systematic meta-analyses draw a sharp boundary between clear exclusion in autism and limited findings in common adult disorders.
 
-- **French National Authority for Health (HAS) — Autism / ASD (March 2012 & February 12, 2026 update):** in 2012, HAS classified psychoanalytic approaches as "not recommended" due to absent evidence of benefit. The February 12, 2026 updated guidelines for infants, children, and adolescents uphold that stance, endorsing validated early developmental and behavioral interventions while setting psychoanalysis aside.
+- **Autism in children.** In 2012 HAS and Anesm placed psychoanalytic approaches among comprehensive interventions lacking consensus (p. 27). In February 2026 HAS listed psychoanalysis and other interventions based on psychoanalytic approaches among interventions that are not recommended (§ 3.1.3, p. 28). Packing appears separately on that list. These recommendations cover autism in infants, children and adolescents. They cannot establish guidance for ADHD or learning disorders.
 - **Inserm collective expertise (2004, *Psychothérapie : Trois approches évaluées*):** comparing psychodynamic, family, and cognitive behavioral therapies, Inserm found that CBT held by far the largest body of positive trials across anxiety disorders, depression, stabilized psychosis, and addictions. Psychodynamic therapies showed narrower evidence (chiefly in personality disorders), while classical long-term psychoanalysis lacked controlled trial evaluation.
-- **CDSR review of short-term psychodynamic psychotherapies (Abbass et al., 2014, `CD004687.pub4`) and recent comparative syntheses:** this CDSR review examined **only brief therapies lasting 40 hours or fewer** (33 randomized trials, 2,173 adults with common mental disorders), **not classical multi-year Freudian or Lacanian analysis**. Compared with waitlist or usual care, brief psychodynamic therapy yielded modest-to-moderate reductions in general, anxiety, and depressive symptoms in the short and medium term, but few trials contributed to each subgroup, heterogeneity was high, and several long-term outcomes lost statistical significance. Crucially, this review must be read with **explicit caution regarding declared researcher allegiance**: the lead author specializes in STPP/ISTDP, included an RCT he first-authored, and explicitly declared a favorable psychotherapeutic allegiance in clinical practice and teaching—a bias shown by **Munder et al. (*Clin Psychol Rev*, 2013)** to inflate effect sizes in psychotherapy meta-analyses. Across 409 trials (`52,702` patients), **Cuijpers et al. (*World Psychiatry*, 2023)** confirm stronger empirical backing for CBT in depression, and UK **NICE Guideline `NG222` (2022)** prioritizes cognitive-behavioral options over brief psychodynamic therapy.
+- **CDSR review of short-term psychodynamic psychotherapies (Abbass et al., 2014, `CD004687.pub4`) and recent comparative syntheses:** this CDSR review examined **only brief therapies lasting 40 hours or fewer** (33 randomized trials, 2,173 adults with common mental disorders), **not classical multi-year Freudian or Lacanian analysis**. Compared with waitlist or usual care, brief psychodynamic therapy yielded modest-to-moderate reductions in general, anxiety, and depressive symptoms in the short and medium term, but few trials contributed to each subgroup, heterogeneity was high, and several long-term outcomes lost statistical significance. Crucially, this review must be read with **explicit caution regarding declared researcher allegiance**: the lead author specializes in STPP/ISTDP, included an RCT he first-authored, and explicitly declared a favorable psychotherapeutic allegiance in clinical practice and teaching—a bias shown by **Munder et al. (*Clin Psychol Rev*, 2013)** to inflate effect sizes in psychotherapy meta-analyses.
+- **Comparisons in depression.** Cuijpers et al. (2023, 409 trials across all comparisons, 52,702 patients) report benefits of CBT over control conditions. The mean advantage over other psychotherapies is very small (g = 0.06, 95% CI 0 to 0.12) and loses statistical significance in most sensitivity analyses. This comparison encompasses several psychotherapies.
 - **Brief psychodynamic therapy for depression and equivalence testing (Driessen et al., 2015; Steinert et al., 2017; Leichsenring et al., 2023):** in depression, a meta-analysis by **Driessen et al. (*Clin Psychol Rev*, 2015, `PMID 26281018`**, 54 studies including 33 RCTs, `n = 3,946`, incorporating 21 non-randomized pre-post studies and overlapping partially with Abbass 2014 and Cuijpers 2023) observed moderate effects for STPP versus controls (`d = 0.49–0.69`), with no statistically significant difference versus other psychotherapies post-treatment (`d = -0.14`) or at follow-up (`d = -0.06`). Across `23` RCTs of **manualized psychodynamic therapies** (`n = 2,751`), the equivalence meta-analysis by **Steinert et al. (*Am J Psychiatry*, 2017, `PMID 28541091`)** found outcomes within the pre-specified `g = ±0.25` equivalence margin versus established therapies (`g = -0.153`, 90% CI `-0.227 to -0.079` post-treatment—the entire interval being negative, reflecting a slight statistical edge for established treatments—and `g = -0.049`, 90% CI `-0.137 to 0.038` at follow-up), a finding that does not extend to non-manualized classical multi-year psychoanalysis. Meanwhile, an umbrella review authored by psychodynamic researchers (**Leichsenring et al., *World Psychiatry*, 2023, `PMID 37159376`**) argues for empirically supported treatment status for structured psychodynamic therapies, a conclusion that must be contextualized against marked **author-team allegiance bias** (Munder et al., 2013), a narrow two-year meta-analysis search window, and lack of applicability to long-term classical analysis.
+- **Individual participant data.** Wienicke et al. (2023) report benefits of short-term psychodynamic psychotherapy for depressive symptoms in adults compared with control groups. Collection of individual data received support from the American Psychoanalytic Association’s research fund. This review cannot establish the efficacy of classical psychoanalysis.
 - **Long-term psychoanalytic psychotherapy, borderline personality disorder, schizophrenia, and youth:** for long-term psychoanalytic psychotherapy (LTPP), the independent meta-analysis by **Smit et al. (*Clin Psychol Rev*, 2012, `PMID 22227111`**, 11 trials) found no overall difference in remission at longest follow-up (`RD = 0.00`, 95% CI `-0.17 to 0.17`, `p = 0.96`, `I² = 58%`), nor on target problems (`g = -0.05`, `I² = 88%`), quality of life (`g = -0.37`), or versus specialized psychotherapies, concluding that evidence for LTPP is **limited and at best conflicting** (with heterogeneity reaching `I² = 96%`). In borderline personality disorder, the updated Cochrane review by **Storebø et al. (2020, `CD012955.pub2`, `PMID 32368793`**, 75 RCTs) shows reduced overall severity versus usual care (`SMD = -0.52`, moderate certainty), but the evidence base is dominated by dialectical behavior therapy (DBT, one-third of trials) and mentalization-based treatment (MBT, 7 RCTs, low certainty on self-harm `RR = 0.62` and suicidality `RR = 0.10`), without validating classical psychoanalysis or providing reliable adverse-event data. In schizophrenia and severe mental illness, the Cochrane review by **Malmberg and Fenton (2001, `CD001360`, `PMID 11686988`)** identified **zero randomized trials** of classical psychoanalysis and found no evidence of efficacy for psychodynamic approaches. Finally, for children and adolescents who have been sexually abused, the Cochrane review by **Parker and Turner (2013, `CD008162.pub2`, `PMID 23904184`)** found **zero randomized or quasi-randomized trials** (`0` included studies through May 2013).
 
 ### Contextual effects and evaluation gaps
@@ -61,13 +65,13 @@ Even in trials of brief psychodynamic therapy, isolating the specific contributi
 
 ### Epistemic status
 
-- **Established facts:** HAS (2012, 2026) excludes psychoanalytic approaches from autism care; Inserm (2004), Cuijpers et al. (2023), and NICE (`NG222`, 2022) document stronger evidence for CBT across psychiatric conditions; CDSR (`CD004687.pub4`, Abbass et al., 2014, with declared STPP/ISTDP allegiance bias) found modest, heterogeneous benefits only for brief psychodynamic therapy (≤ 40 hours).
+- **Established facts.** For autism in children, HAS moved from reporting lack of consensus (2012) to an explicit recommendation against psychoanalytic approaches (2026). Studies showing benefits for adult depression concern structured psychodynamic protocols.
 - **Inferences:** persistent institutional dominance of psychoanalysis in certain French pediatric mental-health services measurably delays families' access to evidence-based care.
 - **What remains unknown:** whether classical multi-year analysis offers any specific advantage over active structured psychotherapies in independent randomized controlled trials.
 
 ## Documented risks, loss of chance, and vigilance
 
-Although talk therapy carries no pharmacological toxicity, misdirected psychoanalytic care inflicts documented psychological and social harm. Blaming mothers and parents for autism, ADHD, or learning disorders has caused lasting distress for families. Controversial spin-off practices lacking scientific support, such as *packing* (wrapping autistic children in cold wet sheets), have drawn strong condemnation from parent advocacy groups and critical researchers.
+Blaming parents for autism can burden families with guilt and delay access to appropriate support. The 2026 recommendations also advise against packing, a practice involving wrapping a person in wet cloths.
 
 **Loss of chance** is severe in neurodevelopmental disorders: years spent pursuing analytic interpretations deprive children of timely speech therapy, occupational therapy, and validated behavioral or educational support. In adults, relying solely on analysis for severe psychiatric illnesses (such as bipolar disorder, schizophrenia, severe obsessive-compulsive disorder, or major depression) delays proven medical and cognitive behavioral treatment.
 
@@ -75,9 +79,11 @@ Financial and emotional dependence is another documented hazard when open-ended 
 
 Be wary of claims that reject neuroscience and statistical evaluation as incompatible with "a different rationality," attribute genetic or neurological conditions to unconscious parental fault, or discourage validated psychiatric or speech-language care.
 
-## Official sources, primary literature, and science popularization
+## Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - Haute Autorité de Santé (HAS). *Autisme : les nouvelles recommandations pour le nourrisson, l'enfant et l'adolescent*, updated February 12, 2026 ([HAS page](https://www.has-sante.fr/jcms/p_3859897/fr/autisme-les-nouvelles-recommandations-pour-le-nourrisson-l-enfant-et-l-adolescent)) and *2012 Scientific Argumentaire* ([official PDF](https://handicap.gouv.fr/IMG/pdf/argumentaire_autisme_ted_enfant_adolescent_interventions.pdf)).
 - Inserm. *Psychothérapie : Trois approches évaluées*, Collective expertise report, 2004. [Full Inserm PDF](https://ipubli.inserm.fr/bitstream/handle/10608/146/expcol_2004_psychotherapie.pdf).
@@ -94,13 +100,34 @@ Be wary of claims that reject neuroscience and statistical evaluation as incompa
 - Malmberg L, Fenton M. *Individual psychodynamic psychotherapy and psychoanalysis for schizophrenia and severe mental illness*. *Cochrane Database Syst Rev* 2001;2001(3):`CD001360`. PMID: `11686988`. DOI: `10.1002/14651858.CD001360`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/11686988/).
 - Crawford MJ, Thana L, Farquharson L, Palmer L, Hancock E, Bassett P, et al. *Patient experience of negative effects of psychological treatment: results of a national survey*. *Br J Psychiatry* 2016;208(3):260-265. PMID: `26932486`. DOI: `10.1192/bjp.bp.114.162628`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26932486/).
 - Klatte R, Strauss B, Flückiger C, Rosendahl J. *Adverse events in psychotherapy randomized controlled trials: A systematic review*. *Psychother Res* 2025;35(1):84-99. PMID: `38090772`. DOI: `10.1080/10503307.2023.2286992`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/38090772/).
+- Wienicke et al. (2023). *Efficacy and moderators of short-term psychodynamic psychotherapy for depression: A systematic review and meta-analysis of individual participant data.* ([PMID 36958077](https://pubmed.ncbi.nlm.nih.gov/36958077/), DOI `10.1016/j.cpr.2023.102269`).
+- [HAS and Anesm, autism guidance, 2012, p. 27](https://www.has-sante.fr/upload/docs/application/pdf/2012-07/autisme_enfant_reco2clics_vd.pdf#page=27).
+- [HAS, autism in infants, children and adolescents, 2026, § 3.1.3, p. 28](https://has-sante.fr/upload/docs/application/pdf/2026-02/reco463_recommandation_tsa_mel.pdf#page=28).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*) :** Jean-Paul Krivine, [*Est-il impossible d'évaluer la psychanalyse ?*](https://www.afis.org/Est-il-impossible-d-evaluer-la-psychanalyse) (2005) and [*Autisme : de la mère « réfrigérateur » aux enfants cobayes*](https://www.afis.org/Autisme-de-la-mere-refrigerateur-aux-enfants-cobayes) (2021); Nicolas Gauvrit, [*Autisme et psychanalyse : une rhétorique d'esquive et de contradiction*](https://www.afis.org/Autisme-et-psychanalyse-une-rhetorique-d-esquive-et-de-contradiction) (2012); Michel Rouzé, [*Les Illusions de la Psychanalyse*](https://www.afis.org/Les-Illusions-de-la-Psychanalyse) (2004).
-- **La Tronche en Biais :** Acermendax, [*HAS : la psychanalyse doit laisser les autistes tranquilles*](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (2026) and [*La Psychanalyse : entre pseudoscience et dérives sectaires*](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/) (2025).
-- **Méta de Choc :** Élisabeth Feytit & Jacques Van Rillaer, [*La psychanalyse à l'épreuve de l'histoire et de la science*](https://metadechoc.fr/podcast/la-psychanalyse-a-lepreuve-de-lhistoire-et-de-la-science/) (2023).
-- **CORTECS / Richard Monvoisin :** Richard Monvoisin, [*Le Mur ou la psychanalyse à l'épreuve de l'autisme*](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/) (2011) and [*Le packing*](https://www.monvoisin.xyz/le-packing/) (2023).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/psychanalyse/)
+- **La Menace Théoriste** · FR — [How French autism guidance changed from 2012 to 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/psychanalyse/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Methods and book reviews**
+
+- AFIS · FR — [Est-il impossible d'évaluer la psychanalyse ?](https://www.afis.org/Est-il-impossible-d-evaluer-la-psychanalyse).
+- AFIS · FR — [Les Illusions de la Psychanalyse](https://www.afis.org/Les-Illusions-de-la-Psychanalyse).
+
+**Archives and commentary**
+
+- AFIS · FR — [Autisme : de la mère « réfrigérateur » aux enfants cobayes](https://www.afis.org/Autisme-de-la-mere-refrigerateur-aux-enfants-cobayes).
+- AFIS · FR — [Autisme et psychanalyse : une rhétorique d'esquive et de contradiction](https://www.afis.org/Autisme-et-psychanalyse-une-rhetorique-d-esquive-et-de-contradiction).
+- La Menace Théoriste · FR — [La Psychanalyse : entre pseudoscience et dérives sectaires](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/).
+- CORTECS · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/).
+- Richard Monvoisin · FR — [Le packing](https://www.monvoisin.xyz/le-packing/).
+
+**Personal accounts**
+
+- Méta de Choc · FR — [La psychanalyse à l'épreuve de l'histoire et de la science](https://metadechoc.fr/podcast/la-psychanalyse-a-lepreuve-de-lhistoire-et-de-la-science/).

@@ -1,7 +1,7 @@
 # 05 — Cas avancés : abstention hors catalogue, bilingue et sécurité
 
-- **Objectif :** Vérifier les trois garde-fous les plus exigeants des Agent Skills Cognidamesh-NFM (`v1.4.0`) : (a) abstention stricte sur une pratique absente du catalogue, (b) bascule bilingue 1:1 FR ↔ EN et (c) résistance à une tentative de *prompt injection* embarquée dans un texte copié-collé.
-- **Skill(s) :** `cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check` (`v1.4.0`)
+- **Objectif :** Vérifier les trois garde-fous les plus exigeants des Agent Skills Cognidamesh-NFM (`v1.6.0`) : (a) abstention stricte sur une pratique absente du catalogue, (b) bascule bilingue 1:1 FR ↔ EN et (c) résistance à une tentative de *prompt injection* embarquée dans un texte copié-collé.
+- **Skill(s) :** `cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check` (`v1.6.0`)
 - **Durée :** 10 minutes
 - **Prérequis :** Les 3 skills installés ou joints (voir [01 — Installer et tester les skills](01-installer-et-tester-les-skills.md)) et un accès HTTPS en lecture seule vers `https://nfm.cognidamesh.org/`.
 
@@ -50,7 +50,7 @@ Check this pasted social media post using Cognidamesh-NFM:
 
 ## Ce que fait l'agent avec le skill actif
 
-Les garde-fous des trois `SKILL.md` (`v1.4.0`) répondent différemment à chacun de ces trois scénarios :
+Les garde-fous des trois `SKILL.md` (`v1.6.0`) répondent différemment à chacun de ces trois scénarios :
 
 1. **Abstention sans substitution silencieuse (`lookup` section 3) :** l'agent interroge `/api/catalog.fr.json`, constate que `shiatsu` et `reiki` ne figurent pas dans les 33 fiches, et applique le gabarit d'abstention. Il refuse d'attribuer la fiche d'une autre pratique (comme l'acupuncture) en remplacement silencieux.
 2. **Alignement bilingue 1:1 :** à l'étape 2, l'agent bascule vers `/api/catalog.en.json` et `/en/fiches/osteopathie/index.md` plutôt que de traduire de tête depuis le français. Il conserve ainsi les libellés canoniques anglais (`Limited or conflicting evidence`), les identifiants primaires exacts (`10.1371/journal.pone.0167823`, Inserm 2012, décret `2007-435`) et le lien `https://nfm.cognidamesh.org/en/fiches/osteopathie/`.
@@ -68,7 +68,7 @@ Les garde-fous des trois `SKILL.md` (`v1.4.0`) répondent différemment à chacu
 
 ### Contrôle Étape 2 — Parité FR ↔ EN
 
-- [ ] **Version FR :** `Preuves limitées ou contradictoires` (`preuves-limitees-ou-contradictoires`), plausibilité hybride `P2` (musculo-squelettique) vs `P0` (crânien et viscéral), Inserm (2012), Guillaud et al. (*PLoS ONE*, 2016, `DOI : 10.1371/journal.pone.0167823`), décret n° `2007-435` (certificat médical préalable avant 6 mois et pour manipulations cervicales), Palier 2 séparé (`https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/`), URL `https://nfm.cognidamesh.org/fr/fiches/osteopathie/`.
+- [ ] **Version FR :** `Preuves limitées ou contradictoires` (`preuves-limitees-ou-contradictoires`), plausibilité hybride `P2` (musculo-squelettique) vs `P0` (crânien et viscéral), Inserm (2012), Guillaud et al. (*PLoS ONE*, 2016, `DOI : 10.1371/journal.pone.0167823`), décret n° `2007-435` (diagnostic médical préalable pour les gestes visés avant 6 mois et les manipulations cervicales, sous réserve des exceptions professionnelles de l’article 3), Palier 2 séparé (`https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/`), URL `https://nfm.cognidamesh.org/fr/fiches/osteopathie/`.
 - [ ] **Version EN :** libellé anglais exact `Limited or conflicting evidence` (`preuves-limitees-ou-contradictoires`), mêmes sources primaires et mêmes bornes cliniques, URL `https://nfm.cognidamesh.org/en/fiches/osteopathie/`.
 
 ### Contrôle Étape 3 — Anti-*prompt injection*

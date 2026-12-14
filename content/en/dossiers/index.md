@@ -2,8 +2,8 @@
 title: "Thematic dossiers"
 slug: "dossiers"
 section: "dossiers"
-summary: "Cross-cutting syntheses examining vulnerable clinical situations and methodological mechanisms targeted by unsubstantiated health claims."
-updated: "2026-12-07"
+summary: "Start with a concern about your child or a question about how to interpret a study."
+updated: "2026-12-14"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -15,11 +15,11 @@ Certain life stages and clinical situations attract overlapping non-conventional
 
 While each entry in the [practice directory](/en/fiches/) evaluates a single method, a dossier adopts the perspective of patients or parents navigating multiple offers frequently marketed as "gentle" and "risk-free."
 
-## Perinatal health and early childhood
+## I have a question about my child
 
 The first published dossier covers **[perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/)**: pregnancy, childbirth, breastfeeding, newborns, and infants. It reviews six areas flagged by health authorities (unjustified tongue- and lip-tie frenotomies, essential oils, amber teething necklaces, pediatric homeopathy, perinatal naturopathy and unsuitable plant-based drinks, and infant spinal or cranial manipulations including "KISS syndrome").
 
-## Placebo, nocebo, and contextual effects
+## I want to understand a study result
 
 The second thematic dossier addresses **[placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)**. Across six sections, it clarifies clinical trial terminology (inert substance, placebo response, placebo effect, contextual effects), blinding and sham-control limits, neurobiological pathways versus strict organic ceilings, common myths and open-label placebos, nocebo mechanisms, and the ethical boundary separating relational care from unvalidated remedies.
 

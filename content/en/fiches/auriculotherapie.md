@@ -4,8 +4,10 @@ slug: "auriculotherapie"
 section: "fiches"
 category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Ear-point stimulation based on an inverted-fetus map: ineffective for smoking cessation and addictions, with insufficient evidence for pain or anxiety."
-updated: "2026-12-12"
+summary: "Some forms of ear stimulation may reduce anxiety before surgery. Evidence does not establish Nogier’s map or a lasting benefit for smoking cessation."
+claimReviewed: "Selecting ear points according to Nogier’s map specifically relieves chronic pain."
+evidenceReason: "Pain relief specific to the choice of ear points remains unproven."
+updated: "2026-12-14"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -19,14 +21,16 @@ Under the [Cognidamesh-NFM](/en/methodologie/) framework, auriculotherapy falls 
 
 | Indication or claim | Evidence level | Clinical summary |
 |---|---|---|
-| Smoking cessation and substance addictions | No evidence or refuted | The 2013 Inserm review concluded that trials in addiction are largely negative or too flawed to support efficacy. |
-| Pre-operative anxiety and adjunctive peri-operative pain | No evidence of specific efficacy | Three small preliminary trials in each setting noted by Inserm (2013) remain too weak methodologically to establish clinical efficacy. |
+| Smoking cessation | Uncertain long-term evidence | Promising results for some techniques, including acupressure. Sustained abstinence and equivalence to established treatments remain unproven. |
+| Cocaine dependence | No evidence of specific efficacy | Trials of ear acupuncture found no reliable advantage over sham or no treatment. |
+| Anxiety before surgery | Moderate certainty for short-term scores | Lower scores than with sham stimulation, with substantial variation between trials. |
+| Pain during surgery | Limited evidence | Some trials suggest an adjunctive benefit without validating precise point selection. |
 | Functional disorders, allergies, chronic conditions | No evidence of specific efficacy | Insufficient controlled clinical evidence and no independent validation of reflex ear maps. |
 
 The evidence base breaks down into three tiers:
 
-- **Established facts:** Inserm (2013) found no demonstrated efficacy for addictions, noted severe methodological shortcomings across most existing trials, and judged the underlying physiological rationale poorly supported.
-- **Cautious inferences:** Isolated positive signals reported in peri-operative studies likely reflect imperfect blinding, patient expectations, or non-specific local counter-stimulation unrelated to traditional ear maps.
+- **Observed results.** Inserm (2013) found no compelling evidence in addiction treatment. Later reviews distinguish substances, modes of stimulation and follow-up periods.
+- **Interpretation.** Sensory stimulation, expectations and blinding may influence symptoms. Each factor’s contribution remains difficult to isolate.
 - **What remains unknown:** Whether stimulating defined auricular coordinates produces any reproducible specific effect over neutral points in large, strictly double-blind multicenter trials.
 
 > *Informational notice: this synthesis summarizes published clinical research and health-authority reviews for general information only. It is not medical advice or a diagnosis and should not replace care from a qualified health professional.*
@@ -49,7 +53,13 @@ In France, piercing the skin with needles is legally reserved to licensed medica
 
 The primary public evaluation remains the 2013 Inserm report commissioned by the French Ministry of Health, which reviewed roughly 40 randomized controlled trials across pain, anxiety, and addiction.
 
-Findings on tobacco and substance cessation are clear: available trials are either negative or too methodologically compromised to interpret favorably. In cocaine dependence (7 trials, 1,433 participants), the independent Cochrane review by **Gates, Smith, and Foxcroft (2006, `CD005192.pub2`, `PMID 16437523`)** found no evidence of efficacy for auricular acupuncture compared with sham or no intervention. A newer systematic review on addictions (**Lee, 2022, `PMID 35179436`**, 36 trials) confirmed that nearly all trials carry moderate-to-high risk of bias, with only 4 of 36 (`11.1%`) meeting satisfactory methodological quality. Across pain and functional complaints, Inserm found major weaknesses in nearly every study—small sample sizes, unblinded practitioners, inconsistent point selection, and inadequate sham controls. As early as 1984, a controlled crossover study in 36 chronic pain patients (**Melzack & Katz, *JAMA*, `PMID 6363735`**) found no superiority for theoretical ear points over control points or no stimulation. While three small trials suggested an adjunctive benefit for peri-operative pain and three for pre-operative anxiety, those preliminary findings fall well short of establishing clinical efficacy or validating ear somatotopy.
+**Tobacco.** In 2024, WHO (§ 3.6) found insufficient evidence to recommend for or against complementary therapies and advised retaining established cessation support. A network meta-analysis by Ou and colleagues (2026, 36 trials, 3,608 people, 14 interventions) reported higher quit rates with ear acupressure than with placebo or minimal intervention. Most comparisons were indirect. Cutting down on cigarettes differs from sustained abstinence. A lack of statistically significant differences from medication does not establish equivalence.
+
+**Other addictions.** For cocaine dependence, Gates, Smith and Foxcroft (2006, `CD005192.pub2`, `PMID 16437523`, 7 trials, 1,433 participants) found no clear benefit of ear acupuncture over sham or no intervention. Across addictions, Lee (2022, `PMID 35179436`) judged 4 of 36 trials to be of satisfactory quality.
+
+**Anxiety before surgery.** Usichenko and colleagues (2022) reviewed 15 trials, including 8 comparing ear stimulation with sham in 701 people. Anxiety scores were lower after ear stimulation (standardized mean difference −0.72, 95% CI −1.09 to −0.36, moderate certainty). Effects varied substantially across trials (I² of 80%). The specificity of Nogier’s map remains unproven.
+
+**Pain.** Inserm identified three trials suggesting an adjunctive benefit during surgery. For chronic pain, the crossover trial by Melzack and Katz (1984, `PMID 6363735`, 36 people) found no advantage of theoretical ear points over control points or no stimulation.
 
 Widely cited earlier work—such as the single-center trial on cancer-related neuropathic pain by **Alimi et al. (2003, *J Clin Oncol*, `PMID 14615440`, `n = 90`)**, promoted for reporting a `36%` pain reduction versus `2%` under placebo—has randomization, inclusion, and blinding limitations noted by Inserm (2013) and summarized critically in *Science et pseudo-sciences* (AFIS), and has not been replicated in independent multicenter trials.
 
@@ -65,11 +75,16 @@ Key warning signs include:
 - Combining ear stimulation with pulse-reading rituals, "electromagnetic frequencies," or unvalidated electrical point-finders;
 - Guarantees of effortless smoking cessation or resolution of chronic disease within one or two sessions.
 
-## 6. Official sources, primary literature, and science popularization
+## 6. Sources and further reading
 
-### Official health authorities and primary scientific literature
+### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **Inserm (2013)** — [*Évaluation de l'efficacité de la pratique de l'auriculothérapie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lauriculotherapie-2013/) (full thematic report available on the official Inserm page).
+- **Usichenko et al. (2022)** — [Auricular stimulation for preoperative anxiety, PMID `34781116`](https://pubmed.ncbi.nlm.nih.gov/34781116/).
+- **WHO (2024)** — [Clinical treatment guideline for tobacco cessation in adults, § 3.6](https://www.ncbi.nlm.nih.gov/books/NBK604665/).
+- **Ou et al. (2026)** — [Efficacy of auricular therapy for smoking cessation, PMID `42964821`](https://pubmed.ncbi.nlm.nih.gov/42964821/).
 - **World Health Organization (WHO) (1991)** — [*Report on the Working Group on Auricular Acupuncture Nomenclature, Lyon, France, 28–30 November 1990 (WHO/TRM/91.2)*](https://iris.who.int/handle/10665/60870).
 - **Gates S, Smith LA, Foxcroft DR (2006)** — *Auricular acupuncture for cocaine dependence*, *Cochrane Database Syst Rev*, `CD005192.pub2`, DOI: [`10.1002/14651858.CD005192.pub2`](https://doi.org/10.1002/14651858.CD005192.pub2) ([PMID: `16437523`](https://pubmed.ncbi.nlm.nih.gov/16437523/)).
 - **Melzack R, Katz J (1984)** — *Auriculotherapy fails to relieve chronic pain. A controlled crossover study*, *JAMA*, 251(8):1041-1043 ([PMID: `6363735`](https://pubmed.ncbi.nlm.nih.gov/6363735/)).
@@ -77,12 +92,19 @@ Key warning signs include:
 - **Tan JY, Molassiotis A, Wang T, Suen LK (2014)** — *Adverse events of auricular therapy: a systematic review*, *Evid Based Complement Alternat Med*, 2014:506758, DOI: [`10.1155/2014/506758`](https://doi.org/10.1155/2014/506758) ([PMID: `25435890`](https://pubmed.ncbi.nlm.nih.gov/25435890/)).
 - **Lee EJ (2022)** — *Effects of auriculotherapy on addiction: a systematic review*, *J Addict Dis*, 40(3):415-427, DOI: [`10.1080/10550887.2021.2016011`](https://doi.org/10.1080/10550887.2021.2016011) ([PMID: `35179436`](https://pubmed.ncbi.nlm.nih.gov/35179436/)).
 
-### Reliable science popularization and knowledge summaries
+### Further reading and science communication
 
-*The resources below are reliable secondary sources for science popularization, summarizing scientific knowledge, and analyzing cognitive or rhetorical pitfalls. They provide accessible context without carrying the same evidentiary authority as official health bodies (such as HAS, Inserm, ANSM, ANSES, WHO, or MIVILUDES) or peer-reviewed primary literature, and never establish the evidence level of this synthesis on their own.*
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS (*Science et pseudo-sciences*)**: [*Vrai et faux placebo*](https://www.afis.org/Vrai-et-faux-placebo) (2005, methodological review of the Alimi trial); Gilbert Lagrue, [*Sevrage tabagique et pseudo-sciences*](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences) (2004); [*Ésotérisme et New Age au « congrès mondial de l'hypnose » à Paris*](https://www.afis.org/Esoterisme-et-New-Age-au-congres-mondial-de-l-hypnose-a-Paris) (2015).
-- **La Tronche en Biais**: Acermendax, [*Médecines complémentaires à l'Université : une conférence en pleine dérive*](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/) (2025).
-- **Richard Monvoisin / CORTECS**: Richard Monvoisin, [*Nadia Volf : mon oreille saigne à distance*](https://www.monvoisin.xyz/nadia-volf-mon-oreille-saigne-a-distance/) (2024).
-- **Collectif NoFakeMed** *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*: [Corresponding sheet on nofakemed.fr (FR)](https://nofakemed.fr/auriculotherapie/)
-- *Editorial note:* no dedicated coverage of auriculotherapy has been identified to date on Méta de Choc or Le Cercle du bien-être rationnel (CERBER).
+- **AFIS** · FR — [The Alimi trial and its control](https://www.afis.org/Vrai-et-faux-placebo).
+- **AFIS** · FR — [The history of smoking cessation claims](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
+- **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/auriculotherapie/).
+
+#### Background and personal accounts
+
+These documents describe debates and individual experiences. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- La Menace Théoriste · FR — [Médecines complémentaires à l'Université : une conférence en pleine dérive](https://menace-theoriste.fr/medecines-complementaires-a-luniversite-une-conference-en-pleine-derive/).
+- Richard Monvoisin · FR — [Nadia Volf : mon oreille saigne à distance](https://www.monvoisin.xyz/nadia-volf-mon-oreille-saigne-a-distance/).

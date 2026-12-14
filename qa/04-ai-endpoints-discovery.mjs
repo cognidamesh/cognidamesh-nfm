@@ -2,7 +2,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { serializeJcs } from '../src/lib/jcs.mjs';
-import { EVIDENCE_LEVELS } from '../src/lib/taxonomies.mjs';
 import { fetchWithTimeout, joinUrl } from './lib/helpers.mjs';
 
 function assertCorsAndMime(res, expectedKind, label) {
@@ -349,7 +348,7 @@ export default {
         ],
         expected: [
           '66/66 fiches HTML contiennent exactement 1 bloc JSON-LD ClaimReview valide',
-          'ratingValue = 5 - rank (bestRating=4, worstRating=1), URL, datePublished et author conformes',
+          'ratingValue reprend le résultat ciblé et non la note globale, URL, datePublished et author conformes',
           '0 bloc ClaimReview sur les pages non-fiches',
         ],
       },
@@ -370,16 +369,17 @@ export default {
             );
             assert.equal(matches.length, 1, `Expected 1 JSON-LD block on ${pathPart}`);
             const cr = JSON.parse(matches[0]);
-            const expectedRank = EVIDENCE_LEVELS[page.evidenceLevel].rank;
             assert.equal(cr['@context'], 'https://schema.org');
             assert.equal(cr['@type'], 'ClaimReview');
             assert.equal(cr.url, page.url);
             assert.equal(cr.inLanguage, lang);
             assert.equal(cr.datePublished, page.updated);
-            assert.equal(cr.reviewRating?.ratingValue, 5 - expectedRank);
-            assert.equal(cr.reviewRating?.bestRating, 4);
-            assert.equal(cr.reviewRating?.worstRating, 1);
-            assert.equal(cr.reviewRating?.alternateName, page.evidenceLevelLabel);
+            assert.ok(page.claimReviewed && page.evidenceReason);
+            assert.equal(cr.claimReviewed, page.claimReviewed);
+            assert.equal(cr.reviewRating?.ratingValue, page.evidenceReason);
+            assert.equal(cr.reviewRating?.ratingExplanation, page.summary);
+            assert.equal(cr.reviewRating?.bestRating, undefined);
+            assert.equal(cr.reviewRating?.worstRating, undefined);
             assert.equal(cr.itemReviewed?.['@type'], 'Claim');
             assert.equal(cr.author?.name, 'Cognidamesh-NFM');
             checked += 1;
