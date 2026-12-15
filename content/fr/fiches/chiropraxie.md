@@ -6,7 +6,7 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Lombalgie, bénéfice modeste comparable à d’autres soins. Des dissections artérielles ont été observées après manipulation du cou. Les registres de cas ne mesurent ni le risque par séance ni la part causée par le geste."
 claimReviewed: "Chez l’adulte souffrant de lombalgie chronique, les manipulations vertébrales apportent un soulagement supérieur à celui des autres traitements recommandés."
-evidenceReason: "Dans la lombalgie chronique, la supériorité sur les autres soins recommandés reste incertaine."
+evidenceReason: "Dans la lombalgie chronique, aucune supériorité démontrée sur les autres soins recommandés ; des dissections artérielles sont rapportées après manipulation cervicale."
 updated: "2026-12-14"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
@@ -69,7 +69,7 @@ La revue sur la lombalgie aiguë (`CD008880`) précise que les éditeurs coauteu
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
-**Effets transitoires.** Des courbatures, des douleurs ou des céphalées sont rapportées après traitement. Dans les études prospectives décrites par Ernst (2007, `PMID 17606755`), 30 à 61 % des **patients** ont signalé un effet indésirable. Une personne peut avoir reçu plusieurs séances. Ce pourcentage ne décrit donc pas un risque par séance. Le recueil varie selon les études. Gorrell et coll. (2023, `PMID 37142321`, correction `PMID 38195176`) relèvent que seuls 94 des 154 essais étudiés abordaient les effets indésirables, avec une définition explicite dans 23,4 % des essais. Cette limite est également relevée par de Zoete et coll. (2026, `CD008112.pub3`).
+**Effets transitoires.** Des courbatures, des douleurs ou des céphalées sont rapportées après traitement. Dans les études prospectives décrites par Ernst (2007, `PMID 17606755`), 30 à 61 % des **patients** ont signalé un effet indésirable. Une personne peut avoir reçu plusieurs séances. Ce pourcentage ne décrit donc pas un risque par séance. Le recueil varie selon les études. Gorrell et coll. (2023, `PMID 37142321`, correction `PMID 38195176`) relèvent que seuls 94 des 154 essais étudiés abordaient les effets indésirables, et que 23,4 % de ces 94 essais (22/94, soit 14,3 % des 154 essais) les définissaient explicitement. Cette limite est également relevée par de Zoete et coll. (2026, `CD008112.pub3`).
 
 **Dissection et AVC.** Ernst (2007) a recensé plus de 200 cas suspects de complications graves, notamment des dissections artérielles et des accidents vasculaires cérébraux (AVC). La déclaration de l’AHA et de l’ASA (2014) décrit deux explications possibles de l’association. Une manipulation peut contribuer à une lésion artérielle. Inversement, une douleur cervicale liée à une dissection déjà en cours peut motiver la consultation. Dans l’étude ontarienne de Cassidy et coll. (2008, `PMID 18204390`, 818 AVC vertébro-basilaires), chez les moins de 45 ans, les associations observées avec les consultations chiropratiques et médicales avant l’AVC étaient similaires.
 
@@ -107,7 +107,7 @@ Signaux d'alerte à repérer avant ou pendant un suivi :
 
 **Contexte documentaire hors palier probant.** Les déclarations d’intérêts de ces revues figurent dans les notices PubMed liées. Leur portée et les précautions rapportées sont détaillées à la section 4.
 
-- **de Zoete A, Innocenti T, Petrozzi MJ, van Middelkoop M, Assendelft WJJ, de Boer MR, Rubinstein SM, van Tulder MW (2026)** — *Spinal manipulative therapy for adults with chronic low back pain*, *Cochrane Database Syst Rev*, 1(1):`CD008112.pub3`, DOI : [`10.1002/14651858.CD008112.pub3`](https://doi.org/10.1002/14651858.CD008112.pub3) ([PMID : `41494147`](https://pubmed.ncbi.nlm.nih.gov/41494147/)).
+- **de Zoete A, Innocenti T, Petrozzi MJ, van Middelkoop M, Assendelft WJJ, de Boer MR, van Tulder MW, Rubinstein SM (2026)** — *Spinal manipulative therapy for adults with chronic low back pain*, *Cochrane Database Syst Rev*, 1(1):`CD008112.pub3`, DOI : [`10.1002/14651858.CD008112.pub3`](https://doi.org/10.1002/14651858.CD008112.pub3) ([PMID : `41494147`](https://pubmed.ncbi.nlm.nih.gov/41494147/)).
 
 ### Lectures complémentaires et vulgarisation scientifique
 

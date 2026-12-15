@@ -34,7 +34,7 @@ npm run qa -- 02 --manual --base-url http://127.0.0.1:8080
 npm run qa -- 08 --base-url https://nfm.cognidamesh.org
 ```
 
-Run all local QA scenarios (`01` through `07`, 29 steps) against an ephemeral `127.0.0.1:0` server serving `dist/`:
+Run all local QA scenarios (`01` through `07`, 35 steps) against an ephemeral `127.0.0.1:0` server serving `dist/`:
 
 ```bash
 npm run test:qa
@@ -59,10 +59,10 @@ make qa-all                                             # Run build + check + ev
 | `01-build-and-hygiene` | `local` | 4 | Clean build, `npm run check`, zero trackers or cookies, CSP, and public hygiene | `npm run qa -- 01` / `make qa-01` |
 | `02-local-site-navigation-bilingual` | `local` | 4 | FR/EN navigation, language switcher, perinatal and placebo dossiers, HTTP 200 across all 82 routes, `404` `noindex` | `npm run qa -- 02` / `make qa-02` |
 | `03-ui-filtering-and-client-js` | `local` | 4 | Client JS syntax, DOM hooks, text/category/evidence filters, empty state, reset, and AI prompt copy button | `npm run qa -- 03` / `make qa-03` |
-| `04-ai-endpoints-discovery` | `local` | 4 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 82 `<route>index.md` files, HTML `<link>` tags | `npm run qa -- 04` / `make qa-04` |
-| `05-agent-skills-install-and-validate` | `local` | 3 | Isolated skill install from `AGENTS.md`, YAML frontmatter and SHA-256 checks, non-overwrite and symlink guards | `npm run qa -- 05` / `make qa-05` |
+| `04-ai-endpoints-discovery` | `local` | 7 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 82 `<route>index.md` files, HTML `<link>` tags, JSON-LD `ClaimReview` | `npm run qa -- 04` / `make qa-04` |
+| `05-agent-skills-install-and-validate` | `local` | 4 | Isolated skill install from `AGENTS.md`, YAML frontmatter and SHA-256 checks, non-overwrite and symlink guards | `npm run qa -- 05` / `make qa-05` |
 | `06-webmcp-tools-scenario` | `local` | 4 | WebMCP registration (`document.modelContext` and `navigator.modelContext`) and queries on all 3 read-only tools | `npm run qa -- 06` / `make qa-06` |
-| `07-content-authoring-and-guardrails` | `local` | 6 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, forbidden tokens, and ambiguous source-tier regressions | `npm run qa -- 07` / `make qa-07` |
+| `07-content-authoring-and-guardrails` | `local` | 8 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, forbidden tokens, and ambiguous source-tier regressions | `npm run qa -- 07` / `make qa-07` |
 | `08-post-deploy-live-smoke` | `live` | 4 | Production HTTPS/TLS headers, 17 key FR/EN routes, AI endpoints, and release-parity check on `https://nfm.cognidamesh.org` | `make smoke-live` |
 
 ---
@@ -146,7 +146,7 @@ curl -sS -i "http://127.0.0.1:8080/fr/route-inexistante/" | head -n 12
 **Checklist:**
 - [ ] `/`, `/fr/`, and `/en/` return HTTP `200`, with `<html lang="fr">`, `<html lang="en">`, non-empty `<h1>`, and non-empty `<title>`.
 - [ ] All core FR/EN pairs return HTTP `200` and include exact mirror links plus `hreflang="fr"` / `hreflang="en"`.
-- [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and official companion URLs (`monvoisin.xyz/placebo/`, `arenes.fr/livre/la-verite-sur-le-placebo/`); both dossiers display the canonical Tier 1 and Tier 2 subsection headings in FR and EN.
+- [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and the official companion URL (`monvoisin.xyz/placebo/`) without publisher/store links; both dossiers display the canonical Tier 1 and Tier 2 subsection headings in FR and EN.
 - [ ] Catalog counts show 41 FR + 41 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
 
 ---
@@ -195,7 +195,7 @@ Also open `http://127.0.0.1:8080/fr/#ai-agent-skills` and `http://127.0.0.1:8080
 
 ---
 
-### QA 04 (`04-ai-endpoints-discovery`, local, 4 steps)
+### QA 04 (`04-ai-endpoints-discovery`, local, 7 steps)
 
 **Prerequisites:** Built `dist/` served by `npm run preview` on port `8080`.
 
@@ -229,13 +229,13 @@ curl -sS "http://127.0.0.1:8080/fr/fiches/homeopathie/" | grep -E '<link rel="(d
 
 **Checklist:**
 - [ ] All 5 root guide/llms endpoints return HTTP `200`, `/AGENTS.md` equals `/agents.md`, and `llms.txt` files follow `llmstxt.org` structure (`#`, `>`, flat `##`, `## Optional`).
-- [ ] `/api/catalog.json` reports `schemaVersion: "1.0.0"` and `counts: { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 }`; `catalog.{fr,en}.json` each list 41 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
+- [ ] `/api/catalog.json` reports `schemaVersion: "1.1.0"` and `counts: { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 }`; `catalog.{fr,en}.json` each list 41 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
 - [ ] `/index.md` and all 82 `markdownUrl` paths return HTTP `200` with valid YAML frontmatter (`---`).
 - [ ] HTML pages advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`.
 
 ---
 
-### QA 05 (`05-agent-skills-install-and-validate`, local, 3 steps)
+### QA 05 (`05-agent-skills-install-and-validate`, local, 4 steps)
 
 **Prerequisites:** `dist/` built, `npm run preview` listening on `http://127.0.0.1:8080`, `curl` and `sha256sum` installed.
 

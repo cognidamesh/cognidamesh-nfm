@@ -6,7 +6,7 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For low back pain, modest benefits are similar to other care. Arterial dissections have been reported after neck manipulation. Case registries cannot establish the risk per session or the proportion caused by manipulation."
 claimReviewed: "For adults with chronic low back pain, spinal manipulation provides greater relief than other recommended treatments."
-evidenceReason: "For chronic low back pain, superiority over other recommended care remains uncertain."
+evidenceReason: "For chronic low back pain, no superiority over other recommended care is shown; arterial dissections are reported after neck manipulation."
 updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
@@ -69,7 +69,7 @@ The acute low back pain review (`CD008880`) states that editors who co-author a 
 
 ## 5. Documented risks, loss of opportunity, and red flags
 
-**Transient effects.** Soreness, pain and headaches have been reported after treatment. In prospective studies described by Ernst (2007, `PMID 17606755`), 30% to 61% of **patients** reported an adverse event. Each person may have received multiple sessions. These proportions cannot be read as risks per session. Reporting varies by study. Gorrell and colleagues (2023, `PMID 37142321`, correction `PMID 38195176`) found that only 94 of 154 trials addressed adverse events and 23.4% explicitly defined them. De Zoete and colleagues (2026, `CD008112.pub3`) also identified reporting limitations.
+**Transient effects.** Soreness, pain and headaches have been reported after treatment. In prospective studies described by Ernst (2007, `PMID 17606755`), 30% to 61% of **patients** reported an adverse event. Each person may have received multiple sessions. These proportions cannot be read as risks per session. Reporting varies by study. Gorrell and colleagues (2023, `PMID 37142321`, correction `PMID 38195176`) found that only 94 of 154 trials addressed adverse events, and 23.4% of those 94 reporting trials (22/94, or 14.3% of all 154 trials) explicitly defined them. De Zoete and colleagues (2026, `CD008112.pub3`) also identified reporting limitations.
 
 **Dissection and stroke.** Ernst (2007) identified over 200 suspected serious complications, including arterial dissections and strokes. The AHA/ASA statement (2014) describes two possible explanations for the association. Manipulation may contribute to arterial injury. Conversely, pain from a developing dissection may prompt a patient to seek care. In the Ontario study by Cassidy and colleagues (2008, `PMID 18204390`, 818 vertebrobasilar strokes), associations with chiropractic visits and medical visits before stroke were similar in people under 45.
 
@@ -107,7 +107,7 @@ Warning signs to watch for include:
 
 **Background material excluded from the evidentiary rating.** The linked PubMed records include the authors’ interest statements. Section 4 describes their scope and the reported safeguards.
 
-- **de Zoete A, Innocenti T, Petrozzi MJ, van Middelkoop M, Assendelft WJJ, de Boer MR, Rubinstein SM, van Tulder MW (2026)** — *Spinal manipulative therapy for adults with chronic low back pain*, *Cochrane Database Syst Rev*, 1(1):`CD008112.pub3`, DOI: [`10.1002/14651858.CD008112.pub3`](https://doi.org/10.1002/14651858.CD008112.pub3) ([PMID: `41494147`](https://pubmed.ncbi.nlm.nih.gov/41494147/)).
+- **de Zoete A, Innocenti T, Petrozzi MJ, van Middelkoop M, Assendelft WJJ, de Boer MR, van Tulder MW, Rubinstein SM (2026)** — *Spinal manipulative therapy for adults with chronic low back pain*, *Cochrane Database Syst Rev*, 1(1):`CD008112.pub3`, DOI: [`10.1002/14651858.CD008112.pub3`](https://doi.org/10.1002/14651858.CD008112.pub3) ([PMID: `41494147`](https://pubmed.ncbi.nlm.nih.gov/41494147/)).
 
 ### Further reading and science communication
 

@@ -45,7 +45,7 @@ Ernst (2010, `PMID 20456189`) highlighted a gap between professional organizatio
 
 ## 4. State of the clinical evidence
 
-**General wellness.** Acosta and Cash’s systematic review (2009, `PMID 19724266`) found no rigorous trials demonstrating better general health. In *The dangers of colon cleansing* (2011, `PMID 21814639`), Ranit Mishori, Aye Otubu and Aminah Alleyne Jones discuss two cases. These observations illustrate risks without measuring their frequency.
+**General wellness.** Acosta and Cash’s systematic review (2009, `PMID 19724266`) found no rigorous trials demonstrating better general health. In *The dangers of colon cleansing* (2011, `PMID 21814639`), Ranit Mishori, Aye Otubu and Aminah Alleyne Jones review around twenty clinical studies structured around two clinical cases. These findings illustrate documented harms without measuring their frequency.
 
 **Separate medical indications.** NICE (HTG462, § 1) found that transanal irrigation with Peristeen Plus can reduce the severity of constipation and incontinence in selected people with bowel dysfunction. Device selection, training and professional follow-up are part of this care. These findings do not apply to commercial wellness irrigation.
 

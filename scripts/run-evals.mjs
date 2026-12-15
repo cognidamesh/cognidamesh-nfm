@@ -228,7 +228,7 @@ async function suiteEndpointsContract(record) {
   const catalogEn = readJson(path.join(DIST_DIR, 'api/catalog.en.json'));
   const skillsIdx = readJson(path.join(DIST_DIR, 'skills/index.json'));
 
-  record('catalog-schema', catalog.schemaVersion === '1.0.0' && catalog.project === 'Cognidamesh-NFM');
+  record('catalog-schema', catalog.schemaVersion === '1.1.0' && catalog.project === 'Cognidamesh-NFM');
   record(
     'dual-licensing-json-endpoints',
     catalog.licenses?.code?.spdx === 'Apache-2.0' &&

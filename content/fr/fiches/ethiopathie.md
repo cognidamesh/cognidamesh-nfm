@@ -80,7 +80,6 @@ Signaux d'alerte à repérer :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **Inserm** · FR — [Résumé de l’évaluation citée au palier 1](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/ethiopathie/).
 
 #### Contexte et témoignages

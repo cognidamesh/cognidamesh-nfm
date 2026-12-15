@@ -5,12 +5,12 @@
     "doi": "10.1002/14651858.CD000009.pub4",
     "year": 2014,
     "group": "Cochrane Tobacco Addiction Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Sources of support publiées dans la revue : NAFKAM (National Research Centre for Complementary Medicine, Norvège), NHS R&D National Cancer Programme et UK Department of Health.",
     "interests": "Un auteur pratique l’acupuncture en libéral et a signé deux essais inclus. Il déclare ne pas avoir reçu de soutien commercial. Vérifier la répartition des évaluations.",
     "bias": "Asymétrie du diagramme en entonnoir. Les grands essais observent des effets plus petits. Biais de publication possible. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Pas de bénéfice durable cohérent et exempt de biais pour le sevrage tabagique.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD001002",
@@ -61,8 +61,8 @@
     "interests": "Deux auteurs signalent une pratique ou une expérience personnelle de la psychothérapie analytique. L’un exprime une opinion favorable.",
     "bias": "Quatre essais avec données partiellement rapportées. Aucune étude de psychanalyse classique incluse. Biais géographiques et de publication à vérifier.",
     "certainty": "Preuves insuffisantes en faveur de la psychothérapie psychodynamique dans la schizophrénie hospitalisée. Aucun grade déduit.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de cette version (DOI 2001 sans numéro .pubN ; un troisième auteur, John Rathbone, a été ajouté lors d'amendements ultérieurs). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-15"
   },
   {
     "id": "CD001524",
@@ -83,12 +83,12 @@
     "doi": "10.1002/14651858.CD001977.pub2",
     "year": 2010,
     "group": "Cochrane Musculoskeletal Group",
-    "funding": "PubMed indexe des subventions NIH/NCCIH P01 AT002605 et R24 AT001293. Vérifier la part affectée à la revue et les liens éventuels avec un champ thématique.",
-    "interests": "Trois auteurs ont participé à des essais inclus, évalués par au moins deux autres membres. Un évaluateur travaillait dans le même centre. Pratique clinique et honoraires de conférences sur l’acupuncture déclarés.",
+    "funding": "Subventions NIH/NCCIH R24 AT001293 (subvention centrale du Cochrane Complementary Medicine Field à l'Université du Maryland) et P01 AT002605 (Center for Integrative Medicine). Lien avéré avec le champ thématique.",
+    "interests": "Trois auteurs ont participé à des essais inclus (évalués par d'autres membres), et la direction de l'équipe relève du noyau du Cochrane Complementary Medicine Field (Berman, Wieland, Manheimer). Pratique clinique et honoraires de conférences sur l’acupuncture déclarés.",
     "bias": "Seize essais, surtout sur le genou. Aveugle incomplet et comparaison à la liste d’attente sensibles aux attentes. Biais géographiques et de publication à vérifier.",
     "certainty": "Face à la simulation, bénéfices moyens inférieurs aux seuils cliniques retenus. Pas de niveau GRADE déduit.",
-    "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Le volet arthrose de hanche a été scindé ultérieurement dans CD013010 (2018). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-15"
   },
   {
     "id": "CD003150",
@@ -161,12 +161,12 @@
     "doi": "10.1002/14651858.CD004249.pub4",
     "year": 2015,
     "group": "Cochrane Back and Neck Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Financement externe commercial déclaré dans les Sources of support : subvention de partenariat industriel de Centric Health / Lifemark Physiotherapy (Canada).",
     "interests": "Deux auteurs d’essais inclus se sont retirés des décisions de sélection, de l’extraction et de l’évaluation des biais concernant leurs travaux.",
     "bias": "Cinquante et un essais, comparaisons hétérogènes. Une asymétrie du diagramme en entonnoir évoque un biais de publication. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Qualité variable selon la technique et le comparateur, souvent faible ou très faible pour les manipulations cervicales.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD004687",
@@ -174,19 +174,19 @@
     "doi": "10.1002/14651858.CD004687.pub4",
     "year": 2014,
     "group": "Cochrane Common Mental Disorders Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Sources of support : Dalhousie University, Nova Scotia Department of Health et Cochrane Canada.",
     "interests": "Un auteur déclare une préférence thérapeutique et a dirigé une étude incluse. Participation de collègues d’autres orientations. Une autre autrice pratique et enseigne la psychanalyse.",
     "bias": "Trente-trois essais dans des troubles variés, avec des interventions de durée et de qualité différentes. Biais géographiques et de publication à vérifier.",
     "certainty": "Résultats à interpréter avec prudence pour les thérapies brèves. Pas d’extrapolation aux cures longues.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD005110",
     "pmid": "17943840",
     "doi": "10.1002/14651858.CD005110.pub2",
     "year": 2007,
-    "group": "Cochrane IBD Group",
+    "group": "Cochrane Inflammatory Bowel Disease and Functional Bowel Disorders Group (IBD/FBD)",
     "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Quatre petits essais. Comparateurs hétérogènes et une seule comparaison à une autre intervention. Biais géographiques et de publication à vérifier.",
@@ -278,12 +278,12 @@
     "doi": "10.1002/14651858.CD007598.pub3",
     "year": 2018,
     "group": "Cochrane Anaesthesia Group",
-    "funding": "Queensland Health a soutenu la première version en 2008. Financement de la mise à jour à confirmer.",
+    "funding": "Queensland Health a soutenu la première version en 2008 et la mise à jour 2018 via une bourse de recherche infirmière/obstétricale (Nursing & Midwifery Research Grant à S. Hines).",
     "interests": "Une subvention publique a soutenu la première version de la revue. Les auteurs déclarent que le financeur n’a pas influencé les résultats.",
     "bias": "Comparaisons et modalités d’inhalation différentes. Essais randomisés et non randomisés regroupés dans la revue. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible pour la sévérité des nausées postopératoires et le recours aux antiémétiques face au placebo.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD007655",
@@ -434,12 +434,12 @@
     "doi": "10.1002/14651858.CD010554.pub2",
     "year": 2015,
     "group": "Cochrane Schizophrenia Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Soutien du Health Research Board, Irlande (Cochrane Fellowship Grant CFT-2014-880).",
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Huit études, toutes de moins de six mois. Plusieurs critères manquent. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible à modérée. Supériorité du yoga sur les soins habituels non établie dans la schizophrénie.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD010802",
@@ -448,11 +448,11 @@
     "year": 2017,
     "group": "Cochrane Breast Cancer Group",
     "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
-    "interests": "Les auteurs ne déclarent pas de conflit connu.",
+    "interests": "Aucun lien financier conflictuel déclaré formellement, mais les six auteurs sont affiliés à des unités de médecine interne et intégrative (Kliniken Essen-Mitte / ARCCIM UTS) et le premier auteur (Holger Cramer) dirige le Cochrane Complementary Medicine Field.",
     "bias": "Diagramme en entonnoir asymétrique pour la qualité de vie, approximativement symétrique pour la fatigue. Aveugle des évaluateurs rarement assuré. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Qualité modérée sur certains critères face à l’absence d’intervention, très faible face à d’autres exercices dans le cancer du sein.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD011065",
@@ -512,25 +512,12 @@
     "doi": "10.1002/14651858.CD011995.pub2",
     "year": 2016,
     "group": "Cochrane ENT Group",
-    "funding": "PubMed indexe le Department of Health britannique (NIHR-RP-011-045). Les liens industriels déclarés par les auteurs ne précisent pas le financement de la revue.",
+    "funding": "Subvention directe NIHR 14/174/03 pour la revue et bourse NIHR-RP-011-045 (Department of Health britannique). Les liens industriels déclarés par les auteurs portent sur des subventions d'unité et des honoraires ORL.",
     "interests": "Soutiens et honoraires déclarés de fabricants de matériel de chirurgie ORL et de laboratoires pharmaceutiques. Deux éditeurs du groupe se sont retirés du processus éditorial.",
     "bias": "Deux essais, 116 adultes. Dispositifs, volumes et comparateurs distincts. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible à trois mois et très faible à six mois pour le lavage à grand volume dans la rhinosinusite chronique.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
-  },
-  {
-    "id": "CD012122",
-    "pmid": "27124109",
-    "doi": "10.1002/14651858.CD012122.pub2",
-    "year": 2016,
-    "group": "Cochrane Schizophrenia Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
-    "interests": "Les auteurs ne déclarent pas de conflit connu.",
-    "bias": "Neuf études des années 1955 à 1962. Méthodes anciennes et petits effectifs. Biais géographiques et de publication à vérifier.",
-    "certainty": "Qualité modérée pour certains critères psychiatriques. La comparaison porte sur la réserpine et la chlorpromazine, sans évaluer les extraits végétaux.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD012371",
@@ -590,12 +577,12 @@
     "doi": "10.1002/14651858.CD013010",
     "year": 2018,
     "group": "Cochrane Musculoskeletal Group",
-    "funding": "PubMed indexe la subvention NIH/NCCIH R24 AT001293. Vérifier sa portée et les liens éventuels avec un champ thématique.",
-    "interests": "Aucun lien financier conflictuel déclaré. Des affiliations en acupuncture et médecine intégrative apparaissent dans la notice. Vérifier les conditions du financement institutionnel.",
+    "funding": "Subvention NIH/NCCIH R24 AT001293 finançant directement le Cochrane Complementary Medicine Field (Université du Maryland), avec lequel cette revue issue de la scission de CD001977 a été coordonnée.",
+    "interests": "Aucun lien financier commercial conflictuel déclaré, mais affiliations et rôles de direction directs dans le Cochrane Complementary Medicine Field et la médecine intégrative (Manheimer, Wieland, Berman).",
     "bias": "Deux essais contre simulation jugés à faible risque de biais. Influence possible des attentes dans les autres comparaisons. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité modérée pour un effet faible ou nul sur la douleur et la fonction dans l’arthrose de hanche face à une simulation.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur. Groupe identifié dans https://musculoskeletal.cochrane.org/our-reviews et absent du champ éditorial de la notice PMC.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de cette version. Issue du volet hanche de CD001977, coordonnée avec Cochrane Complementary Medicine. Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-15"
   },
   {
     "id": "CD013321",
@@ -615,26 +602,26 @@
     "pmid": "38358047",
     "doi": "10.1002/14651858.CD013358.pub2",
     "year": 2024,
-    "group": "Cochrane Heart Group",
+    "group": "Cochrane Central Editorial Service (développement initial : Cochrane Heart Group jusqu'à sa fermeture en mars 2023)",
     "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
     "interests": "Une autrice est enseignante accréditée en pleine conscience et ne déclare pas de rétribution associée. Deux autrices ayant des fonctions chez Cochrane n’ont pas pris part aux décisions éditoriales.",
     "bias": "Risque de biais indéterminé dans la plupart des 81 essais et forte hétérogénéité pour plusieurs mesures. Biais géographiques et de publication à vérifier.",
     "certainty": "Face à un comparateur actif, certitude faible sur la pression artérielle et modérée pour certains symptômes psychologiques.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour publiée par le Central Editorial Service après fermeture du Cochrane Heart Group. Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-15"
   },
   {
     "id": "CD013495",
     "pmid": "33886130",
     "doi": "10.1002/14651858.CD013495.pub2",
     "year": 2021,
-    "group": "Cochrane Central Editorial Service",
+    "group": "Cochrane Common Mental Disorders Group (reprise ultérieure sous Cochrane Central Editorial Service après fermeture du groupe)",
     "funding": "Le NIHR soutient le projet connexe REDUCE. Le financement de cette revue reste à vérifier.",
     "interests": "Un auteur dirige le projet REDUCE sur l’arrêt des antidépresseurs et siège bénévolement au comité du NICE sur la dépression.",
     "bias": "Confusion entre symptômes de sevrage et rechute. Recrutement principalement en milieu spécialisé. Biais géographiques et de publication à vérifier.",
     "certainty": "Très faible certitude pour plusieurs résultats de l’arrêt brutal des antidépresseurs.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur. Service éditorial central identifié. Vérifier la supervision clinique.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de la revue, mais le Cochrane Central Editorial Service a annexé une note éditoriale signalant la rétractation et le remplacement d'un essai inclus (Hollon et al., 2014, JAMA Psychiatry), avec évaluation d'impact en cours. Statut éditorial à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-15"
   },
   {
     "id": "CD013696",

@@ -80,7 +80,6 @@ Key warning signs include:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Inserm** · FR — [Summary of the assessment cited in Tier 1](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/ethiopathie/).
 
 #### Background and personal accounts

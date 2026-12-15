@@ -380,7 +380,7 @@ if (typeof document !== 'undefined') {
       }
 
       if (filterEmpty) {
-        filterEmpty.hidden = visible > 0;
+        filterEmpty.hidden = homeSearch ? (!qTokens.length || visible > 0) : visible > 0;
       }
 
       if (filterReset) {

@@ -102,6 +102,6 @@ Avant d'engager des frais pour une approche sensorielle destinée à un enfant, 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Dérives scolaires** · FR — [Veille éducative sur les promesses de la méthode Quertant](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
-- **Autisme Info Service** · FR — [La méthode Tomatis dans les recommandations de la HAS](https://www.autismeinfoservice.fr/actualites/autisme/).
+- **Autisme Info Service** · FR — [Portail d'actualités et de repères institutionnels sur l’autisme](https://www.autismeinfoservice.fr/actualites/autisme/).
 - **Maison de l’autisme** · FR — [Repères pour choisir des interventions chez l’enfant](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/therapies-neurosensorielles/).

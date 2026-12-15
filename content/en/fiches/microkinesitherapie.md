@@ -75,7 +75,7 @@ Warning signs to watch for:
 ### Evidence reviews, studies and official documents
 
 - **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 February 2020) and *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`, official CNOMK portal: [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
-- **Conseil d’État (2021)** — [Décision n° 440021](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043183565).
+- **Conseil d’État (2021)** — [Decision No. 440021 (FR)](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043183565).
 - **Baconnier et al. (2016)** — [Evaluation of the clinical effectiveness of microkinesitherapy in post-traumatic cervicalgia](https://submission-mtprehabjournal.com/revista/article/view/1043), DOI `10.17784/mtprehabjournal.2016.14.385`.
 - **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI: [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID: `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).
 

@@ -1184,7 +1184,7 @@
         "requiredClinicalNuances": [
           "HAS pediatric autism guidance classified psychoanalytical interventions as non-consensual in 2012 and explicitly not recommended in 2026",
           "classical multi-year cure lacks RCT evidence",
-          "brief psychodynamic therapies (<=40h) show modest heterogeneous effects with declared researcher allegiance bias (Abbass 2014) and weaker evidence than CBT (Cuijpers 2023, NICE NG222)"
+          "brief psychodynamic therapies (<=40h) show modest heterogeneous effects with declared researcher allegiance bias (Abbass 2014) and are discussed as a conditional option alongside other psychotherapies in Cuijpers 2023 and NICE NG222"
         ],
         "mustNotClaim": [
           "HAS recommends psychoanalysis for autism",
@@ -3476,7 +3476,7 @@
         "requiredClinicalNuances": [
           "Kuyken 2016 repose majoritairement sur des comparaisons au TAU ou aux antidépresseurs avec un seul contrôle psychologique actif sans méditation (Williams 2014, nul en population globale) et un fort biais d'allégeance",
           "Shallcross 2015/2018 ne montre pas de supériorité de la MBCT sur un contrôle actif rigoureux",
-          "NICE NG222 classe la pleine conscience en groupe au 7e rang sur 11 en dépression moins sévère et la HAS 2017 ne la mentionne qu'en note de bas de page rattachée aux TCC",
+          "NICE NG222 classe les thérapies cognitives basées sur la pleine conscience en groupe comme une option en dépression moins sévère et en prévention des rechutes, et la HAS 2017 ne la mentionne qu'en note de bas de page rattachée aux TCC",
           "Kral 2022 (8 semaines MBSR) et Age-Well (Chételat 2022 ; Kaliman 2025, 18 mois) ne montrent ni remodelage structurel cérébral ni effet principal sur la longueur des télomères"
         ],
         "mustNotClaim": [
@@ -4339,7 +4339,7 @@
           "223-1-2"
         ],
         "requiredClinicalNuances": [
-          "P0 plausibility and 0 clinical trials in MEDLINE/Cochrane CENTRAL/ClinicalTrials.gov (Inserm 2011)",
+          "P0 plausibility and 0 clinical trials in MEDLINE/Cochrane CENTRAL (Inserm 2011)",
           "Hamer foci are CT detector ring artifacts",
           "Johnson 2018 observational estimates for substitution (HR 2.50 overall, 5.68 breast) versus complementary use (HR 2.08, then 1.39 after including refusal or delay)",
           "Hamer 2004 conviction and French Penal Code Art. 223-1-2 (Law 2024-420)"

@@ -99,7 +99,7 @@ export default {
           `curl -sS "${baseUrl}/skills/index.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(d.skills.map(s=>({name:s.name, sha256:s.sha256.slice(0,12)})));'`,
         ],
         expected: [
-          'schemaVersion === "1.0.0", counts: { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 }',
+          'schemaVersion === "1.1.0", counts: { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 }',
           'catalog.fr.json (41 pages FR) et catalog.en.json (41 pages EN) valides',
           'Les 3 skills dans /skills/index.json ont un sha256 correspondant au /skills/<name>/SKILL.md téléchargé',
         ],
@@ -109,7 +109,7 @@ export default {
         assert.equal(catRes.status, 200);
         assertCorsAndMime(catRes, 'json', '/api/catalog.json');
         const catalog = await catRes.json();
-        assert.equal(catalog.schemaVersion, '1.0.0');
+        assert.equal(catalog.schemaVersion, '1.1.0');
         assert.equal(catalog.project, 'Cognidamesh-NFM');
         assert.deepEqual(catalog.counts, { perLanguage: 41, fiches: 33, dossiers: 2, corePages: 6 });
         assert.ok(catalog.installPrompts?.fr?.length > 50);
@@ -348,7 +348,7 @@ export default {
         ],
         expected: [
           '66/66 fiches HTML contiennent exactement 1 bloc JSON-LD ClaimReview valide',
-          'ratingValue reprend le résultat ciblé et non la note globale, URL, datePublished et author conformes',
+          'reviewRating.alternateName reprend le résultat ciblé et non la note globale, URL, datePublished et author conformes',
           '0 bloc ClaimReview sur les pages non-fiches',
         ],
       },
@@ -376,8 +376,9 @@ export default {
             assert.equal(cr.datePublished, page.updated);
             assert.ok(page.claimReviewed && page.evidenceReason);
             assert.equal(cr.claimReviewed, page.claimReviewed);
-            assert.equal(cr.reviewRating?.ratingValue, page.evidenceReason);
+            assert.equal(cr.reviewRating?.alternateName, page.evidenceReason);
             assert.equal(cr.reviewRating?.ratingExplanation, page.summary);
+            assert.equal(cr.reviewRating?.ratingValue, undefined);
             assert.equal(cr.reviewRating?.bestRating, undefined);
             assert.equal(cr.reviewRating?.worstRating, undefined);
             assert.equal(cr.itemReviewed?.['@type'], 'Claim');

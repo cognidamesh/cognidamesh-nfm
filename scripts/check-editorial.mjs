@@ -12,6 +12,14 @@ function references(text) {
   return new Set([...text.matchAll(pattern)].map((match) => match[1]));
 }
 
+function normalizeReadingUrl(url) {
+  return url
+    .replace('https://www.cochrane.org/fr/evidence/', 'https://www.cochrane.org/evidence/')
+    .replace('https://www.ema.europa.eu/fr/documents/', 'https://www.ema.europa.eu/en/documents/')
+    .replace('_fr.pdf', '_en.pdf')
+    .replace('https://eur-lex.europa.eu/legal-content/FR/', 'https://eur-lex.europa.eu/legal-content/EN/');
+}
+
 function readingLinks(text, lang) {
   const header = lang === 'fr'
     ? '### Lectures complémentaires et vulgarisation scientifique'
@@ -21,6 +29,20 @@ function readingLinks(text, lang) {
   assert.equal(parts.length, 2, `Missing or duplicated ${header}`);
   marked.walkTokens(marked.lexer(parts[1]), (token) => {
     if (token.type === 'link') links.push(token.href);
+  });
+  return links;
+}
+
+function tier1Links(text, lang) {
+  const sourcesSplit = text.split(/^## (?:6\. )?Sources /m);
+  if (sourcesSplit.length !== 2) return new Set();
+  const header = lang === 'fr'
+    ? '### Lectures complémentaires et vulgarisation scientifique'
+    : '### Further reading and science communication';
+  const tier1Part = sourcesSplit[1].split(header)[0];
+  const links = new Set();
+  marked.walkTokens(marked.lexer(tier1Part), (token) => {
+    if (token.type === 'link') links.add(token.href);
   });
   return links;
 }
@@ -63,14 +85,16 @@ function checkReviews(publications, reviews) {
 }
 
 function checkDoiPairs(publications, text, file) {
-  // A line with multiple articles may legitimately include several unrelated DOIs.
+  // Check single-PMID semicolon-delimited citation segments so multi-citation lines are also verified.
   for (const line of text.split('\n')) {
-    if (!/doi(?:\.org\/|.{0,8})10\.\d{4,}/i.test(line)) continue;
-    const ids = references(line);
-    if (ids.size !== 1) continue;
-    const [pmid] = ids;
-    const doi = publications.get(pmid)?.doi;
-    if (doi) assert(line.toLowerCase().includes(doi), `DOI mismatch for PMID ${pmid} in ${file}`);
+    for (const segment of line.split(';')) {
+      if (!/doi(?:\.org\/|.{0,8})10\.\d{4,}/i.test(segment)) continue;
+      const ids = references(segment);
+      if (ids.size !== 1) continue;
+      const [pmid] = ids;
+      const doi = publications.get(pmid)?.doi;
+      if (doi) assert(segment.toLowerCase().includes(doi), `DOI mismatch for PMID ${pmid} in ${file}`);
+    }
   }
 }
 
@@ -107,8 +131,12 @@ export function checkEditorial(pages) {
       assert(body.length < text.length, `No source boundary in ${file}`);
       const referencesOnPage = references(text);
       const links = readingLinks(text, lang);
+      const t1Links = tier1Links(text, lang);
+      for (const link of links) {
+        assert(!t1Links.has(link), `Cross-tier duplicate link in Tier 1 and Tier 2 on ${file}: ${link}`);
+      }
       const cdsr = new Set(text.match(/\bCD\d{6}\b/g) ?? []);
-      const current = { pmids: referencesOnPage, cdsr, links };
+      const current = { pmids: referencesOnPage, cdsr, links: links.map(normalizeReadingUrl) };
       assert.equal(new Set(links).size, links.length, `Duplicate reading on ${file}`);
       if (lang === 'fr') french = current;
       else assert.deepEqual(current, french, `FR/EN publication or reading mismatch on ${page}`);

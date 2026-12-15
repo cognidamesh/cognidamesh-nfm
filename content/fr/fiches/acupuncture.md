@@ -6,7 +6,7 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Les écarts sur la douleur sont souvent modestes face à une simulation. Un bénéfice sur certains vomissements est possible. Ces résultats ne valident ni les méridiens ni un effet antitumoral."
 claimReviewed: "Chez les adultes souffrant de lombalgie chronique, l’acupuncture traditionnelle soulage davantage que les piqûres simulées."
-evidenceReason: "Pour la lombalgie chronique, le gain moyen face à une simulation est modeste."
+evidenceReason: "Dans la lombalgie chronique, le gain moyen face à une piqûre simulée reste faible et de portée clinique incertaine."
 updated: "2026-12-14"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
@@ -91,7 +91,7 @@ Plusieurs signaux doivent alerter avant de consulter :
 
 - **WHO (2024)** — [Clinical treatment guideline for tobacco cessation in adults, § 3.6](https://www.ncbi.nlm.nih.gov/books/NBK604665/).
 - **WHO (2023)** — [Chronic primary low back pain in adults, B.2. Needling therapies](https://www.ncbi.nlm.nih.gov/books/NBK599213/).
-- **Comparative effectiveness of Neiguan acupoint stimulation in preventing postoperative nausea and vomiting following general anesthesia** — [Network meta-analysis, PMID `43078401`](https://pubmed.ncbi.nlm.nih.gov/43078401/).
+- **Li Y et al. (2026)** — *Comparative effectiveness of Neiguan acupoint stimulation in preventing postoperative nausea and vomiting following general anesthesia: A network meta-analysis*, *Complement Ther Med* ([PMID 43078401](https://pubmed.ncbi.nlm.nih.gov/43078401/)).
 - **Yan et al. (2023)** — [Acupuncture for the prevention of chemotherapy-induced nausea and vomiting in cancer patients, PMID `37226372`](https://pubmed.ncbi.nlm.nih.gov/37226372/).
 - **NICE (`NG59`, §1.2.8, 2016/2020)** — [*Low back pain and sciatica in over 16s: assessment and management*](https://www.nice.org.uk/guidance/ng59/chapter/recommendations).
 - **NICE (`NG193`, §1.2.5 & Evidence Review G, 2021)** — [*Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain*](https://www.nice.org.uk/guidance/ng193/chapter/Recommendations).

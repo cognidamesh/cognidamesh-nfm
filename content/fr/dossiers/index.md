@@ -21,7 +21,7 @@ Le premier dossier publié porte sur la **[périnatalité et la petite enfance](
 
 ## Je veux comprendre le résultat d’une étude
 
-Le second dossier thématique examine les **[effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)**. Structuré en six volets, il clarifie la terminologie clinique (substance inerte, réponse placebo, effet placebo, effets contextuels), les exigences d'aveuglement et de contrôles simulés (*sham*), les mécanismes neurobiologiques et leurs limites face aux maladies organiques, le bilan critique des placebos en ouvert (*open-label*) et des mythes courants, l'impact de l'effet nocebo et les enjeux éthiques face aux arguments pseudo-médicaux.
+Pour interpréter un résultat clinique, le second dossier thématique examine les **[effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)**. Structuré en six volets, il clarifie la terminologie clinique (substance inerte, réponse placebo, effet placebo, effets contextuels), les exigences d'aveuglement et de contrôles simulés (*sham*), les mécanismes neurobiologiques et leurs limites face aux maladies organiques, le bilan critique des placebos en ouvert (*open-label*) et des mythes courants, l'impact de l'effet nocebo et les enjeux éthiques face aux arguments pseudo-médicaux.
 
 ## Articulation avec les fiches et la méthodologie
 

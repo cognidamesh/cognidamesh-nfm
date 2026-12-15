@@ -6,7 +6,7 @@ category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La menthe poivrée en capsules pourrait soulager temporairement l’intestin irritable. Les huiles essentielles peuvent provoquer des intoxications, surtout chez les jeunes enfants."
 claimReviewed: "Les capsules gastrorésistantes d’huile de menthe poivrée soulagent les symptômes du syndrome de l’intestin irritable."
-evidenceReason: "Dans l’intestin irritable, le bénéfice possible concerne certaines capsules de menthe poivrée."
+evidenceReason: "Preuves limitées à court terme pour certaines capsules gastrorésistantes de menthe poivrée dans le SII ; pas de preuve solide pour les autres usages et risques toxiques chez l’enfant."
 updated: "2026-12-14"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
@@ -75,7 +75,7 @@ Il est donc **établi** que les huiles essentielles exercent des effets pharmaco
 - **ANSES (2024)** — [*Vigil'ANSES n° 24 : Huiles essentielles, à utiliser avec précaution !*](https://vigilanses.anses.fr/fr/node/2150) (bilan des Centres antipoison 2011–2021), dossier de référence [*Huiles essentielles : quels risques pour la santé ?*](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante) et avis sur les sprays et diffuseurs (saisine 2018-SA-0145).
 - **ANSM (2021–2023)** — [*Médicaments à base de plantes et huiles essentielles*](https://ansm.sante.fr/qui-sommes-nous/notre-perimetre/les-medicaments/p/medicaments-a-base-de-plantes-et-huiles-essentielles), [*Médicaments & Grossesse : les bons réflexes*](https://ansm.sante.fr/uploads/2021/06/01/grossesse-medic-gd-public-web-v14-2.pdf) et [*Formulaire national : Mélanges d'huiles essentielles destinés à la voie orale*](https://ansm.sante.fr/uploads/2022/12/30/formulaire-national-melange-he-voie-orale-ntpp1281-2023.pdf).
 - **CRAT — Centre de Référence sur les Agents Tératogènes (mise à jour 2026)** — [*Huiles essentielles — Grossesse*](https://www.lecrat.fr/12143/) et [*Huiles essentielles — Allaitement*](https://www.lecrat.fr/12144/).
-- **Code de la santé publique** — [Article D. 4211-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006913469/2026-10-02).
+- **Code de la santé publique** — [Article D. 4211-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006913469).
 - **EMA** — [Suppositoires contenant des dérivés terpéniques](https://www.ema.europa.eu/en/medicines/human/referrals/terpenic-derivatives) et [monographie sur l’arbre à thé](https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum).
 - **Ball EL, Owen-Booth B, Gray A, Shenkin SD, Hewitt J, McCleery J (2020)** — *Aromatherapy for dementia*, *Cochrane Database Syst Rev*, 8(8):CD003150 (`CD003150.pub3`, `PMID 32813272`, DOI [`10.1002/14651858.CD003150.pub3`](https://doi.org/10.1002/14651858.CD003150.pub3), `PMC7437395`).
 - **Hines S, Steels E, Chang A, Gibbons K (2018)** — *Aromatherapy for treatment of postoperative nausea and vomiting*, *Cochrane Database Syst Rev*, 3(3):CD007598 (`CD007598.pub3`, `PMID 29523018`, DOI [`10.1002/14651858.CD007598.pub3`](https://doi.org/10.1002/14651858.CD007598.pub3), `PMC6494172`).

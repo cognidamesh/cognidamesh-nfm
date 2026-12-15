@@ -21,7 +21,7 @@ The first published dossier covers **[perinatal health and early childhood](/en/
 
 ## I want to understand a study result
 
-The second thematic dossier addresses **[placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)**. Across six sections, it clarifies clinical trial terminology (inert substance, placebo response, placebo effect, contextual effects), blinding and sham-control limits, neurobiological pathways versus strict organic ceilings, common myths and open-label placebos, nocebo mechanisms, and the ethical boundary separating relational care from unvalidated remedies.
+To help interpret clinical trial findings, the second thematic dossier addresses **[placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)**. Across six sections, it clarifies clinical trial terminology (inert substance, placebo response, placebo effect, contextual effects), blinding and sham-control limits, neurobiological pathways versus strict organic ceilings, common myths and open-label placebos, nocebo mechanisms, and the ethical boundary separating relational care from unvalidated remedies.
 
 ## Connection to practice sheets and methodology
 

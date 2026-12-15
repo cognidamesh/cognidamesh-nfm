@@ -102,6 +102,6 @@ Before paying for any sensory program for a child, consult the child's pediatric
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Dérives scolaires** · FR — [Monitoring the claims of the Quertant method in education](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
-- **Autisme Info Service** · FR — [The Tomatis method in French autism guidance](https://www.autismeinfoservice.fr/actualites/autisme/).
+- **Autisme Info Service** · FR — [Autism news and French institutional guidance portal](https://www.autismeinfoservice.fr/actualites/autisme/).
 - **Maison de l’autisme** · FR — [Choosing interventions for a child](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/therapies-neurosensorielles/).

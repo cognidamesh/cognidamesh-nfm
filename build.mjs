@@ -141,6 +141,7 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
     searchExample: 'Essayer « douleur » ou « sommeil »',
     childQuestion: 'Questions sur la santé de mon enfant',
     studyQuestion: 'Comprendre une étude',
+    claimLabel: 'Allégation examinée :',
     reason: 'Pourquoi ce classement ?',
     dossierBoxTitle: 'Dossiers thématiques',
     allDossiersLink: '← Tous les dossiers',
@@ -284,6 +285,7 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
     searchExample: 'Try “pain” or “sleep”',
     childQuestion: 'Questions about my child’s health',
     studyQuestion: 'Understanding a study',
+    claimLabel: 'Claim reviewed:',
     reason: 'Why this rating?',
     allDossiersLink: '← All dossiers',
     fichesBoxTitle: 'Practices Navigation',
@@ -604,7 +606,7 @@ export function buildClaimReviewJsonLd(lang, doc) {
     reviewRating: {
       '@type': 'Rating',
       // The overall evidence level can reflect a different indication or a safety hazard.
-      ratingValue: evidenceReason,
+      alternateName: evidenceReason,
       ratingExplanation: summary,
     },
     reviewBody: summary,
@@ -793,6 +795,10 @@ function renderHomePage(lang, homeDoc, ficheDocs, dossierDocs, coreDocs, skills,
     .map((d) => `<a class="pill-link" data-fiche-card data-search="${escapeHtml(practiceSearchText(d))}" href="${escapeHtml(d.route)}">${escapeHtml(d.meta.title)}</a>`)
     .join('');
 
+  const allPillsNoJs = ficheDocs
+    .map((d) => `<a class="pill-link" href="${escapeHtml(d.route)}">${escapeHtml(d.meta.title)}</a>`)
+    .join('');
+
   const dossierCards = dossierDocs
     .map(
       (d) => `<article class="card">
@@ -868,7 +874,9 @@ function renderHomePage(lang, homeDoc, ficheDocs, dossierDocs, coreDocs, skills,
             <input id="fiches-filter" type="search" autocomplete="off" placeholder="${escapeHtml(t.searchExample)}" aria-controls="home-matches">
             <div id="fiches-count" class="filter-count" aria-live="polite" data-template="${escapeHtml(t.filterTemplate)}"></div>
             <nav class="pill-list" id="home-matches" aria-label="${escapeHtml(t.azIndexAria)}">${allPills}</nav>
+            <p id="fiches-empty" class="filter-empty" hidden>${escapeHtml(t.filterEmptyMsg)}</p>
           </div>
+          <noscript><div class="pill-list">${allPillsNoJs}</div></noscript>
           <div class="home-topics">
             <a href="/${lang}/dossiers/perinatalite-petite-enfance/">${escapeHtml(t.childQuestion)} →</a>
             <a href="/${lang}/dossiers/placebo-nocebo-effets-contextuels/">${escapeHtml(t.studyQuestion)} →</a>
@@ -1122,6 +1130,7 @@ function renderDocumentPage(lang, doc, allDocs) {
       ${renderBadges(doc, null)}
       <h1>${escapeHtml(doc.meta.title)}</h1>
       ${doc.meta.summary ? `<p class="article-summary">${escapeHtml(doc.meta.summary)}</p>` : ''}
+      ${doc.meta.claimReviewed ? `<p class="claim-reviewed"><strong>${escapeHtml(t.claimLabel)}</strong> ${escapeHtml(doc.meta.claimReviewed)}</p>` : ''}
       ${doc.meta.evidenceReason ? `<p class="evidence-reason"><strong>${escapeHtml(t.reason)}</strong> ${escapeHtml(doc.meta.evidenceReason)}</p>` : ''}
       ${metaItems.length ? `<div class="article-meta">${metaItems.join('')}</div>` : ''}
     </header>
@@ -1663,7 +1672,7 @@ export async function buildSite({
     path.join(distDir, 'api/catalog.json'),
     JSON.stringify(
       {
-        schemaVersion: '1.0.0',
+        schemaVersion: '1.1.0',
         contentUpdated,
         site: SITE_ROOT,
         project: 'Cognidamesh-NFM',
@@ -1688,7 +1697,7 @@ export async function buildSite({
     await writeFile(
       path.join(distDir, `api/catalog.${lang}.json`),
       JSON.stringify({
-        schemaVersion: '1.0.0',
+        schemaVersion: '1.1.0',
         contentUpdated,
         language: lang,
         site: SITE_ROOT,

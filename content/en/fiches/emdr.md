@@ -107,7 +107,7 @@ Warning signs include promises to erase trauma instantly through eye movements a
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **CN2R** · FR — [What a session involves. The REM sleep analogy remains hypothetical](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **CN2R** · FR — [Care and support directory for trauma (the REM sleep analogy remains hypothetical)](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
 - **National Center for PTSD** · EN — [Patient guide to EMDR for PTSD](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR and post-traumatic stress](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/emdr/).

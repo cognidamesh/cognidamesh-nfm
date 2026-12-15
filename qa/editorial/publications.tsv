@@ -1,11 +1,11 @@
 pmid	doi	types	notice_for	study
-480560		Journal Article	-	-
-1433763		Journal Article, Research Support, U.S. Gov't, P.H.S., Review	-	-
+480560	10.1001/jama.1979.03300130029014	Journal Article	-	-
+1433763	10.1001/jama.1992.03490220068030	Journal Article, Research Support, U.S. Gov't, P.H.S., Review	-	-
 2455869	10.1038/334287a0	News	-	-
 3147081	10.1136/bmj.297.6663.1578	Journal Article	-	-
 4742894		Journal Article	-	-
 6283354	10.1056/nejm198208053070603	Journal Article	-	-
-6363735		Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+6363735	10.1001/jama.1984.03340320027021	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 6686049		English Abstract, Journal Article	-	-
 8255290	10.1038/366525a0	Journal Article, Research Support, Non-U.S. Gov't	-	-
 8319112		Journal Article	-	-
@@ -15,7 +15,7 @@ pmid	doi	types	notice_for	study
 9551280	10.1016/s0197-2456(97)00150-5	Comparative Study, Journal Article, Systematic Review	-	-
 9870976	10.1523/jneurosci.19-01-00484.1999	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 10213874	10.1159/000021201	Journal Article, Systematic Review	-	-
-10545565		Journal Article	-	-
+10545565	10.1542/peds.104.5.1149	Journal Article	-	-
 10631279	10.1056/nejm200001133420206	Journal Article	-	-
 10636425	10.1001/archopht.118.1.120	Journal Article	-	-
 10675182	10.1016/s0140-6736(99)06457-0	Journal Article, Review	-	-
@@ -120,7 +120,7 @@ pmid	doi	types	notice_for	study
 24160565	10.1186/1741-7015-11-230	Journal Article, Research Support, Non-U.S. Gov't, Network Meta-Analysis	-	-
 24251855	10.1111/famp.12051	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 24294837	10.1037/a0035036	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
-24313058		Historical Article, Journal Article	-	-
+24313058	10.53738/revmed.2013.9.404.2022	Historical Article, Journal Article	-	-
 24338345	10.1002/14651858.cd003388.pub4	Journal Article, Meta-Analysis, Systematic Review	-	-
 24371246	10.1128/jcm.02876-13	Comparative Study, Evaluation Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 24395196	10.1001/jamainternmed.2013.13018	Journal Article, Meta-Analysis, Research Support, U.S. Gov't, P.H.S., Systematic Review	-	-
@@ -142,7 +142,7 @@ pmid	doi	types	notice_for	study
 25739466	10.3310/hta19180	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 25881019	10.1371/journal.pone.0124344	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review, Retracted Publication	-	-
 25892369	10.1002/14651858.cd006821.pub3	Journal Article, Meta-Analysis, Systematic Review	-	-
-25907157	10.1016/s0140-6736(14)62222-4	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't, Published Erratum	-	-
+25907157	10.1016/s0140-6736(14)62222-4	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 25941303	10.1542/peds.2015-0658	Journal Article, Research Support, U.S. Gov't, P.H.S., Systematic Review	-	-
 25941312	10.1542/peds.2015-0660	Journal Article, Research Support, U.S. Gov't, P.H.S., Systematic Review	-	-
 26087681	10.1038/nrn3976	Journal Article, Research Support, N.I.H., Extramural, Research Support, N.I.H., Intramural, Review	-	-
@@ -163,7 +163,6 @@ pmid	doi	types	notice_for	study
 27115216	10.1002/14651858.cd011995.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 27115477	10.1002/14651858.cd010346.pub2	Journal Article, Meta-Analysis, Systematic Review	-	-
 27119968	10.1001/jamapsychiatry.2016.0076	Journal Article, Meta-Analysis	-	-
-27124109	10.1002/14651858.cd012122.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 27145521	10.1111/jpc.13124	Letter	-	-
 27157193	10.1016/j.spsy.2016.03.004	Journal Article	-	-
 27192949	10.1002/14651858.cd009356.pub3	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-

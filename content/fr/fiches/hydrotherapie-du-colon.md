@@ -45,7 +45,7 @@ L’analyse d’Ernst (2010, `PMID 20456189`) relève un décalage entre les pro
 
 ## 4. État des preuves cliniques
 
-**Bien-être.** La revue systématique d’Acosta et Cash (2009, `PMID 19724266`) ne trouve pas d’essais rigoureux démontrant un gain de santé générale. Dans *The dangers of colon cleansing* (2011, `PMID 21814639`), Ranit Mishori, Aye Otubu et Aminah Alleyne Jones présentent deux cas commentés. Ces observations illustrent des risques sans permettre d’en mesurer la fréquence.
+**Bien-être.** La revue systématique d’Acosta et Cash (2009, `PMID 19724266`) ne trouve pas d’essais rigoureux démontrant un gain de santé générale. Dans *The dangers of colon cleansing* (2011, `PMID 21814639`), Ranit Mishori, Aye Otubu et Aminah Alleyne Jones synthétisent une vingtaine d'études cliniques autour de deux observations commentées. Ces données illustrent des risques documentés sans permettre d’en mesurer la fréquence.
 
 **Indications médicales distinctes.** Le NICE (HTG462, § 1) estime que l’irrigation transanale avec le système Peristeen Plus peut atténuer la constipation et l’incontinence chez certaines personnes présentant un dysfonctionnement intestinal. Le choix du dispositif, l’apprentissage et le suivi professionnel font partie de cette prise en charge. Ces résultats ne s’appliquent pas aux irrigations commerciales de bien-être.
 

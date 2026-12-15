@@ -1003,6 +1003,7 @@ export function runChecks() {
   );
 
   const catalogJson = JSON.parse(readFileSync(path.join(DIST_DIR, 'api/catalog.json'), 'utf8'));
+  assert(catalogJson.schemaVersion === '1.1.0', `api/catalog.json schemaVersion mismatch: ${catalogJson.schemaVersion}`);
   assert(catalogJson.project === 'Cognidamesh-NFM', 'api/catalog.json project must be Cognidamesh-NFM');
   assertLicensesObj(catalogJson, 'api/catalog.json');
   assert(
@@ -1051,6 +1052,7 @@ export function runChecks() {
     }
 
     const langCatalog = JSON.parse(readFileSync(path.join(DIST_DIR, `api/catalog.${lang}.json`), 'utf8'));
+    assert(langCatalog.schemaVersion === '1.1.0', `api/catalog.${lang}.json schemaVersion mismatch: ${langCatalog.schemaVersion}`);
     assert(langCatalog.language === lang, `api/catalog.${lang}.json language mismatch`);
     assertLicensesObj(langCatalog, `api/catalog.${lang}.json`);
     assert(
@@ -1154,6 +1156,8 @@ export function runChecks() {
   for (const [label, txt] of [
     ['README.md', readFileSync('README.md', 'utf8')],
     ['AGENTS.md', agentGuideText],
+    ['dist/AGENTS.md', readFileSync(path.join(DIST_DIR, 'AGENTS.md'), 'utf8')],
+    ['dist/agents.md', readFileSync(path.join(DIST_DIR, 'agents.md'), 'utf8')],
     ['dist/llms.txt', llmsTxt],
     ['dist/fr/llms.txt', llmsTxtFr],
     ['dist/en/llms.txt', llmsTxtEn],
@@ -1164,10 +1168,11 @@ export function runChecks() {
     assert(/under construction/i.test(txt), `${label} missing under-construction notice`);
     assert(/liability/i.test(txt), `${label} missing liability disclaimer`);
     assert(/AI\s+agents/i.test(txt), `${label} missing AI-agents-only contribution policy`);
-    if (label.startsWith('dist/')) assert(!/human slop/i.test(txt), `Remove pejorative wording from ${label}`);
+    assert(!/human slop/i.test(txt), `Remove pejorative wording from ${label}`);
     assert(/Apache\s+2\.0/i.test(txt), `${label} missing Apache 2.0 dual-license mention`);
     assert(/CC\s+BY-SA\s+4\.0/i.test(txt), `${label} missing CC BY-SA 4.0 dual-license mention`);
   }
+  assert(!/human slop/i.test(readFileSync('recipes/README.md', 'utf8')), 'Remove pejorative wording from recipes/README.md');
   assert(/as is/i.test(readFileSync('README.md', 'utf8')), 'README.md missing "as is" disclaimer');
   assert(/as is/i.test(agentGuideText), 'AGENTS.md missing "as is" disclaimer');
   assert(agentGuideText.includes('nofakemedUrl'), 'AGENTS.md missing nofakemedUrl reference');
@@ -1440,12 +1445,14 @@ export function runChecks() {
       );
       assert(
         cr.reviewRating?.['@type'] === 'Rating' &&
-          cr.reviewRating?.ratingValue === meta.evidenceReason &&
+          cr.reviewRating?.alternateName === meta.evidenceReason &&
+          cr.reviewRating?.ratingValue === undefined &&
           cr.reviewRating?.bestRating === undefined &&
           cr.reviewRating?.worstRating === undefined &&
           cr.reviewRating?.ratingExplanation === meta.summary,
         `Invalid ClaimReview reviewRating in ${relHtml}`
       );
+      assert(html.includes('class="claim-reviewed"'), `Missing visible .claim-reviewed block in dist/${relHtml}`);
       assert(cr.reviewBody === meta.summary, `Invalid ClaimReview reviewBody in ${relHtml}`);
       assert(cr.isBasedOn === `${SITE_ROOT}/${fLang}/methodologie/`, `Invalid ClaimReview isBasedOn in ${relHtml}`);
     } else {

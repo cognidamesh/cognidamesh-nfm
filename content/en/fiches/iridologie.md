@@ -90,7 +90,6 @@ High-definition slit-lamp cameras, technical vocabulary, and detailed colored ir
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Comparing iris charts with anatomy](https://www.afis.org/Qu-est-ce-que-l-iridologie).
-- **NIDDK** · EN — [Wilson disease, a clinical sign in the cornea](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/iridologie/).
 
 #### Background and personal accounts

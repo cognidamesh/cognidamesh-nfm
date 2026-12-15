@@ -66,7 +66,7 @@ Under Bayesian clinical reasoning, an assertion that contradicts established phy
 
 ## Separating specific efficacy from contextual and placebo effects
 
-Improvement after an appointment never proves that a technique's claimed mechanism worked. To avoid common causal errors, Cognidamesh-NFM separates four notions established in clinical trial methodology (Hróbjartsson & Gøtzsche 2010; Colloca & Barsky 2020):
+Improvement after an appointment never proves that a technique's claimed mechanism worked. To avoid common causal errors, Cognidamesh-NFM separates five notions established in clinical trial methodology (Hróbjartsson & Gøtzsche 2010; Colloca & Barsky 2020):
 
 - **Placebo substance or procedure:** an intervention with no demonstrated specific activity for the target condition, whether a pure placebo (inert tablet), an impure placebo (active substance prescribed outside any proven mechanism for that symptom), or a sham procedure (superficial skin incisions without internal repair, retractable needles).
 - **Overall placebo response:** the total change observed in a placebo arm or following a consultation. It merges **natural course and regression to the mean** (acute low back pain, infant colic, teething, colds, and passing anxiety often subside naturally after the symptom peak that prompted care), co-interventions, and measurement bias.
@@ -110,7 +110,7 @@ Cognidamesh-NFM strictly distinguishes **peer-reviewed systematic reviews publis
 - **Excluded from Tier 1 probative sources:** communication, networking, or summary outputs not peer-reviewed as CDSR systematic reviews (specifically thematic *Fields* including the *Cochrane Complementary Medicine Field*, their national satellites, *blogshots*, *Evidence Maps*, and outreach media), as well as raw **CENTRAL** registry records cited as evidence of efficacy without independent critical appraisal.
 - **Mandatory five-point audit for any cited CDSR review:** using a review as evidence requires five checks: (1) authorship and editorial oversight by an independent clinical or methodological group, free from funding or steering by non-conventional therapy advocacy structures; (2) absence of unmanaged financial, institutional, or allegiance conflicts of interest among lead authors; (3) explicit accounting for geographic, publication, and blinding biases in included trials (such as trial corpora from specific regions or specialty journals with documented near-uniform positivity rates); (4) faithful reporting of GRADE certainty ratings and minimal clinically important differences; and (5) active editorial status (excluding or explicitly flagging withdrawn or superseded reviews).
 
-The review register distinguishes findings from bibliographic records from checks still pending with the publisher. A review awaiting verification provides context only. It cannot justify a rating or a safety warning. Funding of the trials and of the review itself are assessed separately.
+The [review register (`qa/editorial/cdsr.json`)](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/qa/editorial/cdsr.json) distinguishes findings from bibliographic records from checks still pending with the publisher. A review awaiting verification provides context only. It cannot justify a rating or a safety warning. Funding of the trials and of the review itself are assessed separately.
 
 ### Tier 2 — Complementary reading and science popularization
 

@@ -107,7 +107,7 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CN2R** · FR — [Déroulement des séances. Le parallèle avec le sommeil paradoxal reste hypothétique](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **CN2R** · FR — [Portail d'orientation pour trouver une aide spécialisée (le parallèle avec le sommeil paradoxal reste hypothétique)](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
 - **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR et stress post-traumatique](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).

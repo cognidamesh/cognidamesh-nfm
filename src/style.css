@@ -388,10 +388,15 @@ pre:focus-visible,
   margin-top: .55rem;
 }
 
+.claim-reviewed,
 .evidence-reason {
   border-left: 3px solid var(--teal);
   padding-left: .85rem;
   margin-top: 1rem;
+}
+
+.claim-reviewed {
+  border-left-color: var(--line);
 }
 
 .prose .background-reading {

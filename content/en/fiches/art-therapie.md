@@ -6,7 +6,7 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Possible benefits for some symptoms vary by activity. Evidence in dementia remains too uncertain for a conclusion. Replacing established care can cause harm."
 claimReviewed: "Art therapy workshops improve depressive symptoms and well-being during cancer care."
-evidenceReason: "In cancer care, findings for music interventions may not apply to visual arts."
+evidenceReason: "Heterogeneous, limited-certainty evidence in cancer care; findings for music interventions do not apply to visual arts."
 updated: "2026-12-14"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
@@ -132,4 +132,4 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Cochrane** · FR — [Plain-language summary of the dementia review cited above](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
+- **Cochrane** · EN — [Plain-language summary of the dementia review cited above](https://www.cochrane.org/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).

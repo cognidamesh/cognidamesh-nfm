@@ -2,7 +2,7 @@
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/30027204/",
     "locator": "Johnson et coll., 2018, résultats et modèles de survie",
-    "pages": ["dossiers/placebo-nocebo-effets-contextuels", "fiches/medecine-integrative", "fiches/decodage-biologique", "fiches/beljanski"],
+    "pages": ["dossiers/placebo-nocebo-effets-contextuels", "fiches/medecine-integrative", "fiches/decodage-biologique", "fiches/beljanski", "fiches/homeopathie", "fiches/naturopathie"],
     "population": "Personnes atteintes de cancers curables",
     "intervention": "Recours déclaré à une approche complémentaire chez 258 personnes",
     "comparator": "1 032 témoins appariés",
@@ -25,7 +25,7 @@
     "duration": "Immédiate",
     "result": "Pas de différence significative. Écart ajusté sur LATCH de -0,11.",
     "limitations": "IC à 95 % de -0,89 à 0,68. Ne renseigne pas sur la durée de l’allaitement.",
-    "values": ["112"],
+    "values": ["112", "-0.11", "-0.89", "0.68"],
     "fr": ["geste simulé", "aucune différence significative immédiate", "LATCH"],
     "en": ["sham", "no significant immediate difference", "LATCH"]
   },
@@ -52,7 +52,7 @@
     "intervention": "Exposition suspectée à des produits de dentition",
     "comparator": "Aucun, signalements spontanés",
     "outcome": "Manifestations compatibles avec une toxicité à la belladone",
-    "duration": "Cumul cité dans le document de 2022, sans suivi individuel uniforme",
+    "duration": "Recherche FAERS conduite par la FDA en 2016 (reprise dans le guide de décembre 2022), sans suivi individuel uniforme",
     "result": "99 signalements",
     "limitations": "Causalité individuelle et incidence impossibles à établir à partir des seuls signalements.",
     "values": ["99"],
@@ -69,8 +69,8 @@
     "outcome": "Douleur sur échelle visuelle analogique",
     "duration": "Pendant et après le geste, selon le moment de l’hypnose",
     "result": "Avant le geste, différence moyenne de -0,88 cm sur la douleur ultérieure. Pendant le geste, -1,14 cm sur la douleur concomitante.",
-    "limitations": "IC à 95 % de -1,72 à -0,05 pour la première estimation. Effet sur la consommation d’opioïdes incertain.",
-    "values": ["142", "9238", "-0.88", "-1.72", "-0.05", "-1.14"],
+    "limitations": "IC à 95 % de -1,72 à -0,05 avant le geste et de -1,86 à -0,41 pendant le geste. Effet sur la consommation d’opioïdes incertain.",
+    "values": ["142", "9238", "-0.88", "-1.72", "-0.05", "-1.14", "-1.86", "-0.41"],
     "fr": ["pré-interventionnelle", "insuffisantes.{1,100}opioïdes"],
     "en": ["pre-procedural", "insufficient.{1,100}opioid"]
   },
@@ -83,8 +83,8 @@
     "comparator": "Groupes témoins des 60 essais randomisés",
     "outcome": "Différence moyenne standardisée sur des critères de santé",
     "duration": "Durées propres à chaque essai",
-    "result": "DMS de 0,35 tous critères confondus, 0,39 pour les mesures déclarées et 0,09 pour les mesures objectives.",
-    "limitations": "IC à 95 % de 0,26 à 0,44 pour l’effet global. Critères hétérogènes et absence d’aveugle.",
+    "result": "DMS de 0,35 tous critères confondus, 0,39 pour les mesures déclarées et 0,09 (statistiquement non significatif) pour les mesures objectives.",
+    "limitations": "IC à 95 % de 0,26 à 0,44 pour l’effet global ; écart sur mesures objectives statistiquement non significatif (`k = 17`, `n = 1 250`). Critères hétérogènes et absence d’aveugle.",
     "values": ["60", "4554", "0.35", "0.26", "0.44", "0.39", "0.09"],
     "fr": ["rapportés par les participants.{1,30}0,39", "objectives.{1,30}0,09"],
     "en": ["self-reported.{1,30}0.39", "objective.{1,30}0.09"]

@@ -90,7 +90,6 @@ Le recours à un appareil optique haute définition, à un vocabulaire anatomiqu
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Comparer les cartes iriennes à l’anatomie](https://www.afis.org/Qu-est-ce-que-l-iridologie).
-- **NIDDK** · EN — [Maladie de Wilson, un signe clinique situé sur la cornée](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/iridologie/).
 
 #### Contexte et témoignages

@@ -6,7 +6,7 @@ category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Peppermint oil capsules may offer short-term relief in irritable bowel syndrome. Essential oils can cause poisoning, especially in young children."
 claimReviewed: "Enteric-coated peppermint oil capsules relieve symptoms of irritable bowel syndrome."
-evidenceReason: "Possible benefit in irritable bowel syndrome is specific to certain peppermint oil capsules."
+evidenceReason: "Limited short-term evidence for specific enteric-coated peppermint oil capsules in IBS; no solid proof for other uses and toxicity hazards in children."
 updated: "2026-12-14"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
@@ -75,7 +75,7 @@ It is **established** that essential oils contain potent molecules with document
 - **ANSES (2024):** [*Vigil'ANSES No. 24: Essential oils should be used with caution*](https://vigilanses.anses.fr/en/node/2157) (poison control center review 2011–2021), reference dossier [*Huiles essentielles : quels risques pour la santé ?*](https://www.anses.fr/fr/content/huiles-essentielles-quels-risques-pour-la-sante) (in French), and opinion on domestic sprays and diffusers (request 2018-SA-0145).
 - **ANSM (2021–2023):** [*Médicaments à base de plantes et huiles essentielles*](https://ansm.sante.fr/qui-sommes-nous/notre-perimetre/les-medicaments/p/medicaments-a-base-de-plantes-et-huiles-essentielles), [*Médicaments & Grossesse : les bons réflexes*](https://ansm.sante.fr/uploads/2021/06/01/grossesse-medic-gd-public-web-v14-2.pdf), and [*Formulaire national : Mélanges d'huiles essentielles destinés à la voie orale*](https://ansm.sante.fr/uploads/2022/12/30/formulaire-national-melange-he-voie-orale-ntpp1281-2023.pdf).
 - **CRAT — Centre de Référence sur les Agents Tératogènes (updated 2026):** [*Huiles essentielles — Grossesse*](https://www.lecrat.fr/12143/) and [*Huiles essentielles — Allaitement*](https://www.lecrat.fr/12144/) (in French).
-- **French Public Health Code** — [Article D. 4211-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006913469/2026-10-02).
+- **French Public Health Code** — [Article D. 4211-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006913469).
 - **EMA** — [Suppositories containing terpenic derivatives](https://www.ema.europa.eu/en/medicines/human/referrals/terpenic-derivatives) and [tea tree oil monograph](https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum).
 - **Ball EL, Owen-Booth B, Gray A, Shenkin SD, Hewitt J, McCleery J (2020):** *Aromatherapy for dementia*, *Cochrane Database Syst Rev*, 8(8):CD003150 (`CD003150.pub3`, `PMID 32813272`, DOI [`10.1002/14651858.CD003150.pub3`](https://doi.org/10.1002/14651858.CD003150.pub3), `PMC7437395`).
 - **Hines S, Steels E, Chang A, Gibbons K (2018):** *Aromatherapy for treatment of postoperative nausea and vomiting*, *Cochrane Database Syst Rev*, 3(3):CD007598 (`CD007598.pub3`, `PMID 29523018`, DOI [`10.1002/14651858.CD007598.pub3`](https://doi.org/10.1002/14651858.CD007598.pub3), `PMC6494172`).

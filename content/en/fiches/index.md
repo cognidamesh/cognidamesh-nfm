@@ -18,7 +18,7 @@ To make sheets easy to compare without flattening clinical nuance, every entry i
 3. **Biological plausibility and legal framework**: compatibility of claimed mechanisms with established biology and applicable practice rules.
 4. **Clinical evidence**: synthesis of independent peer-reviewed systematic reviews (vetted CDSR reviews and PubMed/MEDLINE literature), institutional assessments (Inserm, HAS, NICE, NHMRC), and trials controlled against placebo or sham procedures.
 5. **Documented risks and loss of chance**: direct toxicity, delayed diagnosis or standard treatment, financial exploitation, and coercive group warning signs.
-6. **Sources and further reading**: probative Tier 1 references (official health authorities and primary peer-reviewed literature), followed in a distinct Tier 2 subsection by reliable science-popularization and knowledge-summary resources.
+6. **Sources and further reading**: probative Tier 1 references (evidence reviews, studies and official documents), followed in a distinct Tier 2 subsection by reliable science-popularization and knowledge-summary resources.
 
 ## What does the rating mean?
 

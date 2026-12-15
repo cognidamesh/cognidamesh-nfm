@@ -85,7 +85,7 @@ Signaux d'alerte :
 - **Jayasinghe S, Guillot T, Bissoon L, Greenway F (2013)** — *Mesotherapy for local fat reduction*, *Obes Rev*, 14(10):780-791, DOI : [`10.1111/obr.12049`](https://doi.org/10.1111/obr.12049) ([PMID : `23800269`](https://pubmed.ncbi.nlm.nih.gov/23800269/)).
 - **Plachouri KM, Georgiou S (2019)** — *Mesotherapy: Safety profile and management of complications*, *J Cosmet Dermatol*, 18(6):1601-1605, DOI : [`10.1111/jocd.13115`](https://doi.org/10.1111/jocd.13115) ([PMID : `31444843`](https://pubmed.ncbi.nlm.nih.gov/31444843/)).
 - **Gupta AK, Polla Ravi S, Wang T, Talukder M, Starace M, Piraccini BM (2023)** — *Systematic review of mesotherapy: a novel avenue for the treatment of hair loss*, *J Dermatolog Treat*, 34(1):2245084, DOI : [`10.1080/09546634.2023.2245084`](https://doi.org/10.1080/09546634.2023.2245084) ([PMID : `37558233`](https://pubmed.ncbi.nlm.nih.gov/37558233/)).
-- **Décret n° 2011-382 du 11 avril 2011** — [Texte consolidé, article 1 et annulation de l’article 2](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000023845272/2011-04-13).
+- **Décret n° 2011-382 du 11 avril 2011** — [Texte consolidé, article 1 et annulation de l’article 2](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000023845272).
 
 ### Lectures complémentaires et vulgarisation scientifique
 
