@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "L’Inserm n’a identifié en 2018 aucune donnée probante sur l’efficacité ou la sécurité de l’étiopathie. Les manipulations cervicales exposent à de possibles complications graves. En France, le titre n’est pas réglementé."
 claimReviewed: "Les manipulations d’étiopathie apportent un bénéfice spécifique dans les douleurs du dos ou les troubles digestifs."
 evidenceReason: "Les évaluations disponibles ne démontrent pas d’effet propre sur le dos ou la digestion."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 5
@@ -22,13 +22,13 @@ L'étiopathie est classée selon la grille [Cognidamesh-NFM](/fr/methodologie/) 
 | Indication ou allégation | Niveau de preuve | Synthèse clinique |
 |---|---|---|
 | Douleurs rachidiennes, troubles digestifs, sinusites, otites, infections urinaires, troubles gynécologiques | Absence de preuve d’efficacité spécifique | En 2018, l’Inserm n’a identifié aucune donnée probante validant le diagnostic étiopathique ou le bénéfice clinique. |
-| Manipulations cervicales sans bilan médical | Réfuté ou risque majeur (alerte sécurité) | Alerte explicite de l'Inserm (2018) sur les accidents vasculaires et dissections artérielles associés aux manipulations du cou. |
+| Manipulations cervicales sans bilan médical | Réfuté ou risque majeur (alerte sécurité) | L’Inserm (2018) signale que des accidents vasculaires graves peuvent survenir lors de manipulations cervicales, toutes pratiques manuelles confondues. |
 
 Trois niveaux d'analyse résument l'état du dossier :
 
 - **Ce qui est établi :** L'expertise collective Inserm de 2018 confirme qu'aucune étude clinique contrôlée méthodologiquement valide ne démontre l'efficacité de l'étiopathie, souligne les risques graves liés aux manipulations cervicales et relève que la profession n'est ni reconnue ni réglementée par l'État en France.
 - **Explications possibles.** L’évolution spontanée des symptômes, le retour vers leur niveau habituel après une poussée, les soins associés et le contexte de la consultation peuvent contribuer au mieux-être rapporté. La part de chaque facteur est inconnue.
-- **Ce qui reste inconnu :** L'efficacité comparative de l'étiopathie dans une indication clinique quelconque ainsi que la fréquence réelle des incidents vasculaires ou infectieux liés à son exercice en cabinet privé.
+- **Ce qui reste inconnu.** Les données examinées par l’Inserm ne permettent pas d’établir l’efficacité comparative de l’étiopathie ni d’estimer la fréquence des complications vasculaires propres aux manipulations cervicales pratiquées en étiopathie.
 
 > *Mention informative : cette fiche présente une synthèse documentée de la littérature médicale et du cadre réglementaire à titre strictement informatif. Elle ne remplace ni un diagnostic ni une consultation médicale.*
 
@@ -68,7 +68,7 @@ Signaux d'alerte à repérer :
 
 ### Évaluations, études et textes officiels
 
-- **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
+- **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B). Synthèse du rapport, p. 2.
 - **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
 - **Ministère de la Santé** — [Réponse au Sénat, question n° 10338, 3 septembre 2020](https://www.senat.fr/questions/base/2019/qSEQ190510338.html).
 - **Cour de cassation** — [Chambre criminelle, 17 juillet 1987](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007519581).

@@ -8,7 +8,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Trials in anxiety have yielded mixed results. The proposed vibrational mechanism is unsubstantiated, and replacing psychological or psychiatric care with these remedies can delay effective support."
 claimReviewed: "Bach flower remedies can replace recommended care for anxiety or ADHD."
 evidenceReason: "Trials do not support replacing care for anxiety or ADHD with these remedies."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 13
@@ -25,7 +25,8 @@ Bach remedies are highly diluted flower essences. Their presence in pharmacies a
 | Exam anxiety and ADHD | No evidence of specific efficacy | Four trials found no significant advantage over placebo. Certainty was low or very low (Thaler et al., 2009). |
 | Anxiety in adults with overweight or obesity | Limited or conflicting evidence | One trial reported a favorable result after four weeks (Fusco et al., 2021). Duration of effect and applicability to other populations remain uncertain. |
 | Pain | No evidence of specific efficacy | Thaler et al. identified no prospective controlled trial in 2009. |
-| Depression, autism, sleep disorders | No evidence of specific efficacy | Findings for exam anxiety cannot answer these questions. |
+| Sleep disorders | No evidence of specific efficacy | One trial reported improved sleep quality as a secondary outcome in adults with anxiety and overweight or obesity. This exploratory finding does not establish efficacy for a sleep disorder. |
+| Depression and autism | No evidence of specific efficacy | Findings for exam anxiety cannot answer these questions. |
 | Hope and quality of life in advanced cancer | No evidence of specific efficacy | No statistically significant difference from placebo in the trial by Silva et al. (2026). |
 
 - **Biological plausibility:** implausible (water and alcohol cannot store an "emotional memory" or "vibrational signature" from steeped flower petals).
@@ -50,14 +51,14 @@ The 2009 and 2010 reviews predate several trials in other populations.
 - **Thaler et al. (2009)** identified three trials in exam anxiety and one in attention deficit hyperactivity disorder (ADHD). Low study quality limits confidence in the findings. No prospective controlled trial on pain met the review criteria.
 - **Ernst (2010)** found no superiority of the remedies over placebo in the most reliable randomized trials in the review.
 - **Pivotal controlled trials (ADHD, exam anxiety, stress):** in a three-month double-blind randomized trial in 40 children with ADHD (Pintov et al., 2005), Bach flower remedies showed no statistical superiority over placebo. Similarly, a double-blind randomized trial by Walach et al. (2001; 55 analyzed participants) found no advantage over placebo for exam anxiety—consistent with the negative double-blind trial by Armstrong and Ernst (2001) on *Five Flower Remedy*. More recently, a randomized trial against placebo diluent in 87 primary-care nurses (Gava & Turrini, 2024) found no significant difference on perceived stress (`p = 0.750` between groups despite similar within-group reductions over time).
-- **Other populations.** Fusco et al. (2021) reported greater reductions in anxiety after four weeks with flower remedies than with placebo in 81 adults with overweight or obesity. In another randomized trial, Silva et al. (2026) followed 99 people with advanced cancer for 120 days. Groups did not differ significantly in hope or quality of life. None of these outcomes measures survival.
+- **Other populations.** Fusco et al. (2021) reported greater reductions in anxiety after four weeks with flower remedies than with placebo in a trial of 81 adults with overweight or obesity and moderate to high anxiety. The Pittsburgh Sleep Quality Index (PSQI), a secondary outcome, also favored flower remedies (p = 0.027). This short-term finding needs confirmation. In another randomized trial, Silva et al. (2026) followed 99 people with advanced cancer for 120 days. Groups did not differ significantly in hope or quality of life. None of these outcomes measures survival.
 
 The favorable anxiety finding in a specific population needs confirmation. It does not validate the proposed mechanism. As illustrated by the Cochrane review by Hróbjartsson and Gøtzsche (2010, `CD003974.pub3`, `PMID 20091554`) and the trial by Kaptchuk et al. (2008, `PMID 18390493`), perceived relief may also reflect changes in symptoms over time, regression to the mean, expectations or supportive attention. See [Placebo, nocebo and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) for ways to investigate these contributions.
 
 ## Documented risks, loss of chance, and vigilance
 
 1. **Alcohol content:** classic formulations contain about 27% ethanol. Outside alcohol-free versions, giving them exposes young children, pregnant women, people with liver disease, or patients recovering from alcohol dependence to unnecessary ethanol.
-2. **Loss of chance in mental health and pediatrics:** relying on flower drops for major depression, severe anxiety disorders, or bipolar disorder delays proven psychotherapy or psychiatric medication. Science-popularization and critical-review articles by AFIS have also highlighted unsubstantiated marketing of Bach remedies to parents of autistic children.
+2. **Loss of chance in mental health and pediatrics:** substituting flower drops for care for major depression, severe anxiety disorders, or bipolar disorder may delay proven psychotherapy or psychiatric medication. Science-popularization and critical-review articles by AFIS have also highlighted unsubstantiated marketing of Bach remedies to parents of autistic children.
 3. **Unregulated counseling and vulnerabilities:** networks of "certified Bach practitioners" with no clinical training in mental health offer paid emotional assessments and custom blends. As detailed in Monvoisin's epistemological and pharmacological critical analysis (*Annales pharmaceutiques françaises*, 2005), Bach's vitalist doctrine creates psychological vulnerabilities to unproven therapies and sectarian drift.
 4. **Rhetorical signs:** talk of "blocked soul energy," vitalist language, and implied credibility from pharmacy or health-food store distribution.
 
@@ -71,7 +72,7 @@ The favorable anxiety finding in a specific population needs confirmation. It do
 
 - **European Union — Commission Regulation (EU) No 432/2012 of 16 May 2012:** [*List of permitted health claims made on foods (EUR-Lex)*](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0432), alongside UK regulatory guidance **ASA / CAP** ([*Health: Bach and other flower remedies*](https://www.asa.org.uk/advice-online/health-bach-and-other-flower-remedies.html)).
 - **Thaler K et al. (2009):** *Bach Flower Remedies for psychological problems and pain: a systematic review*, *BMC Complementary and Alternative Medicine*, 9:16, [PMID 19470153](https://pubmed.ncbi.nlm.nih.gov/19470153/), DOI [`10.1186/1472-6882-9-16`](https://doi.org/10.1186/1472-6882-9-16) ([full text PMC2695424](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695424/)).
-- **Ernst E (2010):** *Bach flower remedies: a systematic review of randomised clinical trials*, *Swiss Medical Weekly*, 140:w13079, DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079) ([SMW PDF](https://smw.ch/index.php/smw/article/download/1167/1218/2480)).
+- **Ernst E (2010):** *Bach flower remedies: a systematic review of randomised clinical trials*, *Swiss Medical Weekly*, 140:w13079, [PMID 20734279](https://pubmed.ncbi.nlm.nih.gov/20734279/), DOI [`10.4414/smw.2010.13079`](https://doi.org/10.4414/smw.2010.13079) ([SMW PDF](https://smw.ch/index.php/smw/article/download/1167/1218/2480)).
 - **Pintov S, Hochman M, Livne A, Heyman E, Lahat E (2005):** *Bach flower remedies used for attention deficit hyperactivity disorder in children--a prospective double blind controlled study*, *Eur J Paediatr Neurol*, 9(6):395-398 (`PMID 16257245`, DOI [`10.1016/j.ejpn.2005.08.001`](https://doi.org/10.1016/j.ejpn.2005.08.001)).
 - **Gava FGS, Turrini RNT (2024):** *Flower therapy and perceived stress in primary health care nursing professionals: randomized clinical trial*, *Rev Gaucha Enferm*, 45:e20230132 (`PMID 38922232`, DOI [`10.1590/1983-1447.2024.20230132.en`](https://doi.org/10.1590/1983-1447.2024.20230132.en)).
 - **Walach H, Rilling C, Engelke U (2001):** *Efficacy of Bach-flower remedies in test anxiety: a double-blind, placebo-controlled, randomized trial with partial crossover*, *J Anxiety Disord*, 15(4):359-366 (`PMID 11474820`, DOI [`10.1016/s0887-6185(01)00069-x`](https://doi.org/10.1016/s0887-6185(01)00069-x)).

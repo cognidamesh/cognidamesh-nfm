@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No established specific benefit for Fournil’s psycho-energetic method. Short-term relaxation and smell training after an infection address separate questions."
 claimReviewed: "Gilles Fournil’s method treats psychological trauma by using scents to act on chakras."
 evidenceReason: "Studies on smell recovery cannot establish a chakra-based treatment for psychological trauma."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 15
@@ -36,7 +36,7 @@ Gilles Fournil created olfactotherapy in France in 1992 as a "psycho-energetic" 
 
 ## Biological plausibility and regulatory framework
 
-Neuroanatomy does give smell a direct pathway: signals from the nasal olfactory epithelium travel via the olfactory bulb straight to limbic regions (including the amygdala and hippocampus) without first passing through the thalamus. That wiring explains why a familiar scent can trigger vivid memories and emotions faster than a sight or sound.
+Signals from the nasal olfactory epithelium reach the olfactory bulb. Olfactory pathways have close links with brain networks involved in emotion and memory. A familiar scent can evoke a particularly vivid and emotional autobiographical memory (Larsson et al., 2014).
 
 By contrast, olfactotherapy's own claims (assigning a specific "vibrational frequency" to each oil, tying oils to seven chakras, and dissolving psychological trauma through inhalation) have no testable neurobiological or psychological basis. Moreover, a double-blind factorial experiment in 96 healthy women (Howard & Hughes, 2008) showed that lavender aroma had no direct effect on skin conductance; expectancy cues from verbal instructions, rather than scent itself, explained physiological relaxation changes.
 
@@ -48,7 +48,7 @@ Three questions need separate consideration.
 
 - **Psycho-energetic method.** A [PubMed search](https://pubmed.ncbi.nlm.nih.gov/?term=%28olfactotherapy%5BTitle%2FAbstract%5D%20OR%20olfactoth%C3%A9rapie%5BTitle%2FAbstract%5D%20OR%20%22Gilles%20Fournil%22%5BTitle%2FAbstract%5D%29%20AND%20%28%221800%2F01%2F01%22%5BDate%20-%20Publication%5D%20%3A%20%222026%2F12%2F13%22%5BDate%20-%20Publication%5D%29) through December 13, 2026, in titles and abstracts (`olfactotherapy` OR `olfactothérapie` OR `"Gilles Fournil"`) identified no trial evaluating this method. This targeted search may miss studies using other terms or absent from the database.
 - **Inhalation and relaxation.** Hedigan et al. (2023) examined stress and anxiety in clinical settings, Yoo and Park (2023) studied lavender inhalation for anxiety, and Cheong et al. (2021) reviewed sleep problems. Some trials report short-term improvements. Protocols vary, and the presence of a scent is difficult to conceal. Expectations can influence results.
-- **Medical olfactory training in ENT care (distinct field):** a recent meta-analysis (Delgado-Lima et al., 2024; 36 articles) confirms measurable yet heterogeneous gains in olfactory test scores from standardized medical training (`g = 0.755`, 95% CI `[0.572, 0.937]`), shaped by duration, age, and etiology. Specifically in post-viral smell loss, a meta-analysis by Kattar et al. (2021; 4 pooled controlled studies) found higher odds of clinically meaningful TDI improvement (`> 5.5` points; `OR = 2.77`, 95% CI `1.67–4.58`).
+- **Medical olfactory training.** Delgado-Lima et al. (2024) collected 45 estimates of change in overall olfactory scores before and after training from 36 articles. The standardized mean change was 0.755 (Hedges’ g, 95% CI 0.572 to 0.937). The magnitude of change varied with age and training duration. This before-and-after comparison alone cannot separate the effects of training from spontaneous recovery. For post-viral smell loss, Kattar et al. (2021) pooled four controlled studies. Participants who trained had higher odds of improving by more than 5.5 points on the TDI score (odor threshold, discrimination and identification) than controls (odds ratio 2.77, 95% CI 1.67 to 4.58).
 - **After COVID-19.** In 2022, O’Byrne et al. found just two small trials (30 participants) of treatments for persistent smell disorders. Since then, Mogensen et al. (2025) have randomized 65 participants to twelve weeks of training or the same protocol with odorless oils. They found no significant difference on smell tests. A meta-analysis by Albazee et al. (2026, 10 randomized trials, 628 patients) found a small average benefit on these tests compared with control groups (standardized mean difference 0.30, 95% CI 0.08–0.51).
 
 Olfactory training trials assess neither chakras nor the treatment of psychological trauma. Relaxation during a session may also reflect a calm setting, breathing or the recall of pleasant memories.
@@ -56,7 +56,7 @@ Olfactory training trials assess neither chakras nor the treatment of psychologi
 ## Documented risks, loss of chance, and vigilance
 
 1. **Respiratory and allergic reactions:** even at bottle-inhalation doses, volatile terpenes from essential oils can irritate airways, trigger headaches, or provoke asthma attacks and allergic reactions, especially in children. The collective risk assessment by France's [ANSES on essential-oil sprays and diffusers (2020, request `2018-SA-0145`)](https://www.anses.fr/fr/system/files/AIR2018SA0145Ra.pdf) documents the formation of secondary organic aerosols, formaldehyde, and hydrogen peroxide when terpenes react with indoor ozone, advising heightened caution in people with asthma or chronic respiratory disease (see our [Aromatherapy sheet](/en/fiches/aromatherapie/)).
-2. **Loss of chance in mental health:** severe anxiety, clinical depression, or post-traumatic stress disorder require proper diagnosis and validated treatments such as cognitive-behavioral therapy, EMDR, or indicated medication. Substituting energetic scent sessions delays effective recovery.
+2. **Loss of chance in mental health:** severe anxiety, clinical depression and post-traumatic stress disorder require appropriate assessment and care. [EMDR](/en/fiches/emdr/), for example, has been studied for post-traumatic stress disorder. Relying solely on energetic scent sessions may delay access to effective care.
 3. **Personal development workshops.** Promises to heal trauma rapidly warrant scrutiny. Individual accounts cannot establish how common such claims are.
 4. **Warning signs:** conflating clinical ENT smell training with chakra work, or presenting scent therapy as a way to bypass medical and psychological evaluation.
 
@@ -69,6 +69,7 @@ Olfactory training trials assess neither chakras nor the treatment of psychologi
 **Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **ANSES (2020):** [*Avis et rapport d'expertise collective relatif aux sprays et diffuseurs à base d'huiles essentielles à usage domestique (Saisine 2018-SA-0145)*](https://www.anses.fr/fr/system/files/AIR2018SA0145Ra.pdf) (in French).
+- **Larsson M et al. (2014)** — *Olfactory LOVER: behavioral and neural correlates of autobiographical odor memory*. [PMID 24782810](https://pubmed.ncbi.nlm.nih.gov/24782810/).
 - **Whitcroft KL, Altundag A, Balungwe P, Boscolo-Rizzo P, Douglas R, Enecilla MLB et al. (2023):** *Position paper on olfactory dysfunction: 2023*, *Rhinology*, 61(33):1-108 (`PMID 37454287`, DOI [`10.4193/Rhin22.483`](https://doi.org/10.4193/Rhin22.483)).
 - **O'Byrne L, Webster KE, MacKeith S, Philpott C, Hopkins C, Burton MJ (2022):** *Interventions for the treatment of persistent post-COVID-19 olfactory dysfunction*, *Cochrane Database Syst Rev*, 9(9):CD013876 (`CD013876.pub3`, `PMID 36062970`, DOI [`10.1002/14651858.CD013876.pub3`](https://doi.org/10.1002/14651858.CD013876.pub3), `PMC9443431`).
 - **Delgado-Lima AH, Bouhaben J, Delgado-Losada ML (2024):** *The efficacy of olfactory training in improving olfactory function: a meta-analysis*, *Eur Arch Otorhinolaryngol*, 281(10):5267-5284 (`PMID 38802578`, DOI [`10.1007/s00405-024-08733-7`](https://doi.org/10.1007/s00405-024-08733-7), `PMC11416427`).

@@ -86,7 +86,7 @@
     "funding": "Subventions NIH/NCCIH R24 AT001293 (subvention centrale du Cochrane Complementary Medicine Field à l'Université du Maryland) et P01 AT002605 (Center for Integrative Medicine). Lien avéré avec le champ thématique.",
     "interests": "Trois auteurs ont participé à des essais inclus (évalués par d'autres membres), et la direction de l'équipe relève du noyau du Cochrane Complementary Medicine Field (Berman, Wieland, Manheimer). Pratique clinique et honoraires de conférences sur l’acupuncture déclarés.",
     "bias": "Seize essais, surtout sur le genou. Aveugle incomplet et comparaison à la liste d’attente sensibles aux attentes. Biais géographiques et de publication à vérifier.",
-    "certainty": "Face à la simulation, bénéfices moyens inférieurs aux seuils cliniques retenus. Pas de niveau GRADE déduit.",
+    "certainty": "Face à la simulation, les écarts moyens restent inférieurs aux seuils cliniques retenus. À six mois, l’écart de douleur est faible et incertain (DMS −0,10, IC à 95 % de −0,21 à 0,01). Pas de niveau GRADE déduit.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Le volet arthrose de hanche a été scindé ultérieurement dans CD013010 (2018). Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-15"
   },
@@ -164,7 +164,7 @@
     "funding": "Financement externe commercial déclaré dans les Sources of support : subvention de partenariat industriel de Centric Health / Lifemark Physiotherapy (Canada).",
     "interests": "Deux auteurs d’essais inclus se sont retirés des décisions de sélection, de l’extraction et de l’évaluation des biais concernant leurs travaux.",
     "bias": "Cinquante et un essais, comparaisons hétérogènes. Une asymétrie du diagramme en entonnoir évoque un biais de publication. Vérifier la prise en compte des biais de publication et géographiques.",
-    "certainty": "Qualité variable selon la technique et le comparateur, souvent faible ou très faible pour les manipulations cervicales.",
+    "certainty": "Qualité variable selon la technique et le comparateur. Pour les séances répétées de manipulation cervicale face à la mobilisation cervicale, les deux essais directement comparatifs (446 personnes) rapportent des résultats similaires, avec une certitude modérée à élevée.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-15"
   },
@@ -320,9 +320,9 @@
     "funding": "Le NHS a financé des déplacements et un congé de formation. Le financement de la synthèse reste à vérifier.",
     "interests": "Un auteur a une expérience clinique de la psychanalyse. Son établissement a pris en charge une formation Cochrane.",
     "bias": "Aucun essai éligible. Les biais des études ne peuvent pas être évalués.",
-    "certainty": "Aucune estimation comparative chez les jeunes victimes de violences sexuelles.",
+    "certainty": "Aucune estimation face aux soins usuels, à l’absence de traitement ou à une liste d’attente en mai 2013. L’essai de Trowell comparait deux interventions actives et a été exclu pour ce motif.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD008704",
@@ -541,9 +541,9 @@
     "funding": "Department of Health britannique indexé. Des auteurs déclarent également des soutiens du NIHR et du programme européen Horizon 2020. Affectation exacte à vérifier.",
     "interests": "Des auteurs déclarent des liens de conseil avec des entreprises de biotechnologie ou de matériel ORL et des participations à des essais. Deux éditeurs n’ont pas pris part aux décisions éditoriales.",
     "bias": "Quatorze études. Volumes et concentrations différents, sans suivi au-delà de trois mois. Biais géographiques et de publication à vérifier.",
-    "certainty": "Qualité faible pour les symptômes de rhinite allergique face à l’absence de lavage, très faible pour plusieurs autres comparaisons.",
+    "certainty": "Qualité faible pour la sévérité des symptômes de rhinite allergique face à l’absence de lavage, jusqu’à quatre semaines puis entre quatre semaines et trois mois. Qualité très faible pour plusieurs autres comparaisons.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "CD012622",
@@ -606,7 +606,7 @@
     "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
     "interests": "Une autrice est enseignante accréditée en pleine conscience et ne déclare pas de rétribution associée. Deux autrices ayant des fonctions chez Cochrane n’ont pas pris part aux décisions éditoriales.",
     "bias": "Risque de biais indéterminé dans la plupart des 81 essais et forte hétérogénéité pour plusieurs mesures. Biais géographiques et de publication à vérifier.",
-    "certainty": "Face à un comparateur actif, certitude faible sur la pression artérielle et modérée pour certains symptômes psychologiques.",
+    "certainty": "Face à un comparateur actif en prévention cardiovasculaire, certitude faible sur la pression artérielle et modérée pour le stress perçu (DMS −0,24, IC à 95 % de −0,45 à −0,03, six essais, 357 personnes).",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour publiée par le Central Editorial Service après fermeture du Cochrane Heart Group. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-15"
   },

@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For low back pain, modest benefits are similar to other care. Arterial dissections have been reported after neck manipulation. Case registries cannot establish the risk per session or the proportion caused by manipulation."
 claimReviewed: "For adults with chronic low back pain, spinal manipulation provides greater relief than other recommended treatments."
-evidenceReason: "For chronic low back pain, no superiority over other recommended care is shown; arterial dissections are reported after neck manipulation."
-updated: "2026-12-14"
+evidenceReason: "For chronic low back pain, the trials reviewed showed no greater short-term pain relief with spinal manipulation than with other recommended care."
+updated: "2026-12-15"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -59,7 +59,7 @@ A 2019 systematic review and meta-analysis by Rubinstein et al. in the *BMJ* (47
 Systematic reviews distinguish outcomes by indication.
 
 - **Acute, chronic, and combined low back pain:** in acute low-back pain under six weeks (20 trials, 2,674 participants), **Rubinstein et al. (2012, `CD008880.pub2`, `PMID 22972127`)** concluded that spinal manipulative therapy is neither superior to sham or inert interventions nor better than other recommended treatments. For combined chiropractic care in low-back pain (12 trials, 2,887 participants), **Walker et al. (2010, `CD005427.pub2`, `PMID 20393942`)** found no evidence of clinically relevant superiority over other therapies. The January 2026 Cochrane update on chronic low back pain (**de Zoete et al., 2026, `CD008112.pub3`, `PMID 41494147`**, 76 trials, 11,866 adults) confirmed little or no difference compared with other conservative treatments (low certainty) and very low-certainty evidence against sham procedures, with inadequate adverse-event reporting in over half of the trials.
-- **Neck pain:** across 51 trials (2,920 adults), **Gross et al. (2015, `CD004249.pub4`, `PMID 26397370`)** established that cervical manipulations and gentle mobilizations produce similar outcomes (moderate-to-high certainty), reinforcing caution against rare severe complications from forceful cervical thrusts.
+- **Neck pain.** Gross and colleagues (2015, `CD004249.pub4`, `PMID 26397370`) reviewed 51 trials with 2,920 participants. Only 2 trials involving 446 people directly compared multiple sessions of cervical manipulation with multiple sessions of cervical mobilization. Pain and function outcomes were similar through intermediate follow-up (moderate to high certainty for this comparison).
 - **Non-spinal and pediatric claims:** outside the spine, **Hondras, Linde, and Jones (2005, `CD001002.pub2`, `PMID 15846609`)** found no difference between chiropractic spinal manipulation and sham maneuvers in asthma. In pediatrics, a recent clinical review (**Misra et al., 2025, `PMID 39710943`**) underscores persistently weak efficacy evidence in children and urges clinicians to ask parents about chiropractic visits to prevent harm and delayed care. Belgium's **KCE Report 148B (2010)** likewise confined interpretable evidence to spinal pain.
 - **Other claims.** Côté and colleagues (2021) identified six trials of acceptable or high quality (534 participants). Spinal manipulation did not outperform sham procedures for infantile colic, childhood asthma, hypertension, primary dysmenorrhea or migraine. None of these trials tested prevention.
 
@@ -101,8 +101,8 @@ Warning signs to watch for include:
 - **Cassidy JD, Boyle E, Côté P, He Y, Hogg-Johnson S, Silver FL, Bondy SJ (2008)** — *Risk of vertebrobasilar stroke and chiropractic care: results of a population-based case-control and case-crossover study*, *Spine (Phila Pa 1976)*, 33(4 Suppl):S176-S183, DOI: [`10.1097/BRS.0b013e3181644600`](https://doi.org/10.1097/BRS.0b013e3181644600) ([PMID: `18204390`](https://pubmed.ncbi.nlm.nih.gov/18204390/); erratum 2010: *Spine* 35(5):595).
 - **Aleyadeh R, Zedde M, Marto JP, Henninger N, Said J, Frontera JA et al. (2026)** — *Cervical Artery Dissection Diagnosed Following Chiropractic Cervical Manipulation: A STOP-CAD Subanalysis*, *Neurologist*, 31(2):46-48, DOI: [`10.1097/NRL.0000000000000656`](https://doi.org/10.1097/NRL.0000000000000656) ([PMID: `41557514`](https://pubmed.ncbi.nlm.nih.gov/41557514/)).
 - **Misra SM, Jaber O, Long C (2025)** — *Chiropractic Care in Children: A Review of Evidence and Safety*, *Clin Pediatr (Phila)*, 64(7):1028-1032, DOI: [`10.1177/00099228241305202`](https://doi.org/10.1177/00099228241305202) ([PMID: `39710943`](https://pubmed.ncbi.nlm.nih.gov/39710943/)).
-- **Côté et al. (2021)** — [Systematic review of spinal manipulation for non-musculoskeletal disorders, PMID `33596925`](https://pubmed.ncbi.nlm.nih.gov/33596925/).
-- **AHA/ASA (2014)** — [Cervical arterial dissections and association with cervical manipulative therapy, PMID `25104849`](https://pubmed.ncbi.nlm.nih.gov/25104849/).
+- **Côté et al. (2021)** — [Systematic review of spinal manipulation for non-musculoskeletal disorders, PMID `33596925`](https://pubmed.ncbi.nlm.nih.gov/33596925/). [Correction to this review, PMID `33685457`](https://pubmed.ncbi.nlm.nih.gov/33685457/).
+- **AHA/ASA (2014)** — [Cervical arterial dissections and association with cervical manipulative therapy, PMID `25104849`](https://pubmed.ncbi.nlm.nih.gov/25104849/). [Correction to this statement, PMID `27777353`](https://pubmed.ncbi.nlm.nih.gov/27777353/).
 - **French Decree No. 2011-32 of 7 January 2011** on acts and conditions of chiropractic practice ([Article 3, I–IV](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000023449810)).
 
 **Background material excluded from the evidentiary rating.** The linked PubMed records include the authors’ interest statements. Section 4 describes their scope and the reported safeguards.

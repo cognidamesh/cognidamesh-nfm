@@ -12,6 +12,12 @@ function references(text) {
   return new Set([...text.matchAll(pattern)].map((match) => match[1]));
 }
 
+function doiReferences(text) {
+  // Retain balanced parentheses in DOI suffixes, e.g. Lancet identifiers.
+  const pattern = /\b10\.\d{4,9}\/(?:[\w/.:+-]|\([^()\s]+\))+/gi;
+  return new Set([...text.matchAll(pattern)].map(([doi]) => doi.toLowerCase().replace(/\.+$/, '')));
+}
+
 function normalizeReadingUrl(url) {
   return url
     .replace('https://www.cochrane.org/fr/evidence/', 'https://www.cochrane.org/evidence/')
@@ -85,15 +91,16 @@ function checkReviews(publications, reviews) {
 }
 
 function checkDoiPairs(publications, text, file) {
-  // Check single-PMID semicolon-delimited citation segments so multi-citation lines are also verified.
+  // Compare each DOI, including link targets, to the PMID of the citation.
   for (const line of text.split('\n')) {
     for (const segment of line.split(';')) {
-      if (!/doi(?:\.org\/|.{0,8})10\.\d{4,}/i.test(segment)) continue;
+      if (!segment.includes('10.')) continue;
       const ids = references(segment);
       if (ids.size !== 1) continue;
       const [pmid] = ids;
-      const doi = publications.get(pmid)?.doi;
-      if (doi) assert(segment.toLowerCase().includes(doi), `DOI mismatch for PMID ${pmid} in ${file}`);
+      for (const doi of doiReferences(segment)) {
+        assert.equal(doi, publications.get(pmid)?.doi, `DOI mismatch for PMID ${pmid} in ${file}`);
+      }
     }
   }
 }
@@ -113,6 +120,7 @@ function checkClaim(claim, lang, body, file) {
 export function checkEditorial(pages) {
   const claims = register('claims');
   const publications = loadPublications();
+  const notices = [...publications].filter(([, entry]) => entry.noticeFor !== '-');
   const pmids = new Set();
   const reviews = new Set();
   for (const claim of claims) {
@@ -136,11 +144,15 @@ export function checkEditorial(pages) {
         assert(!t1Links.has(link), `Cross-tier duplicate link in Tier 1 and Tier 2 on ${file}: ${link}`);
       }
       const cdsr = new Set(text.match(/\bCD\d{6}\b/g) ?? []);
-      const current = { pmids: referencesOnPage, cdsr, links: links.map(normalizeReadingUrl) };
+      const current = { pmids: referencesOnPage, dois: doiReferences(text), cdsr, links: links.map(normalizeReadingUrl) };
       assert.equal(new Set(links).size, links.length, `Duplicate reading on ${file}`);
       if (lang === 'fr') french = current;
       else assert.deepEqual(current, french, `FR/EN publication or reading mismatch on ${page}`);
       referencesOnPage.forEach((pmid) => pmids.add(pmid));
+      for (const [notice, { noticeFor }] of notices) {
+        assert.equal(referencesOnPage.has(notice), referencesOnPage.has(noticeFor),
+          `Cite notice ${notice} alongside PMID ${noticeFor} in ${file}`);
+      }
       cdsr.forEach((id) => reviews.add(id));
       if (referencesOnPage.has('25881019')) {
         assert(referencesOnPage.has('30978236') && /25881019.{0,150}(rétractée|retracted)/i.test(body),

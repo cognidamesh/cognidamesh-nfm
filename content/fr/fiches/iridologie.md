@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune fiabilité diagnostique démontrée dans les affections étudiées. Un résultat rassurant à tort peut retarder la prise en charge médicale."
 claimReviewed: "Une carte de l’iris permet de dépister les cancers et les maladies rénales."
 evidenceReason: "Les tests en aveugle invalident le diagnostic par l’iris. Un résultat rassurant peut retarder le bilan."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -68,7 +68,7 @@ Si certains clients ont l'impression que le praticien a « vu juste » lors d'un
 
 Bien que la prise de photographie oculaire ne soit pas invasive, l'iridologie engendre un **risque élevé de perte de chance**. Un faux négatif peut rassurer à tort une personne porteuse d'une affection rénale, hépatique, métabolique ou tumorale débutante, retardant le recours à des examens biologiques et d'imagerie fiables — un risque éthique et clinique de retard diagnostique et de désinformation de nouveau souligné dans la prise de position ophtalmologique d'**Iuliano et al. (2026, `PMID 42347992`)**.
 
-À l'inverse, un faux positif alimente une anxiété inutile et sert souvent de justification commerciale à des prescriptions coûteuses : compléments alimentaires, cures « détox », régimes d'éviction injustifiés ou consultations répétées. Des analyses de vulgarisation critique (notamment La Tronche en Biais, 2021) illustrent comment l'iridologie peut servir de produit d'appel commercial pour vendre des protocoles naturopathiques ou contourner l'interdiction d'exercice illégal de la médecine.
+À l’inverse, un faux positif peut susciter une anxiété inutile et conduire à des dépenses injustifiées pour des compléments alimentaires, des cures « détox », des régimes d’éviction ou des consultations répétées.
 
 Le recours à un appareil optique haute définition, à un vocabulaire anatomique savant ou à des graphiques colorés de l'iris vise à imiter l'esthétique d'une consultation ophtalmologique sans en offrir la rigueur. En présence d'un symptôme physique persistant, seul un examen médical clinique et paraclinique validé permet d'établir un diagnostic fiable.
 

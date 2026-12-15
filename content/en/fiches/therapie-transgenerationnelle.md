@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Biological inheritance of specific memories is unproven. Evidence on family constellations remains weak. False memories and family estrangement are concerns."
 claimReviewed: "Specific ancestral traumas are inherited as biological memories and can be identified through psychogenealogy."
 evidenceReason: "Transmission of specific memories is unproven. Suggestion can induce false memories."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 33
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Grouped under the umbrella "transgenerational therapy"—covering **psychogenealogy**, **family constellations**, and **"cellular memory"** approaches—these practices receive the **Scientifically refuted or major hazard** classification. Biological plausibility ranges from zero (**P0**, for germline epigenetic or cellular inheritance of ancestral memories and trauma) to low (**P1**, for group dynamics in staged constellations). Overall risk is **high**.
 
-A strict boundary separates these commercial therapies from established biology and developmental psychology. Genetic inheritance (Mendelian or polygenic) and psychosocial or developmental intergenerational transmission (parenting behavior, family environment, prenatal stress) are genuine, studied phenomena. By contrast, zero randomized controlled trials support psychogenealogy, germline epigenetic inheritance of psychological trauma in humans remains unestablished, and the sole systematic review of family constellations judges overall evidence quality **low** while documenting **5% to 8% potential iatrogenic effects**. French monitoring agency **MIVILUDES** repeatedly warns of induced false memories, family estrangement, and coercive control.
+Genes, family environment, parenting and prenatal stress can influence child development. These observations do not establish that germ cells transmit specific memories. The studies reviewed here do not validate psychogenealogy. For family constellations, a systematic review and its update draw partly on the same studies and highlight the low quality of the evidence. Some studies report possible adverse effects, but their overall frequency is unknown. France’s **MIVILUDES** warns of induced false memories, family estrangement and coercive control.
 
 | Sub-practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -46,11 +46,11 @@ On the biological side, invoking **epigenetics** to validate transgenerational t
 - **No proven germline inheritance in humans:** in *Nature Communications*, geneticist **Bernhard Horsthemke (2018, `PMID 30061690`)** notes that germline transgenerational epigenetic inheritance has not been established in humans, where apparent family patterns are thoroughly confounded by shared genetics, shared environment, and cultural transmission.
 - **Intergenerational transmission versus transgenerational therapy:** **Yehuda and Lehrner (*World Psychiatry*, 2018, `PMID 30192087`)** and **Yehuda, Lehrner, and Bierer (*Environ Epigenet*, 2018, `PMID 30038801`)** carefully separate developmental and psychosocial transmission (maternal *in utero* stress exposure, parenting behavior, socioeconomic context), which are legitimate topics in psychology, from sensationalized public claims that ancestral trauma travels through the germline. The scoping review by Zhou and Ryan (2023) examines the effects of early adversity in humans. An association between parental exposure and a child’s stress response cannot establish transmission of specific memories through germ cells.
 
-Statistically, the "anniversary syndrome" relies on **selection and confirmation bias** akin to the birthday paradox: across an extended family tree spanning dozens of ancestors, births, marriages, and deaths, matching calendar dates occur by chance whenever an interpreter searches backward for patterns. In family constellations (**P1**), theatrical group staging induces strong emotion that feels meaningful to participants without uncovering hidden family truth.
+Statistically, the "anniversary syndrome" relies on **selection and confirmation bias** akin to the birthday paradox: across an extended family tree spanning dozens of ancestors, births, marriages, and deaths, matching calendar dates become more likely by chance when an interpreter searches backward for patterns. In family constellations (**P1**), theatrical group staging induces strong emotion that feels meaningful to participants without uncovering hidden family truth.
 
 ### Regulatory status in France
 
-In France, the title of **psychotherapist** is legally protected under **Article 52 of Law No. 2004-806 of 9 August 2004** and **Decree No. 2010-534 of 20 May 2010** (amended by Decree No. 2012-695), restricting it to registered physicians, psychologists, and psychoanalysts meeting clinical psychopathology training requirements (at least 400 hours plus a five-month clinical internship).
+In France, only professionals on the national register of psychotherapists may use the title **psychotherapist**. Entry to clinical psychopathology training requires a doctorate qualifying the holder to practise medicine in France or a master’s-level qualification in psychology or psychoanalysis. The general requirements are at least 400 hours of training and five months of supervised practice. Full or partial exemptions depend on qualifications (2004 Act, Article 52 and 2010 Decree, Articles 1 and 2, Annex 1).
 
 By contrast, as the **2022–2024 MIVILUDES Report (p. 53)** stresses, titles such as *psychogénéalogiste*, *constellateur familial*, or *thérapeute transgénérationnel* carry zero state regulation or official diploma. Neither France's health authority (HAS) nor Inserm validates any of these approaches, and France's National Nursing Council and GéPS included transgenerational therapy among the twelve unvalidated practices flagged in December 2023.
 

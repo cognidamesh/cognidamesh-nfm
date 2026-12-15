@@ -360,7 +360,7 @@ rm -rf "${TMP_WS}"
 ```
 
 7. Verify that excluded CDSR identifiers and non-review dissemination material cannot be introduced into sheets or skills.
-8. Run `npm run qa -- 07` for the isolated negative checks. They also test a spurious causal claim and a changed adjusted estimate against the [editorial registers](editorial/README.md).
+8. Run `npm run qa -- 07` for the isolated negative checks. The [editorial registers](editorial/README.md) help detect changes to clinical outcomes, denominators, symptom severity in translation, DOI pairings and correction notices.
 
 **Checklist:**
 - [ ] Baseline `node scripts/check.mjs` inside `${TMP_WS}` exits `0`.

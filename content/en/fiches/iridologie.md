@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No reliable diagnostic performance has been demonstrated for the conditions studied. False reassurance may delay medical care."
 claimReviewed: "Mapping the iris can detect cancer and kidney disease."
 evidenceReason: "Blinded tests refute diagnosis from iris maps. False reassurance may delay evaluation."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
@@ -68,7 +68,7 @@ When clients feel an iridologist "got things right," the impression stems from o
 
 Although photographing the eye is physically non-invasive, iridology carries a **high risk of loss of chance**. A false-negative reassurance can lull someone with early renal, hepatic, metabolic, or cancerous disease into postponing proper blood tests, imaging, and medical care—an ethical and clinical hazard of diagnostic delay and misinformation also emphasized in the 2026 ophthalmologic position paper (**Iuliano et al., `PMID 42347992`**).
 
-Conversely, false positives manufacture needless anxiety and serve as commercial pretexts to sell expensive supplements, "detox" protocols, unjustified elimination diets, and repeat follow-up visits. Science-popularization and critical-thinking analyses (including La Tronche en Biais, 2021) illustrate how iridology can operate as a commercial funnel for naturopathic regimens while skirting medical-practice laws.
+A false positive can cause needless anxiety and lead to unnecessary spending on supplements, “detox” programs, restrictive diets or repeated consultations.
 
 High-definition slit-lamp cameras, technical vocabulary, and detailed colored iris charts borrow the visual authority of ophthalmology without its scientific rigor. Any persistent physical symptom requires validated clinical examination and laboratory or imaging workup by a qualified physician.
 

@@ -5,9 +5,9 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Supportive care can help during and after cancer treatment. The “integrative” label cannot guarantee the efficacy of each practice. Check for interactions and avoid replacing effective treatment."
-claimReviewed: "Under the “integrative medicine” label, complementary therapies improve symptoms or cancer survival."
-evidenceReason: "Targeted supportive care can relieve specific symptoms, but no survival benefit is proven and the label does not validate every practice."
-updated: "2026-12-14"
+claimReviewed: "The “integrative medicine” label guarantees that the treatments offered relieve symptoms and prolong survival in people with cancer."
+evidenceReason: "Some supportive care measures relieve symptoms. The label alone cannot establish a survival benefit. Each intervention requires its own assessment."
+updated: "2026-12-15"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 30
@@ -23,6 +23,7 @@ The term may refer to **supportive cancer care** such as pain management or psyc
 | Sub-scope bundled under "integrative medicine" | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Supportive cancer care (INCa / AFSOS) | Established evidence (targeted indications) | Pain management, nutritional care, psychological support and adapted physical activity during and after treatment, according to needs. |
+| Structured exercise after surgery and adjuvant chemotherapy for colon cancer | Finding specific to the CHALLENGE trial | Longer disease-free survival compared with health-education materials alone. |
 | Specific SIO–ASCO interventions (2022–2024) | Evidence varies by indication | For fatigue during treatment, a strong recommendation for low to moderate intensity tai chi or qigong and a conditional recommendation for American ginseng. |
 | Wellness practices, herbal products, or supplements added without sufficient proof | No evidence of specific efficacy / Limited or conflicting evidence | Documented evidence deficits in WHO's *Evidence Gap Map*; risk of herb–drug interactions with chemotherapy or targeted agents (AFSOS; Li et al., 2018). |
 | Replacing cancer treatment | Scientifically refuted or major hazard | Higher mortality was observed with complete substitution (Johnson et al., *JNCI*, 2018). In the study of complementary practices, the association was no longer significant after accounting for treatment refusal or delay. |
@@ -41,7 +42,7 @@ Across French-speaking Europe, the term is used inconsistently: some hospital on
 
 ### Biological plausibility: tier P2 (hybrid plausibility)
 
-The label "integrative medicine" has no standalone biological mechanism. When it refers to adapted physical exercise, nutritional care for cancer cachexia, cognitive-behavioral therapy for insomnia, or [mindfulness meditation](/en/fiches/meditation/) for distress, it engages plausible physiological and psychosocial pathways (**P3**). When it brings in notions of "vital energy," "vibrational balancing," infinitesimal dilutions, or immaterial meridians, biological plausibility drops to zero (**P0**).
+The label "integrative medicine" has no standalone biological mechanism. When it refers to adapted physical exercise, nutritional care for cancer-related malnutrition, cognitive-behavioral therapy for insomnia, or [mindfulness meditation](/en/fiches/meditation/) for anxiety, it engages plausible physiological and psychosocial pathways (**P3**). When it brings in notions of "vital energy," "vibrational balancing," infinitesimal dilutions, or immaterial meridians, biological plausibility drops to zero (**P0**).
 
 ### Regulatory status and official French guidance
 
@@ -54,7 +55,11 @@ In France, "integrative medicine" **is neither a recognized medical specialty no
 
 ## State of clinical evidence
 
-Evidence quality shifts dramatically depending on whether one assesses targeted oncology supportive-care guidelines or the broad concept of "integrative medicine."
+Symptom relief, disease-free survival and overall survival are distinct outcomes.
+
+### Exercise after colon cancer treatment
+
+In the randomized **CHALLENGE** trial (Courneya et al., 2025), researchers assigned 889 people who had undergone colon cancer surgery and completed adjuvant chemotherapy to a three-year structured exercise program or to health-education materials alone. Five-year disease-free survival, the primary outcome, was 80.3% in the exercise group and 73.9% in the control group, a difference of 6.4 percentage points (95% CI 0.6 to 12.2). The findings were consistent with longer overall survival. Musculoskeletal adverse events were more frequent with exercise (18.5% vs 11.5%). These results apply to this program and population. They cannot establish a benefit for all practices described as integrative.
 
 ### Joint SIO–ASCO guidelines in oncology
 
@@ -90,7 +95,7 @@ A longer consultation, attentive listening and coordinated care may help a perso
 
 In its **2022–2024 Activity Report (pp. 51, 75, 109–110)**, **MIVILUDES** warns that oncology "supportive care" has become an entry point for unproven and potentially sectarian practices—including reiki, magnetism, and Tibetan singing bowls—sometimes inside healthcare facilities or local patient groups. When outside practitioners work in isolation from the multidisciplinary oncology team, the risk of exclusive or anti-treatment messaging rises, prompting an April 2025 partnership agreement between MIVILUDES, the French Ministry of the Interior, and the *Ligue contre le cancer*.
 
-Direct pharmacological risks also arise when "integrative" regimens include herbal extracts or dietary supplements. Pharmacokinetically and pharmacodynamically, botanical compounds can modulate cytochrome P450 enzymes and membrane drug transporters, potentially reducing efficacy or increasing toxicity of anticancer agents (Duan et al., 2025). A pharmacoepidemiological scoping review in oncology (Lam et al., 2022; 28 studies) highlights frequent potential interactions involving tamoxifen (`39.3%` of studies), cyclophosphamide (`21.4%`), and paclitaxel (`21.4%`), while noting that most studies are cross-sectional (`64.3%`) and prospective cohorts measuring real-world clinical outcomes remain scarce. The percentages in the review by Lam refer to studies and cannot be interpreted as the proportion of patients affected.
+Direct pharmacological risks also arise when "integrative" regimens include herbal extracts or dietary supplements. Pharmacokinetically and pharmacodynamically, botanical compounds can modulate cytochrome P450 enzymes and membrane drug transporters, potentially reducing efficacy or increasing toxicity of anticancer agents (Duan et al., 2025). In a review of 28 studies, Lam et al. (2022) counted how often researchers studied potential interactions with each drug. The most frequently studied cancer drugs were tamoxifen (11 of 28 studies, 39.3%), cyclophosphamide and paclitaxel (6 studies each, 21.4%). These percentages measure neither the frequency of interactions nor the proportion of patients affected. Eighteen studies were cross-sectional (64.3%). Only two were prospective cohort studies.
 
 **St John’s wort and irinotecan.** The US National Cancer Institute reports that exposure to SN-38, the active metabolite of irinotecan, fell by 42% when patients also took St John’s wort in one clinical study. This interaction may reduce treatment efficacy.
 
@@ -113,6 +118,7 @@ Practical safeguards for patients:
 - **MIVILUDES (French Ministry of the Interior).** [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 51, 75, 109–110).
 - **French National Academy of Medicine.** Bontoux D., Couturier D., Menkès C.-J., [*Thérapies complémentaires — acupuncture, hypnose, ostéopathie, tai-chi — leur place parmi les ressources de soins*](https://www.academie-medecine.fr/therapies-complementaires-acupuncture-hypnose-osteopathie-tai-chi-leur-place-parmi-les-ressources-de-soins/), Report 13-04, *Bull. Acad. Natle Méd.* 2013;197(3):717-757; [*Thérapies complémentaires en France : La science doit être au centre de toutes les initiatives*](https://www.academie-medecine.fr/therapies-complementaires-en-france-la-science-doit-etre-au-centre-de-toutes-les-initiatives/), Statement of 7 June 2021.
 - **Ordre national des infirmiers (ONI).** [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (July 2024).
+- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760).
 - **Mao JJ, Ismaila N, Bao T, et al.** *Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2022. PMID: `36122322`. DOI: `10.1200/JCO.22.01357`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/36122322/).
 - **Carlson LE, Ismaila N, Addington EL, et al.** *Integrative Oncology Care of Symptoms of Anxiety and Depression in Adults With Cancer: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2023 (`PMID 37582238`, DOI `10.1200/JCO.23.00857`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582238/)); Q&A summary *JCO Oncol Pract* 2023 (`PMID 37582242`, DOI `10.1200/OP.23.00358`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582242/)).
 - **Bower JE, Lacchetti C, Alici Y, Barton DL, Bruner D, Canin BE et al. (2024).** *Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update*. *J Clin Oncol*, 42(20):2456-2487 (`PMID 38754041`, DOI [`10.1200/JCO.24.00541`](https://doi.org/10.1200/JCO.24.00541), [PMC12082589](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/)).

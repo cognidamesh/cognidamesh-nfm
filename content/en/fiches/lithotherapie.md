@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The level 4 rating reflects the risk of strangulation or choking from amber necklaces in infants, with no established pain relief. In adults, rose quartz showed no advantage over an imitation for anxiety."
 claimReviewed: "Amber necklaces safely relieve teething pain in infants."
 evidenceReason: "Amber necklaces pose a strangulation hazard for infants without proven pain relief."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 14
@@ -26,7 +26,7 @@ The hazards of amber necklaces for infants explain the **Scientifically refuted 
 | Amber necklaces for infant teething | Scientifically refuted or major hazard | No established pain relief and a risk of strangulation or choking. The French DGCCRF found 28 of 32 items tested unsafe, including necklaces **and bracelets** for young children. |
 
 - **Biological plausibility:** implausible (minerals worn on the skin emit no therapeutic radiation or vibration and release neither trace minerals nor bioactive succinic acid at skin temperature).
-- **Overall risk profile:** moderate for simple adult skin wear (aside from delayed medical care), but critical for infants wearing amber necklaces and for anyone drinking "crystal waters" steeped with toxic minerals.
+- **Overall risk profile.** Amber necklaces pose a critical risk to infants. In adults, wearing jewelry, drinking an “elixir” of unknown composition and delaying care carry different risks.
 
 ## Origins and therapeutic claims
 
@@ -57,7 +57,7 @@ Touching a familiar object, focused attention and a relaxing ritual may contribu
 ## Documented risks, loss of chance, and vigilance
 
 1. **Life-threatening infant hazard (amber necklaces):** as detailed in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/), teething necklaces pose severe and potentially fatal risks of strangulation and choking. In the United States, the [FDA](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children) formally advises against infant amber teething jewelry after receiving reports of serious injuries and deaths. In France, Santé publique France's official prevention portal ([*1000 premiers jours*](https://www.1000-premiers-jours.fr/fr/coin-bebe)) advises against putting any necklace around an infant's neck, and a national market survey by France's consumer protection authority ([DGCCRF, 2017](https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes/securite-des-colliers-et-bracelets-pour-jeunes-enfants)) found **28 of 32 children's necklaces and bracelets (87.5%)** hazardous for strangulation or suffocation, with half lacking warnings and sellers making unsubstantiated medical claims. Standardized mechanical testing (Soudek & McLaughlin, 2018; 15 commercial amber necklaces) showed that nearly half (7/15) failed to open under the 15-lb ASTM children's jewelry threshold and 80% (8/10 tested) held beyond 1.6 lb—enough force to occlude a young child's airway—echoing hospital pediatric alerts (Hudson et al., 2016). Cox et al. (2017) describe a case of nonfatal strangulation on first use of an amber necklace. Neither this case nor mechanical tests can determine how often accidents occur.
-2. **Chemical toxicity in "crystal elixirs" (distinct from adult skin wear):** while simply wearing polished stones on adult skin carries no demonstrated direct toxicity, soaking raw minerals in drinking water risks heavy-metal or fiber poisoning when stones contain copper (malachite, azurite), lead (galena), asbestos fibers (raw tiger's eye or amphiboles), or mercury (cinnabar) and arsenic (realgar, orpiment), whose toxic hazards upon ingestion or uncontrolled use are well documented (Liu et al., 2018).
+2. **“Crystal elixirs.”** The composition of water used to soak a stone depends on what dissolves in it. Liu et al. (2018) reviewed cinnabar (mercury sulfide) and realgar (arsenic sulfide) in traditional medicines. Chemical form, dose and duration of exposure matter when assessing toxicity. The review did not measure how much of these substances might enter homemade “crystal water.” For asbestos, WHO distinguishes the established cancer risk from inhalation from the inconsistent evidence on ingesting fibers in water. As a precaution, avoid drinking these preparations of unknown composition.
 3. **Delayed care and esoteric marketplaces:** relying on stones instead of medical or psychiatric care delays diagnosis. Crystal shops also act as a gateway into costly esoteric ecosystems ("lunar recharging," chakra workshops, and guilt-laden wellness coaching, as illustrated by documentary and critical science-popularization resources on contemporary esotericism).
 4. **Warning signs:** instructions to "cleanse and recharge stones under the full moon," borrowed physics jargon ("quantum resonance"), and unverified mineral infusions.
 
@@ -77,6 +77,7 @@ Touching a familiar object, focused attention and a relaxing ritual may contribu
 - **Cota ALS et al. (2022), *Use of the amber teething necklace by the child population: risks versus benefits*** — [PMID 35648980](https://pubmed.ncbi.nlm.nih.gov/35648980/).
 - **Cox C et al. (2017), *Infant Strangulation from an Amber Teething Necklace*** — [PMID 27503268](https://pubmed.ncbi.nlm.nih.gov/27503268/).
 - **Liu J, Wei LX, Wang Q, Lu YF, Zhang F, Shi JZ, Li C, Cherian MG (2018):** *A review of cinnabar (HgS) and/or realgar (As4S4)-containing traditional medicines*, *J Ethnopharmacol*, 210:340-350 (`PMID 28864167`, DOI [`10.1016/j.jep.2017.08.037`](https://doi.org/10.1016/j.jep.2017.08.037)).
+- **WHO** — [Guidelines for drinking-water quality, chemical fact sheet on asbestos](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-fact-sheets.pdf#page=16).
 - **Escolà-Gascón Á et al. (2025), CNS Spectrums:** *Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?*, DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515), [PMID 40855750](https://pubmed.ncbi.nlm.nih.gov/40855750/).
 - **Micke O et al. (2010):** *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79.
 

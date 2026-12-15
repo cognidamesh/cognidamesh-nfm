@@ -3,7 +3,7 @@ title: "Méthodologie d'évaluation et échelle des preuves"
 slug: "methodologie"
 section: "pages"
 summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -51,7 +51,7 @@ Les pratiques répertoriées sur Cognidamesh-NFM sont classées selon quatre niv
 
 Une méthode à mécanisme non validé mais à exposition modérée, dépourvue de vaste corpus de réfutation multicentrique et d'alertes pour toxicité grave ou pertes de chance massives (par exemple l'auriculothérapie ou l'olfactothérapie), reste classée en **Absence de preuve d'efficacité spécifique** (niveau 3), tout en documentant ses limites et ses risques locaux.
 
-Dès lors qu'une pratique cumule une réfutation institutionnelle convergente et une implausibilité physique majeure (comme l'homéopathie, les fleurs de Bach ou l'iridologie), ou qu'elle expose à des complications iatrogènes graves, à des interdictions sanitaires, à des retards de soins critiques ou à des dérives d'emprise documentées (comme l'hydrothérapie du côlon, l'hydrotomie percutanée, la méthode Beljanski, la médecine anthroposophique, la naturopathie radicale ou l'urinothérapie), elle bascule en **Réfuté scientifiquement ou risque majeur** (niveau 4).
+Dès lors qu'une pratique cumule une réfutation institutionnelle convergente et une implausibilité physique majeure (comme l'homéopathie), ou qu'elle expose à des complications iatrogènes graves, à des interdictions sanitaires, à des retards de soins critiques ou à des dérives d'emprise documentées (comme l'hydrothérapie du côlon, l'hydrotomie percutanée, la méthode Beljanski, la médecine anthroposophique, la naturopathie radicale ou l'urinothérapie), elle bascule en **Réfuté scientifiquement ou risque majeur** (niveau 4). La fiche sur les [fleurs de Bach](/fr/fiches/fleurs-de-bach/) examine notamment le risque de substitution aux soins. Celle sur l’[iridologie](/fr/fiches/iridologie/) décrit le risque de retard diagnostique en cas de résultat faussement rassurant.
 
 ## Plausibilité biologique (P0 à P3)
 
@@ -82,10 +82,12 @@ Chaque évaluation examine quatre axes indépendants afin de caractériser un pr
 
 | Axe | Domaine examiné | Exemples d'indicateurs observés |
 |---|---|---|
-| **Axe A** | **Risques cliniques directs (iatrogénie)** | Toxicité aiguë ou chronique (hépatotoxicité, néphrotoxicité, neurotoxicité des huiles essentielles), infections invasives (mycobactéries après mésothérapie ou hydrotomie), traumatismes (pneumothorax, dissection artérielle après manipulation cervicale, perforation rectale), accidents pédiatriques (strangulation par collier d'ambre, hémorragie après frénotomie) et induction probable d'un effet nocebo par des étiquettes diagnostiques anxiogènes non validées (« terrain encrassé », « blocages », « ondes nocives »). |
+| **Axe A** | **Risques cliniques directs (iatrogénie)** | Toxicité aiguë ou chronique (hépatotoxicité, néphrotoxicité, neurotoxicité des huiles essentielles), infections à mycobactéries documentées après [mésothérapie](/fr/fiches/mesotherapie/), traumatismes (pneumothorax, dissection artérielle après manipulation cervicale, perforation rectale), accidents pédiatriques (strangulation par collier d'ambre, hémorragie après frénotomie) et induction probable d'un effet nocebo par des étiquettes diagnostiques anxiogènes non validées (« terrain encrassé », « blocages », « ondes nocives »). |
 | **Axe B** | **Pertes de chance thérapeutiques** | Retard au diagnostic, arrêt ou refus de chimiothérapies ou d'antibiothérapies, découragement de la vaccination, carences nutritionnelles sévères liées à des jeûnes prolongés ou à des boissons végétales inadaptées chez le nourrisson. |
 | **Axe C** | **Emprise psychologique, coûts abusifs et dérives sectaires** | Isolement vis-à-vis des proches ou du médecin, culpabilisation (« la maladie traduit un conflit non résolu »), forfaits coûteux ou stages onéreux, titres non réglementés, signalements documentés par la MIVILUDES. |
 | **Axe D** | **Signaux d'alerte épistémiques** | Emprunt abusif de termes scientifiques (« quantique », « vibratoire », « épigénétique », « détox »), inventeur unique hors réplication, promesses de panacée pour des pathologies sans lien, doctrine figée et infalsifiable, vente de remèdes ou certifications propriétaires, récit de « complot médical ». |
+
+Pour l’axe A, on distingue les complications observées de celles que l’on envisage par analogie. Les infections rapportées après mésothérapie justifient une vigilance lors d’autres injections. Ces observations ne permettent pas d’établir la fréquence de ces infections après [hydrotomie percutanée](/fr/fiches/hydrotomie-percutanee/).
 
 La présence d'un seul indicateur de l'axe D ne suffit pas à trancher, mais leur accumulation appelle une vigilance clinique et critique renforcée.
 

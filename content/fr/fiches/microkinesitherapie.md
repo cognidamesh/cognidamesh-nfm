@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Un petit essai randomisé a rapporté une amélioration à court terme dans le syndrome de l’intestin irritable. Il ne suffit pas à établir l’efficacité de la méthode. La fiabilité de la micropalpation reste à démontrer."
 claimReviewed: "La microkinésithérapie procure un soulagement spécifique et durable des symptômes du syndrome de l’intestin irritable."
 evidenceReason: "Un petit essai sur l’intestin irritable ne suffit pas à démontrer un bénéfice durable."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6

@@ -1,13 +1,19 @@
 # Registres de vérification scientifique
 
-Révision des 13 et 14 décembre 2026 pour les 33 fiches et les deux dossiers de [Cognidamesh-NFM](https://nfm.cognidamesh.org/fr/), en français et en anglais. Le corpus, les choix de lecture et les annotations sont sous CC BY-SA 4.0. Les publications citées conservent leurs droits.
+Révision du 13 au 15 décembre 2026 pour les 33 fiches et les deux dossiers de [Cognidamesh-NFM](https://nfm.cognidamesh.org/fr/), en français et en anglais. Le corpus, les choix de lecture et les annotations sont sous CC BY-SA 4.0. Les publications citées conservent leurs droits.
 
 ## Ce que vérifie la commande `npm run check`
 
-- [Publications](publications.tsv) recense 418 notices PubMed, dont 406 avec DOI. Une ligne représente une publication. Le champ `types` reprend les catégories de PubMed. Une ligne peut porter plusieurs types. Le champ `notice_for` rattache cinq correctifs et une rétractation à leur article. Le champ `study` réunit les rapports identifiés d’un même essai, notamment MISTRAL et le suivi de Shallcross. Un tiret signifie que le lien n’a pas été renseigné. Le nombre de notices ne mesure ni le nombre d’essais indépendants ni la qualité des preuves.
-- [Résultats cliniques](claims.json) précise la population, la comparaison, le critère, la durée, le résultat, son incertitude et le passage source de six résultats prioritaires. Le contrôle cherche les chiffres et les précautions dans un même paragraphe avant la bibliographie. Il vérifie également la présence de la source dans les deux langues. Le scénario `npm run qa -- 07` injecte deux erreurs dans une copie temporaire pour vérifier leur rejet.
+- Le [registre des publications](publications.tsv) recense 433 notices PubMed, dont 426 avec DOI. Le champ `types` reprend les catégories de PubMed avec l’exception documentée ci-dessous. Le champ `notice_for` rattache onze correctifs et une rétractation à leur article. Le contrôle exige que chaque page citant l’un mentionne aussi l’autre. Le champ `study` réunit les rapports identifiés d’un même essai, notamment MISTRAL et le suivi de Shallcross. Un tiret signifie que le lien n’a pas été renseigné. Le nombre de notices ne mesure ni le nombre d’essais indépendants ni la qualité des preuves.
+- Le [registre des résultats cliniques](claims.json) précise la population, la comparaison, le critère, la durée, le résultat, son incertitude et le passage source de onze résultats prioritaires. Le contrôle cherche les chiffres et les précautions dans un même paragraphe avant la bibliographie. Il vérifie également la présence de la source dans les deux langues. Le scénario `npm run qa -- 07` injecte dans une copie temporaire des erreurs de chiffres, de dénominateurs, de traduction et de références pour vérifier leur rejet.
 - [Revues Cochrane](cdsr.json) associe chaque référence CDSR à sa version, à son groupe, aux informations bibliographiques sur le financement, aux déclarations d’intérêts, aux risques de biais, à la certitude des résultats et au statut éditorial. Les identifiants sont rapprochés de PubMed. Les notices et les métadonnées des groupes ne suffisent pas à certifier l’indépendance d’une revue. Les points ouverts, dont la confirmation du statut auprès de l’éditeur, restent explicites. Une revue incomplètement vérifiée ne fonde aucune note ni alerte.
-- Pour chaque paire de pages, le contrôle compare les ensembles de PMID et d’identifiants CDSR ainsi que les adresses des lectures complémentaires dans leur ordre d’apparition. Les liens en double dans une même sélection sont refusés.
+- Pour chaque paire de pages, le contrôle compare les ensembles de PMID, de DOI et d’identifiants CDSR ainsi que les adresses des lectures complémentaires dans leur ordre d’apparition. Les liens en double dans une même sélection sont refusés.
+
+## Vérifier les références et leurs correctifs
+
+Séparer les citations de publications différentes par un point-virgule ou un retour à la ligne. Dans chaque segment contenant un seul PMID, le contrôle compare tous les DOI repérés à celui du registre, y compris les cibles des liens. Un DOI ou un PMCID isolé ne déclenche aucune recherche en ligne. Ajouter le PMID lorsqu’il existe.
+
+L’indexation de PREVENT inverse le sens de la relation dans les notices consultées le 15 décembre 2026. Le registre attribue le type `Published Erratum` au [correctif du Lancet de 2016](https://pubmed.ncbi.nlm.nih.gov/27707494/) et conserve les types de l’[essai de 2015](https://pubmed.ncbi.nlm.nih.gov/25907157/) liés à la recherche clinique. Le champ `notice_for` du correctif pointe vers l’essai. La [lettre de Van Dam et coll.](https://pubmed.ncbi.nlm.nih.gov/32750262/) conserve ses deux types, lettre et correctif.
 
 ## Mettre à jour une fiche
 

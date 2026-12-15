@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "EMDR is among the psychotherapies recommended for post-traumatic stress disorder. Indications vary by age. The specific role of eye movements remains debated."
 claimReviewed: "EMDR delivered by a trained clinician reduces post-traumatic stress symptoms in adults."
 evidenceReason: "Benefit is established for post-traumatic stress disorder treated with a tested protocol."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 19
@@ -46,7 +46,7 @@ By contrast, Shapiro's original "adaptive information processing" model—which 
 
 ### Professional regulation in France
 
-As France's national health research institute Inserm noted in 2015, accredited "EMDR Europe" training is restricted to psychiatrists, clinical psychologists, and state-registered psychotherapists listed on national health registries (ADELI or RPPS). Yet the acronym "EMDR" itself is not legally protected as an exclusive medical act. Unregulated therapists and life coaches can therefore advertise close variants outside medical oversight or disciplinary accountability.
+In 2015, Inserm described the training and supervision requirements for EMDR Europe practitioner accreditation. This accreditation is separate from professional registration. In France, psychotherapists moved from the ADELI register to the national RPPS register in October 2024. The French Annuaire Santé directory can be used to check professional registration. The label “EMDR” alone does not establish a practitioner’s clinical qualifications.
 
 ## State of clinical evidence
 
@@ -98,6 +98,7 @@ Warning signs include promises to erase trauma instantly through eye movements a
 - National Institute for Health and Care Excellence (NICE). *Post-traumatic stress disorder (`NG116`)*, 2018. [NICE recommendations](https://www.nice.org.uk/guidance/ng116/chapter/recommendations).
 - World Health Organization (WHO). *Guidelines for the management of conditions that are specifically related to stress*, 2013. [WHO publication](https://www.who.int/publications/i/item/guidelines-for-the-management-of-conditions-that-are-specifically-related-to-stress).
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose* (section covering EMDR and clinical regulation), 2015. [Inserm report](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
+- [French Digital Health Agency, transfer from ADELI to the RPPS register](https://esante.gouv.fr/offres-services/annuaire-sante/bascule-des-professionnels-adeli-dans-le-rpps) and [Annuaire Santé directory](https://annuaire.sante.fr/).
 - Mason et al. (2026). *The effectiveness and tolerability of trauma-focused interventions for trauma symptoms in individuals who have psychosis: A systematic review and meta-analysis.* ([PMID 42284952](https://pubmed.ncbi.nlm.nih.gov/42284952/), DOI `10.1016/j.schres.2026.06.008`).
 - Burger et al. (2026). *Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial.* ([PMID 43000852](https://pubmed.ncbi.nlm.nih.gov/43000852/), DOI `10.1017/S0033291726106291`).
 - [WHO, psychological interventions for adult PTSD (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---adults).
@@ -107,7 +108,7 @@ Warning signs include promises to erase trauma instantly through eye movements a
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **CN2R** · FR — [Care and support directory for trauma (the REM sleep analogy remains hypothetical)](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **CN2R** · FR — [Care and support directory for trauma](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
 - **National Center for PTSD** · EN — [Patient guide to EMDR for PTSD](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR and post-traumatic stress](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/emdr/).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Heterogeneous trials suggest possible pain relief. Serious infections have been reported. France prohibits several methods of destroying fat cells for cosmetic purposes."
 claimReviewed: "For musculoskeletal pain, mesotherapy provides greater relief than systemic medication."
 evidenceReason: "Comparisons for muscle and joint pain vary substantially between trials."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 7

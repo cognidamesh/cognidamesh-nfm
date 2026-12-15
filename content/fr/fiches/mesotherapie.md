@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des essais hétérogènes suggèrent un bénéfice antalgique. Des infections graves ont été rapportées. La France interdit plusieurs procédés de destruction des cellules graisseuses à visée esthétique."
 claimReviewed: "Pour les douleurs musculo-squelettiques, la mésothérapie soulage mieux que les médicaments administrés par voie générale."
 evidenceReason: "Pour les douleurs musculaires et articulaires, les comparaisons entre traitements restent hétérogènes."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 7

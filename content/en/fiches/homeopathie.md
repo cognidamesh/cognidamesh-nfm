@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
 claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
 evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -21,7 +21,7 @@ Major reviews have not established reliable clinical benefits beyond placebo. Th
 
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
-| Acute respiratory infections in children | No evidence of specific efficacy | No consistent benefit over placebo in the review by Hawke et al. (2022). |
+| Acute respiratory infections in children | No evidence of specific efficacy | The French National Authority for Health (HAS, 2019, § 4.6.2) found no advantage over placebo in prevention trials and insufficient evidence to establish a benefit for treating an existing infection. |
 | Allergic rhinitis and atopic dermatitis | Limited or conflicting evidence | Low-certainty signals for medication use and dermatitis severity, respectively (Australia, 2024). |
 | Supportive care during cancer treatment | No evidence of specific efficacy | Inconclusive clinical findings in the review by Wagenknecht et al. (2023). |
 | Replacing vaccines with nosodes or proven treatment with homeopathic pills | Scientifically refuted or major hazard | No established vaccine-like protection. Substitution exposes people to preventable diseases or complications. |
@@ -51,11 +51,11 @@ In France, the Haute Autorité de Santé (HAS) reviewed homeopathic medicines in
 
 Findings depend on the population, comparator and outcome measured.
 
-- **Haute Autorité de Santé (HAS, 2019):** in its [full assessment](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) and [official summary](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement), the Transparency Committee reviewed over 1,000 publications and concluded that homeopathic products show no efficacy superior to placebo and offer no public health benefit.
+- **French National Authority for Health (HAS, 2019).** The Transparency Committee identified over 1,000 publications and selected 37 using predefined criteria covering 24 symptoms or conditions. It found insufficient evidence of efficacy to justify reimbursement. For acute respiratory infections in children, HAS assessed the 2018 review by Hawke and colleagues and examined two double-blind prevention trials in detail. Neither found a significant difference in efficacy compared with placebo. Evidence for treating an existing infection was insufficient.
 - **French National Academies of Medicine and Pharmacy (2019):** their [joint statement](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/) of 26 March 2019 opposed public funding for remedies lacking demonstrated efficacy.
 - **Australia.** In 2015, the NHMRC assessed 57 systematic reviews covering 176 controlled studies. The *Natural Therapies Review 2024*, published in 2025, found little or no benefit over placebo for most priority outcomes with available evidence. Two **low-certainty** signals favored homeopathy for reduced medication use in allergic rhinitis (1 trial, 108 people) and reduced severity of atopic dermatitis (3 trials, 172 people). In atopic dermatitis, quality of life showed little or no difference (2 trials, 106 people).
 - **EASAC (2017):** the [European Academies Science Advisory Council statement](https://easac.eu/fileadmin/PDF_s/reports_statements/EASAC_Homepathy_statement_web_final.pdf) judges homeopathy's proposed mechanisms scientifically implausible and urges member states to end public subsidies for unproven products.
-- **Meta-analyses and CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality, the apparent advantage vanishes into placebo noise. The CDSR systematic review on pediatric acute respiratory tract infections (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
+- **Meta-analyses and CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality, the apparent advantage vanishes into placebo noise. For background, the updated review of acute respiratory tract infections in children (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
 - **Reporting bias.** Gartlehner et al. (2022) found that nearly 38% of trials registered since 2002 remained unpublished. Of published randomized trials, 50% were unregistered. Finally, 25% of the primary outcomes compared differed from the registry. These percentages have different denominators and cannot be added. Reporting bias can inflate apparent benefits.
 
 These isolated findings do not establish a robust clinical effect. Improvement after a consultation may also reflect spontaneous recovery, regression to the mean or expectations, as explained in [Placebo, nocebo and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
@@ -78,6 +78,7 @@ These isolated findings do not establish a robust clinical effect. Improvement a
 **Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **HAS (2019):** [*Évaluation des médicaments homéopathiques*](https://www.has-sante.fr/jcms/p_3116594/fr/evaluation-des-medicaments-homeopathiques) and [press statement](https://www.has-sante.fr/jcms/p_3066934/fr/medicaments-homeopathiques-une-efficacite-insuffisante-pour-etre-proposes-au-remboursement).
+- **HAS (2019)** — [Transparency Committee opinion, § 4.6.2, pp. 44–46 (in French)](https://www.has-sante.fr/upload/docs/application/pdf/2019-06/homeopathie_pic_avis3_cteval415.pdf#page=44) and [2019 annual report, p. 11, selection of publications (in French)](https://www.has-sante.fr/upload/docs/application/pdf/2020-05/rapport_dactivite_2019_de_la_has.pdf#page=11).
 - **French National Academies of Medicine and Pharmacy (2019):** [*Position conjointe sur l'homéopathie en France*](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/).
 - **EASAC (2017):** [*Homeopathic products and practices*](https://easac.eu/fileadmin/PDF_s/reports_statements/EASAC_Homepathy_statement_web_final.pdf).
 - **NHMRC / Australian Department of Health (2015 & 2024–2025):** *Evidence on the effectiveness of homeopathy* (2015) and [*Natural Therapies Review 2024: Homeopathy evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf) (March 2025).

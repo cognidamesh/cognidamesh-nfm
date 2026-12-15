@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice établi sur les disques ou le cartilage. Les injections comportent des risques infectieux et toxiques. La chambre disciplinaire infirmière a prononcé des sanctions en 2023."
 claimReviewed: "Les injections sous-cutanées d’hydrotomie réhydratent les disques intervertébraux et régénèrent le cartilage sans risque majeur."
 evidenceReason: "La régénération des disques n’est pas établie. Les injections exposent à un risque infectieux."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 8
@@ -60,7 +60,7 @@ Les quelques témoignages ou séries internes mis en avant dans les brochures pr
 
 La technique cumule des risques mécaniques, infectieux et pharmacologiques :
 
-- **Infections et lésions locales.** Des abcès et des infections à mycobactéries sont documentés après d’autres micro-injections, dont la [mésothérapie](/fr/fiches/mesotherapie/) (Singsing et coll., 2022). Ce signal justifie la prudence. On ne peut en déduire une fréquence de complications propre à l’hydrotomie.
+- **Infections et lésions locales.** Singsing et coll. (2022) décrivent des infections à mycobactéries après des injections de [mésothérapie](/fr/fiches/mesotherapie/). Le risque infectieux évoqué pour l’hydrotomie est une extrapolation à partir de ces observations. Cette revue ne permet pas d’estimer la fréquence des complications après hydrotomie.
 - **Risques liés aux adjuvants :** l'administration d'EDTA ou de cocktails médicamenteux préparés de façon non standardisée expose à des réactions d'hypersensibilité, des troubles métaboliques ou une toxicité locale tissulaire.
 - **Pertes de chance :** proposer une prétendue « réhydratation discale » à des patients souffrant de sciatique déficitaire, de compression radiculaire ou d'arthrose avancée retarde un bilan d'imagerie, une rééducation adaptée ou une prise en charge rhumatologique ou chirurgicale nécessaire.
 - **Dérives commerciales et signalements officiels :** malgré les mises en garde ordinales, des formations privées payantes et des actes coûteux non remboursés continuent de circuler sous des appellations techniques trompeuses. Dans son rapport d'activité 2022–2024 (publié en 2025), la **MIVILUDES** classe explicitement l'hydrotomie percutanée parmi les pratiques confirmées comme dangereuses pour la santé par le ministère chargé de la Santé, rejoignant les avertissements du **CNOM (`cnom_psnc.pdf`)** et de l'**ONI (2023 ; juillet 2024)**.

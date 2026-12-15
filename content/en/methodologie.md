@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -51,7 +51,7 @@ Practices cataloged on Cognidamesh-NFM are graded across four structured levels:
 
 A practice with an unvalidated mechanism and moderate exposure, lacking both a broad multi-center refutation literature and prominent alerts for severe toxicity or large-scale loss of chance (such as auriculotherapy or olfactotherapy), remains graded under **No evidence of specific efficacy** (level 3), while documenting its limits and local risks.
 
-Once a practice combines converging institutional refutation with major physical implausibility (such as homeopathy, Bach flower remedies, or iridology), or exposes users to serious iatrogenic injury, regulatory bans, critical treatment delays, or documented psychological control (such as colon hydrotherapy, percutaneous hydrotomy, Beljanski products, anthroposophic medicine, radical naturopathy, or urine therapy), it moves to **Scientifically refuted or major hazard** (level 4).
+Once a practice combines converging institutional refutation with major physical implausibility (such as homeopathy), or exposes users to serious iatrogenic injury, regulatory bans, critical treatment delays, or documented psychological control (such as colon hydrotherapy, percutaneous hydrotomy, Beljanski products, anthroposophic medicine, radical naturopathy, or urine therapy), it moves to **Scientifically refuted or major hazard** (level 4). The [Bach flower remedies](/en/fiches/fleurs-de-bach/) sheet discusses the risk of replacing appropriate care. The [iridology](/en/fiches/iridologie/) sheet describes how a falsely reassuring result may delay diagnosis.
 
 ## Biological plausibility (P0 to P3)
 
@@ -82,10 +82,12 @@ Every evaluation inspects four independent axes to determine an overall risk pro
 
 | Axis | Domain examined | Typical observed indicators |
 |---|---|---|
-| **Axis A** | **Direct clinical harm (iatrogenesis)** | Acute or chronic toxicity (hepatotoxicity, nephrotoxicity, neurotoxicity from essential oils), invasive infections (mycobacteria after mesotherapy or hydrotomy), mechanical trauma (pneumothorax, vertebral artery dissection after cervical manipulation, rectal perforation), pediatric accidents (strangulation from amber necklaces, bleeding after frenotomy), and probable iatrogenic nocebo distress induced by alarmist unvalidated diagnostic labels ("clogged terrain," "blockages," "harmful waves"). |
+| **Axis A** | **Direct clinical harm (iatrogenesis)** | Acute or chronic toxicity (hepatotoxicity, nephrotoxicity, neurotoxicity from essential oils), mycobacterial infections documented after [mesotherapy](/en/fiches/mesotherapie/), mechanical trauma (pneumothorax, vertebral artery dissection after cervical manipulation, rectal perforation), pediatric accidents (strangulation from amber necklaces, bleeding after frenotomy), and probable iatrogenic nocebo distress induced by alarmist unvalidated diagnostic labels ("clogged terrain," "blockages," "harmful waves"). |
 | **Axis B** | **Therapeutic loss of chance** | Delayed diagnosis, stopping or refusing chemotherapy, insulin, or antibiotics, discouraging vaccination, and severe nutritional deficiencies caused by prolonged fasting or unsuitable plant-based drinks in infancy. |
 | **Axis C** | **Psychological control, abusive fees, and sectarian drift** | Isolation from family or physicians, guilt-inducing narratives ("illness reflects unresolved emotional conflict"), costly packages or workshops, unregulated titles, and cases flagged by MIVILUDES. |
 | **Axis D** | **Epistemic warning signs** | Misuse of scientific terms ("quantum," "vibrational," "epigenetic," "detox"), lone inventor outside peer replication, panacea claims across unrelated diseases, unfalsifiable doctrine frozen in time, proprietary remedies or expensive certifications, and "medical conspiracy" narratives. |
+
+For Axis A, we distinguish observed complications from risks inferred by analogy. Infections reported after mesotherapy warrant caution with other injections. These observations cannot establish how often such infections occur after [percutaneous hydrotomy](/en/fiches/hydrotomie-percutanee/).
 
 A single Axis D sign is not conclusive on its own, but multiple warning signs together warrant heightened clinical and critical caution.
 

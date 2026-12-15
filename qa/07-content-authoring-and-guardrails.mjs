@@ -344,11 +344,11 @@ export default {
     },
     {
       id: 'reject-distorted-results',
-      title: 'Rejeter une causalité inventée et un chiffre modifié dans une seule langue',
+      title: 'Rejeter les altérations de résultats cliniques et de références',
       manual: {
-        description: 'Dans une copie isolée, ajouter une causalité injustifiée, puis modifier le risque ajusté de Johnson.',
+        description: 'Dans une copie isolée, fausser un résultat, un dénominateur, une traduction, puis une référence à la fois.',
         commands: () => ['npm run qa -- 07-content-authoring-and-guardrails'],
-        expected: ['Les deux mutations sont rejetées alors que les mots-clés et les références sont toujours présents.'],
+        expected: ['Chaque altération est rejetée par le contrôle éditorial correspondant.'],
       },
       async run(ctx) {
         const files = [
@@ -356,6 +356,19 @@ export default {
             (s) => s.replace('99 signalements compatibles', '99 intoxications confirmées, 99 signalements compatibles'),
             /Do not turn safety reports/],
           ['en/fiches/medecine-integrative.md', (s) => s.replace('1.39', '1.93'), /inconsistent clinical result/],
+          ['fr/fiches/hydrotherapie-du-colon.md',
+            (s) => s.replace('10 personnes', '6 personnes').replace('6 sont décédées', '10 sont décédées'),
+            /inconsistent clinical result/],
+          ['en/fiches/osteopathie.md', (s) => s.replace('20 points', '15 points'), /inconsistent clinical result/],
+          ['fr/fiches/chiropraxie.md', (s) => s.replace('2 essais réunissant 446', '51 essais réunissant 446'),
+            /inconsistent clinical result/],
+          ['en/fiches/aromatherapie.md',
+            (s) => s.replace('breathing difficulties', 'respiratory distress'), /inconsistent clinical result/],
+          ['fr/fiches/medecine-integrative.md', (s) => s.replace('80,3 %', '83,0 %'), /inconsistent clinical result/],
+          ['fr/fiches/meditation.md',
+            (s) => s.replace('10.1016/S0140-6736(14)62222-4', '$& et 10.1016/S0140-6736(16)31731-7'),
+            /DOI mismatch for PMID 25907157/],
+          ['fr/fiches/meditation.md', (s) => s.replace(/^.*27707494.*$/gm, ''), /Cite notice 27707494/],
         ];
         for (const [file, mutate, reason] of files) {
           const target = path.join(ctx.state.tmpRoot, 'content', file);
@@ -371,7 +384,7 @@ export default {
             writeFileSync(target, original, 'utf8');
           }
         }
-        return 'Causalité injustifiée et risque ajusté erroné rejetés';
+        return `${files.length} altérations cliniques ou bibliographiques rejetées`;
       },
     },
   ],

@@ -5,9 +5,9 @@ section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des soins de support peuvent aider pendant et après les traitements du cancer. Le label « intégratif » ne garantit pas l’efficacité de chaque pratique. Vérifier les interactions et éviter les substitutions."
-claimReviewed: "Sous le label « médecine intégrative », des thérapies complémentaires améliorent les symptômes ou la survie en cancérologie."
-evidenceReason: "Certains soins de support ciblés soulagent des symptômes, mais aucun gain de survie n’est démontré et le label ne valide pas chaque pratique."
-updated: "2026-12-14"
+claimReviewed: "Le label « médecine intégrative » garantit que les soins proposés soulagent les symptômes et prolongent la survie en cancérologie."
+evidenceReason: "Certains soins de support soulagent des symptômes. Le label seul ne permet pas de conclure à un gain de survie. Chaque intervention doit être évaluée séparément."
+updated: "2026-12-15"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 30
@@ -23,6 +23,7 @@ Le terme peut désigner des **soins oncologiques de support** comme la prise en 
 | Sous-périmètre regroupé sous l'étiquette « médecine intégrative » | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Soins oncologiques de support (INCa / AFSOS) | Preuves établies (indications ciblées) | Prise en charge de la douleur, nutrition, soutien psychologique et activité physique adaptée, pendant et après les traitements selon les besoins. |
+| Programme structuré d’exercice après chimiothérapie adjuvante pour un cancer du côlon opéré | Résultat ciblé de l’essai CHALLENGE | Survie sans maladie plus longue que dans le groupe recevant uniquement des documents d’éducation à la santé. |
 | Interventions ciblées SIO–ASCO (2022–2024) | Preuves variables selon l’indication | Pour la fatigue pendant le traitement, recommandation forte pour le tai-chi ou le qi gong d’intensité faible à modérée, conditionnelle pour le ginseng américain. |
 | Pratiques de bien-être, phytothérapie ou compléments intégrés sans preuve suffisante | Absence de preuve d'efficacité spécifique / Preuves limitées | Déficits de preuves documentés par la cartographie de l'OMS (*Evidence Gap Map*) ; risque d'interactions pharmacologiques avec les chimiothérapies ou thérapies ciblées (AFSOS ; Li et al., 2018). |
 | Substitution aux soins anticancéreux | Réfuté scientifiquement ou risque majeur | Une mortalité plus élevée est observée en cas de substitution complète (Johnson et coll., *JNCI*, 2018). Dans l’étude sur les pratiques complémentaires, l’association devient non significative après prise en compte des refus ou retards de soins. |
@@ -41,7 +42,7 @@ En France et en Europe francophone, le terme circule tantôt dans des services h
 
 ### Plausibilité biologique : niveau P2 (plausibilité hybride)
 
-L'étiquette « médecine intégrative » n'a pas de mécanisme biologique propre. Lorsqu'elle désigne l'exercice physique adapté, la prise en charge nutritionnelle de la dénutrition oncologique, la thérapie cognitivo-comportementale de l'insomnie ou la [méditation de pleine conscience](/fr/fiches/meditation/) contre l'anxiété, elle mobilise des mécanismes physiologiques et psychosociaux plausibles (**P3**). Dès qu'elle agrège des notions d'« énergie vitale », de « rééquilibrage vibratoire », de dilutions infinitésimales ou de méridiens immatériels, elle bascule dans l'absence de plausibilité biologique (**P0**).
+L'étiquette « médecine intégrative » n'a pas de mécanisme biologique propre. Lorsqu'elle désigne l'exercice physique adapté, la prise en charge de la dénutrition liée au cancer, la thérapie cognitivo-comportementale de l'insomnie ou la [méditation de pleine conscience](/fr/fiches/meditation/) contre l'anxiété, elle mobilise des mécanismes physiologiques et psychosociaux plausibles (**P3**). Dès qu'elle agrège des notions d'« énergie vitale », de « rééquilibrage vibratoire », de dilutions infinitésimales ou de méridiens immatériels, elle bascule dans l'absence de plausibilité biologique (**P0**).
 
 ### Cadre réglementaire et position des autorités en France
 
@@ -54,7 +55,11 @@ En France, la « médecine intégrative » **n'est ni une spécialité médicale
 
 ## État des preuves cliniques
 
-La cohérence des preuves varie radicalement selon que l'on évalue les recommandations ciblées en oncologie ou le concept même de « médecine intégrative ».
+Pour interpréter les résultats, il faut distinguer le soulagement d’un symptôme, la survie sans maladie et la survie globale.
+
+### Activité physique après un cancer du côlon
+
+Dans l’essai randomisé **CHALLENGE** (Courneya et coll., 2025), 889 personnes opérées d’un cancer du côlon et ayant terminé une chimiothérapie adjuvante ont suivi un programme structuré d’exercice pendant trois ans ou reçu uniquement des documents d’éducation à la santé. À cinq ans, la survie sans maladie, critère principal, était de 80,3 % dans le groupe exercice et de 73,9 % dans le groupe témoin, soit un écart de 6,4 points de pourcentage (IC à 95 % de 0,6 à 12,2). Les résultats étaient compatibles avec une survie globale plus longue. Les événements indésirables musculosquelettiques étaient plus fréquents avec l’exercice (18,5 % contre 11,5 %). Ces résultats concernent ce programme dans cette population. Ils ne permettent pas de conclure pour l’ensemble des pratiques dites intégratives.
 
 ### Recommandations conjointes SIO–ASCO en oncologie
 
@@ -90,7 +95,7 @@ Une consultation longue, une écoute attentive et la coordination des soins peuv
 
 Dans son **Rapport d'activité 2022–2024 (pp. 51, 75 et 109–110)**, la **MIVILUDES** alerte sur un phénomène croissant : les « soins de support » en cancérologie deviennent une voie d'entrisme pour des intervenants proposant du reiki, du magnétisme ou des bols tibétains, parfois jusque dans des établissements de santé ou des associations locales. Lorsqu'un intervenant agit de façon isolée hors d'une équipe pluridisciplinaire, le risque de discours exclusif ou sectaire augmente — un constat qui a conduit à la signature en avril 2025 d'une convention entre la MIVILUDES, le ministère de l'Intérieur et la Ligue contre le cancer.
 
-S'y ajoutent des **interactions médicamenteuses** directes lorsque la composante « intégrative » inclut des plantes ou compléments alimentaires. Sur le plan pharmacocinétique et pharmacodynamique, ces interactions passent notamment par la modulation des cytochromes P450 et des transporteurs membranaires, pouvant réduire l'efficacité ou majorer la toxicité des anticancéreux (Duan et al., 2025). Une revue pharmaco-épidémiologique en oncologie (Lam et al., 2022 ; 28 études) confirme la fréquence des risques potentiels d'interactions ciblant le tamoxifène (`39,3 %` des études), le cyclophosphamide (`21,4 %`) et le paclitaxel (`21,4 %`), tout en soulignant la prédominance d'études transversales (`64,3 %`) et le manque de cohortes prospectives mesurant l'impact clinique réel. Les pourcentages de la revue de Lam portent sur les études et ne représentent pas la proportion de patients touchés.
+S'y ajoutent des **interactions médicamenteuses** directes lorsque la composante « intégrative » inclut des plantes ou compléments alimentaires. Sur le plan pharmacocinétique et pharmacodynamique, ces interactions passent notamment par la modulation des cytochromes P450 et des transporteurs membranaires, pouvant réduire l'efficacité ou majorer la toxicité des anticancéreux (Duan et al., 2025). Dans leur revue de 28 études, Lam et coll. (2022) ont compté combien portaient sur de possibles interactions avec chaque médicament. Les anticancéreux les plus étudiés étaient le tamoxifène (11 études sur 28, soit 39,3 %), le cyclophosphamide et le paclitaxel (6 études chacun, soit 21,4 %). Ces chiffres ne mesurent ni la fréquence des interactions ni la proportion de patients touchés. Dix-huit études étaient transversales (64,3 %). Seules deux étaient des cohortes prospectives.
 
 **Millepertuis et irinotécan.** Le National Cancer Institute américain rapporte qu’avec le millepertuis, l’exposition au SN-38, métabolite actif de l’irinotécan, a diminué de 42 % dans une étude clinique. Cette interaction peut compromettre l’efficacité du traitement.
 
@@ -113,6 +118,7 @@ Points de vigilance pour les patients :
 - **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 51, 75, 109–110).
 - **Académie nationale de médecine.** Bontoux D., Couturier D., Menkès C.-J., [*Thérapies complémentaires — acupuncture, hypnose, ostéopathie, tai-chi — leur place parmi les ressources de soins*](https://www.academie-medecine.fr/therapies-complementaires-acupuncture-hypnose-osteopathie-tai-chi-leur-place-parmi-les-ressources-de-soins/), Rapport 13-04, *Bull. Acad. Natle Méd.* 2013;197(3):717-757 ; [*Thérapies complémentaires en France : La science doit être au centre de toutes les initiatives*](https://www.academie-medecine.fr/therapies-complementaires-en-france-la-science-doit-etre-au-centre-de-toutes-les-initiatives/), communiqué du 7 juin 2021.
 - **Ordre national des infirmiers (ONI).** [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (juillet 2024).
+- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760).
 - **Mao JJ, Ismaila N, Bao T, et al.** *Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2022. PMID : `36122322`. DOI : `10.1200/JCO.22.01357`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/36122322/).
 - **Carlson LE, Ismaila N, Addington EL, et al.** *Integrative Oncology Care of Symptoms of Anxiety and Depression in Adults With Cancer: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2023 (`PMID 37582238`, DOI `10.1200/JCO.23.00857`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582238/)) ; synthèse Q&A *JCO Oncol Pract* 2023 (`PMID 37582242`, DOI `10.1200/OP.23.00358`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582242/)).
 - **Bower JE, Lacchetti C, Alici Y, Barton DL, Bruner D, Canin BE et al. (2024).** *Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update*. *J Clin Oncol*, 42(20):2456-2487 (`PMID 38754041`, DOI [`10.1200/JCO.24.00541`](https://doi.org/10.1200/JCO.24.00541), [PMC12082589](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/)).

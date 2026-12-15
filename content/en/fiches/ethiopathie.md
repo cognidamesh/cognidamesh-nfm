@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "In 2018, Inserm found no reliable evidence establishing the effectiveness or safety of etiopathy. Neck manipulation carries potential for serious harm. The title of etiopath is unregulated in France."
 claimReviewed: "Etiopathic manipulation provides specific benefits for back pain or digestive disorders."
 evidenceReason: "Available evaluations do not establish specific benefits for back pain or digestive symptoms."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
@@ -22,13 +22,13 @@ Under the [Cognidamesh-NFM](/en/methodologie/) classification, etiopathy is rate
 | Indication or claim | Evidence level | Clinical summary |
 |---|---|---|
 | Back pain, digestive disorders, sinusitis, ear infections, urinary tract infections, gynecological problems | No evidence of specific efficacy | In 2018, Inserm found no reliable evidence validating etiopathic diagnosis or clinical benefit. |
-| Unscreened cervical spine manipulation | Refuted or major hazard (safety alert) | Explicit safety warning from Inserm (2018) regarding rare but severe arterial dissections and strokes after neck thrusts. |
+| Cervical spine manipulation without prior medical assessment | Refuted or major hazard (safety alert) | Inserm (2018) warns that serious vascular events can occur during neck manipulation across manual therapies. |
 
 Three tiers summarize the record:
 
 - **Established facts:** Inserm's 2018 collective review established that no methodologically valid controlled clinical trial supports etiopathy, highlighted serious vascular risks from cervical manipulations, and noted that the title is neither recognized nor regulated by the French state.
 - **Possible explanations.** Natural symptom fluctuations, regression toward usual levels after a flare, concurrent care and the clinical setting may contribute to reported improvements. The contribution of each remains unknown.
-- **What remains unknown:** Comparative efficacy in any clinical indication as well as the actual incidence of vascular or diagnostic harms in private practice.
+- **What remains unknown.** The evidence reviewed by Inserm does not establish the comparative effectiveness of etiopathy or the frequency of vascular complications specifically following cervical manipulation in etiopathic practice.
 
 > *Informational notice: this synthesis summarizes published clinical research and regulatory texts for general information only. It is not medical advice or a diagnosis and cannot replace consultation with a licensed healthcare professional.*
 
@@ -68,7 +68,7 @@ Key warning signs include:
 
 ### Evidence reviews, studies and official documents
 
-- **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B).
+- **Inserm (2018)** — [*Évaluation de l'efficacité et de la sécurité de l'étiopathie*](https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-letiopathie-2018/) (Balbolia S, Barry C, Hassler C, Gueguen J, Falissard B). Report summary in French, p. 2.
 - **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 7 « Étiopathie »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
 - **French Ministry of Health** — [Reply to Senate question No. 10338, 3 September 2020](https://www.senat.fr/questions/base/2019/qSEQ190510338.html).
 - **Cour de cassation** — [Criminal chamber, 17 July 1987](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007519581).

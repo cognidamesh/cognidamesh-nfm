@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No established benefit for discs or cartilage. Injections carry infection and toxicity risks. The national nursing disciplinary chamber imposed sanctions in 2023."
 claimReviewed: "Subcutaneous hydrotomy injections rehydrate spinal discs and regenerate cartilage without major risk."
 evidenceReason: "Disc regeneration is unproven. Injections carry a risk of infection."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 8
@@ -60,7 +60,7 @@ Case testimonials and promotional clinic brochures lack randomization and sham s
 
 The procedure combines mechanical, infectious, and pharmacological hazards:
 
-- **Infections and local injuries.** Abscesses and mycobacterial infections have been reported after other microinjection procedures, including [mesotherapy](/en/fiches/mesotherapie/) (Singsing and colleagues, 2022). This signal warrants caution but cannot establish a complication rate for hydrotomy.
+- **Infections and local injuries.** Singsing and colleagues (2022) describe mycobacterial infections after [mesotherapy](/en/fiches/mesotherapie/) injections. The concern about infection in hydrotomy is an extrapolation from those observations. This review cannot establish the incidence of complications after hydrotomy.
 - **Additive toxicity:** unapproved mixtures containing EDTA or off-label drugs risk hypersensitivity reactions, metabolic disturbances, or local tissue injury.
 - **Loss of opportunity:** marketing illusory "disc rehydration" to patients with progressive sciatica, nerve-root compression, or advanced joint disease delays diagnostic imaging, targeted rehabilitation, or necessary rheumatological and surgical care.
 - **Commercial persistence and official warnings:** despite disciplinary bans, paid private workshops and out-of-pocket clinic packages persist under technical-sounding hospital jargon. In its 2022–2024 activity report (published in 2025), **MIVILUDES** explicitly classifies percutaneous hydrotomy among practices confirmed as dangerous to health by the French Ministry of Health, aligning with warnings from **CNOM (`cnom_psnc.pdf`)** and **ONI (2023; July 2024)**.

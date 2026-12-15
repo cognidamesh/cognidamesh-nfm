@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A small randomized trial reported short-term improvement in irritable bowel syndrome. This finding alone is insufficient to establish the method’s effectiveness. The reliability of micropalpation remains unproven."
 claimReviewed: "Microkinesitherapy provides specific and lasting relief from irritable bowel syndrome symptoms."
 evidenceReason: "One small trial in irritable bowel syndrome cannot establish lasting benefit."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6

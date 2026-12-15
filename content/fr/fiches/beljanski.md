@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice démontré sur la survie ou la rémission du cancer. L’essai exploratoire sur des fragments d’ARN portait sur les plaquettes. Renoncer au traitement oncologique expose à un risque majeur."
 claimReviewed: "Les produits Beljanski peuvent remplacer un traitement anticancéreux et améliorer la survie."
 evidenceReason: "Aucun gain de survie établi. Remplacer un traitement anticancéreux expose à une perte de chance."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 17
@@ -22,7 +22,7 @@ Aucun essai clinique randomisé de phase III chez l'humain n'a démontré que le
 | Indication ou allégation courante | Niveau de preuve retenu | Synthèse factuelle |
 |---|---|---|
 | Traitement ou prévention des cancers (prostate, sein, pancréas, etc.), du VIH/sida ou de maladies auto-immunes (*Pao pereira*, *Rauwolfia vomitoria*, fragments d'ARN, Ginkgo V) | Réfuté scientifiquement ou risque majeur | Aucun essai contrôlé randomisé de phase III indépendant ne démontre un gain de survie ou de guérison chez l'humain ; aucune autorisation comme médicament anticancéreux. |
-| Récupération des plaquettes sous chimiothérapie | Preuves limitées ou contradictoires | Un essai exploratoire de phase I sans groupe placebo a étudié des fragments d’ARN. Ce résultat sanguin ne renseigne pas sur l’évolution du cancer. |
+| Récupération des plaquettes sous chimiothérapie | Preuves limitées ou contradictoires | Un essai exploratoire de phase I a comparé des fragments d’ARN issus d’*E. coli* et de levure, sans randomisation ni placebo. Le nombre de plaquettes ne renseigne pas sur l’évolution du cancer. |
 
 - **Plausibilité biologique :** implausible à spéculative (le modèle général d'une « déstabilisation sélective de l'ADN cancéreux » par le test *Oncotest* n'est pas validé par l'oncologie moléculaire ; des effets cytotoxiques *in vitro* ne prouvent ni efficacité ni sécurité clinique).
 - **Risque global critique.** Le risque principal est de renoncer à un traitement oncologique efficace. Les effets indésirables et les interactions dépendent des ingrédients réellement présents et des médicaments associés.
@@ -47,7 +47,7 @@ En Europe comme aux États-Unis, ces produits n'ont aucune autorisation de mise 
 
 Les résultats dépendent du produit étudié et du critère de jugement.
 
-- **Fragments d’ARN et plaquettes.** Levin et coll. (2010) ont suivi des groupes successifs de patients dont les plaquettes avaient diminué sous chimiothérapie. Dans cet essai de phase I sans comparaison randomisée, les auteurs rapportent une récupération plus rapide avec certains fragments. Le fournisseur a financé l’étude et employait un coauteur. Le dispositif ne permet pas d’isoler l’effet des fragments.
+- **Fragments d’ARN et plaquettes.** Dans un essai de phase I, Levin et coll. (2010) ont suivi des groupes successifs de patients dont les plaquettes avaient diminué sous chimiothérapie. Les auteurs ont observé une récupération plus rapide des plaquettes dans le groupe qui recevait des fragments d’ARN d’*E. coli* que dans celui qui recevait des fragments d’ARN de levure. Le fournisseur a financé l’étude et employait un coauteur. Faute de répartition aléatoire, les différences entre groupes peuvent expliquer une partie du résultat.
 - **Survie et rémission.** Les travaux identifiés sur les extraits végétaux et les fragments d’ARN ne démontrent aucun bénéfice sur ces deux critères. Une remontée des plaquettes ne démontre pas qu’une tumeur régresse.
 
 Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une efficacité anticancéreuse des produits Beljanski chez l'humain, qu'ils sont dépourvus d'AMM oncologique, et que l'arrêt CEDH de 2002 ne concernait que la durée de la procédure judiciaire. Par **inférence**, leur diffusion auprès de personnes malades repose sur une confusion entretenue entre résultats de laboratoire préliminaires et preuve clinique, créant un risque majeur de perte de chance. La pharmacocinétique complète de ces mélanges chez l'humain et la fréquence exacte de leurs interactions avec les traitements anticancéreux modernes demeurent **inconnues**.
@@ -76,7 +76,7 @@ Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une ef
 - **Berger M, Zeller WJ (1983)** — *[No effect of particular r-RNA fragments on cytostatic-induced myelosuppression in a rat transplanted tumor model]*, *Arzneimittelforschung*, 33(10):1477-1478 (`PMID 6686049`).
 - **Yu J, Drisko J, Chen Q (2013)** — *Inhibition of pancreatic cancer and potentiation of gemcitabine effects by the extract of Pao Pereira*, *Oncol Rep*, 30(1):149-156 (`PMID 23674070`, DOI [`10.3892/or.2013.2461`](https://doi.org/10.3892/or.2013.2461)).
 - **Levin RD et al. (2010)** — *Dose escalation study of an anti-thrombocytopenic agent in patients with chemotherapy induced thrombocytopenia*, BMC Cancer. [PMID 20955619](https://pubmed.ncbi.nlm.nih.gov/20955619/), [DOI 10.1186/1471-2407-10-565](https://doi.org/10.1186/1471-2407-10-565).
-- **Yu J, Ma Y, Drisko JA, Chen Q (2013)** — *Antitumor Activities of Rauwolfia vomitoria Extract and Potentiation of Carboplatin Effects Against Ovarian Cancer*, *Curr Ther Res Clin Exp*, 75:8-14 ([PMC3898180](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898180/)).
+- **Yu J, Ma Y, Drisko J, Chen Q (2013)** — *Antitumor Activities of Rauwolfia vomitoria Extract and Potentiation of Carboplatin Effects Against Ovarian Cancer*, *Curr Ther Res Clin Exp*, 75:8-14 ([PMID 24465036](https://pubmed.ncbi.nlm.nih.gov/24465036/), [DOI 10.1016/j.curtheres.2013.04.001](https://doi.org/10.1016/j.curtheres.2013.04.001), [PMC3898180](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898180/)).
 - **Tan CSS, Lee SWH (2021), *Warfarin and food, herbal or dietary supplement interactions: A systematic review*** — [PMID 32478963](https://pubmed.ncbi.nlm.nih.gov/32478963/).
 
 ### Lectures complémentaires et vulgarisation scientifique

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "L’EMDR fait partie des psychothérapies recommandées pour le trouble de stress post-traumatique. Les indications varient avec l’âge. Le rôle propre des mouvements oculaires reste débattu."
 claimReviewed: "L’EMDR pratiquée par un clinicien formé réduit les symptômes de stress post-traumatique chez l’adulte."
 evidenceReason: "Le bénéfice concerne le trouble de stress post-traumatique traité selon un protocole évalué."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 19
@@ -46,7 +46,7 @@ En revanche, l'hypothèse originelle avancée par Francine Shapiro d'un « trait
 
 ### Encadrement professionnel en France
 
-En France, l'Inserm rappelait dès son rapport de 2015 que l'accès aux formations reconnues par la filière « EMDR Europe » est réservé aux psychiatres, aux psychologues cliniciens et aux psychothérapeutes inscrits au registre national réglementé (ADELI ou RPPS). Mais le sigle « EMDR » lui-même ne fait pas l'objet d'un monopole légal d'exercice. Des praticiens sans formation clinique en santé mentale peuvent donc proposer des séances sous des intitulés voisins, hors de tout contrôle ordinal ou déontologique.
+En 2015, l’Inserm décrivait les conditions de formation et de supervision pour obtenir le titre de « Praticien EMDR Europe ». Cette accréditation est distincte du titre professionnel. En France, les psychothérapeutes sont passés du répertoire ADELI au Répertoire partagé des professionnels intervenant dans le système de santé (RPPS) en octobre 2024. L’Annuaire Santé permet de vérifier l’enregistrement d’un professionnel. La seule mention « EMDR » ne renseigne pas sur sa qualification clinique.
 
 ## État des preuves cliniques
 
@@ -98,6 +98,7 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 - National Institute for Health and Care Excellence (NICE). *Post-traumatic stress disorder (`NG116`)*, 2018. [Recommandations NICE](https://www.nice.org.uk/guidance/ng116/chapter/recommendations).
 - Organisation mondiale de la santé (OMS). *Guidelines for the management of conditions that are specifically related to stress*, 2013. [Publication OMS](https://www.who.int/publications/i/item/guidelines-for-the-management-of-conditions-that-are-specifically-related-to-stress).
 - Inserm. *Évaluation de l'efficacité de la pratique de l'hypnose* (volet relatif à l'EMDR et aux psychothérapies encadrées), 2015. [Rapport Inserm](https://www.inserm.fr/rapport/evaluation-de-lefficacite-de-la-pratique-de-lhypnose-2015/).
+- [Agence du numérique en santé, passage des professionnels d’ADELI au RPPS](https://esante.gouv.fr/offres-services/annuaire-sante/bascule-des-professionnels-adeli-dans-le-rpps) et [Annuaire Santé](https://annuaire.sante.fr/).
 - Mason et coll. (2026). *The effectiveness and tolerability of trauma-focused interventions for trauma symptoms in individuals who have psychosis: A systematic review and meta-analysis.* ([PMID 42284952](https://pubmed.ncbi.nlm.nih.gov/42284952/), DOI `10.1016/j.schres.2026.06.008`).
 - Burger et coll. (2026). *Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial.* ([PMID 43000852](https://pubmed.ncbi.nlm.nih.gov/43000852/), DOI `10.1017/S0033291726106291`).
 - [OMS, interventions psychologiques pour le TSPT de l’adulte (2023)](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-%28ptsd%29--psychological-interventions---adults).
@@ -107,7 +108,7 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **CN2R** · FR — [Portail d'orientation pour trouver une aide spécialisée (le parallèle avec le sommeil paradoxal reste hypothétique)](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
+- **CN2R** · FR — [Portail d'orientation pour trouver une aide spécialisée](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
 - **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR et stress post-traumatique](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).

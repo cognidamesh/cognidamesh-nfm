@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Commercial “detox” colon cleansing lacks demonstrated benefits and can cause serious complications. Medically supervised irrigation has specific indications."
 claimReviewed: "Commercial detox colon irrigation safely removes toxins and improves general health."
 evidenceReason: "Detoxification is unproven. Infections and perforations have been reported."
-updated: "2026-12-14"
+updated: "2026-12-15"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 9
@@ -45,7 +45,7 @@ Ernst (2010, `PMID 20456189`) highlighted a gap between professional organizatio
 
 ## 4. State of the clinical evidence
 
-**General wellness.** Acosta and Cash’s systematic review (2009, `PMID 19724266`) found no rigorous trials demonstrating better general health. In *The dangers of colon cleansing* (2011, `PMID 21814639`), Ranit Mishori, Aye Otubu and Aminah Alleyne Jones review around twenty clinical studies structured around two clinical cases. These findings illustrate documented harms without measuring their frequency.
+**General wellness.** Acosta and Cash’s systematic review (2009, `PMID 19724266`) found no rigorous trials demonstrating better general health. In *The dangers of colon cleansing* (2011, `PMID 21814639`), Mishori and colleagues illustrate their narrative review with two clinical cases. These cases describe possible complications without establishing how often they occur.
 
 **Separate medical indications.** NICE (HTG462, § 1) found that transanal irrigation with Peristeen Plus can reduce the severity of constipation and incontinence in selected people with bowel dysfunction. Device selection, training and professional follow-up are part of this care. These findings do not apply to commercial wellness irrigation.
 
@@ -57,8 +57,8 @@ Son and colleagues’ systematic review (2020) identified nine case reports of c
 
 Published cases, public health investigations and the review by Acosta and Cash document several types of complications.
 
-- **Mechanical injury:** rectal or colonic perforation caused by cannula insertion or water pressure—with surgical cases of rectal perforation from alternative-practitioner colonic irrigation documented by **Handley et al. (2004, *Med J Aust*, `PMID 15540974`)**—risking life-threatening peritonitis and emergency surgery; rectal bleeding; and severe flare-ups of inflammatory bowel disease (Crohn's disease, ulcerative colitis) or diverticulitis. Design and `ISO 10993` biocompatibility failures on specula have also drawn regulatory enforcement (**FDA, July 2026**).
-- **Severe infections:** bacteremia, sepsis, and outbreaks of amebiasis or bacterial colitis linked to poorly sterilized tubing or contaminated water supplies. A landmark epidemiological investigation in the *New England Journal of Medicine* (**Istre et al., 1982, `PMID 6283354`**) documented at least 36 severe amebiasis cases—resulting in 6 colectomies—spread by a contaminated colonic irrigation machine at a chiropractic clinic despite routine cleaning.
+- **Mechanical injury.** Cannula insertion or water pressure can cause rectal or colonic perforation. Resulting peritonitis may require emergency surgery. Handley and colleagues (2004, `PMID 15540974`) describe rectal perforations after colonic irrigation outside medical settings. Rectal bleeding and worsening of pre-existing bowel conditions are also possible. In July 2026, the FDA found that one manufacturer could not document ISO 10993 biocompatibility testing for the material used in specula that came into contact with patients. This lack of validation leaves biocompatibility uncertain.
+- **Severe infections.** Contaminated water or equipment can transmit infections. Istre and colleagues (1982, `PMID 6283354`) documented at least 36 cases of amebiasis after colonic irrigation at a chiropractic clinic in Colorado. Of the 10 people who required colectomy, 6 died. The irrigation device remained contaminated after routine cleaning. This outbreak cannot establish the overall risk per session.
 - **Fluid and electrolyte shifts:** rapid colonic water absorption can trigger water intoxication and acute symptomatic hyponatremia—illustrated by the case report of **Norlela et al. (2004, `PMID 16329564`)**—cerebral edema, cardiac arrhythmias, or acute kidney and heart failure, especially in older adults or people with renal impairment.
 - **Loss of opportunity and unlicensed practice:** treating new-onset constipation, rectal bleeding, or abdominal pain with repeated colonic flushes delays screening for colorectal cancer or inflammatory bowel disease; substituting coffee enemas for oncology treatment carries direct fatal risk, and the **CNOM (`cnom_psnc.pdf`)** warns of illegal medical practice when invasive procedures are delivered by unauthorized practitioners.
 - **Financial and psychological pressure:** costly multi-session "detox" packages often pair invasive flushes with extreme fasting and guilt-inducing narratives about an "intoxicated" body.
@@ -79,7 +79,7 @@ Warning signs to watch for:
 - **Son et al. (2020)** — [The safety and effectiveness of self-administered coffee enema, PMID `32899046`](https://pubmed.ncbi.nlm.nih.gov/32899046/).
 - **Acosta RD, Cash BD (2009)** — *Clinical effects of colonic cleansing for general health promotion: a systematic review*, *Am J Gastroenterol*, 104(11):2830-2836, DOI: [`10.1038/ajg.2009.494`](https://doi.org/10.1038/ajg.2009.494) ([PMID: `19724266`](https://pubmed.ncbi.nlm.nih.gov/19724266/); minor erratum 2010: *Am J Gastroenterol* 105(5):1214).
 - **Mishori R, Otubu A, Jones AA (2011)** — *The dangers of colon cleansing*, *The Journal of Family Practice*, 60(8):454–457 (PMID: 21814639, [PDF](https://e-lactancia.org/media/papers/ColonLimpieza-FamPrac2011.pdf)).
-- **Istre GR, Kreiss K, Hopkins RS, Healy GR, Benziger M, Canfield TM, Dickinson P, Englert TR, Compton RW, Mathews HM, Simmons RA (1982)** — *An outbreak of amebiasis spread by colonic irrigation at a chiropractic clinic*, *N Engl J Med*, 307(6):339-342, DOI: [`10.1056/NEJM198208053070603`](https://doi.org/10.1056/NEJM198208053070603) ([PMID: `6283354`](https://pubmed.ncbi.nlm.nih.gov/6283354/)).
+- **Istre GR, Kreiss K, Hopkins RS, Healy GR, Benziger M, Canfield TM, Dickinson P, Englert TR, Compton RW, Mathews HM, Simmons RA (1982)** — [*An outbreak of amebiasis spread by colonic irrigation at a chiropractic clinic*](https://www.nejm.org/doi/abs/10.1056/NEJM198208053070603), *N Engl J Med*, 307(6):339-342, DOI: [`10.1056/NEJM198208053070603`](https://doi.org/10.1056/NEJM198208053070603) ([PMID: `6283354`](https://pubmed.ncbi.nlm.nih.gov/6283354/)).
 - **Ernst E (2010)** — *Colonic irrigation: therapeutic claims by professional organisations, a review*, *Int J Clin Pract*, 64(4):429-431, DOI: [`10.1111/j.1742-1241.2009.02166.x`](https://doi.org/10.1111/j.1742-1241.2009.02166.x) ([PMID: `20456189`](https://pubmed.ncbi.nlm.nih.gov/20456189/)).
 - **Handley DV, Rieger NA, Rodda DJ (2004)** — *Rectal perforation from colonic irrigation administered by alternative practitioners*, *Med J Aust*, 181(10):575-576, DOI: [`10.5694/j.1326-5377.2004.tb06454.x`](https://doi.org/10.5694/j.1326-5377.2004.tb06454.x) ([PMID: `15540974`](https://pubmed.ncbi.nlm.nih.gov/15540974/)).
 - **Norlela S, Izham C, Khalid BA (2004)** — *Colonic irrigation-induced hyponatremia*, *Malays J Pathol*, 26(2):117-118 ([PMID: `16329564`](https://pubmed.ncbi.nlm.nih.gov/16329564/)).
