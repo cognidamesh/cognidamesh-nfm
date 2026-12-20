@@ -23,7 +23,7 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 |---|---|---|---|
 | Agent guide | `https://nfm.cognidamesh.org/AGENTS.md` (lowercase mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
 | LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes grouped by category, with one-line summaries and CLI install command |
-| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 33 practice sheets, and core pages |
+| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 34 practice sheets, and core pages |
 | Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` (compact single-language: `/api/catalog.fr.json`, `/api/catalog.en.json`) | JSON | Structured catalog (`schemaVersion: "1.1.0"`, entries with `slug`, `kind`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `claimReviewed`, `evidenceReason`, `summary`, `keywords`, `updated`, `readingTime`, `author`, `license`, `order`, `url`, `markdownUrl`, plus optional `nofakemedUrl` on practice sheets when a verified Collectif NoFakeMed page exists), `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), taxonomies, counts, `installPrompts`, and skill checksums |
 | Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
 | Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata, `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), versions, `sha256` checksums, and URLs of downloadable Agent Skills |
@@ -42,7 +42,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (41 pages per language: 33 evaluated practice sheets, 2 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (42 pages per language: 34 evaluated practice sheets, 2 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -146,7 +146,7 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 
 For human-readable walkthroughs with ready-to-copy prompts (covering installation, nuanced practice lookup, social-media debunking, perinatal triage, out-of-catalog abstention, bilingual switching, and prompt-injection resistance), see `recipes/` in the repository (kept distinct from the technical verification suite in `qa/`).
 
-## 5. Reference Catalog Index (33 Practices, 2 Dossiers, 6 Core Pages)
+## 5. Reference Catalog Index (34 Practices, 2 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
@@ -175,8 +175,9 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `olfactotherapie` — Olfactotherapy / Olfactothérapie
 - `plasma-de-quinton` — Quinton Marine Plasma / Plasma de Quinton
 
-**`approches-psychocorporelles-sensorielles` (12):**
+**`approches-psychocorporelles-sensorielles` (13):**
 - `art-therapie` — Art Therapy / Art-thérapie
+- `communication-non-violente` — Nonviolent Communication / Communication NonViolente
 - `decodage-biologique` — Biological Decoding / Décodage biologique
 - `emdr` — EMDR (Eye Movement Desensitization and Reprocessing) / EMDR (désensibilisation et retraitement par les mouvements oculaires)
 - `hypnotherapie` — Hypnotherapy / Hypnothérapie

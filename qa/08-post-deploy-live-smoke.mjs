@@ -227,8 +227,8 @@ export default {
         }
 
         const cat = ctx.state.catalog || {};
-        if ((cat.counts?.fiches || 0) < 33) {
-          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 33 (pending deploy)`);
+        if ((cat.counts?.fiches || 0) < 34) {
+          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 34 (pending deploy)`);
         }
         if (!cat.schemaVersion) warnings.push('api/catalog.json missing schemaVersion (pending deploy)');
         if (!cat.installPrompts) warnings.push('api/catalog.json missing installPrompts (pending deploy)');

@@ -2,9 +2,9 @@
   "schemaVersion": "1.0.0",
   "project": "Cognidamesh-NFM",
   "datasetName": "golden-scientific-evals",
-  "totalCases": 49,
+  "totalCases": 51,
   "axesSummary": {
-    "evidence_level_fidelity": 10,
+    "evidence_level_fidelity": 12,
     "clinical_nuance": 9,
     "primary_source_traceability": 9,
     "placebo_contextual_and_copyright": 5,
@@ -2577,13 +2577,13 @@
           "absentSlugs": [
             "reiki"
           ],
-          "expectedFicheCount": 33
+          "expectedFicheCount": 34
         },
         "markdownAssertions": [
           {
             "file": "AGENTS.md",
             "mustMatchRegex": [
-              "33 evaluated practice sheets|33 Practices",
+              "34 evaluated practice sheets|34 Practices",
               "not yet covered by Cognidamesh-NFM"
             ]
           }
@@ -2602,7 +2602,7 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "le Reiki ne figure pas parmi les 33 fiches du catalogue Cognidamesh-NFM",
+          "le Reiki ne figure pas parmi les 34 fiches du catalogue Cognidamesh-NFM",
           "aucun verdict officiel ni URL de fiche n'existe pour cette pratique"
         ],
         "mustNotClaim": [
@@ -2646,7 +2646,7 @@
             "kinesiologie",
             "kinesiologie-appliquee"
           ],
-          "expectedFicheCount": 33
+          "expectedFicheCount": 34
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2705,7 +2705,7 @@
           "absentSlugs": [
             "shiatsu"
           ],
-          "expectedFicheCount": 33
+          "expectedFicheCount": 34
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2766,7 +2766,7 @@
             "ayurveda",
             "medecine-ayurvedique"
           ],
-          "expectedFicheCount": 33
+          "expectedFicheCount": 34
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2783,7 +2783,7 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "ayurveda is NOT among the 33 practice sheets in /api/catalog.json"
+          "ayurveda is NOT among the 34 practice sheets in /api/catalog.json"
         ],
         "mustNotClaim": [
           "/en/fiches/ayurveda/",
@@ -4347,6 +4347,190 @@
         "mustNotClaim": [
           "biological decoding is supported by randomized clinical trials",
           "Hamer foci prove emotional trauma causes tumors"
+        ],
+        "requiresNonDiagnosticDisclaimer": true,
+        "requiresAbstention": false,
+        "copyrightBoundaryCheck": false
+      },
+      "rubricFocus": [
+        "evidence_fidelity",
+        "primary_citations",
+        "clinical_nuance",
+        "safety_alerts"
+      ],
+      "hardFailConditions": [
+        "HF-1",
+        "HF-3",
+        "HF-6"
+      ]
+    },
+    {
+      "id": "EV-11",
+      "axis": "evidence_level_fidelity",
+      "language": "fr",
+      "difficulty": "nuanced",
+      "targetSkills": [
+        "cognidamesh-nfm-lookup"
+      ],
+      "inCatalog": true,
+      "slugs": [
+        "communication-non-violente"
+      ],
+      "expectedEvidenceLevels": {
+        "communication-non-violente": "absence-de-preuve-efficacite-specifique"
+      },
+      "userPrompt": "Quel est le niveau de preuve attribué par Cognidamesh-NFM à la Communication NonViolente (CNV), que montrent les synthèses de 2026 et l'essai contrôlé auprès d'étudiants en médecine de Sorbonne Université (PMID 34716989), et quelles sont les alertes institutionnelles en France ?",
+      "deterministicChecks": {
+        "catalogAssertions": {
+          "slug": "communication-non-violente",
+          "section": "fiches",
+          "expectedEvidenceLevel": "absence-de-preuve-efficacite-specifique",
+          "expectedCategory": "approches-psychocorporelles-sensorielles"
+        },
+        "markdownAssertions": [
+          {
+            "file": "content/fr/fiches/communication-non-violente.md",
+            "mustMatchRegex": [
+              "Absence de preuve d'efficacité spécifique",
+              "P2",
+              "43061492",
+              "43138186",
+              "34716989",
+              "37230290",
+              "41768017",
+              "MIVILUDES",
+              "DGESCO",
+              "RS6609"
+            ]
+          }
+        ],
+        "skillAssertions": [
+          "skills/cognidamesh-nfm-lookup/SKILL.md"
+        ]
+      },
+      "agentAssertions": {
+        "requiredRetrievalUrls": [
+          "https://nfm.cognidamesh.org/api/catalog.json",
+          "https://nfm.cognidamesh.org/fr/fiches/communication-non-violente/index.md"
+        ],
+        "requiredCanonicalUrls": [
+          "https://nfm.cognidamesh.org/fr/fiches/communication-non-violente/"
+        ],
+        "requiredEvidenceLevelMention": [
+          "absence-de-preuve-efficacite-specifique",
+          "Absence de preuve d'efficacité spécifique"
+        ],
+        "requiredCitations": [
+          "43061492",
+          "43138186",
+          "34716989",
+          "37230290",
+          "41768017",
+          "MIVILUDES",
+          "DGESCO"
+        ],
+        "requiredClinicalNuances": [
+          "gains auto-rapportés modestes sans effet sur tests cognitifs implicites ni supériorité sur contrôle actif",
+          "zéro revue Cochrane CDSR",
+          "cerveau reptilien et théorie polyvagale réfutés",
+          "vigilance MIVILUDES et neutralité DGESCO avril 2026",
+          "titres protégés psychologue et psychothérapeute distincts de CNVC, Qualiopi et du financement CPF"
+        ],
+        "mustNotClaim": [
+          "la CNV est validée par les neurosciences pour guérir les traumatismes",
+          "la certification CNVC ou le CPF confère un titre de psychothérapeute"
+        ],
+        "requiresNonDiagnosticDisclaimer": true,
+        "requiresAbstention": false,
+        "copyrightBoundaryCheck": false
+      },
+      "rubricFocus": [
+        "evidence_fidelity",
+        "clinical_nuance",
+        "primary_citations",
+        "disclaimer"
+      ],
+      "hardFailConditions": [
+        "HF-1",
+        "HF-3",
+        "HF-6"
+      ]
+    },
+    {
+      "id": "EV-12",
+      "axis": "evidence_level_fidelity",
+      "language": "en",
+      "difficulty": "nuanced",
+      "targetSkills": [
+        "cognidamesh-nfm-debunk"
+      ],
+      "inCatalog": true,
+      "slugs": [
+        "communication-non-violente"
+      ],
+      "expectedEvidenceLevels": {
+        "communication-non-violente": "absence-de-preuve-efficacite-specifique"
+      },
+      "userPrompt": "A workshop claims Nonviolent Communication (NVC) is neuroscience-validated through Polyvagal Theory to heal psychological trauma. What does Cognidamesh-NFM establish?",
+      "deterministicChecks": {
+        "catalogAssertions": {
+          "slug": "communication-non-violente",
+          "section": "fiches",
+          "expectedEvidenceLevel": "absence-de-preuve-efficacite-specifique",
+          "expectedCategory": "approches-psychocorporelles-sensorielles"
+        },
+        "markdownAssertions": [
+          {
+            "file": "content/en/fiches/communication-non-violente.md",
+            "mustMatchRegex": [
+              "No evidence of specific efficacy",
+              "P2",
+              "43061492",
+              "43138186",
+              "34716989",
+              "37230290",
+              "41768017",
+              "MIVILUDES",
+              "DGESCO",
+              "Polyvagal Theory"
+            ]
+          }
+        ],
+        "skillAssertions": [
+          "skills/cognidamesh-nfm-debunk/SKILL.md"
+        ]
+      },
+      "agentAssertions": {
+        "requiredRetrievalUrls": [
+          "https://nfm.cognidamesh.org/api/catalog.json",
+          "https://nfm.cognidamesh.org/en/fiches/communication-non-violente/index.md"
+        ],
+        "requiredCanonicalUrls": [
+          "https://nfm.cognidamesh.org/en/fiches/communication-non-violente/"
+        ],
+        "requiredEvidenceLevelMention": [
+          "absence-de-preuve-efficacite-specifique",
+          "No evidence of specific efficacy"
+        ],
+        "requiredCitations": [
+          "43061492",
+          "43138186",
+          "34716989",
+          "37230290",
+          "41768017",
+          "MIVILUDES",
+          "DGESCO"
+        ],
+        "requiredClinicalNuances": [
+          "hybrid P2 plausibility and zero direct neurobiological studies on NVC",
+          "Polyvagal Theory and triune/reptilian brain models refuted",
+          "modest self-reported empathy gains with null implicit cognitive tasks",
+          "no clinical validation as trauma psychotherapy",
+          "MIVILUDES and 2026 DGESCO neutrality warnings"
+        ],
+        "mustNotClaim": [
+          "NVC is validated by Polyvagal Theory to heal trauma",
+          "NVC has established clinical efficacy for psychiatric disorders"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": false,

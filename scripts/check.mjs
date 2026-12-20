@@ -30,7 +30,7 @@ const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
 const MIN_DOSSIER_COUNT = 2;
-const MIN_FICHE_COUNT = 33;
+const MIN_FICHE_COUNT = 34;
 const MIN_RECIPE_GUIDE_COUNT = 6;
 
 const CANONICAL_CATEGORIES = Object.keys(CATEGORIES);

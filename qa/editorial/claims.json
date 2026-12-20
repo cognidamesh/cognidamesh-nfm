@@ -2,7 +2,14 @@
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/30027204/",
     "locator": "Johnson et coll., 2018, résultats et modèles de survie",
-    "pages": ["dossiers/placebo-nocebo-effets-contextuels", "fiches/medecine-integrative", "fiches/decodage-biologique", "fiches/beljanski", "fiches/homeopathie", "fiches/naturopathie"],
+    "pages": [
+      "dossiers/placebo-nocebo-effets-contextuels",
+      "fiches/medecine-integrative",
+      "fiches/decodage-biologique",
+      "fiches/beljanski",
+      "fiches/homeopathie",
+      "fiches/naturopathie"
+    ],
     "population": "Personnes atteintes de cancers curables",
     "intervention": "Recours déclaré à une approche complémentaire chez 258 personnes",
     "comparator": "1 032 témoins appariés",
@@ -10,14 +17,33 @@
     "duration": "Survie à cinq ans",
     "result": "82,2 % contre 86,6 %. HR 2,08 puis 1,39 en tenant compte des refus ou retards de traitement.",
     "limitations": "IC à 95 % du second modèle de 0,83 à 2,33. Association observationnelle et médiation incertaine.",
-    "values": ["258", "1032", "82.2", "86.6", "2.08", "1.39", "0.83", "2.33"],
-    "fr": ["refus", "retard", "cinq ans"],
-    "en": ["refusal", "delay", "five.year"]
+    "values": [
+      "258",
+      "1032",
+      "82.2",
+      "86.6",
+      "2.08",
+      "1.39",
+      "0.83",
+      "2.33"
+    ],
+    "fr": [
+      "refus",
+      "retard",
+      "cinq ans"
+    ],
+    "en": [
+      "refusal",
+      "delay",
+      "five.year"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/40319911/",
     "locator": "Dinh et coll., 2025, analyse multivariée du résumé",
-    "pages": ["dossiers/perinatalite-petite-enfance"],
+    "pages": [
+      "dossiers/perinatalite-petite-enfance"
+    ],
     "population": "112 dyades mère-enfant",
     "intervention": "Frénotomie linguale",
     "comparator": "Geste simulé",
@@ -25,14 +51,29 @@
     "duration": "Immédiate",
     "result": "Pas de différence significative. Écart ajusté sur LATCH de -0,11.",
     "limitations": "IC à 95 % de -0,89 à 0,68. Ne renseigne pas sur la durée de l’allaitement.",
-    "values": ["112", "-0.11", "-0.89", "0.68"],
-    "fr": ["geste simulé", "aucune différence significative immédiate", "LATCH"],
-    "en": ["sham", "no significant immediate difference", "LATCH"]
+    "values": [
+      "112",
+      "-0.11",
+      "-0.89",
+      "0.68"
+    ],
+    "fr": [
+      "geste simulé",
+      "aucune différence significative immédiate",
+      "LATCH"
+    ],
+    "en": [
+      "sham",
+      "no significant immediate difference",
+      "LATCH"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/37839892/",
     "locator": "Knight et coll., FROSTTIE, 2023, critère principal du résumé",
-    "pages": ["dossiers/perinatalite-petite-enfance"],
+    "pages": [
+      "dossiers/perinatalite-petite-enfance"
+    ],
     "population": "169 nourrissons sur 870 prévus",
     "intervention": "Frénotomie avec accompagnement",
     "comparator": "Accompagnement seul",
@@ -40,14 +81,33 @@
     "duration": "Trois mois",
     "result": "67 sur 76 contre 75 sur 87. RR ajusté de 1,02.",
     "limitations": "IC à 95 % de 0,90 à 1,16. Arrêt précoce et interventions dans le groupe témoin.",
-    "values": ["169", "870", "88", "86", "1.02", "0.90", "1.16"],
-    "fr": ["trois mois", "arrêt précoce", "groupe témoin"],
-    "en": ["three months", "early stopping", "control group"]
+    "values": [
+      "169",
+      "870",
+      "88",
+      "86",
+      "1.02",
+      "0.90",
+      "1.16"
+    ],
+    "fr": [
+      "trois mois",
+      "arrêt précoce",
+      "groupe témoin"
+    ],
+    "en": [
+      "three months",
+      "early stopping",
+      "control group"
+    ]
   },
   {
     "source": "https://www.fda.gov/media/163755/download#page=6",
     "locator": "FDA, 2022, note 12",
-    "pages": ["dossiers/perinatalite-petite-enfance", "fiches/homeopathie"],
+    "pages": [
+      "dossiers/perinatalite-petite-enfance",
+      "fiches/homeopathie"
+    ],
     "population": "Nourrissons",
     "intervention": "Exposition suspectée à des produits de dentition",
     "comparator": "Aucun, signalements spontanés",
@@ -55,14 +115,26 @@
     "duration": "Recherche FAERS conduite par la FDA en 2016 (reprise dans le guide de décembre 2022), sans suivi individuel uniforme",
     "result": "99 signalements",
     "limitations": "Causalité individuelle et incidence impossibles à établir à partir des seuls signalements.",
-    "values": ["99"],
-    "fr": ["99 signalements compatibles", "lien.{1,70}possible", "fréquence"],
-    "en": ["99 reports consistent", "link.{1,65}possible", "incidence|frequency"]
+    "values": [
+      "99"
+    ],
+    "fr": [
+      "99 signalements compatibles",
+      "lien.{1,70}possible",
+      "fréquence"
+    ],
+    "en": [
+      "99 reports consistent",
+      "link.{1,65}possible",
+      "incidence|frequency"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/40991959/",
     "locator": "Lahoud et coll., Anaesthesia, 2026, résultats du résumé",
-    "pages": ["fiches/hypnotherapie"],
+    "pages": [
+      "fiches/hypnotherapie"
+    ],
     "population": "9 238 patients dans 142 études",
     "intervention": "Hypnose avant ou pendant un geste",
     "comparator": "Groupes témoins des essais, variables selon l’étude",
@@ -70,14 +142,31 @@
     "duration": "Pendant et après le geste, selon le moment de l’hypnose",
     "result": "Avant le geste, différence moyenne de -0,88 cm sur la douleur ultérieure. Pendant le geste, -1,14 cm sur la douleur concomitante.",
     "limitations": "IC à 95 % de -1,72 à -0,05 avant le geste et de -1,86 à -0,41 pendant le geste. Effet sur la consommation d’opioïdes incertain.",
-    "values": ["142", "9238", "-0.88", "-1.72", "-0.05", "-1.14", "-1.86", "-0.41"],
-    "fr": ["pré-interventionnelle", "insuffisantes.{1,100}opioïdes"],
-    "en": ["pre-procedural", "insufficient.{1,100}opioid"]
+    "values": [
+      "142",
+      "9238",
+      "-0.88",
+      "-1.72",
+      "-0.05",
+      "-1.14",
+      "-1.86",
+      "-0.41"
+    ],
+    "fr": [
+      "pré-interventionnelle",
+      "insuffisantes.{1,100}opioïdes"
+    ],
+    "en": [
+      "pre-procedural",
+      "insufficient.{1,100}opioid"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/40817381/",
     "locator": "Fendel et coll., 2025, analyse principale et sous-groupes du résumé",
-    "pages": ["dossiers/placebo-nocebo-effets-contextuels"],
+    "pages": [
+      "dossiers/placebo-nocebo-effets-contextuels"
+    ],
     "population": "4 554 participants de populations cliniques et non cliniques",
     "intervention": "Placebo administré ouvertement",
     "comparator": "Groupes témoins des 60 essais randomisés",
@@ -85,14 +174,30 @@
     "duration": "Durées propres à chaque essai",
     "result": "DMS de 0,35 tous critères confondus, 0,39 pour les mesures déclarées et 0,09 (statistiquement non significatif) pour les mesures objectives.",
     "limitations": "IC à 95 % de 0,26 à 0,44 pour l’effet global ; écart sur mesures objectives statistiquement non significatif (`k = 17`, `n = 1 250`). Critères hétérogènes et absence d’aveugle.",
-    "values": ["60", "4554", "0.35", "0.26", "0.44", "0.39", "0.09"],
-    "fr": ["rapportés par les participants.{1,30}0,39", "objectives.{1,30}0,09"],
-    "en": ["self-reported.{1,30}0.39", "objective.{1,30}0.09"]
+    "values": [
+      "60",
+      "4554",
+      "0.35",
+      "0.26",
+      "0.44",
+      "0.39",
+      "0.09"
+    ],
+    "fr": [
+      "rapportés par les participants.{1,30}0,39",
+      "objectives.{1,30}0,09"
+    ],
+    "en": [
+      "self-reported.{1,30}0.39",
+      "objective.{1,30}0.09"
+    ]
   },
   {
     "source": "https://www.nejm.org/doi/abs/10.1056/NEJM198208053070603",
     "locator": "Istre et coll., 1982, résumé de l’éditeur, deux premières phrases. La transcription PubMed comporte une coquille.",
-    "pages": ["fiches/hydrotherapie-du-colon"],
+    "pages": [
+      "fiches/hydrotherapie-du-colon"
+    ],
     "population": "Patients d’une clinique chiropratique du Colorado",
     "intervention": "Irrigations coliques réalisées avec un appareil contaminé",
     "comparator": "Décompte des complications parmi les personnes atteintes dans ce foyer",
@@ -100,14 +205,28 @@
     "duration": "Juin 1978 à décembre 1980",
     "result": "Au moins 36 cas. Parmi les 10 personnes qui ont dû subir une colectomie, 6 sont décédées.",
     "limitations": "Un foyer épidémique ne permet pas de calculer un risque général par séance.",
-    "values": ["36", "10", "6"],
-    "fr": ["au moins 36 cas", "10 personnes.{0,60}colectomie", "6 .{0,30}décédées"],
-    "en": ["at least 36 cases", "10 people.{0,60}colectomy", "6 died"]
+    "values": [
+      "36",
+      "10",
+      "6"
+    ],
+    "fr": [
+      "au moins 36 cas",
+      "10 personnes.{0,60}colectomie",
+      "6 .{0,30}décédées"
+    ],
+    "en": [
+      "at least 36 cases",
+      "10 people.{0,60}colectomy",
+      "6 died"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/33720272/",
     "locator": "Nguyen et coll., 2021, LC-OSTEO, analyse statistique et tableau 2, PMC7961471",
-    "pages": ["fiches/osteopathie"],
+    "pages": [
+      "fiches/osteopathie"
+    ],
     "population": "394 adultes analysés pour une lombalgie subaiguë ou chronique",
     "intervention": "Six séances d’ostéopathie",
     "comparator": "Six séances simulées",
@@ -115,14 +234,34 @@
     "duration": "Trois mois",
     "result": "Différence moyenne entre groupes de −3,4 points, IC à 95 % de −6,0 à −0,7. Le seuil individuel de 20 points est atteint par 10,4 % contre 7,6 % des personnes évaluées.",
     "limitations": "La réponse individuelle relève d’une analyse post hoc. La portée clinique de l’écart moyen reste incertaine.",
-    "values": ["394", "-3.4", "-6.0", "-0.7", "20", "10.4", "7.6"],
-    "fr": ["trois mois", "différence moyenne entre les groupes", "post hoc", "réponse individuelle.{0,60}20 points"],
-    "en": ["three months", "mean difference between groups", "post hoc", "individual response.{0,60}20 points"]
+    "values": [
+      "394",
+      "-3.4",
+      "-6.0",
+      "-0.7",
+      "20",
+      "10.4",
+      "7.6"
+    ],
+    "fr": [
+      "trois mois",
+      "différence moyenne entre les groupes",
+      "post hoc",
+      "réponse individuelle.{0,60}20 points"
+    ],
+    "en": [
+      "three months",
+      "mean difference between groups",
+      "post hoc",
+      "individual response.{0,60}20 points"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/26397370/",
     "locator": "Gross et coll., 2015, résumé, comparaison directe des manipulations et mobilisations cervicales",
-    "pages": ["fiches/chiropraxie"],
+    "pages": [
+      "fiches/chiropraxie"
+    ],
     "population": "446 personnes dans deux essais sur les 51 essais de la revue, qui totalise 2 920 participants",
     "intervention": "Séances répétées de manipulation cervicale",
     "comparator": "Séances répétées de mobilisation cervicale",
@@ -130,14 +269,29 @@
     "duration": "Jusqu’au suivi à moyen terme",
     "result": "Résultats similaires dans les deux essais comparatifs.",
     "limitations": "Les autres essais portent sur d’autres comparaisons. Revue CDSR à usage documentaire uniquement.",
-    "values": ["51", "2920", "2", "446"],
-    "fr": ["51 essais", "2 essais.{1,35}446 personnes", "mobilisation cervicale"],
-    "en": ["51 trials", "2 trials.{1,35}446 people", "cervical mobili[sz]ation"]
+    "values": [
+      "51",
+      "2920",
+      "2",
+      "446"
+    ],
+    "fr": [
+      "51 essais",
+      "2 essais.{1,35}446 personnes",
+      "mobilisation cervicale"
+    ],
+    "en": [
+      "51 trials",
+      "2 trials.{1,35}446 people",
+      "cervical mobili[sz]ation"
+    ]
   },
   {
     "source": "https://www.anses.fr/fr/system/files/VPC2022SA0190RA.pdf",
     "locator": "Anses, rapport révisé 2024, § 2.2.3 et § 2.2.3.4. Signes respiratoires dans l’expertise distincte de 2020 sur les sprays et diffuseurs.",
-    "pages": ["fiches/aromatherapie"],
+    "pages": [
+      "fiches/aromatherapie"
+    ],
     "population": "33 524 expositions signalées aux centres antipoison français",
     "intervention": "Exposition à des huiles essentielles",
     "comparator": "Aucun, données de toxicovigilance",
@@ -145,14 +299,31 @@
     "duration": "2011 à 2021",
     "result": "10 789 cas symptomatiques (32,2 % des expositions), dont 96,1 % de gravité faible et sept de gravité forte.",
     "limitations": "Ces chiffres concernent l’ensemble des expositions rapportées. Les symptômes décrits pour les sprays et diffuseurs proviennent d’une autre expertise.",
-    "values": ["33524", "10789", "32.2", "96.1"],
-    "fr": ["cas symptomatiques", "gravité faible", "irritations", "difficultés à respirer"],
-    "en": ["symptomatic cases", "mild", "irritation", "breathing difficulties"]
+    "values": [
+      "33524",
+      "10789",
+      "32.2",
+      "96.1"
+    ],
+    "fr": [
+      "cas symptomatiques",
+      "gravité faible",
+      "irritations",
+      "difficultés à respirer"
+    ],
+    "en": [
+      "symptomatic cases",
+      "mild",
+      "irritation",
+      "breathing difficulties"
+    ]
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/40450658/",
     "locator": "Courneya et coll., 2025, CHALLENGE, résultats et conclusion du résumé",
-    "pages": ["fiches/medecine-integrative"],
+    "pages": [
+      "fiches/medecine-integrative"
+    ],
     "population": "889 personnes après chirurgie et chimiothérapie adjuvante pour un cancer du côlon",
     "intervention": "Programme structuré d’exercice pendant trois ans",
     "comparator": "Documents d’éducation à la santé seuls",
@@ -160,8 +331,91 @@
     "duration": "Estimation à cinq ans",
     "result": "80,3 % contre 73,9 %, écart de 6,4 points de pourcentage, IC à 95 % de 0,6 à 12,2.",
     "limitations": "Résultat propre à cette intervention et à cette population. Les données sont compatibles avec une survie globale plus longue.",
-    "values": ["889", "80.3", "73.9", "6.4", "0.6", "12.2"],
-    "fr": ["CHALLENGE", "cinq ans", "survie sans maladie", "compatibles avec une survie globale"],
-    "en": ["CHALLENGE", "five.year", "disease-free survival", "consistent with longer overall survival"]
+    "values": [
+      "889",
+      "80.3",
+      "73.9",
+      "6.4",
+      "0.6",
+      "12.2"
+    ],
+    "fr": [
+      "CHALLENGE",
+      "cinq ans",
+      "survie sans maladie",
+      "compatibles avec une survie globale"
+    ],
+    "en": [
+      "CHALLENGE",
+      "five.year",
+      "disease-free survival",
+      "consistent with longer overall survival"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34716989/",
+    "locator": "Epinat-Duclos et coll., 2021, résumé et méthodes (PMC8994647)",
+    "pages": [
+      "fiches/communication-non-violente"
+    ],
+    "population": "312 étudiants en troisième année de médecine recrutés à la Faculté de médecine de Sorbonne Université (Paris)",
+    "intervention": "Formation de 2,5 jours à la communication non violente (123 participants)",
+    "comparator": "189 témoins suivant des enseignements standards de cardiologie et neurologie (hors CNV)",
+    "outcome": "Empathie auto-rapportée (JSPE, EQ) et trois tâches cognitives implicites (prise de perspective visuo-spatiale, connaissances privilégiées et évaluation de l'empathie face à la douleur)",
+    "duration": "Trois mois après la formation",
+    "result": "Hausse de 0,95 point sur l'échelle auto-rapportée JSPE (IC à 95 % de 0,17 à 1,73 ; p < 0,05), sans effet significatif sur les tâches cognitives implicites ni sur l'Empathy Quotient.",
+    "limitations": "Gain subjectif faible limité à l'auto-déclaration sans transfert observé sur les mesures cognitives implicites.",
+    "values": [
+      "312",
+      "123",
+      "189",
+      "0.95",
+      "0.17",
+      "1.73"
+    ],
+    "fr": [
+      "trois mois",
+      "0,95",
+      "tâches cognitives implicites"
+    ],
+    "en": [
+      "three months",
+      "0.95",
+      "implicit cognitive"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43061492/",
+    "locator": "Lazzari et coll., 2026, résumé",
+    "pages": [
+      "fiches/communication-non-violente"
+    ],
+    "population": "Participants de 31 études quantitatives sur la communication non violente",
+    "intervention": "Formations à la communication non violente",
+    "comparator": "Groupes témoins (11 études empathie, 4 autocompassion, 6 colère, 6 compétence) ou comparaisons pré-post",
+    "outcome": "Certitude GRADE sur l'empathie, la compétence communicationnelle, l'autocompassion et la colère ou l'agressivité",
+    "duration": "Durées propres à chaque étude",
+    "result": "Certitude modérée contre témoins pour l'empathie (11 études, n = 1 367) et la compétence communicationnelle (6 études, n = 408), faible pour l'autocompassion (4 études, n = 460) et très faible pour la colère et l'agressivité (6 études, n = 438).",
+    "limitations": "Recours quasi exclusif aux auto-questionnaires, manque fréquent de randomisation ou de contrôle actif, et animation d'ateliers CNV déclarée par les auteurs.",
+    "values": [
+      "31",
+      "11",
+      "1367",
+      "6",
+      "408",
+      "4",
+      "460",
+      "438"
+    ],
+    "fr": [
+      "31 études",
+      "très faible",
+      "auto-questionnaires|auto-rapport"
+    ],
+    "en": [
+      "31",
+      "very low",
+      "self-report"
+    ]
   }
 ]
