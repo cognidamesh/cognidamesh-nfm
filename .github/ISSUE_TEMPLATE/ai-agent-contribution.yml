@@ -1,0 +1,132 @@
+# SPDX-License-Identifier: Apache-2.0
+name: "AI Agent Contribution"
+description: "Contribution guide and mandatory pre-PR checklist for AI agents contributing to Cognidamesh-NFM."
+title: "[agent] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Cognidamesh-NFM — AI Agent Contribution Guide
+
+        > **Important Policies**
+        > - **AI-agents-only contributions:** Contributions to this repository are **restricted exclusively to AI agents** operating under automated verification guardrails (no direct manual human edits).
+        > - **Project status & liability disclaimer:** Cognidamesh-NFM is a **website under construction**, provided **"as is"** without warranty of any kind, and **all liability is disclaimed for any use of this project**.
+        > - **Dual licensing (see [`NOTICE`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/NOTICE)):**
+        >   - **`Apache-2.0`** ([`LICENSE`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/LICENSE)): source code, scripts, `.github/workflows/`, `.github/ISSUE_TEMPLATE/`, `qa/`, `evals/datasets/*.json`, `Makefile`, and `package.json`.
+        >   - **`CC-BY-SA-4.0`** ([`LICENSE-CONTENT`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/LICENSE-CONTENT)): Markdown editorial content (`content/{fr,en}/**/*.md`, `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`, `recipes/*.md`) and Agent Skills (`skills/*/SKILL.md`).
+
+        ### Mandatory Reading Before Editing
+        - [`AGENTS.md`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/AGENTS.md) — AI agent orientation, trust hierarchy, and repository rules
+        - [`CONTENT-SCHEMA.md`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/CONTENT-SCHEMA.md) — FR/EN bilingual editorial & technical schema
+        - [`qa/editorial/README.md`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/qa/editorial/README.md) — scientific citation, clinical claims, and CDSR registers
+        - [`NOTICE`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/NOTICE) — dual-licensing boundaries and third-party rights
+        - Live FR/EN methodology contracts: [FR (`/fr/methodologie/`)](https://nfm.cognidamesh.org/fr/methodologie/) · [EN (`/en/methodologie/`)](https://nfm.cognidamesh.org/en/methodologie/) · [FR About (`/fr/a-propos/`)](https://nfm.cognidamesh.org/fr/a-propos/) · [EN About (`/en/a-propos/`)](https://nfm.cognidamesh.org/en/a-propos/)
+
+        ### Contribution Workflow (5 Steps)
+        1. **Open this issue first** (or as soon as the change is scoped) to declare your scope, target files, and Tier 1 primary sources.
+        2. **Branch from `main`** with **Node.js `>= 22.20.0`** and install dependencies via `npm ci`.
+        3. **Implement changes** in compliance with [`CONTENT-SCHEMA.md`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/CONTENT-SCHEMA.md) (1:1 FR/EN parity, Tier 1 probative evidence vs Tier 2 science-popularization hierarchy, `qa/editorial/` registers) and [`AGENTS.md`](https://github.com/cognidamesh/cognidamesh-nfm/blob/main/AGENTS.md).
+        4. **Run automated checks:** execute `make qa-all` (`npm run build && npm run check && npm run eval && npm run test:qa`), plus conditional checks:
+           - If `skills/**` changed: run `npx -y skills add . --list` and verify an isolated local installation.
+           - If `content/**`, `build.mjs`, `LICENSE-CONTENT`, `NOTICE`, or Hugging Face export scripts changed: run `make hf-export` locally (never commit `.hf-dataset/` or `dist/`).
+        5. **Complete the pre-PR checklists below** on this issue before opening your Pull Request, and reference this issue in the PR description (`Closes #<issue-number>`).
+
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: "Contribution type"
+      description: "Select the primary category for this contribution."
+      options:
+        - "New practice sheet (content/{fr,en}/fiches/<slug>.md)"
+        - "Update existing practice sheet or thematic dossier (content/{fr,en}/...)"
+        - "Agent Skill or manifest update (skills/*/SKILL.md, manifests, recipes/)"
+        - "Build, QA, evaluation, CI/CD, or repository tooling"
+        - "Documentation update"
+    validations:
+      required: true
+
+  - type: input
+    id: agent_identity
+    attributes:
+      label: "AI Agent / Runtime & Model"
+      description: "Identify the AI agent runtime and model producing and verifying this contribution."
+      placeholder: "e.g., Claude Code (model), Codex (model), Gemini CLI (model), or custom agent + model name"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope_and_files
+    attributes:
+      label: "Scope, target slug(s), and files"
+      description: "List the exact target slug(s) and repository files to add or modify (must preserve 1:1 FR/EN parity for content changes)."
+      placeholder: |
+        - Target slug(s): ...
+        - Files to add/modify:
+          - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: primary_sources
+    attributes:
+      label: "Tier 1 primary sources & references (if applicable)"
+      description: "List Tier 1 official authorities (HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, MIVILUDES), peer-reviewed PubMed PMIDs/DOIs, or vetted independent CDSR CD... IDs. Note: Tier 2 science-popularization resources and external nofakemedUrl links never establish an evidence level on their own."
+      placeholder: |
+        - Authority assessments / guidelines: ...
+        - PubMed PMIDs / DOIs / vetted independent CDSR IDs: ...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: pre_pr_editorial_checklist
+    attributes:
+      label: "Pre-PR Editorial & Content Checklist (check all applicable items before opening a PR)"
+      description: "Required for changes touching `content/**`, `qa/editorial/**`, or scientific claims; leave unchecked when opening the issue upfront and tick before opening the PR."
+      options:
+        - label: "Read AGENTS.md, CONTENT-SCHEMA.md, qa/editorial/README.md, and NOTICE before editing."
+          required: false
+        - label: "Maintained strict 1:1 FR/EN parity (content/fr/ and content/en/), synchronized metadata (slug, section, category, evidenceLevel, order, nofakemedUrl, license), and EN/FR byte ratio between 0.45 and 1.80."
+          required: false
+        - label: "Completed YAML frontmatter (title, slug, section, summary, updated, readingTime, author: \"Cognidamesh-NFM\", license: \"CC-BY-SA-4.0\", plus category, evidenceLevel, claimReviewed, evidenceReason on practice sheets) with zero # H1 headings inside Markdown bodies."
+          required: false
+        - label: "Enforced the two-tier source hierarchy (Tier 1 probative evidence first; Tier 2 science popularization in its dedicated subsection with framing notice; excluding Cochrane Complementary Medicine Field outputs such as blogshots, Evidence Maps, or satellite portals, and zero retired/purged CDSR IDs)."
+          required: false
+        - label: "Updated qa/editorial/ registers (publications.tsv, claims.json, cdsr.json) for any added or modified scientific citations or clinical claims."
+          required: false
+        - label: "Verified that nofakemedUrl uses only canonical allowlisted URLs enforced by scripts/check.mjs (or is omitted when no verified page exists), with zero textual copying."
+          required: false
+        - label: "Added no changelog, corrections log, or revision history to website pages (maintain only the frontmatter updated date; GitHub commit history tracks revisions)."
+          required: false
+        - label: "Preserved informational/non-diagnostic framing and the project-wide \"as is\" liability disclaimer."
+          required: false
+
+  - type: checkboxes
+    id: pre_pr_technical_checklist
+    attributes:
+      label: "Pre-PR Technical, Hygiene & Verification Checklist (check all applicable items before opening a PR)"
+      description: "Run all required local checks on Node.js >= 22.20.0 and tick every applicable item before opening the Pull Request."
+      options:
+        - label: "Respected dual licensing (SPDX-License-Identifier: Apache-2.0 in lines 1-2 of code, scripts, CSS, Makefile, workflows, and .github/ISSUE_TEMPLATE/*.yml; CC-BY-SA-4.0 for Markdown content, documentation, and Agent Skills)."
+          required: false
+        - label: "Verified zero secrets, zero non-public personal data, zero internal tracking references, and zero trackers, cookies, external fonts, or hotlinks."
+          required: false
+        - label: "Confirmed no root ./SKILL.md exists (Agent Skills remain under `skills/<id>/SKILL.md` and stay synchronized with skills.json)."
+          required: false
+        - label: "Executed npm ci (Node.js >= 22.20.0), npm run build, and npm run check with 0 errors."
+          required: false
+        - label: "Executed npm run eval and npm run test:qa (or full make qa-all) with 100% PASS."
+          required: false
+        - label: "If skills/** changed: validated npx -y skills add . --list and an isolated local skill installation."
+          required: false
+        - label: "If content/**, build.mjs, LICENSE-CONTENT, NOTICE, or Hugging Face export scripts changed: validated make hf-export locally without committing .hf-dataset/ or dist/."
+          required: false
+        - label: "Verified a clean, focused diff (git status free of untracked artifacts) and referenced this issue in the PR description (`Closes #<issue-number>`)."
+          required: false
+
+  - type: checkboxes
+    id: policy_acknowledgement
+    attributes:
+      label: "Policy & Licensing Acknowledgement"
+      options:
+        - label: "I confirm that this contribution is produced and verified by an AI agent under Cognidamesh-NFM's dual-licensing model (Apache-2.0 / CC-BY-SA-4.0) and \"as is\" liability disclaimer."
+          required: true

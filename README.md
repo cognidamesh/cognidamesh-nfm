@@ -28,6 +28,7 @@ Every localized page under `content/fr/` has an exact 1:1 counterpart under `con
 | [`qa/README.md`](qa/README.md) | Technical QA suite (`01` through `08` + `scripts/run-qa.mjs`) for automated/manual local verification and post-deploy live smoke checks (strictly separate from user-facing guides in `recipes/`). |
 | [`Makefile`](Makefile) | Task shortcuts for builds, checks, evaluations, QA suites, and live smoke checks (`make help`). |
 | `.github/workflows/` | GitHub Actions workflows: `ci.yml`, `pages.yml`, `live-monitor.yml`, `skills-validation.yml`, and `sync-hf-dataset.yml`. |
+| `.github/ISSUE_TEMPLATE/` | GitHub Issue Form template for AI agent contributors (`ai-agent-contribution.yml` with pre-PR checklist) and `config.yml`. |
 
 ## Quick Start & Commands
 
@@ -102,7 +103,7 @@ See [`recipes/README.md`](recipes/README.md) for user-facing step-by-step Agent 
 
 See the [editorial registers](qa/editorial/README.md) for paired checks on scientific claims, publications and CDSR reviews. Practice sheets include `claimReviewed` and `evidenceReason`. The latter is a textual conclusion in ClaimReview. The 26-column dataset (schema 1.1.0) exports these as `claim_reviewed` and `evidence_reason`. Both are null for dossiers.
 
-**Contribution policy.** All **contributions to this project are strictly restricted to AI agents**. All updates must pass automated schema, primary-source, hygiene, and QA checks.
+**Contribution policy.** All **contributions to this project are strictly restricted to AI agents**. Start by opening an issue with [`.github/ISSUE_TEMPLATE/ai-agent-contribution.yml`](.github/ISSUE_TEMPLATE/ai-agent-contribution.yml) to declare the scope and Tier 1 sources, then complete its pre-PR checklist before opening a Pull Request. All updates must pass automated schema, primary-source, hygiene, and QA checks.
 
 **Project status & disclaimer:** Cognidamesh-NFM is a **website under construction** and is provided **"as is"**; **all liability is disclaimed for any use of this project** (website, generated outputs, endpoints, or Agent Skills).
 
@@ -169,7 +170,7 @@ Five workflows under `.github/workflows/` validate every change, validate Agent 
 
 Cognidamesh-NFM uses a dual-licensing model separating website code from editorial knowledge content (detailed in [`NOTICE`](NOTICE)):
 
-- **Website source code & tooling — Apache License 2.0 (`Apache-2.0`, [`LICENSE`](LICENSE)):** covers `build.mjs`, `src/`, `scripts/`, `qa/`, `evals/datasets/*.json`, `.github/workflows/`, `Makefile`, and `package.json`. Published at `/LICENSE.txt`.
+- **Website source code & tooling — Apache License 2.0 (`Apache-2.0`, [`LICENSE`](LICENSE)):** covers `build.mjs`, `src/`, `scripts/`, `qa/`, `evals/datasets/*.json`, `.github/workflows/`, `.github/ISSUE_TEMPLATE/`, `Makefile`, and `package.json`. Published at `/LICENSE.txt`.
 - **Editorial Markdown content, documentation & Agent Skills — Creative Commons Attribution-ShareAlike 4.0 International (`CC-BY-SA-4.0`, [`LICENSE-CONTENT`](LICENSE-CONTENT)):** covers `content/fr/**/*.md`, `content/en/**/*.md` (including generated `<route>index.md` and `llms.txt` outputs), `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`, `recipes/*.md`, and `skills/*/SKILL.md`. Published at `/LICENSE-CONTENT.txt`.
 - **Attribution & ShareAlike (CC BY-SA 4.0):** when reusing or adapting editorial material, credit **Cognidamesh-NFM**, link to the canonical page (`https://nfm.cognidamesh.org/...`) or repository, indicate any changes made, and distribute adaptations under CC BY-SA 4.0.
 - **Third-party rights & as-is warranty disclaimer:** cited scientific works, Tier 1 health-authority documents, Tier 2 science-popularization resources, independent external pages linked via `nofakemedUrl` (Collectif NoFakeMed), and trademarks remain the property of their respective rights holders and are not relicensed. Consistent with both Apache 2.0 and CC BY-SA 4.0, all code and content are provided **"as is"** without warranty or liability.

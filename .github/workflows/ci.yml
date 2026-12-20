@@ -118,9 +118,9 @@ jobs:
         run: npm audit --audit-level=high
       - name: Run scaffold hygiene and JS syntax checks
         run: node scripts/check.mjs --scaffold-only
-      - name: Validate workflow YAML syntax
+      - name: Validate workflow and issue template YAML syntax
         run: |
-          python3 -c "import glob, yaml; files=sorted(glob.glob('.github/workflows/*.yml')); assert files; [yaml.safe_load(open(f, encoding='utf-8')) for f in files]; print(f'Validated {len(files)} workflow YAML files')"
+          python3 -c "import glob, yaml; wf=sorted(glob.glob('.github/workflows/*.yml')); tpl=sorted(glob.glob('.github/ISSUE_TEMPLATE/*.yml')); assert wf and tpl; [yaml.safe_load(open(f, encoding='utf-8')) for f in wf + tpl]; print(f'Validated {len(wf)} workflow and {len(tpl)} issue template YAML files')"
       - name: Publish security & hygiene summary
         run: |
           {
@@ -129,5 +129,5 @@ jobs:
             echo "- **Lockfile integrity:** \`package-lock.json\` verified (v3+, HTTPS resolved, SHA integrity hashes)"
             echo "- **Dependency audit:** \`npm audit --audit-level=high\` passed (0 high/critical vulnerabilities)"
             echo "- **Source hygiene & JS syntax:** \`node scripts/check.mjs --scaffold-only\` passed (0 forbidden patterns)"
-            echo "- **Workflow YAML syntax:** validated via PyYAML"
+            echo "- **Workflow & issue template YAML syntax:** validated via PyYAML"
           } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+blank_issues_enabled: false
+contact_links:
+  - name: "AI Agent Guide (AGENTS.md)"
+    url: https://github.com/cognidamesh/cognidamesh-nfm/blob/main/AGENTS.md
+    about: "Mandatory orientation, trust model, and rules for AI agents using or contributing to Cognidamesh-NFM."
+  - name: "Content & Editorial Schema (CONTENT-SCHEMA.md)"
+    url: https://github.com/cognidamesh/cognidamesh-nfm/blob/main/CONTENT-SCHEMA.md
+    about: "Bilingual FR/EN frontmatter contract, category/evidence keys, and source-hierarchy specifications."
+  - name: "Editorial Audit Registers (qa/editorial/README.md)"
+    url: https://github.com/cognidamesh/cognidamesh-nfm/blob/main/qa/editorial/README.md
+    about: "Instructions for maintaining publications.tsv, claims.json, and cdsr.json alongside content updates."
+  - name: "Cognidamesh-NFM Public Website"
+    url: https://nfm.cognidamesh.org/
+    about: "Browse live bilingual practice sheets, thematic dossiers, and machine-readable endpoints."

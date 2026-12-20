@@ -25,6 +25,7 @@ const EVALS_DIR = path.resolve('evals');
 const QA_DIR = path.resolve('qa');
 const RECIPES_DIR = path.resolve('recipes');
 const WORKFLOWS_DIR = path.resolve('.github/workflows');
+const ISSUE_TEMPLATES_DIR = path.resolve('.github/ISSUE_TEMPLATE');
 const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
@@ -435,6 +436,51 @@ export function runChecks() {
   }
   console.log(`✓ GitHub Actions workflows verified (${workflowFiles.length} files)`);
 
+  assert(existsSync(ISSUE_TEMPLATES_DIR), 'Missing .github/ISSUE_TEMPLATE directory');
+  const contribTemplatePath = path.join(ISSUE_TEMPLATES_DIR, 'ai-agent-contribution.yml');
+  assert(existsSync(contribTemplatePath), 'Missing .github/ISSUE_TEMPLATE/ai-agent-contribution.yml');
+  const contribTemplateText = readFileSync(contribTemplatePath, 'utf8');
+  assert(
+    contribTemplateText.trim().length > 0,
+    'Empty issue template .github/ISSUE_TEMPLATE/ai-agent-contribution.yml'
+  );
+  assert(
+    /^\s*name:/m.test(contribTemplateText),
+    'Issue template .github/ISSUE_TEMPLATE/ai-agent-contribution.yml must declare name:'
+  );
+  assert(
+    /^\s*body:/m.test(contribTemplateText),
+    'Issue template .github/ISSUE_TEMPLATE/ai-agent-contribution.yml must declare body:'
+  );
+  assert(
+    /^\s*(?:-\s*)?type:\s*checkboxes\b/m.test(contribTemplateText),
+    'Issue template .github/ISSUE_TEMPLATE/ai-agent-contribution.yml must include type: checkboxes'
+  );
+
+  const issueConfigPath = path.join(ISSUE_TEMPLATES_DIR, 'config.yml');
+  assert(existsSync(issueConfigPath), 'Missing .github/ISSUE_TEMPLATE/config.yml');
+  const issueConfigText = readFileSync(issueConfigPath, 'utf8');
+  assert(issueConfigText.trim().length > 0, 'Empty issue config .github/ISSUE_TEMPLATE/config.yml');
+  assert(
+    /^\s*blank_issues_enabled:/m.test(issueConfigText),
+    'Issue config .github/ISSUE_TEMPLATE/config.yml must declare blank_issues_enabled:'
+  );
+  assert(
+    /^\s*contact_links:/m.test(issueConfigText),
+    'Issue config .github/ISSUE_TEMPLATE/config.yml must declare contact_links:'
+  );
+
+  const issueTemplateFiles = walk(ISSUE_TEMPLATES_DIR).filter((f) => /\.ya?ml$/i.test(f));
+  assert(
+    issueTemplateFiles.length >= 2,
+    `Expected at least 2 issue template YAML files, found ${issueTemplateFiles.length}`
+  );
+  for (const relTpl of issueTemplateFiles) {
+    const tplText = readFileSync(path.join(ISSUE_TEMPLATES_DIR, relTpl), 'utf8');
+    assert(tplText.trim().length > 0, `Empty issue template .github/ISSUE_TEMPLATE/${relTpl}`);
+  }
+  console.log(`✓ GitHub Issue templates verified (${issueTemplateFiles.length} files)`);
+
   // 2c. Dual-licensing root files, package.json metadata, and SPDX code headers
   for (const reqLic of ['LICENSE', 'LICENSE-CONTENT', 'NOTICE']) {
     assert(existsSync(reqLic), `Missing root licensing file ${reqLic}`);
@@ -482,6 +528,7 @@ export function runChecks() {
     'src/style.css',
     'Makefile',
     ...workflowFiles.map((f) => path.join('.github/workflows', f)),
+    ...issueTemplateFiles.map((f) => path.join('.github/ISSUE_TEMPLATE', f)),
   ];
   for (const codeFile of spdxTargets) {
     const firstTwoLines = readFileSync(codeFile, 'utf8').split(/\r?\n/, 2).join('\n');

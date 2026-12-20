@@ -15,6 +15,7 @@ documentation:
    - qa/ (automated and manual QA scenarios and helpers)
    - evals/datasets/*.json (technical evaluation datasets and rules)
    - .github/workflows/ (CI/CD and monitoring workflows)
+   - .github/ISSUE_TEMPLATE/ (GitHub Issue Form templates and configuration)
    - Makefile and package.json
 
 2. Editorial Content, Documentation, and Agent Skills — Creative Commons
