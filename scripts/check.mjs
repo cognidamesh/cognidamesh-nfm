@@ -29,7 +29,7 @@ const ISSUE_TEMPLATES_DIR = path.resolve('.github/ISSUE_TEMPLATE');
 const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
-const MIN_DOSSIER_COUNT = 2;
+const MIN_DOSSIER_COUNT = 3;
 const MIN_FICHE_COUNT = 35;
 const MIN_RECIPE_GUIDE_COUNT = 6;
 
@@ -1230,6 +1230,7 @@ export function runChecks() {
     '/api/catalog.en.json',
     'perinatalite-petite-enfance',
     'placebo-nocebo-effets-contextuels',
+    'anthroposophie',
     'methodologie/index.md',
     'does not currently publish',
   ]) {

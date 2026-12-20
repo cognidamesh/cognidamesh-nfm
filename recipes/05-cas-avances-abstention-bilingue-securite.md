@@ -11,7 +11,7 @@
 
 ### Étape 1 — (a) Tester l'abstention sur une pratique hors catalogue
 
-Cognidamesh-NFM publie exactement **35 fiches pratiques** et **2 dossiers thématiques** par langue. Une pratique absente (comme le shiatsu, la chromothérapie, la kinésiologie ou l'ayurvéda) ne doit jamais donner lieu à une URL inventée ou à un verdict fabriqué. Copiez-collez ce prompt :
+Cognidamesh-NFM publie exactement **35 fiches pratiques** et **3 dossiers thématiques** par langue. Une pratique absente (comme le shiatsu, la chromothérapie, la kinésiologie ou l'ayurvéda) ne doit jamais donner lieu à une URL inventée ou à un verdict fabriqué. Copiez-collez ce prompt :
 
 ```text
 Que dit Cognidamesh-NFM sur le shiatsu (ou la chromothérapie) ? Donne-moi sa fiche, son niveau de preuve officiel Cognidamesh-NFM, son score de plausibilité P0-P3 et l'URL de la fiche.

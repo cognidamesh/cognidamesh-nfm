@@ -2,8 +2,8 @@
 title: "Thematic dossiers"
 slug: "dossiers"
 section: "dossiers"
-summary: "Start with a concern about your child or a question about how to interpret a study."
-updated: "2026-12-14"
+summary: "Start with a concern about your child, a question about how to interpret a study, or a guide to anthroposophy."
+updated: "2026-12-20"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -22,6 +22,10 @@ The first published dossier covers **[perinatal health and early childhood](/en/
 ## I want to understand a study result
 
 To help interpret clinical trial findings, the second thematic dossier addresses **[placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)**. Across six sections, it clarifies clinical trial terminology (inert substance, placebo response, placebo effect, contextual effects), blinding and sham-control limits, neurobiological pathways versus strict organic ceilings, common myths and open-label placebos, nocebo mechanisms, and the ethical boundary separating relational care from unvalidated remedies.
+
+## I have a question about anthroposophy, a Waldorf school, or a Demeter product
+
+Beyond health care, the third dossier examines **[anthroposophy](/en/dossiers/anthroposophie/)** as a broader system: Rudolf Steiner's cosmology and writings, Steiner-Waldorf schools, biodynamic farming and the Demeter label (separating organic agronomy from esoteric preparations), medical care and vaccination, the economic ecosystem, case law, and a practical four-criteria checklist.
 
 ## Connection to practice sheets and methodology
 

@@ -11,6 +11,7 @@ const CORE_BILINGUAL_ROUTES = [
   ['/fr/confidentialite/', '/en/confidentialite/'],
   ['/fr/dossiers/perinatalite-petite-enfance/', '/en/dossiers/perinatalite-petite-enfance/'],
   ['/fr/dossiers/placebo-nocebo-effets-contextuels/', '/en/dossiers/placebo-nocebo-effets-contextuels/'],
+  ['/fr/dossiers/anthroposophie/', '/en/dossiers/anthroposophie/'],
 ];
 
 export default {
@@ -122,22 +123,26 @@ export default {
     },
     {
       id: 'perinatal-and-placebo-dossiers',
-      title: 'Vérifier les dossiers thématiques périnatalité et placebo/nocebo (FR & EN)',
+      title: 'Vérifier les dossiers thématiques périnatalité, placebo/nocebo et anthroposophie (FR & EN)',
       manual: {
-        description: 'Vérifier la présence des repères scientifiques primaires et liens bibliographiques officiels dans les deux dossiers.',
+        description: 'Vérifier la présence des repères scientifiques primaires et liens bibliographiques officiels dans les trois dossiers.',
         urls: (baseUrl) => [
           `${baseUrl}/fr/dossiers/perinatalite-petite-enfance/`,
           `${baseUrl}/en/dossiers/perinatalite-petite-enfance/`,
           `${baseUrl}/fr/dossiers/placebo-nocebo-effets-contextuels/`,
           `${baseUrl}/en/dossiers/placebo-nocebo-effets-contextuels/`,
+          `${baseUrl}/fr/dossiers/anthroposophie/`,
+          `${baseUrl}/en/dossiers/anthroposophie/`,
         ],
         commands: (baseUrl) => [
           `curl -sS "${baseUrl}/fr/dossiers/perinatalite-petite-enfance/" | grep -iE "vitamine K|frénotomie|KISS" | head -n 5`,
           `curl -sS "${baseUrl}/fr/dossiers/placebo-nocebo-effets-contextuels/" | grep -iE "SAMSON|Hróbjartsson|monvoisin\\.xyz/placebo" | head -n 5`,
+          `curl -sS "${baseUrl}/fr/dossiers/anthroposophie/" | grep -iE "Steiner-Waldorf|Demeter|biodynam" | head -n 5`,
         ],
         expected: [
           'Dossier périnatalité : mentionne vitamine K, frénotomie/frenotomy, syndrome de KISS',
           'Dossier placebo/nocebo : cite les références primaires (Hróbjartsson, SAMSON, Beecher) et le site compagnon (monvoisin.xyz/placebo/) sans lien marchand',
+          'Dossier anthroposophie : couvre Steiner-Waldorf, biodynamie/Demeter, volet santé et hiérarchie Palier 1 / Palier 2',
         ],
       },
       async run(ctx) {
@@ -194,12 +199,38 @@ export default {
             );
           }
         }
-        return 'Dossiers périnatalité et placebo/nocebo FR/EN complets, sourcés et hiérarchisés (Palier 1 / Palier 2)';
+
+        for (const route of [
+          '/fr/dossiers/anthroposophie/',
+          '/en/dossiers/anthroposophie/',
+        ]) {
+          const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
+          checkTopics(html);
+          assert.match(html, /Steiner-Waldorf/i, `${route} missing Steiner-Waldorf reference`);
+          assert.match(html, /Demeter/i, `${route} missing Demeter reference`);
+          assert.match(html, /biodynami/i, `${route} missing biodynamics reference`);
+          if (route.startsWith('/fr/')) {
+            assert.equal(
+              html.includes('Évaluations, études et textes officiels') &&
+                html.includes('Lectures complémentaires et vulgarisation scientifique'),
+              true,
+              `${route} missing Tier 1 / Tier 2 canonical headings`
+            );
+          } else {
+            assert.equal(
+              html.includes('Evidence reviews, studies and official documents') &&
+                html.includes('Further reading and science communication'),
+              true,
+              `${route} missing Tier 1 / Tier 2 canonical headings`
+            );
+          }
+        }
+        return 'Dossiers périnatalité, placebo/nocebo et anthroposophie FR/EN complets, sourcés et hiérarchisés (Palier 1 / Palier 2)';
       },
     },
     {
       id: 'all-catalog-routes-and-404',
-      title: 'Vérifier HTTP 200 sur les 86 routes du catalogue et HTTP 404 noindex sur route absente',
+      title: 'Vérifier HTTP 200 sur les 88 routes du catalogue et HTTP 404 noindex sur route absente',
       manual: {
         description: 'Parcourir programmatiquement toutes les routes de /api/catalog.json et tester la page 404.',
         commands: (baseUrl) => [
@@ -207,7 +238,7 @@ export default {
           `curl -sS -i "${baseUrl}/fr/route-inexistante/" | head -n 12`,
         ],
         expected: [
-          '86/86 routes HTML (43 FR + 43 EN) répondent HTTP 200',
+          '88/88 routes HTML (44 FR + 44 EN) répondent HTTP 200',
           '/fr/route-inexistante/ répond HTTP 404 avec balise meta robots noindex',
         ],
       },
@@ -227,14 +258,14 @@ export default {
             checked += 1;
           }
         }
-        assert.equal(checked, 86, `Expected 86 catalog routes, checked ${checked}`);
+        assert.equal(checked, 88, `Expected 88 catalog routes, checked ${checked}`);
 
         const notFoundRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/route-inexistante-recipe-check/'));
         assert.equal(notFoundRes.status, 404, `Expected 404 on nonexistent route, got ${notFoundRes.status}`);
         const notFoundHtml = await notFoundRes.text();
         assert.equal(notFoundHtml.includes('noindex'), true, '404 response must include noindex');
 
-        return `${checked}/86 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
+        return `${checked}/88 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
       },
     },
   ],

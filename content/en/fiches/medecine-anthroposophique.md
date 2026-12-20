@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Adding mistletoe to usual care did not improve survival in an advanced pancreatic cancer trial. Major risks include foregoing treatment and measles outbreaks observed in some undervaccinated communities."
 claimReviewed: "Mistletoe injections can replace cancer treatment and prolong survival."
 evidenceReason: "Mistletoe cannot replace cancer treatment. MISTRAL found no significant survival gain."
-updated: "2026-12-15"
+updated: "2026-12-20"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 16
@@ -30,7 +30,7 @@ Rudolf Steiner’s medical system rests on a cosmology without a biological basi
 
 ## Origins and therapeutic claims
 
-Austrian occultist Rudolf Steiner and Dutch physician Ita Wegman founded anthroposophic medicine in the early 1920s as the medical arm of anthroposophy, alongside Steiner-Waldorf schools and biodynamic farming.
+Austrian occultist Rudolf Steiner and Dutch physician Ita Wegman founded anthroposophic medicine in the early 1920s as the medical arm of anthroposophy, alongside Steiner-Waldorf schools and biodynamic farming. For a broader review covering those non-medical dimensions, the economic ecosystem, and case law, see our thematic dossier on [Anthroposophy](/en/dossiers/anthroposophie/).
 
 In Steiner's framework, humans consist of four layered entities (physical body, etheric body or life forces, astral body or sentience, and spiritual Ego) governed by a "threefold" functional model. Illness is viewed as a spiritual or karmic imbalance, and childhood febrile diseases are sometimes praised as helpful milestones for soul maturation.
 

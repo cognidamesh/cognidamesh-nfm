@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le gui ajouté aux soins usuels n’a pas prolongé la survie dans l’essai sur le cancer du pancréas avancé. Le danger tient au renoncement aux soins et aux flambées de rougeole observées dans certains groupes sous-vaccinés."
 claimReviewed: "Les injections de gui peuvent remplacer les traitements anticancéreux et prolonger la survie."
 evidenceReason: "Le gui ne justifie aucun remplacement des soins anticancéreux. Aucun gain de survie établi dans MISTRAL."
-updated: "2026-12-15"
+updated: "2026-12-20"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 16
@@ -30,7 +30,7 @@ Le système médical de Rudolf Steiner repose sur une cosmologie sans fondement 
 
 ## Origines et promesses thérapeutiques
 
-La médecine anthroposophique est élaborée au début des années 1920 par l'ésotériste autrichien Rudolf Steiner et la médecin néerlandaise Ita Wegman. Elle constitue la branche sanitaire du mouvement anthroposophique, au même titre que les écoles Steiner-Waldorf et l'agriculture biodynamique.
+La médecine anthroposophique est élaborée au début des années 1920 par l'ésotériste autrichien Rudolf Steiner et la médecin néerlandaise Ita Wegman. Elle constitue la branche sanitaire du mouvement anthroposophique, au même titre que les écoles Steiner-Waldorf et l'agriculture biodynamique. Pour une analyse détaillée de ces volets non médicaux, de l'écosystème économique et de la jurisprudence associée, consultez le dossier thématique [Anthroposophie](/fr/dossiers/anthroposophie/).
 
 Dans cette doctrine, l'être humain serait composé de quatre entités emboîtées : le corps physique, le corps éthérique (forces de vie), le corps astral (sensibilité) et le « Moi » spirituel, répartis selon une « tripartition » fonctionnelle (pôle neuro-sensoriel, système rythmique et pôle métabolique-moteur). La maladie y est interprétée comme un déséquilibre spirituel ou karmique. Certaines maladies fébriles de l'enfance sont parfois valorisées comme des étapes nécessaires à la maturation de l'âme.
 

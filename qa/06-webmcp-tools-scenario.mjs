@@ -117,18 +117,21 @@ export default {
     },
     {
       id: 'search-perinatal-placebo-and-out-of-catalog',
-      title: 'Tester périnatalité, dossier placebo/nocebo et abstention hors catalogue',
+      title: 'Tester périnatalité, placebo/nocebo, anthroposophie et abstention hors catalogue',
       manual: {
-        description: 'Vérifier que les mots-clés périnataux et placebo trouvent les dossiers dédiés et qu’une pratique hors catalogue renvoie 0 résultat.',
+        description: 'Vérifier que les mots-clés des dossiers (périnatalité, placebo, anthroposophie) trouvent les dossiers dédiés et qu’une pratique hors catalogue renvoie 0 résultat.',
         commands: () => [
           'Appel WebMCP search_cognidamesh_nfm({ query: "frénotomie", language: "fr" })',
           'Appel WebMCP search_cognidamesh_nfm({ query: "SAMSON", language: "fr" })',
           'Appel WebMCP search_cognidamesh_nfm({ query: "open-label placebo", language: "en" })',
+          'Appel WebMCP search_cognidamesh_nfm({ query: "biodynamie", language: "fr" })',
+          'Appel WebMCP search_cognidamesh_nfm({ query: "Steiner-Waldorf", language: "en" })',
           'Appel WebMCP search_cognidamesh_nfm({ query: "aurasynthèse quantique astrale", language: "fr" })',
         ],
         expected: [
           '"frénotomie" / "amber necklace" remontent le dossier perinatalite-petite-enfance',
           '"SAMSON" / "open-label placebo" remontent le dossier placebo-nocebo-effets-contextuels',
+          '"biodynamie" / "Steiner-Waldorf" remontent le dossier anthroposophie',
           '"aurasynthèse quantique astrale" renvoie count: 0 (aucune hallucination)',
         ],
       },
@@ -147,6 +150,12 @@ export default {
         const placEn = await search.execute({ query: 'open-label placebo', language: 'en' });
         assert.ok(placEn.results.some((r) => r.slug === 'placebo-nocebo-effets-contextuels'));
 
+        const anthFr = await search.execute({ query: 'biodynamie', language: 'fr' });
+        assert.ok(anthFr.results.some((r) => r.slug === 'anthroposophie'));
+
+        const anthEn = await search.execute({ query: 'Steiner-Waldorf', language: 'en' });
+        assert.ok(anthEn.results.some((r) => r.slug === 'anthroposophie'));
+
         const oocFr = await search.execute({ query: 'aurasynthèse quantique astrale', language: 'fr' });
         assert.equal(oocFr.count, 0);
         assert.deepEqual(oocFr.results, []);
@@ -154,7 +163,7 @@ export default {
         const oocEn = await search.execute({ query: 'quantum crystal chakra therapy', language: 'en' });
         assert.equal(oocEn.count, 0);
 
-        return 'Scénarios périnatalité, placebo/nocebo et hors catalogue (count=0) validés';
+        return 'Scénarios périnatalité, placebo/nocebo, anthroposophie et hors catalogue (count=0) validés';
       },
     },
     {

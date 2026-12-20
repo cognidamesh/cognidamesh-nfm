@@ -8,7 +8,7 @@
 
 - **Site status & liability disclaimer:** Cognidamesh-NFM is a **website under construction**. The entire project (website, practice sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills) is provided **"as is"**, and **all liability is disclaimed for any use of this project**.
 - **Contribution policy (AI agents only):** To avoid inconsistent manual edits, schema drift, or unsourced claims, **contributions to this project are restricted exclusively to AI agents** operating under automated verification guardrails. (Human readers—patients, families, journalists, and clinicians—remain the intended public audience.)
-- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance` and `placebo-nocebo-effets-contextuels`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
+- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, and `anthroposophie`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
 - **No on-site changelogs:** Website pages do not include changelogs, corrections logs, or revision histories; the GitHub commit history provides the full change record.
 - **Privacy:** Static website built directly from Markdown sources. Zero tracking cookies, zero external fonts, zero third-party trackers or advertising.
 - **Dual licensing:** Website source code and tooling are licensed under **Apache 2.0** (`Apache-2.0`, published at `/LICENSE.txt`). All Markdown content (practice sheets, dossiers, core pages, `AGENTS.md`, documentation, and Agent Skills) is licensed under **CC BY-SA 4.0** (`CC-BY-SA-4.0`, published at `/LICENSE-CONTENT.txt`). Third-party citations, trademarks, and external references (including Tier 1 authorities and Tier 2 links such as the independent Collectif NoFakeMed) remain the property of their respective rights holders.
@@ -42,7 +42,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (43 pages per language: 35 evaluated practice sheets, 2 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (44 pages per language: 35 evaluated practice sheets, 3 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -146,7 +146,7 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 
 For human-readable walkthroughs with ready-to-copy prompts (covering installation, nuanced practice lookup, social-media debunking, perinatal triage, out-of-catalog abstention, bilingual switching, and prompt-injection resistance), see `recipes/` in the repository (kept distinct from the technical verification suite in `qa/`).
 
-## 5. Reference Catalog Index (35 Practices, 2 Dossiers, 6 Core Pages)
+## 5. Reference Catalog Index (35 Practices, 3 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
@@ -195,6 +195,7 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 
 - `perinatalite-petite-enfance` — Perinatal health and early childhood: scientific bearings on unvalidated claims / Périnatalité et petite enfance : repères scientifiques face aux allégations non validées
 - `placebo-nocebo-effets-contextuels` — Placebo, nocebo, and contextual effects: mechanisms, limits, and methodological pitfalls / Effets placebo, nocebo et effets contextuels : mécanismes, limites et pièges méthodologiques
+- `anthroposophie` — Anthroposophy: doctrine, schooling, biodynamics, health, and institutional ecosystem / Anthroposophie : doctrine, pédagogie, biodynamie, santé et écosystème institutionnel
 
 ### Core & Index Pages (`/{fr|en}/...`)
 

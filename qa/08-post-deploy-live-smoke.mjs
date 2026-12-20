@@ -230,6 +230,19 @@ export default {
         if ((cat.counts?.fiches || 0) < 35) {
           warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 35 (pending deploy)`);
         }
+        if ((cat.counts?.dossiers || 0) < 3) {
+          warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 3 (pending deploy)`);
+        }
+        for (const dossierRoute of [
+          '/fr/dossiers/anthroposophie/',
+          '/en/dossiers/anthroposophie/',
+          '/fr/dossiers/anthroposophie/index.md',
+        ]) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, dossierRoute));
+          if (res.status !== 200) {
+            warnings.push(`${dossierRoute} -> HTTP ${res.status} (pending deploy)`);
+          }
+        }
         if (!cat.schemaVersion) warnings.push('api/catalog.json missing schemaVersion (pending deploy)');
         if (!cat.installPrompts) warnings.push('api/catalog.json missing installPrompts (pending deploy)');
 

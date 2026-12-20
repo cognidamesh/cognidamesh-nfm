@@ -31,6 +31,7 @@ pmid	doi	types	notice_for	study
 11686988	10.1002/14651858.cd001360	Journal Article, Systematic Review	-	-
 11872516	10.1192/bjp.180.3.234	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 11876168	10.1054/ctnm.2001.0525	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+12040197	10.1126/science.1071148	Comparative Study, Evaluation Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 12110735	10.1056/nejmoa013259	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, U.S. Gov't, Non-P.H.S.	-	-
 12509397	10.1093/jnci/95.1.19	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 12750214	10.1136/bmj.326.7398.1083	Journal Article, Review	-	-
@@ -38,6 +39,7 @@ pmid	doi	types	notice_for	study
 12949804	10.1002/ijc.11386	Journal Article, Systematic Review	-	-
 13271123	10.1001/jama.1955.02960340022006	Journal Article	-	-
 14615440	10.1200/jco.2003.09.011	Clinical Trial, Comparative Study, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+14746858	10.1016/j.ejca.2003.07.004	Clinical Trial, Clinical Trial, Phase III, Comparative Study, Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't, Research Support, U.S. Gov't, P.H.S.	-	-
 15020033	10.1016/j.cct.2003.10.016	Journal Article	-	-
 15206831	10.1080/08964280309596065	Journal Article, Research Support, U.S. Gov't, P.H.S.	-	-
 15219304	10.1016/j.jemermed.2004.02.010	Journal Article, Review	-	-
@@ -87,6 +89,7 @@ pmid	doi	types	notice_for	study
 20091527	10.1002/14651858.cd001977.pub2	Journal Article, Meta-Analysis, Research Support, N.I.H., Extramural, Systematic Review	-	-
 20091554	10.1002/14651858.cd003974.pub3	Journal Article, Meta-Analysis, Systematic Review	-	-
 20097115	10.1016/j.math.2009.12.006	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+20202833	10.1016/j.biortech.2010.01.144	Journal Article, Research Support, Non-U.S. Gov't	-	-
 20393942	10.1002/14651858.cd005427.pub2	Journal Article, Meta-Analysis, Systematic Review	-	-
 20456189	10.1111/j.1742-1241.2009.02166.x	Journal Article, Review	-	-
 20734279	10.4414/smw.2010.13079	Journal Article, Systematic Review	-	-
@@ -122,11 +125,13 @@ pmid	doi	types	notice_for	study
 23500154	10.1016/j.cpr.2013.02.002	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't	-	-
 23526969	10.1371/journal.pone.0058247	Journal Article, Research Support, Non-U.S. Gov't	-	-
 23630244	10.1503/cmaj.120567	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+23648853	10.4014/jmb.1212.12004	Journal Article	-	-
 23674070	10.3892/or.2013.2461	Journal Article, Research Support, Non-U.S. Gov't	-	-
 23709076	10.1213/ane.0b013e31828f2d5e	Editorial, Comment	-	-
 23776117	10.1542/peds.2012-3959	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 23800269	10.1111/obr.12049	Journal Article, Review	-	-
 23823129	10.1017/s0950268813001398	Journal Article	-	-
+23834074	10.1186/0778-7367-71-17	Journal Article	-	-
 23842213	10.1136/postgradmedj-2012-131730	Journal Article, Review	-	-
 23899563	10.1152/physrev.00043.2012	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 23904184	10.1002/14651858.cd008162.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
@@ -157,6 +162,7 @@ pmid	doi	types	notice_for	study
 25150944	10.1016/j.molmed.2014.06.007	Journal Article	-	-
 25264190	10.1111/famp.12102	Journal Article, Randomized Controlled Trial	-	-
 25324797	10.3389/fpsyg.2014.01079	Journal Article, Review	-	-
+25406448	10.1093/eurpub/cku178	Journal Article, Research Support, Non-U.S. Gov't	-	-
 25435890	10.1155/2014/506758	Journal Article, Review	-	-
 25442940	10.1016/j.neuron.2014.10.023	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 25522674	10.1111/jhn.12286	Journal Article, Review	-	-
@@ -178,6 +184,7 @@ pmid	doi	types	notice_for	study
 26371618	10.1037/ccp0000050	Comparative Study, Journal Article, Randomized Controlled Trial, Research Support, N.I.H., Extramural	-	Shallcross-MBCT
 26397370	10.1002/14651858.cd004249.pub4	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 26436310	10.1037/a0039512	Journal Article, Research Support, N.I.H., Extramural, Review	-	-
+26447762	10.1371/journal.pone.0138445	Journal Article, Research Support, Non-U.S. Gov't	-	-
 26488850	10.1002/14651858.cd010554.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 26932486	10.1192/bjp.bp.114.162628	Journal Article, Multicenter Study	-	-
 26985838	10.5694/mja15.01239	Journal Article	-	-
@@ -394,6 +401,7 @@ pmid	doi	types	notice_for	study
 37798756	10.1186/s12891-023-06769-0	Randomized Controlled Trial, Journal Article	-	-
 37839892	10.3310/wbbw2302	Randomized Controlled Trial, Multicenter Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 37867573	10.1038/s44220-023-00081-5	Journal Article	-	-
+37957574	10.1186/s12889-023-17081-w	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 37965922	10.1002/ejp.2204	Equivalence Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 37985188	10.1002/ejp.2205	Meta-Analysis, Systematic Review, Journal Article	-	-
 37998470	10.3390/healthcare11222978	Journal Article, Review	-	-
@@ -422,6 +430,7 @@ pmid	doi	types	notice_for	study
 39031911	10.1111/ipd.13240	Journal Article, Comparative Study	-	-
 39053295	10.1016/j.jpsychires.2024.07.027	Journal Article, Randomized Controlled Trial	-	-
 39069819	10.1542/peds.2024-067605	Journal Article, Case Reports	-	-
+39097580	10.1038/s41541-024-00928-7	Journal Article	-	-
 39205378	10.1080/17437199.2024.2394682	Journal Article, Systematic Review, Meta-Analysis, Research Support, Non-U.S. Gov't	-	-
 39264631	10.1001/jamanetworkopen.2024.28709	Journal Article, Systematic Review, Meta-Analysis	-	-
 39270308	10.1002/npr2.12482	Journal Article, Randomized Controlled Trial, Retracted Publication	-	-

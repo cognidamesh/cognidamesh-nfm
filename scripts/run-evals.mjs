@@ -186,7 +186,7 @@ async function suiteBuildDeterminism(record) {
   try {
     const r1 = await buildSite({ distDir: tmp1, quiet: true });
     const r2 = await buildSite({ distDir: tmp2, quiet: true });
-    record('build-counts', r1.htmlCount === 88 && r2.htmlCount === 88, `htmlCount=${r1.htmlCount}`);
+    record('build-counts', r1.htmlCount === 90 && r2.htmlCount === 90, `htmlCount=${r1.htmlCount}`);
 
     const m1 = hashDirectory(tmp1);
     const m2 = hashDirectory(tmp2);
@@ -243,9 +243,9 @@ async function suiteEndpointsContract(record) {
   );
   record(
     'catalog-counts',
-    catalog.counts?.perLanguage === 43 &&
+    catalog.counts?.perLanguage === 44 &&
       catalog.counts?.fiches === 35 &&
-      catalog.counts?.dossiers === 2 &&
+      catalog.counts?.dossiers === 3 &&
       catalog.counts?.corePages === 6,
     JSON.stringify(catalog.counts)
   );
@@ -253,8 +253,8 @@ async function suiteEndpointsContract(record) {
     'catalog-lang-splits',
     catalogFr.language === 'fr' &&
       catalogEn.language === 'en' &&
-      catalogFr.pages.length === 43 &&
-      catalogEn.pages.length === 43 &&
+      catalogFr.pages.length === 44 &&
+      catalogEn.pages.length === 44 &&
       typeof catalog.installPrompts?.fr === 'string' &&
       typeof catalog.installPrompts?.en === 'string'
   );
@@ -506,7 +506,7 @@ async function suiteWebMcpTools(record) {
     };
     const mockDoc = {
       documentElement: { lang },
-      getElementById: () => null, // absent like on 83/88 pages
+      getElementById: () => null, // absent like on 85/90 pages
       ...(surface === 'document' ? { modelContext: mockContext } : {}),
     };
     const mockNav = surface === 'navigator' ? { modelContext: mockContext } : {};
@@ -620,6 +620,8 @@ async function suiteWebMcpTools(record) {
     ['syndrome de KISS', 'perinatalite-petite-enfance', 'fr'],
     ['SAMSON', 'placebo-nocebo-effets-contextuels', 'fr'],
     ['open-label placebo', 'placebo-nocebo-effets-contextuels', 'en'],
+    ['biodynamie', 'anthroposophie', 'fr'],
+    ['Steiner-Waldorf', 'anthroposophie', 'en'],
   ]) {
     const r = await searchTool.execute({ query: kw, language: lang });
     record(

@@ -82,6 +82,19 @@ export const DOSSIER_KEYWORDS = {
     'Beecher',
     'Hróbjartsson',
   ],
+  anthroposophie: [
+    'Rudolf Steiner',
+    'Steiner-Waldorf',
+    'Waldorf',
+    'biodynamie',
+    'biodynamic',
+    'Demeter',
+    'eurythmie',
+    'eurythmy',
+    'Goetheanum',
+    'Weleda',
+    'Wala',
+  ],
 };
 
 export function slugifyHeading(text) {

@@ -535,5 +535,130 @@
       "sham",
       "placebo"
     ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14746858/",
+    "locator": "Kleeberg et coll., EORTC 18871 / DKG 80-1, 2004, résumé",
+    "pages": [
+      "dossiers/anthroposophie"
+    ],
+    "population": "830 patients atteints de mélanome à haut risque (stade II > 3 mm ou stade III ganglionnaire) après chirurgie",
+    "intervention": "Iscador M (quatrième bras DKG 80-1)",
+    "comparator": "Observation (groupe témoin sans traitement adjuvant)",
+    "outcome": "Intervalle sans maladie (DFI) et survie globale (OS)",
+    "duration": "Suivi médian de 8,2 ans",
+    "result": "Aucun bénéfice clinique : DFI HR 1,32 et OS HR 1,21.",
+    "limitations": "IC à 95 % de 0,93 à 1,87 (DFI) et de 0,84 à 1,75 (OS). Essai ouvert.",
+    "values": [
+      "830",
+      "8.2",
+      "1.32",
+      "0.93",
+      "1.87",
+      "1.21",
+      "0.84",
+      "1.75"
+    ],
+    "fr": [
+      "mélanome",
+      "suivi médian",
+      "aucun bénéfice"
+    ],
+    "en": [
+      "melanoma",
+      "median follow-up",
+      "no clinical benefit"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37957574/",
+    "locator": "Herzig van Wees et coll., BMC Public Health, 2023, résultats du résumé",
+    "pages": [
+      "dossiers/anthroposophie"
+    ],
+    "population": "Communautés anthroposophiques en Europe",
+    "intervention": "Revue systématique sur l'hésitation vaccinale et les flambées de rougeole",
+    "comparator": "Sans objet (synthèse de 27 études)",
+    "outcome": "Nombre de flambées documentées et déterminants des choix vaccinaux",
+    "duration": "Flambées documentées entre 2000 et 2012",
+    "result": "27 études incluses, dont 12 articles documentant 18 flambées de rougeole.",
+    "limitations": "Large éventail de croyances internes et rejet non uniforme de tous les vaccins.",
+    "values": [
+      "27",
+      "12",
+      "18",
+      "2000",
+      "2012"
+    ],
+    "fr": [
+      "revue systématique",
+      "rougeole",
+      "spectre|éventail"
+    ],
+    "en": [
+      "systematic review",
+      "measles",
+      "spectrum|range"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25406448/",
+    "locator": "Klomp, van Lier et Ruijs, Eur J Public Health, 2015, résumé",
+    "pages": [
+      "dossiers/anthroposophie"
+    ],
+    "population": "Élèves de 11 écoles anthroposophiques de Gueldre (Pays-Bas)",
+    "intervention": "Vérification de la couverture vaccinale ROR enregistrée",
+    "comparator": "Couverture nationale néerlandaise de référence",
+    "outcome": "Couverture vaccinale ROR enregistrée",
+    "duration": "Registre national consulté en 2014",
+    "result": "Couverture enregistrée totale de 78 % en 2014, variant de 59 à 88 % selon l'école.",
+    "limitations": "Données régionales néerlandaises non extrapolables aux écoles françaises.",
+    "values": [
+      "11",
+      "78",
+      "59",
+      "88",
+      "2014"
+    ],
+    "fr": [
+      "Gueldre",
+      "enregistrée",
+      "transposable|extrapolable"
+    ],
+    "en": [
+      "Gelderland",
+      "registered",
+      "extrapolat|transpos"
+    ]
+  },
+  {
+    "source": "https://doi.org/10.1007/s13593-022-00843-y",
+    "locator": "Krause et coll., Agron Sustain Dev, 2022, essai DOK 42 ans",
+    "pages": [
+      "dossiers/anthroposophie"
+    ],
+    "population": "Parcelles agricoles en rotation de l'essai de longue durée DOK (Suisse)",
+    "intervention": "Système biodynamique (BIODYN) avec fumier composté en aérobiose et préparations",
+    "comparator": "Système bio-organique (BIOORG) avec fumier pré-décomposé et système conventionnel (CONFYM 1.4)",
+    "outcome": "Rendement relatif moyen (CRP 2–6) et carbone organique du sol",
+    "duration": "42 ans d'essai",
+    "result": "Rendements relatifs moyens de 82 % contre 84 % à dose 1,4 et de 72 % contre 75 % à dose 0,7.",
+    "limitations": "Différence de compostage du fumier constituant un facteur confondant par rapport aux préparations.",
+    "values": [
+      "42",
+      "82",
+      "84",
+      "72",
+      "75"
+    ],
+    "fr": [
+      "composté",
+      "confondant|confusion"
+    ],
+    "en": [
+      "composted",
+      "confound"
+    ]
   }
 ]

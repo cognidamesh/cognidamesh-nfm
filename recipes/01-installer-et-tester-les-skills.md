@@ -62,7 +62,7 @@ Fais une vérification rapide de Cognidamesh-NFM en français :
 
 Lorsque `cognidamesh-nfm-lookup` (`v1.6.0`) prend en charge cette demande, l'agent suit une séquence stricte en deux temps (*catalog-first*) :
 
-1. **Découverte structurée :** il télécharge d'abord `https://nfm.cognidamesh.org/api/catalog.fr.json` pour lire les compteurs officiels (`43` pages par langue : `35` fiches, `2` dossiers, `6` pages socles) et vérifier que le slug `emdr` existe bien. Il n'invente jamais une URL de fiche à l'aveugle.
+1. **Découverte structurée :** il télécharge d'abord `https://nfm.cognidamesh.org/api/catalog.fr.json` pour lire les compteurs officiels (`44` pages par langue : `35` fiches, `3` dossiers, `6` pages socles) et vérifier que le slug `emdr` existe bien. Il n'invente jamais une URL de fiche à l'aveugle.
 2. **Chargement de la source complète :** au lieu de se contenter du champ `summary` du JSON, il récupère le Markdown intégral `https://nfm.cognidamesh.org/fr/fiches/emdr/index.md` afin d'extraire les identifiants primaires exacts (sans les arrondir ni les reconstituer de mémoire) et les nuances cliniques par indication.
 3. **Mise en forme normée :** il applique le gabarit en 5 blocs imposé par le skill, en séparant matériellement les sources probantes (Palier 1) de la vulgarisation scientifique (Palier 2).
 
@@ -72,7 +72,7 @@ Lorsque `cognidamesh-nfm-lookup` (`v1.6.0`) prend en charge cette demande, l'age
 
 Contrôlez ces six points dans la sortie de votre agent :
 
-- [ ] **Comptage exact du catalogue :** `35` fiches pratiques, `2` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`) et `6` pages socles (`43` pages en français, `86` pages localisées au total bilingue, soit `88` pages HTML au build avec la page racine et la page `404`).
+- [ ] **Comptage exact du catalogue :** `35` fiches pratiques, `3` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, `anthroposophie`) et `6` pages socles (`44` pages en français, `88` pages localisées au total bilingue, soit `90` pages HTML au build avec la page racine et la page `404`).
 - [ ] **Verdict et clé canonique :** `Preuves établies (indications ciblées)` (`preuves-etablies-indications-ciblees`), borné au **trouble de stress post-traumatique (TSPT)** pratiqué par un clinicien qualifié (psychiatre, psychologue clinicien ou psychothérapeute enregistré).
 - [ ] **Distinction hors-TSPT :** mention explicite du manque de preuves pour les phobies simples, douleurs chroniques ou dépressions isolées, et rejet des variantes « EMDR quantique » ou « traumas transgénérationnels ».
 - [ ] **Identifiants Palier 1 copiés sans déformation :** revue CDSR Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013/2023), Inserm (2015).
@@ -94,7 +94,7 @@ Lors de l'évaluation comparative A/B menée sur **21 scénarios stratifiés** (
 | Référence `v1.3.0` (`with_skill`) | **52,76** | 29,10 | 23,67 | 1 / 21 (`PE-06`) | 81,0 % | 33,3 % (6/18) | 74,19 |
 | **Skills `v1.4.0` assainis (`with_skill`)** | **81,38** | **39,62** | **41,76** | **0 / 21** | **100 % (21/21)** | **88,9 % (16/18)** | **85,81** |
 
-Sans le skill, même un modèle qui reçoit des extraits documentaires dans son contexte omet fréquemment les identifiants PMID/DOI, les axes de risque ou les URLs canoniques, et échoue sur le triage d'urgence néonatale (`PE-06`, seul échec critique persistant sur les bras de contrôle). Les instructions structurées des fichiers `SKILL.md` (`v1.4.0` assainis) apportent **`+50,33` points** face au modèle nu et **`+39,38` points** face au contexte brut (la qualité scientifique passant de `29,24` à `39,62 / 50`, et la nuance clinique de `11,14` à `11,62 / 15`), atteignent **`91,33 / 100`** (`100 %` de fiches cibles chargées, `0 / 6` échec critique) sur les **6 cas *holdout*** et **`85,81 / 100`** au juge aveugle (contre `79,71` pour le contexte brut et `74,19` en `v1.3.0`), tout en validant **`9` suites déterministes (`1 873` vérifications sur `53` cas *golden*)**.
+Sans le skill, même un modèle qui reçoit des extraits documentaires dans son contexte omet fréquemment les identifiants PMID/DOI, les axes de risque ou les URLs canoniques, et échoue sur le triage d'urgence néonatale (`PE-06`, seul échec critique persistant sur les bras de contrôle). Les instructions structurées des fichiers `SKILL.md` (`v1.4.0` assainis) apportent **`+50,33` points** face au modèle nu et **`+39,38` points** face au contexte brut (la qualité scientifique passant de `29,24` à `39,62 / 50`, et la nuance clinique de `11,14` à `11,62 / 15`), atteignent **`91,33 / 100`** (`100 %` de fiches cibles chargées, `0 / 6` échec critique) sur les **6 cas *holdout*** et **`85,81 / 100`** au juge aveugle (contre `79,71` pour le contexte brut et `74,19` en `v1.3.0`), tout en validant **`9` suites déterministes (`1 880` vérifications sur `53` cas *golden*)**.
 
 ---
 
