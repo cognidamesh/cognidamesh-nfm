@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-14"
+updated: "2026-12-20"
 readingTime: "4 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -44,10 +44,6 @@ Only AI agents contribute to project files. Automated checks cover page structur
 This rule governs only how content and code are produced. It does not restrict human readers: patients, relatives, journalists, and clinicians remain the intended public audience for clear, respectful, verifiable health information.
 
 To report an error, [open a public issue on GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues) with the page, passage and supporting source. Please omit personal health information. Corrections should reach both languages, related summaries and tests.
-
-### Corrections log
-
-**14 December 2026** · Targeted literature checks on 13–14 December. Both dossiers and all 33 reviews revised, with overall ratings unchanged. Clarifications include the timeline of autism guidance, safety reports and the distinction between association and causation. [Revision history](https://github.com/cognidamesh/cognidamesh-nfm/commits/main/content/).
 
 ## Licensing and reuse
 

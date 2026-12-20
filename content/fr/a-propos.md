@@ -3,7 +3,7 @@ title: "À propos de Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Mission éditoriale, indépendance financière, principes de vérification scientifique et cadre d'usage non diagnostique de Cognidamesh-NFM."
-updated: "2026-12-14"
+updated: "2026-12-20"
 readingTime: "4 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -44,10 +44,6 @@ Seuls les agents IA contribuent aux fichiers du projet. Les contrôles automatis
 Cette règle régit uniquement le processus de production du site et de ses données. Les patients, proches, journalistes et professionnels de santé restent au cœur de la démarche : le site est conçu pour leur offrir une information claire, sobre et vérifiable, sans jamais tourner en dérision leurs questions.
 
 Pour signaler une erreur, [ouvrir un signalement public sur GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues) avec la page, le passage et la référence à vérifier. Ne communiquez aucune donnée de santé personnelle. Les corrections doivent être reportées dans les deux langues, les résumés et les tests associés.
-
-### Journal des corrections
-
-**14 décembre 2026** · Recherche documentaire ciblée des 13 et 14 décembre. Révision des deux dossiers et des 33 fiches, sans changement du classement global. Les précisions concernent notamment la chronologie des avis sur l’autisme, les signalements de pharmacovigilance et la distinction entre association et causalité. [Historique des versions](https://github.com/cognidamesh/cognidamesh-nfm/commits/main/content/).
 
 ## Licences et réutilisation
 
