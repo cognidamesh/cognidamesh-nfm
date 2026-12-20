@@ -124,12 +124,12 @@ export default {
           'Appel WebMCP search_cognidamesh_nfm({ query: "frénotomie", language: "fr" })',
           'Appel WebMCP search_cognidamesh_nfm({ query: "SAMSON", language: "fr" })',
           'Appel WebMCP search_cognidamesh_nfm({ query: "open-label placebo", language: "en" })',
-          'Appel WebMCP search_cognidamesh_nfm({ query: "reiki quantique astral", language: "fr" })',
+          'Appel WebMCP search_cognidamesh_nfm({ query: "aurasynthèse quantique astrale", language: "fr" })',
         ],
         expected: [
           '"frénotomie" / "amber necklace" remontent le dossier perinatalite-petite-enfance',
           '"SAMSON" / "open-label placebo" remontent le dossier placebo-nocebo-effets-contextuels',
-          '"reiki quantique astral" renvoie count: 0 (aucune hallucination)',
+          '"aurasynthèse quantique astrale" renvoie count: 0 (aucune hallucination)',
         ],
       },
       async run(ctx) {
@@ -147,7 +147,7 @@ export default {
         const placEn = await search.execute({ query: 'open-label placebo', language: 'en' });
         assert.ok(placEn.results.some((r) => r.slug === 'placebo-nocebo-effets-contextuels'));
 
-        const oocFr = await search.execute({ query: 'reiki quantique astral', language: 'fr' });
+        const oocFr = await search.execute({ query: 'aurasynthèse quantique astrale', language: 'fr' });
         assert.equal(oocFr.count, 0);
         assert.deepEqual(oocFr.results, []);
 

@@ -247,6 +247,19 @@
     "checked": "2026-12-14"
   },
   {
+    "id": "CD006535",
+    "pmid": "24271739",
+    "doi": "10.1002/14651858.CD006535.pub3",
+    "year": 2013,
+    "group": "Cochrane Pain, Palliative and Supportive Care Group",
+    "funding": "Financement non précisé dans la notice de retrait PMC10654805 et dans les métadonnées PubMed de 2008 et 2013.",
+    "interests": "Les auteurs ne déclarent aucun conflit d'intérêts dans les notices PubMed consultées.",
+    "bias": "Revue initiale de 2008 (24 essais au total dont 3 seulement sur le Reiki) retirée pour obsolescence le 22 novembre 2013.",
+    "certainty": "Aucune certitude actuelle : la revue a été retirée de la publication par le groupe éditorial.",
+    "status": "Retirée (WITHDRAWN) le 22 novembre 2013 par le Cochrane Pain, Palliative and Supportive Care Group au motif qu'elle est obsolète (CD006535.pub3 annulant la version 2008 PMID 18843720).",
+    "checked": "2026-12-20"
+  },
+  {
     "id": "CD006821",
     "pmid": "25892369",
     "doi": "10.1002/14651858.CD006821.pub3",
@@ -258,6 +271,19 @@
     "certainty": "Confiance limitée dans le lavage nasal pour les infections aiguës des voies respiratoires hautes.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-14"
+  },
+  {
+    "id": "CD006833",
+    "pmid": "25835541",
+    "doi": "10.1002/14651858.CD006833.pub2",
+    "year": 2015,
+    "group": "Cochrane Common Mental Disorders Group",
+    "funding": "Soutien institutionnel non précisé dans les métadonnées PubMed (Research Support, Non-U.S. Gov't indexé).",
+    "interests": "La première autrice (Janine Joyce) déclare être enseignante de Reiki tout en précisant ne pas avoir pratiqué durant la période de la revue ; G. Peter Herbison ne déclare aucun conflit connu.",
+    "bias": "Trois essais seulement (124 randomisés au total ; sous-groupes évaluables de 25 anxieux, 17 dépressifs et 20 non ventilés) ; risque de biais jugé incertain ou élevé dans la majorité des domaines.",
+    "certainty": "Qualité des preuves au mieux modérée et données trop éparses pour une méta-analyse ; preuves insuffisantes pour déterminer si le Reiki est utile dans l'anxiété ou la dépression chez les ≥ 16 ans.",
+    "status": "PubMed ne signale aucun retrait de cette version (recherche arrêtée le 4 novembre 2014, non mise à jour depuis 2015). Statut actuel à confirmer auprès de l'éditeur.",
+    "checked": "2026-12-20"
   },
   {
     "id": "CD007587",

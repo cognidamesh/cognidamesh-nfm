@@ -136,7 +136,7 @@ export default {
         ],
         expected: [
           'Les 9 identifiants DOM (#fiches-filter, #fiches-category, #fiches-evidence, #fiches-count, #fiches-reset, #fiches-empty, #install-prompt, #copy-prompt, #copy-status) sont présents',
-          'Exactement 34 cartes data-fiche-card sur FR et sur EN',
+          'Exactement 35 cartes data-fiche-card sur FR et sur EN',
         ],
       },
       async run(ctx) {
@@ -156,17 +156,17 @@ export default {
             assert.equal(html.includes(`id="${id}"`), true, `Missing #${id} on ${route}`);
           }
           const cards = extractFichesCards(html);
-          assert.equal(cards.length, 34, `Expected 34 [data-fiche-card] on ${route}, got ${cards.length}`);
+          assert.equal(cards.length, 35, `Expected 35 [data-fiche-card] on ${route}, got ${cards.length}`);
           for (const c of cards) {
             assert.ok(c.search.length > 0 && c.category.length > 0 && c.evidence.length > 0, `Incomplete card data attributes on ${route}`);
           }
         }
-        return '9 accroches DOM + 34 cartes data-fiche-card vérifiées sur FR et EN';
+        return '9 accroches DOM + 35 cartes data-fiche-card vérifiées sur FR et EN';
       },
     },
     {
       id: 'filtering-and-empty-state-behavior',
-      title: 'Exécuter dist/assets/app.js sur les 34 cartes réelles (texte, tolérance fautes, filtres combinés, état vide, reset)',
+      title: 'Exécuter dist/assets/app.js sur les 35 cartes réelles (texte, tolérance fautes, filtres combinés, état vide, reset)',
       manual: {
         description: 'Dans le navigateur sur /fr/fiches/ : saisir "homeopathie", combiner Catégorie + Niveau de preuve, tester une requête sans résultat, puis cliquer sur Réinitialiser.',
         urls: (baseUrl) => [`${baseUrl}/fr/fiches/`],
@@ -174,18 +174,18 @@ export default {
           `echo "Vérification manuelle dans le navigateur sur ${baseUrl}/fr/fiches/"`,
         ],
         expected: [
-          'Initial : "34 / 34 fiches affichées", état vide masqué, bouton Réinitialiser masqué',
+          'Initial : "35 / 35 fiches affichées", état vide masqué, bouton Réinitialiser masqué',
           'Recherche "homeopathie" (sans accent) affiche la fiche Homéopathie et démasque Réinitialiser',
           'Filtre combiné remedes-dilutions-plantes + refute-ou-risque-majeur affiche uniquement l’intersection exacte',
-          'Requête inexistante affiche "0 / 34 fiches affichées" et démasque #fiches-empty',
-          'Clic sur #fiches-reset réinitialise champs, compteur (34 / 34) et masque #fiches-empty / #fiches-reset',
+          'Requête inexistante affiche "0 / 35 fiches affichées" et démasque #fiches-empty',
+          'Clic sur #fiches-reset réinitialise champs, compteur (35 / 35) et masque #fiches-empty / #fiches-reset',
         ],
       },
       async run(ctx) {
         const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/fiches/'))).text();
         const cardsData = extractFichesCards(html);
         const promptText = extractInstallPrompt(html);
-        assert.equal(cardsData.length, 34, 'Expected 34 cards extracted from /fr/fiches/');
+        assert.equal(cardsData.length, 35, 'Expected 35 cards extracted from /fr/fiches/');
         assert.ok(promptText.length > 50, 'Expected extracted #install-prompt text');
 
         const filterInput = createMockElement({ id: 'fiches-filter', tagName: 'input', value: '' });
@@ -278,7 +278,7 @@ export default {
           await import(appUrl);
 
           // Initial state
-          assert.equal(filterCount.textContent, '34 / 34 fiches affichées');
+          assert.equal(filterCount.textContent, '35 / 35 fiches affichées');
           assert.equal(filterEmpty.hidden, true);
           assert.equal(filterReset.hidden, true);
 
@@ -286,7 +286,7 @@ export default {
           filterInput.value = 'homeopathie';
           await filterInput.dispatch('input');
           const visibleAfterHomeo = cardElements.filter((c) => !c.hidden);
-          assert.ok(visibleAfterHomeo.length >= 1 && visibleAfterHomeo.length < 34);
+          assert.ok(visibleAfterHomeo.length >= 1 && visibleAfterHomeo.length < 35);
           assert.ok(visibleAfterHomeo.some((c) => c.dataset.search.includes('homeopathie')));
           assert.equal(filterReset.hidden, false);
 
@@ -302,18 +302,18 @@ export default {
           evidenceSelect.value = 'refute-ou-risque-majeur';
           await categorySelect.dispatch('change');
           const combined = cardElements.filter((c) => !c.hidden);
-          assert.ok(combined.length > 0 && combined.length < 34, `Unexpected combined count ${combined.length}`);
+          assert.ok(combined.length > 0 && combined.length < 35, `Unexpected combined count ${combined.length}`);
           for (const c of combined) {
             assert.equal(c.dataset.category, 'remedes-dilutions-plantes');
             assert.equal(c.dataset.evidence, 'refute-ou-risque-majeur');
           }
-          assert.equal(filterCount.textContent, `${combined.length} / 34 fiches affichées`);
+          assert.equal(filterCount.textContent, `${combined.length} / 35 fiches affichées`);
 
           // Empty state
           filterInput.value = 'pratique-inexistante-xyz-999';
           await filterInput.dispatch('input');
           assert.equal(cardElements.filter((c) => !c.hidden).length, 0);
-          assert.equal(filterCount.textContent, '0 / 34 fiches affichées');
+          assert.equal(filterCount.textContent, '0 / 35 fiches affichées');
           assert.equal(filterEmpty.hidden, false);
 
           // Reset
@@ -321,7 +321,7 @@ export default {
           assert.equal(filterInput.value, '');
           assert.equal(categorySelect.value, '');
           assert.equal(evidenceSelect.value, '');
-          assert.equal(filterCount.textContent, '34 / 34 fiches affichées');
+          assert.equal(filterCount.textContent, '35 / 35 fiches affichées');
           assert.equal(filterEmpty.hidden, true);
           assert.equal(filterReset.hidden, true);
           assert.equal(filterInput.focused, true);
@@ -341,7 +341,7 @@ export default {
             'Copie automatique indisponible : le texte du prompt a été sélectionné pour copie manuelle.'
           );
 
-          return `Filtre DOM réel validé (34 -> ${combined.length} combiné -> 0 vide -> 34 reset) + copie clipboard/fallback OK`;
+          return `Filtre DOM réel validé (35 -> ${combined.length} combiné -> 0 vide -> 35 reset) + copie clipboard/fallback OK`;
         } finally {
           const restore = (key, desc) => {
             if (desc) Object.defineProperty(globalThis, key, desc);

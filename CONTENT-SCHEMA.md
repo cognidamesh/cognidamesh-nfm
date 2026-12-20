@@ -10,7 +10,7 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **42 fichiers FR + 42 fichiers EN = 84 fichiers Markdown** :
+Total attendu à terme : **43 fichiers FR + 43 fichiers EN = 86 fichiers Markdown** :
 
 ### Pages socle & index (6 FR + 6 EN)
 
@@ -30,7 +30,7 @@ Total attendu à terme : **42 fichiers FR + 42 fichiers EN = 84 fichiers Markdow
 | `dossiers/perinatalite-petite-enfance.md` | `dossiers` | `perinatalite-petite-enfance` | `/{lang}/dossiers/perinatalite-petite-enfance/` | `/{lang}/dossiers/perinatalite-petite-enfance/index.md` |
 | `dossiers/placebo-nocebo-effets-contextuels.md` | `dossiers` | `placebo-nocebo-effets-contextuels` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/index.md` |
 
-### Fiches pratiques évaluées (34 FR + 34 EN)
+### Fiches pratiques évaluées (35 FR + 35 EN)
 
 Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang}/fiches/<slug>/` et l'endpoint `/{lang}/fiches/<slug>/index.md`.
 
@@ -59,7 +59,7 @@ Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang
 20. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`, `order: 18`)
 21. `fiches/medecine-integrative.md` (`slug: "medecine-integrative"`, `order: 30`)
 
-**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 13 fiches :**
+**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 14 fiches :**
 22. `fiches/emdr.md` (`slug: "emdr"`, `order: 19`)
 23. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`, `order: 20`)
 24. `fiches/meditation.md` (`slug: "meditation"`, `order: 21`)
@@ -73,6 +73,7 @@ Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang
 32. `fiches/sophrologie.md` (`slug: "sophrologie"`, `order: 32`)
 33. `fiches/therapie-transgenerationnelle.md` (`slug: "therapie-transgenerationnelle"`, `order: 33`)
 34. `fiches/communication-non-violente.md` (`slug: "communication-non-violente"`, `order: 34`)
+35. `fiches/reiki.md` (`slug: "reiki"`, `order: 35`)
 
 ---
 
@@ -93,7 +94,7 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
-| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 84 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
+| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 86 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
 | `nofakemedUrl` | `string` (URL) | **Oui sur les 26 fiches historiques** (ou toute fiche disposant d'une page vérifiée sur `nofakemed.fr`) ; **optionnel / à omettre** sinon et hors `fiches/<slug>.md` | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
@@ -272,4 +273,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 84 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 86 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

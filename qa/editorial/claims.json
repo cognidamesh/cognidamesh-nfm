@@ -8,7 +8,8 @@
       "fiches/decodage-biologique",
       "fiches/beljanski",
       "fiches/homeopathie",
-      "fiches/naturopathie"
+      "fiches/naturopathie",
+      "fiches/reiki"
     ],
     "population": "Personnes atteintes de cancers curables",
     "intervention": "Recours déclaré à une approche complémentaire chez 258 personnes",
@@ -416,6 +417,123 @@
       "31",
       "very low",
       "self-report"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25835541/",
+    "locator": "Joyce et Herbison, 2015, CD006833.pub2, résultats et conclusion du résumé",
+    "pages": [
+      "fiches/reiki"
+    ],
+    "population": "Adultes et adolescents de 16 ans et plus souffrant d'anxiété ou de dépression",
+    "intervention": "Reiki pratiqué par un praticien formé",
+    "comparator": "Groupes témoins des trois essais inclus",
+    "outcome": "Symptômes d'anxiété et de dépression",
+    "duration": "Suivis propres à chaque essai (recherche arrêtée en novembre 2014)",
+    "result": "Trois essais inclus avec sous-groupes limités à 25 participants anxieux, 17 dépressifs et 20 avec anxiété ou dépression non ventilée ; synthèse narrative sans preuve de bénéfice.",
+    "limitations": "Données trop éparses pour une méta-analyse, risque de biais incertain ou élevé et déclaration d'intérêt d'une autrice enseignante de Reiki.",
+    "values": [
+      "3",
+      "25",
+      "17",
+      "20",
+      "16"
+    ],
+    "fr": [
+      "anxiété",
+      "dépression",
+      "preuves insuffisantes"
+    ],
+    "en": [
+      "anxiety",
+      "depression",
+      "insufficient evidence"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21531671/",
+    "locator": "Catlin et Taylor-Ford, 2011, résumé",
+    "pages": [
+      "fiches/reiki"
+    ],
+    "population": "189 patients en centre ambulatoire de chimiothérapie",
+    "intervention": "Séance de Reiki réel pendant la perfusion",
+    "comparator": "Reiki simulé (sham) ou soins usuels",
+    "outcome": "Confort et bien-être auto-rapportés",
+    "duration": "Avant et après la perfusion de chimiothérapie",
+    "result": "Le Reiki réel et le Reiki simulé améliorent tous deux significativement le confort et le bien-être, contrairement aux soins usuels, sans supériorité du Reiki réel sur le placebo simulé.",
+    "limitations": "Mesures subjectives à court terme reflétant l'accompagnement individuel infirmier plutôt qu'un champ énergétique.",
+    "values": [
+      "189"
+    ],
+    "fr": [
+      "chimiothérapie",
+      "simulé|sham",
+      "soins usuels|standards"
+    ],
+    "en": [
+      "chemotherapy",
+      "sham",
+      "standard care"
+    ]
+  },
+  {
+    "source": "https://doi.org/10.21926/obm.icm.2203033",
+    "locator": "Moss et coll., 2022, résumé",
+    "pages": [
+      "fiches/reiki"
+    ],
+    "population": "67 praticiens Reiki (dont 90 % de maîtres Reiki) et 25 témoins non formés",
+    "intervention": "Détection en aveugle d'une main sous tissu opaque sur 20 essais à 4 choix (hasard à 25 %)",
+    "comparator": "Hasard théorique (25 %) et témoins non formés",
+    "outcome": "Taux moyen de détection correcte",
+    "duration": "20 essais par participant (40 essais supplémentaires si > 40 %)",
+    "result": "25,4 % de réussite chez les praticiens contre 24,2 % chez les témoins, indiscernable du hasard.",
+    "limitations": "Plan expérimental testant la détection d'un champ énergétique sans évaluer les effets contextuels d'une séance complète.",
+    "values": [
+      "67",
+      "90",
+      "25",
+      "20",
+      "25.4",
+      "24.2"
+    ],
+    "fr": [
+      "aveugle",
+      "hasard"
+    ],
+    "en": [
+      "blinded",
+      "chance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42551571/",
+    "locator": "Baldwin, DeLeon et Dyer, 2026, résumé",
+    "pages": [
+      "fiches/reiki"
+    ],
+    "population": "154 études publiées sur le Reiki en présentiel",
+    "intervention": "Protocoles incluant un groupe témoin sham Reiki",
+    "comparator": "Absence de traitement ou protocoles distincts",
+    "outcome": "Prévalence des contrôles sham et réponse placebo observée",
+    "duration": "Revue de cadrage de la littérature publiée",
+    "result": "Seules 35 études sur 154 (22 %) incluent un groupe sham Reiki ; parmi les 28 imitant le protocole Reiki sans initiation, 12 montrent une amélioration significative sous sham (effet placebo).",
+    "limitations": "Revue de cadrage montrant la rareté des contrôles simulés rigoureux dans la littérature Reiki.",
+    "values": [
+      "154",
+      "35",
+      "22",
+      "28",
+      "12"
+    ],
+    "fr": [
+      "sham",
+      "placebo"
+    ],
+    "en": [
+      "sham",
+      "placebo"
     ]
   }
 ]

@@ -99,8 +99,8 @@ export default {
           `curl -sS "${baseUrl}/skills/index.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(d.skills.map(s=>({name:s.name, sha256:s.sha256.slice(0,12)})));'`,
         ],
         expected: [
-          'schemaVersion === "1.1.0", counts: { perLanguage: 42, fiches: 34, dossiers: 2, corePages: 6 }',
-          'catalog.fr.json (42 pages FR) et catalog.en.json (42 pages EN) valides',
+          'schemaVersion === "1.1.0", counts: { perLanguage: 43, fiches: 35, dossiers: 2, corePages: 6 }',
+          'catalog.fr.json (43 pages FR) et catalog.en.json (43 pages EN) valides',
           'Les 3 skills dans /skills/index.json ont un sha256 correspondant au /skills/<name>/SKILL.md téléchargé',
         ],
       },
@@ -111,7 +111,7 @@ export default {
         const catalog = await catRes.json();
         assert.equal(catalog.schemaVersion, '1.1.0');
         assert.equal(catalog.project, 'Cognidamesh-NFM');
-        assert.deepEqual(catalog.counts, { perLanguage: 42, fiches: 34, dossiers: 2, corePages: 6 });
+        assert.deepEqual(catalog.counts, { perLanguage: 43, fiches: 35, dossiers: 2, corePages: 6 });
         assert.ok(catalog.installPrompts?.fr?.length > 50);
         assert.ok(catalog.installPrompts?.en?.length > 50);
         assert.equal(catalog.installPrompts.fr.includes('npx skills add cognidamesh/cognidamesh-nfm'), true);
@@ -123,7 +123,7 @@ export default {
           assertCorsAndMime(r, 'json', `/api/catalog.${lang}.json`);
           const lc = await r.json();
           assert.equal(lc.language, lang);
-          assert.equal(lc.pages?.length, 42);
+          assert.equal(lc.pages?.length, 43);
         }
 
         const idxRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/skills/index.json'));
@@ -144,7 +144,7 @@ export default {
     },
     {
       id: 'companion-markdown-routes',
-      title: 'Vérifier les 84 endpoints Markdown bruts <route>index.md + /index.md',
+      title: 'Vérifier les 86 endpoints Markdown bruts <route>index.md + /index.md',
       manual: {
         description: 'Vérifier que chaque page HTML dispose de son miroir Markdown brut directement consommable.',
         commands: (baseUrl) => [
@@ -152,7 +152,7 @@ export default {
           `curl -sS "${baseUrl}/en/dossiers/placebo-nocebo-effets-contextuels/index.md" | head -n 15`,
         ],
         expected: [
-          'HTTP 200 sur /index.md et sur les 84 markdownUrl',
+          'HTTP 200 sur /index.md et sur les 86 markdownUrl',
           'Chaque fichier localisé commence par un frontmatter YAML "---" valide',
         ],
       },
@@ -175,8 +175,8 @@ export default {
             count += 1;
           }
         }
-        assert.equal(count, 84, `Expected 84 markdown endpoints, checked ${count}`);
-        return `${count}/84 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
+        assert.equal(count, 86, `Expected 86 markdown endpoints, checked ${count}`);
+        return `${count}/86 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
       },
     },
     {
@@ -316,7 +316,7 @@ export default {
         ],
         expected: [
           'HTTP 200, CORS * et text/plain; charset=utf-8 sur les 3 fichiers',
-          'Toutes les pages du catalogue (42 FR + 42 EN dans /llms-full.txt) présentes',
+          'Toutes les pages du catalogue (43 FR + 43 EN dans /llms-full.txt) présentes',
         ],
       },
       async run(ctx) {
@@ -335,19 +335,19 @@ export default {
             assert.equal(body.includes(page.markdownUrl), true, `${route} missing ${page.markdownUrl}`);
           }
         }
-        return '3 flux /llms-full.txt vérifiés (HTTP 200, CORS *, text/plain; charset=utf-8, 84/84 pages)';
+        return '3 flux /llms-full.txt vérifiés (HTTP 200, CORS *, text/plain; charset=utf-8, 86/86 pages)';
       },
     },
     {
       id: 'html-jsonld-claimreview',
-      title: 'Valider JSON-LD ClaimReview sur les 68 fiches HTML (34 FR + 34 EN)',
+      title: 'Valider JSON-LD ClaimReview sur les 70 fiches HTML (35 FR + 35 EN)',
       manual: {
         description: 'Extraire <script type="application/ld+json"> de chaque fiche HTML et vérifier Schema.org ClaimReview.',
         commands: (baseUrl) => [
           `curl -sS "${baseUrl}/fr/fiches/emdr/" | sed -n 's/.*<script type="application\\/ld+json">\\(.*\\)<\\/script>.*/\\1/p' | node -e 'console.log(JSON.parse(require("fs").readFileSync(0,"utf8")))'`,
         ],
         expected: [
-          '68/68 fiches HTML contiennent exactement 1 bloc JSON-LD ClaimReview valide',
+          '70/70 fiches HTML contiennent exactement 1 bloc JSON-LD ClaimReview valide',
           'reviewRating.alternateName reprend le résultat ciblé et non la note globale, URL, datePublished et author conformes',
           '0 bloc ClaimReview sur les pages non-fiches',
         ],
@@ -386,7 +386,7 @@ export default {
             checked += 1;
           }
         }
-        assert.equal(checked, 68, `Expected 68 practice sheets, checked ${checked}`);
+        assert.equal(checked, 70, `Expected 70 practice sheets, checked ${checked}`);
 
         for (const nonSheet of ['/', '/fr/methodologie/', '/en/dossiers/perinatalite-petite-enfance/']) {
           const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, nonSheet));
@@ -394,7 +394,7 @@ export default {
           const html = await res.text();
           assert.equal(html.includes('application/ld+json'), false, `Unexpected JSON-LD on ${nonSheet}`);
         }
-        return `${checked}/68 fiches HTML validées (JSON-LD ClaimReview + CORS + text/html)`;
+        return `${checked}/70 fiches HTML validées (JSON-LD ClaimReview + CORS + text/html)`;
       },
     },
   ],

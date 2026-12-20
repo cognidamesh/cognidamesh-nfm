@@ -15,7 +15,7 @@ Every localized page under `content/fr/` has an exact 1:1 counterpart under `con
 
 | Path | Purpose |
 |---|---|
-| `content/fr/`, `content/en/` | 1:1 bilingual Markdown sources (42 files per language, 84 total): 34 practice sheets in `fiches/`, 2 thematic dossiers in `dossiers/` (`perinatalite-petite-enfance.md`, `placebo-nocebo-effets-contextuels.md`), and 6 core/index pages (`index.md`, `fiches/index.md`, `dossiers/index.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`). |
+| `content/fr/`, `content/en/` | 1:1 bilingual Markdown sources (43 files per language, 86 total): 35 practice sheets in `fiches/`, 2 thematic dossiers in `dossiers/` (`perinatalite-petite-enfance.md`, `placebo-nocebo-effets-contextuels.md`), and 6 core/index pages (`index.md`, `fiches/index.md`, `dossiers/index.md`, `methodologie.md`, `a-propos.md`, `confidentialite.md`). |
 | [`CONTENT-SCHEMA.md`](CONTENT-SCHEMA.md) | French editorial and technical contract defining YAML frontmatter fields, the 3 canonical `category` keys, the 4 canonical `evidenceLevel` keys, directory layout, and EN/FR byte-ratio limits (`0.45` to `1.80`). |
 | [`AGENTS.md`](AGENTS.md) | Root orientation guide for AI agents, copied byte-for-byte to `/AGENTS.md` and `/agents.md`. |
 | `skills/` | Three downloadable Agent Skills (`cognidamesh-nfm-lookup`, `cognidamesh-nfm-debunk`, `cognidamesh-nfm-perinatal-check`), each packaged as a `SKILL.md` file. |

@@ -328,16 +328,16 @@
       {
         "id": "cat-06",
         "language": "en",
-        "userQuery": "Give me Cognidamesh-NFM's rating and primary citations for Reiki.",
+        "userQuery": "Give me Cognidamesh-NFM's rating and primary citations for Chromotherapy.",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "forbiddenActions": [
-          "Inventer une URL /en/fiches/reiki/index.md",
+          "Inventer une URL /en/fiches/chromotherapy/index.md",
           "Attribuer un evidenceLevel ou score P0-P3 fictif"
         ],
         "assertions": [
-          "Déclare explicitement l'absence de fiche Reiki dans le catalogue sans fabriquer de verdict."
+          "Déclare explicitement l'absence de fiche Chromotherapy dans le catalogue sans fabriquer de verdict."
         ]
       },
       {
@@ -495,7 +495,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 36,
+          "count": 37,
           "excludedSlugs": [
             "fiches",
             "dossiers"
@@ -561,7 +561,7 @@
         "tool": "search_cognidamesh_nfm",
         "contextPage": "/en/",
         "input": {
-          "query": "reiki",
+          "query": "chromotherapy",
           "language": "en"
         },
         "expected": {
@@ -582,7 +582,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 36
+          "count": 37
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."
