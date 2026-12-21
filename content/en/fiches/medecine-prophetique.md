@@ -72,7 +72,7 @@ No independent Cochrane systematic review (`CDSR`) supports prophetic medicine, 
 - **Severe infectious and fatal *hijama* complications (observed):** medical literature reports fatal ***Pseudomonas* necrotizing fasciitis** after wet cupping in a 35-year-old man (**Alajmi et al., 2021, `PMID 33898125`, `PMC8059418`**), a forensic case of **sudden cardiac death** following consecutive wet-cupping sessions by an unlicensed practitioner (**Emiral et al., 2025, `PMID 40885568`**), and a series of `14` patients hospitalized for severe cupping burns (**Jing-Chun et al., 2014, `PMID 25856322`**). *By hygiene analogy:* skin incision outside sterile surgical standards carries blood-borne transmission risks (HBV, HCV, HIV).
 - **Zoonotic diseases (observed):** confirmed brucellosis (`PMID 37698221`) and MERS-CoV exposure risk (WHO) from raw camel products.
 - **Critical loss of chance (observed):** deaths after refusing oncology treatment (`PMID 37698221`), stopping HIV antiretrovirals (`PMID 28843873`), and disrupting schizophrenia treatment (`PMID 22707465`, `PMID 33815215`).
-- **Violence and abuse of vulnerability:** criminal convictions for beatings meant to "expel jinn," sexual assault, and fraud against vulnerable individuals (MIVILUDES 2025 pp. 32–33; UNADFI).
+- **Violence and abuse of vulnerability:** criminal convictions for beatings meant to "expel jinn," sexual assault, and fraud against vulnerable individuals (MIVILUDES 2025 pp. 32–33; secondary associational monitoring by UNADFI).
 
 Warning signs to watch for:
 

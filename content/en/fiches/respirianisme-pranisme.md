@@ -77,7 +77,7 @@ Breatharianism poses immediate life-threatening dangers rather than harmless spi
 - **Acute fatal hazard and organ injury:** hypernatremic dehydration, acute renal failure, electrolyte disturbances, fatal cardiac arrhythmias, muscle wasting, anemia, hepatic fibrosis, and bone loss. Deterioration occurs even faster in children, adolescents, pregnant or breastfeeding women, older adults, and people with chronic conditions.
 - **Irreversible retinal injury:** permanent loss of sharp vision, color distortion, and a **central scotoma** impairing reading or face recognition after sungazing (`PMID 23355595`, `PMID 37380832`, `PMID 28923583`).
 - **Loss of chance:** discontinuing essential medications or refusing nutrition during serious illness (such as cancer, accelerating cachexia), and delaying emergency hospital care during metabolic collapse.
-- **Coercive control and sectarian drift:** costly retreats ("21-day process"), isolation from family and physicians, and systematic blame when participants feel hunger or weakness—attributed to "lack of faith" or "low vibration"—driving some followers to eat secretly or persist to fatal collapse, as documented by UNADFI.
+- **Coercive control and sectarian drift:** costly retreats ("21-day process"), isolation from family and physicians, and systematic blame when participants feel hunger or weakness—attributed to "lack of faith" or "low vibration"—driving some followers to eat secretly or persist to fatal collapse, as reported by secondary associational monitoring (UNADFI).
 
 Warning signs to watch for:
 

@@ -72,7 +72,7 @@ Aucune revue systématique Cochrane (`CDSR`) indépendante ne soutient la médec
 - **Complications infectieuses et vitales de la *hijama* (observées) :** la littérature médicale documente un cas mortel de **fasciite nécrosante à *Pseudomonas*** après *hijama* humide chez un homme de 35 ans (**Alajmi et coll., 2021, `PMID 33898125`, `PMC8059418`**), un cas médico-légal de **mort subite cardiaque** après séances consécutives chez un praticien non diplômé (**Emiral et coll., 2025, `PMID 40885568`**), et une série de `14` patients hospitalisés pour brûlures sévères par ventouses (**Jing-Chun et coll., 2014, `PMID 25856322`**). *Par analogie hygiénique :* toute effraction cutanée réalisée sans asepsie chirurgicale expose à la transmission d'agents hématogènes (VHB, VHC, VIH).
 - **Zoonoses (observées) :** brucellose confirmée (`PMID 37698221`) et exposition au MERS-CoV (OMS) liées aux produits crus de dromadaire.
 - **Pertes de chance critiques (observées) :** décès après refus de soins oncologiques (`PMID 37698221`), abandon de trithérapies VIH (`PMID 28843873`) et rupture de suivi psychiatrique (`PMID 22707465`, `PMID 33815215`).
-- **Violences et abus de faiblesse :** condamnations judiciaires pour coups censés « chasser un djinn », agressions sexuelles et escroqueries sur des personnes vulnérables (MIVILUDES 2025 pp. 32–33 ; UNADFI).
+- **Violences et abus de faiblesse :** condamnations judiciaires pour coups censés « chasser un djinn », agressions sexuelles et escroqueries sur des personnes vulnérables (MIVILUDES 2025 pp. 32–33 ; veille associative secondaire UNADFI).
 
 Signaux d'alerte :
 

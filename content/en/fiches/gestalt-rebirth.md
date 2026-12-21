@@ -73,7 +73,7 @@ No Cochrane systematic review (`CDSR`) evaluates rebirthing, holotropic breathwo
 ### Direct hazards, medical contraindications, and coercion
 
 - **Observed complications:** fatal asphyxiation under coercive restraint (`PMC1174742`, `PMID 16382093`); acute respiratory alkalosis, tetany ("carpopedal spasm"), dizziness, paresthesia, syncope, and acute dissociation (`PMID 42542287`); psychotic decompensation and induced false memories of trauma (MIVILUDES 2018 & 2025).
-- **Risks by physiological analogy and reported contraindications (`PMID 37923236`, UNADFI):** triggering epileptic seizures, cardiovascular events from sudden vasoconstriction, severe asthma or bronchospasm episodes, and hazards during pregnancy or in bipolar or psychotic disorders.
+- **Risks by physiological analogy and reported contraindications (`PMID 37923236`, and secondary associational context from UNADFI):** triggering epileptic seizures, cardiovascular events from sudden vasoconstriction, severe asthma or bronchospasm episodes, and hazards during pregnancy or in bipolar or psychotic disorders.
 - **Loss of chance and coercion:** substituting breathwork for validated trauma treatments (CBT, EMDR); isolated residential retreats sometimes paired with fasting (MIVILUDES 2018 p. 115); family estrangement triggered by induced abuse memories; and unregulated practice under unprotected titles.
 
 Warning signs to watch for:

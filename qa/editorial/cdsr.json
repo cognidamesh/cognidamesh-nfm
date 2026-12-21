@@ -18,11 +18,11 @@
     "doi": "10.1002/14651858.CD000448.pub3",
     "year": 2008,
     "group": "Cochrane Common Mental Disorders Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien dans le texte intégral.",
+    "funding": "Sources of support vérifiées sur PMC7032678 — interne : Centre for Complementary Medicine Research (Technische Universität München, Allemagne) et Department of Psychiatry and Psychotherapy (University of Freiburg, Allemagne) ; externe : aucune source déclarée.",
     "interests": "Les trois auteurs déclarent des subventions, honoraires de conférence ou frais de déplacement financés par le fabricant Schwabe.",
     "bias": "Hétérogénéité marquée face au placebo et biais géographique et de précision net (essais germanophones plus favorables que les grands essais hors Allemagne).",
     "certainty": "Supériorité sur placebo et comparabilité aux antidépresseurs standards avec réserves majeures de biais et ancienneté (2008) ; aucun grade GRADE publié.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD000448.pub2, commentaire PMID 19633246). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait (mise à jour de CD000448.pub2, commentaire PMID 19633246). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -31,11 +31,11 @@
     "doi": "10.1002/14651858.CD000518.pub2",
     "year": 2015,
     "group": "Cochrane Musculoskeletal Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien dans le texte intégral.",
+    "funding": "Sources of support vérifiées sur PMC7045434 — interne : Erasmus MC (Rotterdam, Pays-Bas) ; externe : aucune source déclarée.",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Neuf études (579 participants) majoritairement à risque de biais incertain ; quatre études sans données exploitables ; absence d'évaluation systématique des événements indésirables.",
     "certainty": "Certitude très faible à faible ; données globales insuffisantes pour démontrer une efficacité spécifique de la balnéothérapie dans la polyarthrite rhumatoïde.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD000518, PMID 14583923). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait (mise à jour de CD000518, PMID 14583923). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -135,11 +135,11 @@
     "doi": "10.1002/14651858.CD003120.pub3",
     "year": 2009,
     "group": "Cochrane Dementia and Cognitive Improvement Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien.",
+    "funding": "Sources of support vérifiées sur PMC13076002 — interne : University of Oxford (UK) ; externe : Alzheimer Society (UK).",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Essais anciens de faible qualité méthodologique ; biais de publication non exclu ; forte incohérence des essais récents.",
     "certainty": "Preuves incohérentes et non fiables pour un bénéfice cliniquement significatif du Ginkgo biloba dans la démence ou la maladie d'Alzheimer.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD003120.pub2). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait (mise à jour de CD003120.pub2). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -161,11 +161,11 @@
     "doi": "10.1002/14651858.CD003383",
     "year": 2003,
     "group": "Cochrane Common Mental Disorders Group",
-    "funding": "Financement non précisé dans la notice PubMed XML ; vérifier le texte intégral.",
+    "funding": "Sources of support vérifiées sur PMC6999799 — interne : Peninsula Medical School (Universities of Exeter and Plymouth, UK) ; externe : aucune source déclarée.",
     "interests": "Les auteurs ne déclarent aucun conflit d'intérêts.",
     "bias": "Onze essais à court terme (1 à 24 semaines) ; sécurité à long terme non évaluée et revue antérieure aux alertes hépatotoxiques ultérieures.",
     "certainty": "Bénéfice symptomatique modeste à court terme dans l'anxiété ; sécurité à long terme non établie (revue de 2003 non actualisée).",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de PMID 12076477). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de PMID 12076477). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -187,11 +187,11 @@
     "doi": "10.1002/14651858.CD003477.pub5",
     "year": 2025,
     "group": "Cochrane Dementia and Cognitive Improvement Group",
-    "funding": "Soutien académique et associatif (ZonMw, Alzheimer Nederland pour études des autrices) ; honoraires Cochrane versés à AM pour l'extraction.",
+    "funding": "Sources of support vérifiées sur PMC11884930 — interne : ArtEZ University of the Arts (Pays-Bas) ; externe : NWO Vidi 917.11.339, NIHR Cochrane Infrastructure (jusqu'à mars 2023), ERC Consolidator 771483, et honoraires Cochrane à AM (Innovative Clinical Psychology Solutions Ltd).",
     "interests": "AV est co-autrice de 2 études incluses (écartée de la sélection, du risque de biais et du GRADE pour ces études) et affiliée au département de musicothérapie ArtEZ ; JS impliquée dans un essai ultérieur.",
     "bias": "30 essais (1 720 participants, 28 dans les méta-analyses), haut risque de biais de performance et résultats limités à la fin du traitement.",
     "certainty": "Certitude modérée pour une légère amélioration des symptômes dépressifs en fin de traitement et faible pour les troubles du comportement ; aucune preuve d'effet à long terme ni sur l'agitation.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD003477.pub4). Statut actuel à confirmer auprès de l'éditeur. Utilisée uniquement en contexte comparatif.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD003477.pub4). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif.",
     "checked": "2026-12-21"
   },
   {
@@ -265,11 +265,11 @@
     "doi": "10.1002/14651858.CD004515.pub2",
     "year": 2006,
     "group": "Cochrane Common Mental Disorders Group (anciennement CCDAN)",
-    "funding": "Soutien non gouvernemental américain indexé ; préciser les financements dans le texte intégral.",
+    "funding": "Soutien non gouvernemental américain indexé ; absent de PMC ; texte intégral Wiley/Cochrane Library bloqué par Cloudflare (HTTP 403) le 2026-12-21 ; à confirmer auprès de l'éditeur.",
     "interests": "Aucune déclaration de conflit d'intérêts indexée dans la notice PubMed XML ; à confirmer sur le texte intégral.",
     "bias": "Un seul essai pilote de 36 participants sur 4 semaines.",
     "certainty": "Données insuffisantes pour conclure sur l'efficacité ou la sécurité de la valériane dans les troubles anxieux.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed et cochrane.org ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -278,11 +278,11 @@
     "doi": "10.1002/14651858.CD004517.pub3",
     "year": 2017,
     "group": "Cochrane Common Mental Disorders Group",
-    "funding": "Soutien institutionnel non commercial (université / hôpital, sans subvention CAM Field) ; vérifier le texte intégral des Sources of support.",
+    "funding": "Sources of support vérifiées sur PMC6486188 — interne : Central and North West London NHS Foundation Trust, Sogn og Fjordane University College, Stenden University, Vrije Universiteit Amsterdam, ArtEZ School of Music, University of Pavia ; externe : Research Council of Norway (aucune subvention CAM Field).",
     "interests": "Huit auteurs déclarent aucun conflit ; XJC est musicothérapeute et CG est musicothérapeute clinicien, éditeur associé du groupe et éditeur du Nordic Journal of Music Therapy ayant inclus un de ses essais.",
     "bias": "Neuf essais (421 participants, 411 analysés à court terme), forte hétérogénéité des approches musicales et absence d'aveugle des participants.",
     "certainty": "Certitude modérée pour un effet à court terme de la musicothérapie en ajout aux soins usuels sur les symptômes dépressifs ; incertitude face aux psychothérapies.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD004517.pub2). Statut actuel à confirmer auprès de l'éditeur. Utilisée uniquement en contexte comparatif (non extrapolable aux bols tibétains ou fréquences curatives).",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD004517.pub2). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif (non extrapolable aux bols tibétains ou fréquences curatives).",
     "checked": "2026-12-21"
   },
   {
@@ -317,11 +317,11 @@
     "doi": "10.1002/14651858.CD004849.pub2",
     "year": 2019,
     "group": "Cochrane Musculoskeletal Group",
-    "funding": "Soutien non gouvernemental américain indexé ; vérifier les financements propres à la revue.",
+    "funding": "Sources of support vérifiées sur PMC6759565 — interne : University of Ottawa (Canada), Birmingham VA Medical Center (USA), University of Alabama at Birmingham (USA) ; externe : aucune source déclarée.",
     "interests": "Deux auteurs (JAS, PT) déclarent de nombreux liens avec l'industrie pharmaceutique en rhumatologie (OMERACT/consultations) et aucun intérêt déclaré concernant le Tai-Chi.",
     "bias": "Sept petits essais (345 participants) à haut risque de biais de performance et de détection (absence d'aveugle), 75 % sans séquence aléatoire décrite.",
     "certainty": "Certitude très faible ; effet incertain du Tai-Chi sur la douleur, la fonction ou l'activité de la polyarthrite rhumatoïde.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de PMID 15266544). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de PMID 15266544). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -330,11 +330,11 @@
     "doi": "10.1002/14651858.CD004989.pub2",
     "year": 2006,
     "group": "Cochrane Dementia and Cognitive Improvement Group",
-    "funding": "Soutien non gouvernemental américain indexé ; vérifier le texte intégral.",
+    "funding": "Sources of support vérifiées sur PMC6823223 — interne : ViFAB — Knowledge and Research Center for Alternative Medicine (Ministry of Health, Danemark) ; externe : aucune source déclarée.",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Seuls 2 ECR satisfaisant les critères minimaux sur 34 références (massage des mains et encouragement tactile à l'alimentation), aucun essai valide sur le shiatsu.",
     "certainty": "Preuves insuffisantes pour conclure sur l'efficacité ou la sécurité du shiatsu ou des massages dans la démence.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -343,11 +343,11 @@
     "doi": "10.1002/14651858.CD005083.pub4",
     "year": 2015,
     "group": "Cochrane Wounds Group",
-    "funding": "Soutien institutionnel du Department of Health indexé ; l'unité de recherche de trois auteurs (Jull, Walker, Rodgers) a reçu une contribution financière d'un fabricant de pansements au miel pour l'essai inclus HALT.",
+    "funding": "Sources of support vérifiées sur PMC9719456 — interne : University of Auckland (NZ), University of Manchester (UK) ; externe : NIHR Cochrane Infrastructure / Programme Grant (UK), Heart Foundation Douglas Senior Fellowship (NZ) ; + contribution d'un fabricant de pansements au miel à l'unité de recherche pour l'essai inclus HALT.",
     "interests": "Andrew Jull, Natalie Walker et Anthony Rodgers ont été investigateurs de l'essai inclus HALT (ISRCTN 06161544) ; Natalie Walker déclare en outre des liens avec l'industrie pharmaceutique hors domaine du miel.",
     "bias": "Risque de biais, imprécision et hétérogénéité clinique sur la majorité des plaies chroniques ; preuve de haute certitude restreinte à deux essais de brûlures superficielles partielles (n = 992).",
     "certainty": "Preuves faibles ou très faibles pour la plupart des plaies chroniques ; accélération modérée dans certaines brûlures superficielles partielles et plaies post-opératoires infectées.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD005083.pub3, PMID 23450557). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD005083.pub3, PMID 23450557). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -408,11 +408,11 @@
     "doi": "10.1002/14651858.CD005654.pub4",
     "year": 2018,
     "group": "Cochrane Incontinence Group",
-    "funding": "Soutien public/non commercial indexé ; vérifier les subventions complètes.",
+    "funding": "Sources of support vérifiées sur PMC6516955 — interne : University of Montreal (Canada) ; externe : NIHR Cochrane Infrastructure / Programme Grant (UK), CIHR Canada Research Chair (CD), Centre de recherche IUGM (LPC).",
     "interests": "Aucun conflit connu déclaré (les essais des auteurs sur d'autres populations ont été exclus).",
     "bias": "Essais de taille petite à modérée, suivi généralement inférieur à 12 mois et risque de biais modéré.",
     "certainty": "Certitude élevée pour la guérison symptomatique de l'incontinence urinaire d'effort par rééducation musculaire directe du plancher pelvien.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD005654.pub3). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD005654.pub3). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -486,11 +486,11 @@
     "doi": "10.1002/14651858.CD006864",
     "year": 2007,
     "group": "Cochrane Musculoskeletal Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien dans le texte intégral.",
+    "funding": "Financement non précisé dans la notice XML ; absent de PMC ; texte intégral Wiley/Cochrane Library bloqué par Cloudflare (HTTP 403) le 2026-12-21 ; à confirmer auprès de l'éditeur.",
     "interests": "Aucune déclaration de conflit d'intérêts indexée dans la notice PubMed XML ; à confirmer sur le texte intégral.",
     "bias": "Sept essais (498 patients) de médiocre qualité méthodologique, une seule analyse en intention de traiter et aucune mesure des événements indésirables.",
     "certainty": "Preuves jugées faibles dans l'arthrose (aucun effet clair à 1–3 mois pour les bains soufrés ou de la mer Morte) ; revue ancienne de 2007.",
-    "status": "PubMed ne signale aucun retrait ni mise à jour ultérieure de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed ne signale ni mise à jour ultérieure ni retrait de cette version. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -512,11 +512,11 @@
     "doi": "10.1002/14651858.CD006911.pub4",
     "year": 2021,
     "group": "Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group",
-    "funding": "Soutien académique et non commercial indexé ; aucune subvention du Cochrane Complementary Medicine Field détectée dans PubMed/PMC.",
+    "funding": "Sources of support vérifiées sur PMC8510511 — interne : Drexel University (USA) ; externe : State of Pennsylvania Formula Fund (USA) ; aucune subvention du Cochrane Complementary Medicine Field.",
     "interests": "Les quatre autrices déclarent aucun conflit d'intérêts connu (None known).",
     "bias": "81 essais (5 576 participants), majorité des essais à haut risque de biais (performance et détection sans aveugle) et hétérogénéité élevée.",
     "certainty": "Certitude faible à très faible sur l'anxiété, la dépression, la douleur et la fatigue en soins de support oncologiques ; aucun effet curatif sur le cancer.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD006911.pub3). Statut actuel à confirmer auprès de l'éditeur. Utilisée uniquement en contexte comparatif.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD006911.pub3). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif.",
     "checked": "2026-12-21"
   },
   {
@@ -525,11 +525,11 @@
     "doi": "10.1002/14651858.CD007094.pub5",
     "year": 2018,
     "group": "Cochrane Acute Respiratory Infections Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien dans le texte intégral.",
+    "funding": "Texte intégral PMC6513626 vérifié le 2026-12-21 : rubrique Sources of support absente du rendu HTML PMC (aucun financement CAM Field détecté) ; à confirmer sur l'édition Wiley.",
     "interests": "Aucun conflit d'intérêts connu déclaré par les quatre auteurs.",
     "bias": "Six ECR (899 enfants ≥ 12 mois) dont deux à haut risque de biais de performance et de détection ; majorité des essais limités à une nuit de traitement.",
     "certainty": "Certitude modérée pour une réduction symptomatique à court terme (≤ 3 jours) de la toux aiguë chez l'enfant > 1 an ; aucun avantage au-delà de 3 jours ; miel contre-indiqué avant 12 mois.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD007094.pub4, PMID 25536086). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD007094.pub4, PMID 25536086). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -538,11 +538,11 @@
     "doi": "10.1002/14651858.CD007471.pub4",
     "year": 2020,
     "group": "Cochrane Incontinence Group",
-    "funding": "Soutien non commercial indexé ; vérifier les subventions complètes.",
+    "funding": "Sources of support vérifiées sur PMC7203602 — interne : University of Otago (NZ) ; externe : NIHR Cochrane Infrastructure funding (UK).",
     "interests": "Un auteur (SM) ayant participé à trois essais inclus n'est intervenu ni dans la sélection ni dans l'évaluation des biais de ces essais.",
     "bias": "Hétérogénéité des programmes ; nombreux essais à risque de biais modéré à élevé.",
     "certainty": "Certitude modérée en fin de grossesse et élevée en post-partum intermédiaire pour la prévention anténatale chez les femmes continentes.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD007471.pub3, commentaire PMID 34523891). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD007471.pub3, commentaire PMID 34523891). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -629,11 +629,11 @@
     "doi": "10.1002/14651858.CD008262.pub2",
     "year": 2012,
     "group": "Cochrane Bone, Joint and Muscle Trauma Group",
-    "funding": "Soutien non gouvernemental américain indexé ; vérifier le texte intégral.",
+    "funding": "Sources of support vérifiées sur PMC6492480 — interne : University of Ulster (UK) ; externe : HSC R&D Office (Belfast, UK).",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "17 petits essais (366 participants), faible qualité méthodologique, absence d'aveugle et d'évaluation active des événements indésirables.",
     "certainty": "Preuves de faible qualité en faveur d'une réduction des courbatures post-effort face au repos passif uniquement ; aucune différence face à l'eau chaude ou contrastée.",
-    "status": "PubMed ne signale aucun retrait de cette version (commentaire PMID 23620473). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (commentaire PMID 23620473). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -720,11 +720,11 @@
     "doi": "10.1002/14651858.CD009508.pub2",
     "year": 2024,
     "group": "Cochrane Incontinence Group",
-    "funding": "Subventions académiques publiques (CIHR, CNPq) déclarées dans les intérêts/soutiens.",
+    "funding": "Sources of support vérifiées sur PMC11660230 — interne : University of Otago, CMKP (Pologne), Université de Sherbrooke, University of Melbourne, Newcastle University, University of Pernambuco, Université de Montréal ; externe : CNPq (Brésil), NIHR Cochrane Infrastructure (UK, jusqu'à avril 2023) ; subvention CIHR déclarée dans les intérêts.",
     "interests": "Auteurs d'essais inclus écartés de la sélection et de l'évaluation GRADE de leurs propres études ; anciennes fonctions éditoriales Cochrane déclarées sans participation éditoriale ici.",
     "bias": "44 essais sur 63 à risque de biais de sélection incertain ou élevé ; hétérogénéité selon les sous-groupes ; données d'effets indésirables limitées à 9 essais.",
     "certainty": "Certitude faible à modérée selon les comparaisons ; 6 % d'effets indésirables dans 9 essais, presque tous liés aux dispositifs intravaginaux ou intrarectaux.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD009508). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD009508). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -759,11 +759,11 @@
     "doi": "10.1002/14651858.CD009953.pub2",
     "year": 2016,
     "group": "Cochrane Airways Group",
-    "funding": "Financement non précisé dans la notice XML ; vérifier les sources de soutien.",
+    "funding": "Sources of support vérifiées sur PMC8504989 — interne et externe : aucun financement déclaré pour cette revue systématique.",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Dissimulation d'allocation dans 3 études sur 12 et analyse en intention de traiter dans 3 études ; hétérogénéité des styles et durées.",
     "certainty": "Certitude très faible à modérée ; aucun bénéfice additionnel du Tai-Chi face à un autre exercice ou à la kinésithérapie respiratoire dans la BPCO.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -785,11 +785,11 @@
     "doi": "10.1002/14651858.CD010366.pub2",
     "year": 2014,
     "group": "Cochrane Heart Group",
-    "funding": "UK Department of Health (10/4001/13, WMCLAHRC-2014-1).",
+    "funding": "Sources of support vérifiées sur PMC11185961 — interne : Warwick Medical School, Complementary Medicine (Peninsula Medical School, Exeter) et Korea Institute of Oriental Medicine (subventions K13281 et K13400) ; externe : NIHR Cochrane Programme Grant (UK).",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "13 petits essais (≤ 1 an), hétérogénéité statistique extrême (I² = 96 %), aucun événement clinique mesuré.",
     "certainty": "Données insuffisantes ; aucune conclusion possible sur l'efficacité cardiovasculaire du Tai-Chi.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -798,11 +798,11 @@
     "doi": "10.1002/14651858.CD010390.pub2",
     "year": 2015,
     "group": "Cochrane Heart Group",
-    "funding": "UK Department of Health (10/4001/13, WMCLAHRC-2014-1).",
+    "funding": "Sources of support vérifiées sur PMC6956616 — interne : Warwick Medical School, Peninsula Medical School (Exeter) et Korea Institute of Oriental Medicine (subvention K13400) ; externe : NIHR Cochrane Programme Grant et NIHR CLAHRC West Midlands (UK).",
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Risque de biais indéterminé ou élevé dans 9 des 11 essais publiés en chinois ; biais géographiques et petits effectifs empêchant toute méta-analyse.",
     "certainty": "Confiance très faible ; efficacité du Qigong non établie pour la prévention cardiovasculaire primaire.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -915,11 +915,11 @@
     "doi": "10.1002/14651858.CD012424.pub2",
     "year": 2019,
     "group": "Cochrane Bone, Joint and Muscle Trauma Group",
-    "funding": "Essais des auteurs financés par des agences nationales publiques.",
+    "funding": "Sources of support vérifiées sur PMC6360922 — interne : University of Sydney, University of Oxford (NDORMS) ; externe : NIHR Cochrane Infrastructure (UK), NHMRC fellowships (Australie), NIHR Cochrane Reviews of NICE Priority (NIHR127512).",
     "interests": "Plusieurs auteurs mènent des essais sur la prévention des chutes et n'ont participé ni à la sélection ni au traitement de leurs propres études.",
     "bias": "Risque de biais élevé ou incertain sur au moins un domaine dans la majorité des essais (absence d'aveugle des participants).",
     "certainty": "Haute certitude pour l'exercice global et pour la réduction du nombre de chuteurs sous Tai-Chi ; faible certitude pour le taux de chutes sous Tai-Chi.",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {
@@ -980,11 +980,11 @@
     "doi": "10.1002/14651858.CD013085.pub3",
     "year": 2023,
     "group": "Cochrane Vascular Group",
-    "funding": "Subvention publique Chief Scientist Office (Royaume-Uni) indexée.",
+    "funding": "Sources of support vérifiées sur PMC9828836 — interne : aucune source déclarée ; externe : Chief Scientist Office (Scottish Government Health Directorates, UK).",
     "interests": "Aucun conflit d'intérêts connu déclaré par les quatre auteurs.",
     "bias": "Neuf ECR (1 126 participants) dégradés pour absence d'aveugle des participants et investigateurs, critères auto-rapportés et imprécision.",
     "certainty": "Certitude modérée pour une légère amélioration du score VCSS, mais certitude faible à très faible sur la douleur, la qualité de vie, l'œdème et l'incidence d'ulcères.",
-    "status": "PubMed ne signale aucun retrait de cette version (mise à jour de CD013085.pub2, PMID 31449319). Statut actuel à confirmer auprès de l'éditeur.",
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD013085.pub2, PMID 31449319). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-21"
   },
   {

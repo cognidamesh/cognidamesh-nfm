@@ -73,7 +73,7 @@ Aucune revue systématique Cochrane (`CDSR`) ne porte sur le rebirthing, la resp
 ### Risques directs, contre-indications médicales et dérives
 
 - **Complications observées :** décès par asphyxie en contention coercitive (`PMC1174742`, `PMID 16382093`) ; alcalose respiratoire sévère, crises de tétanie (« main d'accoucheur »), vertiges, paresthésies, syncopes et troubles dissociatifs aigus (`PMID 42542287`) ; décompensations psychotiques et induction de faux souvenirs traumatiques (MIVILUDES 2018 et 2025).
-- **Risques par analogie physiologique et contre-indications signalées (`PMID 37923236`, UNADFI) :** déclenchement de crises d'épilepsie, accidents cardiovasculaires sur vasoconstriction brutale, aggravation d'un asthme ou d'une pathologie pulmonaire, et risques pendant la grossesse ou en cas de trouble bipolaire ou psychotique.
+- **Risques par analogie physiologique et contre-indications signalées (`PMID 37923236`, et contexte associatif secondaire UNADFI) :** déclenchement de crises d'épilepsie, accidents cardiovasculaires sur vasoconstriction brutale, aggravation d'un asthme ou d'une pathologie pulmonaire, et risques pendant la grossesse ou en cas de trouble bipolaire ou psychotique.
 - **Pertes de chance et emprise :** substitution à des psychothérapies validées (TCC, EMDR) ; stages résidentiels isolés parfois associés au jeûne (MIVILUDES 2018 p. 115) ; ruptures familiales provoquées par des souvenirs induits d'abus ; exercice non réglementé sous le titre non protégé de « psychopraticien ».
 
 Signaux d'alerte :
