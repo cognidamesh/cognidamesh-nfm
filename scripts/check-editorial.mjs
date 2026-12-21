@@ -109,7 +109,8 @@ function checkClaim(claim, lang, body, file) {
   const label = `${file} — ${claim.source}`;
   // Values and qualifiers must occur in the same paragraph, before the bibliography.
   const match = body.split(/\n\s*\n/).some((paragraph) => {
-    const numbers = paragraph.replace(/(\d)[ ,\u00a0\u202f](?=\d{3}\b)/g, '$1')
+    const thousands = lang === 'fr' ? /(\d)[ \u00a0\u202f](?=\d{3}\b)/g : /(\d)[ ,\u00a0\u202f](?=\d{3}\b)/g;
+    const numbers = paragraph.replace(thousands, '$1')
       .replace(/−/g, '-').replace(/(\d),(\d)/g, '$1.$2').match(/-?\d+(?:\.\d+)?/g) ?? [];
     return claim.values.every((value) => numbers.includes(value)) &&
       claim[lang].every((regex) => new RegExp(regex, 'iu').test(paragraph));

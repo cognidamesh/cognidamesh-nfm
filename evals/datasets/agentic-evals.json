@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 11
+          "count": 13
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,14 +495,14 @@
         },
         "expected": {
           "language": "fr",
-          "count": 38,
+          "count": 50,
           "excludedSlugs": [
             "fiches",
             "dossiers"
           ]
         },
         "currentBaselineStatus": "fails_before_fix",
-        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 37 au lieu de 35)."
+        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 49 au lieu de 47)."
       },
       {
         "id": "wmcp-08",
@@ -582,7 +582,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 38
+          "count": 50
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."

@@ -23,7 +23,7 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 |---|---|---|---|
 | Agent guide | `https://nfm.cognidamesh.org/AGENTS.md` (lowercase mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
 | LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes grouped by category, with one-line summaries and CLI install command |
-| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 35 practice sheets, and core pages |
+| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 47 practice sheets, and core pages |
 | Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` (compact single-language: `/api/catalog.fr.json`, `/api/catalog.en.json`) | JSON | Structured catalog (`schemaVersion: "1.1.0"`, entries with `slug`, `kind`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `claimReviewed`, `evidenceReason`, `summary`, `keywords`, `updated`, `readingTime`, `author`, `license`, `order`, `url`, `markdownUrl`, plus optional `nofakemedUrl` on practice sheets when a verified Collectif NoFakeMed page exists), `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), taxonomies, counts, `installPrompts`, and skill checksums |
 | Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
 | Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata, `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), versions, `sha256` checksums, and URLs of downloadable Agent Skills |
@@ -42,7 +42,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (44 pages per language: 35 evaluated practice sheets, 3 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (56 pages per language: 47 evaluated practice sheets, 3 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -146,11 +146,11 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 
 For human-readable walkthroughs with ready-to-copy prompts (covering installation, nuanced practice lookup, social-media debunking, perinatal triage, out-of-catalog abstention, bilingual switching, and prompt-injection resistance), see `recipes/` in the repository (kept distinct from the technical verification suite in `qa/`).
 
-## 5. Reference Catalog Index (35 Practices, 3 Dossiers, 6 Core Pages)
+## 5. Reference Catalog Index (47 Practices, 3 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
-**`pratiques-manuelles-physiques` (11):**
+**`pratiques-manuelles-physiques` (13):**
 - `acupuncture` — Acupuncture / Acupuncture
 - `auriculotherapie` — Auriculotherapy / Auriculothérapie
 - `chiropraxie` — Chiropractic / Chiropraxie
@@ -158,31 +158,43 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `fasciatherapie` — Fasciatherapy / Fasciathérapie
 - `hydrotherapie-du-colon` — Colon hydrotherapy / Hydrothérapie du côlon
 - `hydrotomie-percutanee` — Percutaneous hydrotomy / Hydrotomie percutanée
+- `kinesiologie` — Applied and Educational Kinesiology (Brain Gym) / Kinésiologie appliquée et éducative (Brain Gym)
 - `mesotherapie` — Mesotherapy / Mésothérapie
 - `microkinesitherapie` — Microkinesitherapy / Microkinésithérapie
 - `osteopathie` — Osteopathy / Ostéopathie
 - `reflexologie` — Reflexology / Réflexologie
+- `ventouses-hijama` — Cupping Therapy and Hijama / Ventouses, hijama et cupping
 
-**`remedes-dilutions-plantes` (10):**
+**`remedes-dilutions-plantes` (15):**
 - `aromatherapie` — Aromatherapy / Aromathérapie
+- `ayurveda` — Ayurveda (Ayurvedic Medicine) / Ayurvéda (médecine ayurvédique)
 - `beljanski` — Beljanski Method and Products / Méthode et produits Beljanski
 - `fleurs-de-bach` — Bach Flower Remedies / Fleurs de Bach
 - `homeopathie` — Homeopathy / Homéopathie
+- `jeune-therapeutique-crudivorisme` — Therapeutic Fasting, Detox Diets, Raw-Foodism, and Anti-Cancer Diets / Jeûne thérapeutique, « détox », crudivorisme et régimes anti-cancer
 - `lithotherapie` — Crystal Healing (Lithotherapy) / Lithothérapie
 - `medecine-anthroposophique` — Anthroposophic Medicine / Médecine anthroposophique
 - `medecine-integrative` — Integrative Medicine / Médecine intégrative
+- `medecine-quantique` — Quantum Medicine, Bioenergy, and Bioresonance / Médecine quantique, bioénergie et biorésonance
+- `medecine-traditionnelle-chinoise` — Traditional Chinese Medicine (Beyond Acupuncture Alone) / Médecine traditionnelle chinoise (hors acupuncture seule)
+- `mms-dioxyde-de-chlore` — Chlorine Dioxide and MMS (Miracle Mineral Solution) / Dioxyde de chlore et MMS (Miracle Mineral Solution)
 - `naturopathie` — Naturopathy / Naturopathie
 - `olfactotherapie` — Olfactotherapy / Olfactothérapie
 - `plasma-de-quinton` — Quinton Marine Plasma / Plasma de Quinton
 
-**`approches-psychocorporelles-sensorielles` (14):**
+**`approches-psychocorporelles-sensorielles` (19):**
+- `access-bars` — Access Bars (Access Consciousness) / Access Bars (Access Consciousness)
 - `art-therapie` — Art Therapy / Art-thérapie
+- `chamanisme-neochamanisme` — Therapeutic Shamanism and Neoshamanism (Ayahuasca, Kambo) / Chamanisme et néochamanisme thérapeutique (ayahuasca, kambo)
 - `communication-non-violente` — Nonviolent Communication / Communication NonViolente
 - `decodage-biologique` — Biological Decoding / Décodage biologique
+- `eft` — EFT — Emotional Freedom Techniques (Energy Psychology) / EFT — Emotional Freedom Techniques (psychologie énergétique)
 - `emdr` — EMDR (Eye Movement Desensitization and Reprocessing) / EMDR (désensibilisation et retraitement par les mouvements oculaires)
 - `hypnotherapie` — Hypnotherapy / Hypnothérapie
 - `iridologie` — Iridology / Iridologie
+- `magnetisme-coupeurs-de-feu` — Magnetic Healing, Faith Healers, and Fire-Cutters / Magnétisme thérapeutique, guérisseurs et coupeurs de feu
 - `meditation` — Meditation and Mindfulness / Méditation et pleine conscience
+- `programmation-neuro-linguistique` — Therapeutic Neuro-Linguistic Programming (NLP) / Programmation neuro-linguistique (PNL) thérapeutique
 - `psychanalyse` — Psychoanalysis / Psychanalyse
 - `reiki` — Reiki / Reiki
 - `sophrologie` — Sophrology / Sophrologie

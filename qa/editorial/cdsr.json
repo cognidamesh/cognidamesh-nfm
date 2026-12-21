@@ -91,6 +91,19 @@
     "checked": "2026-12-15"
   },
   {
+    "id": "CD002766",
+    "pmid": "27581995",
+    "doi": "10.1002/14651858.CD002766.pub6",
+    "year": 2016,
+    "group": "Cochrane Wounds Group",
+    "funding": "Financement non précisé dans la notice PubMed consultée.",
+    "interests": "Un seul auteur (D. P. O'Mathúna) a évalué l'éligibilité des essais dans la version antérieure.",
+    "bias": "Quatre petits essais sur plaies expérimentales tous à haut risque de biais ; revue officiellement retirée (WITHDRAWN / Retracted Publication dans PubMed).",
+    "certainty": "Aucune preuve robuste en faveur du toucher thérapeutique sur la cicatrisation des plaies aiguës ; revue retirée de la publication.",
+    "status": "Retirée (WITHDRAWN / Retracted Publication dans PubMed XML, RetractionIn 10.1002/14651858.CD002766.pub6). Exclue des appuis probants de Palier 1.",
+    "checked": "2026-12-21"
+  },
+  {
     "id": "CD003150",
     "pmid": "32813272",
     "doi": "10.1002/14651858.CD003150.pub3",
@@ -143,6 +156,19 @@
     "checked": "2026-12-14"
   },
   {
+    "id": "CD003928",
+    "pmid": "37158339",
+    "doi": "10.1002/14651858.CD003928.pub4",
+    "year": 2023,
+    "group": "Cochrane Pregnancy and Childbirth Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "interests": "Une autrice (M. Coyle) est chercheuse en médecine chinoise ; une autrice (C. Smith) a dirigé un essai pilote inclus (Do 2011), évalué indépendamment par les deux coauteurs.",
+    "bias": "Treize essais (2 181 femmes), aveugle des participantes et du personnel impossible hors bras simulé ; un essai arrêté précocement à haut risque de biais ; événements indésirables insuffisamment rapportés.",
+    "certainty": "Certitude modérée pour la réduction de présentation non céphalique à la naissance (RR 0,87 ; IC 95 % 0,78–0,99) et pour l'absence de différence nette sur le taux de césarienne (RR 0,94 ; IC 95 % 0,83–1,05) ; très faible certitude sur les effets indésirables.",
+    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 22592693). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
+  },
+  {
     "id": "CD003974",
     "pmid": "20091554",
     "doi": "10.1002/14651858.CD003974.pub3",
@@ -167,6 +193,19 @@
     "certainty": "Qualité variable selon la technique et le comparateur. Pour les séances répétées de manipulation cervicale face à la mobilisation cervicale, les deux essais directement comparatifs (446 personnes) rapportent des résultats similaires, avec une certitude modérée à élevée.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "CD004520",
+    "pmid": "26799001",
+    "doi": "10.1002/14651858.CD004520.pub7",
+    "year": 2016,
+    "group": "Cochrane Upper Gastrointestinal and Pancreatic Diseases Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "interests": "Les quatre auteurs déclarent ne pas avoir de conflit d'intérêts connu.",
+    "bias": "Neuf essais inclus (490 participants), tous menés en Chine après vérification téléphonique de 142 auteurs ; risque de biais incertain ou élevé. Biais géographiques et de publication majeurs.",
+    "certainty": "Aucune preuve d'efficacité sur le cancer œsophagien lui-même ; certitude faible à très faible sur les critères annexes.",
+    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 19821327). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
   },
   {
     "id": "CD004687",
@@ -247,6 +286,19 @@
     "checked": "2026-12-14"
   },
   {
+    "id": "CD006240",
+    "pmid": "17636838",
+    "doi": "10.1002/14651858.CD006240.pub2",
+    "year": 2007,
+    "group": "Cochrane Depression, Anxiety and Neurosis Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées.",
+    "interests": "Aucun conflit d'intérêts connu déclaré (CoiStatement : None known).",
+    "bias": "Revue vide : aucun essai contrôlé randomisé ou quasi-randomisé identifié à la date de recherche (13/01/2006) et revue non actualisée depuis 2007.",
+    "certainty": "Aucune preuve clinique sur le toucher thérapeutique dans les troubles anxieux (0 essai inclus).",
+    "status": "PubMed ne signale aucun retrait de cette version (UpdateOf: 10.1002/14651858.CD006240). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
+  },
+  {
     "id": "CD006535",
     "pmid": "24271739",
     "doi": "10.1002/14651858.CD006535.pub3",
@@ -284,6 +336,32 @@
     "certainty": "Qualité des preuves au mieux modérée et données trop éparses pour une méta-analyse ; preuves insuffisantes pour déterminer si le Reiki est utile dans l'anxiété ou la dépression chez les ≥ 16 ans.",
     "status": "PubMed ne signale aucun retrait de cette version (recherche arrêtée le 4 novembre 2014, non mise à jour depuis 2015). Statut actuel à confirmer auprès de l'éditeur.",
     "checked": "2026-12-20"
+  },
+  {
+    "id": "CD006867",
+    "pmid": "17943922",
+    "doi": "10.1002/14651858.CD006867",
+    "year": 2007,
+    "group": "Cochrane Schizophrenia Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "interests": "Les trois auteurs déclarent ne pas avoir de conflit d'intérêts connu.",
+    "bias": "Trois petits essais courts totalisant 250 participants, avec attritions (~10–20 %) et absence de données sur les critères cliniques globaux à long terme. Revue ancienne non actualisée depuis 2007.",
+    "certainty": "Aucune preuve d'efficacité supérieure aux antipsychotiques ; comparé à la chlorpromazine, le brahmyadiyoga augmente le risque de non-amélioration (RR 1,82 ; IC 95 % 1,11–2,98) et les nausées/vomissements (RR 20,45 ; NNH 2).",
+    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "CD007535",
+    "pmid": "34085287",
+    "doi": "10.1002/14651858.CD007535.pub4",
+    "year": 2021,
+    "group": "Cochrane Gynaecology and Fertility Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "interests": "Les quatre auteurs déclarent ne pas avoir de conflit d'intérêts connu.",
+    "bias": "Huit ECR (609 femmes). Aucun essai ne rapporte le critère principal de taux de naissances vivantes ; données de sécurité quasi absentes (1 étude). Biais géographiques et méthodologiques à vérifier.",
+    "certainty": "Certitude très faible à faible sur la pharmacopée chinoise dans l'hypofertilité liée au SOPK.",
+    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 27731904). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
   },
   {
     "id": "CD007587",
@@ -349,6 +427,19 @@
     "certainty": "Aucune estimation face aux soins usuels, à l’absence de traitement ou à une liste d’attente en mai 2013. L’essai de Trowell comparait deux interventions actives et a été exclu pour ce motif.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "CD008578",
+    "pmid": "25887348",
+    "doi": "10.1002/14651858.CD008578.pub3",
+    "year": 2015,
+    "group": "Cochrane Acute Respiratory Infections Group",
+    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "interests": "Les cinq auteurs déclarent ne pas avoir de conflit d'intérêts.",
+    "bias": "Aucun essai inclus : 104 études sur 108 identifiées comme prétendument randomisées ont été exclues faute de randomisation authentique (allocation séquentielle, absence d'aveugle et de dissimulation).",
+    "certainty": "Aucune preuve pour ou contre l'efficacité ou la sécurité des plantes médicinales chinoises dans les oreillons (0 essai admissible).",
+    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 22972124). Statut actuel à confirmer auprès de l’éditeur.",
+    "checked": "2026-12-21"
   },
   {
     "id": "CD008704",

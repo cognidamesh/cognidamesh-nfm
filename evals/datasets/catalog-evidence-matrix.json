@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 44,
-    "fiches": 35,
+    "perLanguage": 56,
+    "fiches": 47,
     "dossiers": 3,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
     "preuves-limitees-ou-contradictoires": 10,
-    "absence-de-preuve-efficacite-specifique": 9,
-    "refute-ou-risque-majeur": 14,
+    "absence-de-preuve-efficacite-specifique": 11,
+    "refute-ou-risque-majeur": 24,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -62,6 +62,19 @@
     "cognidamesh-nfm-perinatal-check"
   ],
   "practices": [
+    {
+      "slug": "access-bars",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Access Bars (Access Consciousness)",
+      "titleEn": "Access Bars (Access Consciousness)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/access-bars/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/access-bars/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/access-bars/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/access-bars/index.md",
+      "order": 43,
+      "nofakemedUrl": null
+    },
     {
       "slug": "acupuncture",
       "category": "pratiques-manuelles-physiques",
@@ -115,6 +128,19 @@
       "nofakemedUrl": "https://nofakemed.fr/auriculotherapie/"
     },
     {
+      "slug": "ayurveda",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Ayurvéda (médecine ayurvédique)",
+      "titleEn": "Ayurveda (Ayurvedic Medicine)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/ayurveda/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/ayurveda/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/ayurveda/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/ayurveda/index.md",
+      "order": 39,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "beljanski",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -126,6 +152,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/beljanski/index.md",
       "order": 17,
       "nofakemedUrl": "https://nofakemed.fr/beljanski/"
+    },
+    {
+      "slug": "chamanisme-neochamanisme",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Chamanisme et néochamanisme thérapeutique (ayahuasca, kambo)",
+      "titleEn": "Therapeutic Shamanism and Neoshamanism (Ayahuasca, Kambo)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/chamanisme-neochamanisme/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/chamanisme-neochamanisme/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/chamanisme-neochamanisme/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chamanisme-neochamanisme/index.md",
+      "order": 45,
+      "nofakemedUrl": null
     },
     {
       "slug": "chiropraxie",
@@ -164,6 +203,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/decodage-biologique/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/decodage-biologique/index.md",
       "order": 28,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "eft",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "EFT — Emotional Freedom Techniques (psychologie énergétique)",
+      "titleEn": "EFT — Emotional Freedom Techniques (Energy Psychology)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/eft/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/eft/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/eft/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/eft/index.md",
+      "order": 46,
       "nofakemedUrl": null
     },
     {
@@ -284,6 +336,32 @@
       "nofakemedUrl": "https://nofakemed.fr/iridologie/"
     },
     {
+      "slug": "jeune-therapeutique-crudivorisme",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Jeûne thérapeutique, « détox », crudivorisme et régimes anti-cancer",
+      "titleEn": "Therapeutic Fasting, Detox Diets, Raw-Foodism, and Anti-Cancer Diets",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/jeune-therapeutique-crudivorisme/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/jeune-therapeutique-crudivorisme/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/jeune-therapeutique-crudivorisme/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/jeune-therapeutique-crudivorisme/index.md",
+      "order": 37,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "kinesiologie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Kinésiologie appliquée et éducative (Brain Gym)",
+      "titleEn": "Applied and Educational Kinesiology (Brain Gym)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/kinesiologie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/kinesiologie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/kinesiologie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/kinesiologie/index.md",
+      "order": 47,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "lithotherapie",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -295,6 +373,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/lithotherapie/index.md",
       "order": 14,
       "nofakemedUrl": "https://nofakemed.fr/argumentaire-lithotherapie/"
+    },
+    {
+      "slug": "magnetisme-coupeurs-de-feu",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Magnétisme thérapeutique, guérisseurs et coupeurs de feu",
+      "titleEn": "Magnetic Healing, Faith Healers, and Fire-Cutters",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/magnetisme-coupeurs-de-feu/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/magnetisme-coupeurs-de-feu/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/magnetisme-coupeurs-de-feu/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/magnetisme-coupeurs-de-feu/index.md",
+      "order": 42,
+      "nofakemedUrl": null
     },
     {
       "slug": "medecine-anthroposophique",
@@ -320,6 +411,32 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-integrative/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-integrative/index.md",
       "order": 30,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "medecine-quantique",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Médecine quantique, bioénergie et biorésonance",
+      "titleEn": "Quantum Medicine, Bioenergy, and Bioresonance",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-quantique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-quantique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-quantique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-quantique/index.md",
+      "order": 40,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "medecine-traditionnelle-chinoise",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Médecine traditionnelle chinoise (hors acupuncture seule)",
+      "titleEn": "Traditional Chinese Medicine (Beyond Acupuncture Alone)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-traditionnelle-chinoise/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-traditionnelle-chinoise/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-traditionnelle-chinoise/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-traditionnelle-chinoise/index.md",
+      "order": 38,
       "nofakemedUrl": null
     },
     {
@@ -360,6 +477,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/microkinesitherapie/index.md",
       "order": 6,
       "nofakemedUrl": "https://nofakemed.fr/microkinesitherapie/"
+    },
+    {
+      "slug": "mms-dioxyde-de-chlore",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Dioxyde de chlore et MMS (Miracle Mineral Solution)",
+      "titleEn": "Chlorine Dioxide and MMS (Miracle Mineral Solution)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/mms-dioxyde-de-chlore/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/mms-dioxyde-de-chlore/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/mms-dioxyde-de-chlore/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/mms-dioxyde-de-chlore/index.md",
+      "order": 36,
+      "nofakemedUrl": null
     },
     {
       "slug": "naturopathie",
@@ -412,6 +542,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/plasma-de-quinton/index.md",
       "order": 18,
       "nofakemedUrl": "https://nofakemed.fr/plasma-de-quinton/"
+    },
+    {
+      "slug": "programmation-neuro-linguistique",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Programmation neuro-linguistique (PNL) thérapeutique",
+      "titleEn": "Therapeutic Neuro-Linguistic Programming (NLP)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/programmation-neuro-linguistique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/programmation-neuro-linguistique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/programmation-neuro-linguistique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/programmation-neuro-linguistique/index.md",
+      "order": 44,
+      "nofakemedUrl": null
     },
     {
       "slug": "psychanalyse",
@@ -503,6 +646,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/urinotherapie/index.md",
       "order": 26,
       "nofakemedUrl": "https://nofakemed.fr/urinotherapie/"
+    },
+    {
+      "slug": "ventouses-hijama",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Ventouses, hijama et cupping",
+      "titleEn": "Cupping Therapy and Hijama",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/ventouses-hijama/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/ventouses-hijama/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/ventouses-hijama/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/ventouses-hijama/index.md",
+      "order": 41,
+      "nofakemedUrl": null
     },
     {
       "slug": "yoga",

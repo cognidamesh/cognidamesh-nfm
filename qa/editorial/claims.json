@@ -9,7 +9,8 @@
       "fiches/beljanski",
       "fiches/homeopathie",
       "fiches/naturopathie",
-      "fiches/reiki"
+      "fiches/reiki",
+      "fiches/jeune-therapeutique-crudivorisme"
     ],
     "population": "Personnes atteintes de cancers curables",
     "intervention": "Recours déclaré à une approche complémentaire chez 258 personnes",
@@ -659,6 +660,1336 @@
     "en": [
       "composted",
       "confound"
+    ]
+  },
+  {
+    "source": "https://centres-antipoison.net/solution-minerale-miracle",
+    "locator": "Comité de coordination de toxicovigilance (CCTV), mars 2010, pp. 1-6",
+    "pages": [
+      "fiches/mms-dioxyde-de-chlore"
+    ],
+    "population": "Expositions humaines enregistrées dans les bases françaises SICAP et CIGUE",
+    "intervention": "Ingestion de chlorite de sodium (MMS commercialisé à 28 % activé par acide citrique à 10 %)",
+    "comparator": "Aucun, recueil rétrospectif de toxicovigilance",
+    "outcome": "Cas d'exposition et imputabilité toxicologique",
+    "duration": "1995 à janvier 2010",
+    "result": "35 dossiers retenus après dédoublonnage (sur 38), dont 3 cas suspects de MMS et 1 cas d'imputabilité plausible I2.",
+    "limitations": "Déclarations rétrospectives de centres antipoison ne mesurant pas la prévalence réelle en population.",
+    "values": [
+      "28",
+      "10",
+      "35",
+      "38",
+      "3"
+    ],
+    "fr": [
+      "chlorite de sodium",
+      "dédoublonnage|doublons",
+      "imputabilité"
+    ],
+    "en": [
+      "sodium chlorite",
+      "deduplicated|duplicates",
+      "causality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32948394/",
+    "locator": "Zhen et Hakmeh, Am J Emerg Med, 2021, résumé",
+    "pages": [
+      "fiches/mms-dioxyde-de-chlore"
+    ],
+    "population": "Un garçon de 9 ans (et son frère)",
+    "intervention": "Ingestion accidentelle de chlorite de sodium non dilué à 22,4 % (MMS)",
+    "comparator": "Aucun, observation clinique",
+    "outcome": "Saturation en oxygène, méthémoglobinémie, hémolyse et fonction rénale",
+    "duration": "Hospitalisation aiguë",
+    "result": "SpO2 à 71 % malgré 15 L/min d'oxygène, méthémoglobinémie, hémolyse transfusée et insuffisance rénale aiguë dialysée.",
+    "limitations": "Rapport de cas clinique ne permettant pas d'estimer une fréquence d'incidence.",
+    "values": [
+      "9",
+      "22.4",
+      "71",
+      "15"
+    ],
+    "fr": [
+      "méthémoglobinémie",
+      "hémolyse",
+      "dialyse|épuration"
+    ],
+    "en": [
+      "methemoglobinemia",
+      "hemolysis",
+      "dialysis|renal replacement"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40414916/",
+    "locator": "Dudek-Wicher et coll., Sci Rep, 2025, résumé",
+    "pages": [
+      "fiches/mms-dioxyde-de-chlore"
+    ],
+    "population": "Biofilms bactériens, fibroblastes eucaryotes in vitro et larves de Galleria mellonella",
+    "intervention": "Chlorite de sodium acidifié (générateur de dioxyde de chlore)",
+    "comparator": "Polyhexaméthylène biguanide et témoins",
+    "outcome": "Activité antibiofilm et cytotoxicité dose-dépendante",
+    "duration": "Essais aigus in vitro et in vivo",
+    "result": "Activité dès 29,92 ppm et éradication de L. rhamnosus sous 957,5 ppm, avec cytotoxicité parallèle sur fibroblastes et larves.",
+    "limitations": "Modèles précliniques in vitro et invertébrés, non directement quantitatifs chez l'humain.",
+    "values": [
+      "29.92",
+      "957.5"
+    ],
+    "fr": [
+      "fibroblastes",
+      "cytotoxicité"
+    ],
+    "en": [
+      "fibroblasts",
+      "cytotoxicity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36555303/",
+    "locator": "Andrés et coll., Int J Mol Sci, 2022, résumé",
+    "pages": [
+      "fiches/mms-dioxyde-de-chlore"
+    ],
+    "population": "Norme sanitaire d'eau potable et réactivité biomoléculaire",
+    "intervention": "Dioxyde de chlore (ClO2)",
+    "comparator": "Seuil réglementaire américain EPA",
+    "outcome": "Plafond de concentration admissible dans l'eau potable",
+    "duration": "Norme réglementaire",
+    "result": "Concentration maximale fixée à 0,8 ppm dans l'eau potable par l'EPA.",
+    "limitations": "Revue mécanistique ; ce seuil environnemental ne valide aucun usage médical interne.",
+    "values": [
+      "0.8"
+    ],
+    "fr": [
+      "eau potable",
+      "EPA"
+    ],
+    "en": [
+      "drinking water",
+      "EPA"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37375570/",
+    "locator": "Ferro et coll., Nutrients, 2023, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "Personnes atteintes de cancer sous chimiothérapie (9 études dont 5 ECR sur 283 notices)",
+    "intervention": "Protocoles de jeûne thérapeutique",
+    "comparator": "Alimentation conventionnelle ou absence de jeûne",
+    "outcome": "Effets indésirables globaux et neutropénie",
+    "duration": "Cycles de chimiothérapie",
+    "result": "Pas de différence significative sur les effets indésirables (RR 1,10 ; IC 95 % 0,77–1,59) ni la neutropénie (RR 1,33 ; IC 95 % 0,90–1,97).",
+    "limitations": "Nombre restreint d'essais et hétérogénéité des schémas de jeûne.",
+    "values": [
+      "9",
+      "5",
+      "283",
+      "1.10",
+      "0.77",
+      "1.59",
+      "1.33",
+      "0.90",
+      "1.97"
+    ],
+    "fr": [
+      "chimiothérapie",
+      "neutropénie"
+    ],
+    "en": [
+      "chemotherapy",
+      "neutropenia"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40970988/",
+    "locator": "Maes et coll., Support Care Cancer, 2025, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "354 patients atteints de cancer (dont 258 cancers du sein) dans 9 études sur 1 725 notices",
+    "intervention": "Jeûne intermittent pendant chimiothérapie ou thérapie ciblée",
+    "comparator": "Alimentation habituelle ou témoins",
+    "outcome": "Efficacité des traitements anticancéreux et toxicités",
+    "duration": "Revue de 1990 à mars 2025",
+    "result": "Aucun impact démontré sur l'efficacité des traitements ni sur les toxicités de la chimiothérapie.",
+    "limitations": "Échantillons réduits et prédominance du cancer du sein limitant la généralisation.",
+    "values": [
+      "354",
+      "258",
+      "9",
+      "1725"
+    ],
+    "fr": [
+      "jeûne intermittent",
+      "aucun impact"
+    ],
+    "en": [
+      "intermittent fasting",
+      "no impact"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36441383/",
+    "locator": "Drexler et coll., Qual Life Res, 2023, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "379 patients atteints de cancer dans 8 études (9 publications sur 3 983 notices)",
+    "intervention": "Jeûne court péri-chimiothérapie (24 à 140 h avant, jusqu'à 56 h après)",
+    "comparator": "Absence de jeûne",
+    "outcome": "Qualité de vie et toxicités",
+    "duration": "Période péri-thérapeutique",
+    "result": "Aucun bénéfice sur la qualité de vie ni preuve de réduction des toxicités ; jeûne non indiqué vu la perte de poids.",
+    "limitations": "Qualité faible à modérée et puissance statistique insuffisante des études incluses.",
+    "values": [
+      "379",
+      "8",
+      "9",
+      "3983",
+      "24",
+      "140",
+      "56"
+    ],
+    "fr": [
+      "qualité de vie",
+      "perte de poids"
+    ],
+    "en": [
+      "quality of life",
+      "weight loss"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35565694/",
+    "locator": "Abraham et coll., Nutrients, 2022, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "16 crudivores stricts comparés à 32 végans et 27 omnivores",
+    "intervention": "Régime crudivore strict au long cours (durée moyenne 11,6 ans)",
+    "comparator": "Régimes végan et omnivore",
+    "outcome": "Vitamine B12 sérique et homocystéine",
+    "duration": "Observation transversale (moyenne 11,6 ans)",
+    "result": "Médiane de B12 à 152 ng/L sans supplémentation (n=7) contre 399 ng/L avec (n=9) ; 50 % avec homocystéine > 12 µmol/L.",
+    "limitations": "Effectif restreint et plan transversal sans mesure longitudinale.",
+    "values": [
+      "16",
+      "32",
+      "27",
+      "11.6",
+      "152",
+      "399",
+      "50",
+      "12"
+    ],
+    "fr": [
+      "vitamine B12",
+      "homocystéine"
+    ],
+    "en": [
+      "vitamin B12",
+      "homocysteine"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15795346/",
+    "locator": "Fontana et coll., Arch Intern Med, 2005, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "18 volontaires crudivores stricts et témoins appariés",
+    "intervention": "Régime végétarien crudivore strict (durée moyenne 3,6 ans)",
+    "comparator": "Témoins appariés en alimentation américaine standard",
+    "outcome": "IMC et densité minérale osseuse (rachis lombaire et hanche)",
+    "duration": "Moyenne 3,6 ans",
+    "result": "IMC de 20,5 contre 25,4 ; densité minérale osseuse du rachis et de la hanche significativement inférieure (p < 0,001).",
+    "limitations": "Étude transversale de petit effectif ne mesurant pas directement les fractures.",
+    "values": [
+      "18",
+      "3.6",
+      "20.5",
+      "25.4"
+    ],
+    "fr": [
+      "densité minérale osseuse|masse osseuse",
+      "rachis|hanche"
+    ],
+    "en": [
+      "bone mineral density|bone mass",
+      "lumbar spine|hip"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10436305/",
+    "locator": "Koebnick et coll., Ann Nutr Metab, 1999, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "513 adeptes du crudivorisme au long cours (216 hommes et 297 femmes)",
+    "intervention": "Régime crudivore (70 à 100 % d'aliments crus, durée moyenne 3,7 ans)",
+    "comparator": "Comparaison selon la proportion de cru",
+    "outcome": "Perte de poids, maigreur (IMC < 18,5) et aménorrhée (< 45 ans)",
+    "duration": "Moyenne 3,7 ans",
+    "result": "Perte moyenne de 9,9 kg (H) et 12 kg (F) ; IMC < 18,5 chez 14,7 % (H) et 25,0 % (F) ; aménorrhée chez environ 30 % des femmes < 45 ans.",
+    "limitations": "Données déclaratives transversales par questionnaire.",
+    "values": [
+      "513",
+      "3.7",
+      "9.9",
+      "12",
+      "18.5",
+      "14.7",
+      "25.0",
+      "30",
+      "45"
+    ],
+    "fr": [
+      "aménorrhée",
+      "maigreur|insuffisance pondérale"
+    ],
+    "en": [
+      "amenorrhea",
+      "underweight"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11146329/",
+    "locator": "Donaldson, Ann Nutr Metab, 2000, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "49 personnes suivant le régime végétalien cru Hallelujah depuis au moins 2 ans",
+    "intervention": "Régime végétalien essentiellement cru sans supplémentation systématique",
+    "comparator": "Seuils biologiques de référence",
+    "outcome": "Cobalamine sérique et acide méthylmalonique (MMA) urinaire",
+    "duration": "Au moins 2 ans de régime",
+    "result": "76 % avaient une B12 sérique < 221 pmol/L et 47 % un MMA urinaire anormal (>= 4,0 µg/mg créatinine).",
+    "limitations": "Échantillon de volontaires recrutés lors d'un rassemblement, sans groupe témoin externe.",
+    "values": [
+      "49",
+      "76",
+      "221",
+      "47",
+      "4.0"
+    ],
+    "fr": [
+      "acide méthylmalonique|MMA",
+      "carence|déficit"
+    ],
+    "en": [
+      "methylmalonic acid|MMA",
+      "deficiency"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28922780/",
+    "locator": "Johnson et coll., JNCI, 2018, résumé",
+    "pages": [
+      "fiches/jeune-therapeutique-crudivorisme"
+    ],
+    "population": "Patients atteints de cancers non métastatiques (280 en médecine alternative exclusive appariés 2:1 à 560 témoins)",
+    "intervention": "Recours exclusif aux médecines alternatives sans traitement conventionnel",
+    "comparator": "Traitement anticancéreux conventionnel",
+    "outcome": "Risque instantané de décès",
+    "duration": "Suivi de survie du registre",
+    "result": "Mortalité significativement plus élevée (HR 2,50 ; IC 95 % 1,88–3,27).",
+    "limitations": "Étude observationnelle sur registre exposée à d'éventuels facteurs confondants non mesurés.",
+    "values": [
+      "280",
+      "560",
+      "2.50",
+      "1.88",
+      "3.27"
+    ],
+    "fr": [
+      "mortalité",
+      "substitution|exclusif"
+    ],
+    "en": [
+      "mortality|death",
+      "sole|alternative"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29323538/",
+    "locator": "Wang et coll., Expert Rev Gastroenterol Hepatol, 2018, résumé",
+    "pages": [
+      "fiches/medecine-traditionnelle-chinoise"
+    ],
+    "population": "625 articles inclus sur 21 027 notices portant sur les atteintes hépatiques médicamenteuses",
+    "intervention": "Préparations de médecine traditionnelle chinoise",
+    "comparator": "Ensemble des atteintes hépatiques d'origine médicamenteuse (DILI)",
+    "outcome": "Part de la MTC dans les DILI, greffes hépatiques et mortalité",
+    "duration": "Méta-analyse de séries publiées",
+    "result": "25,71 % des cas poolés de DILI, avec 2,18 % (7/321) de greffes hépatiques et 4,67 % (15/321) de mortalité.",
+    "limitations": "Hétérogénéité des séries rétrospectives incluses et biais de notification selon les pays.",
+    "values": [
+      "625",
+      "21027",
+      "25.71",
+      "2.18",
+      "7",
+      "321",
+      "4.67",
+      "15"
+    ],
+    "fr": [
+      "hépatotoxicité|atteintes hépatiques",
+      "mortalité"
+    ],
+    "en": [
+      "hepatotoxicity|liver injury",
+      "mortality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29085558/",
+    "locator": "Melchart et coll., World J Hepatol, 2017, résumé",
+    "pages": [
+      "fiches/medecine-traditionnelle-chinoise"
+    ],
+    "population": "21 470 patients sans hépatopathie préalable traités par herbes de MTC en hôpital allemand",
+    "intervention": "Pharmacopée de médecine traditionnelle chinoise",
+    "comparator": "Suivi biologique avant/après traitement et échelle RUCAM",
+    "outcome": "Élévation des transaminases (ALT >= 5 x LSN)",
+    "duration": "1994 à 2015",
+    "result": "26 patients (0,12 %) ont présenté une ALT >= 5 x LSN, avec imputabilité RUCAM probable (8) ou possible (16).",
+    "limitations": "Étude monocentrique dont les auteurs sont affiliés à l'hôpital de MTC étudié.",
+    "values": [
+      "21470",
+      "26",
+      "0.12",
+      "8",
+      "16"
+    ],
+    "fr": [
+      "transaminases|ALT",
+      "RUCAM"
+    ],
+    "en": [
+      "ALT",
+      "RUCAM"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9551280/",
+    "locator": "Vickers et coll., Control Clin Trials, 1998, résumé",
+    "pages": [
+      "fiches/medecine-traditionnelle-chinoise"
+    ],
+    "population": "405 essais hors acupuncture (sur 1 100 résumés) et 252 essais d'acupuncture (sur 1 085)",
+    "intervention": "Essais cliniques publiés en Chine, Taïwan, Japon et Russie/URSS",
+    "comparator": "Essais publiés en Angleterre",
+    "outcome": "Proportion d'essais rapportant un résultat favorable",
+    "duration": "1966 à juin 1995",
+    "result": "99 % d'essais favorables en Chine hors acupuncture contre 75 % en Angleterre ; 100 % pour l'acupuncture en Asie de l'Est.",
+    "limitations": "Analyse basée sur les résumés indexés sur Medline entre 1966 et 1995.",
+    "values": [
+      "405",
+      "252",
+      "99",
+      "75",
+      "100"
+    ],
+    "fr": [
+      "biais de publication|positifs",
+      "Chine"
+    ],
+    "en": [
+      "publication bias|positive",
+      "China"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19573242/",
+    "locator": "Wu et coll., Trials, 2009, résumé",
+    "pages": [
+      "fiches/medecine-traditionnelle-chinoise"
+    ],
+    "population": "2 235 auteurs interrogés issus de 3 137 apparents ECR (dont 1 685 sur la MTC) publiés en Chine",
+    "intervention": "Entretiens méthodologiques sur le processus de randomisation",
+    "comparator": "Critères standards d'allocation aléatoire",
+    "outcome": "Proportion d'essais authentiquement randomisés",
+    "duration": "Publications 1994 à juin 2005",
+    "result": "Seuls 207 essais sur 2 235 (6,8 % ; IC 95 % 5,9–7,7 %) respectaient une randomisation authentique.",
+    "limitations": "Concerne des revues chinoises indexées dans CNKI sur la période 1994–2005.",
+    "values": [
+      "2235",
+      "3137",
+      "1685",
+      "207",
+      "6.8",
+      "5.9",
+      "7.7"
+    ],
+    "fr": [
+      "randomisation",
+      "authentique"
+    ],
+    "en": [
+      "randomization|randomisation",
+      "authentic"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37158339/",
+    "locator": "Coyle et coll., Cochrane Database Syst Rev CD003928.pub4, 2023, résumé",
+    "pages": [
+      "fiches/medecine-traditionnelle-chinoise"
+    ],
+    "population": "Femmes enceintes avec présentation fœtale par le siège (13 études, 2 181 femmes)",
+    "intervention": "Moxibustion (point BL67) ajoutée aux soins usuels",
+    "comparator": "Soins usuels seuls",
+    "outcome": "Présentation non céphalique à la naissance et taux de césarienne",
+    "duration": "Fin de grossesse et accouchement",
+    "result": "Moins de présentations non céphaliques (RR 0,87 ; IC 95 % 0,78–0,99 ; 7 essais, 1 152 femmes), mais pas d'effet net sur les césariennes (RR 0,94 ; IC 95 % 0,83–1,05).",
+    "limitations": "Aveugle difficile hors bras simulé, événements indésirables mal rapportés et conflits d'intérêts déclarés d'autrices.",
+    "values": [
+      "13",
+      "2181",
+      "0.87",
+      "0.78",
+      "0.99",
+      "1152",
+      "0.94",
+      "0.83",
+      "1.05"
+    ],
+    "fr": [
+      "moxibustion",
+      "césarienne"
+    ],
+    "en": [
+      "moxibustion",
+      "caesarean|cesarean"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15598918/",
+    "locator": "Saper et coll., JAMA, 2004, résumé",
+    "pages": [
+      "fiches/ayurveda"
+    ],
+    "population": "70 produits ayurvédiques fabriqués en Asie du Sud et vendus à Boston",
+    "intervention": "Analyse par spectrométrie de fluorescence X",
+    "comparator": "Limites réglementaires d'apport journalier (USP / EPA)",
+    "outcome": "Prévalence et teneur en plomb, mercure et arsenic",
+    "duration": "Achats avril à octobre 2003",
+    "result": "14 produits sur 70 (20 % ; IC 95 % 11–31 %) contenaient des concentrations toxiques (médiane plomb 40 µg/g, mercure 20 225 µg/g, arsenic 430 µg/g).",
+    "limitations": "Échantillon géographique localisé à la région de Boston.",
+    "values": [
+      "70",
+      "14",
+      "20",
+      "11",
+      "31",
+      "40",
+      "20225",
+      "430"
+    ],
+    "fr": [
+      "métaux lourds",
+      "plomb|mercure|arsenic"
+    ],
+    "en": [
+      "heavy metals",
+      "lead|mercury|arsenic"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18728265/",
+    "locator": "Saper et coll., JAMA, 2008 (erratum vérifié 300[14]:1652), résumé",
+    "pages": [
+      "fiches/ayurveda"
+    ],
+    "population": "193 médicaments ayurvédiques reçus sur 230 commandés sur Internet",
+    "intervention": "Dosage des métaux lourds selon origine (États-Unis vs Inde) et statut rasa shastra",
+    "comparator": "Normes journalières acceptables",
+    "outcome": "Prévalence de métaux lourds détectables",
+    "duration": "Achats août à octobre 2005",
+    "result": "20,7 % (IC 95 % 15,2–27,1 %) contenaient plomb, mercure ou arsenic (rasa shastra 40,6 % contre 17,1 %, p=0,007 ; 75 % revendiquaient les GMP).",
+    "limitations": "Achats sur 25 sites anglophones en 2005 ; erratum textuel ultérieur n'affectant pas les résultats.",
+    "values": [
+      "193",
+      "230",
+      "20.7",
+      "15.2",
+      "27.1",
+      "40.6",
+      "17.1",
+      "75"
+    ],
+    "fr": [
+      "rasa shastra",
+      "métaux lourds"
+    ],
+    "en": [
+      "rasa shastra",
+      "heavy metals"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37756041/",
+    "locator": "Philips et coll., Hepatol Commun, 2023, résumé",
+    "pages": [
+      "fiches/ayurveda"
+    ],
+    "population": "23 patients avec atteinte hépatique sous ashwagandha dont 8 sous formulation mono-ingrédient sans adultérant",
+    "intervention": "Prise de Withania somnifera (ashwagandha) seule",
+    "comparator": "Aucune, série multicentrique indienne",
+    "outcome": "Hépatite cholestatique, défaillance hépatique aiguë sur chronique (ACLF) et mortalité",
+    "duration": "Janvier 2019 à décembre 2022",
+    "result": "Sur 8 cas mono-ingrédient, 5 avaient une maladie hépatique chronique préalable et 3 ont développé une ACLF mortelle.",
+    "limitations": "Série rétrospective hospitalière ne permettant pas d'estimer le risque absolu par consommateur.",
+    "values": [
+      "23",
+      "8",
+      "5",
+      "3"
+    ],
+    "fr": [
+      "ashwagandha",
+      "hépatotoxicité|ACLF"
+    ],
+    "en": [
+      "ashwagandha",
+      "liver injury|ACLF"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17943922/",
+    "locator": "Agarwal et coll., Cochrane Database Syst Rev CD006867, 2007, résumé",
+    "pages": [
+      "fiches/ayurveda"
+    ],
+    "population": "250 personnes atteintes de schizophrénie dans 3 petits essais courts",
+    "intervention": "Préparation ayurvédique brahmyadiyoga ou mélange de plantes",
+    "comparator": "Chlorpromazine ou placebo",
+    "outcome": "Non-amélioration de l'état mental et nausées/vomissements",
+    "duration": "Essais à court terme",
+    "result": "Face à la chlorpromazine (n=45), risque accru de non-amélioration (RR 1,82 ; IC 95 % 1,11–2,98) et nausées/vomissements (RR 20,45 ; NNH 2).",
+    "limitations": "Effectifs réduits, suivi court et revue non actualisée depuis 2007.",
+    "values": [
+      "250",
+      "3",
+      "45",
+      "1.82",
+      "1.11",
+      "2.98",
+      "20.45",
+      "2"
+    ],
+    "fr": [
+      "chlorpromazine",
+      "nausées|vomissements"
+    ],
+    "en": [
+      "chlorpromazine",
+      "nausea|vomiting"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9066509/",
+    "locator": "Schöni et coll., Int Arch Allergy Immunol, 1997, résumé",
+    "pages": [
+      "fiches/medecine-quantique"
+    ],
+    "population": "32 enfants hospitalisés (1,5 à 16,8 ans) pour dermatite atopique persistante",
+    "intervention": "Thérapie par biorésonance (BIT) en plus des soins hospitaliers",
+    "comparator": "Procédure simulée (placebo) en double aveugle",
+    "outcome": "Scores cutanés, prurit, sommeil et marqueurs allergiques",
+    "duration": "4 à 6 semaines d'hospitalisation et suivi à 1 an",
+    "result": "Aucun effet additif mesurable de la biorésonance par rapport au simulacre.",
+    "limitations": "Effectif modeste (32 enfants) avec amélioration spontanée importante due au séjour en altitude.",
+    "values": [
+      "32",
+      "1.5",
+      "16.8",
+      "4",
+      "6"
+    ],
+    "fr": [
+      "biorésonance",
+      "double aveugle"
+    ],
+    "en": [
+      "bioresonance",
+      "double-blind"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40441767/",
+    "locator": "Jia et coll., BMJ Open, 2025, résumé",
+    "pages": [
+      "fiches/ventouses-hijama"
+    ],
+    "population": "Patients souffrant de douleurs musculo-squelettiques chroniques (ECR inclus jusqu'à décembre 2024)",
+    "intervention": "Thérapie par ventouses",
+    "comparator": "Groupes témoins variés",
+    "outcome": "Intensité douloureuse, incapacité fonctionnelle et santé mentale",
+    "duration": "Effets immédiats",
+    "result": "Réduction immédiate de la douleur (SMD -1,17 ; I2=94 %), mais aucun effet sur l'incapacité (SMD -0,24 ; p=0,51 ; I2=93 %) ni la santé mentale (SMD 0,08 ; p=0,46).",
+    "limitations": "Hétérogénéité extrême (93–94 %) et limites d'aveugle des essais primaires.",
+    "values": [
+      "-1.17",
+      "94",
+      "-0.24",
+      "0.51",
+      "93",
+      "0.08",
+      "0.46"
+    ],
+    "fr": [
+      "incapacité fonctionnelle",
+      "hétérogénéité"
+    ],
+    "en": [
+      "functional disability",
+      "heterogeneity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38184285/",
+    "locator": "Zhang et coll., Complement Ther Med, 2024, résumé",
+    "pages": [
+      "fiches/ventouses-hijama"
+    ],
+    "population": "921 adultes souffrant de lombalgie dans 11 essais randomisés",
+    "intervention": "Ventouses sèches ou humides",
+    "comparator": "Médicaments, soins usuels ou autres comparateurs",
+    "outcome": "Douleur lombaire à 2–8 semaines, 1 mois et 3–6 mois",
+    "duration": "Jusqu'à 3–6 mois",
+    "result": "Pas d'amélioration continue à 1 mois (p=0,85) ni à 3–6 mois (p=0,11) ; aucun effet sur la lombalgie chronique non spécifique (p=0,78).",
+    "limitations": "Forte hétérogénéité en sous-groupes (I2 > 50 %) et absence fréquente d'aveugle.",
+    "values": [
+      "921",
+      "11",
+      "0.85",
+      "0.11",
+      "0.78"
+    ],
+    "fr": [
+      "lombalgie",
+      "aucun effet|pas d'amélioration"
+    ],
+    "en": [
+      "low back pain",
+      "no continuous|did not reduce"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34447502/",
+    "locator": "Heiza et coll., Int J Prev Med, 2021, résumé",
+    "pages": [
+      "fiches/ventouses-hijama"
+    ],
+    "population": "150 cas VHC positifs et 300 témoins négatifs (gouvernorat de Damiette, Égypte)",
+    "intervention": "Pratiques communautaires invasives incluant ventouses/scarifications, acupuncture et tatouage",
+    "comparator": "Absence d'exposition à ces pratiques",
+    "outcome": "Risque d'infection par le virus de l'hépatite C (VHC)",
+    "duration": "Étude cas-témoins nichée",
+    "result": "Association avec un risque accru de 1,6 à 3,6 fois d'infection par le VHC.",
+    "limitations": "Estimation groupée englobant plusieurs pratiques communautaires non sécurisées et contexte égyptien à forte endémicité.",
+    "values": [
+      "150",
+      "300",
+      "1.6",
+      "3.6"
+    ],
+    "fr": [
+      "hépatite C|VHC",
+      "scarifications|ventouses"
+    ],
+    "en": [
+      "hepatitis C|HCV",
+      "cupping"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9533499/",
+    "locator": "Rosa et coll., JAMA, 1998, résumé",
+    "pages": [
+      "fiches/magnetisme-coupeurs-de-feu"
+    ],
+    "population": "21 praticiens expérimentés du Therapeutic Touch (1 à 27 ans d'expérience)",
+    "intervention": "Détection en simple aveugle de la main cachée de l'expérimentatrice au-dessus de leur main droite ou gauche",
+    "comparator": "Hasard théorique à 50 % (tirage à pile ou face)",
+    "outcome": "Proportion d'identifications correctes sur 280 essais",
+    "duration": "Protocole expérimental ponctuel (10 à 20 essais par praticien)",
+    "result": "123 identifications correctes sur 280 (44 %), sans corrélation significative avec l'ancienneté (r = 0,23).",
+    "limitations": "Porte sur le Therapeutic Touch non-contact plutôt que sur des guérisseurs français en radiothérapie.",
+    "values": [
+      "21",
+      "280",
+      "123",
+      "44",
+      "50",
+      "0.23"
+    ],
+    "fr": [
+      "44 %",
+      "hasard|chance"
+    ],
+    "en": [
+      "44%",
+      "random chance|chance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29113407/",
+    "locator": "Guy et coll., Oncotarget, 2017, résumé",
+    "pages": [
+      "fiches/magnetisme-coupeurs-de-feu"
+    ],
+    "population": "500 patients inclus sur 806 criblés (350 cancers du sein et 150 cancers de la prostate) en radiothérapie curative",
+    "intervention": "Consultation d'un guérisseur ou « coupeur de feu » pendant la radiothérapie",
+    "comparator": "Patients en radiothérapie ne consultant pas de guérisseur",
+    "outcome": "Tolérance subjective, douleur (EVA), consommation d'antalgiques et toxicités objectives (NTCAE v4.0)",
+    "duration": "Durée de la radiothérapie en 2015",
+    "result": "51,2 % (256/500) ont consulté un guérisseur (75,8 % bénévole) ; > 80 % ont ressenti un impact positif sans aucune différence objective sur la toxicité, la douleur ni les antalgiques.",
+    "limitations": "Étude rétrospective monocentrique sans randomisation ni groupe simulé.",
+    "values": [
+      "500",
+      "806",
+      "256",
+      "51.2",
+      "75.8",
+      "80"
+    ],
+    "fr": [
+      "radiothérapie",
+      "aucune différence|sans amélioration objective"
+    ],
+    "en": [
+      "radiation therapy|radiotherapy",
+      "no difference|without objective"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36166091/",
+    "locator": "Hauptmann et coll., J Cancer Res Clin Oncol, 2023, résumé",
+    "pages": [
+      "fiches/magnetisme-coupeurs-de-feu"
+    ],
+    "population": "1 375 patients atteints de cancer (principalement du sein) dans 21 publications sur 2 477 notices",
+    "intervention": "Thérapies bioénergétiques (Reiki, Therapeutic Touch, Healing Touch, Polarity Therapy)",
+    "comparator": "Groupes contrôles actifs (placebo, massage, relaxation) ou passifs",
+    "outcome": "Douleur, fatigue, anxiété, nausées et qualité de vie",
+    "duration": "Suivis à court et long terme",
+    "result": "Les études de haute qualité n'ont trouvé aucune différence face aux groupes contrôles, et aucune différence à long terme n'était détectable.",
+    "limitations": "Hétérogénéité des modalités regroupées et qualité méthodologique variable des essais inclus.",
+    "values": [
+      "1375",
+      "21",
+      "2477"
+    ],
+    "fr": [
+      "haute qualité",
+      "aucune différence"
+    ],
+    "en": [
+      "high study quality|high-quality",
+      "no difference"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36653226/",
+    "locator": "Herbreteau et coll., Ann Dermatol Venereol, 2023, résumé",
+    "pages": [
+      "fiches/magnetisme-coupeurs-de-feu"
+    ],
+    "population": "67 guérisseurs traditionnels (« rebouteux » / magnétiseurs) analysés en France métropolitaine sur 148 sollicités",
+    "intervention": "Enquête par questionnaire à 33 items sur leurs pratiques",
+    "comparator": "Aucun, enquête descriptive",
+    "outcome": "Modalités d'exercice et positionnement vis-à-vis de la médecine conventionnelle",
+    "duration": "Recueil transversal",
+    "result": "68,2 % se déclaraient magnétiseurs, 95,5 % imposaient les mains pour transmettre de l'énergie et 10,9 % jugeaient leur pratique plus efficace que la médecine conventionnelle.",
+    "limitations": "Échantillon de volontaires répondants (45,3 % des sollicités) pouvant différer de l'ensemble des praticiens.",
+    "values": [
+      "67",
+      "148",
+      "68.2",
+      "95.5",
+      "10.9"
+    ],
+    "fr": [
+      "magnétiseurs",
+      "plus efficace"
+    ],
+    "en": [
+      "magnetic healers",
+      "more effective"
+    ]
+  },
+  {
+    "source": "https://doi.org/10.9769/epj.2017.9.2.th",
+    "locator": "Hope, Energy Psychology, 2017, résumé",
+    "pages": [
+      "fiches/access-bars"
+    ],
+    "population": "7 adultes âgés de 25 à 68 ans présentant anxiété ou dépression légère à sévère",
+    "intervention": "Une séance unique d'Access Bars de 90 minutes",
+    "comparator": "Aucun groupe témoin ni simulation (mesures avant/après uniquement)",
+    "outcome": "Scores auto-rapportés (BAI, BDI-II, STAI-S, MTSD-S) et QEEG",
+    "duration": "Avant et immédiatement après 90 minutes",
+    "result": "Baisse avant/après des scores (BAI 23,3 à 3,6 ; BDI-II 22,3 à 3,9), ininterprétable faute de groupe contrôle et en présence d'un conflit d'intérêts direct de l'autrice.",
+    "limitations": "Effectif minuscule (N = 7), absence totale de contrôle ou d'aveugle, revue non indexée PubMed et autrice facilitatrice certifiée Access Consciousness.",
+    "values": [
+      "7",
+      "90",
+      "23.3",
+      "3.6",
+      "22.3",
+      "3.9"
+    ],
+    "fr": [
+      "aucun groupe témoin|sans groupe contrôle|non contrôlée",
+      "conflit d'intérêts|facilitatrice"
+    ],
+    "en": [
+      "uncontrolled|no control group",
+      "conflict of interest|facilitator"
+    ]
+  },
+  {
+    "source": "https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf",
+    "locator": "CNOM, mai 2025, Annexe 3 fiche 1 (Access Bars Consciousness)",
+    "pages": [
+      "fiches/access-bars"
+    ],
+    "population": "Offre commerciale en France recensée par le Conseil national de l'Ordre des médecins",
+    "intervention": "Séances (~1 h) et formations d'une journée à Access Bars Consciousness",
+    "comparator": "Cadre déontologique (articles R.4127-14/32/39/40 CSP) et pénal (article L.4161-1/5 CSP)",
+    "outcome": "Tarifs observés et qualification des risques",
+    "duration": "État des lieux publié en mai 2025",
+    "result": "Séances facturées de 50 à 150 euros et formations d'une journée autour de 270 euros, avec mise en garde sur le risque d'emprise et l'exercice illégal (2 ans d'emprisonnement et 30 000 euros d'amende).",
+    "limitations": "Fourchettes de prix issues de sites publics de promoteurs sans recensement exhaustif du marché.",
+    "values": [
+      "50",
+      "150",
+      "270",
+      "30000"
+    ],
+    "fr": [
+      "emprise",
+      "exercice illégal"
+    ],
+    "en": [
+      "undue influence|control",
+      "illegal practice"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23211179/",
+    "locator": "Sturt et coll., Br J Gen Pract, 2012, résumé",
+    "pages": [
+      "fiches/programmation-neuro-linguistique"
+    ],
+    "population": "Patients dans 10 études expérimentales (5 ECR de n = 22 à 106 et 5 études avant-après) sur 1 459 titres",
+    "intervention": "Programmation neuro-linguistique (1 à 20 séances)",
+    "comparator": "Groupes témoins des 5 essais contrôlés randomisés",
+    "outcome": "Anxiété, poids, nausées gravidiques, mésusage de substances et claustrophobie IRM",
+    "duration": "1 à 20 séances",
+    "result": "4 ECR sur 5 ne montrent aucune différence significative entre groupes, et le risque de biais était élevé ou incertain dans l'ensemble des 10 études.",
+    "limitations": "Faible quantité et qualité méthodologique insuffisante des études primaires disponibles.",
+    "values": [
+      "10",
+      "5",
+      "22",
+      "106",
+      "1459",
+      "4"
+    ],
+    "fr": [
+      "aucune différence",
+      "risque de biais"
+    ],
+    "en": [
+      "no significant",
+      "risk of bias"
+    ]
+  },
+  {
+    "source": "https://doi.org/10.2478/v10059-010-0008-0",
+    "locator": "Witkowski, Polish Psychological Bulletin, 2010, p. 61",
+    "pages": [
+      "fiches/programmation-neuro-linguistique"
+    ],
+    "population": "33 articles empiriques publiés dans des revues ISI Master Journal List sur 315 notices de la NLP Research Data Base",
+    "intervention": "Évaluation quantitative et pondérée par facteur d'impact des études testant les postulats PNL",
+    "comparator": "Répartition entre résultats favorables, non favorables et incertains",
+    "outcome": "Soutien empirique aux hypothèses fondatrices de la PNL",
+    "duration": "Corpus 1974 à 2009",
+    "result": "54,5 % (18/33) ne soutenaient pas la PNL, 27,3 % (9/33) étaient favorables (souvent sans groupe contrôle) et 18,2 % (6/33) étaient incertains (58,6 % contre 25,7 % en pondération par score de revue).",
+    "limitations": "Analyse bibliométrique d'une base spécialisée jusqu'en 2009.",
+    "values": [
+      "33",
+      "315",
+      "54.5",
+      "18",
+      "27.3",
+      "9",
+      "18.2",
+      "6"
+    ],
+    "fr": [
+      "54,5 %",
+      "27,3 %"
+    ],
+    "en": [
+      "54.5%",
+      "27.3%"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22808128/",
+    "locator": "Wiseman et coll., PLoS One, 2012, résumé",
+    "pages": [
+      "fiches/programmation-neuro-linguistique"
+    ],
+    "population": "Participants et intervenants de conférences de presse répartis sur 3 études expérimentales et observationnelles",
+    "intervention": "Codage des mouvements oculaires et formation à l'hypothèse PNL de détection du mensonge",
+    "comparator": "Groupe témoin non formé et comparaison entre vérité et mensonge",
+    "outcome": "Concordance des mouvements oculaires et exactitude de détection du mensonge",
+    "duration": "3 expériences successives",
+    "result": "Aucune des 3 études n'a confirmé les prédictions de la PNL ni amélioré la détection du mensonge.",
+    "limitations": "Teste spécifiquement l'hypothèse PNL des mouvements oculaires, non l'ensemble des techniques relationnelles.",
+    "values": [
+      "3"
+    ],
+    "fr": [
+      "mouvements oculaires",
+      "mensonge"
+    ],
+    "en": [
+      "eye movements|eye-movements",
+      "lie detection|lying"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36962494/",
+    "locator": "Bouso et coll., PLOS Glob Public Health, 2022, résumé",
+    "pages": [
+      "fiches/chamanisme-neochamanisme"
+    ],
+    "population": "10 836 répondants de plus de 50 pays dans le Global Ayahuasca Survey",
+    "intervention": "Consommation d'ayahuasca en contextes rituels ou non supervisés",
+    "comparator": "Aucun, enquête transversale en ligne (2017–2019)",
+    "outcome": "Effets indésirables physiques aigus et effets psychologiques dans les semaines ou mois suivants",
+    "duration": "Collecte 2017 à 2019",
+    "result": "69,9 % ont rapporté des effets physiques aigus (dont 2,3 % nécessitant des soins médicaux) et 55,9 % des effets psychologiques indésirables (environ 12 % ayant consulté un professionnel).",
+    "limitations": "Enquête auto-déclarative en ligne ; deux auteurs dirigent un institut de recherche sur les psychédéliques.",
+    "values": [
+      "10836",
+      "50",
+      "69.9",
+      "2.3",
+      "55.9",
+      "12"
+    ],
+    "fr": [
+      "effets physiques",
+      "soins médicaux"
+    ],
+    "en": [
+      "physical",
+      "medical attention"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29903051/",
+    "locator": "Palhano-Fontes et coll., Psychol Med, 2019, résumé",
+    "pages": [
+      "fiches/chamanisme-neochamanisme"
+    ],
+    "population": "29 patients atteints de dépression résistante aux traitements (essai NCT02914769)",
+    "intervention": "Dose unique d'ayahuasca en milieu hospitalier encadré",
+    "comparator": "Placebo en double aveugle parallèle",
+    "outcome": "Scores MADRS, taux de réponse et taux de rémission à J7",
+    "duration": "7 jours après la prise",
+    "result": "Réponse plus élevée à J7 (64 % contre 27 %, p = 0,04), mais rémission non significative (36 % contre 7 %, p = 0,054).",
+    "limitations": "Très petit effectif (N = 29), suivi limité à 7 jours et levée fonctionnelle d'aveugle typique des psychédéliques.",
+    "values": [
+      "29",
+      "64",
+      "27",
+      "0.04",
+      "36",
+      "7",
+      "0.054"
+    ],
+    "fr": [
+      "rémission",
+      "7 jours|J7"
+    ],
+    "en": [
+      "remission",
+      "7 days|D7"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41984443/",
+    "locator": "Orsini et coll., JAMA Psychiatry, 2026, résumé",
+    "pages": [
+      "fiches/chamanisme-neochamanisme"
+    ],
+    "population": "112 essais contrôlés randomisés sur des psychédéliques en psychiatrie (dont 2 ayahuasca et 2 DMT)",
+    "intervention": "Revue systématique de l'évaluation et de l'intégrité de l'aveugle",
+    "comparator": "Protocoles placebo ou contrôles actifs",
+    "outcome": "Fréquence d'évaluation et taux de levée fonctionnelle de l'aveugle",
+    "duration": "Essais jusqu'au 11 décembre 2025",
+    "result": "Seuls 29,5 % (33/112) évaluaient l'intégrité de l'aveugle ; les études sur psilocybine, LSD et ayahuasca rapportaient fréquemment > 90 % d'échec de l'aveugle.",
+    "limitations": "Absence fréquente de mesure standardisée de l'aveugle dans la majorité des essais primaires.",
+    "values": [
+      "112",
+      "29.5",
+      "33",
+      "90"
+    ],
+    "fr": [
+      "aveugle",
+      "90 %"
+    ],
+    "en": [
+      "blinding",
+      "90%"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42937077/",
+    "locator": "Reis et coll., J Psychopharmacol, 2026, résumé",
+    "pages": [
+      "fiches/chamanisme-neochamanisme"
+    ],
+    "population": "52 publications (1984–2025) incluant des études populationnelles > 100 000 personnes et 34 rapports de cas",
+    "intervention": "Exposition aux psychédéliques classiques (dont ayahuasca/DMT)",
+    "comparator": "Essais cliniques criblés contre urgences et usages non supervisés",
+    "outcome": "Survenue d'épisodes ou de symptômes psychotiques",
+    "duration": "Revue 1984 à 2025",
+    "result": "Parmi les rapports de cas, 58 % avaient un antécédent psychiatrique personnel ou familial, mais de premiers épisodes psychotiques ont aussi touché des individus sans antécédent connu.",
+    "limitations": "Les rapports de cas et données d'urgence ne permettent pas d'établir une causalité individuelle ni une incidence exacte.",
+    "values": [
+      "52",
+      "34",
+      "58"
+    ],
+    "fr": [
+      "psychotique|psychose",
+      "antécédent"
+    ],
+    "en": [
+      "psychosis|psychotic",
+      "history"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32740560/",
+    "locator": "Spielmans et coll., J Nerv Ment Dis, 2020, résumé",
+    "pages": [
+      "fiches/eft"
+    ],
+    "population": "3 études analysées dans la méta-analyse de Church et coll. (2018)",
+    "intervention": "Tapotement sur points d'acupuncture dans les protocoles EFT",
+    "comparator": "Groupes de comparaison sans tapotement spécifique sur méridiens",
+    "outcome": "Taille d'effet corrigée à l'issue du traitement",
+    "duration": "Fin de traitement (critère a priori)",
+    "result": "Aucune supériorité du tapotement sur points d'acupuncture par rapport aux comparateurs (k = 3, d = -0,38 ; IC 95 % -0,87 à +0,10 ; p = 0,12).",
+    "limitations": "Petit nombre d'études (k = 3) et failles méthodologiques des essais primaires (absence d'aveugle, comparateurs non équivalents).",
+    "values": [
+      "3",
+      "-0.38",
+      "-0.87",
+      "0.10",
+      "0.12"
+    ],
+    "fr": [
+      "tapotement",
+      "0,12"
+    ],
+    "en": [
+      "tapping",
+      "0.12"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40941532/",
+    "locator": "Choi et coll., Healthcare (Basel), 2025, résumé",
+    "pages": [
+      "fiches/eft"
+    ],
+    "population": "506 participants dans 7 essais contrôlés randomisés en groupes parallèles sur l'anxiété",
+    "intervention": "EFT autonome (1 à 56 séances)",
+    "comparator": "Absence de traitement, relaxation, respiration ou thérapie cognitivo-comportementale (TCC)",
+    "outcome": "Symptômes anxieux auto-rapportés",
+    "duration": "1 à 56 séances",
+    "result": "Supérieur à l'absence d'intervention dans 6 études, mais aucune différence significative face à la TCC.",
+    "limitations": "Préoccupations de biais (RoB 2.0) liées aux mesures auto-déclaratives et à l'absence d'aveugle.",
+    "values": [
+      "506",
+      "7",
+      "1",
+      "56",
+      "6"
+    ],
+    "fr": [
+      "TCC|thérapie cognitivo-comportementale",
+      "aucune différence significative"
+    ],
+    "en": [
+      "CBT|cognitive behavioral therapy",
+      "no significant difference"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38464621/",
+    "locator": "Pfund et coll., Front Psychol, 2024, résumé/commentaire sur Stapleton 2023 (PMID 37637920)",
+    "pages": [
+      "fiches/eft"
+    ],
+    "population": "6 essais inclus dans la méta-analyse TSPT de Stapleton et coll. (2023)",
+    "intervention": "Relecture méthodologique indépendante des essais inclus et exclus",
+    "comparator": "Critères de diagnostic clinique standardisé et corpus Sebastian & Nelms (2017)",
+    "outcome": "Redondance bibliographique, omissions et qualité de mesure diagnostique",
+    "duration": "Publications analysées en 2023–2024",
+    "result": "5 des 6 études figuraient déjà dans une revue de 2017, 2 ECR ont été omis et 100 % des essais inclus reposaient sur des auto-questionnaires sans diagnostic clinique standardisé.",
+    "limitations": "Commentaire méthodologique critique ne réalisant pas une nouvelle méta-analyse quantitative.",
+    "values": [
+      "5",
+      "6",
+      "2"
+    ],
+    "fr": [
+      "auto-questionnaires|auto-évaluation",
+      "2017"
+    ],
+    "en": [
+      "self-report",
+      "2017"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24607076/",
+    "locator": "Schwartz et coll., Explore (NY), 2014, résumé",
+    "pages": [
+      "fiches/kinesiologie"
+    ],
+    "population": "51 participants évalués sur 151 séries d'essais en double aveugle",
+    "intervention": "Test musculaire de kinésiologie appliquée (3 kinésiologues et dynamomètre manuel) face à des flacons scellés",
+    "comparator": "Flacon toxique (hydroxylamine 9 mg/mL) contre flacon de sérum physiologique",
+    "outcome": "Identification exacte du flacon toxique",
+    "duration": "3 séries par participant",
+    "result": "80 identifications correctes sur 151 (53 % ; p = 0,258), indiscernable du hasard tant chez les kinésiologues qu'au dynamomètre.",
+    "limitations": "Teste spécifiquement la discrimination de substances en flacons scellés par test musculaire.",
+    "values": [
+      "51",
+      "151",
+      "80",
+      "53",
+      "0.258"
+    ],
+    "fr": [
+      "53 %",
+      "hasard"
+    ],
+    "en": [
+      "53%",
+      "chance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11926427/",
+    "locator": "Lüdtke et coll., Complement Ther Med, 2001, résumé",
+    "pages": [
+      "fiches/kinesiologie"
+    ],
+    "population": "7 patients allergiques au venin de guêpe évalués par 4 praticiens en double aveugle",
+    "intervention": "Test musculaire sur le deltoïde antérieur face à 10 flacons verum et 10 placebos par examinateur",
+    "comparator": "Allergie confirmée par bilan allergologique de référence",
+    "outcome": "Reproductibilité (kappa) et validité diagnostique",
+    "duration": "Ordre aléatoire en double aveugle",
+    "result": "Kappa global de 0,03 (IC 95 % -0,02 à +0,07), sensibilité de 40 % et spécificité de 60 %.",
+    "limitations": "Petit échantillon de patients testés sur une seule catégorie d'allergène.",
+    "values": [
+      "7",
+      "4",
+      "10",
+      "0.03",
+      "-0.02",
+      "0.07",
+      "40",
+      "60"
+    ],
+    "fr": [
+      "0,03",
+      "tirage au sort|hasard"
+    ],
+    "en": [
+      "0.03",
+      "random guessing"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11799301/",
+    "locator": "Pothmann et coll., Forsch Komplementarmed Klass Naturheilkd, 2001, résumé",
+    "pages": [
+      "fiches/kinesiologie"
+    ],
+    "population": "315 enfants et adolescents (0 à 17 ans) souffrant de pathologies chroniques",
+    "intervention": "Évaluation par kinésiologie appliquée pour dépister des intolérances alimentaires",
+    "comparator": "Tests biologiques standards (RAST, Cytolisa, test respiratoire au lactose)",
+    "outcome": "Reproductibilité inter-examinateurs et concordance diagnostique",
+    "duration": "Étude sur 2 ans",
+    "result": "Aucune reproductibilité inter-examinateurs (kappa = -0,01) et aucune concordance significative avec les tests biologiques (spécificité de 45,2 % et 43,2 %).",
+    "limitations": "Population pédiatrique hétérogène recrutée sur diverses affections chroniques.",
+    "values": [
+      "315",
+      "17",
+      "-0.01",
+      "45.2",
+      "43.2"
+    ],
+    "fr": [
+      "reproductibilité",
+      "45,2 %"
+    ],
+    "en": [
+      "inter-tester reliability|reliability",
+      "45.2%"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23087664/",
+    "locator": "Dekker et coll., Front Psychol, 2012, résumé",
+    "pages": [
+      "fiches/kinesiologie"
+    ],
+    "population": "242 enseignants du primaire et du secondaire au Royaume-Uni et aux Pays-Bas",
+    "intervention": "Questionnaire de 32 affirmations incluant 15 neuromythes éducatifs (dont programmes commerciaux)",
+    "comparator": "Connaissances générales établies en neurosciences",
+    "outcome": "Taux d'adhésion aux neuromythes",
+    "duration": "Enquête transversale",
+    "result": "Les enseignants croyaient en moyenne à 49 % des neuromythes soumis, en particulier ceux liés aux programmes éducatifs commerciaux.",
+    "limitations": "Échantillon d'enseignants intéressés par les neurosciences pouvant ne pas représenter l'ensemble de la profession.",
+    "values": [
+      "242",
+      "32",
+      "15",
+      "49"
+    ],
+    "fr": [
+      "neuromythes",
+      "49 %"
+    ],
+    "en": [
+      "neuromyths",
+      "49%"
     ]
   }
 ]
