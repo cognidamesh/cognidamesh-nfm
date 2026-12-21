@@ -57,9 +57,9 @@ make qa-all                                             # Run build + check + ev
 | ID | Scope | Steps | Objective | Automated Command |
 |---|---|---:|---|---|
 | `01-build-and-hygiene` | `local` | 4 | Clean build, `npm run check`, zero trackers or cookies, CSP, and public hygiene | `npm run qa -- 01` / `make qa-01` |
-| `02-local-site-navigation-bilingual` | `local` | 4 | FR/EN navigation, language switcher, perinatal, placebo, and anthroposophy dossiers, HTTP 200 across all 112 routes, `404` `noindex` | `npm run qa -- 02` / `make qa-02` |
+| `02-local-site-navigation-bilingual` | `local` | 4 | FR/EN navigation, language switcher, perinatal, placebo, and anthroposophy dossiers, HTTP 200 across all 142 routes, `404` `noindex` | `npm run qa -- 02` / `make qa-02` |
 | `03-ui-filtering-and-client-js` | `local` | 4 | Client JS syntax, DOM hooks, text/category/evidence filters, empty state, reset, and AI prompt copy button | `npm run qa -- 03` / `make qa-03` |
-| `04-ai-endpoints-discovery` | `local` | 7 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 112 `<route>index.md` files, HTML `<link>` tags, JSON-LD `ClaimReview` | `npm run qa -- 04` / `make qa-04` |
+| `04-ai-endpoints-discovery` | `local` | 7 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 142 `<route>index.md` files, HTML `<link>` tags, JSON-LD `ClaimReview` | `npm run qa -- 04` / `make qa-04` |
 | `05-agent-skills-install-and-validate` | `local` | 4 | Isolated skill install from `AGENTS.md`, YAML frontmatter and SHA-256 checks, non-overwrite and symlink guards | `npm run qa -- 05` / `make qa-05` |
 | `06-webmcp-tools-scenario` | `local` | 4 | WebMCP registration (`document.modelContext` and `navigator.modelContext`) and queries on all 3 read-only tools | `npm run qa -- 06` / `make qa-06` |
 | `07-content-authoring-and-guardrails` | `local` | 8 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, forbidden tokens, and ambiguous source-tier regressions | `npm run qa -- 07` / `make qa-07` |
@@ -137,7 +137,7 @@ curl -sS "http://127.0.0.1:8080/fr/dossiers/placebo-nocebo-effets-contextuels/" 
 curl -sS "http://127.0.0.1:8080/fr/dossiers/anthroposophie/" | grep -iE "Steiner-Waldorf|Demeter|biodynam" | head -n 5
 ```
 
-4. **Check all 112 catalog routes and `404` `noindex` behavior** (`all-catalog-routes-and-404`):
+4. **Check all 142 catalog routes and `404` `noindex` behavior** (`all-catalog-routes-and-404`):
 
 ```bash
 curl -sS "http://127.0.0.1:8080/api/catalog.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log("FR:", d.pages.fr.length, "EN:", d.pages.en.length);'
@@ -148,7 +148,7 @@ curl -sS -i "http://127.0.0.1:8080/fr/route-inexistante/" | head -n 12
 - [ ] `/`, `/fr/`, and `/en/` return HTTP `200`, with `<html lang="fr">`, `<html lang="en">`, non-empty `<h1>`, and non-empty `<title>`.
 - [ ] All core FR/EN pairs return HTTP `200` and include exact mirror links plus `hreflang="fr"` / `hreflang="en"`.
 - [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and the official companion URL (`monvoisin.xyz/placebo/`) without publisher/store links; the anthroposophy dossier covers `Steiner-Waldorf`, `Demeter`, and biodynamics; all three dossiers display the canonical Tier 1 and Tier 2 subsection headings in FR and EN.
-- [ ] Catalog counts show 56 FR + 56 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
+- [ ] Catalog counts show 71 FR + 71 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
 
 ---
 
@@ -164,7 +164,7 @@ curl -fsSL "http://127.0.0.1:8080/assets/app.js" | cmp -s - src/app.js && echo "
 curl -sS -o /dev/null -w "style.css HTTP %{http_code}\n" "http://127.0.0.1:8080/assets/style.css"
 ```
 
-2. **Check DOM filter hooks and 47 practice cards on `/fr/fiches/` and `/en/fiches/`** (`dom-hooks-on-fiches-pages`):
+2. **Check DOM filter hooks and 62 practice cards on `/fr/fiches/` and `/en/fiches/`** (`dom-hooks-on-fiches-pages`):
 
 ```bash
 curl -sS "http://127.0.0.1:8080/fr/fiches/" | grep -oE 'id="(fiches-filter|fiches-category|fiches-evidence|fiches-count|fiches-reset|fiches-empty|install-prompt|copy-prompt|copy-status)"' | sort -u
@@ -175,7 +175,7 @@ curl -sS "http://127.0.0.1:8080/fr/fiches/" | grep -o 'data-fiche-card' | wc -l
 
 Open `http://127.0.0.1:8080/fr/fiches/` in a browser and exercise text search, category filter, evidence filter, empty state, and reset:
 - Type `homeopathie` (without accent) in `#fiches-filter`.
-- Combine category `remedes-dilutions-plantes` with evidence level `refute-ou-risque-majeur` (12 matching cards).
+- Combine category `remedes-dilutions-plantes` with evidence level `refute-ou-risque-majeur` (15 matching cards).
 - Enter a nonexistent query to trigger the empty state.
 - Click `#fiches-reset`.
 
@@ -190,8 +190,8 @@ Also open `http://127.0.0.1:8080/fr/#ai-agent-skills` and `http://127.0.0.1:8080
 
 **Checklist:**
 - [ ] `src/app.js` and `dist/assets/app.js` pass `node --check`; `/assets/app.js` and `/assets/style.css` return HTTP `200` with identical JS bytes.
-- [ ] All 9 DOM IDs (`#fiches-filter`, `#fiches-category`, `#fiches-evidence`, `#fiches-count`, `#fiches-reset`, `#fiches-empty`, `#install-prompt`, `#copy-prompt`, `#copy-status`) and 47 `data-fiche-card` elements exist on FR and EN.
-- [ ] Initial counter displays `47 / 47`; accent-insensitive `homeopathie` matches Homéopathie and unhides Reset; combined filter narrows to 12 cards; nonexistent query displays `0 / 47` and `#fiches-empty`; `#fiches-reset` restores `47 / 47` and hides reset/empty controls.
+- [ ] All 9 DOM IDs (`#fiches-filter`, `#fiches-category`, `#fiches-evidence`, `#fiches-count`, `#fiches-reset`, `#fiches-empty`, `#install-prompt`, `#copy-prompt`, `#copy-status`) and 62 `data-fiche-card` elements exist on FR and EN.
+- [ ] Initial counter displays `62 / 62`; accent-insensitive `homeopathie` matches Homéopathie and unhides Reset; combined filter narrows to 15 cards; nonexistent query displays `0 / 62` and `#fiches-empty`; `#fiches-reset` restores `62 / 62` and hides reset/empty controls.
 - [ ] `#copy-prompt` starts `hidden` for no-JS safety, is unhidden by `app.js`, and `#copy-status` exposes localized `data-success` and `data-failure` messages.
 
 ---
@@ -230,8 +230,8 @@ curl -sS "http://127.0.0.1:8080/fr/fiches/homeopathie/" | grep -E '<link rel="(d
 
 **Checklist:**
 - [ ] All 5 root guide/llms endpoints return HTTP `200`, `/AGENTS.md` equals `/agents.md`, and `llms.txt` files follow `llmstxt.org` structure (`#`, `>`, flat `##`, `## Optional`).
-- [ ] `/api/catalog.json` reports `schemaVersion: "1.1.0"` and `counts: { perLanguage: 56, fiches: 47, dossiers: 3, corePages: 6 }`; `catalog.{fr,en}.json` each list 56 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
-- [ ] `/index.md` and all 112 `markdownUrl` paths return HTTP `200` with valid YAML frontmatter (`---`).
+- [ ] `/api/catalog.json` reports `schemaVersion: "1.1.0"` and `counts: { perLanguage: 71, fiches: 62, dossiers: 3, corePages: 6 }`; `catalog.{fr,en}.json` each list 71 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
+- [ ] `/index.md` and all 142 `markdownUrl` paths return HTTP `200` with valid YAML frontmatter (`---`).
 - [ ] HTML pages advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`.
 
 ---
@@ -303,7 +303,7 @@ Invoke `list_cognidamesh_nfm_skills({})`, `get_install_prompt({ language: "fr" }
 
 **Checklist:**
 - [ ] All 3 tools (`search_cognidamesh_nfm`, `list_cognidamesh_nfm_skills`, `get_install_prompt`) register on both surfaces with `annotations.readOnlyHint === true`, `inputSchema.additionalProperties === false`, and defined `outputSchema`.
-- [ ] `homéopathie` (FR) and `homeopathy` (EN) return the `homeopathie` sheet with `evidenceLevel: "refute-ou-risque-majeur"`; the combined filter returns the exact 12 matching sheets.
+- [ ] `homéopathie` (FR) and `homeopathy` (EN) return the `homeopathie` sheet with `evidenceLevel: "refute-ou-risque-majeur"`; the combined filter returns the exact 15 matching sheets.
 - [ ] `frénotomie` / `amber necklace` surface `perinatalite-petite-enfance`; `SAMSON` / `open-label placebo` surface `placebo-nocebo-effets-contextuels`; `biodynamie` / `Steiner-Waldorf` surface `anthroposophie`; `aurasynthèse quantique astrale` returns `count: 0`.
 - [ ] `list_cognidamesh_nfm_skills` returns 3 skills, 3 categories, and 4 evidence levels; `get_install_prompt` returns non-empty FR and EN prompts pointing to `https://nfm.cognidamesh.org/AGENTS.md`.
 

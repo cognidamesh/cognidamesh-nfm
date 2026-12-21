@@ -58,7 +58,7 @@ export default {
           if (route !== '/') {
             assert.match(html, /id="home-search" hidden/);
             assert.match(html, /aria-controls="home-matches"/);
-            assert.equal((html.match(/data-fiche-card/g) ?? []).length, 47);
+            assert.equal((html.match(/data-fiche-card/g) ?? []).length, 62);
           }
         }
         return '/, /fr/ et /en/ vérifiés (HTTP 200, lang, title, h1, wip-banner)';
@@ -230,7 +230,7 @@ export default {
     },
     {
       id: 'all-catalog-routes-and-404',
-      title: 'Vérifier HTTP 200 sur les 112 routes du catalogue et HTTP 404 noindex sur route absente',
+      title: 'Vérifier HTTP 200 sur les 142 routes du catalogue et HTTP 404 noindex sur route absente',
       manual: {
         description: 'Parcourir programmatiquement toutes les routes de /api/catalog.json et tester la page 404.',
         commands: (baseUrl) => [
@@ -238,7 +238,7 @@ export default {
           `curl -sS -i "${baseUrl}/fr/route-inexistante/" | head -n 12`,
         ],
         expected: [
-          '112/112 routes HTML (56 FR + 56 EN) répondent HTTP 200',
+          '142/142 routes HTML (71 FR + 71 EN) répondent HTTP 200',
           '/fr/route-inexistante/ répond HTTP 404 avec balise meta robots noindex',
         ],
       },
@@ -258,14 +258,14 @@ export default {
             checked += 1;
           }
         }
-        assert.equal(checked, 112, `Expected 112 catalog routes, checked ${checked}`);
+        assert.equal(checked, 142, `Expected 142 catalog routes, checked ${checked}`);
 
         const notFoundRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/route-inexistante-recipe-check/'));
         assert.equal(notFoundRes.status, 404, `Expected 404 on nonexistent route, got ${notFoundRes.status}`);
         const notFoundHtml = await notFoundRes.text();
         assert.equal(notFoundHtml.includes('noindex'), true, '404 response must include noindex');
 
-        return `${checked}/112 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
+        return `${checked}/142 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
       },
     },
   ],

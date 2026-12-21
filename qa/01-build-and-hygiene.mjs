@@ -118,7 +118,7 @@ export default {
         const distFiles = walkFiles(ctx.distDir);
         const textFiles = distFiles.filter((f) => /\.(html|js|css)$/i.test(f));
         const htmlFiles = distFiles.filter((f) => f.endsWith('.html'));
-        assert.ok(htmlFiles.length >= 114, `Expected >= 114 HTML files, got ${htmlFiles.length}`);
+        assert.ok(htmlFiles.length >= 144, `Expected >= 144 HTML files, got ${htmlFiles.length}`);
 
         for (const rel of textFiles) {
           const raw = readFileSync(path.join(ctx.distDir, rel), 'utf8');

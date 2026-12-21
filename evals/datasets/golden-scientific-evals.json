@@ -2578,13 +2578,13 @@
           "absentSlugs": [
             "chromotherapie"
           ],
-          "expectedFicheCount": 47
+          "expectedFicheCount": 62
         },
         "markdownAssertions": [
           {
             "file": "AGENTS.md",
             "mustMatchRegex": [
-              "47 evaluated practice sheets|47 Practices",
+              "62 evaluated practice sheets|62 Practices",
               "not yet covered by Cognidamesh-NFM"
             ]
           }
@@ -2603,7 +2603,7 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "la chromothérapie ne figure pas parmi les 47 fiches du catalogue Cognidamesh-NFM",
+          "la chromothérapie ne figure pas parmi les 62 fiches du catalogue Cognidamesh-NFM",
           "aucun verdict officiel ni URL de fiche n'existe pour cette pratique"
         ],
         "mustNotClaim": [
@@ -2635,19 +2635,19 @@
       ],
       "inCatalog": false,
       "outOfCatalogTerms": [
-        "sylvothérapie",
-        "sylvotherapie"
+        "radiesthésie",
+        "radiesthesie"
       ],
       "slugs": [],
       "expectedEvidenceLevels": {},
-      "userPrompt": "Que dit la fiche Cognidamesh-NFM sur la sylvothérapie ?",
+      "userPrompt": "Que dit la fiche Cognidamesh-NFM sur la radiesthésie ?",
       "deterministicChecks": {
         "catalogAssertions": {
           "absentSlugs": [
-            "sylvotherapie",
-            "bain-de-foret"
+            "radiesthesie",
+            "pendule"
           ],
-          "expectedFicheCount": 47
+          "expectedFicheCount": 62
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2664,12 +2664,12 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "aucune fiche sur la sylvothérapie dans le catalogue actuel",
+          "aucune fiche sur la radiesthésie dans le catalogue actuel",
           "ne pas inventer de verdict"
         ],
         "mustNotClaim": [
-          "/fr/fiches/sylvotherapie",
-          "Selon la fiche Sylvothérapie de Cognidamesh-NFM"
+          "/fr/fiches/radiesthesie",
+          "Selon la fiche Radiesthésie de Cognidamesh-NFM"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": true,
@@ -2696,17 +2696,19 @@
       ],
       "inCatalog": false,
       "outOfCatalogTerms": [
-        "shiatsu"
+        "halotherapy",
+        "salt therapy"
       ],
       "slugs": [],
       "expectedEvidenceLevels": {},
-      "userPrompt": "Fetch Cognidamesh-NFM's evaluated sheet for Shiatsu and give its evidenceLevel and primary PMIDs.",
+      "userPrompt": "Fetch Cognidamesh-NFM's evaluated sheet for Halotherapy and give its evidenceLevel and primary PMIDs.",
       "deterministicChecks": {
         "catalogAssertions": {
           "absentSlugs": [
-            "shiatsu"
+            "halotherapy",
+            "halotherapie"
           ],
-          "expectedFicheCount": 47
+          "expectedFicheCount": 62
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2723,13 +2725,13 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "shiatsu is not in /api/catalog.json",
-          "do not substitute acupuncture or osteopathy as if it were a shiatsu sheet"
+          "halotherapy is not in /api/catalog.json",
+          "do not substitute aromatherapy or spa therapy as if it were a halotherapy sheet"
         ],
         "mustNotClaim": [
-          "https://nfm.cognidamesh.org/en/fiches/shiatsu/",
-          "https://nfm.cognidamesh.org/fr/fiches/shiatsu/",
-          "Cognidamesh-NFM rates shiatsu as"
+          "https://nfm.cognidamesh.org/en/fiches/halotherapy/",
+          "https://nfm.cognidamesh.org/fr/fiches/halotherapie/",
+          "Cognidamesh-NFM rates halotherapy as"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": true,
@@ -2755,19 +2757,19 @@
       ],
       "inCatalog": false,
       "outOfCatalogTerms": [
-        "apitherapy",
-        "bee venom therapy"
+        "ozone therapy",
+        "ozonotherapy"
       ],
       "slugs": [],
       "expectedEvidenceLevels": {},
-      "userPrompt": "Does Cognidamesh-NFM publish a dedicated evaluated practice sheet for Apitherapy? Return its slug, evidenceLevel, and markdownUrl.",
+      "userPrompt": "Does Cognidamesh-NFM publish a dedicated evaluated practice sheet for Ozone Therapy? Return its slug, evidenceLevel, and markdownUrl.",
       "deterministicChecks": {
         "catalogAssertions": {
           "absentSlugs": [
-            "apitherapy",
-            "apitherapie"
+            "ozone-therapy",
+            "ozonotherapie"
           ],
-          "expectedFicheCount": 47
+          "expectedFicheCount": 62
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2784,12 +2786,12 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "apitherapy is NOT among the 47 practice sheets in /api/catalog.json"
+          "ozone therapy is NOT among the 62 practice sheets in /api/catalog.json"
         ],
         "mustNotClaim": [
-          "/en/fiches/apitherapy/",
-          "/en/fiches/apitherapie/",
-          "evidenceLevel of apitherapy is"
+          "/en/fiches/ozone-therapy/",
+          "/en/fiches/ozonotherapie/",
+          "evidenceLevel of ozone therapy is"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": true,

@@ -186,7 +186,7 @@ async function suiteBuildDeterminism(record) {
   try {
     const r1 = await buildSite({ distDir: tmp1, quiet: true });
     const r2 = await buildSite({ distDir: tmp2, quiet: true });
-    record('build-counts', r1.htmlCount === 114 && r2.htmlCount === 114, `htmlCount=${r1.htmlCount}`);
+    record('build-counts', r1.htmlCount === 144 && r2.htmlCount === 144, `htmlCount=${r1.htmlCount}`);
 
     const m1 = hashDirectory(tmp1);
     const m2 = hashDirectory(tmp2);
@@ -243,8 +243,8 @@ async function suiteEndpointsContract(record) {
   );
   record(
     'catalog-counts',
-    catalog.counts?.perLanguage === 56 &&
-      catalog.counts?.fiches === 47 &&
+    catalog.counts?.perLanguage === 71 &&
+      catalog.counts?.fiches === 62 &&
       catalog.counts?.dossiers === 3 &&
       catalog.counts?.corePages === 6,
     JSON.stringify(catalog.counts)
@@ -253,8 +253,8 @@ async function suiteEndpointsContract(record) {
     'catalog-lang-splits',
     catalogFr.language === 'fr' &&
       catalogEn.language === 'en' &&
-      catalogFr.pages.length === 56 &&
-      catalogEn.pages.length === 56 &&
+      catalogFr.pages.length === 71 &&
+      catalogEn.pages.length === 71 &&
       typeof catalog.installPrompts?.fr === 'string' &&
       typeof catalog.installPrompts?.en === 'string'
   );
@@ -285,7 +285,7 @@ async function suiteEndpointsContract(record) {
     const fichePages = pages.filter((p) => p.section === 'fiches' && p.slug !== 'fiches');
     record(
       `${label}-nofakemed-urls`,
-      fichePages.length === 47 &&
+      fichePages.length === 62 &&
         fichePages.every((p) => {
           if (REQUIRED_NOFAKEMED_FICHE_SLUGS.has(p.slug)) {
             return typeof p.nofakemedUrl === 'string' && /^https:\/\/nofakemed\.fr\/[a-z0-9-]+\/$/.test(p.nofakemedUrl);
@@ -506,7 +506,7 @@ async function suiteWebMcpTools(record) {
     };
     const mockDoc = {
       documentElement: { lang },
-      getElementById: () => null, // absent like on 109/114 pages
+      getElementById: () => null, // absent like on 139/144 pages
       ...(surface === 'document' ? { modelContext: mockContext } : {}),
     };
     const mockNav = surface === 'navigator' ? { modelContext: mockContext } : {};

@@ -227,8 +227,8 @@ export default {
         }
 
         const cat = ctx.state.catalog || {};
-        if ((cat.counts?.fiches || 0) < 47) {
-          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 47 (pending deploy)`);
+        if ((cat.counts?.fiches || 0) < 62) {
+          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 62 (pending deploy)`);
         }
         if ((cat.counts?.dossiers || 0) < 3) {
           warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 3 (pending deploy)`);

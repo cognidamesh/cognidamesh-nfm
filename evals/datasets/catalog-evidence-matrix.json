@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 56,
-    "fiches": 47,
+    "perLanguage": 71,
+    "fiches": 62,
     "dossiers": 3,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
-    "preuves-limitees-ou-contradictoires": 10,
-    "absence-de-preuve-efficacite-specifique": 11,
-    "refute-ou-risque-majeur": 24,
+    "preuves-limitees-ou-contradictoires": 13,
+    "absence-de-preuve-efficacite-specifique": 14,
+    "refute-ou-risque-majeur": 33,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -87,6 +87,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/acupuncture/index.md",
       "order": 1,
       "nofakemedUrl": "https://nofakemed.fr/acupuncture/"
+    },
+    {
+      "slug": "apitherapie-apipuncture",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Apithérapie et apipuncture (piqûres d'abeilles)",
+      "titleEn": "Apitherapy and Bee Venom Acupuncture",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/apitherapie-apipuncture/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/apitherapie-apipuncture/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/apitherapie-apipuncture/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/apitherapie-apipuncture/index.md",
+      "order": 60,
+      "nofakemedUrl": null
     },
     {
       "slug": "aromatherapie",
@@ -193,6 +206,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "cures-thermales",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Thermalisme et cures thermales",
+      "titleEn": "Spa Therapy and Thermal Cures (Balneotherapy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/cures-thermales/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/cures-thermales/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/cures-thermales/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/cures-thermales/index.md",
+      "order": 61,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "decodage-biologique",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -232,6 +258,19 @@
       "nofakemedUrl": "https://nofakemed.fr/emdr/"
     },
     {
+      "slug": "enneagramme",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Ennéagramme (usages psychothérapeutiques et coaching)",
+      "titleEn": "Enneagram (Psychotherapeutic and Coaching Uses)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/enneagramme/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/enneagramme/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/enneagramme/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/enneagramme/index.md",
+      "order": 53,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "ethiopathie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -269,6 +308,32 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/index.md",
       "order": 13,
       "nofakemedUrl": "https://nofakemed.fr/fleurs-de-bach/"
+    },
+    {
+      "slug": "geobiologie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Géobiologie (santé, habitat et domothérapie)",
+      "titleEn": "Habitat Geobiology (Health, Housing, and Domotherapy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/geobiologie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/geobiologie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/geobiologie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/geobiologie/index.md",
+      "order": 55,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "gestalt-rebirth",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Rebirth (rebirthing), respiration holotropique et dérivés",
+      "titleEn": "Rebirthing, Holotropic Breathwork, and Related Practices",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/gestalt-rebirth/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/gestalt-rebirth/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/gestalt-rebirth/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/gestalt-rebirth/index.md",
+      "order": 56,
+      "nofakemedUrl": null
     },
     {
       "slug": "homeopathie",
@@ -414,6 +479,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "medecine-prophetique",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Médecine prophétique et roqya à visée thérapeutique",
+      "titleEn": "Prophetic Medicine and Therapeutic Ruqyah",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-prophetique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-prophetique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-prophetique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-prophetique/index.md",
+      "order": 57,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "medecine-quantique",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -466,6 +544,19 @@
       "nofakemedUrl": "https://nofakemed.fr/mesotherapie/"
     },
     {
+      "slug": "methode-wim-hof-bains-glaces",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Méthode Wim Hof et bains d'eau glacée thérapeutiques",
+      "titleEn": "Wim Hof Method and Therapeutic Ice Baths",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-wim-hof-bains-glaces/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-wim-hof-bains-glaces/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-wim-hof-bains-glaces/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-wim-hof-bains-glaces/index.md",
+      "order": 51,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "microkinesitherapie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -505,6 +596,19 @@
       "nofakemedUrl": "https://nofakemed.fr/naturopathie/"
     },
     {
+      "slug": "oeuf-de-yoni-yoni-steam",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Œufs de yoni et bains de vapeur vaginaux (yoni steam)",
+      "titleEn": "Yoni Eggs and Vaginal Steaming (Yoni Steam)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/oeuf-de-yoni-yoni-steam/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/oeuf-de-yoni-yoni-steam/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/oeuf-de-yoni-yoni-steam/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/oeuf-de-yoni-yoni-steam/index.md",
+      "order": 49,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "olfactotherapie",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -529,6 +633,32 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/osteopathie/index.md",
       "order": 4,
       "nofakemedUrl": "https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/"
+    },
+    {
+      "slug": "packing",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Packing (enveloppement humide froid dans l'autisme)",
+      "titleEn": "Packing Therapy (Cold Wet Body Wraps in Autism)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/packing/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/packing/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/packing/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/packing/index.md",
+      "order": 62,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "phytotherapie-herboristerie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Phytothérapie et herboristerie à allégations non validées",
+      "titleEn": "Phytotherapy and Herbalism with Unsubstantiated Claims",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/phytotherapie-herboristerie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/phytotherapie-herboristerie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/phytotherapie-herboristerie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/phytotherapie-herboristerie/index.md",
+      "order": 48,
+      "nofakemedUrl": null
     },
     {
       "slug": "plasma-de-quinton",
@@ -570,6 +700,19 @@
       "nofakemedUrl": "https://nofakemed.fr/psychanalyse/"
     },
     {
+      "slug": "qi-gong-tai-chi",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Qi Gong et Tai-Chi-Chuan (allégations énergétiques versus activité physique adaptée)",
+      "titleEn": "Qigong and Tai Chi Chuan (Energetic Claims versus Adapted Physical Activity)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/qi-gong-tai-chi/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/qi-gong-tai-chi/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/qi-gong-tai-chi/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/qi-gong-tai-chi/index.md",
+      "order": 50,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "reflexologie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -596,6 +739,45 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "respirianisme-pranisme",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Respirianisme (pranisme, inédie) et sungazing",
+      "titleEn": "Breatharianism (Pranic Nourishment, Inedia) and Sungazing",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/respirianisme-pranisme/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/respirianisme-pranisme/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/respirianisme-pranisme/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/respirianisme-pranisme/index.md",
+      "order": 58,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "shiatsu",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Shiatsu",
+      "titleEn": "Shiatsu",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/shiatsu/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/shiatsu/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/shiatsu/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/shiatsu/index.md",
+      "order": 52,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "sonotherapie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Sonothérapie, bols tibétains et bains sonores (dont protéodie)",
+      "titleEn": "Sound Therapy, Singing Bowls, and Sound Baths (Including Proteody)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/sonotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/sonotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/sonotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/sonotherapie/index.md",
+      "order": 54,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "sophrologie",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -606,6 +788,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/sophrologie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/sophrologie/index.md",
       "order": 32,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "sylvotherapie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Sylvothérapie et bains de forêt (shinrin-yoku)",
+      "titleEn": "Forest Therapy and Forest Bathing (Shinrin-Yoku)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/sylvotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/sylvotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/sylvotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/sylvotherapie/index.md",
+      "order": 59,
       "nofakemedUrl": null
     },
     {

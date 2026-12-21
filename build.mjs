@@ -1163,7 +1163,7 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
     '',
     '## AI Agent Entry Points',
     `- [Agent Guide](${SITE_ROOT}/AGENTS.md): Orientation, editorial rules, and safe skill installation guide`,
-    `- [Full Bilingual Knowledge Dump (llms-full.txt)](${SITE_ROOT}/llms-full.txt): Single-file plain-text concatenation of methodology, dossiers, 47 practice sheets, and core pages (FR + EN)`,
+    `- [Full Bilingual Knowledge Dump (llms-full.txt)](${SITE_ROOT}/llms-full.txt): Single-file plain-text concatenation of methodology, dossiers, 62 practice sheets, and core pages (FR + EN)`,
   ];
 
   if (!langFilter || langFilter === 'fr') {

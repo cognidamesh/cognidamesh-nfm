@@ -58,7 +58,7 @@ function isIndexEntry(page) {
 
 export function searchCatalog(
   catalog,
-  { query = '', language, category = '', evidenceLevel = '', section = '', limit = 50 } = {},
+  { query = '', language, category = '', evidenceLevel = '', section = '', limit = 100 } = {},
   defaultLang = 'fr'
 ) {
   const safeStr = (val) => (typeof val === 'string' ? val.trim() : '');
@@ -68,7 +68,7 @@ export function searchCatalog(
   const ev = normalizeText(safeStr(evidenceLevel));
   const sec = normalizeText(safeStr(section));
   const maxResults =
-    typeof limit === 'number' && Number.isInteger(limit) ? Math.min(Math.max(limit, 1), 50) : 50;
+    typeof limit === 'number' && Number.isInteger(limit) ? Math.min(Math.max(limit, 1), 100) : 100;
 
   const matched = (catalog?.pages?.[lang] || []).filter((p) => {
     if (sec === 'fiches') {
@@ -184,8 +184,8 @@ export function registerWebMcpTools({
         limit: {
           type: 'integer',
           minimum: 1,
-          maximum: 50,
-          description: 'Maximum number of results to return (default 50)',
+          maximum: 100,
+          description: 'Maximum number of results to return (default 100)',
         },
       },
     },

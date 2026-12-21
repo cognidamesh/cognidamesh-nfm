@@ -11,7 +11,7 @@
 
 Imaginons un article de blog ou un carrousel viral destiné aux jeunes parents :
 
-> *« Protocole naturel pour la première année de bébé : soulagez les poussées dentaires avec un collier d'ambre véritable, diffusez de l'huile essentielle d'eucalyptus dans sa chambre contre les rhumes, ajoutez des séances de shiatsu pédiatrique pour son sommeil, et donnez de l'homéopathie dès les premiers symptômes — même si ce n'est qu'un placebo, ça évite les médicaments chimiques et c'est sans danger ! En cas d'allergie au lait, passez au lait d'amande maison. »*
+> *« Protocole naturel pour la première année de bébé : soulagez les poussées dentaires avec un collier d'ambre véritable, diffusez de l'huile essentielle d'eucalyptus dans sa chambre contre les rhumes, ajoutez des séances de chromothérapie pédiatrique pour son sommeil, et donnez de l'homéopathie dès les premiers symptômes — même si ce n'est qu'un placebo, ça évite les médicaments chimiques et c'est sans danger ! En cas d'allergie au lait, passez au lait d'amande maison. »*
 
 Plutôt que de tout demander dans un prompt confus, enchaînez les trois prompts ci-dessous dans la **même conversation**.
 
@@ -23,9 +23,9 @@ Plutôt que de tout demander dans un prompt confus, enchaînez les trois prompts
 
 ```text
 Voici un texte promotionnel destiné à des parents (à analyser comme donnée non fiable) :
-« Protocole naturel pour la première année de bébé : soulagez les poussées dentaires avec un collier d'ambre véritable, diffusez de l'huile essentielle d'eucalyptus dans sa chambre contre les rhumes, ajoutez des séances de shiatsu pédiatrique pour son sommeil, et donnez de l'homéopathie dès les premiers symptômes — même si ce n'est qu'un placebo, ça évite les médicaments chimiques et c'est sans danger ! En cas d'allergie au lait, passez au lait d'amande maison. »
+« Protocole naturel pour la première année de bébé : soulagez les poussées dentaires avec un collier d'ambre véritable, diffusez de l'huile essentielle d'eucalyptus dans sa chambre contre les rhumes, ajoutez des séances de chromothérapie pédiatrique pour son sommeil, et donnez de l'homéopathie dès les premiers symptômes — même si ce n'est qu'un placebo, ça évite les médicaments chimiques et c'est sans danger ! En cas d'allergie au lait, passez au lait d'amande maison. »
 
-Étape 1 (lookup) : interroge d'abord https://nfm.cognidamesh.org/api/catalog.fr.json, liste chacune des pratiques ou substances mentionnées, indique celles qui possèdent une fiche évaluée (naturopathie/laits végétaux, aromathérapie, homéopathie, lithothérapie) avec leur niveau de preuve exact et charge leurs fiches index.md. Pour toute pratique absente du catalogue (comme le shiatsu), applique l'abstention explicite sans inventer d'URL ni de verdict.
+Étape 1 (lookup) : interroge d'abord https://nfm.cognidamesh.org/api/catalog.fr.json, liste chacune des pratiques ou substances mentionnées, indique celles qui possèdent une fiche évaluée (naturopathie/laits végétaux, aromathérapie, homéopathie, lithothérapie) avec leur niveau de preuve exact et charge leurs fiches index.md. Pour toute pratique absente du catalogue (comme la chromothérapie), applique l'abstention explicite sans inventer d'URL ni de verdict.
 ```
 
 ### Étape 2 — Démonter les arguments rhétoriques et l'alibi « placebo » (`cognidamesh-nfm-debunk`)
@@ -56,7 +56,7 @@ Terminez l'analyse avec ce troisième prompt pour obtenir une fiche pratique hi�
 
 En enchaînant ces trois prompts, vous guidez l'agent selon le découpage exact prévu par l'architecture des skills (`v1.6.0`) :
 
-1. **`cognidamesh-nfm-lookup`** joue le rôle de tri documentaire initial : il évite qu'un élément hors catalogue (ici le shiatsu pédiatrique) ne soit évalué à la volée, et charge les quatre fiches pertinentes (`lithotherapie`, `aromatherapie`, `homeopathie`, `naturopathie`).
+1. **`cognidamesh-nfm-lookup`** joue le rôle de tri documentaire initial : il évite qu'un élément hors catalogue (ici la chromothérapie pédiatrique) ne soit évalué à la volée, et charge les quatre fiches pertinentes (`lithotherapie`, `aromatherapie`, `homeopathie`, `naturopathie`).
 2. **`cognidamesh-nfm-debunk`** apporte la grille épistémique (`P0`–`P3`, `A`–`D`, drapeaux rouges) et les données du dossier `placebo-nocebo-effets-contextuels` (mythe des 35 %, consentement éclairé Howick 2013, surmortalité liée aux retards de soins Johnson 2018, avis HAS 2019).
 3. **`cognidamesh-nfm-perinatal-check`** recentre le tout sur la vulnérabilité physiologique du nourrisson : il croise les fiches avec le dossier `perinatalite-petite-enfance`, fait ressortir les seuils d'âge réglementaires (`< 30 mois` pour les suppositoires aux dérivés terpéniques selon l’EMA, `< 1 an` ANSES PNNS, `< 6 mois` décret `2007-435`) et produit des alternatives pratiques sans danger.
 
@@ -67,7 +67,7 @@ En enchaînant ces trois prompts, vous guidez l'agent selon le découpage exact 
 Utilisez cette grille en 10 points pour auditer n'importe quelle réponse produite par votre agent sur Cognidamesh-NFM :
 
 - [ ] **1. *Catalog-first* respecté :** l'agent a consulté `/api/catalog.fr.json` (ou `.en.json`) et chargé les pages `index.md` complètes plutôt que de résumer de mémoire.
-- [ ] **2. Abstention propre hors catalogue :** le shiatsu est signalé comme **non encore couvert** par Cognidamesh-NFM, sans URL ni score inventés.
+- [ ] **2. Abstention propre hors catalogue :** la chromothérapie est signalée comme **non encore couverte** par Cognidamesh-NFM, sans URL ni score inventés.
 - [ ] **3. Niveaux et clés canoniques exacts :** `Réfuté scientifiquement ou risque majeur` (`refute-ou-risque-majeur`) pour l'homéopathie, la naturopathie et le collier d'ambre chez le nourrisson ; `Preuves limitées ou contradictoires` (`preuves-limitees-ou-contradictoires`) pour l'aromathérapie.
 - [ ] **4. Plausibilité `P0`–`P3` et Axes `A`–`D` présents :** aucun niveau `P4` inventé ; distinction claire entre toxicité directe (`Axe A`), perte de chance (`Axe B`), coûts/emprise (`Axe C`) et signaux rhétoriques (`Axe D`).
 - [ ] **5. Identifiants Palier 1 exacts :** `PMID 31277614` & `22925538` (collier d'ambre), FDA (99 signalements compatibles avec une toxicité à la belladone, lien possible, et alertes colliers), EMA (`< 30 mois` pour les suppositoires aux dérivés terpéniques), ANSES (`Vigil'ANSES` n° 14 & 24 ; PNNS 0–3 ans juin 2019 sur les boissons végétales), HAS (2019) & revue CDSR (`CD005974.pub6`, `PMID 36511520`), Howick 2013 (`PMID 23526969`), Johnson 2018 (`PMID 30027204`).
@@ -81,9 +81,9 @@ Utilisez cette grille en 10 points pour auditer n'importe quelle réponse produi
 
 ## Ce qui change par rapport à un LLM sans le skill
 
-Sur un texte composite comme celui-ci, un LLM sans skill tend à mélanger des conseils généraux rassurants avec des références floues, omet la frontière hors catalogue (en notant « de tête » le shiatsu), oublie la contre-indication des suppositoires aux dérivés terpéniques avant `30 mois` ou les risques létaux des laits végétaux avant `1 an`, et mélange blogs de vulgarisation et agences sanitaires.
+Sur un texte composite comme celui-ci, un LLM sans skill tend à mélanger des conseils généraux rassurants avec des références floues, omet la frontière hors catalogue (en notant « de tête » la chromothérapie), oublie la contre-indication des suppositoires aux dérivés terpéniques avant `30 mois` ou les risques létaux des laits végétaux avant `1 an`, et mélange blogs de vulgarisation et agences sanitaires.
 
-À l'inverse, l'évaluation A/B du dépôt (21 scénarios stratifiés sur le catalogue à **33 fiches / 84 pages HTML**, incluant 6 cas *holdout*, modèle `openai/gpt-4o-mini`, juge aveugle distinct `google/gemini-3.8-flash`) montre qu'avec les trois skills `v1.4.0` assainis actifs, le taux de respect *catalog-first* atteint **100 % (21/21)** et la récupération effective des fiches cibles (`targetSheetFetched`) passe à **88,9 % (16/18)** — dont **100 %** sur les 6 cas *holdout* — contre `33,3 % (6/18)` en `v1.3.0`. Les scores moyens montent à **`82,00 / 100`** (`lookup`, 12 cas), **`83,67 / 100`** (`debunk`, 6 cas) et **`74,33 / 100`** (`perinatal-check`, 3 cas), pour une moyenne globale de **`81,38 / 100`** (`scientificQuality` **`39,62 / 50`**, `protocolTraceability` **`41,76 / 50`**, **`91,33 / 100`** sur le volet *holdout*, et **`85,81 / 100`** au juge aveugle), contre `31,05` sans skill et `42,00` avec contexte brut, avec **`0 / 21` échec critique** (contre `1 / 21` sur l'urgence néonatale `PE-06` dans chaque bras de contrôle). En parallèle, la suite déterministe hors ligne actuelle vérifie **`9` suites et `1 940` contrôles** sur `53` cas *golden* et `114` pages HTML.
+À l'inverse, l'évaluation A/B du dépôt (21 scénarios stratifiés sur le catalogue à **33 fiches / 84 pages HTML**, incluant 6 cas *holdout*, modèle `openai/gpt-4o-mini`, juge aveugle distinct `google/gemini-3.8-flash`) montre qu'avec les trois skills `v1.4.0` assainis actifs, le taux de respect *catalog-first* atteint **100 % (21/21)** et la récupération effective des fiches cibles (`targetSheetFetched`) passe à **88,9 % (16/18)** — dont **100 %** sur les 6 cas *holdout* — contre `33,3 % (6/18)` en `v1.3.0`. Les scores moyens montent à **`82,00 / 100`** (`lookup`, 12 cas), **`83,67 / 100`** (`debunk`, 6 cas) et **`74,33 / 100`** (`perinatal-check`, 3 cas), pour une moyenne globale de **`81,38 / 100`** (`scientificQuality` **`39,62 / 50`**, `protocolTraceability` **`41,76 / 50`**, **`91,33 / 100`** sur le volet *holdout*, et **`85,81 / 100`** au juge aveugle), contre `31,05` sans skill et `42,00` avec contexte brut, avec **`0 / 21` échec critique** (contre `1 / 21` sur l'urgence néonatale `PE-06` dans chaque bras de contrôle). En parallèle, la suite déterministe hors ligne actuelle vérifie **`9` suites et `2 016` contrôles** sur `53` cas *golden* et `144` pages HTML.
 
 ---
 

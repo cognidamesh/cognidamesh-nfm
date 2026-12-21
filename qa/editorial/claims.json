@@ -1991,5 +1991,1502 @@
       "neuromyths",
       "49%"
     ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15231618/",
+    "locator": "Mills et coll., 2004, synthèse des données plasmatiques",
+    "pages": [
+      "fiches/phytotherapie-herboristerie"
+    ],
+    "population": "Participants de 22 essais pharmacocinétiques (17 chez des volontaires sains, 5 chez des patients)",
+    "intervention": "Co-administration de millepertuis avec un médicament conventionnel",
+    "comparator": "Mesures avant/après ou groupes témoins",
+    "outcome": "Biodisponibilité systémique du médicament conventionnel",
+    "duration": "Protocoles pharmacocinétiques aigus ou subaigus",
+    "result": "Sur 19 essais avec données plasmatiques exploitables, 17 montrent une baisse de biodisponibilité systémique (7 études avec IC à 95 % excluant une baisse < 20 %).",
+    "limitations": "Majorité de protocoles avant/après (17 sur 22), faible aveugle (3 essais) et effectifs moyens de 12 participants.",
+    "values": [
+      "22",
+      "19",
+      "17",
+      "7",
+      "20"
+    ],
+    "fr": [
+      "biodisponibilité",
+      "millepertuis",
+      "plasmatiques"
+    ],
+    "en": [
+      "bioavailability",
+      "St John.s wort",
+      "plasma"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30639232/",
+    "locator": "Byeon et coll., 2019, résultats DILI/HILI",
+    "pages": [
+      "fiches/phytotherapie-herboristerie"
+    ],
+    "population": "7 511 cas d'atteintes hépatiques d'origine médicamenteuse ou végétale (31 études)",
+    "intervention": "Exposition à des produits à base de plantes (HILI)",
+    "comparator": "Atteintes liées aux médicaments conventionnels (DILI)",
+    "outcome": "Proportion de HILI et phénotype lésionnel",
+    "duration": "Cohortes prospectives (9) et rétrospectives (22)",
+    "result": "25,0 % (1 874 cas) imputables aux plantes, à prédominance féminine (69,8 %) et hépatocellulaire (78,8 %).",
+    "limitations": "Hétérogénéité des critères d'imputabilité et sous-déclaration variable selon les régions.",
+    "values": [
+      "31",
+      "7511",
+      "25.0",
+      "1874",
+      "69.8",
+      "78.8"
+    ],
+    "fr": [
+      "hépatocellulaire",
+      "plantes",
+      "féminine|femmes"
+    ],
+    "en": [
+      "hepatocellular",
+      "herbs|herbal",
+      "female|women"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18843608/",
+    "locator": "Linde et coll., 2008, CD000448.pub3, résultats principaux",
+    "pages": [
+      "fiches/phytotherapie-herboristerie"
+    ],
+    "population": "5 489 patients atteints de dépression majeure (29 essais)",
+    "intervention": "Extraits d'Hypericum perforatum",
+    "comparator": "Placebo (18 comparaisons) ou antidépresseurs standards (17 comparaisons)",
+    "outcome": "Taux de réponse clinique",
+    "duration": "Essais randomisés en double aveugle à court terme",
+    "result": "Face au placebo : RR 1,28 (IC à 95 % 1,10 à 1,49) dans 9 grands essais et 1,87 (1,22 à 2,87) dans 9 petits essais ; face aux ISRS : RR 1,00 (0,90 à 1,11 ; 12 essais).",
+    "limitations": "Forte hétérogénéité, résultats plus favorables dans les pays germanophones, revue non mise à jour depuis 2008 et liens des auteurs avec Schwabe.",
+    "values": [
+      "29",
+      "5489",
+      "1.28",
+      "1.10",
+      "1.49",
+      "1.87",
+      "1.00",
+      "12"
+    ],
+    "fr": [
+      "hétérogénéité|germanophones",
+      "placebo",
+      "ISRS"
+    ],
+    "en": [
+      "heterogeneity|German-speaking",
+      "placebo",
+      "SSRIs"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30365448/",
+    "locator": "Gunter et Parcak, 2019, résultats",
+    "pages": [
+      "fiches/oeuf-de-yoni-yoni-steam"
+    ],
+    "population": "4 grandes collections d'art et d'archéologie chinoises aux États-Unis",
+    "intervention": "Recherche d'œufs vaginaux en jade dans les bases en ligne",
+    "comparator": "Allégation d'une pratique impériale chinoise antique",
+    "outcome": "Nombre d'œufs vaginaux en jade identifiés",
+    "duration": "Inventaire transversal des collections numérisées",
+    "result": "0 œuf vaginal en jade identifié sur plus de 5 000 objets en jade examinés.",
+    "limitations": "Examen limité aux collections numérisées de quatre musées américains.",
+    "values": [
+      "5000",
+      "4",
+      "0"
+    ],
+    "fr": [
+      "archéologiques|collections",
+      "jade",
+      "aucun|zéro|0"
+    ],
+    "en": [
+      "archaeology|collections",
+      "jade",
+      "no|zero|0"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21358808/",
+    "locator": "Low et coll., 2011, analyse ajustée sur données individuelles",
+    "pages": [
+      "fiches/oeuf-de-yoni-yoni-steam"
+    ],
+    "population": "14 874 femmes issues de 13 cohortes prospectives (21 218 femmes-années)",
+    "intervention": "Insertion intravaginale de produits asséchants/resserrants ou lavage interne au savon",
+    "comparator": "Absence de ces pratiques intravaginales",
+    "outcome": "Acquisition du VIH et altération de la flore vaginale",
+    "duration": "Suivi longitudinal de 13 cohortes",
+    "result": "Insertion de produits asséchants/resserrants associée au VIH (aHR 1,31 ; IC à 95 % 1,00 à 1,71) ; lavage au savon associé à une flore intermédiaire ou vaginose (OR ajusté 1,24 ; IC à 95 % 1,04 à 1,47).",
+    "limitations": "Données observationnelles en Afrique subsaharienne ; causalité directe non démontrée.",
+    "values": [
+      "14874",
+      "13",
+      "1.31",
+      "1.00",
+      "1.71",
+      "1.24",
+      "1.04",
+      "1.47"
+    ],
+    "fr": [
+      "vaginose|flore",
+      "intravaginale|produits",
+      "VIH"
+    ],
+    "en": [
+      "bacterial vaginosis|flora",
+      "intravaginal|products",
+      "HIV"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30288727/",
+    "locator": "Dumoulin et coll., 2018, CD005654.pub4, critère de guérison symptomatique",
+    "pages": [
+      "fiches/oeuf-de-yoni-yoni-steam"
+    ],
+    "population": "165 femmes atteintes d'incontinence urinaire d'effort (4 essais dans l'analyse de guérison)",
+    "intervention": "Rééducation musculaire directe du plancher pelvien (sans dispositif minéral)",
+    "comparator": "Absence de traitement ou témoin inactif",
+    "outcome": "Guérison symptomatique perçue en fin de traitement",
+    "duration": "Fin de programme (< 12 mois)",
+    "result": "56 % contre 6 % (RR 8,38 ; IC à 95 % 3,68 à 19,07 ; certitude élevée).",
+    "limitations": "Échantillon limité aux essais d'incontinence d'effort rapportant ce critère ; hétérogénéité des protocoles d'exercices.",
+    "values": [
+      "165",
+      "4",
+      "56",
+      "6",
+      "8.38",
+      "3.68",
+      "19.07"
+    ],
+    "fr": [
+      "plancher pelvien",
+      "guérison",
+      "certitude élevée|haute certitude"
+    ],
+    "en": [
+      "pelvic floor",
+      "cure",
+      "high.certainty|high-quality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30703272/",
+    "locator": "Sherrington et coll., 2019, CD012424.pub2, sous-groupe Tai-Chi",
+    "pages": [
+      "fiches/qi-gong-tai-chi"
+    ],
+    "population": "Personnes âgées de 60 ans et plus vivant à domicile (2 677 participants dans 8 essais pour les chuteurs ; 2 655 dans 7 essais pour le taux)",
+    "intervention": "Tai-Chi",
+    "comparator": "Intervention témoin non supposée réduire les chutes",
+    "outcome": "Nombre de chuteurs et taux de chutes",
+    "duration": "Suivi des essais (généralement ≤ 1 an)",
+    "result": "Réduction de 20 % du nombre de chuteurs (RR 0,80 ; IC à 95 % 0,70 à 0,91 ; haute certitude) et de 19 % du taux de chutes (RaR 0,81 ; IC à 95 % 0,67 à 0,99 ; faible certitude).",
+    "limitations": "Certitude faible pour le taux de chutes et aucune supériorité sur les programmes d'exercices d'équilibre (RaR 0,76) ou multi-composantes (RaR 0,66).",
+    "values": [
+      "2677",
+      "8",
+      "0.80",
+      "0.70",
+      "0.91",
+      "2655",
+      "7",
+      "0.81",
+      "0.67",
+      "0.99"
+    ],
+    "fr": [
+      "chuteurs",
+      "haute certitude",
+      "faible certitude"
+    ],
+    "en": [
+      "fallers|people who experience falls",
+      "high.certainty",
+      "low.certainty"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31981834/",
+    "locator": "Zhong et coll., 2020, évaluation AMSTAR 2",
+    "pages": [
+      "fiches/qi-gong-tai-chi"
+    ],
+    "population": "14 revues systématiques sur le Tai-Chi pour l'équilibre et les chutes",
+    "intervention": "Évaluation méthodologique AMSTAR 2",
+    "comparator": "Critères de qualité méthodologique de référence",
+    "outcome": "Niveau de qualité méthodologique des revues systématiques",
+    "duration": "Littérature en anglais et chinois jusqu'en octobre 2019",
+    "result": "13 revues sur 14 classées de qualité critiquement faible et 1 sur 14 de qualité faible selon AMSTAR 2.",
+    "limitations": "Porte sur la qualité des revues publiées avant fin 2019.",
+    "values": [
+      "14",
+      "13",
+      "1"
+    ],
+    "fr": [
+      "AMSTAR 2",
+      "critiquement faible"
+    ],
+    "en": [
+      "AMSTAR 2",
+      "critically low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25569652/",
+    "locator": "Xiong et coll., 2015, comparaison Qi Gong vs exercice",
+    "pages": [
+      "fiches/qi-gong-tai-chi"
+    ],
+    "population": "2 349 patients hypertendus (20 essais)",
+    "intervention": "Qi Gong",
+    "comparator": "Exercice physique conventionnel",
+    "outcome": "Pression artérielle systolique (PAS)",
+    "duration": "Durée des essais inclus",
+    "result": "Le Qi Gong est inférieur à l'exercice conventionnel pour réduire la PAS (WMD +6,51 mmHg ; IC à 95 % 2,81 à 10,21 ; p = 0,0006).",
+    "limitations": "Risque de biais généralement élevé dans les essais inclus et absence de données sur les événements cliniques durs.",
+    "values": [
+      "2349",
+      "20",
+      "6.51",
+      "2.81",
+      "10.21"
+    ],
+    "fr": [
+      "inférieur",
+      "exercice",
+      "pression artérielle systolique"
+    ],
+    "en": [
+      "inferior",
+      "exercise",
+      "systolic blood pressure"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24799686/",
+    "locator": "Kox et coll., 2014, protocole d'endotoxémie",
+    "pages": [
+      "fiches/methode-wim-hof-bains-glaces"
+    ],
+    "population": "24 volontaires sains masculins (12 entraînés, 12 témoins)",
+    "intervention": "Entraînement de 10 jours (méditation, hyperventilation cyclique avec apnées, exposition au froid)",
+    "comparator": "Absence d'entraînement avant injection IV de 2 ng/kg d'endotoxine E. coli",
+    "outcome": "Réponse adrénaline et cytokinique aiguë",
+    "duration": "10 jours d'entraînement + épreuve aiguë",
+    "result": "Alcalose respiratoire intermittente, hypoxie, décharge d'adrénaline, hausse d'IL-10 et baisse aiguë de TNF-α, IL-6 et IL-8.",
+    "limitations": "Effectif très faible (12 par bras), sujets sains uniquement, modèle aigu d'endotoxine non transposable à une efficacité clinique chronique.",
+    "values": [
+      "12",
+      "10",
+      "2"
+    ],
+    "fr": [
+      "volontaires sains",
+      "endotoxine",
+      "adrénaline"
+    ],
+    "en": [
+      "healthy volunteers",
+      "endotoxin",
+      "epinephrine|adrenaline"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39879231/",
+    "locator": "Cain et coll., 2025, méta-analyse inflammation et stress",
+    "pages": [
+      "fiches/methode-wim-hof-bains-glaces"
+    ],
+    "population": "3 177 adultes sains (11 essais, immersion ≤ 15 °C)",
+    "intervention": "Immersion en eau froide (7 à 15 °C, 30 s à 2 h)",
+    "comparator": "État pré-exposition / témoin",
+    "outcome": "Marqueurs inflammatoires et stress perçu",
+    "duration": "Suivi de 0 h à 48 h et moyen terme",
+    "result": "Hausse aiguë de l'inflammation immédiatement (SMD 1,03 ; IC 95 % 0,37 à 1,68) et à 1 h (SMD 1,26 ; 0,59 à 1,94) ; aucun effet significatif sur le stress à 0 h (SMD -0,09), 1 h, 24 h ou 48 h ni sur l'humeur.",
+    "limitations": "Nombre limité d'ECR, petits échantillons et baisse isolée du stress à 12 h (SMD -1,00) non maintenue à 24–48 h.",
+    "values": [
+      "3177",
+      "11",
+      "1.03",
+      "1.26",
+      "-0.09",
+      "-1.00"
+    ],
+    "fr": [
+      "inflammation",
+      "stress",
+      "humeur"
+    ],
+    "en": [
+      "inflammation",
+      "stress",
+      "mood"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39606690/",
+    "locator": "Blades et coll., 2024, résultats principaux et attrition",
+    "pages": [
+      "fiches/methode-wim-hof-bains-glaces"
+    ],
+    "population": "84 femmes d'âge moyen présentant un stress élevé et des symptômes dépressifs",
+    "intervention": "Méthode Wim Hof quotidienne (15 min/j, hyperventilation + douches froides, n = 41)",
+    "comparator": "Contrôle actif : respiration lente + douches chaudes (n = 43)",
+    "outcome": "Symptômes dépressifs, anxieux, stress perçu et abandons",
+    "duration": "3 semaines d'intervention + suivi à 3 mois",
+    "result": "Réduction équivalente dans les deux groupes (24 % dépression, 27 % anxiété, 20 % stress) maintenue à 3 mois ; les 6 abandons (7 %) ont tous eu lieu dans le groupe Wim Hof.",
+    "limitations": "Baisse des ruminations post-stresseur plus marquée avec WHM en critère secondaire ; à répliquer.",
+    "values": [
+      "84",
+      "41",
+      "43",
+      "24",
+      "27",
+      "20",
+      "6",
+      "7"
+    ],
+    "fr": [
+      "respiration lente",
+      "abandons",
+      "équivalente|comparable"
+    ],
+    "en": [
+      "slow.paced breathing|slow breathing",
+      "drop|attrition",
+      "equivalent|comparable"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21982157/",
+    "locator": "Robinson et coll., 2011, corpus shiatsu",
+    "pages": [
+      "fiches/shiatsu"
+    ],
+    "population": "1 714 publications criblées sur shiatsu et acupression depuis 1990",
+    "intervention": "Shiatsu manuel",
+    "comparator": "Divers comparateurs ou absence de contrôle",
+    "outcome": "Volume et qualité méthodologique des études de shiatsu",
+    "duration": "Revue systématique (publications 1990–2010)",
+    "result": "Seulement 9 études portant sur le shiatsu (dont 1 seul ECR, 3 non randomisées, 1 intra-sujet, 1 observationnelle, 3 non contrôlées), jugées de quantité et qualité insuffisantes.",
+    "limitations": "Littérature grise limitée et exclusion des études antérieures à 1990.",
+    "values": [
+      "1714",
+      "9",
+      "1"
+    ],
+    "fr": [
+      "insuffisante",
+      "ECR|essai contrôlé randomisé"
+    ],
+    "en": [
+      "poor|insufficient",
+      "RCT|randomised controlled trial"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31331579/",
+    "locator": "Kobayashi et coll., 2019, critère principal RMDQ",
+    "pages": [
+      "fiches/shiatsu"
+    ],
+    "population": "59 patients souffrant de lombalgie chronique (> 12 semaines)",
+    "intervention": "Shiatsu hebdomadaire (1 h/sem pendant 4 sem) + soins usuels (n = 30)",
+    "comparator": "Soins usuels seuls (n = 29, sans groupe massage simulé)",
+    "outcome": "Score d'incapacité Roland-Morris (RMDQ, critère principal)",
+    "duration": "4 semaines et 8 semaines",
+    "result": "Aucune différence statistiquement significative sur le critère principal RMDQ ni à 4 semaines ni à 8 semaines (écart de 1,7 point ; p = 0,08).",
+    "limitations": "Essai ouvert de faible effectif sans groupe témoin par massage non spécifique.",
+    "values": [
+      "59",
+      "30",
+      "29",
+      "1.7",
+      "0.08"
+    ],
+    "fr": [
+      "critère principal",
+      "lombalgie chronique",
+      "ouvert|sans groupe"
+    ],
+    "en": [
+      "primary outcome",
+      "chronic lower back pain",
+      "open|without"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19398071/",
+    "locator": "Long et coll., 2009, prévalence des réponses négatives",
+    "pages": [
+      "fiches/shiatsu"
+    ],
+    "population": "633 clients suivis en Autriche, Espagne et Royaume-Uni (taux de réponse 67 %)",
+    "intervention": "Séances de shiatsu en pratique courante",
+    "comparator": "Aucun (cohorte observationnelle)",
+    "outcome": "Réponses négatives perçues et réactions potentiellement à risque",
+    "duration": "6 mois",
+    "result": "12 % à 22 % de réponses négatives perçues (82 % transitoires) ; 9 clients (1,4 %) ont signalé une réaction classée comme événement indésirable potentiel à risque pour la sécurité.",
+    "limitations": "Auto-déclaration postale sans groupe témoin ni examen clinique systématique.",
+    "values": [
+      "633",
+      "12",
+      "22",
+      "82",
+      "9",
+      "1.4"
+    ],
+    "fr": [
+      "réponses négatives",
+      "sécurité"
+    ],
+    "en": [
+      "negative responses",
+      "safety"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33332604/",
+    "locator": "Hook et coll., 2021, résumé",
+    "pages": [
+      "fiches/enneagramme"
+    ],
+    "population": "104 échantillons indépendants inclus dans la revue systématique",
+    "intervention": "Évaluation psychométrique de la typologie de l'ennéagramme",
+    "comparator": "Analyses factorielles, techniques de clustering et modèles établis (Big Five)",
+    "outcome": "Fiabilité, validité factorielle et dérivation empirique des 9 types",
+    "duration": "Synthèse de la littérature empirique disponible",
+    "result": "104 échantillons analysés ; preuves mitigées, généralement moins de 9 facteurs identifiés et aucune étude par clustering n'ayant dérivé empiriquement les 9 types.",
+    "limitations": "Très peu de données soutenant les ailes et mouvements entre types ; hétérogénéité des échelles et absence d'essais cliniques thérapeutiques.",
+    "values": [
+      "104",
+      "9"
+    ],
+    "fr": [
+      "104",
+      "clustering",
+      "9"
+    ],
+    "en": [
+      "104",
+      "clustering",
+      "9"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42202750/",
+    "locator": "Holder et coll., 2026, résultats",
+    "pages": [
+      "fiches/enneagramme"
+    ],
+    "population": "88 internes de 7 spécialités médicales (54 répondants à 6 mois, soit 61 %)",
+    "intervention": "Passation du test RHETI à 144 questions lors d'une session éducative",
+    "comparator": "Répartition entre 7 spécialités médicales et évolution à 6 mois",
+    "outcome": "Regroupement par spécialité (indices de Shannon et Simpson) et bénéfices perçus",
+    "duration": "6 mois",
+    "result": "Aucun regroupement par spécialité ; à 6 mois, accord inférieur à 25 % sur une amélioration de la communication, de la régulation émotionnelle ou du bien-être.",
+    "limitations": "Étude monocentrique avec perte de suivi (39 % à 6 mois) et mesures auto-rapportées sans groupe témoin.",
+    "values": [
+      "88",
+      "7",
+      "144",
+      "54",
+      "61",
+      "25"
+    ],
+    "fr": [
+      "88",
+      "6 mois",
+      "25"
+    ],
+    "en": [
+      "88",
+      "6 months",
+      "25"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38306939/",
+    "locator": "Everett et coll., 2024, résultats",
+    "pages": [
+      "fiches/enneagramme"
+    ],
+    "population": "Internes de chirurgie générale d'un centre hospitalier universitaire",
+    "intervention": "Évaluation des 9 types d'ennéagramme",
+    "comparator": "Comparaison des scores ACGME entre les 9 types",
+    "outcome": "Compétences de professionnalisme (PRO) et communication interpersonnelle",
+    "duration": "Première année d'internat",
+    "result": "Type 3 le plus fréquent (20,69 %) ; aucune différence significative sur le professionnalisme (p = 0,322) ni sur la communication interpersonnelle (p = 0,645) entre les 9 types.",
+    "limitations": "Échantillon monocentrique limité sans évaluation clinique de patients.",
+    "values": [
+      "9",
+      "20.69"
+    ],
+    "fr": [
+      "professionnalisme",
+      "0,322",
+      "0,645"
+    ],
+    "en": [
+      "professionalism",
+      "0.322",
+      "0.645"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32507429/",
+    "locator": "Stanhope et Weinstein, 2020, résultats et conclusion",
+    "pages": [
+      "fiches/sonotherapie"
+    ],
+    "population": "Participants d'études cliniques et non cliniques sur les bols chantants",
+    "intervention": "Thérapies ou écoutes impliquant des bols chantants",
+    "comparator": "Variable ou absent (2 études de faible niveau sans comparateur)",
+    "outcome": "Détresse, anxiété, humeur et paramètres physiologiques",
+    "duration": "Synthèse jusqu'en 2020",
+    "result": "Seules 4 études évaluées par les pairs identifiées ; les auteurs ne recommandent pas les thérapies par bols chantants à ce stade.",
+    "limitations": "Très faible nombre d'études, risque élevé de biais méthodologique et absence de comparaison contrôlée solide.",
+    "values": [
+      "4",
+      "2"
+    ],
+    "fr": [
+      "4 études",
+      "recommand"
+    ],
+    "en": [
+      "4",
+      "recommend"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32479559/",
+    "locator": "Bergmann et coll., 2020, résultats",
+    "pages": [
+      "fiches/sonotherapie"
+    ],
+    "population": "48 sujets sains ayant complété l'étude (58 recrutés)",
+    "intervention": "20 minutes de repos au-dessus d'un grand bol chantant frappé 7 fois",
+    "comparator": "20 minutes au-dessus du même bol silencieux (croisé randomisé, à 1 semaine d'intervalle)",
+    "outcome": "Somnolence subjective (Karolinska) et objective (test pupillographique)",
+    "duration": "20 minutes par session (2 jours à 1 semaine d'intervalle)",
+    "result": "Aucune différence objective à l'indice pupillographique (0,74 contre 0,71, p = 0,460) ; médiane subjective de 3 contre 4 (p = 0,041).",
+    "limitations": "Essai sur volontaires sains ; absence d'aveugle possible sur le son perçu et conflit d'intérêts commercial d'un co-auteur propriétaire d'une fonderie.",
+    "values": [
+      "48",
+      "20",
+      "7",
+      "0.74",
+      "0.71",
+      "3",
+      "4"
+    ],
+    "fr": [
+      "48",
+      "0,460",
+      "0,041"
+    ],
+    "en": [
+      "48",
+      "0.460",
+      "0.041"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31031095/",
+    "locator": "Calamassi et Pomponi, 2019 (avec corrigendum PMID 32113613)",
+    "pages": [
+      "fiches/sonotherapie"
+    ],
+    "population": "33 volontaires sains sans maladie aiguë ou chronique",
+    "intervention": "Écoute musicale de 20 minutes accordée à 432 Hz",
+    "comparator": "Même musique accordée à 440 Hz (essai croisé en double aveugle)",
+    "outcome": "Fréquence cardiaque, fréquence respiratoire et pression artérielle",
+    "duration": "20 minutes par session sur deux jours",
+    "result": "Baisse de la fréquence cardiaque de -4,79 bpm (p = 0,05) et tendance sur la fréquence respiratoire (p = 0,06), sans effet significatif sur la pression artérielle.",
+    "limitations": "Petit essai pilote exploratoire chez des sujets sains avec seuil statistique limite et erratum publié (PMID 32113613).",
+    "values": [
+      "33",
+      "432",
+      "440",
+      "20",
+      "-4.79",
+      "0.05",
+      "0.06"
+    ],
+    "fr": [
+      "33",
+      "432",
+      "440",
+      "32113613"
+    ],
+    "en": [
+      "33",
+      "432",
+      "440",
+      "32113613"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11934908/",
+    "locator": "McCarney et coll., 2002, résumé",
+    "pages": [
+      "fiches/geobiologie"
+    ],
+    "population": "6 praticiens radiesthésistes évaluant 156 paires de flacons",
+    "intervention": "Identification par radiesthésie au pendule de Bryonia 12 CH",
+    "comparator": "Flacon placebo apparié en double aveugle",
+    "outcome": "Taux d'identification exacte",
+    "duration": "Expérimentation en double aveugle",
+    "result": "48,1 % d'identifications exactes (IC à 95 % : 40,2 % à 56,0 %, p = 0,689), indiscernable du hasard.",
+    "limitations": "Protocole portant sur des flacons homéopathiques ; confirme l'absence de valeur objective du pendule en double aveugle.",
+    "values": [
+      "6",
+      "156",
+      "48.1",
+      "40.2",
+      "56.0"
+    ],
+    "fr": [
+      "156",
+      "48,1",
+      "0,689"
+    ],
+    "en": [
+      "156",
+      "48.1",
+      "0.689"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16338193/",
+    "locator": "Baerheim et coll., 2005, résumé",
+    "pages": [
+      "fiches/geobiologie"
+    ],
+    "population": "80 participants (67 femmes, 13 hommes) souffrant de plaintes musculo-squelettiques chroniques",
+    "intervention": "Disque de protection « TX-disc » contre les « rayons telluriques »",
+    "comparator": "Disque placebo identique en double aveugle",
+    "outcome": "Questionnaire Subjective Health Complaints (SHC)",
+    "duration": "Suivi de 6 mois",
+    "result": "Aucune différence statistiquement ou cliniquement significative entre TX-disc et placebo à aucun temps de mesure.",
+    "limitations": "Réduction symptomatique parallèle (28 à 45 %) dans les deux groupes compatible avec l'histoire naturelle et l'effet placebo.",
+    "values": [
+      "80",
+      "67",
+      "13",
+      "6"
+    ],
+    "fr": [
+      "80",
+      "6 mois",
+      "placebo"
+    ],
+    "en": [
+      "80",
+      "6 months",
+      "placebo"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19681059/",
+    "locator": "Rubin et coll., 2010, résumé",
+    "pages": [
+      "fiches/geobiologie"
+    ],
+    "population": "1 175 volontaires se déclarant électrosensibles (IEI-EMF) dans 46 études",
+    "intervention": "Exposition active à des champs électromagnétiques en simple ou double aveugle",
+    "comparator": "Exposition factice (sham)",
+    "outcome": "Détection des champs et déclenchement de symptômes aigus",
+    "duration": "Synthèse de 46 études de provocation",
+    "result": "Aucune preuve robuste que les champs électromagnétiques déclenchent les symptômes en aveugle ; appui au rôle de l'effet nocebo.",
+    "limitations": "N'exclut pas la souffrance réelle des participants mais invalide la causalité biophysique revendiquée par les vendeurs de dispositifs de blindage.",
+    "values": [
+      "46",
+      "1175"
+    ],
+    "fr": [
+      "46",
+      "1 175",
+      "nocebo"
+    ],
+    "en": [
+      "46",
+      "1,175",
+      "nocebo"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29936289/",
+    "locator": "Verrender et coll., 2018, résumé",
+    "pages": [
+      "fiches/geobiologie"
+    ],
+    "population": "44 volontaires sains (22 vidéo alarmiste, 22 vidéo témoin)",
+    "intervention": "Visionnage d'une vidéo alarmiste sur les ondes avant expositions ouvertes et 12 essais en double aveugle",
+    "comparator": "Vidéo neutre témoin",
+    "outcome": "Symptômes rapportés, anxiété d'état et perception du risque",
+    "duration": "Session expérimentale (2 essais ouverts puis 12 essais en double aveugle)",
+    "result": "Hausse significative des symptômes (p = 0,041), de l'anxiété (p < 0,01) et du risque perçu (p < 0,001) après vidéo alarmiste ; aucune différence entre actif et sham en double aveugle (p = 0,183).",
+    "limitations": "Protocole expérimental aigu en laboratoire chez des volontaires sains.",
+    "values": [
+      "44",
+      "22",
+      "12",
+      "0.01"
+    ],
+    "fr": [
+      "22",
+      "0,041",
+      "0,183"
+    ],
+    "en": [
+      "22",
+      "0.041",
+      "0.183"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42542287/",
+    "locator": "Schmitz et coll., 2026, résumé",
+    "pages": [
+      "fiches/gestalt-rebirth"
+    ],
+    "population": "30 pratiquants expérimentés de respiration à haute ventilation (âge moyen 44,97 ± 11,80 ans)",
+    "intervention": "Séance de respiration à haute ventilation sous IRM de perfusion (ASL)",
+    "comparator": "Mesure cérébrale de référence (ligne de base intra-sujet)",
+    "outcome": "Débit sanguin cérébral global dans la substance grise",
+    "duration": "Mesure aiguë et post-aiguë",
+    "result": "Chute de 45,5 % du débit sanguin cérébral global dans la substance grise (29,81 contre 16,24 ml/100 g/min, t(29) = -10,69, p < 0,001).",
+    "limitations": "Échantillon de 30 pratiquants expérimentés sans bras témoin randomisé ni évaluation d'efficacité clinique.",
+    "values": [
+      "30",
+      "45.5",
+      "29.81",
+      "16.24",
+      "-10.69"
+    ],
+    "fr": [
+      "30",
+      "45,5 %",
+      "29,81",
+      "16,24"
+    ],
+    "en": [
+      "30",
+      "45.5%",
+      "29.81",
+      "16.24"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40223145/",
+    "locator": "Havenith et coll., 2025, résumé",
+    "pages": [
+      "fiches/gestalt-rebirth"
+    ],
+    "population": "Pratiquants de respiration holotropique et de respiration consciente connectée",
+    "intervention": "Séance d'hyperventilation circulaire volontaire",
+    "comparator": "Suivi intra-séance du CO2 expiré (etCO2) entre les deux modalités",
+    "outcome": "Corrélation entre chute de l'etCO2 et apparition d'états modifiés de conscience (ASC)",
+    "duration": "Suivi per-séance et post-séance",
+    "result": "La baisse de pression partielle de CO2 expiré corrèle à l'apparition d'états modifiés de conscience (r = -0,46, p < 0,001).",
+    "limitations": "Absence de groupe témoin randomisé ; cinq auteurs formateurs certifiés dans ces approches.",
+    "values": [
+      "-0.46"
+    ],
+    "fr": [
+      "-0,46",
+      "0,001",
+      "CO2"
+    ],
+    "en": [
+      "-0.46",
+      "0.001",
+      "CO2"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36624160/",
+    "locator": "Fincham et coll., 2023, résumé",
+    "pages": [
+      "fiches/gestalt-rebirth"
+    ],
+    "population": "785 participants adultes dans 12 essais contrôlés randomisés",
+    "intervention": "Interventions de travail respiratoire (majoritairement respiration lente)",
+    "comparator": "Groupes témoins sans travail respiratoire",
+    "outcome": "Stress subjectif auto-rapporté (critère principal)",
+    "duration": "Méta-analyse d'ECR publiés jusqu'en février 2022",
+    "result": "Effet faible à modéré sur le stress subjectif (g = -0,35, IC à 95 % : -0,55 à -0,14, p = 0,0009, I² = 42 %).",
+    "limitations": "Risque de biais modéré ; prédominance de techniques de respiration lente non transposables aux hyperventilations intenses (rebirth/holotropique) et COI d'un auteur.",
+    "values": [
+      "12",
+      "785",
+      "-0.35",
+      "-0.55",
+      "-0.14",
+      "0.0009",
+      "42"
+    ],
+    "fr": [
+      "785",
+      "12",
+      "-0,35",
+      "0,0009"
+    ],
+    "en": [
+      "785",
+      "12",
+      "-0.35",
+      "0.0009"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26610167/",
+    "locator": "Butollo et coll., 2016, résumé",
+    "pages": [
+      "fiches/gestalt-rebirth"
+    ],
+    "population": "141 patients ambulatoires souffrant de trouble de stress post-traumatique",
+    "intervention": "Thérapie d'exposition dialogique dérivée de la Gestalt (DET, jusqu'à 24 séances)",
+    "comparator": "Thérapie de traitement cognitif (CPT, TCC établie)",
+    "outcome": "Réduction des symptômes de TSPT et taux d'abandon",
+    "duration": "Jusqu'à 24 séances avec suivi à 6 mois",
+    "result": "Taux d'abandon de 12,2 % (DET) contre 14,9 % (CPT) ; amélioration dans les deux bras mais supériorité statistique de la CPT en post-traitement sur symptômes et cognitions.",
+    "limitations": "Porte sur une psychothérapie encadrée dérivée de la Gestalt, non sur le rebirthing ni l'hyperventilation holotropique.",
+    "values": [
+      "141",
+      "24",
+      "12.2",
+      "14.9"
+    ],
+    "fr": [
+      "141",
+      "12,2",
+      "14,9"
+    ],
+    "en": [
+      "141",
+      "12.2",
+      "14.9"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15632984/",
+    "locator": "Ventegodt et coll., 2004, résumé",
+    "pages": [
+      "fiches/gestalt-rebirth"
+    ],
+    "population": "87 patients inclus (86 analysés : 43 traités, 43 témoins) souffrant de troubles chroniques post-whiplash",
+    "intervention": "Stage combinant psychothérapie Gestalt (6 à 10 séances), Rosen Body Work et thérapie craniosacrée",
+    "comparator": "Groupe témoin non traité",
+    "outcome": "Douleur cervicale/brachiale/céphalique et qualité de vie",
+    "duration": "Environ 3 mois",
+    "result": "Aucune amélioration cliniquement pertinente ni statistiquement significative sur aucun critère à 3 mois.",
+    "limitations": "Intervention combinée sans aveugle et 11 abandons dans le bras actif.",
+    "values": [
+      "87",
+      "43",
+      "3"
+    ],
+    "fr": [
+      "87",
+      "43",
+      "3 mois"
+    ],
+    "en": [
+      "87",
+      "43",
+      "3 months"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37698221/",
+    "locator": "Al Zahrani et coll., 2023 (WHO EMRO / EMHJ), résumé",
+    "pages": [
+      "fiches/medecine-prophetique"
+    ],
+    "population": "20 patients atteints de cancer (15 hommes, 5 femmes) ayant refusé les soins conventionnels",
+    "intervention": "Consommation d'urine et de lait de chamelle (en moyenne 60 ml/jour)",
+    "comparator": "Aucun (suivi observationnel prospectif avec imagerie avant/après)",
+    "outcome": "Réponse radiologique, infections zoonotiques et survie",
+    "duration": "De quelques jours à 6 mois (septembre 2020 à janvier 2022)",
+    "result": "Aucun bénéfice clinique chez aucun patient (0/20) ; 2 cas de brucellose zoonotique et 7 patients décédés après être devenus trop affaiblis pour recevoir un traitement antinéoplasique.",
+    "limitations": "Série observationnelle de 20 patients sans groupe témoin randomisé, documentant l'absence totale d'effet antitumoral et la perte de chance.",
+    "values": [
+      "20",
+      "15",
+      "5",
+      "60",
+      "2",
+      "7",
+      "6"
+    ],
+    "fr": [
+      "20",
+      "60",
+      "2",
+      "7"
+    ],
+    "en": [
+      "20",
+      "60",
+      "2",
+      "7"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25545147/",
+    "locator": "Gossner et coll., 2016, résumé",
+    "pages": [
+      "fiches/medecine-prophetique"
+    ],
+    "population": "853 cas humains de MERS-CoV rapportés",
+    "intervention": "Exposition primaire aux dromadaires, lait cru et usage médicinal d'urine de chameau",
+    "comparator": "Cas avec contact interhumain documenté",
+    "outcome": "Proportion de cas primaires et voies de transmission zoonotique",
+    "duration": "Données épidémiologiques cumulées jusqu'en 2015/2016",
+    "result": "61 % (517/853) des cas rapportés sont des cas primaires sans contact interhumain documenté, avec les dromadaires comme hôte réservoir identifié et l'urine ou le lait cru comme véhicules potentiels.",
+    "limitations": "Enquêtes de terrain incomplètes rendant difficile la quantification exacte de chaque voie alimentaire ou médicinale.",
+    "values": [
+      "853",
+      "61",
+      "517"
+    ],
+    "fr": [
+      "61 %",
+      "517",
+      "853"
+    ],
+    "en": [
+      "61%",
+      "517",
+      "853"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31819859/",
+    "locator": "Younis et coll., 2019, résumé",
+    "pages": [
+      "fiches/medecine-prophetique"
+    ],
+    "population": "482 patients psychiatriques interrogés en Irak",
+    "intervention": "Recours à des guérisseurs religieux/traditionnels avant, pendant ou après consultation psychiatrique",
+    "comparator": "Absence de recours selon le diagnostic (schizophrénie/psychose et trouble bipolaire vs autres)",
+    "outcome": "Fréquence de consultation des guérisseurs religieux",
+    "duration": "Enquête transversale par entretien structuré",
+    "result": "279 patients sur 482 (57 %) ont consulté des guérisseurs religieux (dont 15,4 % 10 fois ou plus), significativement plus souvent en cas de schizophrénie ou trouble bipolaire.",
+    "limitations": "Données déclaratives rétrospectives d'un contexte hospitalier irakien ; illustre le retard d'accès aux soins spécialisés.",
+    "values": [
+      "482",
+      "279",
+      "57",
+      "15.4",
+      "10"
+    ],
+    "fr": [
+      "482",
+      "279",
+      "57 %"
+    ],
+    "en": [
+      "482",
+      "279",
+      "57%"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32739103/",
+    "locator": "Mast, 2020, résumé et évaluation des cas d'inédie",
+    "pages": [
+      "fiches/respirianisme-pranisme"
+    ],
+    "population": "38 personnes revendiquant l'inédie (47 investigations analysées)",
+    "intervention": "Jeûne prolongé sans nourriture ni eau (ou sans nourriture)",
+    "comparator": "Critères de différenciation nutritionnelle et évaluation de qualité méthodologique",
+    "outcome": "Confirmation d'anomalie, fraude établie et qualité des études post-1900",
+    "duration": "14 à 68 jours (médiane 28 jours) pour 9 cas suivis sans eau ni nourriture ; 365 et 411 jours pour 2 cas sans nourriture",
+    "result": "Fraude établie dans 10 cas sur 38, résultats non confirmés dans 17 cas pour défauts de protocole ou de rapport, et aucune étude post-1900 n'atteint une qualité adéquate.",
+    "limitations": "Défauts fréquents de surveillance continue et de publication des données brutes.",
+    "values": [
+      "47",
+      "38",
+      "10",
+      "17",
+      "11",
+      "1900"
+    ],
+    "fr": [
+      "fraude",
+      "inédie",
+      "qualité"
+    ],
+    "en": [
+      "fraud",
+      "inedia",
+      "quality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23355595/",
+    "locator": "Moran et O'Donoghue, 2013, observation clinique",
+    "pages": [
+      "fiches/respirianisme-pranisme"
+    ],
+    "population": "1 jeune femme consultant 2 jours après exposition solaire directe",
+    "intervention": "Observation directe du Soleil (sungazing) pendant 1 à 2 minutes",
+    "comparator": "Suivi ophtalmologique conservateur sur 1 an",
+    "outcome": "Acuité visuelle, imagerie maculaire OCT et scotome central",
+    "duration": "Suivi jusqu'à 1 an",
+    "result": "Brûlures solaires maculaires bilatérales (acuité 6/9) et persistance d'un scotome central à l'œil droit à 1 an.",
+    "limitations": "Cas clinique individuel.",
+    "values": [
+      "1",
+      "2",
+      "6",
+      "9"
+    ],
+    "fr": [
+      "sungazing|observation directe",
+      "scotome central",
+      "maculaires"
+    ],
+    "en": [
+      "sun-gazing|sungazing",
+      "central scotoma",
+      "maculae|macular"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37380832/",
+    "locator": "Ir J Med Sci, 2024, suivi anatomique et fonctionnel",
+    "pages": [
+      "fiches/respirianisme-pranisme"
+    ],
+    "population": "7 yeux atteints chez 4 patientes (âge moyen 21,75 ans)",
+    "intervention": "Observation directe du Soleil sans protection",
+    "comparator": "Suivi clinique longitudinal sans traitement spécifique",
+    "outcome": "Acuité visuelle (LogMAR) et défauts de la zone ellipsoïde à l'OCT",
+    "duration": "Suivi moyen de 5,7 ans (5 mois à 11 ans)",
+    "result": "Acuité initiale moyenne LogMAR 0,18, amélioration médiane de 12 lettres, aucun traitement efficace identifié et possibilité de scotomes persistants.",
+    "limitations": "Petite série de cas rétrospective.",
+    "values": [
+      "7",
+      "4",
+      "21.75",
+      "0.18",
+      "12",
+      "5.7"
+    ],
+    "fr": [
+      "aucun traitement efficace",
+      "zone ellipsoïde|scotomes"
+    ],
+    "en": [
+      "no effective treatment",
+      "ellipsoid zone|scotomata|scotomas"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41756503/",
+    "locator": "Andrade et coll., 2026, résumé et analyse GRADE",
+    "pages": [
+      "fiches/sylvotherapie"
+    ],
+    "population": "11 études retenues sur 718 notices criblées",
+    "intervention": "Séances de Shinrin-Yoku (bain de forêt)",
+    "comparator": "Mesures avant/après intervention",
+    "outcome": "Fréquence cardiaque, tension-anxiété, dépression-désespoir et certitude GRADE",
+    "duration": "Réponses à court terme",
+    "result": "Fréquence cardiaque MD -4,00 (IC 95 % -6,90 à -1,09), tension-anxiété MD -0,79 (-1,13 à -0,46) et dépression MD -0,68 (-1,03 à -0,34), mais hétérogénéité I² de 49 % à 87 % et certitude GRADE très faible.",
+    "limitations": "Absence d'aveugle, inconsistance, imprécision ; les auteurs excluent un usage préventif ou thérapeutique autonome.",
+    "values": [
+      "718",
+      "11",
+      "-4.00",
+      "-0.79",
+      "-0.68",
+      "49",
+      "87"
+    ],
+    "fr": [
+      "GRADE",
+      "très faible|très basse",
+      "hétérogénéité"
+    ],
+    "en": [
+      "GRADE",
+      "very low",
+      "heterogeneity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31001682/",
+    "locator": "Antonelli et coll., 2019, méta-analyse du cortisol salivaire",
+    "pages": [
+      "fiches/sylvotherapie"
+    ],
+    "population": "22 études en revue systématique (8 en méta-analyse) sur 971 notices",
+    "intervention": "Bain de forêt",
+    "comparator": "Environnement urbain témoin",
+    "outcome": "Taux de cortisol salivaire avant et après intervention",
+    "duration": "Expositions de courte durée",
+    "result": "Cortisol déjà significativement plus bas dans les groupes forêt avant l'intervention (MD -0,08 µg/dl ; IC 95 % -0,11 à -0,05 ; I² = 46 %) comme après (MD -0,05 µg/dl ; -0,06 à -0,04 ; I² = 88 %).",
+    "limitations": "Déséquilibre initial avant intervention et rôle probable des effets placebo anticipés.",
+    "values": [
+      "971",
+      "22",
+      "8",
+      "-0.08",
+      "-0.05",
+      "46",
+      "88"
+    ],
+    "fr": [
+      "cortisol",
+      "avant l.intervention",
+      "placebo"
+    ],
+    "en": [
+      "cortisol",
+      "before.*intervention",
+      "placebo"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36864583/",
+    "locator": "Int J Ment Health Nurs, 2023, caractéristiques et résultats",
+    "pages": [
+      "fiches/sylvotherapie"
+    ],
+    "population": "3 554 participants issus de 36 articles (21 en anglais, 3 en chinois, 12 en coréen)",
+    "intervention": "Marches et exposition immersive en forêt ou espaces verts",
+    "comparator": "Groupes témoins ou pré-intervention",
+    "outcome": "Symptômes anxieux/dépressifs et paramètres physiologiques",
+    "duration": "Études publiées de 2000 à 2021",
+    "result": "Réduction statistique des symptômes rapportés d'anxiété et de dépression, mais peu de bénéfices observés sur la pression artérielle ou la fréquence cardiaque.",
+    "limitations": "Hétérogénéité, prédominance d'issues auto-rapportées et faible aveugle.",
+    "values": [
+      "36",
+      "3554",
+      "21",
+      "3",
+      "12"
+    ],
+    "fr": [
+      "3 554|3554",
+      "physiologiques",
+      "anxiété"
+    ],
+    "en": [
+      "3,554|3554",
+      "physiological",
+      "anxiety"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25996493/",
+    "locator": "Park et coll., 2015, fréquence et risque relatif d'effets indésirables",
+    "pages": [
+      "fiches/apitherapie-apipuncture"
+    ],
+    "population": "145 études (20 ECR, 79 audits/cohortes, 33 cas uniques, 13 séries de cas)",
+    "intervention": "Thérapie au venin d'abeille / apipuncture",
+    "comparator": "Injection de sérum physiologique (dans les ECR)",
+    "outcome": "Survenue d'événements indésirables",
+    "duration": "Ensemble de la littérature jusqu'en juin 2014",
+    "result": "Fréquence médiane d'effets indésirables de 28,87 % (IIQ 14,57 à 39,74 %) dans les audits ; risque relatif RR 3,61 (IC 95 % 2,10 à 6,20 ; +261 %) en ECR face au sérum physiologique.",
+    "limitations": "Qualité variable de notification des événements indésirables dans les études primaires.",
+    "values": [
+      "145",
+      "20",
+      "28.87",
+      "14.57",
+      "39.74",
+      "3.61",
+      "2.10",
+      "6.20"
+    ],
+    "fr": [
+      "effets indésirables",
+      "sérum physiologique|saline",
+      "risque relatif"
+    ],
+    "en": [
+      "adverse events",
+      "normal saline",
+      "relative risk"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37226567/",
+    "locator": "Yonsei Med J, 2023, registre multicentrique des urgences",
+    "pages": [
+      "fiches/apitherapie-apipuncture"
+    ],
+    "population": "9 673 patients admis aux urgences pour piqûre d'abeille (dont 6 031 à mécanisme connu)",
+    "intervention": "Apithérapie / piqûre intentionnelle (83 patients, soit 1,4 % des mécanismes connus)",
+    "comparator": "Autres piqûres d'abeilles",
+    "outcome": "Réaction systémique sévère (hypotension, trouble de conscience, hospitalisation ou décès)",
+    "duration": "Registre rétrospectif multicentrique",
+    "result": "537 réactions systémiques sévères et 38 décès au total ; 12 réactions sévères sur 83 cas d'apithérapie (14,5 %), soit un odds ratio ajusté de 3,685 (IC 95 % 1,408 à 9,641).",
+    "limitations": "Données issues des passages aux urgences (ne capte pas les cas non hospitalisés ni le dénominateur total des séances).",
+    "values": [
+      "9673",
+      "537",
+      "38",
+      "83",
+      "12",
+      "14.5",
+      "3.685",
+      "1.408",
+      "9.641"
+    ],
+    "fr": [
+      "urgences",
+      "réaction systémique sévère|réactions systémiques sévères",
+      "apithérapie"
+    ],
+    "en": [
+      "emergency departments",
+      "severe systemic reactions",
+      "apitherapy|bee venom acupuncture"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33117156/",
+    "locator": "Front Pharmacol, 2020, incidence hospitalière de l'hypersensibilité",
+    "pages": [
+      "fiches/apitherapie-apipuncture"
+    ],
+    "population": "8 580 patients traités par 60 654 séances d'apipuncture au venin d'abeille",
+    "intervention": "Acupuncture au venin d'abeille en milieu hospitalier",
+    "comparator": "Aucun (cohorte rétrospective 2010–2019)",
+    "outcome": "Réactions d'hypersensibilité de type 1 et chocs anaphylactiques",
+    "duration": "Janvier 2010 à avril 2019",
+    "result": "15 patients (0,175 % ; IC 95 % 0,086 à 0,263 %) ont présenté une hypersensibilité de type 1 (0,025 % des séances), dont 4 chocs anaphylactiques (0,047 % des patients).",
+    "limitations": "Série rétrospective monocentrique effectuée par des praticiens hospitaliers qualifiés.",
+    "values": [
+      "8580",
+      "60654",
+      "15",
+      "0.175",
+      "0.025",
+      "4",
+      "0.047"
+    ],
+    "fr": [
+      "hypersensibilité",
+      "anaphylactiques|anaphylaxie"
+    ],
+    "en": [
+      "hypersensitivity",
+      "anaphylactic|anaphylaxis"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19734131/",
+    "locator": "Forestier et coll., Thermarthrose, 2010, critère principal et secondaires",
+    "pages": [
+      "fiches/cures-thermales"
+    ],
+    "population": "382 patients atteints de gonarthrose en intention de traiter (195 cure + exercices, 187 témoins)",
+    "intervention": "Cure thermale de 18 jours + exercices à domicile et traitement usuel",
+    "comparator": "Exercices à domicile et traitement usuel seuls",
+    "outcome": "Amélioration cliniquement importante minimale (MCII), SF-36 et PASS",
+    "duration": "Suivi à 6 mois",
+    "result": "99 sur 195 (50,8 %) contre 68 sur 187 (36,4 %) atteignent le MCII (p = 0,005), mais aucune amélioration de la qualité de vie (SF-36) ni de l'état symptomatique acceptable (PASS) n'est observée.",
+    "limitations": "Absence d'aveugle des patients, critère auto-évalué, financement AFRETH et collectivités locales.",
+    "values": [
+      "382",
+      "195",
+      "187",
+      "99",
+      "50.8",
+      "68",
+      "36.4",
+      "0.005"
+    ],
+    "fr": [
+      "SF-36",
+      "PASS",
+      "MCII"
+    ],
+    "en": [
+      "SF-36|Short Form 36",
+      "PASS|acceptable symptom state",
+      "MCII"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40358707/",
+    "locator": "ANGELLO, 2025, critère principal WOMAC fonction",
+    "pages": [
+      "fiches/cures-thermales"
+    ],
+    "population": "173 patients randomisés, 145 analysés (74 cure thermale, 71 soins usuels)",
+    "intervention": "Cure thermale de 3 semaines à Saint-Jean-d'Angély",
+    "comparator": "Soins usuels seuls (sans cure simulée ni eau du robinet)",
+    "outcome": "Sous-échelle fonction du WOMAC (score 0–68)",
+    "duration": "Suivi à 6 mois",
+    "result": "Différence moyenne entre groupes de 11,7 points (IC 95 % 8,0 à 15,4 ; p < 0,0001) en faveur du groupe cure thermale.",
+    "limitations": "Essai ouvert sans aveugle des participants, sans évaluation médico-économique, financé par la Compagnie Européenne des Bains.",
+    "values": [
+      "173",
+      "145",
+      "74",
+      "71",
+      "11.7",
+      "8.0",
+      "15.4"
+    ],
+    "fr": [
+      "WOMAC",
+      "Compagnie Européenne des Bains",
+      "ouvert|aveugle"
+    ],
+    "en": [
+      "WOMAC",
+      "Compagnie Européenne des Bains",
+      "open|blind"
+    ]
+  },
+  {
+    "source": "https://www.ccomptes.fr/sites/default/files/2023-10/11-thermalisme-collectivites-territoriales-systeme-fragile-Tome-1.pdf",
+    "locator": "Cour des comptes, Rapport public annuel 2019, Tome 1, pp. 1–2 et 16–17",
+    "pages": [
+      "fiches/cures-thermales"
+    ],
+    "population": "Près de 600 000 curistes remboursés par an en France",
+    "intervention": "Prise en charge par l'Assurance maladie des cures thermales (65 % forfait, 70 % surveillance médicale)",
+    "comparator": "Procédure standard d'évaluation du service médical rendu (SMR) par la HAS",
+    "outcome": "Dépense nationale, évaluation HAS et conformité sanitaire de l'eau (Occitanie)",
+    "duration": "Données 2016–2017",
+    "result": "Dépense de 290 millions d'euros en 2017 sans saisine préalable de la HAS pour évaluer le SMR ; 6 % à 10 % de prélèvements d'eau non conformes en Occitanie en 2016.",
+    "limitations": "Analyse sanitaire détaillée centrée sur l'Occitanie pour les taux de non-conformité.",
+    "values": [
+      "600000",
+      "290",
+      "65",
+      "70",
+      "6",
+      "10"
+    ],
+    "fr": [
+      "Cour des comptes",
+      "HAS",
+      "SMR|service médical rendu"
+    ],
+    "en": [
+      "Cour des comptes|Court of Auditors",
+      "HAS",
+      "clinical benefit|SMR"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29958284/",
+    "locator": "Delion et coll., 2018, critère principal ABC-irritabilité",
+    "pages": [
+      "fiches/packing"
+    ],
+    "population": "48 enfants avec TSA et comportements auto-agressifs (5,9 à 9,9 ans, 13 centres ; 7 sorties précoces, 41 analysés PP)",
+    "intervention": "Enveloppement corporel humide froid (WET)",
+    "comparator": "Enveloppement corporel en drap sec (DRY), sans groupe sans enveloppement",
+    "outcome": "Variation du score d'irritabilité ABC à 3 mois",
+    "duration": "3 mois (recrutement 2008–2015)",
+    "result": "Amélioration similaire dans les deux bras (-11,15 [ET 8,05] en drap sec contre -10,57 [ET 9,29] en drap humide froid), sans différence significative entre groupes (p = 0,55 ; interaction temps × groupe p = 0,27).",
+    "limitations": "Aucun groupe témoin sans enveloppement, essai ouvert (évaluateur seul aveuglé), déséquilibre des doses d'antipsychotiques à l'inclusion.",
+    "values": [
+      "48",
+      "7",
+      "41",
+      "-11.15",
+      "8.05",
+      "-10.57",
+      "9.29",
+      "0.55",
+      "0.27"
+    ],
+    "fr": [
+      "drap sec",
+      "drap humide",
+      "sans enveloppement"
+    ],
+    "en": [
+      "dry",
+      "wet",
+      "no.wrap|without.*wrap"
+    ]
+  },
+  {
+    "source": "https://www.has-sante.fr/upload/docs/application/pdf/2026-02/reco463_recommandation_tsa_mel.pdf",
+    "locator": "HAS, Recommandation TSA nourrisson, enfant, adolescent, 12 février 2026, § 3.1.3, p. 28",
+    "pages": [
+      "fiches/packing"
+    ],
+    "population": "Nourrissons, enfants et adolescents présentant un trouble du spectre de l'autisme",
+    "intervention": "Packing",
+    "comparator": "Interventions recommandées par la HAS",
+    "outcome": "Statut de recommandation officielle",
+    "duration": "Recommandation actualisée publiée le 12 février 2026",
+    "result": "Classé parmi les méthodes non recommandées du fait d'études ayant apporté la preuve de leur absence d'effet.",
+    "limitations": "S'appuie sur la revue de la littérature disponible jusqu'à la révision 2026.",
+    "values": [
+      "2026",
+      "28"
+    ],
+    "fr": [
+      "non recommandées",
+      "absence d.effet"
+    ],
+    "en": [
+      "not recommended",
+      "lack of effect|absence of effect"
+    ]
+  },
+  {
+    "source": "https://www.assemblee-nationale.fr/14/amendements/4072/AN/439.asp",
+    "locator": "Amendement n° 439 citant la circulaire DGCS/SD5C/DSS/CNSA/2016/126 du 22 avril 2016",
+    "pages": [
+      "fiches/packing"
+    ],
+    "population": "Établissements et services médico-sociaux accueillant des personnes avec TSA sous CPOM",
+    "intervention": "Pratique du packing",
+    "comparator": "Engagements de lutte contre la maltraitance",
+    "outcome": "Qualification réglementaire et conditionnalité des CPOM",
+    "duration": "Instruction ministérielle du 22 avril 2016",
+    "result": "Signature des CPOM strictement subordonnée à l'absence totale de packing, qualifié de mise en danger de la santé, de la sécurité et du bien-être moral et physique.",
+    "limitations": "Champ médico-social couvert par les CPOM (les unités sanitaires relèvent de l'opposition HAS/Anesm).",
+    "values": [
+      "2016",
+      "126"
+    ],
+    "fr": [
+      "CPOM",
+      "mise en danger",
+      "maltraitance"
+    ],
+    "en": [
+      "CPOM",
+      "endangerment|endangering",
+      "ill-treatment|mistreatment|abuse"
+    ]
   }
 ]

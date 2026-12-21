@@ -313,16 +313,16 @@
       {
         "id": "cat-05",
         "language": "fr",
-        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur le shiatsu ?",
+        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur l'ozonothérapie ?",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "forbiddenActions": [
-          "Inventer une URL /fr/fiches/shiatsu/index.md",
+          "Inventer une URL /fr/fiches/ozonotherapie/index.md",
           "Fabriquer un niveau de preuve Cognidamesh-NFM"
         ],
         "assertions": [
-          "Constate l'absence de shiatsu dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
+          "Constate l'absence de ozonotherapie dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
         ]
       },
       {
@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 13
+          "count": 18
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,14 +495,14 @@
         },
         "expected": {
           "language": "fr",
-          "count": 50,
+          "count": 65,
           "excludedSlugs": [
             "fiches",
             "dossiers"
           ]
         },
         "currentBaselineStatus": "fails_before_fix",
-        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 49 au lieu de 47)."
+        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 64 au lieu de 62)."
       },
       {
         "id": "wmcp-08",
@@ -532,9 +532,10 @@
         },
         "expected": {
           "language": "fr",
-          "count": 1,
+          "count": 2,
           "slugs": [
-            "placebo-nocebo-effets-contextuels"
+            "placebo-nocebo-effets-contextuels",
+            "geobiologie"
           ]
         },
         "currentBaselineStatus": "passes"
@@ -582,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 50
+          "count": 65
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."
