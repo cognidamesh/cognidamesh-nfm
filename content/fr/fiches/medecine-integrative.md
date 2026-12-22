@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des soins de support peuvent aider pendant et après les traitements du cancer. Le label « intégratif » ne garantit pas l’efficacité de chaque pratique. Vérifier les interactions et éviter les substitutions."
 claimReviewed: "Le label « médecine intégrative » garantit que les soins proposés soulagent les symptômes et prolongent la survie en cancérologie."
 evidenceReason: "Certains soins de support soulagent des symptômes. Le label seul ne permet pas de conclure à un gain de survie. Chaque intervention doit être évaluée séparément."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 30
@@ -59,7 +59,7 @@ Pour interpréter les résultats, il faut distinguer le soulagement d’un sympt
 
 ### Activité physique après un cancer du côlon
 
-Dans l’essai randomisé **CHALLENGE** (Courneya et coll., 2025), 889 personnes opérées d’un cancer du côlon et ayant terminé une chimiothérapie adjuvante ont suivi un programme structuré d’exercice pendant trois ans ou reçu uniquement des documents d’éducation à la santé. À cinq ans, la survie sans maladie, critère principal, était de 80,3 % dans le groupe exercice et de 73,9 % dans le groupe témoin, soit un écart de 6,4 points de pourcentage (IC à 95 % de 0,6 à 12,2). Les résultats étaient compatibles avec une survie globale plus longue. Les événements indésirables musculosquelettiques étaient plus fréquents avec l’exercice (18,5 % contre 11,5 %). Ces résultats concernent ce programme dans cette population. Ils ne permettent pas de conclure pour l’ensemble des pratiques dites intégratives.
+Dans l’essai randomisé **CHALLENGE** (Courneya et coll., 2025, `NCT00819208`), 889 personnes opérées d’un cancer du côlon et ayant terminé une chimiothérapie adjuvante ont suivi un programme structuré d’exercice pendant trois ans ou reçu uniquement des documents d’éducation à la santé. À cinq ans, la survie sans maladie, critère principal, était de 80,3 % dans le groupe exercice et de 73,9 % dans le groupe témoin, soit un écart de 6,4 points de pourcentage (IC à 95 % de 0,6 à 12,2). Les résultats étaient compatibles avec une survie globale plus longue. Les événements indésirables musculosquelettiques étaient plus fréquents avec l’exercice (18,5 % contre 11,5 %). Ces résultats concernent ce programme dans cette population. Ils ne permettent pas de conclure pour l’ensemble des pratiques dites intégratives.
 
 ### Recommandations conjointes SIO–ASCO en oncologie
 
@@ -112,13 +112,13 @@ Points de vigilance pour les patients :
 - **National Center for Complementary and Integrative Health (NCCIH / NIH).** [*Complementary, Alternative, or Integrative Health: What's In a Name?*](https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name).
 - **Organisation mondiale de la santé (OMS / WHO).** [*Traditional, Complementary and Integrative Medicine (TCIM)*](https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine) ; [*WHO Global Traditional Medicine Centre — Evidence Gap Map*](https://www.who.int/teams/who-global-traditional-medicine-centre/research-and-evidence/evidence-gap-map).
 - **Ministère de la Santé / INCa / ONCORIF.** Instruction DGOS/R3/INCa/2017/62 du 23 février 2017 relative à l'amélioration de l'accès aux soins de support en oncologie ([synthèse ONCORIF](https://www.oncorif.fr/prises-en-charge-specifiques/les-soins-oncologiques-de-support/)).
-- **INCa** — [Soins de support](https://www.cancer.fr/professionnels-de-sante/parcours-de-soins-des-patients/soins-de-support).
+- **INCa** — [Soins de support (archive Web du 16 novembre 2026)](https://web.archive.org/web/20261116104528/https://www.cancer.fr/professionnels-de-sante/parcours-de-soins-des-patients/soins-de-support).
 - **National Cancer Institute** — [*Cancer Therapy Interactions With Foods and Dietary Supplements*, PDQ](https://www.cancer.gov/about-cancer/treatment/cam/hp/dietary-interactions-pdq).
 - **AFSOS (Association francophone des soins oncologiques de support).** [*Les soins oncologiques de support*](https://www.afsos.org/les-soins-de-support/) (dont la fiche « La cancérologie intégrative », 2019) ; contribution dans le Rapport MIVILUDES 2022–2024 (pp. 109–110).
 - **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 51, 75, 109–110).
 - **Académie nationale de médecine.** Bontoux D., Couturier D., Menkès C.-J., [*Thérapies complémentaires — acupuncture, hypnose, ostéopathie, tai-chi — leur place parmi les ressources de soins*](https://www.academie-medecine.fr/therapies-complementaires-acupuncture-hypnose-osteopathie-tai-chi-leur-place-parmi-les-ressources-de-soins/), Rapport 13-04, *Bull. Acad. Natle Méd.* 2013;197(3):717-757 ; [*Thérapies complémentaires en France : La science doit être au centre de toutes les initiatives*](https://www.academie-medecine.fr/therapies-complementaires-en-france-la-science-doit-etre-au-centre-de-toutes-les-initiatives/), communiqué du 7 juin 2021.
 - **Ordre national des infirmiers (ONI).** [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (juillet 2024).
-- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760).
+- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760), [NCT00819208](https://clinicaltrials.gov/study/NCT00819208).
 - **Mao JJ, Ismaila N, Bao T, et al.** *Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2022. PMID : `36122322`. DOI : `10.1200/JCO.22.01357`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/36122322/).
 - **Carlson LE, Ismaila N, Addington EL, et al.** *Integrative Oncology Care of Symptoms of Anxiety and Depression in Adults With Cancer: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2023 (`PMID 37582238`, DOI `10.1200/JCO.23.00857`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582238/)) ; synthèse Q&A *JCO Oncol Pract* 2023 (`PMID 37582242`, DOI `10.1200/OP.23.00358`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582242/)).
 - **Bower JE, Lacchetti C, Alici Y, Barton DL, Bruner D, Canin BE et al. (2024).** *Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update*. *J Clin Oncol*, 42(20):2456-2487 (`PMID 38754041`, DOI [`10.1200/JCO.24.00541`](https://doi.org/10.1200/JCO.24.00541), [PMC12082589](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/)).
@@ -133,7 +133,7 @@ Points de vigilance pour les patients :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **INCa** · FR — [Parler des approches complémentaires à l’équipe soignante](https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
+- **INCa** · FR — [Parler des approches complémentaires à l’équipe soignante (archive Web du 12 juillet 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 
 #### Contexte et témoignages
 

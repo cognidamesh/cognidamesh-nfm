@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated therapeutic benefit. Eye complications and a case of severe metabolic imbalance have been reported. Their frequency is unknown."
 claimReviewed: "Drinking urine or applying it to a wound or eye treats disease."
 evidenceReason: "No established treatment benefit. Eye injuries and metabolic complications have been reported."
-updated: "2026-12-14"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -40,7 +40,7 @@ Modern advocates promote urine as "living water," a "personalized natural vaccin
 
 Biologically, urine therapy has zero plausibility. Human kidneys continuously filter blood plasma to eliminate compounds the body cannot reuse or that become toxic if retained: nitrogenous wastes (urea, uric acid, creatinine), excess electrolytes (sodium, potassium), metabolized hormones, and residues of medications or ingested toxins. Swallowing those excreted compounds simply forces the liver and kidneys to process and eliminate them all over again.
 
-Contrary to a persistent myth promoted by *amaroli* advocates, **urine is not sterile**. Using 16S rRNA sequencing and suprapubic bladder aspiration in adult women, **Wolfe et al. (*J Clin Microbiol*, 2012, `PMID 22278835`)** demonstrated resident bacterial flora in the bladder outside infection, enriched by urethral and genital flora during voiding. Using enhanced quantitative urine culture techniques (EQUC, `n = 65` women), **Hilt et al. (*J Clin Microbiol*, 2014, `PMID 24371246`)** confirmed that **`80%` (`52/65`)** of tested urine specimens yield live culturable bacteria (35 genera and 85 species, including *Streptococcus*, *Staphylococcus*, *Corynebacterium*, and *Lactobacillus*), even though `92%` had been reported "sterile" (`< 10³ CFU/mL`) by routine hospital culture protocols. In asymptomatic urinary tract infections, bacterial loads can be high.
+Contrary to a persistent myth promoted by *amaroli* advocates, **urine is not sterile**. Using 16S rRNA sequencing and suprapubic bladder aspiration in adult women, **Wolfe et al. (*J Clin Microbiol*, 2012, `PMID 22278835`)** demonstrated resident bacterial flora in the bladder outside infection, enriched by urethral and genital flora during voiding. Using enhanced quantitative urine culture techniques (EQUC, `n = 65` urine specimens from `41` women with overactive bladder and `24` controls), **Hilt et al. (*J Clin Microbiol*, 2014, `PMID 24371246`)** confirmed that **`80%` (`52/65`)** of tested urine specimens yield live culturable bacteria (35 genera and 85 species, including *Streptococcus*, *Staphylococcus*, *Corynebacterium*, and *Lactobacillus*), and that **`92%` of EQUC-positive specimens** (`48/52`, or `74%` of all `65` specimens) had been reported negative ("sterile", `< 10³ CFU/mL`) by routine hospital culture protocols. In asymptomatic urinary tract infections, bacterial loads can be high.
 
 ### Two lexical confusions to avoid
 

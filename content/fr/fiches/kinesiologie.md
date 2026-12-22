@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distincte de la masso-kinésithérapie DE et des sciences du mouvement, la kinésiologie appliquée ou énergétique repose sur un test musculaire sans validité diagnostique (Inserm 2017) et Brain Gym constitue un neuromythe scolaire sans preuve, avec des alertes graves MIVILUDES et CNOMK."
 claimReviewed: "La kinésiologie appliquée et énergétique diagnostique des maladies, allergies ou carences par test musculaire manuel, et la kinésiologie éducative (Brain Gym) améliore les apprentissages scolaires en intégrant les hémisphères cérébraux."
 evidenceReason: "Le test musculaire diagnostique est expérimentalement indistinguable du hasard (Inserm 2017, Schwartz 2014, Lüdtke 2001) et Brain Gym est un neuromythe scolaire sans preuve, avec de graves alertes MIVILUDES et CNOMK."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 47
@@ -23,7 +23,7 @@ Dans le référentiel Cognidamesh-NFM, la kinésiologie appliquée, énergétiqu
 | Domaine ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Diagnostic d'allergies, intolérances, carences ou déséquilibres par test musculaire manuel (KA / KE) | Réfuté scientifiquement ou risque majeur | Réfuté par `4` études de bonne qualité dans `Inserm 2017` et en double aveugle (`Schwartz 2014` : `53 %`, `p = 0,258` ; `Lüdtke 2001` : `kappa = 0,03` ; `Pothmann 2001` : `kappa = -0,01` ; `Kenney 1988`) ; fiabilité nulle sur les tests non musculo-squelettiques (`Soares 2025`). |
-| Efficacité clinique thérapeutique de la kinésiologie appliquée ou énergétique | Réfuté scientifiquement ou risque majeur | Preuves insuffisantes (`Inserm 2017`, `Hall 2008` score `JADAD = 0/5`) ; inscrite au *Tableau des techniques illusoires* (`CNOMK`, à jour au 11 septembre 2026) ; alertes graves `MIVILUDES` et `CNOM 2025`. |
+| Efficacité clinique thérapeutique de la kinésiologie appliquée ou énergétique | Réfuté scientifiquement ou risque majeur | Preuves insuffisantes (`Inserm 2017`, `Hall 2008` score `JADAD = 0/5`) ; inscrite au *Tableau des techniques illusoires* (`CNOMK`, à jour au 11 septembre 2026) ; alertes graves `MIVILUDES` et `CNOM 2023/2025`. |
 | Kinésiologie éducative (*Brain Gym*) pour la cognition et les apprentissages scolaires | Réfuté scientifiquement ou risque majeur | Neuromythe commercial (`Howard-Jones 2014`, `Dekker 2012`) sans validité théorique ni efficacité pédagogique (`Hyatt 2007`, `Spaulding 2010`) ; aucun gain cognitif supérieur aux témoins (`Varela 2023`). |
 | Testing musculaire orthopédique/neurologique standard et pauses actives à l'école | Hors spécificité | Évaluer une force motrice en rééducation ou proposer une pause motrice ludique en classe ne valide en rien les hypothèses énergétiques ou *Brain Gym*. |
 
@@ -49,12 +49,12 @@ En France, le titre de « kinésiologue » n'est ni protégé ni reconnu par le 
 
 - Dans une expertise thématique demandée par la Direction générale de la santé (**mai 2017**), l'**Inserm** conclut que ni la kinésiologie appliquée ni les kinésiologies énergétiques n'ont démontré leur efficacité clinique ou la validité diagnostique du test musculaire manuel, et signale le caractère irrationnel de certains procédés comme le « test mental » ou par transfert.
 - Le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** rappelle son **avis `n° 2013-03`** qualifiant ces pratiques de non validées et susceptibles d'entraîner des dérives thérapeutiques et sectaires, et les inscrit dans son *Tableau des techniques illusoires* (à jour au 11 septembre 2026).
-- Le **Conseil national de l'Ordre des médecins (CNOM, mai 2025)** répertorie la kinésiologie en annexe 3 de son rapport sur les pratiques de soins non conventionnelles, notant son association fréquente à d'autres démarches sans fondement comme le test énergétique.
+- Le **Conseil national de l'Ordre des médecins (CNOM)**, dans son rapport sur les pratiques de soins non conventionnelles daté de juin 2023 (adopté le 3 février 2023, mis en ligne en mai 2025), répertorie la kinésiologie dans les fiches PSNC (fiche n° 17 « Kinésiologie », pp. 76–88), notant son association fréquente à d'autres démarches sans fondement comme le test énergétique.
 - La **MIVILUDES** (*Guide Santé*, 2018 ; *Rapport d'activité 2022–2024*, août 2025) documente depuis 2002 des dérives majeures, tant en oncologie et en pédiatrie que lors d'interventions présentées dans les écoles.
 
 ## État des preuves cliniques
 
-Une interrogation de la *Cochrane Database of Systematic Reviews* (CDSR) effectuée le `20 décembre 2026` ne recense aucune revue systématique consacrée à la kinésiologie appliquée, à la kinésiologie énergétique ou à *Brain Gym* (`0` revue dans la base CDSR).
+Une interrogation de la *Cochrane Database of Systematic Reviews* (CDSR) effectuée le `20 décembre 2026` (termes `applied kinesiology`, `educational kinesiology`, `Brain Gym`, `Touch for Health`) ne recense aucune revue systématique consacrée à la kinésiologie appliquée, à la kinésiologie énergétique ou à *Brain Gym* (`0` revue dans la base CDSR).
 
 ### Invalidité expérimentale du test musculaire diagnostique
 
@@ -64,6 +64,8 @@ L'ensemble des essais rigoureux en double aveugle réfute la capacité du test m
 - **Lüdtke et coll. (2001)** (`PMID 11926427`) ont évalué `7` patients allergiques au venin de guêpe examinés en double aveugle par `4` praticiens utilisant chacun `10` flacons actifs et `10` flacons placebos. La reproductibilité était nulle avec un **`kappa` de `0,03`** (IC 95 % `-0,02` à `+0,07`), une sensibilité de `40 %` et une spécificité de `60 %`, un résultat équivalent au tirage au sort.
 - **Pothmann et coll. (2001)** (`PMID 11799301`) ont étudié `315` enfants et adolescents âgés de `0` à `17` ans souffrant de troubles chroniques : la reproductibilité inter-examinateurs était inexistante (`kappa = -0,01`), sans aucune concordance avec les tests biologiques de référence (spécificité de `45,2 %` face aux tests RAST/Cytolisa et de `43,2 %` face au test respiratoire au lactose).
 - **Schwartz et coll. (2014)** (`PMID 24607076`) ont conduit une étude randomisée en double aveugle auprès de `51` participants et `151` séries d'essais impliquant `3` kinésiologues appliqués et un dynamomètre manuel devant distinguer des flacons scellés d'hydroxylamine (`9 mg/mL`) et de sérum physiologique : seules `80` identifications sur `151` étaient exactes (**53 %**, `p = 0,258`), un résultat indiscernable du hasard.
+
+*(Précision documentaire : les données chiffrées rapportées pour `Schwartz et coll. 2014`, `Lüdtke et coll. 2001` et `Pothmann et coll. 2001` ont été vérifiées d'après les notices et résumés officiels PubMed ainsi que l'expertise Inserm 2017 — les textes intégraux éditeurs étant sous restriction d'accès — et complétées par la critique méthodologique en libre accès de `Haas et coll. 2007`.)*
 
 Les revues systématiques confirment ce constat. **Hall et coll. (2008)** (`PMID 18334813`, `22` études) attribuent la note minimale `0/5` sur l'échelle de Jadad à l'ensemble des essais cliniques examinés et concluent à l'absence de preuve diagnostique ou thérapeutique. **Haas, Cooperstein et Peterson (2007)** (`PMID 17716373`) démontrent que l'article favorable de **Cuthbert et Goodheart (2007)** (`PMID 17341308`) amalgame testing orthopédique et kinésiologie appliquée. Plus récemment, la revue systématique de **Soares et coll. (2025)** (`PMID 41236460`, `7` études sur `8 720` notices) confirme une fiabilité inexistante dès que le test musculaire inclut des « challenges » non musculo-squelettiques, déconseillant son usage clinique.
 
@@ -98,7 +100,7 @@ Signaux d'alerte à repérer :
 
 - **Inserm.** [*Évaluation de la kinésiologie appliquée et des kinésiologies énergétiques : fiabilité et validité du test musculaire manuel, efficacité et sécurité des pratiques*](https://www.inserm.fr/rapport/evaluation-de-la-kinesiologie-appliquee-et-des-kinesiologies-energetiques-2017/) (expertise thématique, mai 2017).
 - **Ordre des masseurs-kinésithérapeutes (CNOMK).** [*L'Inserm évalue la kinésiologie*](https://www.ordremk.fr/actualites/kines/linserm-evalue-la-kinesiologie/) (avis `n° 2013-03`) ; [*Tableau des techniques illusoires*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (à jour au 11 septembre 2026).
-- **Conseil national de l'Ordre des médecins (CNOM).** [*Les pratiques de soins non conventionnelles et leurs dérives*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf) (mai 2025, Annexe 3, fiche 17 « Kinésiologie »).
+- **Conseil national de l'Ordre des médecins (CNOM).** [*Les pratiques de soins non conventionnelles et leurs dérives*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf), juin 2023 (adopté le 3 février 2023, mis en ligne en mai 2025) — fiches PSNC, fiche n° 17 « Kinésiologie », pp. 76–88.
 - **MIVILUDES (Ministère de l'Intérieur).** [*Guide Santé : Santé et dérives sectaires*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf) (mars 2018) ; [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (août 2025).
 - **Schwartz SA, Utts J, Spottiswoode SJ, et al.** *A double-blind, randomized study to assess the validity of applied kinesiology (AK) as a diagnostic tool and as a nonlocal proximity effect*. *Explore (NY)* 2014;10(2):99–108. PMID : `24607076`. DOI : `10.1016/j.explore.2013.12.002`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/24607076/).
 - **Lüdtke R, Kunz B, Seeber N, Ring J.** *Test-retest-reliability and validity of the Kinesiology muscle test*. *Complement Ther Med* 2001;9(3):141–145. PMID : `11926427`. DOI : `10.1054/ctim.2001.0455`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/11926427/).

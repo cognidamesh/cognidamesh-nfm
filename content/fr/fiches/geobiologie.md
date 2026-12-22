@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "La radiesthésie et les disques anti-ondes telluriques échouent en double aveugle (48,1 % au pendule, p = 0,689). Sans base physique, la géobiologie de l'habitat alimente l'effet nocebo et des fraudes commerciales, sans lien avec la géobiologie académique ni les mesures électriques du GPSE."
 claimReviewed: "La géobiologie de l'habitat (radiesthésie, neutralisation des réseaux Hartmann et ondes telluriques, dispositifs harmonisateurs) détecte et corrige des nuisances invisibles responsables de maladies humaines ou de troubles en élevage."
 evidenceReason: "La radiesthésie et les disques anti-ondes telluriques échouent en double aveugle (48,1 % d'identification, p = 0,689), 46 études de provocation réfutent la causalité biophysique au profit d'un effet nocebo, l'Académie de médecine classe la radiesthésie dans l'occultisme et les pouvoirs publics réaffirment ne pas encourager la géobiologie."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 55
@@ -50,7 +50,7 @@ Aucun instrument de physique validé (magnétomètre, spectromètre, antenne cal
 - **Académie nationale de médecine (Rapport *Thérapies complémentaires*, mars 2013, p. 27) :** range explicitement la **radiesthésie** dans l'annexe consacrée aux pratiques relevant de l'« occultisme », en dehors des pratiques de soin évaluables.
 - **Sénat (Rapport n° 480, 3 avril 2013, pp. 35, 63, 249) :** classe la géobiologie parmi les pratiques à risque, documente des parcours d'errance thérapeutique vers des géobiologues et note son enseignement dans certaines écoles de [naturopathie](/fr/fiches/naturopathie/).
 - **Conseil national de l'Ordre des vétérinaires (CNOV, communiqué du 18 octobre 2021) :** rappelle l'obligation de diagnostic fondé sur la science et avertit que le recours à des pratiques non reconnues dépourvues de base scientifique expose les vétérinaires à des poursuites déontologiques, civiles voire pénales.
-- **Expertise agricole et réponses parlementaires (2020–2026) :** si le rapport **CGAAER n° 23024** (décembre 2023, pp. 5–6, 26–37, 150) a recensé l'ampleur des recours aux géobiologues dans certains territoires et formulé des recommandations controversées pour « structurer » ces interventions — malgré le constat de la mission **CGAAER/CGEDD de décembre 2020** qu'aucun lien n'avait pu être établi entre les troubles en élevage et les installations électriques —, l'exécutif a clarifié sa position au Parlement. Déjà interpellé en 2020 (Sénat, question n° 200415588, réponse du 3 septembre 2020 renvoyant aux expertises de l'ANSES et au GPSE) puis à l'Assemblée nationale en 2024 (question n° 252 alertant sur les dérives), le **ministère de l'Agriculture** a affirmé explicitement le **4 juin 2026** (Sénat, question n° 241000272) qu'**« il n'entend pas rendre obligatoire, ni même encourager, le recours à la géobiologie »**, renvoyant au dispositif public gratuit de diagnostics électriques du **GPSE**.
+- **Expertise agricole et réponses parlementaires (2020–2026) :** si le rapport **CGAAER n° 23024** (décembre 2023, pp. 5–6, 26–37, 150) a recensé l'ampleur des recours aux géobiologues dans certains territoires et formulé des recommandations controversées pour « structurer » ces interventions — malgré le constat de la mission **CGAAER/CGEDD de décembre 2020** qu'aucun lien n'avait pu être établi entre les troubles en élevage et les installations électriques —, l'exécutif a clarifié sa position au Parlement. Déjà interpellé en 2020 (Sénat, question n° 200415588, réponse du 3 septembre 2020 renvoyant aux expertises de l'ANSES et au GPSE) puis à l'Assemblée nationale en 2024 (question n° 252 alertant sur les dérives), le **ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature** (question initialement adressée au ministère de l'Agriculture puis réattribuée) a affirmé explicitement le **4 juin 2026** (Sénat, question n° 241000272) qu'**« il n'entend pas rendre obligatoire, ni même encourager, le recours à la géobiologie »**, renvoyant au dispositif public gratuit de diagnostics électriques du **GPSE**.
 
 ## État des preuves cliniques
 
@@ -86,7 +86,7 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
-- **Sénat.** [*Question écrite n° 241000272 — Réponse du ministère de l'Agriculture*](https://www.senat.fr/questions/base/2024/qSEQ241000272.html) (4 juin 2026).
+- **Sénat.** [*Question écrite n° 241000272 — Réponse du ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature (question réattribuée)*](https://www.senat.fr/questions/base/2024/qSEQ241000272.html) (4 juin 2026).
 - **Sénat.** [*Question écrite n° 200415588 — Réponse du ministère de l'Agriculture*](https://www.senat.fr/questions/base/2020/qSEQ200415588.html) (3 septembre 2020).
 - **Assemblée nationale.** [*Question écrite n° 252*](https://questions.assemblee-nationale.fr/q17/17-252QE.htm) (JO 19 novembre 2024).
 - **Conseil national de l'Ordre des vétérinaires (CNOV).** [*Communiqué sur les pratiques médicales non conventionnelles ou non reconnues*](https://www.veterinaire.fr/actualites/communique-du-cnov-sur-les-pratiques-medicales-non-conventionnelles-ou-non-reconnues.html) (18 octobre 2021).

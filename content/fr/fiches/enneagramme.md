@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun fondement psychométrique ne valide les neuf types de l'ennéagramme ni ses flèches. Sans bénéfice démontré en santé mentale ou en formation, la pratique expose à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
 claimReviewed: "L'ennéagramme constitue un outil psychométrique scientifiquement validé permettant de classer les individus en neuf types de personnalité et d'améliorer durablement la santé mentale ou l'efficacité professionnelle."
 evidenceReason: "Aucune étude par clustering n'a dérivé empiriquement les neuf types (104 échantillons analysés), aucun bénéfice durable de bien-être n'est démontré en formation médicale, et la MIVILUDES signale une pratique pseudo-scientifique exposant à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 53
@@ -56,7 +56,7 @@ La recherche clinique et psychométrique ne valide ni la structure théorique du
 
 - **Revue systématique de référence (Hook et coll., 2021, `PMID 33332604`) :** synthétisant `104` échantillons indépendants, les auteurs relèvent des données globalement mitigées et insuffisantes. Les analyses factorielles identifient typiquement moins de `9` facteurs, aucune étude par clustering n'a permis de retrouver empiriquement les `9` types postulés, et presque aucun travail solide n'étaie les dynamiques secondaires (ailes et flèches). Des corrélations partielles ponctuelles avec des dimensions du *Big Five* ne démontrent pas l'existence de neuf catégories discrètes.
 - **Évaluation longitudinale en formation médicale (Holder et coll., 2026, `PMID 42202750`) :** menée auprès de `88` internes répartis dans `7` spécialités médicales ayant passé le test RHETI à `144` questions, l'étude n'observe aucun regroupement des types selon la spécialité (indices de Shannon et Simpson). Lors du suivi à 6 mois (`n = 54` répondants, soit `61 %`), moins de `25 %` des participants déclarent une amélioration de leur communication, de leur régulation émotionnelle, de leur santé mentale ou de leur bien-être. Les auteurs concluent que l'ennéagramme ne doit pas être utilisé comme intervention autonome de formation ou de bien-être.
-- **Compétences cliniques et professionnalisme (Everett et coll., 2024, `PMID 38306939`) :** dans une cohorte d'internes en chirurgie générale, bien que le type 3 apparaisse le plus fréquent (`20,69 %`), aucune différence statistiquement significative n'est relevée entre les `9` types sur les scores de professionnalisme (`p = 0,322`) ou de communication interpersonnelle (`p = 0,645`).
+- **Compétences cliniques et professionnalisme (Everett et coll., 2024, `PMID 38306939`) :** dans une cohorte d'internes en chirurgie générale (dont l'effectif total `N` n'est pas précisé dans le résumé public PubMed, texte intégral sous restriction éditeur, ce qui empêche toute extrapolation sur la taille d'échantillon), bien que le type 3 apparaisse le plus fréquent (`20,69 %`), aucune différence statistiquement significative n'est relevée entre les `9` types sur les scores de professionnalisme (`p = 0,322`) ou de communication interpersonnelle (`p = 0,645`).
 - **Littérature descriptive non contrôlée (Blose et coll., 2023, `PMID 36578593`, `PMC9762831`) :** cette revue narrative publiée en formation médicale décrit des usages pédagogiques informels, sans démonstration psychométrique ni essai clinique contrôlé.
 
 ### Repères épistémiques
@@ -87,7 +87,7 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
-- **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible_1.pdf) (août 2025, pp. 55, 60, 88, 114–115).
+- **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (août 2025, pp. 55, 60, 88, 114–115).
 - **MIVILUDES.** [*Guide Santé et dérives sectaires*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf) (mars 2018, pp. 25, 174).
 - **Sénat.** [*Rapport n° 480 — Influence des mouvements à caractère sectaire dans le domaine de la santé, Tome I*](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf) (3 avril 2013, p. 36).
 - **Hook JN, Hall TW, Davis DE, Van Tongeren DR, Conner M.** *The Enneagram: A systematic review of the literature and directions for future research*. *J Clin Psychol* 2021;77(4):865–883. PMID : `33332604`. DOI : `10.1002/jclp.23097`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/33332604/).

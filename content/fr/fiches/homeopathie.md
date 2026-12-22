@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice clinique robuste face au placebo. Les faibles signaux sur deux critères ne justifient pas de remplacer un traitement éprouvé ou une vaccination. Les basses dilutions peuvent contenir des substances actives."
 claimReviewed: "Les nosodes homéopathiques protègent de la rougeole et peuvent remplacer la vaccination."
 evidenceReason: "Remplacer une vaccination par des nosodes laisse la personne sans protection démontrée."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 10

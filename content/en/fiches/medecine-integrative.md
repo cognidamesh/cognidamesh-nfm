@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Supportive care can help during and after cancer treatment. The “integrative” label cannot guarantee the efficacy of each practice. Check for interactions and avoid replacing effective treatment."
 claimReviewed: "The “integrative medicine” label guarantees that the treatments offered relieve symptoms and prolong survival in people with cancer."
 evidenceReason: "Some supportive care measures relieve symptoms. The label alone cannot establish a survival benefit. Each intervention requires its own assessment."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 30
@@ -59,7 +59,7 @@ Symptom relief, disease-free survival and overall survival are distinct outcomes
 
 ### Exercise after colon cancer treatment
 
-In the randomized **CHALLENGE** trial (Courneya et al., 2025), researchers assigned 889 people who had undergone colon cancer surgery and completed adjuvant chemotherapy to a three-year structured exercise program or to health-education materials alone. Five-year disease-free survival, the primary outcome, was 80.3% in the exercise group and 73.9% in the control group, a difference of 6.4 percentage points (95% CI 0.6 to 12.2). The findings were consistent with longer overall survival. Musculoskeletal adverse events were more frequent with exercise (18.5% vs 11.5%). These results apply to this program and population. They cannot establish a benefit for all practices described as integrative.
+In the randomized **CHALLENGE** trial (Courneya et al., 2025, `NCT00819208`), researchers assigned 889 people who had undergone colon cancer surgery and completed adjuvant chemotherapy to a three-year structured exercise program or to health-education materials alone. Five-year disease-free survival, the primary outcome, was 80.3% in the exercise group and 73.9% in the control group, a difference of 6.4 percentage points (95% CI 0.6 to 12.2). The findings were consistent with longer overall survival. Musculoskeletal adverse events were more frequent with exercise (18.5% vs 11.5%). These results apply to this program and population. They cannot establish a benefit for all practices described as integrative.
 
 ### Joint SIO–ASCO guidelines in oncology
 
@@ -112,13 +112,13 @@ Practical safeguards for patients:
 - **National Center for Complementary and Integrative Health (NCCIH / NIH).** [*Complementary, Alternative, or Integrative Health: What's In a Name?*](https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name).
 - **World Health Organization (WHO).** [*Traditional, Complementary and Integrative Medicine (TCIM)*](https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine); [*WHO Global Traditional Medicine Centre — Evidence Gap Map*](https://www.who.int/teams/who-global-traditional-medicine-centre/research-and-evidence/evidence-gap-map).
 - **French Ministry of Health / INCa / ONCORIF.** Instruction DGOS/R3/INCa/2017/62 of 23 February 2017 on access to oncology supportive care ([ONCORIF summary](https://www.oncorif.fr/prises-en-charge-specifiques/les-soins-oncologiques-de-support/)).
-- **INCa** — [Supportive care (in French)](https://www.cancer.fr/professionnels-de-sante/parcours-de-soins-des-patients/soins-de-support).
+- **INCa** — [Supportive care (in French, web archive of 16 November 2026)](https://web.archive.org/web/20261116104528/https://www.cancer.fr/professionnels-de-sante/parcours-de-soins-des-patients/soins-de-support).
 - **National Cancer Institute** — [*Cancer Therapy Interactions With Foods and Dietary Supplements*, PDQ](https://www.cancer.gov/about-cancer/treatment/cam/hp/dietary-interactions-pdq).
 - **AFSOS (French-speaking Association for Supportive Care in Oncology).** [*Les soins oncologiques de support*](https://www.afsos.org/les-soins-de-support/) (including 2019 sheet *La cancérologie intégrative*); contribution to MIVILUDES 2022–2024 Report (pp. 109–110).
 - **MIVILUDES (French Ministry of the Interior).** [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (pp. 51, 75, 109–110).
 - **French National Academy of Medicine.** Bontoux D., Couturier D., Menkès C.-J., [*Thérapies complémentaires — acupuncture, hypnose, ostéopathie, tai-chi — leur place parmi les ressources de soins*](https://www.academie-medecine.fr/therapies-complementaires-acupuncture-hypnose-osteopathie-tai-chi-leur-place-parmi-les-ressources-de-soins/), Report 13-04, *Bull. Acad. Natle Méd.* 2013;197(3):717-757; [*Thérapies complémentaires en France : La science doit être au centre de toutes les initiatives*](https://www.academie-medecine.fr/therapies-complementaires-en-france-la-science-doit-etre-au-centre-de-toutes-les-initiatives/), Statement of 7 June 2021.
 - **Ordre national des infirmiers (ONI).** [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (July 2024).
-- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760).
+- **Courneya KS et al. (2025), CHALLENGE.** *Structured Exercise after Adjuvant Chemotherapy for Colon Cancer*. *N Engl J Med*, 393(1), 13–25. [PMID 40450658](https://pubmed.ncbi.nlm.nih.gov/40450658/), [DOI 10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760), [NCT00819208](https://clinicaltrials.gov/study/NCT00819208).
 - **Mao JJ, Ismaila N, Bao T, et al.** *Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2022. PMID: `36122322`. DOI: `10.1200/JCO.22.01357`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/36122322/).
 - **Carlson LE, Ismaila N, Addington EL, et al.** *Integrative Oncology Care of Symptoms of Anxiety and Depression in Adults With Cancer: Society for Integrative Oncology-ASCO Guideline*. *J Clin Oncol* 2023 (`PMID 37582238`, DOI `10.1200/JCO.23.00857`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582238/)); Q&A summary *JCO Oncol Pract* 2023 (`PMID 37582242`, DOI `10.1200/OP.23.00358`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/37582242/)).
 - **Bower JE, Lacchetti C, Alici Y, Barton DL, Bruner D, Canin BE et al. (2024).** *Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update*. *J Clin Oncol*, 42(20):2456-2487 (`PMID 38754041`, DOI [`10.1200/JCO.24.00541`](https://doi.org/10.1200/JCO.24.00541), [PMC12082589](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/)).
@@ -133,7 +133,7 @@ Practical safeguards for patients:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **INCa** · FR — [Discussing complementary care with the cancer team](https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
+- **INCa** · FR — [Discussing complementary care with the cancer team (web archive of 12 July 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 
 #### Background and personal accounts
 

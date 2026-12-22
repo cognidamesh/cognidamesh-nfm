@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient humoral system (doshas) lacking robust clinical validation and carrying documented hazards of lead, mercury, and arsenic poisoning (especially in rasa shastra) as well as severe ashwagandha-related liver injury."
 claimReviewed: "Ayurvedic medicine balances doshas using traditional herbal and rasa shastra preparations to safely and effectively treat chronic diseases."
 evidenceReason: "Unvalidated humoral doctrine and scarce clinical evidence. Documented risks of lead, mercury, and arsenic poisoning, plus severe liver injury (ashwagandha)."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 39
@@ -20,7 +20,7 @@ In the Cognidamesh-NFM framework, Ayurveda (Ayurvedic medicine) is rated **Scien
 
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Comprehensive Ayurvedic medical system, *dosha* balancing, *rasa shastra*, and chronic conditions (diabetes, schizophrenia) | Scientifically refuted or major hazard | Few rigorous clinical trials (NCCIH); worse outcomes and severe vomiting versus chlorpromazine in schizophrenia (`CD006867`, `PMID 17943922`); roughly `20%` of tested products contaminated with lead, mercury, or arsenic (`PMID 15598918`, `PMID 18728265`). |
+| Comprehensive Ayurvedic medical system, *dosha* balancing, *rasa shastra*, and chronic conditions (diabetes, schizophrenia) | Scientifically refuted or major hazard | Few rigorous clinical trials per NCCIH (NIH); roughly `20%` of tested products contaminated with lead, mercury, or arsenic (`PMID 15598918`, `PMID 18728265`) and dedicated FDA heavy-metal warning. |
 | Ashwagandha (*Withania somnifera*) for stress, fatigue, or metabolic issues | Scientifically refuted or major hazard | Listed on France's ANSM List B (January 2026) because potential adverse effects outweigh expected benefits; confirmed series of cholestatic liver injury and deaths in chronic liver disease (`PMID 31991029`, `PMID 37756041`). |
 | Relaxing *abhyanga* oil massage purely for non-medical wellness | Out of scope | Non-clinical relaxation practice that does not validate *dosha* doctrine or ingested remedies. |
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Industrial oxidizing biocide marketed as a miracle cure with no proven clinical efficacy. Ingestion causes caustic injury, methemoglobinemia, acute hemolysis, and acute kidney injury."
 claimReviewed: "MMS (acidified sodium chlorite releasing chlorine dioxide) cures autism, cancer, malaria, HIV, or COVID-19."
 evidenceReason: "No proven clinical efficacy. Caustic industrial bleach causing methemoglobinemia, hemolysis, and acute kidney injury."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 36
@@ -45,7 +45,7 @@ In **France**, the **Toxicovigilance Coordination Committee (CCTV)**—represent
 
 In **Belgium**, the **AFMPS** (Federal Agency for Medicines and Health Products), **AFSCA**, and the Federal Public Service for Health issued a joint warning emphasizing the complete lack of evidence against AIDS, malaria, hepatitis, tuberculosis, or herpes, while highlighting severe gastrointestinal, hematologic, and mucosal injuries.
 
-Internationally, the **Pan American Health Organization (PAHO / WHO)** warned on 5 August 2020 against oral or parenteral use of chlorine products for COVID-19 or any other illness. In the **United States**, the **FDA** and the Department of Justice (DOJ) obtained federal injunctions and, in 2023, prison sentences exceeding twelve years against leaders of the *Genesis II Church of Health and Healing* for fraudulently selling toxic bleach as a treatment for COVID-19, cancer, autism, and HIV.
+Internationally, the **Pan American Health Organization (PAHO / WHO)** warned on 5 August 2020 against oral or parenteral use of chlorine products for COVID-19 or any other illness. In the **United States**, the **FDA** and the Department of Justice (DOJ) obtained federal injunctions and, in 2023, prison sentences of up to `151` months (over twelve years for Jonathan and Jordan Grenon, and `60` months for Mark and Joseph Grenon) against leaders of the *Genesis II Church of Health and Healing* for unlawfully selling toxic bleach as a treatment for COVID-19, cancer, autism, and HIV.
 
 ## State of clinical evidence
 
@@ -61,7 +61,7 @@ Older tolerability studies sometimes cited by vendors have nothing to do with MM
 
 ## Documented risks, loss of chance, and vigilance
 
-Regarding **direct clinical toxicity**, the **CCTV (2010)** report documents standard kits pairing `28%` sodium chlorite with `10%` citric acid. Querying the French SICAP and CIGUE databases from 1995 to January 2010 identified `38` sodium chlorite exposure records, yielding `35` cases after removing duplicates; `3` were suspected MMS exposures, including `1` case with plausible causality (`I2`) involving hospitalization for vomiting and abdominal pain after a naturopath recommended the solution. Toxicologists note severe mucosal causticity, inhalation hazards (bronchospasm, acute pulmonary edema, Brooks syndrome), and an estimated methemoglobinemia threshold around `20 mg/kg` in susceptible individuals—roughly `5 mL` of `28%` MMS for a `70 kg` adult.
+Regarding **direct clinical toxicity**, the **CCTV (2010)** report documents standard kits pairing `28%` sodium chlorite with `10%` citric acid. Querying the French CIGUE (from `1995`) and SICAP (from `July 1999`) databases through `15 January 2010` identified `38` sodium chlorite exposure records, yielding `35` cases after removing duplicates; `3` were suspected MMS exposures, including `1` case with plausible causality (`I2`) involving hospitalization for vomiting and abdominal pain after a naturopath recommended the solution. Toxicologists note severe mucosal causticity, inhalation hazards (bronchospasm, acute pulmonary edema, Brooks syndrome), and an estimated methemoglobinemia threshold around `20 mg/kg` in susceptible individuals—roughly `5 mL` of `28%` MMS for a `70 kg` adult.
 
 Recent clinical reports highlight how rapidly these exposures turn life-threatening:
 

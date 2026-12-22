@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Dowsing and earth-ray shielding discs fail double-blind tests (48.1% accuracy, p = 0.689). Lacking physical plausibility, habitat geobiology fuels nocebo distress and commercial exploitation—distinct from academic geobiology or calibrated electrical testing."
 claimReviewed: "Habitat geobiology (dowsing, neutralization of Hartmann grids and earth rays, harmonizing devices) detects and remedies invisible environmental hazards causing human illness or livestock disorders."
 evidenceReason: "Dowsing and earth-ray shielding discs fail double-blind testing (48.1% accuracy, p = 0.689), 46 blinded provocation studies refute biophysical causality in favor of nocebo mechanisms, the French Academy of Medicine classifies dowsing as occultism, and public authorities explicitly refuse to promote geobiology."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 55
@@ -50,7 +50,7 @@ By contrast, real **stray electrical currents** (or step/touch voltages) in a po
 - **French National Academy of Medicine (*Complementary Therapies*, March 2013, p. 27):** explicitly places **dowsing (radiesthesia)** in its appendix on practices belonging to "occultism," outside scientifically evaluable healthcare.
 - **French Senate (Report No. 480, April 3, 2013, pp. 35, 63, 249):** lists geobiology among practices carrying therapeutic-wandering risks and notes its inclusion in some [naturopathy](/en/fiches/naturopathie/) curricula.
 - **French National Order of Veterinarians (CNOV, October 18, 2021):** reminds veterinarians of their duty to rely on science-based diagnosis and warns that unproven practices expose practitioners to disciplinary, civil, or criminal sanctions.
-- **Agricultural reviews and parliamentary replies (2020–2026):** although a December 2023 administrative report (**CGAAER No. 23024**, pp. 5–6, 26–37, 150) documented widespread paid geobiology use on farms and controversially proposed structuring the field despite a **December 2020 CGAAER/CGEDD mission** finding no established link between livestock disorders and electrical installations, the government subsequently clarified its stance. Following parliamentary questions citing ANSES and GPSE (Senate Q. No. 200415588, Sept. 3, 2020; National Assembly Q. No. 252, Nov. 19, 2024 warning of abuses), the **French Ministry of Agriculture** explicitly stated on **June 4, 2026** (Senate Q. No. 241000272) that **it "does not intend to make mandatory, or even encourage, recourse to geobiology,"** directing farmers instead to free electrical diagnostics by the **GPSE**.
+- **Agricultural reviews and parliamentary replies (2020–2026):** although a December 2023 administrative report (**CGAAER No. 23024**, pp. 5–6, 26–37, 150) documented widespread paid geobiology use on farms and controversially proposed structuring the field despite a **December 2020 CGAAER/CGEDD mission** finding no established link between livestock disorders and electrical installations, the government subsequently clarified its stance. Following parliamentary questions citing ANSES and GPSE (Senate Q. No. 200415588, Sept. 3, 2020; National Assembly Q. No. 252, Nov. 19, 2024 warning of abuses), the **French Ministry for Ecological Transition, Biodiversity, and International Negotiations on Climate and Nature** (question initially addressed to the Ministry of Agriculture and reassigned) explicitly stated on **June 4, 2026** (Senate Q. No. 241000272) that **it "does not intend to make mandatory, or even encourage, recourse to geobiology,"** directing farmers instead to free electrical diagnostics by the **GPSE**.
 
 ## State of clinical evidence
 
@@ -86,7 +86,7 @@ Warning signs to watch for:
 
 ### Evidence reviews, studies and official documents
 
-- **French Senate.** [*Question écrite n° 241000272 — Réponse du ministère de l'Agriculture*](https://www.senat.fr/questions/base/2024/qSEQ241000272.html) (June 4, 2026).
+- **French Senate.** [*Question écrite n° 241000272 — Réponse du ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature (question réattribuée)*](https://www.senat.fr/questions/base/2024/qSEQ241000272.html) (June 4, 2026).
 - **French Senate.** [*Question écrite n° 200415588 — Réponse du ministère de l'Agriculture*](https://www.senat.fr/questions/base/2020/qSEQ200415588.html) (September 3, 2020).
 - **French National Assembly.** [*Question écrite n° 252*](https://questions.assemblee-nationale.fr/q17/17-252QE.htm) (November 19, 2024).
 - **French National Order of Veterinarians (CNOV).** [*Communiqué sur les pratiques médicales non conventionnelles ou non reconnues*](https://www.veterinaire.fr/actualites/communique-du-cnov-sur-les-pratiques-medicales-non-conventionnelles-ou-non-reconnues.html) (October 18, 2021).

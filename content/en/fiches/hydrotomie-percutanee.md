@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No established benefit for discs or cartilage. Injections carry infection and toxicity risks. The national nursing disciplinary chamber imposed sanctions in 2023."
 claimReviewed: "Subcutaneous hydrotomy injections rehydrate spinal discs and regenerate cartilage without major risk."
 evidenceReason: "Disc regeneration is unproven. Injections carry a risk of infection."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 8
@@ -46,11 +46,11 @@ French medical and judicial bodies have issued firm rulings against the practice
 - **Scientific opinion of 5 October 2021.** Commission XII of the French National Academy of Medicine found no scientific basis or clinical evaluation for hydrotomy. Paragraph 19 of the disciplinary decision of 11 May 2023 reproduces the opinion.
 - **Nursing discipline.** On 11 May 2023, the national disciplinary chamber of the French nursing order (ONI) imposed individual sanctions (Article 3) and issued a separate injunction to the National Council of the nursing order (CNOI, Article 5). A medical prescription does not waive nurses’ professional duties.
 - **Judicial review.** On 10 October 2023, the Conseil d'État granted leave to appeal in case No. 475857 only as regards the injunction directed at the CNOI. On 11 October 2024, it annulled that injunction alone. The merits of the individual sanctions were outside the scope of that ruling.
-- **Physicians (National Medical Council, 2023/2025):** the **CNOM (`cnom_psnc.pdf`, entry No. 13 "Hydrotomie percutanée")** expressly lists percutaneous hydrotomy among non-conventional practices that may constitute illegal medical practice or violate the duty not to offer insufficiently proven remedies (Article R. 4127-39). In this context, the professional medical press (*Le Quotidien du Médecin*) reported in 2023 a disciplinary striking-off against Dr Bernard Guez (without public sources confirming whether that ruling became final).
+- **Physicians (National Medical Council, 2023/2025):** the **CNOM (`cnom_psnc.pdf`, entry No. 13 "Hydrotomie percutanée")** expressly lists percutaneous hydrotomy among non-conventional practices that may constitute illegal medical practice or violate the duties not to offer insufficiently proven remedies or expose patients to unjustified risk (Articles R. 4127-39 and R. 4127-40). In this context, the professional medical press (*Le Quotidien du Médecin*) reported in 2023 a disciplinary striking-off against Dr Bernard Guez (without public sources confirming whether that ruling became final).
 
 ## 4. State of the clinical evidence
 
-**Literature search on December 14, 2026.** No matches in PubMed for the phrases `percutaneous hydrotomy`, `hydrotomie percutanée`, `hydrotomia percutanea` joined with `OR` in titles or abstracts. This focused search may miss studies using different terms or indexed elsewhere.
+**Literature search on December 22, 2026.** No matches in PubMed or in the *Cochrane Database of Systematic Reviews* (CDSR) for the phrases `percutaneous hydrotomy`, `hydrotomie percutanée`, `hydrotomia percutanea` joined with `OR` in titles or abstracts (`0` articles and `0` reviews). This focused search may miss studies using different terms or indexed elsewhere.
 
 The cited studies do not establish any specific benefit of percutaneous hydrotomy for the claimed indications. Disciplinary decisions address professional duties and cannot measure treatment effects.
 
@@ -63,7 +63,7 @@ The procedure combines mechanical, infectious, and pharmacological hazards:
 - **Infections and local injuries.** Singsing and colleagues (2022) describe mycobacterial infections after [mesotherapy](/en/fiches/mesotherapie/) injections. The concern about infection in hydrotomy is an extrapolation from those observations. This review cannot establish the incidence of complications after hydrotomy.
 - **Additive toxicity:** unapproved mixtures containing EDTA or off-label drugs risk hypersensitivity reactions, metabolic disturbances, or local tissue injury.
 - **Loss of opportunity:** marketing illusory "disc rehydration" to patients with progressive sciatica, nerve-root compression, or advanced joint disease delays diagnostic imaging, targeted rehabilitation, or necessary rheumatological and surgical care.
-- **Commercial persistence and official warnings:** despite disciplinary bans, paid private workshops and out-of-pocket clinic packages persist under technical-sounding hospital jargon. In its 2022–2024 activity report (published in 2025), **MIVILUDES** explicitly classifies percutaneous hydrotomy among practices confirmed as dangerous to health by the French Ministry of Health, aligning with warnings from **CNOM (`cnom_psnc.pdf`)** and **ONI (2023; July 2024)**.
+- **Commercial persistence and official warnings:** despite disciplinary bans, paid private workshops and out-of-pocket clinic packages persist under technical-sounding hospital jargon. In the **MIVILUDES** 2022–2024 activity report (published August 2025, Part 4 — external contributions), a contribution notes that percutaneous hydrotomy is among the practices confirmed as dangerous to health by the French Ministry of Health, aligning with warnings from **CNOM (`cnom_psnc.pdf`)** and **ONI (2023; July 2024)**.
 
 Warning signs to watch for:
 

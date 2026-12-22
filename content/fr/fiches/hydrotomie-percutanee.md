@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice établi sur les disques ou le cartilage. Les injections comportent des risques infectieux et toxiques. La chambre disciplinaire infirmière a prononcé des sanctions en 2023."
 claimReviewed: "Les injections sous-cutanées d’hydrotomie réhydratent les disques intervertébraux et régénèrent le cartilage sans risque majeur."
 evidenceReason: "La régénération des disques n’est pas établie. Les injections exposent à un risque infectieux."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 8
@@ -46,11 +46,11 @@ En France, la réponse institutionnelle et disciplinaire est particulièrement n
 - **Avis scientifique du 5 octobre 2021.** La commission XII de l’Académie nationale de médecine jugeait l’hydrotomie dépourvue de fondement scientifique et d’évaluation clinique. Le point 19 de la décision disciplinaire du 11 mai 2023 reproduit cet avis.
 - **Discipline infirmière.** Le 11 mai 2023, la chambre disciplinaire nationale de l’Ordre des infirmiers (ONI) a prononcé des sanctions individuelles (article 3) et adressé une injonction distincte au Conseil national de l’Ordre des infirmiers (CNOI, article 5). Une prescription médicale ne dispense pas l’infirmier de ses obligations déontologiques.
 - **Contrôle juridictionnel.** Dans l’affaire n° 475857, le Conseil d'État n’a admis le pourvoi que sur l’injonction au CNOI le 10 octobre 2023. Le 11 octobre 2024, il a annulé cette seule injonction. Le recours ne portait donc plus sur le bien-fondé des sanctions individuelles.
-- **Volet médecins (Conseil national de l'Ordre des médecins, 2023/2025) :** le **CNOM (`cnom_psnc.pdf`, entrée n° 13 « Hydrotomie percutanée »)** mentionne nommément cette pratique parmi les soins non conventionnels susceptibles de caractériser un exercice illégal de la médecine ou des dérives contraires aux données acquises de la science (article R. 4127-39 CSP). Dans ce cadre, la presse médicale professionnelle (*Le Quotidien du Médecin*) a rapporté en 2023 une sanction disciplinaire de radiation visant le Dr Bernard Guez (sans qu'un caractère définitif de cette décision soit établi par les sources publiques consultées).
+- **Volet médecins (Conseil national de l'Ordre des médecins, 2023/2025) :** le **CNOM (`cnom_psnc.pdf`, entrée n° 13 « Hydrotomie percutanée »)** mentionne nommément cette pratique parmi les soins non conventionnels susceptibles de caractériser un exercice illégal de la médecine ou des dérives contraires aux données acquises de la science et exposant le patient à un risque injustifié (articles R. 4127-39 et R. 4127-40 CSP). Dans ce cadre, la presse médicale professionnelle (*Le Quotidien du Médecin*) a rapporté en 2023 une sanction disciplinaire de radiation visant le Dr Bernard Guez (sans qu'un caractère définitif de cette décision soit établi par les sources publiques consultées).
 
 ## 4. État des preuves cliniques
 
-**Recherche documentaire du 14 décembre 2026.** Aucun résultat dans PubMed avec les expressions `percutaneous hydrotomy`, `hydrotomie percutanée`, `hydrotomia percutanea` recherchées dans les titres ou résumés, reliées par `OR`. Cette recherche ciblée peut manquer des travaux utilisant un autre vocabulaire ou absents de cette base.
+**Recherche documentaire du 22 décembre 2026.** Aucun résultat dans PubMed ni dans la *Cochrane Database of Systematic Reviews* (CDSR) avec les expressions `percutaneous hydrotomy`, `hydrotomie percutanée`, `hydrotomia percutanea` recherchées dans les titres ou résumés, reliées par `OR` (`0` article et `0` revue). Cette recherche ciblée peut manquer des travaux utilisant un autre vocabulaire ou absents de ces bases.
 
 Les travaux cités ne démontrent aucun bénéfice spécifique de l’hydrotomie percutanée pour les indications revendiquées. Les décisions disciplinaires renseignent sur les obligations professionnelles. Elles ne mesurent pas l’effet d’un traitement.
 
@@ -63,7 +63,7 @@ La technique cumule des risques mécaniques, infectieux et pharmacologiques :
 - **Infections et lésions locales.** Singsing et coll. (2022) décrivent des infections à mycobactéries après des injections de [mésothérapie](/fr/fiches/mesotherapie/). Le risque infectieux évoqué pour l’hydrotomie est une extrapolation à partir de ces observations. Cette revue ne permet pas d’estimer la fréquence des complications après hydrotomie.
 - **Risques liés aux adjuvants :** l'administration d'EDTA ou de cocktails médicamenteux préparés de façon non standardisée expose à des réactions d'hypersensibilité, des troubles métaboliques ou une toxicité locale tissulaire.
 - **Pertes de chance :** proposer une prétendue « réhydratation discale » à des patients souffrant de sciatique déficitaire, de compression radiculaire ou d'arthrose avancée retarde un bilan d'imagerie, une rééducation adaptée ou une prise en charge rhumatologique ou chirurgicale nécessaire.
-- **Dérives commerciales et signalements officiels :** malgré les mises en garde ordinales, des formations privées payantes et des actes coûteux non remboursés continuent de circuler sous des appellations techniques trompeuses. Dans son rapport d'activité 2022–2024 (publié en 2025), la **MIVILUDES** classe explicitement l'hydrotomie percutanée parmi les pratiques confirmées comme dangereuses pour la santé par le ministère chargé de la Santé, rejoignant les avertissements du **CNOM (`cnom_psnc.pdf`)** et de l'**ONI (2023 ; juillet 2024)**.
+- **Dérives commerciales et signalements officiels :** malgré les mises en garde ordinales, des formations privées payantes et des actes coûteux non remboursés continuent de circuler sous des appellations techniques trompeuses. Dans le rapport d'activité 2022–2024 de la **MIVILUDES** (publié en août 2025, Partie 4 — contributions externes), une contribution rappelle que l'hydrotomie percutanée figure parmi les pratiques confirmées comme dangereuses pour la santé par le ministère chargé de la Santé, rejoignant les avertissements du **CNOM (`cnom_psnc.pdf`)** et de l'**ONI (2023 ; juillet 2024)**.
 
 Signaux d'alerte :
 

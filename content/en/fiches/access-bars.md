@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Zero clinical trials indexed in PubMed or Cochrane, an implausible esoteric framework (32 channeled cranial points), and official warnings from MIVILUDES and CNOM over undue influence, high training costs, and targeting of disabled minors."
 claimReviewed: "Access Bars (Access Consciousness) releases electromagnetic charges across 32 cranial points to treat anxiety, depression, disability, or promote weight loss."
 evidenceReason: "Zero studies indexed in PubMed or Cochrane, implausible esoteric mechanism, and risks of undue influence, illegal practice, and targeting of vulnerable minors reported by MIVILUDES and CNOM."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 43
@@ -21,7 +21,7 @@ In the Cognidamesh-NFM framework, Access Bars (marketed by *Access Consciousness
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Treating anxiety, depression, or improving "brain coherence" | Scientifically refuted or major hazard | `0` studies indexed in PubMed/MEDLINE or Cochrane CDSR; the single pilot study frequently cited (`N = 7`, outside MEDLINE, `DOI: 10.9769/epj.2017.9.2.th`) had no control group and was authored by a certified brand facilitator. |
-| Supporting children with disabilities or neurodevelopmental conditions, weight loss, or mental health care | Scientifically refuted or major hazard | No evidence of efficacy; explicit warnings from `MIVILUDES` (`2023`, `2022–2024`) regarding care abandonment and parent-blaming, and from `CNOM` (`2025`) over undue influence and illegal medical practice. |
+| Supporting children with disabilities or neurodevelopmental conditions, weight loss, or mental health care | Scientifically refuted or major hazard | No evidence of efficacy; explicit warnings from `MIVILUDES` (`2022–2024`) regarding care abandonment and parent-blaming, and from `CNOM` (`June 2023`, published online May 2025) over undue influence and illegal medical practice. |
 | Subjective relaxation during a one-hour lying-down session | Out of scope | Any sense of calm reflects quiet rest, lying down, and contextual expectations rather than cranial "bars" or paid courses. |
 
 > **Informational reference only:** this sheet summarizes indexed biomedical databases and public authority reports. It is not medical advice or a substitute for specialist psychological, pediatric, or educational care. Never alter prescribed treatment or multidisciplinary support based on an energy session. See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -42,9 +42,9 @@ Neurobiology provides no support whatsoever for `32` "energy bars" running throu
 
 Access Bars holds no recognition from health authorities and confers no regulated medical, psychological, or physiotherapy credential. In France, official bodies have issued clear warnings:
 
-- In its May 2025 report, the **French National Council of Physicians (CNOM)** devotes the very first sheet of Annex 3 to *Access Bars Consciousness*, describing a "psychologizing method" akin to mental coaching carrying a **risk of undue influence**. CNOM documents session fees ranging from `50` to `150` euros and single-day training prices around `270` euros, warning that claiming to treat mental or physical disorders without medical credentials exposes practitioners to prosecution for **illegal practice of medicine** (`2` years' imprisonment and a `30,000`-euro fine under Article `L.4161-5` of the Public Health Code, alongside physicians' ethical duties under Articles `R.4127-14`, `R.4127-32`, `R.4127-39`, and `R.4127-40`).
-- In *Les idéologies sectaires à l'assaut de la Santé* (May 2023), **MIVILUDES** explicitly cites Access Bars among trendy methods using light finger placement on the temples to claim insight into the root of illness, expressing concern over their entry into healthcare settings and staff training.
-- The **MIVILUDES 2022–2024 activity report** (August 2025) highlights "energy care for children" modeled on *Access Consciousness* and marketed for disabled minors, warning that families risk halting speech therapy or psychomotor care and facing blame if the child does not improve.
+- In its June 2023 report (adopted February 3, 2023, published online in May 2025), the **French National Council of Physicians (CNOM)** devotes the very first sheet of Annex 3 to *Access Bars Consciousness*, describing a "psychologizing method" akin to mental coaching carrying a **risk of undue influence**. CNOM documents session fees ranging from `50` to `150` euros and single-day training prices around `270` euros, warning that claiming to treat mental or physical disorders without medical credentials exposes practitioners to prosecution for **illegal practice of medicine** (`2` years' imprisonment and a `30,000`-euro fine under Article `L.4161-5` of the Public Health Code, alongside physicians' ethical duties under Articles `R.4127-14`, `R.4127-32`, `R.4127-39`, and `R.4127-40`).
+- In the colloquium proceedings *Les idéologies sectaires à l'assaut de la Santé* (May 11, 2023), **MIVILUDES** provides general institutional context on the spread of non-conventional care practices in healthcare and vocational training (without naming *Access Bars* or *Access Consciousness* in that document).
+- The **MIVILUDES 2022–2024 activity report** (August 2025) explicitly highlights "energy care for children" modeled on *Access Consciousness* and marketed for disabled minors, warning that families risk halting speech therapy or psychomotor care and facing blame if the child does not improve.
 
 ## State of clinical evidence
 
@@ -54,11 +54,11 @@ A targeted search of **PubMed/MEDLINE** and the **Cochrane Database of Systemati
 
 ### Critical appraisal of the sole cited pilot study
 
-Promoters routinely point to an article by **Hope (2017)** published in *Energy Psychology* (`DOI: 10.9769/epj.2017.9.2.th`), a niche journal outside MEDLINE/PubMed. That pilot enrolled `7` adults before and immediately after a single `90`-minute session, with no control group, no sham procedure, no randomization, and no blinding. Self-reported scores fell from pre- to post-session (mean `BAI` dropping from `23.3` to `3.6` and `BDI-II` from `22.3` to `3.9`), but pre-post changes in an uncontrolled study cannot separate specific effects from quiet rest and expectation. Moreover, the author discloses being a certified *Access Consciousness* facilitator, creating a direct conflict of interest. A subsequent 2023 case series by the same author carries identical methodological flaws.
+Promoters routinely point to an article by **Hope (2017)** published in *Energy Psychology* (`DOI: 10.9769/epj.2017.9.2.th`), a niche journal outside MEDLINE/PubMed. That pilot enrolled `7` adults before and immediately after a single `90`-minute session, with no control group, no sham procedure, no randomization, and no blinding. Self-reported scores fell from pre- to post-session (mean `BAI` dropping from `23.3` to `3.6` and `BDI-II` from `22.3` to `3.9`), but pre-post changes in an uncontrolled study cannot separate specific effects from quiet rest and expectation. Moreover, the author discloses being a certified *Access Consciousness* facilitator, creating a direct conflict of interest. A subsequent 2023 case series in police officers by the same author (`DOI: 10.9769/epj.2023.15.2.th`) carries identical methodological flaws.
 
 ### Epistemic status
 
-- **Established facts:** zero publications in PubMed/MEDLINE and zero Cochrane CDSR reviews evaluate Access Bars; Hope (2017) is an uncontrolled (`N = 7`), non-MEDLINE pilot with a direct conflict of interest; MIVILUDES (2023, 2022–2024) and CNOM (2025) report risks of undue influence, illegal practice, and targeting of disabled minors.
+- **Established facts:** zero publications in PubMed/MEDLINE and zero Cochrane CDSR reviews evaluate Access Bars; Hope (2017) is an uncontrolled (`N = 7`), non-MEDLINE pilot with a direct conflict of interest; MIVILUDES (2022–2024 report) and CNOM (June 2023, published online May 2025) report risks of undue influence, illegal practice, and targeting of disabled minors.
 - **Inferences:** reported stress drops after a 90-minute session reflect passive rest while lying down, induced expectations, and contextual factors reviewed in [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
 - **What remains unknown:** because no independent randomized controlled trial comparing Access Bars against sham cranial touch has ever been published in indexed biomedical literature, empirical performance against sham remains untested, though its premise is physically implausible.
 
@@ -81,9 +81,9 @@ Warning signs to watch for:
 
 ### Evidence reviews, studies and official documents
 
-- **French National Council of Physicians (CNOM).** [*Les pratiques de soins non conventionnelles et leurs dérives*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf) (May 2025, Annex 3, Sheet 1 "Access Bars Consciousness").
-- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025); [*Les idéologies sectaires à l'assaut de la Santé*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-07/Les%20id%C3%A9ologies%20sectaires%20%C3%A0%20l'assaut%20de%20la%20Sant%C3%A9_11%2005%202023_1.pdf) (11 May 2023).
-- **Hope T.** *The Effects of Access Bars on Anxiety and Depression: A Pilot Study*. *Energy Psychology* 2017;9(2):26–38. DOI: [`10.9769/epj.2017.9.2.th`](https://doi.org/10.9769/epj.2017.9.2.th) (object source cited solely to document methodological flaws: non-MEDLINE journal, uncontrolled `N = 7` pilot, direct conflict of interest).
+- **French National Council of Physicians (CNOM).** [*Les pratiques de soins non conventionnelles et leurs dérives*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf) (June 2023, adopted February 3, 2023, published online May 2025, Annex 3, Sheet 1 "Access Bars Consciousness").
+- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025); [*Les idéologies sectaires à l'assaut de la Santé*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-07/Les%20id%C3%A9ologies%20sectaires%20%C3%A0%20l'assaut%20de%20la%20Sant%C3%A9_11%2005%202023_1.pdf) (11 May 2023 — general institutional context on pseudotherapies).
+- **Hope T.** *The Effects of Access Bars on Anxiety and Depression: A Pilot Study*. *Energy Psychology* 2017;9(2):26–38. DOI: [`10.9769/epj.2017.9.2.th`](https://doi.org/10.9769/epj.2017.9.2.th); and subsequent case series in police officers (*Energy Psychology* 2023;15(2)), DOI: [`10.9769/epj.2023.15.2.th`](https://doi.org/10.9769/epj.2023.15.2.th) (object sources cited solely to document methodological flaws: non-MEDLINE journal, uncontrolled designs, direct conflict of interest).
 
 ### Further reading and science communication
 

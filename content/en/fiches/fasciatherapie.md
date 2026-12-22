@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "The Danis Bois Method lacks evidence of a specific benefit for pain. HAS finds insufficient evidence in fibromyalgia. Even light touch can hurt people with allodynia."
 claimReviewed: "Danis Bois fasciatherapy relieves fibromyalgia pain through a specific effect of its touch technique."
 evidenceReason: "Studies of other techniques for fibromyalgia cannot validate the Danis Bois method."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 29
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 In the Cognidamesh-NFM classification, fasciatherapy (Danis Bois Method) receives the **No evidence of specific efficacy** rating. Its biological plausibility is zero (**P0**): neither manual detection of an alleged "internal movement" in connective tissue nor plastic remodeling of dense fasciae via gentle touch aligns with established biomechanics or physiology.
 
-France’s National Council of Physiotherapists (CNOMK) considered the method insufficiently tested in 2012 and maintained that assessment in its 2025 register. Overall risk is **moderate**. Allodynia can make touch painful. Replacing active rehabilitation can also delay effective care.
+France’s National Council of Physiotherapists (CNOMK) considered the method insufficiently tested in 2012 and maintained that assessment in its 2025 register and September 2026 update. Overall risk is **moderate**. Allodynia can make touch painful. Replacing active rehabilitation can also delay effective care.
 
 | Indication or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -49,13 +49,13 @@ Fasciatherapy **is not recognized as a healthcare profession, specialty, qualifi
 - no peer-reviewed scientific study supports claims around "pulsology," "sensory biomechanics," or "somato-psychic attunement" as consistent with current science (Article R. 4321-80);
 - these procedures are insufficiently proven and **potentially illusory** (Article R. 4321-87).
 
-The Council's **Register of Illusory Techniques (October 6, 2025, pp. 3–4/32)** explicitly retains "Fasciatherapy (Danis Bois Method)," highlighting its vitalist assumptions and lack of scientific grounding. For nurses, Article **R. 4312-10** of the Public Health Code (reaffirmed in the French Nursing Council's 2021 commented code and July 2024 newsletter No. 7) likewise bars presenting illusory or unproven methods as nursing care.
+The Council's **Register of Illusory Techniques (October 6, 2025, pp. 3–4/32, maintained in the 11 September 2026 edition)** explicitly retains "Fasciatherapy (Danis Bois Method)," highlighting its vitalist assumptions and lack of scientific grounding. For nurses, Article **R. 4312-10** of the Public Health Code (reaffirmed in the French Nursing Council's 2021 commented code and July 2024 newsletter No. 7) likewise bars presenting illusory or unproven methods as nursing care.
 
 ## State of clinical evidence
 
 ### Health authority evaluations
 
-In its guideline on **adult fibromyalgia (2025, R.110, p. 30)**, the French National Authority for Health (HAS) found insufficient evidence to determine the effectiveness of fasciatherapy. The evidence report (p. 181) mentions two randomized studies under that broad label. The actual technique needs checking before attributing their results to the Danis Bois Method. Allodynia may make some manual therapies difficult to tolerate.
+In its guideline on **adult fibromyalgia (2025, R.110, pp. 30–31)**, the French National Authority for Health (HAS) found insufficient evidence to determine the effectiveness of fasciatherapy (`R.110`, p. 30) and notes (p. 31) that allodynia may make some manual therapies difficult to tolerate. The evidence report (p. 181) mentions two randomized studies under that broad label. The actual technique needs checking before attributing their results to the Danis Bois Method.
 
 ### Which studies address the Danis Bois Method?
 
@@ -63,9 +63,9 @@ Selection as of 13 December 2026 of PubMed-indexed articles describing the metho
 
 - **Queré, Noël, Lieutaud and d’Alessio (2009, `PMID 19524848`)** studied vascular parameters. The first author reported an affiliation with a fasciatherapy school. **Payrau, Quéré and Bois (2011, `PMID 22211153`)** later examined the proposed mechanism. Founder Danis Bois co-authored only the second paper. These mechanistic studies do not establish clinical pain relief.
 - **Payrau et al. (2017, `PMID 28912904`)**: a **non-randomized observational study** (`N = 308`) measuring STAI-Y anxiety before and after a single self-selected session in complementary medicine centers. Self-selection, lack of blinding, and absence of follow-up rule out causal inference—particularly since the simple resting control group also showed a significant drop in anxiety (`-6.38`, `p < 0.01`).
-- **Batool et al. (2023, `PMID 37798756`)**: a small single-center trial in Lahore (`n = 52`, ages 18–40) comparing "fascia therapy" vs "fascial manipulation" added to conventional physiotherapy over three weeks, **with no placebo group and no no-manual-therapy arm**. No significant between-group differences emerged for pain (`NPRS`), neck disability (`NDI`), or most range-of-motion measures (`p >= 0.05`), aside from two isolated cervical extension and side-bending angles.
+- **Batool et al. (2023, `PMID 37798756`, `NCT05272111`)**: a small single-center trial in Lahore (`n = 52`, ages 18–40) comparing "fascia therapy" vs "fascial manipulation" added to conventional physiotherapy over three weeks, **with no placebo group and no no-manual-therapy arm**. No significant between-group differences emerged for pain (`NPRS`), neck disability (`NDI`), or most range-of-motion measures (`p >= 0.05`), aside from two isolated cervical extension and side-bending angles. However, the published `3`-week evaluation deviates from the `NCT05272111` registry timeframe (`6` weeks), and neither independent recalculation from published summary statistics nor multiple-testing correction (FDR) confirms those two isolated differences—discrepancies that may stem from transcription errors, missing data, or adjusted analyses.
 
-**Chronic low back pain.** Results from the FasciaFrance trial `NCT04812678` were posted on ClinicalTrials.gov on April 24, 2025. The 188 participants were assigned to three groups receiving conventional physiotherapy, Danis Bois fasciatherapy or both interventions together. Only the outcome assessor was blinded. The absence of a sham touch group limits the ability to isolate any effect specific to the technique. Posting results in the registry does not constitute peer review. This low back pain trial cannot establish effectiveness for fibromyalgia.
+**Chronic low back pain.** Results from the FasciaFrance trial `NCT04812678` were posted on ClinicalTrials.gov on April 24, 2025 (`188` participants assigned to three groups receiving conventional physiotherapy, Danis Bois fasciatherapy, or both interventions together, with zero lost to follow-up reported and no between-group statistical analysis posted on the registry). Only the outcome assessor was blinded. The absence of a sham touch group limits the ability to isolate any effect specific to the technique. Posting results in the registry does not constitute peer review. This low back pain trial cannot establish effectiveness for fibromyalgia.
 
 ### Distinguishing conventional myofascial release (MFR)
 
@@ -88,7 +88,7 @@ Slow touch, attention and expectations may contribute to relaxation. The selecte
 
 ## Documented risks, loss of chance, and vigilance
 
-Gentle skin contact rarely causes direct mechanical harm, although **HAS (2025, p. 30)** warns that manual techniques can aggravate symptoms in patients experiencing allodynia.
+Gentle skin contact rarely causes direct mechanical harm, although **HAS (2025, pp. 30–31)** warns that manual techniques can aggravate symptoms in patients experiencing allodynia.
 
 The primary hazard involves **loss of opportunity** and **professional confusion**. In low back pain and fibromyalgia, evidence-based guidelines prioritize adapted physical activity and active rehabilitation; paying repeatedly out of pocket for passive sessions delays effective movement therapy or medical workup of organic disease. Shifting from manual care toward existential "somato-psychopedagogy" without regulated clinical credentials also creates risk of psychological or financial dependence. Older MIVILUDES reports (2007 and 2012, cited in Nelly Darbois's CORTECS thesis) noted broader concerns around continuing paramedical training, though the term does not appear in its 2021 or 2022–2024 reports.
 
@@ -102,11 +102,11 @@ Warning signs to watch for:
 
 ### Evidence reviews, studies and official documents
 
-- Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Avis CNO n° 2012-03 du 22 juin 2012 relatif à la « fasciathérapie »* (p. 2); *Tableau des techniques illusoires signalées au Conseil national* (October 6, 2025, pp. 3–4/32), via [ordremk.fr](https://www.ordremk.fr/).
+- Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Avis CNO n° 2012-03 du 22 juin 2012 relatif à la « fasciathérapie »* (p. 2); [*Tableau des techniques illusoires signalées au Conseil national*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (October 6, 2025, pp. 3–4/32; maintained in the 11 September 2026 edition).
 - **Conseil d’État (2014)** — [Avis du CNOMK du 22 juin 2012, points 4–8](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000029868808/).
 - **HAS (2025)** — [Fibromyalgie de l’adulte, argumentaire, p. 181](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_argumentaire.pdf#page=181).
 - **FasciaFrance** — [Protocol NCT04812678](https://cdn.clinicaltrials.gov/large-docs/78/NCT04812678/Prot_SAP_000.pdf). [Registry results, April 24, 2025](https://clinicaltrials.gov/study/NCT04812678?tab=results).
-- Haute Autorité de Santé (HAS). [*Fibromyalgie de l'adulte : conduite diagnostique et stratégie thérapeutique*](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_recommandations.pdf) (June/July 2025, `R.110`, p. 30).
+- Haute Autorité de Santé (HAS). [*Fibromyalgie de l'adulte : conduite diagnostique et stratégie thérapeutique*](https://www.has-sante.fr/upload/docs/application/pdf/2025-07/fibromyalgie_de_ladulte_conduite_diagnostique_et_strategie_therapeutique_-_recommandations.pdf) (June/July 2025, `R.110`, pp. 30–31).
 - Ordre national des infirmiers (ONI). [*Code de déontologie commenté*](https://www.ordre-infirmiers.fr/system/files/inline-files/CodeDeontologieCommente-01.10.2021.pdf) (2021, Art. R.4312-10 CSP, p. 36); [*Lettre d'actualité n° 7 — Pratiques non conventionnelles et profession infirmière*](https://www.ordre-infirmiers.fr/system/files/2024-07/lettre%20actualit%C3%A9%20N%C2%B07-Pratiques%20non%20conventionnelles.pdf) (July 2024).
 - Chaudhry H, Schleip R, Ji Z, Bukiet B, Maney M, Findley T. *Three-dimensional mathematical model for deformation of human fasciae in manual therapy*. *J Am Osteopath Assoc* 2008;108(8):379-390. PMID: `18723456`. DOI: `10.7556/jaoa.2008.108.8.379`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18723456/).
 - Queré N, Noël E, Lieutaud A, d'Alessio P. *Fasciatherapy combined with pulsology touch induces changes in blood turbulence potentially beneficial for vascular endothelium*. *J Bodyw Mov Ther* 2009;13(3):239-245 (`PMID 19524848`, DOI `10.1016/j.jbmt.2008.06.012`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/19524848/)); Payrau B, Quéré N, Bois D, *Int J Ther Massage Bodywork* 2011;4(4):10-21 (`PMID 22211153`, DOI `10.3822/ijtmb.v4i4.84`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/22211153/)).

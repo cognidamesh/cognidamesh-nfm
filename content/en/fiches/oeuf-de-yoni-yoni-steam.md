@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No clinical trial supports yoni eggs or vaginal steaming, and the ancient jade-egg origin story is refuted. The vagina is self-cleaning: steaming caused second-degree burns, intravaginal practices disrupt flora, and the FDA cites unapproved claims."
 claimReviewed: "Stone yoni eggs and vaginal steaming (yoni steam) detoxify the uterus, balance hormones, strengthen the pelvic floor, and treat gynecological disorders."
 evidenceReason: "No clinical trial demonstrates efficacy and the ancient origin of jade eggs is refuted. The vagina is self-cleaning; steaming has caused second-degree burns, intravaginal practices disrupt vaginal flora, and the FDA has cited unapproved gynecological claims."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 49
@@ -23,7 +23,7 @@ Biological plausibility is zero (**P0**) for uterine "detoxification," pH balanc
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Uterine "detoxification," hormone balancing, or pH restoration via vaginal steaming | Scientifically refuted or major hazard | Physiologically unfounded (self-cleaning vagina); flagged as a predatory product by the SOGC; second-degree vaginal burns documented (`PMID 30366886`). |
-| Treating infections, fibroids, endometriosis, infertility, or prolapse | Scientifically refuted or major hazard | Zero clinical trials; illegal unapproved drug claims cited by the FDA (2024–2025); treatment delay and risk of mechanical or thermal harm. |
+| Treating infections, fibroids, endometriosis, infertility, or prolapse | Scientifically refuted or major hazard | Zero clinical trials; illegal unapproved drug claims cited by the FDA (2023–2025); treatment delay and risk of mechanical or thermal harm. |
 | Pelvic floor strengthening with jade or quartz eggs ("ancient Taoist practice") | Scientifically refuted or major hazard | Ancient origin refuted (`0` eggs among over `5,000` artifacts examined, `PMID 30365448`); no trial versus standard physical therapy; porous non-medical stones. |
 | *Validated comparison:* Voluntary pelvic floor muscle training (without mineral stones) | *Conventional standard of care* | High-certainty cure benefit for stress urinary incontinence (`CD005654.pub4`); voluntary contractions favored over internal devices (`CD009508.pub2`). |
 
@@ -49,9 +49,9 @@ Medical bodies and regulators consistently advise against internal cleansing pra
 
 - **SOGC (Society of Obstetricians and Gynaecologists of Canada):** its health misinformation toolkit (*Predatory Products*) explicitly lists vaginal steaming and detoxing kits, stating that the vagina is self-cleaning, steam cannot cleanse the uterus or balance hormones, and steaming carries risks of burns, irritation, and infection.
 - **ACOG, NHS, and NHS Scotland:** the American College of Obstetricians and Gynecologists and UK public health authorities advise women not to douche or wash inside the vagina, noting that internal washes and "pH-balancing" products strip protective lactobacilli and worsen irritation or infection.
-- **U.S. FDA:** between January 2024 and May 2025, the FDA issued advisory and warning letters (*Upper Echelon Empire Beauty & Health Co.*, *Presilky dba Burhealthy.com*, Warning Letter `709332` *Nefeteri Wellness*) targeting "Yoni Detox Pearls," vaginal capsules, and herbal gels marketed as unapproved drugs to treat bacterial vaginosis, yeast infections, HPV, endometriosis, or gynecological cancers.
+- **U.S. FDA:** between May 2023 and May 2025, the FDA issued advisory and warning letters (*Presilky dba Burhealthy.com*, *Upper Echelon Empire Beauty & Health Co.*, Warning Letter `709332` *Nefeteri Wellness*) targeting "Yoni Detox Pearls," vaginal capsules, and herbal gels marketed as unapproved drugs to treat bacterial vaginosis, yeast infections, HPV, endometriosis, or gynecological cancers.
 - **HAS / ANAES (France):** the French clinical guideline on perineal rehabilitation (February 2000) relies on voluntary pelvic floor muscle exercises, biofeedback, and supervised electrostimulation, with no role for inserted mineral stones.
-- **MIVILUDES (2022–2024 Report, August 2025, p. 36):** flags the rise of "sacred feminine" groups ("womb blessings," spiritualized body practices) in a market where spiritual coaching blurs into unverified therapy and psychological control.
+- **MIVILUDES (2022–2024 Report, August 2025, PDF p. 36; "fumigations de l'utérus," PDF p. 32 / printed p. 61; "bénédiction de l'utérus," PDF p. 108 / printed p. 213):** flags the rise of "sacred feminine" groups in a market where spiritual coaching blurs into unverified therapy and psychological control.
 
 ## State of clinical evidence
 
@@ -79,7 +79,7 @@ For yoni eggs specifically, no published PubMed case report documents toxic shoc
 
 Using "detox pearls," steam, or stone eggs to self-treat delays accurate diagnosis and effective care for bacterial vaginosis, yeast infections, STIs, HPV lesions, endometriosis, fibroids, abnormal bleeding, infertility, or pelvic organ prolapse.
 
-As noted by **MIVILUDES (2022–2024 Report, p. 36)**—alongside secondary associational monitoring by UNADFI— these products frequently appear within high-priced "sacred feminine" retreats that blend talk of bodily "purity" or "ancestral womb trauma" with pressure to distrust conventional gynecology.
+As noted by **MIVILUDES (2022–2024 Report, PDF pp. 32, 36, and 108)**—alongside secondary associational monitoring by UNADFI—these products frequently appear within high-priced "sacred feminine" retreats that blend talk of bodily "purity" or "ancestral womb trauma" with pressure to distrust conventional gynecology.
 
 Warning signs to watch for:
 
@@ -94,12 +94,12 @@ Warning signs to watch for:
 
 **Cochrane reviews (CDSR).** Their current editorial status remains to be confirmed with the publisher. They are cited for documentary context on conventional pelvic floor rehabilitation and do not determine the rating of these alternative practices. [Verification criteria](/en/methodologie/).
 
-- **U.S. Food and Drug Administration (FDA).** [*Online Advisory Letter — Upper Echelon Empire Beauty & Health Co.*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/upper-echelon-empire-beauty-health-co-online-advisory-letter) (July 5, 2024); [*Warning Letter 709332 — Nefeteri Wellness*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nefeteri-wellness-709332-05302025) (May 30, 2025); [*Online Advisory Letter — Presilky dba Burhealthy.com*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/presilky-dba-burhealthycom-online-advisory-letter) (January 11, 2024).
+- **U.S. Food and Drug Administration (FDA).** [*Online Advisory Letter — Upper Echelon Empire Beauty & Health Co.*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/upper-echelon-empire-beauty-health-co-online-advisory-letter) (letter dated May 23, 2024; posted July 5, 2024); [*Warning Letter 709332 — Nefeteri Wellness*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nefeteri-wellness-709332-05302025) (May 30, 2025); [*Online Advisory Letter — Presilky dba Burhealthy.com*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/presilky-dba-burhealthycom-online-advisory-letter) (letter dated May 17, 2023; posted June 16, 2023).
 - **Society of Obstetricians and Gynaecologists of Canada (SOGC).** [*Misinformation Toolkit — Predatory Products*](https://misinformation.sogc.org/evaluating-health-misinformation/predatory-products/) (vaginal steaming and detox kits).
 - **American College of Obstetricians and Gynecologists (ACOG).** [*Vulvovaginal Health FAQ*](https://www.acog.org/womens-health/faqs/vulvovaginal-health).
 - **National Health Service (NHS) & NHS Scotland.** [*Vaginitis*](https://www.nhs.uk/conditions/vaginitis/); [*Female genital washing advice*](https://www.rightdecisions.scot.nhs.uk/media/1463/female-genital-washing-leaflet.pdf).
 - **ANAES / Haute Autorité de Santé (HAS).** [*Bilans et techniques de rééducation périnéo-sphinctérienne pour le traitement de l'incontinence urinaire chez la femme à l'exclusion des affections neurologiques*](https://www.has-sante.fr/upload/docs/application/pdf/incontinrecos.pdf) (February 2000).
-- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible_1.pdf) (August 2025, p. 36).
+- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025, PDF pp. 32, 36, and 108).
 - **Gunter J, Parcak S.** *Vaginal Jade Eggs: Ancient Chinese Practice or Modern Marketing Myth?* *Female Pelvic Med Reconstr Surg* 2019;25(1):1–2. PMID: `30365448`. DOI: `10.1097/SPV.0000000000000643`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30365448/).
 - **Robert M.** *Second-Degree Burn Sustained After Vaginal Steaming*. *J Obstet Gynaecol Can* 2019;41(6):838–839. PMID: `30366886`. DOI: `10.1016/j.jogc.2018.07.013`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30366886/).
 - **Hilber AM, et al.** *Intravaginal practices, vaginal infections and HIV acquisition: systematic review and meta-analysis*. *PLoS One* 2010;5(2):e9119. PMID: `20161749`. DOI: `10.1371/journal.pone.0009119`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20161749/).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For low back pain, modest benefits are similar to other care. Arterial dissections have been reported after neck manipulation. Case registries cannot establish the risk per session or the proportion caused by manipulation."
 claimReviewed: "For adults with chronic low back pain, spinal manipulation provides greater relief than other recommended treatments."
 evidenceReason: "For chronic low back pain, the trials reviewed showed no greater short-term pain relief with spinal manipulation than with other recommended care."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -65,7 +65,7 @@ Systematic reviews distinguish outcomes by indication.
 
 **Declared interests and limits of the comparisons.** In the chronic low back pain review (`CD008112`), de Zoete, Petrozzi and Rubinstein reported working as chiropractors in private practice. The other five authors declared no conflicts of interest. The team reported compliance with Cochrane policy. The statement does not detail individual recusals. This update provides context. The rating takes into account Inserm’s assessment and comparisons with recommended treatments. Rubinstein also co-authored the 2019 *BMJ* review, so the two reviews should not be counted as independent confirmations.
 
-The acute low back pain review (`CD008880`) states that editors who co-author a review are excluded from editorial decisions about their own work. In the neck pain review (`CD004249`), Hoving and Brønfort did not participate in selection, risk of bias assessment or data extraction for their own studies.
+The acute low back pain review (`CD008880`) states that editors who co-author a review are excluded from editorial decisions about their own work. In the neck pain review (`CD004249`), Hoving and Brønfort did not participate in selection, risk of bias assessment or data extraction for their own studies; this review also discloses external commercial funding via an industry partnership grant from `Centric Health / Lifemark Physiotherapy` (Canada).
 
 ## 5. Documented risks, loss of opportunity, and red flags
 

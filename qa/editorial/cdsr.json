@@ -23,7 +23,7 @@
     "bias": "Hétérogénéité marquée face au placebo et biais géographique et de précision net (essais germanophones plus favorables que les grands essais hors Allemagne).",
     "certainty": "Supériorité sur placebo et comparabilité aux antidépresseurs standards avec réserves majeures de biais et ancienneté (2008) ; aucun grade GRADE publié.",
     "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait (mise à jour de CD000448.pub2, commentaire PMID 19633246). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD000518",
@@ -62,7 +62,7 @@
     "bias": "Sur quatorze études, une seule à faible risque de biais et dix à risque élevé. Comparateurs variés. Biais géographiques et de publication à vérifier.",
     "certainty": "Faible certitude sur le sevrage tabagique par hypnose, avec imprécision et risque de biais.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD001218",
@@ -101,7 +101,7 @@
     "bias": "Deux essais sans aveugle et seulement 50 participants. Aucune nouvelle étude dans cette mise à jour. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible pour le yoga dans l’épilepsie réfractaire.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD001977",
@@ -140,7 +140,7 @@
     "bias": "Essais anciens de faible qualité méthodologique ; biais de publication non exclu ; forte incohérence des essais récents.",
     "certainty": "Preuves incohérentes et non fiables pour un bénéfice cliniquement significatif du Ginkgo biloba dans la démence ou la maladie d'Alzheimer.",
     "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait (mise à jour de CD003120.pub2). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003150",
@@ -153,7 +153,7 @@
     "bias": "Données insuffisamment décrites dans six des treize essais. Peu de signalements détaillés des effets indésirables. Biais géographiques et de publication à vérifier.",
     "certainty": "Confiance limitée, notamment pour la cognition. Bénéfice de l’aromathérapie dans la démence non établi.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003383",
@@ -166,7 +166,7 @@
     "bias": "Onze essais à court terme (1 à 24 semaines) ; sécurité à long terme non évaluée et revue antérieure aux alertes hépatotoxiques ultérieures.",
     "certainty": "Bénéfice symptomatique modeste à court terme dans l'anxiété ; sécurité à long terme non établie (revue de 2003 non actualisée).",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de PMID 12076477). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003388",
@@ -179,7 +179,7 @@
     "bias": "Nombreux essais à risque élevé ou indéterminé, puissance souvent limitée et peu de suivi prolongé. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité très faible pour les comparaisons de psychothérapies du stress post-traumatique dans cette revue.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003477",
@@ -192,7 +192,7 @@
     "bias": "30 essais (1 720 participants, 28 dans les méta-analyses), haut risque de biais de performance et résultats limités à la fin du traitement.",
     "certainty": "Certitude modérée pour une légère amélioration des symptômes dépressifs en fin de traitement et faible pour les troubles du comportement ; aucune preuve d'effet à long terme ni sur l'agitation.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD003477.pub4). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003681",
@@ -200,12 +200,12 @@
     "doi": "10.1002/14651858.CD003681.pub3",
     "year": 2011,
     "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
-    "interests": "Les auteurs ne déclarent pas de conflit connu.",
+    "funding": "Aucune section « Sources of support » présente dans le texte intégral XML PMC7173755 ; revue produite par un groupe clinique indépendant (Cochrane Developmental, Psychosocial and Learning Problems Group, hors CAM Field).",
+    "interests": "Les quatre auteurs déclarent « none known » en conflits d'intérêts dans PMC7173755.",
     "bias": "Sept essais, dont un sur Tomatis. Dissimulation de l’affectation aux groupes inadéquate dans tous les essais. Biais géographiques et de publication à vérifier.",
     "certainty": "Pas de preuve suffisante en faveur de l’intégration auditive dans l’autisme.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003728",
@@ -218,7 +218,7 @@
     "bias": "Deux essais sur 137 participants. Comparaison avec les seuls soins courants et données limitées. Biais géographiques et de publication à vérifier.",
     "certainty": "Bénéfices et risques de l’art-thérapie dans la schizophrénie incertains.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003928",
@@ -231,7 +231,7 @@
     "bias": "Treize essais (2 181 femmes), aveugle des participantes et du personnel impossible hors bras simulé ; un essai arrêté précocement à haut risque de biais ; événements indésirables insuffisamment rapportés.",
     "certainty": "Certitude modérée pour la réduction de présentation non céphalique à la naissance (RR 0,87 ; IC 95 % 0,78–0,99) et pour l'absence de différence nette sur le taux de césarienne (RR 0,94 ; IC 95 % 0,83–1,05) ; très faible certitude sur les effets indésirables.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 22592693). Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD003974",
@@ -243,8 +243,8 @@
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Seize des 202 essais avec données exploitables avaient un faible risque de biais. Sensibilité aux modalités d’information. Biais géographiques et de publication à vérifier.",
     "certainty": "Effets très variables selon les critères, en particulier subjectifs. Pas de grade unique.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed, Crossref et cochrane.org confirment que la version .pub3 (2010, Cochrane Consumers and Communication Group, hors CAM Field) est la dernière version indexée sans retrait. Commentaire indexé. Consultation directe du texte intégral chez l'éditeur Wiley non disponible ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD004249",
@@ -256,8 +256,8 @@
     "interests": "Deux auteurs d’essais inclus se sont retirés des décisions de sélection, de l’extraction et de l’évaluation des biais concernant leurs travaux.",
     "bias": "Cinquante et un essais, comparaisons hétérogènes. Une asymétrie du diagramme en entonnoir évoque un biais de publication. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Qualité variable selon la technique et le comparateur. Pour les séances répétées de manipulation cervicale face à la mobilisation cervicale, les deux essais directement comparatifs (446 personnes) rapportent des résultats similaires, avec une certitude modérée à élevée.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "status": "PubMed ne signale aucun retrait de cette version. Financement externe commercial déclaré (Centric Health / Lifemark Physiotherapy) documenté sur la fiche chiropraxie. Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD004515",
@@ -270,7 +270,7 @@
     "bias": "Un seul essai pilote de 36 participants sur 4 semaines.",
     "certainty": "Données insuffisantes pour conclure sur l'efficacité ou la sécurité de la valériane dans les troubles anxieux.",
     "status": "PubMed et cochrane.org ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD004517",
@@ -283,7 +283,7 @@
     "bias": "Neuf essais (421 participants, 411 analysés à court terme), forte hétérogénéité des approches musicales et absence d'aveugle des participants.",
     "certainty": "Certitude modérée pour un effet à court terme de la musicothérapie en ajout aux soins usuels sur les symptômes dépressifs ; incertitude face aux psychothérapies.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD004517.pub2). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif (non extrapolable aux bols tibétains ou fréquences curatives).",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD004520",
@@ -296,7 +296,7 @@
     "bias": "Neuf essais inclus (490 participants), tous menés en Chine après vérification téléphonique de 142 auteurs ; risque de biais incertain ou élevé. Biais géographiques et de publication majeurs.",
     "certainty": "Aucune preuve d'efficacité sur le cancer œsophagien lui-même ; certitude faible à très faible sur les critères annexes.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 19821327). Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD004687",
@@ -334,8 +334,8 @@
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Seuls 2 ECR satisfaisant les critères minimaux sur 34 références (massage des mains et encouragement tactile à l'alimentation), aucun essai valide sur le shiatsu.",
     "certainty": "Preuves insuffisantes pour conclure sur l'efficacité ou la sécurité du shiatsu ou des massages dans la démence.",
-    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC/cochrane.org ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD005083",
@@ -344,11 +344,11 @@
     "year": 2015,
     "group": "Cochrane Wounds Group",
     "funding": "Sources of support vérifiées sur PMC9719456 — interne : University of Auckland (NZ), University of Manchester (UK) ; externe : NIHR Cochrane Infrastructure / Programme Grant (UK), Heart Foundation Douglas Senior Fellowship (NZ) ; + contribution d'un fabricant de pansements au miel à l'unité de recherche pour l'essai inclus HALT.",
-    "interests": "Andrew Jull, Natalie Walker et Anthony Rodgers ont été investigateurs de l'essai inclus HALT (ISRCTN 06161544) ; Natalie Walker déclare en outre des liens avec l'industrie pharmaceutique hors domaine du miel.",
+    "interests": "Deux auteurs de la revue (Andrew Jull et Natalie Walker, aux côtés d'un troisième investigateur non auteur de la revue, Anthony Rodgers) ont été investigateurs de l'essai inclus HALT (ISRCTN 06161544) ; Natalie Walker déclare en outre des liens avec l'industrie pharmaceutique hors domaine du miel.",
     "bias": "Risque de biais, imprécision et hétérogénéité clinique sur la majorité des plaies chroniques ; preuve de haute certitude restreinte à deux essais de brûlures superficielles partielles (n = 992).",
     "certainty": "Preuves faibles ou très faibles pour la plupart des plaies chroniques ; accélération modérée dans certaines brûlures superficielles partielles et plaies post-opératoires infectées.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD005083.pub3, PMID 23450557). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD005110",
@@ -361,7 +361,7 @@
     "bias": "Quatre petits essais. Comparateurs hétérogènes et une seule comparaison à une autre intervention. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité insuffisante pour conclure sur l’hypnose dans le syndrome de l’intestin irritable avec ce corpus ancien.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD005192",
@@ -373,8 +373,8 @@
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Sept essais de qualité méthodologique généralement faible, avec des limites susceptibles de biaiser les résultats. Biais géographiques et de publication à vérifier.",
     "certainty": "Résultats non concluants sur la dépendance à la cocaïne. Un effet modéré dans un sens ou l’autre reste possible.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed et Crossref ne signalent aucun retrait ni mise à jour ultérieure. Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD005427",
@@ -413,7 +413,7 @@
     "bias": "Essais de taille petite à modérée, suivi généralement inférieur à 12 mois et risque de biais modéré.",
     "certainty": "Certitude élevée pour la guérison symptomatique de l'incontinence urinaire d'effort par rééducation musculaire directe du plancher pelvien.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD005654.pub3). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD005974",
@@ -425,8 +425,8 @@
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Trois essais à risque élevé dans au moins un domaine. Les essais à faible risque ne montrent pas de bénéfice. Données de sécurité insuffisantes. Biais géographiques et de publication à vérifier.",
     "certainty": "Certitude faible à très faible pour plusieurs critères. Bénéfice clinique cohérent non établi dans les infections respiratoires de l’enfant.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed et Crossref ne signalent aucun retrait ni mise à jour ultérieure (.pub7 renvoie HTTP 404 ; Cochrane Acute Respiratory Infections Group, hors CAM Field). Accès texte intégral éditeur Wiley bloqué (réserve TDMRep) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD006240",
@@ -478,7 +478,7 @@
     "bias": "Trois essais seulement (124 randomisés au total ; sous-groupes évaluables de 25 anxieux, 17 dépressifs et 20 non ventilés) ; risque de biais jugé incertain ou élevé dans la majorité des domaines.",
     "certainty": "Qualité des preuves au mieux modérée et données trop éparses pour une méta-analyse ; preuves insuffisantes pour déterminer si le Reiki est utile dans l'anxiété ou la dépression chez les ≥ 16 ans.",
     "status": "PubMed ne signale aucun retrait de cette version (recherche arrêtée le 4 novembre 2014, non mise à jour depuis 2015). Statut actuel à confirmer auprès de l'éditeur.",
-    "checked": "2026-12-20"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD006864",
@@ -499,12 +499,12 @@
     "doi": "10.1002/14651858.CD006867",
     "year": 2007,
     "group": "Cochrane Schizophrenia Group",
-    "funding": "Financement non précisé dans les métadonnées XML PubMed consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Sources of support vérifiées sur PMC12373423 — interne : Cochrane Schizophrenia Group (UK) ; externe : aucune source déclarée.",
     "interests": "Les trois auteurs déclarent ne pas avoir de conflit d'intérêts connu.",
     "bias": "Trois petits essais courts totalisant 250 participants, avec attritions (~10–20 %) et absence de données sur les critères cliniques globaux à long terme. Revue ancienne non actualisée depuis 2007.",
     "certainty": "Aucune preuve d'efficacité supérieure aux antipsychotiques ; comparé à la chlorpromazine, le brahmyadiyoga augmente le risque de non-amélioration (RR 1,82 ; IC 95 % 1,11–2,98) et les nausées/vomissements (RR 20,45 ; NNH 2).",
-    "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC ne signalent aucun retrait ni version plus récente. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD006911",
@@ -517,7 +517,7 @@
     "bias": "81 essais (5 576 participants), majorité des essais à haut risque de biais (performance et détection sans aveugle) et hétérogénéité élevée.",
     "certainty": "Certitude faible à très faible sur l'anxiété, la dépression, la douleur et la fatigue en soins de support oncologiques ; aucun effet curatif sur le cancer.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD006911.pub3). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer. Utilisée uniquement en contexte comparatif.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD007094",
@@ -528,9 +528,9 @@
     "funding": "Texte intégral PMC6513626 vérifié le 2026-12-21 : rubrique Sources of support absente du rendu HTML PMC (aucun financement CAM Field détecté) ; à confirmer sur l'édition Wiley.",
     "interests": "Aucun conflit d'intérêts connu déclaré par les quatre auteurs.",
     "bias": "Six ECR (899 enfants ≥ 12 mois) dont deux à haut risque de biais de performance et de détection ; majorité des essais limités à une nuit de traitement.",
-    "certainty": "Certitude modérée pour une réduction symptomatique à court terme (≤ 3 jours) de la toux aiguë chez l'enfant > 1 an ; aucun avantage au-delà de 3 jours ; miel contre-indiqué avant 12 mois.",
+    "certainty": "Certitude modérée pour une réduction symptomatique à court terme (≤ 3 jours) de la toux aiguë chez l'enfant > 1 an ; aucun avantage au-delà de 3 jours ; le risque relatif RR = 1,91 face aux pourcentages bruts (12 % vs 11 %) s'explique par la mise en commun asymétrique (~3:1) de plusieurs bras miel face au comparateur ; la contre-indication du miel avant 12 mois pour risque de botulisme infantile repose sur les autorités sanitaires de Palier 1 (OMS, NHS).",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD007094.pub4, PMID 25536086). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD007471",
@@ -543,7 +543,7 @@
     "bias": "Hétérogénéité des programmes ; nombreux essais à risque de biais modéré à élevé.",
     "certainty": "Certitude modérée en fin de grossesse et élevée en post-partum intermédiaire pour la prévention anténatale chez les femmes continentes.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD007471.pub3, commentaire PMID 34523891). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD007535",
@@ -556,7 +556,7 @@
     "bias": "Huit ECR (609 femmes). Aucun essai ne rapporte le critère principal de taux de naissances vivantes ; données de sécurité quasi absentes (1 étude). Biais géographiques et méthodologiques à vérifier.",
     "certainty": "Certitude très faible à faible sur la pharmacopée chinoise dans l'hypofertilité liée au SOPK.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 27731904). Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD007587",
@@ -582,7 +582,7 @@
     "bias": "Comparaisons et modalités d’inhalation différentes. Essais randomisés et non randomisés regroupés dans la revue. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible pour la sévérité des nausées postopératoires et le recours aux antiémétiques face au placebo.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD007655",
@@ -590,12 +590,12 @@
     "doi": "10.1002/14651858.CD007655.pub3",
     "year": 2016,
     "group": "Cochrane Hypertension Group",
-    "funding": "Financement non précisé dans les notices consultées. Vérifier les sources de soutien de la revue.",
+    "funding": "Sources of support vérifiées sur PMC6464022 — interne : aucune source déclarée ; externe : University of British Columbia (Canada).",
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Quatre essais, 237 personnes. Pas de données rapportées sur les abandons liés aux effets indésirables. Biais géographiques et de publication à vérifier.",
     "certainty": "Baisse de pression systolique observée avec la réserpine. Tolérance selon la dose insuffisamment établie.",
-    "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed/PMC ne signalent aucun retrait ni version plus récente. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD008112",
@@ -633,8 +633,8 @@
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "17 petits essais (366 participants), faible qualité méthodologique, absence d'aveugle et d'évaluation active des événements indésirables.",
     "certainty": "Preuves de faible qualité en faveur d'une réduction des courbatures post-effort face au repos passif uniquement ; aucune différence face à l'eau chaude ou contrastée.",
-    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (commentaire PMID 23620473). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (commentaire PMID 23620473). Citée à titre documentaire uniquement (sans fonder de note). Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD008578",
@@ -647,7 +647,7 @@
     "bias": "Aucun essai inclus : 104 études sur 108 identifiées comme prétendument randomisées ont été exclues faute de randomisation authentique (allocation séquentielle, absence d'aveugle et de dissimulation).",
     "certainty": "Aucune preuve pour ou contre l'efficacité ou la sécurité des plantes médicinales chinoises dans les oreillons (0 essai admissible).",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée (UpdateOf: 22972124). Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD008704",
@@ -699,7 +699,7 @@
     "bias": "Deux essais jugés à faible risque de biais, mais peu de données disponibles. Biais géographiques et de publication à vérifier.",
     "certainty": "Résultats insuffisants pour recommander l’aromathérapie contre la douleur du travail.",
     "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD009356",
@@ -712,7 +712,7 @@
     "bias": "Risque de biais variable entre les neuf essais. Imprécision et limites de conception. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible à très faible sur plusieurs critères d’analgésie obstétricale. Distinguer recours global et péridurale.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD009508",
@@ -722,10 +722,10 @@
     "group": "Cochrane Incontinence Group",
     "funding": "Sources of support vérifiées sur PMC11660230 — interne : University of Otago, CMKP (Pologne), Université de Sherbrooke, University of Melbourne, Newcastle University, University of Pernambuco, Université de Montréal ; externe : CNPq (Brésil), NIHR Cochrane Infrastructure (UK, jusqu'à avril 2023) ; subvention CIHR déclarée dans les intérêts.",
     "interests": "Auteurs d'essais inclus écartés de la sélection et de l'évaluation GRADE de leurs propres études ; anciennes fonctions éditoriales Cochrane déclarées sans participation éditoriale ici.",
-    "bias": "44 essais sur 63 à risque de biais de sélection incertain ou élevé ; hétérogénéité selon les sous-groupes ; données d'effets indésirables limitées à 9 essais.",
+    "bias": "30 essais sur 63 à risque de biais incertain ou élevé pour la génération de séquence aléatoire et 39 sur 63 pour le secret d'allocation (58 sur 63 au risque global incertain ou élevé) ; hétérogénéité selon les sous-groupes ; données d'effets indésirables limitées à 9 essais.",
     "certainty": "Certitude faible à modérée selon les comparaisons ; 6 % d'effets indésirables dans 9 essais, presque tous liés aux dispositifs intravaginaux ou intrarectaux.",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD009508). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD009790",
@@ -738,7 +738,7 @@
     "bias": "Biais de performance fréquent. Les auteurs signalent un biais de publication possible pour certains critères. Sur 249 essais, 122 sont européens. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Certitude modérée pour la douleur face à l’absence de traitement, aux soins usuels ou au placebo dans la lombalgie chronique.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD009873",
@@ -751,7 +751,7 @@
     "bias": "Quatorze des dix-neuf études présentent un risque élevé de biais lié à leur taille. Des critères importants manquent. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité très faible sur les symptômes en oncologie. Distinguer massage et ajout d’huiles essentielles.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD009953",
@@ -777,7 +777,7 @@
     "bias": "Quinze essais, majoritairement en Inde. Un seul à faible risque de biais dans tous les domaines. Transposabilité à examiner. Biais de publication à vérifier.",
     "certainty": "Qualité modérée pour les symptômes et la qualité de vie dans l’asthme. Fonction respiratoire et effets indésirables plus incertains.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD010366",
@@ -789,8 +789,8 @@
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "13 petits essais (≤ 1 an), hétérogénéité statistique extrême (I² = 96 %), aucun événement clinique mesuré.",
     "certainty": "Données insuffisantes ; aucune conclusion possible sur l'efficacité cardiovasculaire du Tai-Chi.",
-    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Soutien interne incluant le Korea Institute of Oriental Medicine (KIOM) explicité sur la fiche ; citée hors palier probant. Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD010390",
@@ -802,8 +802,8 @@
     "interests": "Aucun conflit d'intérêts connu déclaré.",
     "bias": "Risque de biais indéterminé ou élevé dans 9 des 11 essais publiés en chinois ; biais géographiques et petits effectifs empêchant toute méta-analyse.",
     "certainty": "Confiance très faible ; efficacité du Qigong non établie pour la prévention cardiovasculaire primaire.",
-    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Soutien interne incluant le Korea Institute of Oriental Medicine (KIOM) explicité sur la fiche ; citée hors palier probant. Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD010554",
@@ -816,7 +816,7 @@
     "bias": "Huit études, toutes de moins de six mois. Plusieurs critères manquent. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible à modérée. Supériorité du yoga sur les soins habituels non établie dans la schizophrénie.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD010802",
@@ -829,7 +829,7 @@
     "bias": "Diagramme en entonnoir asymétrique pour la qualité de vie, approximativement symétrique pour la fatigue. Aveugle des évaluateurs rarement assuré. Vérifier la prise en compte des biais de publication et géographiques.",
     "certainty": "Qualité modérée sur certains critères face à l’absence d’intervention, très faible face à d’autres exercices dans le cancer du sein.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD011065",
@@ -841,8 +841,8 @@
     "interests": "Les auteurs ne déclarent pas de conflit connu.",
     "bias": "Cinq essais, 302 nourrissons. Seuls deux essais en aveugle pour les mères et les évaluateurs. Suivi à long terme limité. Biais géographiques et de publication à vérifier.",
     "certainty": "Confiance limitée. Distinguer douleur maternelle à court terme et effet incertain sur la tétée.",
-    "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed et Crossref ne signalent aucun retrait ni mise à jour ultérieure (.pub3 renvoie HTTP 404 ; Cochrane Neonatal Group, hors CAM Field). Commentaire indexé. Accès texte intégral éditeur Wiley bloqué (réserve TDMRep) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD011073",
@@ -855,7 +855,7 @@
     "bias": "Deux essais hétérogènes sans regroupement possible. Données disponibles pour 60 des 88 personnes randomisées. Biais géographiques et de publication à vérifier.",
     "certainty": "GRADE très faible pour les principaux critères de l’art-thérapie dans la démence.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD011464",
@@ -868,7 +868,7 @@
     "bias": "Quatre essais chez des adultes avec trouble mental sévère et stress post-traumatique. Un seul essai sur l’EMDR. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité faible à très faible sur plusieurs critères. Les résultats pour l’EMDR demeurent préliminaires.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD011723",
@@ -907,7 +907,7 @@
     "bias": "Forte hétérogénéité entre les essais pédiatriques, interventions et âges variés. Biais géographiques et de publication à vérifier.",
     "certainty": "Confiance limitée dans les effets précoces après traumatisme. Très faible pour certaines comparaisons entre thérapies.",
     "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD012424",
@@ -919,8 +919,8 @@
     "interests": "Plusieurs auteurs mènent des essais sur la prévention des chutes et n'ont participé ni à la sélection ni au traitement de leurs propres études.",
     "bias": "Risque de biais élevé ou incertain sur au moins un domaine dans la majorité des essais (absence d'aveugle des participants).",
     "certainty": "Haute certitude pour l'exercice global et pour la réduction du nombre de chuteurs sous Tai-Chi ; faible certitude pour le taux de chutes sous Tai-Chi.",
-    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
-    "checked": "2026-12-21"
+    "status": "PubMed/PMC ne signalent ni version plus récente ni retrait. Sur la fiche qi-gong-tai-chi, la note ciblée en prévention des chutes s'appuie également sur HAS (2024), NICE (NG249) et OMS (2020). Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD012597",
@@ -945,8 +945,8 @@
     "interests": "Les auteurs déclarent une activité clinique de réadaptation et aucun conflit personnel ou financier lié aux résultats.",
     "bias": "Dix essais sur des interventions différentes. Limites méthodologiques et faibles effectifs par technique. Biais géographiques et de publication à vérifier.",
     "certainty": "Très faible niveau de preuve sur la douleur chronique de la sclérose en plaques, notamment pour la réflexologie.",
-    "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé (PMID 31498133). Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD012955",
@@ -971,8 +971,8 @@
     "interests": "Aucun lien financier commercial conflictuel déclaré, mais affiliations et rôles de direction directs dans le Cochrane Complementary Medicine Field et la médecine intégrative (Manheimer, Wieland, Berman).",
     "bias": "Deux essais contre simulation jugés à faible risque de biais. Influence possible des attentes dans les autres comparaisons. Biais géographiques et de publication à vérifier.",
     "certainty": "Qualité modérée pour un effet faible ou nul sur la douleur et la fonction dans l’arthrose de hanche face à une simulation.",
-    "status": "PubMed ne signale aucun retrait de cette version. Issue du volet hanche de CD001977, coordonnée avec Cochrane Complementary Medicine. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "status": "PubMed ne signale aucun retrait de cette version. Issue du volet hanche de CD001977, financée par la subvention NIH/NCCIH R24 AT001293 (Cochrane Complementary Medicine Field) ; déplacée en contexte documentaire hors palier probant sur la fiche acupuncture. Statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD013085",
@@ -998,7 +998,7 @@
     "bias": "Absence d’aveugle dans sept essais et dissimulation incertaine ou inadéquate de l’attribution dans quatre essais. Biais géographiques et de publication à vérifier.",
     "certainty": "Faible certitude pour la baisse du score de peur de l’accouchement. Pertinence clinique incertaine.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD013358",
@@ -1024,7 +1024,7 @@
     "bias": "Confusion entre symptômes de sevrage et rechute. Recrutement principalement en milieu spécialisé. Biais géographiques et de publication à vérifier.",
     "certainty": "Très faible certitude pour plusieurs résultats de l’arrêt brutal des antidépresseurs.",
     "status": "PubMed ne signale aucun retrait de la revue, mais le Cochrane Central Editorial Service a annexé une note éditoriale signalant la rétractation et le remplacement d'un essai inclus (Hollon et al., 2014, JAMA Psychiatry), avec évaluation d'impact en cours. Statut éditorial à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-15"
+    "checked": "2026-12-22"
   },
   {
     "id": "CD013696",
@@ -1050,7 +1050,20 @@
     "bias": "Deux essais totalisant 30 personnes et interventions différentes. Une seule petite étude par comparaison. Biais géographiques et de publication à vérifier.",
     "certainty": "Certitude très faible pour les traitements étudiés de la perte persistante d’odorat après la Covid-19.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "CD015269",
+    "pmid": "40530582",
+    "doi": "10.1002/14651858.CD015269",
+    "year": 2025,
+    "group": "Cochrane Bone, Joint and Muscle Trauma Group",
+    "funding": "Sources of support vérifiées sur PMC12175213 — aucune source de financement CAM Field déclarée (protocole publié en libre accès CC BY-NC).",
+    "interests": "Les huit auteurs (Saragiotto et coll.) déclarent n'avoir aucun conflit d'intérêts pertinent.",
+    "bias": "Protocole de revue systématique publié le 18 juin 2025 ; aucun résultat clinique ni évaluation des biais encore publié.",
+    "certainty": "Protocole en cours sans évaluation GRADE disponible à ce jour.",
+    "status": "PubMed et PMC (PMC12175213) confirment le statut de protocole publié en 2025 sans retrait ni revue finale indexée ; consultation directe de cochranelibrary.com non disponible (HTTP 403) ; statut éditeur actuel à confirmer.",
+    "checked": "2026-12-22"
   },
   {
     "id": "CD015520",
@@ -1063,6 +1076,6 @@
     "bias": "Petits effectifs selon la période et le critère, comparaisons à l’absence de yoga. Absence d’essai avant traitement. Biais géographiques et de publication à vérifier.",
     "certainty": "Pour la fatigue à court terme, certitude modérée si le yoga débute après le traitement anticancéreux et très faible pendant le traitement.",
     "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur. Service éditorial central identifié. Vérifier la supervision clinique.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   }
 ]

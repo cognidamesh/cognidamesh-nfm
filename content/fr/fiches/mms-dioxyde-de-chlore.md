@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Biocide industriel oxydant détourné en faux remède universel sans aucune efficacité clinique démontrée. Son ingestion expose à des lésions caustiques, une méthémoglobinémie, une hémolyse et une insuffisance rénale aiguë."
 claimReviewed: "Le MMS (chlorite de sodium acidifié libérant du dioxyde de chlore) guérit l'autisme, le cancer, le paludisme, le VIH ou la COVID-19."
 evidenceReason: "Aucune efficacité clinique démontrée. Biocide industriel caustique exposant à une méthémoglobinémie, une hémolyse et une insuffisance rénale aiguë."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 36
@@ -45,7 +45,7 @@ En **France**, dès mars 2010, le **Comité de coordination de toxicovigilance (
 
 En **Belgique**, l'**AFMPS** (Agence fédérale des médicaments et des produits de santé), l'**AFSCA** et le **SPF Santé publique** ont diffusé une mise en garde conjointe soulignant l'absence totale de preuve d'efficacité contre le sida, le paludisme, les hépatites, la tuberculose ou l'herpès, et rappelant les troubles digestifs, sanguins et cutanéo-oculaires observés après exposition.
 
-À l'échelle internationale, l'**Organisation panaméricaine de la santé (PAHO / OMS)** a publié le 5 août 2020 un avertissement formel déconseillant toute ingestion ou administration parentérale de produits chlorés contre la COVID-19 ou d'autres maladies. Aux **États-Unis**, la **FDA** et le ministère de la Justice (DOJ) ont obtenu des injonctions fédérales puis la condamnation en 2023 des dirigeants de la *Genesis II Church of Health and Healing* à plus de douze ans de prison pour distribution frauduleuse d'un agent de blanchiment toxique vendu comme remède contre la COVID-19, le cancer, l'autisme et le VIH.
+À l'échelle internationale, l'**Organisation panaméricaine de la santé (PAHO / OMS)** a publié le 5 août 2020 un avertissement formel déconseillant toute ingestion ou administration parentérale de produits chlorés contre la COVID-19 ou d'autres maladies. Aux **États-Unis**, la **FDA** et le ministère de la Justice (DOJ) ont obtenu des injonctions fédérales puis la condamnation en 2023 des dirigeants de la *Genesis II Church of Health and Healing* à des peines allant jusqu'à `151` mois de prison (plus de douze ans pour Jonathan et Jordan Grenon, et `60` mois pour Mark et Joseph Grenon) pour distribution illégale d'un agent de blanchiment toxique vendu comme remède contre la COVID-19, le cancer, l'autisme et le VIH.
 
 ## État des preuves cliniques
 
@@ -61,7 +61,7 @@ Les rares études historiques de tolérance parfois détournées par les vendeur
 
 ## Risques documentés, pertes de chance et vigilance
 
-Sur le plan **clinique direct**, le rapport du **CCTV (2010)** décrit une formulation typique associant du chlorite de sodium à `28 %` et de l'acide citrique à `10 %`. En interrogeant les bases françaises SICAP et CIGUE entre 1995 et janvier 2010, le comité a recensé `38` dossiers d'exposition au chlorite de sodium, ramenés à `35` cas après dédoublonnage : `3` étaient suspects de correspondre au MMS, dont `1` dossier d'imputabilité plausible (`I2`) chez une personne hospitalisée pour vomissements et douleurs abdominales après recommandation par un naturopathe. Les toxicologues y soulignent le pouvoir caustique sur les muqueuses, les risques respiratoires en cas d'inhalation de gaz (bronchospasme, œdème pulmonaire lésionnel, syndrome de Brooks) et un seuil estimé de méthémoglobinémie dès `20 mg/kg` dans les profils sensibles, soit environ `5 mL` de solution à `28 %` pour un adulte de `70 kg`.
+Sur le plan **clinique direct**, le rapport du **CCTV (2010)** décrit une formulation typique associant du chlorite de sodium à `28 %` et de l'acide citrique à `10 %`. En interrogeant les bases françaises CIGUE (de `1995`) et SICAP (de `juillet 1999`) jusqu'au `15 janvier 2010`, le comité a recensé `38` dossiers d'exposition au chlorite de sodium, ramenés à `35` cas après dédoublonnage : `3` étaient suspects de correspondre au MMS, dont `1` dossier d'imputabilité plausible (`I2`) chez une personne hospitalisée pour vomissements et douleurs abdominales après recommandation par un naturopathe. Les toxicologues y soulignent le pouvoir caustique sur les muqueuses, les risques respiratoires en cas d'inhalation de gaz (bronchospasme, œdème pulmonaire lésionnel, syndrome de Brooks) et un seuil estimé de méthémoglobinémie dès `20 mg/kg` dans les profils sensibles, soit environ `5 mL` de solution à `28 %` pour un adulte de `70 kg`.
 
 Les observations cliniques récentes confirment la sévérité de ces tableaux :
 

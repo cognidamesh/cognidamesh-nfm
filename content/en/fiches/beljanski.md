@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "There is no established benefit for cancer survival or remission. An exploratory trial of RNA fragments studied platelet recovery. Forgoing oncology treatment poses a major risk."
 claimReviewed: "Beljanski products can replace cancer treatment and improve survival."
 evidenceReason: "No proven survival benefit. Replacing cancer treatment risks losing a chance of recovery."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 17
@@ -22,7 +22,7 @@ No phase III randomized clinical trial in humans has shown that extracts sold un
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
 | Treatment or prevention of cancers (prostate, breast, pancreas, etc.), HIV/AIDS, or autoimmune disorders (*Pao pereira*, *Rauwolfia vomitoria*, RNA fragments, Ginkgo V) | Scientifically refuted or major hazard | No independent phase III randomized controlled trial demonstrates improved survival or remission in humans; no approval as an oncology drug. |
-| Platelet recovery during chemotherapy | Limited or conflicting evidence | An exploratory phase I study compared RNA fragments from *E. coli* and yeast without randomization or placebo. Platelet counts do not establish an effect on cancer progression. |
+| Platelet recovery during chemotherapy | Limited or conflicting evidence | An exploratory open-label phase I study (`NCT01163110`, retrospectively registered) followed two sequential cohorts receiving RNA fragments from *E. coli* and yeast without randomization, blinding, or an inter-arm statistical test, and was funded by the supplier. Platelet counts do not establish an effect on cancer progression. |
 
 - **Biological plausibility:** implausible to speculative (the overarching model of universal "selective destabilization of cancerous DNA" via the *Oncotest* assay is not accepted in molecular oncology, and *in vitro* cell killing does not prove clinical safety or efficacy).
 - **Critical overall risk.** The main danger is foregoing effective cancer treatment. Adverse effects and interactions depend on the actual ingredients and other medicines taken.
@@ -47,7 +47,7 @@ Neither European regulators nor the U.S. Food and Drug Administration authorize 
 
 Findings depend on the product studied and the outcome measured.
 
-- **RNA fragments and platelets.** In a phase I study, Levin et al. (2010) followed successive groups of patients whose platelet counts had fallen during chemotherapy. The authors observed faster platelet recovery in patients receiving *E. coli* RNA fragments than in those receiving yeast RNA fragments. The supplier funded the study and employed a coauthor. Without randomization, differences between groups may account for some of the result.
+- **RNA fragments and platelets.** In an open-label phase I study (Levin et al., 2010, `NCT01163110`), researchers followed two sequential cohorts of patients whose platelet counts had fallen during chemotherapy (`32` receiving *E. coli* RNA fragments followed by `31` receiving yeast RNA fragments, after `9` exclusions among `40` consented patients in the second group). The ClinicalTrials.gov record (`NCT01163110`) was first submitted on 13 July 2010—`2,325` days retrospectively after the reported March 2004 start date (completed June 2007)—with no posted results and an enrolled sample size listed as `32` rather than the `63` analyzed. The study lacked randomization, blinding, and any between-arm statistical comparison (the Kruskal-Wallis `p = 0.044` test applied solely to dose escalation within the *E. coli* arm), mixed heterogeneous chemotherapy regimens, contained a printed unit error (`80,000/ml` instead of `/µL`), and was funded by the supplier (*Natural Source International*), which also employed a coauthor. Without randomization, differences between groups may account for some of the result.
 - **Survival and remission.** The research identified on herbal extracts and RNA fragments establishes no benefit on either outcome. A rising platelet count cannot establish tumor regression.
 
 It is **established** that no phase III clinical trial proves anticancer efficacy for Beljanski products in humans, that they hold no oncology drug approval, and that the 2002 ECHR judgment concerned procedural delay alone. By **inference**, marketing these supplements to cancer patients exploits a confusion between early laboratory tests and clinical proof, generating severe loss-of-chance risks. Their complete human pharmacokinetics and exact interaction rates with modern cancer therapies remain **unknown**.
@@ -75,9 +75,9 @@ It is **established** that no phase III clinical trial proves anticancer efficac
 - **Shamon SD, Perez MI (2016):** *Blood pressure-lowering efficacy of reserpine for primary hypertension*, *Cochrane Database Syst Rev*, 12(12):CD007655 (`CD007655.pub3`, `PMID 27997978`, DOI [`10.1002/14651858.CD007655.pub3`](https://doi.org/10.1002/14651858.CD007655.pub3), `PMC6464022`).
 - **Berger M, Zeller WJ (1983):** *[No effect of particular r-RNA fragments on cytostatic-induced myelosuppression in a rat transplanted tumor model]*, *Arzneimittelforschung*, 33(10):1477-1478 (`PMID 6686049`).
 - **Yu J, Drisko J, Chen Q (2013):** *Inhibition of pancreatic cancer and potentiation of gemcitabine effects by the extract of Pao Pereira*, *Oncol Rep*, 30(1):149-156 (`PMID 23674070`, DOI [`10.3892/or.2013.2461`](https://doi.org/10.3892/or.2013.2461)).
-- **Levin RD et al. (2010)** — *Dose escalation study of an anti-thrombocytopenic agent in patients with chemotherapy induced thrombocytopenia*, BMC Cancer. [PMID 20955619](https://pubmed.ncbi.nlm.nih.gov/20955619/), [DOI 10.1186/1471-2407-10-565](https://doi.org/10.1186/1471-2407-10-565).
+- **Levin RD et al. (2010)** — *Dose escalation study of an anti-thrombocytopenic agent in patients with chemotherapy induced thrombocytopenia*, BMC Cancer. [PMID 20955619](https://pubmed.ncbi.nlm.nih.gov/20955619/), [DOI 10.1186/1471-2407-10-565](https://doi.org/10.1186/1471-2407-10-565), [NCT01163110](https://clinicaltrials.gov/study/NCT01163110).
 - **Yu J, Ma Y, Drisko J, Chen Q (2013):** *Antitumor Activities of Rauwolfia vomitoria Extract and Potentiation of Carboplatin Effects Against Ovarian Cancer*, *Curr Ther Res Clin Exp*, 75:8-14 ([PMID 24465036](https://pubmed.ncbi.nlm.nih.gov/24465036/), [DOI 10.1016/j.curtheres.2013.04.001](https://doi.org/10.1016/j.curtheres.2013.04.001), [PMC3898180](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898180/)).
-- **Tan CSS, Lee SWH (2021), *Warfarin and food, herbal or dietary supplement interactions: A systematic review*** — [PMID 32478963](https://pubmed.ncbi.nlm.nih.gov/32478963/).
+- **Tan CSS, Lee SWH (2021), *Warfarin and food, herbal or dietary supplement interactions: A systematic review*** — [PMID 32478963](https://pubmed.ncbi.nlm.nih.gov/32478963/), DOI [`10.1111/bcp.14404`](https://doi.org/10.1111/bcp.14404).
 
 ### Further reading and science communication
 

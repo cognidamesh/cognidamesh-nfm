@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Les irrigations du côlon vendues pour la « détox » n’ont pas de bénéfice démontré et peuvent entraîner des complications graves. Certaines irrigations médicales répondent à des indications précises."
 claimReviewed: "Les irrigations du côlon vendues pour la détoxification éliminent des toxines et améliorent la santé générale sans danger."
 evidenceReason: "La détoxification n’est pas démontrée. Des infections et perforations sont documentées."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 9
@@ -76,14 +76,14 @@ Signaux d'alerte :
 - **U.S. Food and Drug Administration (FDA) (7 juillet 2026)** — [*Warning Letter CMS # 726564 — Specialty Health Products CO, LLC (Hydro-San Plus, Aqua Cleanse Colonic Irrigation Systems & Speculum Kits)*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/specialty-health-products-co-llc-726564-07072026).
 - **Conseil national de l'Ordre des médecins (CNOM) (2023/2025)** — [*Les pratiques de soins non conventionnelles et leurs dérives (Section Santé publique, juin 2023 — entrée n° 12 « Hydrothérapie du côlon »)*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf).
 - **NICE (HTG462, § 1)** — [Peristeen Plus transanal irrigation system for managing bowel dysfunction](https://www.nice.org.uk/guidance/htg462/resources/peristeen-plus-transanal-irrigation-system-for-managing-bowel-dysfunction-pdf-1809594350545093#page=4).
-- **Son et al. (2020)** — [The safety and effectiveness of self-administered coffee enema, PMID `32899046`](https://pubmed.ncbi.nlm.nih.gov/32899046/).
-- **Acosta RD, Cash BD (2009)** — *Clinical effects of colonic cleansing for general health promotion: a systematic review*, *Am J Gastroenterol*, 104(11):2830-2836, DOI : [`10.1038/ajg.2009.494`](https://doi.org/10.1038/ajg.2009.494) ([PMID : `19724266`](https://pubmed.ncbi.nlm.nih.gov/19724266/) ; erratum mineur 2010 : *Am J Gastroenterol* 105(5):1214).
-- **Mishori R, Otubu A, Jones AA (2011)** — *The dangers of colon cleansing*, *The Journal of Family Practice*, 60(8):454-457 (PMID : 21814639, [PDF](https://e-lactancia.org/media/papers/ColonLimpieza-FamPrac2011.pdf)).
+- **Son et al. (2020)** — [The safety and effectiveness of self-administered coffee enema, PMID `32899046`](https://pubmed.ncbi.nlm.nih.gov/32899046/), DOI : [`10.1097/MD.0000000000021998`](https://doi.org/10.1097/MD.0000000000021998).
+- **Acosta RD, Cash BD (2009)** — *Clinical effects of colonic cleansing for general health promotion: a systematic review*, *Am J Gastroenterol*, 104(11):2830-2836, DOI : [`10.1038/ajg.2009.494`](https://doi.org/10.1038/ajg.2009.494) ([PMID : `19724266`](https://pubmed.ncbi.nlm.nih.gov/19724266/) ; erratum mineur 2010 : *Am J Gastroenterol* 105(5):1214, DOI : [`10.1038/ajg.2010.111`](https://doi.org/10.1038/ajg.2010.111), portant sur une mention du chardon-Marie au tableau 2, sans PMID distinct).
+- **Mishori R, Otubu A, Jones AA (2011)** — *The dangers of colon cleansing*, *The Journal of Family Practice*, 60(8):454-457 ([PMID : `21814639`](https://pubmed.ncbi.nlm.nih.gov/21814639/)).
 - **Istre GR, Kreiss K, Hopkins RS, Healy GR, Benziger M, Canfield TM, Dickinson P, Englert TR, Compton RW, Mathews HM, Simmons RA (1982)** — [*An outbreak of amebiasis spread by colonic irrigation at a chiropractic clinic*](https://www.nejm.org/doi/abs/10.1056/NEJM198208053070603), *N Engl J Med*, 307(6):339-342, DOI : [`10.1056/NEJM198208053070603`](https://doi.org/10.1056/NEJM198208053070603) ([PMID : `6283354`](https://pubmed.ncbi.nlm.nih.gov/6283354/)).
 - **Ernst E (2010)** — *Colonic irrigation: therapeutic claims by professional organisations, a review*, *Int J Clin Pract*, 64(4):429-431, DOI : [`10.1111/j.1742-1241.2009.02166.x`](https://doi.org/10.1111/j.1742-1241.2009.02166.x) ([PMID : `20456189`](https://pubmed.ncbi.nlm.nih.gov/20456189/)).
 - **Handley DV, Rieger NA, Rodda DJ (2004)** — *Rectal perforation from colonic irrigation administered by alternative practitioners*, *Med J Aust*, 181(10):575-576, DOI : [`10.5694/j.1326-5377.2004.tb06454.x`](https://doi.org/10.5694/j.1326-5377.2004.tb06454.x) ([PMID : `15540974`](https://pubmed.ncbi.nlm.nih.gov/15540974/)).
 - **Norlela S, Izham C, Khalid BA (2004)** — *Colonic irrigation-induced hyponatremia*, *Malays J Pathol*, 26(2):117-118 ([PMID : `16329564`](https://pubmed.ncbi.nlm.nih.gov/16329564/)).
-- **Green S (1992)** — *A critique of the rationale for cancer treatment with coffee enemas and diet*, *JAMA*, 268(22):3224-3227 (PMID : 1433763).
+- **Green S (1992)** — *A critique of the rationale for cancer treatment with coffee enemas and diet*, *JAMA*, 268(22):3224-3227, DOI : [`10.1001/jama.1992.03490220068030`](https://doi.org/10.1001/jama.1992.03490220068030) ([PMID : `1433763`](https://pubmed.ncbi.nlm.nih.gov/1433763/)).
 
 ### Lectures complémentaires et vulgarisation scientifique
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The level 4 rating reflects the risk of strangulation or choking from amber necklaces in infants, with no established pain relief. In adults, rose quartz showed no advantage over an imitation for anxiety."
 claimReviewed: "Amber necklaces safely relieve teething pain in infants."
 evidenceReason: "Amber necklaces pose a strangulation hazard for infants without proven pain relief."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 14
@@ -48,7 +48,7 @@ No medical authority or university medical school recognizes crystal healing, an
 
 Research on quartz in adults and amber in infants addresses different questions.
 
-- **Anxiety in adults.** In the randomized study by Escolà-Gascón et al. (2025), 138 adults used rose quartz or a visually matched imitation for 14 days. Anxiety decreased among people who believed in the efficacy of crystals in both groups. The authors detected no significant difference between quartz and imitation. This result cannot establish identical individual sensations or an effect on sleep.
+- **Anxiety in adults.** In the randomized study by Escolà-Gascón et al. (2025), 138 adults used rose quartz or a visually matched imitation for 14 days. Anxiety decreased among people who believed in the efficacy of crystals in both groups. The authors detected no significant difference between quartz and imitation (note that Table 2 of the paper shows a probable inversion of subgroup header sample sizes, `N = 35` and `N = 37`, relative to the `70` believers and `68` nonbelievers reported in the text, without altering this negative finding). This result cannot establish identical individual sensations or an effect on sleep.
 - **Infant teething.** The integrative review by Cota et al. (2022) included just five publications and found insufficient evidence to establish a benefit from amber necklaces. Laboratory tests of succinic acid address the plausibility of the proposed mechanism. They do not measure pain in infants.
 - **Oncology:** Micke et al. (*Trace Elements and Electrolytes*, 2010) note zero evidence for crystal healing in cancer care and warn against promoting stones to vulnerable patients.
 
@@ -79,7 +79,7 @@ Touching a familiar object, focused attention and a relaxing ritual may contribu
 - **Liu J, Wei LX, Wang Q, Lu YF, Zhang F, Shi JZ, Li C, Cherian MG (2018):** *A review of cinnabar (HgS) and/or realgar (As4S4)-containing traditional medicines*, *J Ethnopharmacol*, 210:340-350 (`PMID 28864167`, DOI [`10.1016/j.jep.2017.08.037`](https://doi.org/10.1016/j.jep.2017.08.037)).
 - **WHO** — [Guidelines for drinking-water quality, chemical fact sheet on asbestos](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-fact-sheets.pdf#page=16).
 - **Escolà-Gascón Á et al. (2025), CNS Spectrums:** *Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?*, DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515), [PMID 40855750](https://pubmed.ncbi.nlm.nih.gov/40855750/).
-- **Micke O et al. (2010):** *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79.
+- **Micke O et al. (2010):** *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79 (no PMID or DOI indexed in PubMed or Crossref).
 
 ### Further reading and science communication
 

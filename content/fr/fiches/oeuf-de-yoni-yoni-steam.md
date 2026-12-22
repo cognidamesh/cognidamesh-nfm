@@ -6,8 +6,8 @@ category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun essai clinique ne soutient les œufs de yoni ou le yoni steam, dont la prétendue origine antique est réfutée. Le vagin est autonettoyant : la vapeur expose à des brûlures, les pratiques intravaginales perturbent la flore et des mises en demeure FDA ciblent ces produits."
 claimReviewed: "Les œufs de yoni en pierre et les bains de vapeur vaginaux (yoni steam) détoxifient l'utérus, rééquilibrent les hormones, renforcent le périnée et traitent des troubles gynécologiques."
-evidenceReason: "Aucun essai clinique ne démontre d'efficacité et l'origine antique des œufs de jade est réfutée. Le vagin est autonettoyant ; la vapeur expose à des brûlures au second degré, les pratiques intravaginales perturbent la flore et la FDA sanctionne ces allégations non approuvées."
-updated: "2026-12-21"
+evidenceReason: "Aucun essai clinique ne démontre d'efficacité et l'origine antique des œufs de jade est réfutée. Le vagin est autonettoyant ; la vapeur expose à des brûlures au second degré, les pratiques intravaginales perturbent la flore et la FDA met en demeure les vendeurs pour des allégations non approuvées."
+updated: "2026-12-22"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 49
@@ -23,7 +23,7 @@ Leur plausibilité biologique est nulle (**P0**) pour les promesses de « nettoy
 | Pratique ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | « Détoxification » utérine, rééquilibrage hormonal ou du pH par vapeur vaginale (*yoni steam*) | Réfuté scientifiquement ou risque majeur | Physiologiquement infondé (vagin autonettoyant) ; classé « produit prédateur » par la SOGC ; brûlures vaginales au second degré documentées (`PMID 30366886`). |
-| Traitement des infections, fibromes, endométriose, infertilité ou prolapsus | Réfuté scientifiquement ou risque majeur | Zéro essai clinique ; allégations illégales de médicament non approuvé sanctionnées par la FDA (2024–2025) ; perte de chance et aggravation potentielle. |
+| Traitement des infections, fibromes, endométriose, infertilité ou prolapsus | Réfuté scientifiquement ou risque majeur | Zéro essai clinique ; allégations illégales de médicament non approuvé visées par des mises en demeure de la FDA (2023–2025) ; perte de chance et aggravation potentielle. |
 | Renforcement du périnée par œuf de jade ou quartz (« tradition taoïste ») | Réfuté scientifiquement ou risque majeur | Origine antique réfutée (`0` œuf sur plus de `5 000` objets examinés, `PMID 30365448`) ; aucun essai face à la rééducation standard ; pierres poreuses non sanitaires. |
 | *Point de comparaison validé :* Rééducation musculaire volontaire du plancher pelvien (sans œuf minéral) | *Référence conventionnelle hors pratique alternative* | Efficacité démontrée avec haute certitude dans l'incontinence d'effort (`CD005654.pub4`) ; contractions volontaires préférables aux dispositifs internes (`CD009508.pub2`). |
 
@@ -45,13 +45,13 @@ L'argument d'autorité historique s'effondre également devant l'examen matérie
 
 ### Positions des autorités sanitaires et sociétés savantes
 
-Les institutions médicales internationales convergent pour déconseiller ces pratiques et sanctionner les promesses thérapeutiques illicites :
+Les institutions médicales internationales convergent pour déconseiller ces pratiques, tandis que la FDA met en demeure les vendeurs pour des allégations non approuvées :
 
 - **SOGC (Société des obstétriciens et gynécologues du Canada) :** dans sa trousse contre la désinformation (*Predatory Products*), la SOGC classe les kits de vapeur vaginale et de « détox » parmi les produits prédateurs. Elle rappelle que le vagin est autonettoyant, que la vapeur ne nettoie ni l'utérus ni ne modifie l'équilibre hormonal, et signale les risques de brûlures, d'irritations et d'infections.
 - **ACOG, NHS et NHS Scotland :** l'American College of Obstetricians and Gynecologists et le service public de santé britannique déconseillent formellement les douches vaginales, les produits parfumés ou « équilibrants de pH » et tout lavage interne du vagin, qui détruisent les lactobacilles protecteurs et aggravent les déséquilibres.
-- **FDA (États-Unis) :** entre janvier 2024 et mai 2025, la Food and Drug Administration a adressé plusieurs lettres d'avertissement et mises en demeure (*Upper Echelon Empire Beauty & Health Co.*, *Presilky dba Burhealthy.com*, Warning Letter `709332` *Nefeteri Wellness*) contre des « Yoni Detox Pearls », capsules et gels vaginaux vendus sans autorisation avec des promesses illégales de traitement des mycoses, de la vaginose bactérienne, des infections à HPV, de l'endométriose ou de cancers gynécologiques.
+- **FDA (États-Unis) :** entre mai 2023 et mai 2025, la Food and Drug Administration a adressé plusieurs lettres d'avertissement et mises en demeure (*Presilky dba Burhealthy.com*, *Upper Echelon Empire Beauty & Health Co.*, Warning Letter `709332` *Nefeteri Wellness*) contre des « Yoni Detox Pearls », capsules et gels vaginaux vendus sans autorisation avec des promesses illégales de traitement des mycoses, de la vaginose bactérienne, des infections à HPV, de l'endométriose ou de cancers gynécologiques.
 - **HAS / ANAES (France) :** le référentiel de rééducation périnéo-sphinctérienne (février 2000) repose sur les contractions musculaires volontaires, le biofeedback et l'électrostimulation sous contrôle médical ou paramédical, sans place pour des pierres minérales insérées.
-- **MIVILUDES (Rapport 2022–2024, août 2025, p. 36) :** signale le développement du courant du « féminin sacré » (« bénédiction de l'utérus », reconnexion corporelle spiritualisée) dans un marché où s'estompe la frontière entre accompagnement spirituel, soin prétendu et risque d'emprise.
+- **MIVILUDES (Rapport 2022–2024, août 2025, PDF p. 36 ; « fumigations de l'utérus », PDF p. 32 / p. 61 imprimée ; « bénédiction de l'utérus », PDF p. 108 / p. 213 imprimée) :** signale le développement du courant du « féminin sacré » dans un marché où s'estompe la frontière entre accompagnement spirituel, soin prétendu et risque d'emprise.
 
 ## État des preuves cliniques
 
@@ -79,7 +79,7 @@ Pour l'œuf de yoni proprement dit, aucun cas clinique publié indexé dans PubM
 
 Le recours à des perles « détox », à la vapeur ou à des œufs minéraux retarde le diagnostic et le traitement adapté d'affections réelles : vaginose bactérienne, candidose, infections sexuellement transmissibles, lésions à HPV, endométriose, fibromes, métrorragies, infertilité ou prolapsus pelvien.
 
-Comme le relève la **MIVILUDES (Rapport 2022–2024, p. 36)** — ainsi que, à titre de contexte associatif secondaire, l'UNADFI —, ces pratiques s'inscrivent souvent dans des stages coûteux du courant « féminin sacré », mêlant injonctions à la « purification », récits de « traumatismes utérins ancestraux » et isolement progressif vis-à-vis des soins médicaux conventionnels.
+Comme le relève la **MIVILUDES (Rapport 2022–2024, PDF pp. 32, 36 et 108)** — ainsi que, à titre de contexte associatif secondaire, l'UNADFI —, ces pratiques s'inscrivent souvent dans des stages coûteux du courant « féminin sacré », mêlant injonctions à la « purification », récits de « traumatismes utérins ancestraux » et isolement progressif vis-à-vis des soins médicaux conventionnels.
 
 Signaux d'alerte :
 
@@ -94,12 +94,12 @@ Signaux d'alerte :
 
 **Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l'éditeur. Elles sont citées à titre documentaire pour situer la rééducation périnéale conventionnelle et ne fondent pas la note des pratiques alternatives. [Critères de vérification](/fr/methodologie/).
 
-- **U.S. Food and Drug Administration (FDA).** [*Online Advisory Letter — Upper Echelon Empire Beauty & Health Co.*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/upper-echelon-empire-beauty-health-co-online-advisory-letter) (5 juillet 2024) ; [*Warning Letter 709332 — Nefeteri Wellness*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nefeteri-wellness-709332-05302025) (30 mai 2025) ; [*Online Advisory Letter — Presilky dba Burhealthy.com*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/presilky-dba-burhealthycom-online-advisory-letter) (11 janvier 2024).
+- **U.S. Food and Drug Administration (FDA).** [*Online Advisory Letter — Upper Echelon Empire Beauty & Health Co.*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/upper-echelon-empire-beauty-health-co-online-advisory-letter) (lettre du 23 mai 2024, mise en ligne le 5 juillet 2024) ; [*Warning Letter 709332 — Nefeteri Wellness*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nefeteri-wellness-709332-05302025) (30 mai 2025) ; [*Online Advisory Letter — Presilky dba Burhealthy.com*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/presilky-dba-burhealthycom-online-advisory-letter) (lettre du 17 mai 2023, mise en ligne le 16 juin 2023).
 - **Société des obstétriciens et gynécologues du Canada (SOGC).** [*Misinformation Toolkit — Predatory Products*](https://misinformation.sogc.org/evaluating-health-misinformation/predatory-products/) (vapeur vaginale et kits détox).
 - **American College of Obstetricians and Gynecologists (ACOG).** [*Vulvovaginal Health FAQ*](https://www.acog.org/womens-health/faqs/vulvovaginal-health).
 - **National Health Service (NHS) & NHS Scotland.** [*Vaginitis*](https://www.nhs.uk/conditions/vaginitis/) ; [*Female genital washing advice*](https://www.rightdecisions.scot.nhs.uk/media/1463/female-genital-washing-leaflet.pdf).
 - **ANAES / Haute Autorité de Santé (HAS).** [*Bilans et techniques de rééducation périnéo-sphinctérienne pour le traitement de l'incontinence urinaire chez la femme à l'exclusion des affections neurologiques*](https://www.has-sante.fr/upload/docs/application/pdf/incontinrecos.pdf) (février 2000).
-- **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible_1.pdf) (août 2025, p. 36).
+- **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (août 2025, pp. PDF 32, 36 et 108).
 - **Gunter J, Parcak S.** *Vaginal Jade Eggs: Ancient Chinese Practice or Modern Marketing Myth?* *Female Pelvic Med Reconstr Surg* 2019;25(1):1–2. PMID : `30365448`. DOI : `10.1097/SPV.0000000000000643`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/30365448/).
 - **Robert M.** *Second-Degree Burn Sustained After Vaginal Steaming*. *J Obstet Gynaecol Can* 2019;41(6):838–839. PMID : `30366886`. DOI : `10.1016/j.jogc.2018.07.013`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/30366886/).
 - **Hilber AM, et al.** *Intravaginal practices, vaginal infections and HIV acquisition: systematic review and meta-analysis*. *PLoS One* 2010;5(2):e9119. PMID : `20161749`. DOI : `10.1371/journal.pone.0009119`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/20161749/).

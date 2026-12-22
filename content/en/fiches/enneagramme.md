@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No psychometric foundation validates the Enneagram's nine personality types or arrows. With no demonstrated benefit for mental health or professional training, it exposes participants to Barnum-effect manipulation, workplace coercion, and false memories."
 claimReviewed: "The Enneagram is a scientifically validated psychometric tool for classifying individuals into nine personality types and durably improving mental health or workplace performance."
 evidenceReason: "No clustering study has empirically derived the nine types across 104 samples, no sustained well-being benefit has been shown in medical training, and MIVILUDES flags it as a pseudoscientific New Age practice carrying risks of Barnum-effect manipulation, workplace coercion, and false memories."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 53
@@ -56,7 +56,7 @@ Neither psychometric research nor clinical trials substantiate the Enneagram's n
 
 - **Benchmark systematic review (Hook et al., 2021, `PMID 33332604`):** across `104` independent samples, empirical support was mixed and weak. Factor analyses typically yielded fewer than `9` factors, no clustering study empirically derived the `9` types, and almost no research supported secondary dynamics such as wings or movement arrows. Isolated partial correlations with *Big Five* traits do not validate nine discrete personality categories.
 - **Longitudinal medical residency evaluation (Holder et al., 2026, `PMID 42202750`):** among `88` residents across `7` medical specialties who completed the `144`-item RHETI questionnaire, Enneagram types showed no clustering by specialty on Shannon or Simpson diversity indices. At `6 months` follow-up (`n = 54` respondents, `61%`), fewer than `25%` reported any improvement in communication, emotional regulation, mental health, or well-being, leading the authors to advise against using it as a standalone educational or wellness tool.
-- **Clinical competencies and professionalism (Everett et al., 2024, `PMID 38306939`):** in a general surgery residency cohort, Type 3 was most common (`20.69%`), yet no statistically significant differences appeared across the `9` types for professionalism (`p = 0.322`) or interpersonal communication (`p = 0.645`).
+- **Clinical competencies and professionalism (Everett et al., 2024, `PMID 38306939`):** in a general surgery residency cohort (whose total sample size `N` is not reported in the public PubMed abstract, with full text under publisher access restriction, precluding extrapolation on sample size), Type 3 was most common (`20.69%`), yet no statistically significant differences appeared across the `9` types for professionalism (`p = 0.322`) or interpersonal communication (`p = 0.645`).
 - **Uncontrolled descriptive literature (Blose et al., 2023, `PMID 36578593`, `PMC9762831`):** a narrative overview of medical-education uses that offers descriptive commentary without psychometric validation or controlled efficacy data.
 
 ### Epistemic status
@@ -87,7 +87,7 @@ Warning signs to watch for:
 
 ### Evidence reviews, studies and official documents
 
-- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible_1.pdf) (August 2025, pp. 55, 60, 88, 114–115).
+- **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025, pp. 55, 60, 88, 114–115).
 - **MIVILUDES.** [*Guide Santé et dérives sectaires*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf) (March 2018, pp. 25, 174).
 - **French Senate.** [*Rapport n° 480 — Influence des mouvements à caractère sectaire dans le domaine de la santé, Tome I*](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf) (April 3, 2013, p. 36).
 - **Hook JN, Hall TW, Davis DE, Van Tongeren DR, Conner M.** *The Enneagram: A systematic review of the literature and directions for future research*. *J Clin Psychol* 2021;77(4):865–883. PMID: `33332604`. DOI: `10.1002/jclp.23097`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33332604/).

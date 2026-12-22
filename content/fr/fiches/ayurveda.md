@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système humoral antique (doshas) dépourvu de validation clinique robuste et exposé à des risques majeurs d'intoxication au plomb, au mercure et à l'arsenic (notamment en rasa shastra) ainsi qu'à des hépatotoxicités sévères liées à l'ashwagandha."
 claimReviewed: "La médecine ayurvédique équilibre les doshas par des préparations traditionnelles (plantes et rasa shastra) et traite efficacement et sans danger les maladies chroniques."
 evidenceReason: "Doctrine humorale non validée et essais cliniques rares. Risques documentés d'intoxication au plomb, mercure et arsenic, et d'hépatotoxicité grave (ashwagandha)."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 39
@@ -20,7 +20,7 @@ Dans le référentiel Cognidamesh-NFM, l'ayurvéda (ou médecine ayurvédique) r
 
 | Domaine ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Système médical ayurvédique global, équilibrage des *doshas*, *rasa shastra* et maladies chroniques (diabète, schizophrénie) | Réfuté scientifiquement ou risque majeur | Peu d'essais rigoureux (NCCIH) ; infériorité et vomissements fréquents face à la chlorpromazine dans la schizophrénie (`CD006867`, `PMID 17943922`) ; environ `20 %` des produits testés contaminés par plomb, mercure ou arsenic (`PMID 15598918`, `PMID 18728265`). |
+| Système médical ayurvédique global, équilibrage des *doshas*, *rasa shastra* et maladies chroniques (diabète, schizophrénie) | Réfuté scientifiquement ou risque majeur | Peu d'essais rigoureux selon le NCCIH (NIH) ; environ `20 %` des produits testés contaminés par plomb, mercure ou arsenic (`PMID 15598918`, `PMID 18728265`) et mise en garde officielle de la FDA. |
 | Ashwagandha (*Withania somnifera*) contre le stress, la fatigue ou les troubles métaboliques | Réfuté scientifiquement ou risque majeur | Inscrite sur la Liste B de l'ANSM (janvier 2026) car ses risques potentiels dépassent le bénéfice attendu ; séries confirmées d'hépatotoxicité cholestatique et décès sur hépatopathie chronique (`PMID 31991029`, `PMID 37756041`). |
 | Massages relaxants de type *abhyanga* à visée purement de détente | Hors spécificité | Bien-être corporel non médical sans portée thérapeutique ni validation des *doshas* ou des remèdes ingérés. |
 

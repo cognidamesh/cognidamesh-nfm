@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The sole French randomized controlled trial on packing (Delion et al., 2018) found no difference between cold wet wraps and dry wraps (p = 0.55) and lacked a no-wrap arm. French (HAS 2012, 2018, 2026; 2016 circular) and Belgian (KCE 2014) authorities advise against or prohibit the practice."
 claimReviewed: "Packing therapy (wrapping children in cold wet sheets) is an effective therapeutic intervention for severe behaviours in autism spectrum disorder."
 evidenceReason: "The French trial by Delion et al. (2018) found no difference between wet and dry wraps (p = 0.55) and lacked a no-wrap control arm; French and Belgian health authorities (HAS 2012, 2018, and Feb 2026 'evidence of lack of effect'; KCE 2014; 2016 ministerial circular treating packing as endangerment) formally advise against or prohibit its use."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 62
@@ -43,7 +43,7 @@ Metapsychological notions such as "skin-ego" or "fragmentation anxiety" correspo
 
 ### Convergence of public health authorities (2010–2026)
 
-PubMed/MEDLINE records **zero Cochrane (CDSR) reviews** on packing in autism. Across France and Belgium, official texts steadily moved from tight restriction to explicit prohibition:
+A search of the *Cochrane Database of Systematic Reviews* (CDSR) conducted on `22 December 2026` (terms `packing`, `wet sheet pack`, `therapeutic body wrap` paired with `autism`) confirms **zero Cochrane (CDSR) reviews** on packing in autism. Across France and Belgium, official texts steadily moved from tight restriction to explicit prohibition:
 
 - **HCSP (Opinion of February 2, 2010, pp. 18–22):** noting no published efficacy data at that time, the High Council observed that strictly protocolized wrapping did not cause severe core hypothermia, but warned of **psychological risks** (panic, claustrophobia, fear of suffocation, erotization in adolescents) and **misuse drift** (confusion with physical restraint or punishment, open-ended continuation without reassessment). This opinion strictly framed a single clinical research study.
 - **HAS and Anesm (Q&A, March 2012, Q11, p. 5):** citing the absence of efficacy or safety data and ethical concerns, both bodies stated they were **formally opposed** to packing outside authorized research meeting every HCSP safeguard.
@@ -56,7 +56,7 @@ PubMed/MEDLINE records **zero Cochrane (CDSR) reviews** on packing in autism. Ac
 
 International controversy erupted in *The Lancet* in `2007–2008`: following journalist Laura Spinney's report (`PMID 17726792`), psychoanalyst Maria Rhode wrote a letter defending the practice (`PMID 18191681`), to which Spinney replied (`PMID 18313499`), before an international group of researchers led by David Amaral published a `2011` consensus statement opposing packing (*Against le packing*, `PMID 21241956`). For years, the literature contained only opinion letters and a single adolescent catatonia case report heavily treated with `15 mg/day` lorazepam plus fluoxetine (`PMID 20888413`), allowing no attribution to packing.
 
-The sole French randomized feasibility trial (**Delion et al., 2018, `PMID 29958284`, `PMC6025870`, `NCT03164746`**) enrolled `48` children aged `5.9` to `9.9` years (`78.1%` boys) across `13` centers between `2008` and `2015` (short of its `60`-child target); `7` children dropped out early (`4` dry, `3` wet), leaving `41` analyzed per-protocol. At `3` months, `ABC`-irritability scores changed almost identically in the dry-sheet group (`-11.15`, `SD 8.05`) and cold wet-sheet group (`-10.57`, `SD 9.29`), showing zero statistically significant difference (group effect `p = 0.55`; time-by-group interaction `p = 0.27`). The trial was also unblinded except for the outcome rater, had a baseline antipsychotic-dose imbalance among medicated children (`186.50 mg` chlorpromazine equivalents in dry vs `110.50 mg` in wet, with one co-author disclosing multiple pharmaceutical ties), and included **no no-wrap control arm**.
+The sole French randomized feasibility trial (**Delion et al., 2018, `PMID 29958284`, `PMC6025870`, `NCT03164746`**) enrolled `48` children aged `5.9` to `9.9` years across `13` centers between `2008` and `2015` (short of its `60`-child target); `7` children dropped out early (`4` dry, `3` wet), leaving `41` analyzed per-protocol (where the reported `78.1%` figure for boys reflects the `32/41` per-protocol sample, or `78.05%`, rather than the `48` initially enrolled). Registry record `NCT03164746` was also submitted retrospectively in May `2017` (`3,460` days after study start, with no results posted on ClinicalTrials.gov). At `3` months, `ABC`-irritability scores changed almost identically in the dry-sheet group (`-11.15`, `SD 8.05`) and cold wet-sheet group (`-10.57`, `SD 9.29`), showing zero statistically significant difference (group effect `p = 0.55`; time-by-group interaction `p = 0.27`). The trial was also unblinded except for the outcome rater, had a baseline antipsychotic-dose imbalance among medicated children (`186.50 mg` chlorpromazine equivalents in dry vs `110.50 mg` in wet, with one co-author disclosing multiple pharmaceutical ties), and included **no no-wrap control arm**.
 
 ### Epistemic status
 

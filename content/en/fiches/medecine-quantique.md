@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Misuse of quantum physics terminology lacking biological plausibility or proven clinical efficacy. Bioresonance tests are invalid (AWMF 2024 guideline) and several devices face FDA enforcement actions and French physiotherapy bans."
 claimReviewed: "Quantum medicine and bioresonance diagnose and rebalance cellular electromagnetic or vibrational fields to treat allergies, pain, or cancer."
 evidenceReason: "Complete misuse of quantum physics, invalid diagnostic tests (AWMF 2024), and devices targeted by FDA enforcement and French physiotherapy regulators."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 40
@@ -56,7 +56,7 @@ No high-quality clinical trial or Cochrane CDSR review validates quantum medicin
 
 The benchmark controlled trial of bioresonance was conducted in Switzerland by **Schöni et al. (1997)** (`PMID 9066509`). This double-blind randomized trial enrolled `32` hospitalized children (aged `1.5` to `16.8` years) with persistent atopic dermatitis over `4` to `6` weeks of inpatient mountain care with 1-year follow-up: adding bioresonance therapy produced no measurable benefit over sham treatment, as both groups improved comparably from standard care and altitude stay.
 
-A small randomized trial by **Nienhaus and Galle (2006)** (`PMID 16582548`) of `20` adults (`10` receiving MORA bioresonance vs `10` placebo) with functional gastrointestinal complaints reported a positive effect on subjective symptom intensity and frequency (`p < 0.01`). However, an isolated, unreplicated trial with ten participants per arm published in a complementary-medicine journal without formal blinding verification carries negligible clinical weight against rigorous double-blind trials and specialist guidelines.
+A small randomized trial by **Nienhaus and Galle (2006)** (`PMID 16582548`) of `20` adults (`10` receiving MORA bioresonance vs `10` placebo) with functional gastrointestinal complaints reported a positive effect on subjective symptom intensity and frequency (`p < 0.01`). However, this isolated, unreplicated trial with a very small sample size (`10` participants per arm on subjective outcomes, with the full text behind a publisher paywall restricting detailed assessment to the abstract) carries negligible clinical weight against rigorous double-blind trials and specialist guidelines.
 
 In allergy and environmental medicine, clinical reviews and official guidelines explicitly reject bioresonance:
 
@@ -90,7 +90,7 @@ Warning signs to watch for:
 ### Evidence reviews, studies and official documents
 
 - **French National Council of Physiotherapists (CNOMK).** [*Tableau des techniques illusoires*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (updated 11 September 2026, disciplinary decision `n° 018-2016`).
-- **U.S. Food and Drug Administration (FDA).** [*Import Alert 89-08 — Detention Without Physical Examination of Devices (EPFX, QXCI, SCIO, L.I.F.E. System)*](https://www.accessdata.fda.gov/cms_ia/importalert_244.html); [*Warning Letter — Mandelay Kft (SCIO / Quest 9)*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mandelay-kft-603799-02032020) (3 February 2020); [*Warning Letter — Tesla BioHealing, Inc. (MedBed / BioHealer)*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tesla-biohealing-inc-658010-08102023) (10 August 2023).
+- **U.S. Food and Drug Administration (FDA).** [*Import Alert 89-08 — Detention Without Physical Examination of Devices (EPFX, QXCI [spelled `QXCl` in the FDA alert], SCIO, L.I.F.E. System)*](https://www.accessdata.fda.gov/cms_ia/importalert_244.html); [*Warning Letter — Mandelay Kft (SCIO / Quest 9)*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mandelay-kft-603799-02032020) (3 February 2020); [*Warning Letter — Tesla BioHealing, Inc. (MedBed / BioHealer)*](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tesla-biohealing-inc-658010-08102023) (10 August 2023).
 - **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025); [*Guide Santé : Santé et dérives sectaires*](https://www.documentation-administrative.gouv.fr/adm-01858730v1/file/guide_sante_mars_2018%20b.pdf) (March 2018).
 - **French National Academy of Medicine.** [*Comprendre la place de l'irrationalité dans le soin*](https://www.academie-medecine.fr/comprendre-la-place-de-lirrationalite-dans-le-soin-quelles-consequences-pour-la-pratique-et-la-formation-des-soignants/) (26 March 2024).
 - **Tegmark M.** *Importance of quantum decoherence in brain processes*. *Phys Rev E* 2000;61(4):4194–4206. PMID: `11088215`. DOI: `10.1103/physreve.61.4194`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/11088215/).

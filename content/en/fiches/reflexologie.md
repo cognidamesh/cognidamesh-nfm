@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A massage can be relaxing. A small difference in anxiety has been reported compared with ordinary foot massage. Evidence does not validate the organ map or its use for diagnosis."
 claimReviewed: "Pressing specific reflex zones of the foot relieves pain more effectively than a comparable massage."
 evidenceReason: "Pain relief specific to reflex points remains unproven against comparable massage."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 31
@@ -27,7 +27,7 @@ While manual foot massage offers ordinary local relaxation, independent systemat
 | Anxiety | Limited evidence | A Spanish report found a small benefit compared with foot massage. Methodological limitations reduce confidence in the result. |
 | Supportive cancer care | No evidence of specific efficacy | Some improvements have been reported against passive controls. Comparisons with another massage remain insufficient. |
 | Labor pain and other symptoms | No evidence of specific efficacy | Studies sometimes group reflexology and ordinary massage together and cannot isolate the effect of point selection. |
-| Substituting for cancer treatment, "detoxification", or non-medical pediatric care | Scientifically refuted or major hazard | Explicit MIVILUDES warnings (loss of chance in oncology) and listing of plantar reflexology in the French Physiotherapy Council's Register of Illusory Techniques (2025, p. 28/32). |
+| Substituting for cancer treatment, "detoxification", or non-medical pediatric care | Scientifically refuted or major hazard | Explicit MIVILUDES warnings (loss of chance in oncology) and listing of plantar reflexology in the French Physiotherapy Council's Register of Illusory Techniques (2025, p. 28/32; retained in September 2026). |
 
 > **Informational reference only:** this sheet summarizes scientific literature and health or regulatory assessments. It does not replace individualized medical advice or diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -51,7 +51,7 @@ In France, reflexology is an **unregulated occupation outside the Public Health 
 
 Professional healthcare councils enforce strict separation for licensed clinicians:
 
-- **CNOMK (Physiotherapy Council):** the **Register of Illusory Techniques (October 6, 2025, p. 28/32)** explicitly lists "plantar reflexology," citing the absence of credible clinical studies and its self-derived "energetic" concepts.
+- **CNOMK (Physiotherapy Council):** the **Register of Illusory Techniques (October 6, 2025, p. 28/32, retained in the 11 September 2026 update)** explicitly lists "plantar reflexology," citing the absence of credible clinical studies and its self-derived "energetic" concepts.
 - **ONI (Nursing Council):** the commented Code of Ethics (2021, p. 41; Article R. 4312-10 CSP) expressly names reflexology among unregulated side activities that a nurse must separate cleanly from nursing practice—using distinct premises and communications without invoking their nursing title.
 
 ## State of clinical evidence
@@ -61,7 +61,7 @@ Professional healthcare councils enforce strict separation for licensed clinicia
 The Australian and Spanish public assessments describe limitations in the available comparisons.
 
 - **NHMRC / Australian Department of Health and Cochrane Australia (Monash University, 2015, updated in *Natural Therapies Review 2024*, published March–April 2025):** following the 2015 review, Australia removed reflexology from private health insurance rebates in April 2019. In the 2024–2025 update conducted with Cochrane Australia (Monash University), over **170 studies** were identified and **38 clinical outcomes** graded with GRADE: certainty was **low for 4 outcomes** and **very low for the remaining 34 (`34/38`)**. The review concluded it was impossible to draw confident conclusions on reflexology's effects for any condition or outcome, keeping it among the nine therapies **not recommended for rebate reinstatement**.
-- **Spanish SESCS report (2021, summary and Figure 5).** In the 8 studies comparing reflexology with ordinary foot massage (666 participants), the change in anxiety scores slightly favored reflexology (standardized mean difference −0.20, 95% CI −0.36 to −0.03). Statistical heterogeneity was low in this subgroup (I² of 11%). The report notes the diversity and poor methodological quality of the studies overall. This difference does not validate reflex point maps. No difference from control massage was found for pain, fatigue, depression, quality of life, sleep or blood pressure.
+- **Spanish SESCS report (2022, NIPO `133-21-037-3`, summary and Figure 5).** In the 8 studies comparing reflexology with ordinary foot massage (666 participants), the change in anxiety scores slightly favored reflexology (standardized mean difference −0.20, 95% CI −0.36 to −0.03). Statistical heterogeneity was low in this subgroup (I² of 11%). The report notes the diversity and poor methodological quality of the studies overall. This difference does not validate reflex point maps. No difference from control massage was found for pain, fatigue, depression, quality of life, sleep or blood pressure.
 - **Reviews by Ernst et al. (2009, `PMID 19740047`; 2011, `PMID 21111551`):** reviewing 18 RCTs in 2009 and 23 RCTs in 2011 (including 9 negative high-quality trials), the authors concluded that higher-quality trials consistently turn up negative and the best clinical evidence does not convincingly establish efficacy for any medical condition.
 
 ### Findings by indication and comparator
@@ -79,7 +79,7 @@ A trial comparing reflexology with usual care alone also captures effects of att
 
 ### Epistemic status
 
-- **Established facts:** reflexology maps lack anatomical substrate and fail blinded diagnostic tests (White et al., 2000); systematic reviews (Ernst, 2009, 2011) and Australia's GRADE reassessment (NHMRC / Cochrane Australia — Monash University — 2024–2025, > 170 studies, 38 outcomes) find no reliable specific efficacy; CDSR review `CD012622.pub2` found only very low-certainty evidence in multiple sclerosis; CNOMK (2025, p. 28/32) lists plantar reflexology among illusory techniques.
+- **Established facts:** reflexology maps lack anatomical substrate and fail blinded diagnostic tests (White et al., 2000); systematic reviews (Ernst, 2009, 2011) and Australia's GRADE reassessment (NHMRC / Cochrane Australia — Monash University — 2024–2025, > 170 studies, 38 outcomes) find no reliable specific efficacy; CDSR review `CD012622.pub2` found only very low-certainty evidence in multiple sclerosis; CNOMK (2025, p. 28/32; retained in September 2026) lists plantar reflexology among illusory techniques.
 - **Interpretation.** Foot massage and contextual factors may contribute to relaxation and temporary relief.
 - **Open question.** Would the small difference seen in anxiety scores be reproducible and meaningful to patients in trials comparing massages of equal duration and intensity?
 
@@ -102,10 +102,10 @@ Warning signs to watch for:
 **Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - National Health and Medical Research Council (NHMRC) / Australian Government Department of Health & Cochrane Australia (Monash University). [*Natural Therapies Review 2024 — Reflexology evidence evaluation*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-reflexology-evidence-evaluation.pdf) and [*Report and Recommendations*](https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-report-and-recommendations.pdf) (March 2025); [*Cochrane Australia summary*](https://www.cochraneaustralia.org/news/alternative-therapies-review-cochrane-reviews) (April 21, 2025).
-- Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). *Tableau des techniques illusoires signalées au Conseil national* (October 6, 2025, p. 28/32), via [ordremk.fr](https://www.ordremk.fr/).
+- Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK). [*Tableau des techniques illusoires signalées au Conseil national*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (October 6, 2025, p. 28/32; retained in the 11 September 2026 update).
 - MIVILUDES (French Ministry of the Interior). [*Annual Report 2021*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-11/MIVILUDES-RAPPORT2021_10-11-25.pdf) (p. 41); [*Activity Report 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (p. 49).
 - Ordre national des infirmiers (ONI). [*Code de déontologie commenté*](https://www.ordre-infirmiers.fr/system/files/inline-files/CodeDeontologieCommente-01.10.2021.pdf) (2021, Art. R.4312-10 CSP, pp. 36, 41).
-- **SESCS (2021)** — [Eficacia y seguridad de la reflexología podal, pp. 17–18](https://www3.gobiernodecanarias.org/sanidad/scs/content/d6d4765d-2f5f-11ed-97ce-d9ad940f0a97/SESCS_2019_PS_REFLEXOLOGIA.pdf#page=17). [Anxiety by comparator, section IV.2.2.1 and Figure 5](https://www3.gobiernodecanarias.org/sanidad/scs/content/d6d4765d-2f5f-11ed-97ce-d9ad940f0a97/SESCS_2019_PS_REFLEXOLOGIA.pdf#page=45).
+- **SESCS (2022, NIPO `133-21-037-3`)** — [Eficacia y seguridad de la reflexología podal, pp. 17–18](https://www3.gobiernodecanarias.org/sanidad/scs/content/d6d4765d-2f5f-11ed-97ce-d9ad940f0a97/SESCS_2019_PS_REFLEXOLOGIA.pdf#page=17). [Anxiety by comparator, section IV.2.2.1 and Figure 5](https://www3.gobiernodecanarias.org/sanidad/scs/content/d6d4765d-2f5f-11ed-97ce-d9ad940f0a97/SESCS_2019_PS_REFLEXOLOGIA.pdf#page=45).
 - **Hughes et al. (2009)** — [Reflexology for the treatment of pain in people with multiple sclerosis, PMID `19825891`](https://pubmed.ncbi.nlm.nih.gov/19825891/).
 - White AR, Williamson J, Hart A, Ernst E. *A blinded investigation into the accuracy of reflexology charts*. *Complement Ther Med* 2000;8(3):166-172. PMID: `11068346`. DOI: `10.1054/ctim.2000.0380`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/11068346/).
 - Ernst E. *Is reflexology an effective intervention? A systematic review of randomised controlled trials*. *Med J Aust* 2009;191(5):263-266 (`PMID 19740047`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/19740047/)); Ernst E, Posadzki P, Lee MS, *Maturitas* 2011;68(2):116-120 (`PMID 21111551`, DOI `10.1016/j.maturitas.2010.10.011`, [PubMed](https://pubmed.ncbi.nlm.nih.gov/21111551/)).

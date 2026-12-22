@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le niveau 4 tient au risque de strangulation ou d’étouffement du nourrisson avec un collier d’ambre, sans bénéfice antalgique démontré. Chez l’adulte, le quartz rose n’a pas montré d’avantage sur une imitation pour l’anxiété."
 claimReviewed: "Le collier d’ambre soulage sans danger les douleurs de dentition du nourrisson."
 evidenceReason: "Le collier d’ambre expose le nourrisson à un étranglement sans bénéfice antalgique démontré."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 14
@@ -48,7 +48,7 @@ Sur le plan légal et sanitaire, aucune autorité médicale ni université de m�
 
 Les études sur le quartz chez l’adulte et celles sur l’ambre chez le nourrisson posent des questions différentes.
 
-- **Anxiété chez l’adulte.** Dans l’essai randomisé d’Escolà-Gascón et coll. (2025), 138 adultes ont utilisé du quartz rose ou une imitation d’aspect similaire pendant 14 jours. L’anxiété a diminué chez les participants qui croyaient à l’efficacité des cristaux, dans les deux groupes. Les auteurs n’ont détecté aucune différence significative entre le quartz et l’imitation. Ce résultat ne démontre ni l’identité des sensations individuelles ni un effet sur le sommeil.
+- **Anxiété chez l’adulte.** Dans l’essai randomisé d’Escolà-Gascón et coll. (2025), 138 adultes ont utilisé du quartz rose ou une imitation d’aspect similaire pendant 14 jours. L’anxiété a diminué chez les participants qui croyaient à l’efficacité des cristaux, dans les deux groupes. Les auteurs n’ont détecté aucune différence significative entre le quartz et l’imitation (le tableau 2 de la publication comporte par ailleurs une inversion probable d'effectifs en en-tête de sous-groupes, `N = 35` et `N = 37`, au regard des `70` croyants et `68` non-croyants décrits dans le texte, sans modifier ce résultat négatif). Ce résultat ne démontre ni l’identité des sensations individuelles ni un effet sur le sommeil.
 - **Dentition du nourrisson.** La revue intégrative de Cota et coll. (2022) n’a retenu que cinq publications et juge les données insuffisantes pour établir un bénéfice des colliers d’ambre. Les essais en laboratoire sur l’acide succinique renseignent sur la plausibilité du mécanisme. Ils ne mesurent pas la douleur des nourrissons.
 - **Oncologie :** Micke et al. (*Trace Elements and Electrolytes*, 2010) soulignent l'absence totale de preuve d'efficacité des pierres en cancérologie et mettent en garde contre leur promotion auprès de patients vulnérables.
 
@@ -79,7 +79,7 @@ Le contact d’un objet familier, l’attention et le rituel de détente peuvent
 - **Liu J, Wei LX, Wang Q, Lu YF, Zhang F, Shi JZ, Li C, Cherian MG (2018)** — *A review of cinnabar (HgS) and/or realgar (As4S4)-containing traditional medicines*, *J Ethnopharmacol*, 210:340-350 (`PMID 28864167`, DOI [`10.1016/j.jep.2017.08.037`](https://doi.org/10.1016/j.jep.2017.08.037)).
 - **OMS** — [Directives de qualité pour l’eau de boisson, fiche sur l’amiante (EN)](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-fact-sheets.pdf#page=16).
 - **Escolà-Gascón Á et al. (2025), CNS Spectrums** — *Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?*, DOI [`10.1017/s1092852925100515`](https://doi.org/10.1017/s1092852925100515), [PMID 40855750](https://pubmed.ncbi.nlm.nih.gov/40855750/).
-- **Micke O et al. (2010)** — *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79.
+- **Micke O et al. (2010)** — *Mystical stones in oncology: Crystal healing power or perfect nonsense?*, *Trace Elements and Electrolytes*, 27(2):73-79 (sans PMID ni DOI indexés sur PubMed ou Crossref).
 
 ### Lectures complémentaires et vulgarisation scientifique
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient manual practice with poorly established, heterogeneous specific effects. Wet cupping (hijama) with skin incisions and fire cupping carry serious risks of bacterial and viral infection, burns, and blood loss."
 claimReviewed: "Cupping and hijama draw out \"impure blood\" or toxins to cure chronic pain, infections, or metabolic diseases."
 evidenceReason: "Specific effects are poorly established and heterogeneous; wet cupping and fire cupping carry risks of severe infection (S. aureus, HCV), burns, and blood loss."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 41
@@ -47,12 +47,12 @@ For licensed rehabilitation professionals, the **French National Council of Phys
 
 ## State of clinical evidence
 
-The **NCCIH** (National Institutes of Health, updated November 2018) notes that most cupping trials are of low methodological quality: evidence even for pain remains weak, and data are insufficient for any other condition (infections, hypertension, metabolic disease, acne, athletic recovery, or cellulite). No independent Cochrane CDSR review validates cupping.
+The **NCCIH** (National Institutes of Health, updated November 2018) notes that most cupping trials are of low methodological quality: evidence even for pain remains weak, and data are insufficient for any other condition (infections, hypertension, metabolic disease, acne, athletic recovery, or cellulite). A search of the *Cochrane Database of Systematic Reviews* (CDSR) on `22 December 2026` (terms `cupping` and `hijama`) finds zero completed review validating cupping, and only an ongoing protocol published in June 2025 for chronic non-specific low back pain (**Saragiotto et al., `CD015269`, `PMID 40530582`**), with no published clinical results to date.
 
 Recent systematic reviews confirm the absence of functional or lasting benefit:
 
 - **Jia et al. (2025)** (`PMID 40441767`) pooled randomized trials through December 2024 in chronic musculoskeletal pain. While reporting an immediate reduction in pain intensity (`SMD = -1.17`), that estimate carries extreme heterogeneity (`I² = 94%`), alongside zero improvement in functional disability (`SMD = -0.24`, `p = 0.51`, `I² = 93%`) or mental health (`SMD = 0.08`, `p = 0.46`), in primary trials compromised by lack of blinding.
-- **Zhang et al. (2024)** (`PMID 38184285`) analyzed `11` randomized trials totaling `921` adults with low back pain: cupping (dry or wet) produced no continuous improvement at 1 month (`p = 0.85`) or 3 to 6 months (`p = 0.11`), and did not reduce chronic non-specific low back pain (`p = 0.78`), amid substantial heterogeneity and frequent lack of blinding.
+- **Zhang et al. (2024)** (`PMID 38184285`) analyzed `11` randomized trials totaling `921` adults with low back pain: cupping (dry or wet) produced no continuous improvement at 1 month (`p = 0.85`) or 3 to 6 months (`p = 0.11`), and did not reduce chronic non-specific low back pain (`p = 0.78`), amid substantial heterogeneity, frequent lack of blinding, and minor arithmetic discrepancies in the published PRISMA flow (`185` summed across databases vs. `183` reported; `75` vs. `76` screened).
 - **Kim et al. (2018)** (`PMID 30397006`), reviewing `18` neck-pain trials (of which only `8` of `18` reported adverse events), as well as reviews by **Mohamed et al. (2023)** (`PMID 35848010`) and **Kim et al. (2011)** (`PMID 19423657`), similarly conclude that low trial quality and waitlist comparisons preclude firm therapeutic recommendations.
 
 ### Epistemic status
@@ -66,7 +66,7 @@ Recent systematic reviews confirm the absence of functional or lasting benefit:
 The risk-benefit ratio turns sharply negative whenever heat or skin incision is involved:
 
 - **Disseminated bacterial infections:** **Wang et al. (2023)** (`PMID 36997976`) reported a healthy 33-year-old woman who developed disseminated *Staphylococcus aureus* sepsis after wet hijama with incisions, complicated by acute liver and kidney injury, an iliopsoas abscess, and gastrointestinal bleeding.
-- **Blood-borne viral transmission (HCV and HBV):** a `357`-study meta-analysis by **El-Ghitany et al. (2015)** (`PMID 24923487`) identified hijama as a significant risk factor for hepatitis C virus (HCV) transmission. In a nested case-control study in Egypt's Damietta Governorate comparing `150` HCV-positive cases with `300` negative controls, **Heiza et al. (2021)** (`PMID 34447502`) found that unsafe community invasive practices including cupping and scarification carried a `1.6`- to `3.6`-fold higher risk of HCV infection.
+- **Blood-borne viral transmission (HCV and HBV):** a `357`-study meta-analysis by **El-Ghitany et al. (2015)** (`PMID 24923487`) identified hijama as a significant risk factor for hepatitis C virus (HCV) transmission. In a nested case-control study in Egypt's Damietta Governorate comparing `150` HCV-positive cases with `300` negative controls, **Heiza et al. (2021)** (`PMID 34447502`) found that unsafe community invasive practices (acupuncture, cupping/scarification, tattooing, and traditional cauterization) carried a `1.6`- to `3.6`-fold higher univariate risk of HCV infection; for cupping specifically (`106/150` cases vs. `121/300` controls, `OR = 3.6`), multivariate logistic regression yielded an adjusted odds ratio **`aOR = 2.3` (`95% CI 1.1` to `4.5`; `p = 0.02`)**.
 - **Severe thermal burns:** fire cupping (igniting alcohol inside glass cups) repeatedly causes second- and third-degree burns in clinics and homes (**Seifman et al., 2017**, `PMID 28918733`).
 - **Additional injuries and care delays:** **NCCIH (2018)** also warns of persistent skin discoloration, keloid scarring, flare-ups of eczema or psoriasis (Koebner phenomenon), anemia from repeated wet cupping, and rare intracranial bleeding after scalp cupping. Using hijama for infectious, inflammatory, or metabolic illnesses further delays effective medical care. See also [Acupuncture](/en/fiches/acupuncture/).
 
@@ -80,6 +80,10 @@ Warning signs to watch for:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending (and `CD015269` is a published protocol with no clinical results to date). They are cited for documentary context only and do not establish the rating or safety warnings. [Verification criteria](/en/methodologie/).
+
+- **Saragiotto BT, Almeida Silva HJ, Fandim JV, et al. (2025)** — *Cupping therapy for chronic non-specific low back pain* (protocol), *Cochrane Database Syst Rev* 2025;(6):`CD015269`. PMID: `40530582`. DOI: `10.1002/14651858.CD015269`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40530582/).
 
 - **French National Council of Physiotherapists (CNOMK).** [*Avis n° 2021-01 relatif à la pratique des ventouses*](https://gironde.ordremk.fr/2021/04/28/avis-du-conseil-national-de-lordre-du-18-mars-2021-relatif-a-la-pratique-des-ventouses/) (18 March 2021); [*Tableau des techniques illusoires*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (updated 11 September 2026).
 - **National Center for Complementary and Integrative Health (NCCIH / NIH).** [*Cupping*](https://www.nccih.nih.gov/health/cupping) (updated November 2018, checked 2026).

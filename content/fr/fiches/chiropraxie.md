@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Lombalgie, bénéfice modeste comparable à d’autres soins. Des dissections artérielles ont été observées après manipulation du cou. Les registres de cas ne mesurent ni le risque par séance ni la part causée par le geste."
 claimReviewed: "Chez l’adulte souffrant de lombalgie chronique, les manipulations vertébrales apportent un soulagement supérieur à celui des autres traitements recommandés."
 evidenceReason: "Dans la lombalgie chronique, les essais ne montrent pas de supériorité des manipulations sur les autres soins recommandés pour soulager la douleur à court terme."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 3
@@ -65,7 +65,7 @@ Les revues systématiques distinguent les résultats selon l’indication.
 
 **Intérêts déclarés et limites des comparaisons.** Dans la revue sur la lombalgie chronique (`CD008112`), de Zoete, Petrozzi et Rubinstein déclarent exercer la chiropraxie en cabinet privé. Les cinq autres auteurs ne déclarent aucun conflit d’intérêts. L’équipe indique respecter la politique de Cochrane. La déclaration ne détaille pas de mesure individuelle de mise à l’écart. Cette actualisation apporte du contexte. Le classement tient compte de l’expertise Inserm et des comparaisons avec les traitements recommandés. Rubinstein étant aussi auteur de la synthèse du *BMJ* de 2019, ces synthèses ne constituent pas deux validations indépendantes.
 
-La revue sur la lombalgie aiguë (`CD008880`) précise que les éditeurs coauteurs sont exclus des décisions éditoriales sur leur propre revue. Dans celle sur les cervicalgies (`CD004249`), Hoving et Brønfort n’ont participé ni à la sélection, ni à l’évaluation des biais, ni à l’extraction des données de leurs propres études.
+La revue sur la lombalgie aiguë (`CD008880`) précise que les éditeurs coauteurs sont exclus des décisions éditoriales sur leur propre revue. Dans celle sur les cervicalgies (`CD004249`), Hoving et Brønfort n’ont participé ni à la sélection, ni à l’évaluation des biais, ni à l’extraction des données de leurs propres études ; cette revue déclare en outre un financement externe commercial sous forme de subvention de partenariat industriel de `Centric Health / Lifemark Physiotherapy` (Canada).
 
 ## 5. Risques documentés, pertes de chance et vigilance
 

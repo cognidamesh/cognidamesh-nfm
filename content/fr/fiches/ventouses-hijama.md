@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique manuelle ancienne aux effets propres mal établis et très hétérogènes. La modalité humide avec scarifications (hijama) et les ventouses à chaud exposent à des infections bactériennes et virales graves, des brûlures et une spoliation sanguine."
 claimReviewed: "Les ventouses et l'hijama extraient le \"sang impur\" ou les toxines pour guérir les douleurs chroniques, les infections ou les maladies métaboliques."
 evidenceReason: "Effets propres mal établis et hétérogènes ; l'hijama humide et les ventouses à chaud exposent à des infections graves (S. aureus, VHC), brûlures et spoliation sanguine."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 41
@@ -47,12 +47,12 @@ Pour les professionnels de la rééducation, le **Conseil national de l'Ordre de
 
 ## État des preuves cliniques
 
-Le **NCCIH** (National Institutes of Health, États-Unis, fiche mise à jour en novembre 2018) souligne que la majorité des essais cliniques sur les ventouses sont de faible qualité méthodologique : même pour la douleur, les preuves restent peu solides, et les données manquent pour toute autre pathologie (infections, hypertension, troubles métaboliques, acné, récupération sportive ou cellulite). Aucune revue Cochrane CDSR indépendante ne valide la pratique.
+Le **NCCIH** (National Institutes of Health, États-Unis, fiche mise à jour en novembre 2018) souligne que la majorité des essais cliniques sur les ventouses sont de faible qualité méthodologique : même pour la douleur, les preuves restent peu solides, et les données manquent pour toute autre pathologie (infections, hypertension, troubles métaboliques, acné, récupération sportive ou cellulite). Une interrogation de la *Cochrane Database of Systematic Reviews* (CDSR) effectuée le `22 décembre 2026` (termes `cupping` et `hijama`) ne recense aucune revue achevée validant la pratique, mais uniquement un protocole en cours publié en juin 2025 pour la lombalgie chronique non spécifique (**Saragiotto et coll., `CD015269`, `PMID 40530582`**), sans résultats cliniques publiés à ce jour.
 
 Les méta-analyses récentes confirment l'absence de bénéfice fonctionnel ou durable :
 
 - **Jia et coll. (2025)** (`PMID 40441767`) ont synthétisé les essais contrôlés randomisés publiés jusqu'en décembre 2024 dans les douleurs musculo-squelettiques chroniques. Si les auteurs observent une baisse immédiate des scores de douleur (`SMD = -1,17`), celle-ci est grevée d'une hétérogénéité extrême (`I² = 94 %`) et ne s'accompagne d'aucune amélioration de l'incapacité fonctionnelle (`SMD = -0,24` ; `p = 0,51` ; `I² = 93 %`) ni de la santé mentale (`SMD = 0,08` ; `p = 0,46`), dans des essais primaires limités par l'absence d'aveugle.
-- **Zhang et coll. (2024)** (`PMID 38184285`) ont analysé `11` essais randomisés regroupant `921` adultes souffrant de lombalgie : la thérapie par ventouses (sèches ou humides) n'apporte aucune amélioration continue à 1 mois (`p = 0,85`) ni à 3 à 6 mois (`p = 0,11`), et ne montre aucun effet sur la lombalgie chronique non spécifique (`p = 0,78`), avec une forte hétérogénéité et une absence fréquente d'aveugle.
+- **Zhang et coll. (2024)** (`PMID 38184285`) ont analysé `11` essais randomisés regroupant `921` adultes souffrant de lombalgie : la thérapie par ventouses (sèches ou humides) n'apporte aucune amélioration continue à 1 mois (`p = 0,85`) ni à 3 à 6 mois (`p = 0,11`), et ne montre aucun effet sur la lombalgie chronique non spécifique (`p = 0,78`), avec une forte hétérogénéité, une absence fréquente d'aveugle et de légers écarts arithmétiques dans les totaux du diagramme PRISMA publié (`185` références additionnées par bases contre `183` annoncées ; `75` contre `76` retenues au criblage).
 - **Kim et coll. (2018)** (`PMID 30397006`), portant sur `18` essais dans la cervicalgie (dont `8` sur `18` seulement consignaient les effets indésirables), ainsi que les revues de **Mohamed et coll. (2023)** (`PMID 35848010`) et **Kim et coll. (2011)** (`PMID 19423657`), concluent également que la faible qualité des études et la comparaison fréquente à l'absence d'intervention empêchent toute conclusion thérapeutique ferme.
 
 ### Repères épistémiques
@@ -66,7 +66,7 @@ Les méta-analyses récentes confirment l'absence de bénéfice fonctionnel ou d
 La balance bénéfice-risque est particulièrement défavorable dès que la pratique recourt à la chaleur ou à une effraction cutanée :
 
 - **Infections bactériennes disséminées :** **Wang et coll. (2023)** (`PMID 36997976`) décrivent le cas d'une patiente immunocompétente de 33 ans ayant développé une infection généralisée grave à *Staphylococcus aureus* après hijama humide avec scarifications, compliquée d'atteinte hépatique et rénale aiguë, d'un abcès du psoas et d'une hémorragie digestive.
-- **Transmission virale hématogène (VHC et VHB) :** la méta-analyse de `357` études conduite par **El-Ghitany et coll. (2015)** (`PMID 24923487`) identifie la hijama comme facteur de risque significatif de transmission du virus de l'hépatite C (VHC). Dans une étude cas-témoins nichée menée dans le gouvernorat de Damiette en Égypte auprès de `150` cas VHC positifs et `300` témoins négatifs, **Heiza et coll. (2021)** (`PMID 34447502`) montrent que les pratiques communautaires invasives non sécurisées incluant ventouses et scarifications étaient associées à un risque accru de `1,6` à `3,6` fois d'infection par le VHC.
+- **Transmission virale hématogène (VHC et VHB) :** la méta-analyse de `357` études conduite par **El-Ghitany et coll. (2015)** (`PMID 24923487`) identifie la hijama comme facteur de risque significatif de transmission du virus de l'hépatite C (VHC). Dans une étude cas-témoins nichée menée dans le gouvernorat de Damiette en Égypte auprès de `150` cas VHC positifs et `300` témoins négatifs, **Heiza et coll. (2021)** (`PMID 34447502`) montrent que l'ensemble des pratiques communautaires invasives non sécurisées (acupuncture, ventouses/scarifications, tatouage et cautérisation) était associé à un risque univarié accru de `1,6` à `3,6` fois d'infection par le VHC ; pour les ventouses spécifiquement (`106/150` cas contre `121/300` témoins, `OR = 3,6`), la régression logistique multivariée rapporte un rapport de cotes ajusté **`aOR = 2,3` (`IC à 95 % 1,1` à `4,5` ; `p = 0,02`)**.
 - **Brûlures thermiques graves :** les ventouses à chaud (flamme d'alcool) provoquent régulièrement des brûlures du second ou troisième degré en cabinet comme à domicile (**Seifman et coll., 2017**, `PMID 28918733`).
 - **Autres lésions et pertes de chance :** le **NCCIH (2018)** mentionne également les décolorations cutanées persistantes, cicatrices chéloïdes, poussées d'eczéma ou de psoriasis (phénomène de Koebner), l'anémie par spoliation sanguine en cas d'hijama répétée et de rares hémorragies intracrâniennes après pose sur le cuir chevelu. Le recours à l'hijama contre des maladies infectieuses, inflammatoires ou métaboliques entraîne de surcroît un retard de prise en charge médicale. Voir aussi [Acupuncture](/fr/fiches/acupuncture/).
 
@@ -80,6 +80,10 @@ Signaux d'alerte devant conduire à renoncer à une séance :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l'éditeur (et `CD015269` est un protocole publié sans résultats cliniques à ce jour). Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
+
+- **Saragiotto BT, Almeida Silva HJ, Fandim JV, et al. (2025)** — *Cupping therapy for chronic non-specific low back pain* (protocole), *Cochrane Database Syst Rev* 2025;(6):`CD015269`. PMID : `40530582`. DOI : `10.1002/14651858.CD015269`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/40530582/).
 
 - **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK).** [*Avis n° 2021-01 relatif à la pratique des ventouses*](https://gironde.ordremk.fr/2021/04/28/avis-du-conseil-national-de-lordre-du-18-mars-2021-relatif-a-la-pratique-des-ventouses/) (18 mars 2021) ; [*Tableau des techniques illusoires*](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (à jour au 11 septembre 2026).
 - **National Center for Complementary and Integrative Health (NCCIH / NIH).** [*Cupping*](https://www.nccih.nih.gov/health/cupping) (mise à jour novembre 2018, consultée en 2026).

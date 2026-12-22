@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Never inject a drinkable seawater ampoule. No regenerative effect has been established. Nasal irrigation acts locally and seawater ampoules cannot replace oral rehydration solution for infants."
 claimReviewed: "Oral Quinton marine plasma ampoules can be injected to regenerate spinal discs."
 evidenceReason: "Oral ampoules must never be injected. Disc regeneration is unproven."
-updated: "2026-12-16"
+updated: "2026-12-22"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 18
@@ -48,7 +48,7 @@ Practices such as [percutaneous hydrotomy](/en/fiches/hydrotomie-percutanee/) st
 
 Studies of an oral sports product and trials of nasal irrigation examine different outcomes.
 
-- **Oral use.** In a randomized crossover study by González Acevedo et al. (2022), 15 male triathletes completed trials with a seawater drink (Totum SPORT) and a saline placebo. Only 10 also completed the tap water trial (methods and Table 1). The manufacturer, Quinton, funded the study. The researchers measured biomarkers including interleukin-6 and apelin. The study assessed neither disease recovery nor injection.
+- **Oral use.** In a randomized crossover study by González Acevedo et al. (2022), 15 male triathletes completed trials with a seawater drink (Totum SPORT) and a saline placebo. Only 10 also completed the tap water trial (methods and Table 1). The manufacturer, Quinton, funded the study. Seawater hydration was not ergogenic and showed no significant difference versus placebo across 11 other measured biomarkers (*fractalkine*, *IL-15*, *EPO*, *osteonectin*, *myostatin*, *oncostatin*, *irisin*, *FSTL1*, *osteocrin*, *BDNF*, and *FGF-21*), despite post-exercise changes in interleukin-6 and apelin (note also internal tabular anomalies in Table 2, where identical mean ± SD values repeat across separate columns alongside a mismatch between abstract and table data). The study assessed neither disease recovery nor injection.
 - **Nasal irrigation.** Chitsuthipakorn et al. (2022) distinguish devices, volumes, salt concentrations and indications in their systematic review. The following three Cochrane reviews provide background.
   - **Chronic rhinosinusitis.** Of two trials reviewed by Chong et al. (2016, 116 adults), one involving 76 adults compared large-volume irrigation (150 mL of 2% hypertonic saline) with usual care. Quality of life may improve (low certainty at three months, very low at six months). In the irrigation group, 23% reported adverse events including nosebleeds. The researchers did not collect adverse event data in the control group.
   - **Allergic rhinitis.** Head et al. (2018, 14 studies, 747 participants) reported a possible reduction in symptom severity compared with no irrigation. The standardized mean difference was −1.32 up to four weeks (6 studies, 407 participants) and −1.44 between four weeks and three months (5 studies, 167 participants). Certainty was low for both estimates.

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice thérapeutique démontré. Des complications oculaires et un cas de déséquilibre métabolique grave ont été décrits. Leur fréquence n’est pas connue."
 claimReviewed: "Boire de l’urine ou l’appliquer sur une plaie ou dans l’œil traite une maladie."
 evidenceReason: "Aucun bénéfice thérapeutique établi. Des complications oculaires et métaboliques sont documentées."
-updated: "2026-12-14"
+updated: "2026-12-22"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 26
@@ -40,7 +40,7 @@ Les promoteurs contemporains présentent l'urine comme une « eau de vie », un 
 
 Sur le plan biologique, la plausibilité de l'urinothérapie est nulle. Les reins filtrent en permanence le plasma sanguin pour évacuer ce dont l'organisme n'a plus besoin ou ce qui deviendrait toxique s'il s'accumulait : déchets azotés (urée, acide urique, créatinine), excédents d'électrolytes (sodium, potassium), hormones métabolisées et résidus de médicaments ou de toxiques ingérés. Réintroduire ces composés par voie digestive oblige simplement le foie et les reins à les traiter et à les excréter de nouveau.
 
-Contrairement à une idée reçue très répandue chez les promoteurs de l'amaroli, **l'urine n'est pas stérile**. Par séquençage 16S et ponction sus-pubienne chez la femme adulte, **Wolfe et al. (*J Clin Microbiol*, 2012, `PMID 22278835`)** ont mis en évidence une flore bactérienne vésicale résidente hors infection, enrichie lors de la miction par la flore urétrale et génitale. En recourant à des techniques de culture microbiologique élargie (EQUC, `n = 65` femmes), **Hilt et al. (*J Clin Microbiol*, 2014, `PMID 24371246`)** confirment que **`80 %` (`52/65`)** des prélèvements urinaires testés contiennent des bactéries vivantes cultivables (35 genres et 85 espèces dont *Streptococcus*, *Staphylococcus*, *Corynebacterium* et *Lactobacillus*), alors que `92 %` d'entre eux étaient rendus « stériles » (`< 10³ UFC/mL`) par les protocoles hospitaliers de routine. En cas d'infection urinaire asymptomatique, la concentration de bactéries pathogènes peut être élevée.
+Contrairement à une idée reçue très répandue chez les promoteurs de l'amaroli, **l'urine n'est pas stérile**. Par séquençage 16S et ponction sus-pubienne chez la femme adulte, **Wolfe et al. (*J Clin Microbiol*, 2012, `PMID 22278835`)** ont mis en évidence une flore bactérienne vésicale résidente hors infection, enrichie lors de la miction par la flore urétrale et génitale. En recourant à des techniques de culture microbiologique élargie (EQUC, `n = 65` prélèvements urinaires issus de `41` patientes atteintes d'hyperactivité vésicale et `24` témoins), **Hilt et al. (*J Clin Microbiol*, 2014, `PMID 24371246`)** confirment que **`80 %` (`52/65`)** des prélèvements urinaires testés contiennent des bactéries vivantes cultivables (35 genres et 85 espèces dont *Streptococcus*, *Staphylococcus*, *Corynebacterium* et *Lactobacillus*), et que **`92 %` des prélèvements positifs à l'EQUC** (`48/52`, soit `74 %` des `65` prélèvements au total) étaient rendus négatifs (« stériles », `< 10³ UFC/mL`) par les protocoles hospitaliers de routine. En cas d'infection urinaire asymptomatique, la concentration de bactéries pathogènes peut être élevée.
 
 ### Confusions lexicales à éviter
 

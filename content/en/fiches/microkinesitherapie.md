@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A small randomized trial reported short-term improvement in irritable bowel syndrome. This finding alone is insufficient to establish the method’s effectiveness. The reliability of micropalpation remains unproven."
 claimReviewed: "Microkinesitherapy provides specific and lasting relief from irritable bowel syndrome symptoms."
 evidenceReason: "One small trial in irritable bowel syndrome cannot establish lasting benefit."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -43,7 +43,7 @@ Practitioners run both hands lightly over the skin ("micropalpation") to locate 
 
 The core biological claims fail basic scientific scrutiny. Somatic cells turn over continuously according to tissue biology; they do not store biographical records or calendar dates of grief and prenatal fright. Nor does human tactile sensation possess any mechanism to read specific historical or toxic events through clothing or skin and wipe them clean with a brief touch.
 
-In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. The CNOMK also explicitly lists microkinesitherapy in its **Register of Illusory Techniques (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`)**, noting the lack of scientific validation for purported tissue rhythms and barring practitioners from claiming it as a practice specialty. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
+In France, professional regulation is unambiguous for licensed physiotherapists. Updating an earlier 2013 stance, the **French National Council of Physiotherapists (CNOMK)** issued **Opinion CNO No. 2020-01** in February 2020 stating that microkinesitherapy is "not based on acquired scientific data" and constitutes an "illusory and unproven" procedure under Article R. 4321-87 of the Public Health Code. The CNOMK also explicitly lists microkinesitherapy in its **Register of Illusory Techniques (2022 edition, maintained in the 11 September 2026 update)**, noting the lack of scientific validation for purported tissue rhythms and barring practitioners from claiming it as a practice specialty. Physiotherapists are ethically barred from promoting or offering it as validated care. Outside statutory physiotherapy practice, sessions are still sold privately without health-insurance reimbursement.
 
 The Conseil d’État (2021, No. 440021) dismissed the challenge to the 2020 opinion. Its decision addresses the Council’s authority over the qualifications and techniques physiotherapists may advertise in professional documents, signage and directories.
 
@@ -51,7 +51,7 @@ The Conseil d’État (2021, No. 440021) dismissed the challenge to the 2020 opi
 
 **Irritable bowel syndrome.** Grosjean, Benini and Carayon (2017, `PMID 28306531`) randomized 61 people to microkinesitherapy or a sham procedure. Two did not complete the study. After the first session, 74% of treated participants improved compared with 38% receiving sham. The one-month follow-up, small sample and involvement of both founders call for independent confirmation. The trial did not test the existence of “cellular memories”.
 
-**Post-traumatic neck pain.** Baconnier and colleagues (2016) compared one session with a sham procedure in 29 people. The abstract reports a significant reduction in pain within the treated group and a nonsignificant reduction within the control group. Establishing a specific effect requires a direct comparison of changes between groups.
+**Post-traumatic neck pain.** Baconnier and colleagues (2016) compared one session with a sham procedure in 29 people. The abstract reports a significant reduction in pain within the treated group and a nonsignificant reduction within the control group, yet the full text explicitly reports no statistically significant between-group difference at the second assessment; the paper also documents recruitment spanning 1999–2002 that stopped early at 29 analyzed patients out of 60 planned (with no trial registration) and contains a minor Table 2 header discrepancy (`n = 13` printed for `7 + 7 = 14`).
 
 **Historical context.** Thibaud Rival’s 2012 dissertation, shared by CORTECS as supplementary reading, discusses the limitations of documents then available. It predates both trials and cannot assess their results.
 
@@ -62,7 +62,7 @@ Because the physical touch is light, direct bodily injury is negligible. The rea
 - **Borrowed medical authority:** When offered inside a licensed physiotherapy clinic, the practice trades on the public's trust in a regulated healthcare profession despite explicit disapproval from its governing council.
 - **Unfounded psychological narratives:** Telling patients that pain stems from hidden fetal trauma or unverified family conflicts can provoke needless distress, guilt, or interpersonal conflict, a pattern repeatedly noted in warnings about therapeutic drift.
 - **Loss of opportunity:** Substituting micropalpation for active physical rehabilitation or medical diagnosis delays functional recovery or recognition of progressive organic disease.
-- **Legal pressure on critics:** As an academic critical-thinking collective, CORTECS reports defamation suits aimed at academic researchers who published critical evaluations of the technique.
+- **Legal pressure on critics:** As an academic critical-thinking collective, CORTECS reports legal pressure directed against academic work that critically evaluated the technique.
 
 Warning signs to watch for:
 
@@ -74,7 +74,7 @@ Warning signs to watch for:
 
 ### Evidence reviews, studies and official documents
 
-- **CNOMK (2020 & 2022)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 February 2020) and *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022, entry "MICROKINÉSITHÉRAPIE", `tableau_techniques_illusoires.pdf`, official CNOMK portal: [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
+- **CNOMK (2020 & 2026)** — *Avis CNO n° 2020-01 modifiant l'avis n° 2013-02 relatif à la microkinésithérapie* (18 February 2020) and *Tableau des techniques illusoires signalées au Conseil national de l'ordre des masseurs-kinésithérapeutes* (2022 edition, maintained in the 11 September 2026 update, entry "MICROKINÉSITHÉRAPIE", official CNOMK portal: [Techniques illusoires — CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/)).
 - **Conseil d’État (2021)** — [Decision No. 440021 (FR)](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043183565).
 - **Baconnier et al. (2016)** — [Evaluation of the clinical effectiveness of microkinesitherapy in post-traumatic cervicalgia](https://submission-mtprehabjournal.com/revista/article/view/1043), DOI `10.17784/mtprehabjournal.2016.14.385`.
 - **Grosjean D, Benini P, Carayon P (2017)** — *Managing irritable bowel syndrome: The impact of micro-physiotherapy*, *J Complement Integr Med*, 14(2):20150044, DOI: [`10.1515/jcim-2015-0044`](https://doi.org/10.1515/jcim-2015-0044) ([PMID: `28306531`](https://pubmed.ncbi.nlm.nih.gov/28306531/)).

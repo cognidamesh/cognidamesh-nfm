@@ -235,7 +235,7 @@
     "outcome": "Variation du score d’incapacité de Québec et proportion de répondeurs",
     "duration": "Trois mois",
     "result": "Différence moyenne entre groupes de −3,4 points, IC à 95 % de −6,0 à −0,7. Le seuil individuel de 20 points est atteint par 10,4 % contre 7,6 % des personnes évaluées.",
-    "limitations": "La réponse individuelle relève d’une analyse post hoc. La portée clinique de l’écart moyen reste incertaine.",
+    "limitations": "La réponse individuelle relève d’une analyse post hoc. La portée clinique de l’écart moyen reste incertaine. Données disponibles à 3 mois pour 164/197 (83,2 %) et 159/197 (80,7 %) patients (~18 % d'attrition) et mise à jour post-achèvement sur NCT02034864 (2025).",
     "values": [
       "394",
       "-3.4",
@@ -365,10 +365,13 @@
     "comparator": "189 témoins suivant des enseignements standards de cardiologie et neurologie (hors CNV)",
     "outcome": "Empathie auto-rapportée (JSPE, EQ) et trois tâches cognitives implicites (prise de perspective visuo-spatiale, connaissances privilégiées et évaluation de l'empathie face à la douleur)",
     "duration": "Trois mois après la formation",
-    "result": "Hausse de 0,95 point sur l'échelle auto-rapportée JSPE (IC à 95 % de 0,17 à 1,73 ; p < 0,05), sans effet significatif sur les tâches cognitives implicites ni sur l'Empathy Quotient.",
-    "limitations": "Gain subjectif faible limité à l'auto-déclaration sans transfert observé sur les mesures cognitives implicites.",
+    "result": "Sur 153 étudiants ayant complété le pré-test et le post-test (49,04 % sur 312 randomisés ; attrition de 50,96 %), hausse de 0,95 point sur l'échelle auto-rapportée JSPE (IC à 95 % de 0,17 à 1,73 ; p < 0,05), sans effet significatif sur les tâches cognitives implicites ni sur l'Empathy Quotient.",
+    "limitations": "Attrition de 50,96 % sur les paires complètes (153/312) et gain subjectif faible limité à l'auto-déclaration sans transfert observé sur les mesures cognitives implicites.",
     "values": [
       "312",
+      "153",
+      "49.04",
+      "50.96",
       "123",
       "189",
       "0.95",
@@ -398,7 +401,7 @@
     "outcome": "Certitude GRADE sur l'empathie, la compétence communicationnelle, l'autocompassion et la colère ou l'agressivité",
     "duration": "Durées propres à chaque étude",
     "result": "Certitude modérée contre témoins pour l'empathie (11 études, n = 1 367) et la compétence communicationnelle (6 études, n = 408), faible pour l'autocompassion (4 études, n = 460) et très faible pour la colère et l'agressivité (6 études, n = 438).",
-    "limitations": "Recours quasi exclusif aux auto-questionnaires, manque fréquent de randomisation ou de contrôle actif, et animation d'ateliers CNV déclarée par les auteurs.",
+    "limitations": "Revue non pré-enregistrée présentant un écart arithmétique de 326 notices dans le diagramme PRISMA (970 - 225 = 745 contre 419 criblées), recours quasi exclusif aux auto-questionnaires, manque fréquent de randomisation ou de contrôle actif, et animation d'ateliers CNV déclarée par les auteurs.",
     "values": [
       "31",
       "11",
@@ -543,15 +546,17 @@
     "pages": [
       "dossiers/anthroposophie"
     ],
-    "population": "830 patients atteints de mélanome à haut risque (stade II > 3 mm ou stade III ganglionnaire) après chirurgie",
+    "population": "830 patients randomisés au total dans la publication combinée pour mélanome à haut risque après chirurgie : 423 dans EORTC 18871 (3 bras, sans Iscador M) et 407 dans DKG 80-1 (4 bras, incluant Iscador M face à l'observation)",
     "intervention": "Iscador M (quatrième bras DKG 80-1)",
     "comparator": "Observation (groupe témoin sans traitement adjuvant)",
     "outcome": "Intervalle sans maladie (DFI) et survie globale (OS)",
     "duration": "Suivi médian de 8,2 ans",
     "result": "Aucun bénéfice clinique : DFI HR 1,32 et OS HR 1,21.",
-    "limitations": "IC à 95 % de 0,93 à 1,87 (DFI) et de 0,84 à 1,75 (OS). Essai ouvert.",
+    "limitations": "IC à 95 % de 0,93 à 1,87 (DFI) et de 0,84 à 1,75 (OS). Essai ouvert ; la comparaison Iscador M versus observation porte uniquement sur le sous-essai DKG 80-1 (407 patients sur quatre bras, et non les 830 patients combinés).",
     "values": [
       "830",
+      "423",
+      "407",
       "8.2",
       "1.32",
       "0.93",
@@ -583,7 +588,7 @@
     "outcome": "Nombre de flambées documentées et déterminants des choix vaccinaux",
     "duration": "Flambées documentées entre 2000 et 2012",
     "result": "27 études incluses, dont 12 articles documentant 18 flambées de rougeole.",
-    "limitations": "Large éventail de croyances internes et rejet non uniforme de tous les vaccins.",
+    "limitations": "Large éventail de croyances internes et rejet non uniforme de tous les vaccins ; absence de protocole pré-enregistré et léger écart interne entre la fenêtre du résumé (2000–2012) et le tableau détaillé (1999/2000–2012, dont trois entrées issues d'un même cluster suisse de 2008).",
     "values": [
       "27",
       "12",
@@ -672,7 +677,7 @@
     "intervention": "Ingestion de chlorite de sodium (MMS commercialisé à 28 % activé par acide citrique à 10 %)",
     "comparator": "Aucun, recueil rétrospectif de toxicovigilance",
     "outcome": "Cas d'exposition et imputabilité toxicologique",
-    "duration": "1995 à janvier 2010",
+    "duration": "1995 (CIGUE) / juillet 1999 (SICAP) au 15 janvier 2010",
     "result": "35 dossiers retenus après dédoublonnage (sur 38), dont 3 cas suspects de MMS et 1 cas d'imputabilité plausible I2.",
     "limitations": "Déclarations rétrospectives de centres antipoison ne mesurant pas la prévalence réelle en population.",
     "values": [
@@ -1113,21 +1118,23 @@
     "pages": [
       "fiches/medecine-traditionnelle-chinoise"
     ],
-    "population": "2 235 auteurs interrogés issus de 3 137 apparents ECR (dont 1 685 sur la MTC) publiés en Chine",
+    "population": "3 054 essais retenus après exclusion de 83 doublons sur 3 137 apparents ECR (dont 1 685 sur la MTC) publiés en Chine ; 2 235 auteurs interrogés",
     "intervention": "Entretiens méthodologiques sur le processus de randomisation",
     "comparator": "Critères standards d'allocation aléatoire",
     "outcome": "Proportion d'essais authentiquement randomisés",
     "duration": "Publications 1994 à juin 2005",
-    "result": "Seuls 207 essais sur 2 235 (6,8 % ; IC 95 % 5,9–7,7 %) respectaient une randomisation authentique.",
-    "limitations": "Concerne des revues chinoises indexées dans CNKI sur la période 1994–2005.",
+    "result": "Seuls 207 essais respectaient une randomisation authentique : 6,8 % sur 3 054 essais retenus (IC 95 % 5,9–7,7 %), soit 9,3 % sur les 2 235 entretiens réalisés.",
+    "limitations": "Concerne des revues chinoises indexées dans CNKI sur la période 1994–2005 ; l'article source intervertit les deux dénominateurs dans sa phrase de résultats (6,8 % = 207/3 054 ; 9,3 % = 207/2 235).",
     "values": [
       "2235",
+      "3054",
       "3137",
       "1685",
       "207",
       "6.8",
       "5.9",
-      "7.7"
+      "7.7",
+      "9.3"
     ],
     "fr": [
       "randomisation",
@@ -1367,7 +1374,7 @@
     "outcome": "Douleur lombaire à 2–8 semaines, 1 mois et 3–6 mois",
     "duration": "Jusqu'à 3–6 mois",
     "result": "Pas d'amélioration continue à 1 mois (p=0,85) ni à 3–6 mois (p=0,11) ; aucun effet sur la lombalgie chronique non spécifique (p=0,78).",
-    "limitations": "Forte hétérogénéité en sous-groupes (I2 > 50 %) et absence fréquente d'aveugle.",
+    "limitations": "Forte hétérogénéité en sous-groupes (I2 > 50 %), absence fréquente d'aveugle et légers écarts arithmétiques dans le diagramme PRISMA (185 contre 183 annoncés ; 75 contre 76 criblés).",
     "values": [
       "921",
       "11",
@@ -1386,7 +1393,7 @@
   },
   {
     "source": "https://pubmed.ncbi.nlm.nih.gov/34447502/",
-    "locator": "Heiza et coll., Int J Prev Med, 2021, résumé",
+    "locator": "Heiza et coll., Int J Prev Med, 2021, résumé et Table 3 (PMC8356959)",
     "pages": [
       "fiches/ventouses-hijama"
     ],
@@ -1395,13 +1402,17 @@
     "comparator": "Absence d'exposition à ces pratiques",
     "outcome": "Risque d'infection par le virus de l'hépatite C (VHC)",
     "duration": "Étude cas-témoins nichée",
-    "result": "Association avec un risque accru de 1,6 à 3,6 fois d'infection par le VHC.",
+    "result": "Association avec un risque univarié accru de 1,6 à 3,6 fois sur l'ensemble des pratiques ; pour les ventouses spécifiquement (106/150 contre 121/300, OR = 3,6), aOR multivarié = 2,3 (IC 95 % 1,1 à 4,5 ; p = 0,02).",
     "limitations": "Estimation groupée englobant plusieurs pratiques communautaires non sécurisées et contexte égyptien à forte endémicité.",
     "values": [
       "150",
       "300",
       "1.6",
-      "3.6"
+      "3.6",
+      "2.3",
+      "1.1",
+      "4.5",
+      "0.02"
     ],
     "fr": [
       "hépatite C|VHC",
@@ -1451,7 +1462,7 @@
     "population": "500 patients inclus sur 806 criblés (350 cancers du sein et 150 cancers de la prostate) en radiothérapie curative",
     "intervention": "Consultation d'un guérisseur ou « coupeur de feu » pendant la radiothérapie",
     "comparator": "Patients en radiothérapie ne consultant pas de guérisseur",
-    "outcome": "Tolérance subjective, douleur (EVA), consommation d'antalgiques et toxicités objectives (NTCAE v4.0)",
+    "outcome": "Tolérance subjective, douleur (EVA), consommation d'antalgiques et toxicités objectives (CTCAE v4.0 / NTCAEv4.0)",
     "duration": "Durée de la radiothérapie en 2015",
     "result": "51,2 % (256/500) ont consulté un guérisseur (75,8 % bénévole) ; > 80 % ont ressenti un impact positif sans aucune différence objective sur la toxicité, la douleur ni les antalgiques.",
     "limitations": "Étude rétrospective monocentrique sans randomisation ni groupe simulé.",
@@ -1560,7 +1571,7 @@
   },
   {
     "source": "https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf",
-    "locator": "CNOM, mai 2025, Annexe 3 fiche 1 (Access Bars Consciousness)",
+    "locator": "CNOM, juin 2023 (adopté le 3 février 2023, mis en ligne en mai 2025), Annexe 3 fiche 1 (Access Bars Consciousness)",
     "pages": [
       "fiches/access-bars"
     ],
@@ -1568,7 +1579,7 @@
     "intervention": "Séances (~1 h) et formations d'une journée à Access Bars Consciousness",
     "comparator": "Cadre déontologique (articles R.4127-14/32/39/40 CSP) et pénal (article L.4161-1/5 CSP)",
     "outcome": "Tarifs observés et qualification des risques",
-    "duration": "État des lieux publié en mai 2025",
+    "duration": "État des lieux adopté en février 2023 (rapport juin 2023, mis en ligne en mai 2025)",
     "result": "Séances facturées de 50 à 150 euros et formations d'une journée autour de 270 euros, avec mise en garde sur le risque d'emprise et l'exercice illégal (2 ans d'emprisonnement et 30 000 euros d'amende).",
     "limitations": "Fourchettes de prix issues de sites publics de promoteurs sans recensement exhaustif du marché.",
     "values": [
@@ -1628,7 +1639,7 @@
     "outcome": "Soutien empirique aux hypothèses fondatrices de la PNL",
     "duration": "Corpus 1974 à 2009",
     "result": "54,5 % (18/33) ne soutenaient pas la PNL, 27,3 % (9/33) étaient favorables (souvent sans groupe contrôle) et 18,2 % (6/33) étaient incertains (58,6 % contre 25,7 % en pondération par score de revue).",
-    "limitations": "Analyse bibliométrique d'une base spécialisée jusqu'en 2009.",
+    "limitations": "Analyse bibliométrique d'une base spécialisée jusqu'en 2009 ; contradiction interne entre le résumé (18,2 % favorables / 27,3 % incertaines et ratio 3:1 en discussion) et le Tableau 1 / corps de texte (27,3 % soit 9 favorables, 18,2 % soit 6 incertaines).",
     "values": [
       "33",
       "315",
@@ -1709,15 +1720,24 @@
     "pages": [
       "fiches/chamanisme-neochamanisme"
     ],
-    "population": "29 patients atteints de dépression résistante aux traitements (essai NCT02914769)",
+    "population": "29 patients analysés (14 ayahuasca, 15 placebo) sur 42 planifiés et 35 randomisés, atteints de dépression résistante (essai NCT02914769)",
     "intervention": "Dose unique d'ayahuasca en milieu hospitalier encadré",
     "comparator": "Placebo en double aveugle parallèle",
-    "outcome": "Scores MADRS, taux de réponse et taux de rémission à J7",
-    "duration": "7 jours après la prise",
-    "result": "Réponse plus élevée à J7 (64 % contre 27 %, p = 0,04), mais rémission non significative (36 % contre 7 %, p = 0,054).",
-    "limitations": "Très petit effectif (N = 29), suivi limité à 7 jours et levée fonctionnelle d'aveugle typique des psychédéliques.",
+    "outcome": "Critère principal HAM-D (variation continue, réponse et rémission à J7) et critère secondaire MADRS à J7",
+    "duration": "7 jours après la prise (enregistrement rétrospectif NCT02914769 à +963 jours)",
+    "result": "Sur HAM-D à J7 : variation continue p = 0,019, réponse 57 % contre 20 % (p = 0,04) et rémission non significative 43 % contre 13 % (p = 0,07) ; sur MADRS à J7 : réponse 64 % contre 27 % (p = 0,04) et rémission non significative 36 % contre 7 % (p = 0,054).",
+    "limitations": "Très petit effectif (29 analysés sur 42 prévus pour 80 % de puissance), enregistrement rétrospectif (+963 jours), déséquilibre initial (MADRS 36,14 vs 30,13 ; HAM-D 24,07 vs 19,73), levée fonctionnelle d'aveugle et fragilité en test exact de Fisher bilatéral.",
     "values": [
       "29",
+      "42",
+      "35",
+      "963",
+      "0.019",
+      "57",
+      "20",
+      "43",
+      "13",
+      "0.07",
       "64",
       "27",
       "0.04",
@@ -1824,7 +1844,7 @@
     "pages": [
       "fiches/eft"
     ],
-    "population": "506 participants dans 7 essais contrôlés randomisés en groupes parallèles sur l'anxiété",
+    "population": "506 participants analysés (sur 550 randomisés) dans 7 essais contrôlés randomisés en groupes parallèles sur l'anxiété",
     "intervention": "EFT autonome (1 à 56 séances)",
     "comparator": "Absence de traitement, relaxation, respiration ou thérapie cognitivo-comportementale (TCC)",
     "outcome": "Symptômes anxieux auto-rapportés",
@@ -1833,6 +1853,7 @@
     "limitations": "Préoccupations de biais (RoB 2.0) liées aux mesures auto-déclaratives et à l'absence d'aveugle.",
     "values": [
       "506",
+      "550",
       "7",
       "1",
       "56",
@@ -2320,7 +2341,7 @@
     "outcome": "Marqueurs inflammatoires et stress perçu",
     "duration": "Suivi de 0 h à 48 h et moyen terme",
     "result": "Hausse aiguë de l'inflammation immédiatement (SMD 1,03 ; IC 95 % 0,37 à 1,68) et à 1 h (SMD 1,26 ; 0,59 à 1,94) ; aucun effet significatif sur le stress à 0 h (SMD -0,09), 1 h, 24 h ou 48 h ni sur l'humeur.",
-    "limitations": "Nombre limité d'ECR, petits échantillons et baisse isolée du stress à 12 h (SMD -1,00) non maintenue à 24–48 h.",
+    "limitations": "Nombre limité d'ECR, petits échantillons, baisse isolée du stress à 12 h (SMD -1,00) non maintenue à 24–48 h, 95 % de l'effectif issu d'une seule étude de douches froides, modification du protocole CRD42024500591 et intervalle de confiance imprimé asymétrique à 0 h (-0,45 à 0,63).",
     "values": [
       "3177",
       "11",
@@ -2352,7 +2373,7 @@
     "outcome": "Symptômes dépressifs, anxieux, stress perçu et abandons",
     "duration": "3 semaines d'intervention + suivi à 3 mois",
     "result": "Réduction équivalente dans les deux groupes (24 % dépression, 27 % anxiété, 20 % stress) maintenue à 3 mois ; les 6 abandons (7 %) ont tous eu lieu dans le groupe Wim Hof.",
-    "limitations": "Baisse des ruminations post-stresseur plus marquée avec WHM en critère secondaire ; à répliquer.",
+    "limitations": "Baisse des ruminations post-stresseur plus marquée avec WHM en critère secondaire ; à répliquer ; taux d'abandon différentiel de 14,6 % (6/41) contre 0 % (0/43) avec indice de fragilité FI = 1.",
     "values": [
       "84",
       "41",
@@ -2534,7 +2555,7 @@
     "outcome": "Compétences de professionnalisme (PRO) et communication interpersonnelle",
     "duration": "Première année d'internat",
     "result": "Type 3 le plus fréquent (20,69 %) ; aucune différence significative sur le professionnalisme (p = 0,322) ni sur la communication interpersonnelle (p = 0,645) entre les 9 types.",
-    "limitations": "Échantillon monocentrique limité sans évaluation clinique de patients.",
+    "limitations": "Effectif total N non précisé dans le résumé public PubMed (texte intégral sous restriction éditeur) ; aucune différence statistiquement significative entre types.",
     "values": [
       "9",
       "20.69"
@@ -2870,7 +2891,7 @@
     "outcome": "Réduction des symptômes de TSPT et taux d'abandon",
     "duration": "Jusqu'à 24 séances avec suivi à 6 mois",
     "result": "Taux d'abandon de 12,2 % (DET) contre 14,9 % (CPT) ; amélioration dans les deux bras mais supériorité statistique de la CPT en post-traitement sur symptômes et cognitions.",
-    "limitations": "Porte sur une psychothérapie encadrée dérivée de la Gestalt, non sur le rebirthing ni l'hyperventilation holotropique.",
+    "limitations": "Porte sur une psychothérapie encadrée dérivée de la Gestalt, non sur le rebirthing ni l'hyperventilation holotropique ; enregistrement rétrospectif NCT01693497 (+3 670 jours), exclusion de 7 cas pilotes (148 inclus -> 141 analysés), données manquantes asymétriques (13/65 vs 1/57, p = 0,002) et absence de différence significative en analyse sur cas disponibles.",
     "values": [
       "141",
       "24",
@@ -2962,7 +2983,7 @@
     "intervention": "Exposition primaire aux dromadaires, lait cru et usage médicinal d'urine de chameau",
     "comparator": "Cas avec contact interhumain documenté",
     "outcome": "Proportion de cas primaires et voies de transmission zoonotique",
-    "duration": "Données épidémiologiques cumulées jusqu'en 2015/2016",
+    "duration": "Cas rapportés du 2 mars 2012 au 23 juillet 2014",
     "result": "61 % (517/853) des cas rapportés sont des cas primaires sans contact interhumain documenté, avec les dromadaires comme hôte réservoir identifié et l'urine ou le lait cru comme véhicules potentiels.",
     "limitations": "Enquêtes de terrain incomplètes rendant difficile la quantification exacte de chaque voie alimentaire ou médicinale.",
     "values": [
@@ -2992,7 +3013,7 @@
     "comparator": "Absence de recours selon le diagnostic (schizophrénie/psychose et trouble bipolaire vs autres)",
     "outcome": "Fréquence de consultation des guérisseurs religieux",
     "duration": "Enquête transversale par entretien structuré",
-    "result": "279 patients sur 482 (57 %) ont consulté des guérisseurs religieux (dont 15,4 % 10 fois ou plus), significativement plus souvent en cas de schizophrénie ou trouble bipolaire.",
+    "result": "279 patients sur 482 (57,9 %, rapporté 57 % dans le résumé) ont consulté des guérisseurs religieux (dont 15,4 % 10 fois ou plus), significativement plus souvent en cas de schizophrénie ou trouble bipolaire.",
     "limitations": "Données déclaratives rétrospectives d'un contexte hospitalier irakien ; illustre le retard d'accès aux soins spécialisés.",
     "values": [
       "482",
@@ -3021,10 +3042,10 @@
     "population": "38 personnes revendiquant l'inédie (47 investigations analysées)",
     "intervention": "Jeûne prolongé sans nourriture ni eau (ou sans nourriture)",
     "comparator": "Critères de différenciation nutritionnelle et évaluation de qualité méthodologique",
-    "outcome": "Confirmation d'anomalie, fraude établie et qualité des études post-1900",
+    "outcome": "Confirmation d'anomalie, cas classés par l'auteur comme supercheries documentées et qualité des études post-1900",
     "duration": "14 à 68 jours (médiane 28 jours) pour 9 cas suivis sans eau ni nourriture ; 365 et 411 jours pour 2 cas sans nourriture",
-    "result": "Fraude établie dans 10 cas sur 38, résultats non confirmés dans 17 cas pour défauts de protocole ou de rapport, et aucune étude post-1900 n'atteint une qualité adéquate.",
-    "limitations": "Défauts fréquents de surveillance continue et de publication des données brutes.",
+    "result": "D'après le résumé publié, 10 cas sur 38 classés par l'auteur comme supercheries documentées, 17 cas non confirmés pour défauts de protocole ou de rapport, 11 d'apparence anormale, et aucune étude post-1900 n'atteint une qualité méthodologique adéquate.",
+    "limitations": "Bilan établi d'après le résumé publié (texte intégral sous licence CC BY-NC-ND non acquis automatiquement) ; défauts fréquents de surveillance continue dans les cas historiques.",
     "values": [
       "47",
       "38",
@@ -3034,12 +3055,12 @@
       "1900"
     ],
     "fr": [
-      "fraude",
+      "supercheries",
       "inédie",
       "qualité"
     ],
     "en": [
-      "fraud",
+      "deception",
       "inedia",
       "quality"
     ]
@@ -3313,7 +3334,7 @@
     "outcome": "Amélioration cliniquement importante minimale (MCII), SF-36 et PASS",
     "duration": "Suivi à 6 mois",
     "result": "99 sur 195 (50,8 %) contre 68 sur 187 (36,4 %) atteignent le MCII (p = 0,005), mais aucune amélioration de la qualité de vie (SF-36) ni de l'état symptomatique acceptable (PASS) n'est observée.",
-    "limitations": "Absence d'aveugle des patients, critère auto-évalué, financement AFRETH et collectivités locales.",
+    "limitations": "Absence d'aveugle des patients, critère auto-évalué, financement AFRETH et collectivités locales, enregistrement NCT00348777 à 33 jours et 69 patients non analysés à 6 mois (451 inclus vs 382 analysés) face à un indice de fragilité FI = 8.",
     "values": [
       "382",
       "195",
@@ -3347,7 +3368,7 @@
     "outcome": "Sous-échelle fonction du WOMAC (score 0–68)",
     "duration": "Suivi à 6 mois",
     "result": "Différence moyenne entre groupes de 11,7 points (IC 95 % 8,0 à 15,4 ; p < 0,0001) en faveur du groupe cure thermale.",
-    "limitations": "Essai ouvert sans aveugle des participants, sans évaluation médico-économique, financé par la Compagnie Européenne des Bains.",
+    "limitations": "Essai ouvert sans aveugle des participants, sans évaluation médico-économique, financé par la Compagnie Européenne des Bains ; enregistrement rétrospectif massif NCT05819437 (953 jours après début, post-achèvement), décalage d'échelle WOMAC (0–100 au registre vs 0–68 au Tableau 2) et inversion typographique Left/Right au Tableau 1 (n = 74).",
     "values": [
       "173",
       "145",
@@ -3370,7 +3391,7 @@
   },
   {
     "source": "https://www.ccomptes.fr/sites/default/files/2023-10/11-thermalisme-collectivites-territoriales-systeme-fragile-Tome-1.pdf",
-    "locator": "Cour des comptes, Rapport public annuel 2019, Tome 1, pp. 1–2 et 16–17",
+    "locator": "Cour des comptes, Rapport public annuel 2019, Tome 1, ch. « Thermalisme et collectivités territoriales, un système fragile : le cas occitan »",
     "pages": [
       "fiches/cures-thermales"
     ],
@@ -3412,7 +3433,7 @@
     "outcome": "Variation du score d'irritabilité ABC à 3 mois",
     "duration": "3 mois (recrutement 2008–2015)",
     "result": "Amélioration similaire dans les deux bras (-11,15 [ET 8,05] en drap sec contre -10,57 [ET 9,29] en drap humide froid), sans différence significative entre groupes (p = 0,55 ; interaction temps × groupe p = 0,27).",
-    "limitations": "Aucun groupe témoin sans enveloppement, essai ouvert (évaluateur seul aveuglé), déséquilibre des doses d'antipsychotiques à l'inclusion.",
+    "limitations": "Aucun groupe témoin sans enveloppement, essai ouvert (évaluateur seul aveuglé), déséquilibre des doses d'antipsychotiques à l'inclusion, taux de 78,1 % de garçons portant sur l'échantillon per-protocole (32/41) et enregistrement rétrospectif NCT03164746 (3 460 jours, sans résultats postés).",
     "values": [
       "48",
       "7",
@@ -3530,6 +3551,926 @@
       "83\\.2",
       "bacterial vaginosis",
       "Trichomonas"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+    "locator": "Cuijpers et coll., World Psychiatry, 2023, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "52 702 patients dans 409 essais randomisés comparant les TCC aux témoins et à d'autres psychothérapies",
+    "intervention": "Thérapies cognitivo-comportementales (TCC)",
+    "comparator": "Autres psychothérapies (dont approches psychodynamiques brèves)",
+    "outcome": "Symptômes dépressifs chez l'adulte",
+    "duration": "Fin de traitement (méta-analyse globale)",
+    "result": "L'avantage moyen des TCC face aux autres psychothérapies est très petit (g = 0,06, IC à 95 % de 0 à 0,12) et perd sa significativité dans la plupart des analyses de sensibilité.",
+    "limitations": "Comparaison agrégeant plusieurs autres psychothérapies sans valider la cure psychanalytique classique.",
+    "values": [
+      "409",
+      "52702",
+      "0.06",
+      "0",
+      "0.12"
+    ],
+    "fr": [
+      "TCC",
+      "autres psychothérapies",
+      "sensibilité"
+    ],
+    "en": [
+      "CBT",
+      "other psychotherapies",
+      "sensitivity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24984083/",
+    "locator": "Abbass et coll., Cochrane Database Syst Rev, 2014, CD004687.pub4, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "2 173 adultes atteints de troubles mentaux communs dans 33 essais randomisés",
+    "intervention": "Psychothérapies psychodynamiques brèves (40 heures ou moins)",
+    "comparator": "Listes d'attente ou soins usuels",
+    "outcome": "Symptômes généraux, anxieux et dépressifs à court et moyen terme",
+    "duration": "Thérapies de 40 heures ou moins et suivis disponibles",
+    "result": "Amélioration modeste à modérée à court et moyen terme, avec perte de significativité de plusieurs gains au suivi à long terme.",
+    "limitations": "Forte hétérogénéité, peu d'études par sous-catégorie, biais d'allégeance déclaré du premier auteur et statut éditorial CDSR à confirmer.",
+    "values": [
+      "40",
+      "33",
+      "2173"
+    ],
+    "fr": [
+      "40 heures",
+      "hétérogénéité",
+      "allégeance"
+    ],
+    "en": [
+      "40 hours",
+      "heterogeneity",
+      "allegiance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26281018/",
+    "locator": "Driessen et coll., Clin Psychol Rev, 2015, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "3 946 participants dans 54 études (33 ECR et 21 études pré-post non randomisées)",
+    "intervention": "Psychothérapie psychodynamique brève (STPP) dans la dépression",
+    "comparator": "Groupes témoins ou autres psychothérapies",
+    "outcome": "Symptômes dépressifs en post-traitement et au suivi",
+    "duration": "Post-traitement et suivi",
+    "result": "Effet modéré face aux contrôles (d = 0,49 à 0,69) sans différence significative face aux autres psychothérapies en post-traitement (d = -0,14) ni au suivi (d = -0,06).",
+    "limitations": "Inclut 21 études non randomisées et recouvre partiellement Abbass 2014 et Cuijpers 2023.",
+    "values": [
+      "54",
+      "33",
+      "3946",
+      "21",
+      "0.49",
+      "0.69",
+      "-0.14",
+      "-0.06"
+    ],
+    "fr": [
+      "STPP",
+      "post-traitement",
+      "suivi"
+    ],
+    "en": [
+      "STPP",
+      "post-treatment",
+      "follow-up"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28541091/",
+    "locator": "Steinert et coll., Am J Psychiatry, 2017, résumé et tableau 3",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "2 751 patients dans 23 ECR de thérapies psychodynamiques manualisées",
+    "intervention": "Thérapies psychodynamiques manualisées",
+    "comparator": "Traitements empiriquement établis (TCC ou pharmacothérapie)",
+    "outcome": "Symptômes cibles dans une marge d'équivalence préspécifiée de g = ±0,25",
+    "duration": "Post-traitement et suivi",
+    "result": "Équivalence statistique dans la marge ±0,25 (g = -0,153, IC 90 % -0,227 à -0,079 en post-traitement ; g = -0,049, IC 90 % -0,137 à 0,039 au suivi tableau 3, le résumé PubMed imprimant -0,137 à -0,038).",
+    "limitations": "Ne s'applique pas à la cure psychanalytique classique non manualisée ; texte intégral sous accès restreint.",
+    "values": [
+      "23",
+      "2751",
+      "0.25",
+      "-0.153",
+      "-0.227",
+      "-0.079",
+      "-0.049",
+      "-0.137",
+      "0.039",
+      "-0.038"
+    ],
+    "fr": [
+      "manualisées",
+      "équivalence",
+      "tableau 3"
+    ],
+    "en": [
+      "manualized",
+      "equivalence",
+      "Table 3"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22227111/",
+    "locator": "Smit et coll., Clin Psychol Rev, 2012, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "Participants de 11 essais contrôlés de psychothérapie psychanalytique à long terme (LTPP)",
+    "intervention": "Psychothérapie psychanalytique à long terme (LTPP)",
+    "comparator": "Groupes témoins ou psychothérapies spécialisées",
+    "outcome": "Taux de rémission, problèmes cibles et qualité de vie",
+    "duration": "Plus long suivi disponible",
+    "result": "Aucune différence globale sur la rémission (RD = 0,00, IC 95 % -0,17 à 0,17, p = 0,96, I² = 58 %), les problèmes cibles (g = -0,05, I² = 88 %) ou la qualité de vie (g = -0,37).",
+    "limitations": "Preuves limitées et contradictoires avec une hétérogénéité atteignant I² = 96 %.",
+    "values": [
+      "11",
+      "0.00",
+      "-0.17",
+      "0.17",
+      "0.96",
+      "58",
+      "-0.05",
+      "88",
+      "-0.37",
+      "96"
+    ],
+    "fr": [
+      "LTPP",
+      "rémission",
+      "contradictoires"
+    ],
+    "en": [
+      "LTPP",
+      "remission",
+      "conflicting"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32368793/",
+    "locator": "Storebø et coll., Cochrane Database Syst Rev, 2020, CD012955.pub2, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "Personnes atteintes d'un trouble de la personnalité borderline dans 75 ECR",
+    "intervention": "Psychothérapies psychologiques (principalement DBT et MBT, 7 ECR MBT)",
+    "comparator": "Soins usuels",
+    "outcome": "Sévérité globale du trouble borderline, automutilations et suicidalité",
+    "duration": "Fin de traitement",
+    "result": "Baisse de sévérité globale face aux soins usuels (SMD = -0,52, certitude modérée), dominée par la DBT et la MBT (automutilations RR = 0,62 ; suicidalité RR = 0,10, certitude faible).",
+    "limitations": "Ne valide pas la psychanalyse classique ; données insuffisantes sur les effets indésirables ; statut éditorial CDSR à confirmer.",
+    "values": [
+      "75",
+      "-0.52",
+      "7",
+      "0.62",
+      "0.10"
+    ],
+    "fr": [
+      "borderline",
+      "soins usuels",
+      "suicidalité"
+    ],
+    "en": [
+      "borderline",
+      "usual care",
+      "suicidality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26932486/",
+    "locator": "Crawford et coll., Br J Psychiatry, 2016, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "14 587 répondants d'une enquête nationale britannique sur les traitements psychologiques",
+    "intervention": "Traitements psychologiques (toutes psychothérapies confondues)",
+    "comparator": "Patients informés versus patients ignorant le type de thérapie reçu",
+    "outcome": "Effets négatifs durables déclarés",
+    "duration": "Enquête transversale nationale",
+    "result": "5,2 % (763/14 587) déclarent des effets négatifs durables ; risque accru en l'absence d'information sur la thérapie (OR = 1,51, IC 95 % 1,22–1,87) et réduit avec information préalable claire (OR = 0,65, IC 95 % 0,54–0,79).",
+    "limitations": "Données transversales auto-déclaratives sans ventilation spécifique pour la psychanalyse seule.",
+    "values": [
+      "14587",
+      "5.2",
+      "763",
+      "1.51",
+      "1.22",
+      "1.87",
+      "0.65",
+      "0.54",
+      "0.79"
+    ],
+    "fr": [
+      "effets négatifs",
+      "information",
+      "durable"
+    ],
+    "en": [
+      "negative effects",
+      "information",
+      "lasting"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38090772/",
+    "locator": "Klatte et coll., Psychother Res, 2025, résumé",
+    "pages": [
+      "fiches/psychanalyse"
+    ],
+    "population": "14 420 patients dans 85 essais randomisés de psychothérapie",
+    "intervention": "Psychothérapies évaluées par ECR",
+    "comparator": "Surveillance et déclaration des événements indésirables",
+    "outcome": "Fréquence de déclaration explicite des événements indésirables",
+    "duration": "Revue systématique d'ECR",
+    "result": "40 % des essais omettent de déclarer explicitement les événements indésirables (seuls 60 % les rapportent).",
+    "limitations": "Sous-déclaration structurelle empêchant une estimation précise par méthode.",
+    "values": [
+      "85",
+      "14420",
+      "40",
+      "60"
+    ],
+    "fr": [
+      "événements indésirables",
+      "40 %",
+      "60 %"
+    ],
+    "en": [
+      "adverse-event|adverse event",
+      "40%",
+      "60%"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22025101/",
+    "locator": "Sherman et coll., Arch Intern Med, 2011, résumé",
+    "pages": [
+      "fiches/yoga"
+    ],
+    "population": "228 adultes souffrant de lombalgie chronique",
+    "intervention": "Programme de yoga postural (viniyoga) durant 12 semaines",
+    "comparator": "Séances d'étirements conventionnels ou livret d'autogestion",
+    "outcome": "Fonction lombaire et symptômes douloureux",
+    "duration": "Suivi à 12 et 26 semaines",
+    "result": "Aucune supériorité du yoga par rapport aux étirements conventionnels chez les 228 adultes randomisés.",
+    "limitations": "Absence d'aveugle possible des participants et dépendance à l'adhésion aux séances.",
+    "values": [
+      "228"
+    ],
+    "fr": [
+      "Sherman",
+      "étirements",
+      "supériorité"
+    ],
+    "en": [
+      "Sherman",
+      "stretching",
+      "superiority"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40421669/",
+    "locator": "Messer et coll., Cochrane Database Syst Rev CD015520, 2025",
+    "pages": [
+      "fiches/yoga"
+    ],
+    "population": "2 041 patients atteints de cancer dans 21 essais contrôlés randomisés",
+    "intervention": "Pratique du yoga pendant ou après les traitements anticancéreux",
+    "comparator": "Absence de traitement ou soins usuels",
+    "outcome": "Fatigue liée au cancer à court terme",
+    "duration": "Court terme et moyen terme",
+    "result": "Preuves très incertaines pendant les traitements anticancéreux (SMD = 0,07) et bénéfice probable modeste à court terme après traitement (SMD = -0,26, 5 ECR, n = 602, certitude modérée), sans donnée à long terme.",
+    "limitations": "Petits effectifs par période, hétérogénéité et statut éditorial à confirmer auprès de l'éditeur.",
+    "values": [
+      "21",
+      "2041",
+      "0.07",
+      "-0.26",
+      "5",
+      "602"
+    ],
+    "fr": [
+      "Messer",
+      "fatigue",
+      "très incertaines"
+    ],
+    "en": [
+      "Messer",
+      "fatigue",
+      "very uncertain"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26116216/",
+    "locator": "Cramer et coll., Am J Epidemiol, 2015, résumé",
+    "pages": [
+      "fiches/yoga"
+    ],
+    "population": "8 430 participants dans 94 essais contrôlés randomisés de yoga",
+    "intervention": "Interventions de yoga évaluées par ECR",
+    "comparator": "Soins usuels, autres exercices physiques, ou interventions psychologiques/éducatives",
+    "outcome": "Événements indésirables et événements non graves liés à l'intervention",
+    "duration": "Revue systématique et méta-analyse d'ECR",
+    "result": "Taux d'événements indésirables comparable aux soins usuels et autres exercices, mais supérieur aux interventions psychologiques ou éducatives (OR = 4,21 pour les événements liés à l'intervention ; OR = 7,30 pour les événements non graves).",
+    "limitations": "Plus des deux tiers des ECR publiés omettent de rapporter des données de sécurité.",
+    "values": [
+      "94",
+      "8430",
+      "4.21",
+      "7.30"
+    ],
+    "fr": [
+      "événements indésirables",
+      "sécurité"
+    ],
+    "en": [
+      "adverse-event|adverse event",
+      "safety"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22374932/",
+    "locator": "Crawford et coll. (essai MATISSE), BMJ, 2012",
+    "pages": [
+      "fiches/art-therapie"
+    ],
+    "population": "417 patients atteints de schizophrénie randomisés dans 3 bras (140 art-thérapie, 140 groupe d'activités, 137 soins usuels)",
+    "intervention": "Art-thérapie de groupe hebdomadaire",
+    "comparator": "Groupe d'activités sans art et soins usuels",
+    "outcome": "Fonctionnement global (GAF) et symptômes (PANSS)",
+    "duration": "Suivi de 24 mois",
+    "result": "Résultat principal négatif à 24 mois sur le fonctionnement global (GAF -0,9, IC 95 % -3,8 à 2,1) et les symptômes (PANSS +0,7, IC 95 % -3,1 à 4,6), avec seulement 61 % (86/140) d'assiduité minimale en art-thérapie.",
+    "limitations": "Faible adhésion dans le bras art-thérapie (61 % ayant suivi au moins une séance).",
+    "values": [
+      "417",
+      "24",
+      "140",
+      "137",
+      "-0.9",
+      "-3.8",
+      "2.1",
+      "0.7",
+      "-3.1",
+      "4.6",
+      "61",
+      "86"
+    ],
+    "fr": [
+      "MATISSE",
+      "négatif",
+      "séance"
+    ],
+    "en": [
+      "MATISSE",
+      "null",
+      "session"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39264631/",
+    "locator": "Joschko et coll., JAMA Netw Open, 2024",
+    "pages": [
+      "fiches/art-therapie"
+    ],
+    "population": "Environ 4 200 participants (69 essais), dont 2 766 participants méta-analysés dans 50 études sur 217 critères",
+    "intervention": "Interventions d'arts visuels / art-thérapie",
+    "comparator": "Groupes témoins actifs ou inactifs selon les essais",
+    "outcome": "Amélioration sur 217 critères cliniques et fonctionnels",
+    "duration": "Revue systématique transversale",
+    "result": "Sur 217 critères analysés, 81 % ne montrent aucune amélioration, 18 % montrent une amélioration et 1 % favorise le témoin (SMD = 0,38 en variation, IC 95 % 0,26 à 0,51 ; SMD = 0,19 en post-test, IC 95 % 0,12 à 0,26).",
+    "limitations": "Qualité globale faible, recherches antérieures à mars 2021 et agrégation multi-indications.",
+    "values": [
+      "69",
+      "4200",
+      "50",
+      "217",
+      "2766",
+      "81",
+      "18",
+      "1",
+      "0.38",
+      "0.26",
+      "0.51",
+      "0.19",
+      "0.12"
+    ],
+    "fr": [
+      "Joschko",
+      "qualité globale faible"
+    ],
+    "en": [
+      "Joschko",
+      "low overall study quality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41852192/",
+    "locator": "Chou et coll., Psychooncology, 2026",
+    "pages": [
+      "fiches/art-therapie"
+    ],
+    "population": "6 259 patients atteints de cancer dans 67 essais contrôlés randomisés",
+    "intervention": "Thérapies par les arts créatifs (dont 80,6 % d'interventions musicales)",
+    "comparator": "Soins usuels ou groupes témoins",
+    "outcome": "Anxiété, dépression et qualité de vie",
+    "duration": "Revue systématique et méta-analyse d'ECR",
+    "result": "Améliorations possibles de certitude faible à très faible, dominées à 80,6 % par des interventions musicales et peu transposables aux seuls arts plastiques.",
+    "limitations": "Certitude faible à très faible et prédominance massive de la musicothérapie (80,6 %).",
+    "values": [
+      "67",
+      "6259",
+      "80.6"
+    ],
+    "fr": [
+      "Chou",
+      "musicale",
+      "très faible"
+    ],
+    "en": [
+      "Chou",
+      "Music",
+      "very low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43000852/",
+    "locator": "Burger et coll. (RE.PROCESS), Psychol Med, 2026, résumé",
+    "pages": [
+      "fiches/emdr"
+    ],
+    "population": "Adultes souffrant de TSPT associé à un trouble psychotique (essai multicentrique RE.PROCESS)",
+    "intervention": "EMDR (comparé au sein d'un essai à quatre bras incluant exposition prolongée et restructuration cognitive)",
+    "comparator": "Liste d'attente",
+    "outcome": "Sévérité des symptômes de TSPT (CAPS-5) et symptômes psychotiques",
+    "duration": "Évaluation à 6 mois",
+    "result": "À six mois, réduction des symptômes de TSPT face à la liste d'attente (différence ajustée CAPS-5 de -11,74 points, IC 95 % -18,04 à -5,44), sans bénéfice démontré sur la psychose elle-même.",
+    "limitations": "Comparateur en liste d'attente, milieu spécialisé nécessitant réplication et évaluation individuelle de la tolérance.",
+    "values": [
+      "-11.74",
+      "-18.04",
+      "-5.44"
+    ],
+    "fr": [
+      "RE\\.PROCESS",
+      "liste d’attente",
+      "psychose"
+    ],
+    "en": [
+      "RE\\.PROCESS",
+      "waiting list",
+      "psychosis"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38173121/",
+    "locator": "Wright et coll., Psychol Med, 2024",
+    "pages": [
+      "fiches/emdr"
+    ],
+    "population": "346 participants dans 8 essais contrôlés randomisés (7 essais éligibles sur 15 sans données individuelles)",
+    "intervention": "EMDR",
+    "comparator": "Autres psychothérapies (TCC centrée sur le trauma, relaxation, EFT)",
+    "outcome": "Sévérité du TSPT, réponse, rémission et taux d'abandon",
+    "duration": "Méta-analyse sur données individuelles",
+    "result": "Aucune différence significative entre l'EMDR et les autres psychothérapies comparées sur la sévérité (β = -0,24), la réponse (β = 0,86), la rémission (β = 1,05) ou l'abandon (β = -0,25).",
+    "limitations": "7 essais éligibles sur 15 n'ont pu fournir leurs données individuelles.",
+    "values": [
+      "8",
+      "346",
+      "7",
+      "15",
+      "-0.24",
+      "0.86",
+      "1.05",
+      "-0.25"
+    ],
+    "fr": [
+      "Wright",
+      "aucune différence significative"
+    ],
+    "en": [
+      "Wright",
+      "no statistically significant difference"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41077057/",
+    "locator": "Thakur et coll., Lancet Gastroenterol Hepatol, 2025",
+    "pages": [
+      "fiches/hypnotherapie"
+    ],
+    "population": "1 507 participants atteints de syndrome de l'intestin irritable dans 12 essais",
+    "intervention": "Hypnothérapie dirigée sur l'intestin",
+    "comparator": "Liste d'attente",
+    "outcome": "Risque de rester sans amélioration globale à la première évaluation post-traitement",
+    "duration": "Première évaluation après traitement",
+    "result": "Risque relatif de non-amélioration plus faible face à une liste d'attente (RR = 0,79, IC 95 % 0,66 à 0,95), avec une certitude faible à très faible.",
+    "limitations": "Comparateur en liste d'attente n'isolant pas le temps d'attention thérapeutique ; certitude faible à très faible.",
+    "values": [
+      "0.79",
+      "0.66",
+      "0.95",
+      "12",
+      "1507"
+    ],
+    "fr": [
+      "Thakur",
+      "liste d’attente",
+      "faible à très faible"
+    ],
+    "en": [
+      "Thakur",
+      "waiting list",
+      "low to very low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35170724/",
+    "locator": "Delestre et coll. (HYPNODIET), Am J Clin Nutr, 2022 (et erratum PMID 36200569)",
+    "pages": [
+      "fiches/hypnotherapie"
+    ],
+    "population": "82 adultes présentant une obésité et une forte impulsivité alimentaire (80 inclus dans l'analyse)",
+    "intervention": "Éducation nutritionnelle plus 8 séances d'hypnose ericksonienne",
+    "comparator": "Éducation nutritionnelle seule (sans temps de contact équivalent)",
+    "outcome": "Différence de poids entre les groupes à 8 mois",
+    "duration": "Suivi de 8 mois",
+    "result": "Différence de poids de 1,8 kg à huit mois non statistiquement significative (IC 95 % -0,1 à 3,7 kg, p = 0,052).",
+    "limitations": "Absence de temps d'attention équivalent dans le groupe témoin, protocole enregistré rétrospectivement (NCT02292108, +72 j) et erratum publié (PMID 36200569).",
+    "values": [
+      "82",
+      "80",
+      "1.8",
+      "-0.1",
+      "3.7",
+      "0.052"
+    ],
+    "fr": [
+      "HYPNODIET",
+      "poids",
+      "statistiquement significative"
+    ],
+    "en": [
+      "HYPNODIET",
+      "weight",
+      "statistically significant"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+    "locator": "Goyal et coll., JAMA Intern Med, 2014, résumé",
+    "pages": [
+      "fiches/meditation"
+    ],
+    "population": "3 515 participants dans 47 essais contrôlés randomisés avec comparateurs actifs",
+    "intervention": "Programmes structurés de méditation",
+    "comparator": "Interventions actives (exercice physique, médicaments, thérapies comportementales)",
+    "outcome": "Anxiété, dépression et douleur",
+    "duration": "8 semaines et 3 à 6 mois",
+    "result": "Effets faibles à modérés sur l'anxiété (0,38 à 8 semaines ; 0,22 à 3–6 mois), la dépression (0,30 puis 0,23) et la douleur (0,33), sans aucune supériorité sur les interventions actives.",
+    "limitations": "Aucune preuve de supériorité sur les traitements actifs ; preuves nulles ou insuffisantes sur le sommeil, l'attention, le poids ou l'humeur positive.",
+    "values": [
+      "47",
+      "3515",
+      "0.38",
+      "0.22",
+      "0.30",
+      "0.23",
+      "0.33"
+    ],
+    "fr": [
+      "Goyal",
+      "aucune supériorité"
+    ],
+    "en": [
+      "Goyal",
+      "no evidence of superiority"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27119968/",
+    "locator": "Kuyken et coll., JAMA Psychiatry, 2016",
+    "pages": [
+      "fiches/meditation"
+    ],
+    "population": "1 258 patients dans 9 essais randomisés de thérapie cognitive basée sur la pleine conscience (MBCT)",
+    "intervention": "MBCT",
+    "comparator": "Soins usuels, antidépresseurs d'entretien ou contrôle psychologique actif (1 seul essai)",
+    "outcome": "Risque de rechute dépressive à 60 semaines",
+    "duration": "60 semaines",
+    "result": "Réduction du risque de rechute face aux soins sans MBCT (HR = 0,69, IC 95 % 0,58 à 0,82) et écart modeste face à l'ensemble des comparateurs actifs (HR = 0,79, IC 95 % 0,64 à 0,97 ; HR = 0,77 vs antidépresseurs).",
+    "limitations": "1 seul essai sur 9 comportait un contrôle psychologique actif sans méditation, 2 sans évaluateurs aveugles, asymétrie du funnel plot et 16 auteurs sur 18 investigateurs d'essais inclus.",
+    "values": [
+      "9",
+      "1258",
+      "60",
+      "0.69",
+      "0.58",
+      "0.82",
+      "0.79",
+      "0.64",
+      "0.97",
+      "0.77",
+      "16",
+      "18"
+    ],
+    "fr": [
+      "Kuyken",
+      "allégeance"
+    ],
+    "en": [
+      "Kuyken",
+      "allegiance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35820992/",
+    "locator": "Kuyken et coll. (essai MYRIAD), Evid Based Ment Health, 2022",
+    "pages": [
+      "fiches/meditation"
+    ],
+    "population": "8 376 adolescents âgés de 11 à 14 ans dans 84 établissements scolaires britanniques",
+    "intervention": "Programme scolaire universel de pleine conscience",
+    "comparator": "Enseignement socio-émotionnel usuel des établissements",
+    "outcome": "Risque de dépression, fonctionnement socio-émotionnel et bien-être",
+    "duration": "Suivi à 1 an",
+    "result": "Aucun bénéfice à un an sur le risque de dépression (SMD = 0,005), le fonctionnement socio-émotionnel (SMD = 0,02) ni le bien-être (SMD = 0,02).",
+    "limitations": "Programme universel universellement dispensé par les enseignants des écoles participantes.",
+    "values": [
+      "84",
+      "8376",
+      "11",
+      "14",
+      "0.005",
+      "0.02"
+    ],
+    "fr": [
+      "MYRIAD",
+      "aucune amélioration|aucun bénéfice"
+    ],
+    "en": [
+      "MYRIAD",
+      "no benefit"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36350591/",
+    "locator": "Hoge et coll. (essai TAME), JAMA Psychiatry, 2023",
+    "pages": [
+      "fiches/meditation"
+    ],
+    "population": "208 adultes inclus dans l'analyse principale pour troubles anxieux diagnostiqués",
+    "intervention": "Programme MBSR (Mindfulness-Based Stress Reduction)",
+    "comparator": "Escitalopram",
+    "outcome": "Écart d'amélioration sur l'échelle CGI-S (marge de non-infériorité -0,495)",
+    "duration": "8 semaines",
+    "result": "Écart CGI-S de -0,07 point (IC 95 % -0,38 à 0,23), borne basse supérieure au seuil de -0,495 (critère de non-infériorité satisfait).",
+    "limitations": "Ne démontre ni supériorité ni équivalence générale de toute méditation à un médicament et ne justifie pas un arrêt de traitement.",
+    "values": [
+      "208",
+      "-0.07",
+      "-0.38",
+      "0.23",
+      "-0.495"
+    ],
+    "fr": [
+      "TAME",
+      "escitalopram",
+      "non-infériorité"
+    ],
+    "en": [
+      "TAME",
+      "escitalopram",
+      "noninferiority"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35820989/",
+    "locator": "Dunning et coll., Evid Based Ment Health, 2022",
+    "pages": [
+      "fiches/meditation"
+    ],
+    "population": "20 138 enfants et adolescents dans 66 essais contrôlés randomisés en milieu scolaire",
+    "intervention": "Interventions basées sur la pleine conscience à l'école",
+    "comparator": "Contrôles actifs",
+    "outcome": "Anxiété/stress et pleine conscience immédiatement et au suivi",
+    "duration": "Post-intervention et suivi",
+    "result": "Effets immédiats très faibles face aux contrôles actifs sur l'anxiété/stress (d = 0,11) et la pleine conscience (d = 0,24), sans effet positif maintenu au suivi.",
+    "limitations": "Qualité globale faible ; écart interne de 30 participants dans l'article original entre le résumé (20 138) et un encadré (20 168).",
+    "values": [
+      "66",
+      "20138",
+      "0.11",
+      "0.24"
+    ],
+    "fr": [
+      "Dunning",
+      "qualité globale faible"
+    ],
+    "en": [
+      "Dunning",
+      "overall low study quality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3147081/",
+    "locator": "Knipschild, BMJ, 1988",
+    "pages": [
+      "fiches/iridologie"
+    ],
+    "population": "39 patients atteints de pathologie vésiculaire confirmée (lithiase) et 39 témoins sains appariés",
+    "intervention": "Évaluation en aveugle de diapositives de l'iris droit par cinq iridologues néerlandais",
+    "comparator": "Diagnostic de référence (lithiase biliaire confirmée vs témoins sains)",
+    "outcome": "Exactitude diagnostique et concordance inter-observateurs",
+    "duration": "Évaluation diagnostique transversale en aveugle",
+    "result": "Aucun des cinq iridologues n'a fait mieux que le tirage au sort, et l'accord entre leurs diagnostics respectifs était presque inexistant.",
+    "limitations": "Effectif de 39 paires et évaluation sur diapositives standardisées.",
+    "values": [
+      "39"
+    ],
+    "fr": [
+      "Knipschild",
+      "tirage au sort"
+    ],
+    "en": [
+      "Knipschild",
+      "random chance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15992238/",
+    "locator": "Münstedt et coll., J Altern Complement Med, 2005, résumé",
+    "pages": [
+      "fiches/iridologie"
+    ],
+    "population": "110 personnes examinées en aveugle (68 cancers confirmés et 42 témoins)",
+    "intervention": "Examen iridologique par un praticien expérimenté en aveugle du diagnostic",
+    "comparator": "Statut cancéreux confirmé vs témoins",
+    "outcome": "Sensibilité diagnostique",
+    "duration": "Évaluation transversale",
+    "result": "3 diagnostics exacts sur 68 cancers (sensibilité de 4 %).",
+    "limitations": "Estimation portant sur un seul praticien dans ce protocole.",
+    "values": [
+      "110",
+      "68",
+      "42",
+      "3",
+      "4"
+    ],
+    "fr": [
+      "Münstedt",
+      "sensibilité"
+    ],
+    "en": [
+      "Münstedt",
+      "sensitivity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33528854/",
+    "locator": "Konkolÿ Thege et coll., Fam Process, 2021",
+    "pages": [
+      "fiches/therapie-transgenerationnelle"
+    ],
+    "population": "568 participants dans 12 études (10 échantillons indépendants) issues de 4 197 notices criblées",
+    "intervention": "Thérapie par constellations familiales",
+    "comparator": "Listes d'attente ou comparateurs propres à chaque étude",
+    "outcome": "Psychopathologie générale (5 études) et effets négatifs (7 études)",
+    "duration": "Revue systématique",
+    "result": "Effet statistique moyen exploratoire sur 5 études (Hedges' g = 0,531, IC 95 % 0,387 à 0,676), mais quantité et qualité globales des preuves jugées faibles et 5 à 8 % d'effets négatifs mineurs à modérés dans 4 des 7 études les recherchant.",
+    "limitations": "Qualité globale faible, majorité d'études sans aveugle ni contrôle actif équivalent et recouvrement partiel avec l'actualisation allemande de 2021.",
+    "values": [
+      "4197",
+      "12",
+      "10",
+      "568",
+      "5",
+      "0.531",
+      "0.387",
+      "0.676",
+      "4",
+      "7",
+      "8"
+    ],
+    "fr": [
+      "Konkolÿ Thege",
+      "faibles"
+    ],
+    "en": [
+      "Konkolÿ Thege",
+      "low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42052946/",
+    "locator": "Moreau et coll. (essai SOPHROCARE NCT03999320), Eur J Cardiovasc Nurs, 2026, résumé",
+    "pages": [
+      "fiches/sophrologie"
+    ],
+    "population": "200 patients âgés de 13 à 25 ans atteints de cardiopathie congénitale",
+    "intervention": "8 séances de sophrologie à distance",
+    "comparator": "Soins usuels sans comparateur actif équivalent",
+    "outcome": "Critère principal VO2max à 12 mois",
+    "duration": "12 mois",
+    "result": "Critère principal négatif à 12 mois : aucune différence sur la VO2max (-0,11, IC 95 % -2,02 à 1,79, p = 0,91).",
+    "limitations": "Le sous-score psychologique SF-36 exploratoire mis en avant dans le sous-groupe 18–25 ans ne figure pas parmi les critères secondaires pré-enregistrés sur NCT03999320 (PedsQL et Ricci and Gagnon uniquement).",
+    "values": [
+      "200",
+      "13",
+      "25",
+      "12",
+      "-0.11",
+      "-2.02",
+      "1.79",
+      "0.91"
+    ],
+    "fr": [
+      "SOPHROCARE",
+      "critère principal",
+      "négatif"
+    ],
+    "en": [
+      "SOPHROCARE",
+      "primary endpoint",
+      "negative"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31103124/",
+    "locator": "Silva et coll., J Bodyw Mov Ther, 2019, résumé",
+    "pages": [
+      "fiches/sophrologie"
+    ],
+    "population": "60 femmes atteintes de fibromyalgie",
+    "intervention": "Sophrologie",
+    "comparator": "Entraînement physique en résistance",
+    "outcome": "Test de marche de 6 minutes, capacité fonctionnelle SF-36 et douleur",
+    "duration": "12 semaines",
+    "result": "L'entraînement en résistance surpasse significativement la sophrologie entre groupes sur le test de marche de 6 minutes et la capacité fonctionnelle SF-36 (p < 0,05), sans différence entre groupes sur la douleur (la force musculaire n'évoluant qu'en intra-groupe).",
+    "limitations": "Texte intégral sous restriction éditeur TDM ; résultats fondés sur le résumé PubMed.",
+    "values": [
+      "60",
+      "12",
+      "6",
+      "0.05"
+    ],
+    "fr": [
+      "Silva",
+      "test de marche",
+      "capacité fonctionnelle"
+    ],
+    "en": [
+      "Silva",
+      "walk test",
+      "functional capacity"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24371246/",
+    "locator": "Hilt et coll., J Clin Microbiol, 2014 (PMC3957746)",
+    "pages": [
+      "fiches/urinotherapie"
+    ],
+    "population": "65 prélèvements urinaires issus de 41 patientes atteintes d'hyperactivité vésicale et 24 témoins",
+    "intervention": "Culture microbiologique élargie (EQUC)",
+    "comparator": "Culture hospitalière standard (seuil < 10³ UFC/mL)",
+    "outcome": "Proportion de prélèvements contenant des bactéries vivantes cultivables malgré un rendu standard négatif",
+    "duration": "Analyse microbiologique transversale",
+    "result": "80 % (52/65) des prélèvements contiennent des bactéries vivantes cultivables par EQUC, et 92 % des prélèvements positifs à l'EQUC (48/52, soit 74 % des 65 prélèvements au total) étaient rendus négatifs (« stériles ») par la culture hospitalière de routine.",
+    "limitations": "Démontre la non-stérilité de l'urine vésicale, sans test clinique sur l'urinothérapie.",
+    "values": [
+      "65",
+      "41",
+      "24",
+      "80",
+      "52",
+      "92",
+      "48",
+      "74"
+    ],
+    "fr": [
+      "Hilt",
+      "positifs à l'EQUC",
+      "stériles"
+    ],
+    "en": [
+      "Hilt",
+      "EQUC-positive",
+      "sterile"
     ]
   }
 ]

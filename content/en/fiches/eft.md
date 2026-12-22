@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Dismantling trials and independent reanalyses refute specific efficacy for acupoint tapping, as observed gains stem from embedded CBT ingredients. Neither NICE nor VA/DoD guidelines recommend EFT for routine clinical care."
 claimReviewed: "Tapping on acupoints in Emotional Freedom Techniques (EFT) is a validated specific therapeutic mechanism for PTSD, anxiety, and somatic conditions."
 evidenceReason: "Dismantling trials and independent reanalyses show no specific efficacy for acupoint tapping; NICE (NG116/6) and VA/DoD (2023) do not recommend EFT as routine care."
-updated: "2026-12-21"
+updated: "2026-12-22"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 46
@@ -22,7 +22,7 @@ In the Cognidamesh-NFM framework, Emotional Freedom Techniques (EFT, often group
 |---|---|---|
 | Specificity of tapping "acupoints" or energy meridians | Scientifically refuted or major hazard | Tapping meridians, sham points, or a doll produces equivalent effects (`Waite & Holder 2003`); independent reanalysis of `Church 2018` after erratum (`PMID 32740560`) shows no superiority at post-treatment (`d = -0.38`, `p = 0.12`). |
 | Post-traumatic stress disorder (PTSD) — full protocol | No evidence of specific efficacy | Not recommended for routine care by `NICE NG116` (research recommendation `NG116/6` only) or `VA/DoD 2023` (*Neither for nor against*); positive meta-analyses rely on self-report scales, omit trials, and show strong allegiance conflicts (`PMID 38464621`). |
-| Anxiety disorders — full protocol | No evidence of specific efficacy | Across `7` RCTs (`n = 506`, `PMID 40941532`), EFT outperformed no treatment in `6` studies but showed no significant difference compared with cognitive-behavioral therapy (CBT). |
+| Anxiety disorders — full protocol | No evidence of specific efficacy | Across `7` RCTs (`506` analyzed participants out of `550` randomized, `PMID 40941532`), EFT outperformed no treatment in `6` studies but showed no significant difference compared with cognitive-behavioral therapy (CBT). |
 | Somatic conditions (autoimmune disorders, cancer, endocrine disease) | Scientifically refuted or major hazard | Zero supporting clinical trials; unsupported biological extrapolations (`PMID 36438382`, `PMID 31326369`). |
 
 > **Informational reference only:** this sheet summarizes clinical practice guidelines and critical research on EFT. It is not medical advice or a substitute for clinical care. For PTSD or severe anxiety disorders, seek qualified clinicians offering first-line evidence-based therapies (trauma-focused CBT, EMDR). See the [Cognidamesh-NFM methodology](/en/methodologie/).
@@ -59,7 +59,7 @@ In 2018, a meta-analysis by **Church, Stapleton, Yang, and Gallo (2018)** (`PMID
 
 Earlier critical reviews by **McCaslin (2009)** (`PMID 22122622`) and **Pignotti and Thyer (2009)** (`PMID 22122623`) already flagged omitted negative studies and undisclosed commercial conflicts in energy psychology reviews. More recently:
 
-- For anxiety disorders, a systematic review by **Choi, Sung, and Lee (2025)** (`PMID 40941532`) examining `7` parallel-group RCTs (`506` participants, `1` to `56` sessions) found EFT outperformed no treatment in `6` trials, yet showed no significant difference versus CBT, with bias concerns tied to self-report scales and lack of blinding. Similarly, **Clond (2016)** (`PMID 26894319`) noted scant head-to-head comparisons with standard therapies.
+- For anxiety disorders, a systematic review by **Choi, Sung, and Lee (2025)** (`PMID 40941532`) examining `7` parallel-group RCTs (`506` analyzed participants out of `550` randomized, `1` to `56` sessions) found EFT outperformed no treatment in `6` trials, yet showed no significant difference versus CBT, with bias concerns tied to self-report scales and lack of blinding. Similarly, **Clond (2016)** (`PMID 26894319`) noted scant head-to-head comparisons with standard therapies.
 - For PTSD, recent meta-analyses such as **Stapleton et al. (2023)** (`PMID 37637920`), **Church et al. (2022)** (`PMID 36438382`), and **Chen et al. (2025)** (`PMID 40301160`) report large effect sizes against waitlists, but the first two disclose author income from EFT trainings and books (and in `PMID 36438382`, a peer reviewer shared an institutional affiliation with two authors). In an independent commentary, **Pfund, Boness, and Tolin (2024)** (`PMID 38464621`) showed that `5` of the `6` studies in **Stapleton et al. (2023)** had already appeared in **Sebastian and Nelms (2017)** (`PMID 27889444`), `2` relevant RCTs were omitted, and every included trial relied solely on self-report questionnaires rather than standardized clinical diagnostic interviews.
 
 ### Epistemic status

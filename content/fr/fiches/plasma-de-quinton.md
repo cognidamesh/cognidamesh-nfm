@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ne jamais injecter une ampoule buvable d’eau de mer. Aucun effet de régénération démontré. Les lavages nasaux ont un usage local et les ampoules ne remplacent pas une solution de réhydratation orale pour nourrisson."
 claimReviewed: "Les ampoules buvables de plasma de Quinton peuvent être injectées pour régénérer les disques intervertébraux."
 evidenceReason: "Les ampoules buvables ne doivent pas être injectées. Aucun effet régénérateur démontré sur les disques."
-updated: "2026-12-16"
+updated: "2026-12-22"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 18
@@ -48,7 +48,7 @@ Certaines pratiques comme l'[hydrotomie percutanée](/fr/fiches/hydrotomie-percu
 
 Les études sur l’ingestion d’un produit sportif et les essais de lavage nasal évaluent des effets différents.
 
-- **Voie orale.** Dans l’essai randomisé croisé de González Acevedo et coll. (2022), 15 triathlètes masculins ont participé aux épreuves avec une boisson à base d’eau de mer (Totum SPORT) et avec un placebo salin. Seuls 10 d’entre eux ont également réalisé l’épreuve à l’eau du robinet (méthodes et tableau 1). Le fabricant Quinton a financé l’étude. Les chercheurs ont mesuré des biomarqueurs, dont l’interleukine-6 et l’apéline. L’étude n’évalue ni la guérison d’une maladie ni l’usage injectable.
+- **Voie orale.** Dans l’essai randomisé croisé de González Acevedo et coll. (2022), 15 triathlètes masculins ont participé aux épreuves avec une boisson à base d’eau de mer (Totum SPORT) et avec un placebo salin. Seuls 10 d’entre eux ont également réalisé l’épreuve à l’eau du robinet (méthodes et tableau 1). Le fabricant Quinton a financé l’étude. La boisson d’eau de mer n’a pas exercé d’effet ergogénique et n’a pas entraîné de différence significative par rapport au placebo sur 11 autres biomarqueurs mesurés (*fractalkine*, *IL-15*, *EPO*, *ostéonectine*, *myostatine*, *oncostatine*, *irisine*, *FSTL1*, *ostéocrine*, *BDNF* et *FGF-21*), malgré des variations de l’interleukine-6 et de l’apéline (le tableau 2 de l’article présente en outre des anomalies tabulaires internes, avec répétition de valeurs identiques moyenne ± écart-type entre colonnes distinctes et un décalage de données entre le résumé et le tableau). L’étude n’évalue ni la guérison d’une maladie ni l’usage injectable.
 - **Lavage nasal.** La revue systématique de Chitsuthipakorn et coll. (2022) distingue les dispositifs, les volumes, la concentration en sel et les indications. Les trois revues Cochrane suivantes apportent un éclairage documentaire.
   - **Rhinosinusite chronique.** Parmi les deux essais de Chong et coll. (2016, 116 adultes), un essai de 76 adultes a comparé un lavage à grand volume (150 mL, solution hypertonique à 2 %) aux soins habituels. La qualité de vie pourrait s’améliorer (certitude faible à trois mois, très faible à six mois). Dans le groupe lavage, 23 % ont signalé des effets indésirables, dont des saignements de nez. Le groupe témoin n’a pas fait l’objet du même recueil.
   - **Rhinite allergique.** Head et coll. (2018, 14 études, 747 participants) rapportent une réduction possible de la sévérité des symptômes par rapport à l’absence de lavage. La différence moyenne standardisée était de −1,32 jusqu’à quatre semaines (6 études, 407 participants) et de −1,44 entre quatre semaines et trois mois (5 études, 167 participants). La certitude est faible pour ces deux estimations.

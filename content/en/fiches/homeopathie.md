@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
 claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
 evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
-updated: "2026-12-15"
+updated: "2026-12-22"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -43,7 +43,7 @@ In chemistry and physics, a 12 CH dilution equals a factor of 10⁻²⁴, crossi
 
 In the late 1980s, proponents put forward the "memory of water" hypothesis to explain how pure solvent could retain biological activity. As early as 1988, a blinded methodological investigation published in *Nature* (Maddox, Randi & Stewart, 1988) showed that the initial findings vanished once sample coding prevented observation and sampling biases. A subsequent independent replication in *Nature* (Hirst et al., 1993) found no triggering of human basophil degranulation across extreme anti-IgE dilutions (`10⁻²` to `10⁻¹²⁰`), refuting any periodic signal or lasting water imprint. In physics and chemistry, liquid water reorganizes its hydrogen-bond network on a picosecond timescale, ruling out any stable structural memory—especially once evaporated onto dry sugar pellets.
 
-Regulatory law explains why these preparations still sit on pharmacy shelves. In the European Union, [Directive 2001/83/EC (Article 14)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083) creates a simplified registration route for homeopathic products carrying no approved therapeutic indication. Manufacturers are exempt from clinical efficacy trials so long as the dilution guarantees safety (no more than 1 part per 10,000 of the mother tincture).
+Regulatory law explains why these preparations still sit on pharmacy shelves. In the European Union, [Directive 2001/83/EC (Article 14)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0083) creates a simplified registration route for homeopathic products carrying no approved therapeutic indication. Manufacturers are exempt from clinical efficacy trials so long as the dilution guarantees safety (no more than 1 part per 10,000 of the mother tincture).
 
 In France, the Haute Autorité de Santé (HAS) reviewed homeopathic medicines in June 2019 and found insufficient clinical benefit to justify public reimbursement. Following French decrees 2019-904 and 2019-905, national health insurance stopped covering them on 1 January 2021.
 
