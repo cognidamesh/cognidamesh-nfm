@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The level 4 rating reflects the risk of strangulation or choking from amber necklaces in infants, with no established pain relief. In adults, rose quartz showed no advantage over an imitation for anxiety."
 claimReviewed: "Amber necklaces safely relieve teething pain in infants."
 evidenceReason: "Amber necklaces pose a strangulation hazard for infants without proven pain relief."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 14
@@ -86,6 +86,8 @@ Touching a familiar object, focused attention and a relaxing ritual may contribu
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Christopher French, The Skeptic** · EN — [The author discusses two experiments unpublished in journals](https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Crystal Healing](https://sciencebasedmedicine.org/crystal-healing/) (18 September 2019; commentary on the commercial resurgence of crystal healing, sympathetic magic by stone color, and the absence of physical or clinical plausibility).
+- **Joe Schwarcz, McGill OSS** · EN — [A Tryst with Amethyst](https://www.mcgill.ca/oss/article/history-general-science/tryst-amethyst) (23 February 2021; chemistry and history explainer tracing amethyst quartz from ancient intoxication myths to modern "metaphysical" jewelry and unsubstantiated EMF-shielding pendants).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Position paper (FR)](https://nofakemed.fr/argumentaire-lithotherapie/).
 
 #### Background and personal accounts

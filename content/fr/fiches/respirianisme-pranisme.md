@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Prétendre vivre d'air et de lumière sans boire ni manger contredit la physiologie humaine et engage le pronostic vital à court terme (sept décès signalés à l'étranger par la MIVILUDES). Le sungazing cause des brûlures maculaires parfois irréversibles."
 claimReviewed: "Le respirianisme (pranisme ou inédie) permettrait de vivre durablement sans boire ni manger grâce à l'air et à la lumière, et le sungazing renforcerait la santé par l'observation directe du Soleil."
 evidenceReason: "Aucune étude rigoureuse ne confirme l'inédie, et la privation prolongée d'eau et de nutriments engage le pronostic vital à court terme (plusieurs décès recensés à l'étranger par la MIVILUDES) ; le sungazing expose à une maculopathie solaire avec scotome central parfois définitif."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 58
@@ -110,7 +110,10 @@ Signaux d'alerte à repérer :
 - **UNADFI** · FR — [Que sait-on de ? Le respirianisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/que-sait-on-de-le-respirianisme/) (historique de la mouvance et mécanismes d'emprise).
 - **UNADFI** · FR — [Le pranisme attire de plus en plus d'adeptes](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-pranisme-attire-de-plus-en-plus-dadeptes/) (évolution récente des discours et stages en France).
 - **UNADFI** · FR — [Le respirianisme, une pratique responsable de décès](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-respirianisme-une-pratique-responsable-de-deces/) (synthèse sur les décès documentés à l'étranger).
+- **Massimo Polidoro, *Skeptical Inquirer*** · EN — [Living on Air? The Crazy Ideas and Consequences of Breatharians](https://skepticalinquirer.org/2020/01/living-on-air-the-crazy-ideas-and-consequences-of-breatharians/) (Vol. 44, n° 1, 2 janvier 2020 ; synthèse physiologique concise sur l'impossibilité de vivre sans eau ni nourriture, évoquant des décès par malnutrition liés au respirianisme).
+- **Alice Howarth, *The Skeptic*** · EN — [Sungazing, or staring directly at the sun, is definitely not good for your health](https://www.skeptic.org.uk/2025/09/sungazing-or-staring-directly-at-the-sun-is-definitely-not-good-for-your-health/) (3 septembre 2025 ; distingue l'exposition normale à la lumière du jour du regard direct vers le soleil, exposant les risques de rétinopathie solaire).
 
 #### Contexte et témoignages
 
 - **Méta de Choc** · FR — [Yoga, super-pouvoirs et secte sexuelle](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (témoignage analytique détaillant la dérive vers le *sungazing*, le pranisme et le jeûne sec).
+- **David Weinberg, *The Skeptic*** · EN — [Eat the Sun: an ophthalmologist’s review of a documentary on sun-gazing](https://www.skeptic.org.uk/2022/11/eat-the-sun-an-ophthalmologists-review-of-a-documentary-on-sun-gazing/) (14 novembre 2022 ; critique par un professeur d'ophtalmologie d'un documentaire consacré au sungazing et aux risques de lésions rétiniennes permanentes).

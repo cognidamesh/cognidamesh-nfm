@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Claiming humans can survive on air and light without food or water contradicts basic human physiology and poses an immediate fatal risk (seven deaths abroad reported by MIVILUDES). Sungazing causes potentially permanent solar maculopathy."
 claimReviewed: "Breatharianism (pranic nourishment or inedia) allegedly allows humans to live sustainably without food or water on air and light alone, while sungazing supposedly promotes health through direct sun viewing."
 evidenceReason: "No rigorous study confirms inedia, and prolonged deprivation of water and nutrients is rapidly life-threatening (with multiple deaths abroad reported by MIVILUDES); direct sungazing causes photochemical solar retinopathy with potentially permanent central scotoma."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 58
@@ -110,7 +110,10 @@ Warning signs to watch for:
 - **UNADFI** · FR — [Que sait-on de ? Le respirianisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/que-sait-on-de-le-respirianisme/) (movement background and coercive mechanisms).
 - **UNADFI** · FR — [Le pranisme attire de plus en plus d'adeptes](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-pranisme-attire-de-plus-en-plus-dadeptes/) (recent retreat and recruitment trends in France).
 - **UNADFI** · FR — [Le respirianisme, une pratique responsable de décès](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-respirianisme-une-pratique-responsable-de-deces/) (summary of documented fatalities abroad).
+- **Massimo Polidoro, *Skeptical Inquirer*** · EN — [Living on Air? The Crazy Ideas and Consequences of Breatharians](https://skepticalinquirer.org/2020/01/living-on-air-the-crazy-ideas-and-consequences-of-breatharians/) (Vol. 44, No. 1, 2 January 2020; concise physiological explainer on the impossibility of living without food or water, referencing fatal malnutrition cases linked to breatharianism).
+- **Alice Howarth, *The Skeptic*** · EN — [Sungazing, or staring directly at the sun, is definitely not good for your health](https://www.skeptic.org.uk/2025/09/sungazing-or-staring-directly-at-the-sun-is-definitely-not-good-for-your-health/) (3 September 2025; distinguishes normal circadian daylight exposure from hazardous direct sun gazing, explaining the risks of solar retinopathy).
 
 #### Background and personal accounts
 
 - **Méta de Choc** · FR — [Yoga, super-pouvoirs et secte sexuelle](https://metadechoc.fr/podcast/yoga-super-pouvoirs-et-secte-sexuelle/) (analytical firsthand account tracing progression into sungazing, pranic claims, and dry fasting).
+- **David Weinberg, *The Skeptic*** · EN — [Eat the Sun: an ophthalmologist’s review of a documentary on sun-gazing](https://www.skeptic.org.uk/2022/11/eat-the-sun-an-ophthalmologists-review-of-a-documentary-on-sun-gazing/) (14 November 2022; critical review by an ophthalmology professor of a documentary featuring sun-gazing claims and permanent retinal damage risks).

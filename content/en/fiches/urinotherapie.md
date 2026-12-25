@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated therapeutic benefit. Eye complications and a case of severe metabolic imbalance have been reported. Their frequency is unknown."
 claimReviewed: "Drinking urine or applying it to a wound or eye treats disease."
 evidenceReason: "No established treatment benefit. Eye injuries and metabolic complications have been reported."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -96,6 +96,7 @@ Pressure to abandon medical follow-up or become isolated from family and friends
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Poison Control** · EN — [Accidental exposure, wounds and contact with the eye](https://www.poison.org/articles/urine).
+- **Science Feedback** · EN — [Social media claims of urine therapy benefits not backed by scientific evidence](https://science.feedback.org/review/social-media-claims-urine-therapy-benefits-not-backed-scientific-evidence/) (7 June 2025; fact-check rated "Unsupported" reviewing viral urine-therapy claims and explaining microbial and waste-product risks).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/urinotherapie/).
 
 #### Background and personal accounts

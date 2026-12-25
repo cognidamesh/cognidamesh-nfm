@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Les irrigations du côlon vendues pour la « détox » n’ont pas de bénéfice démontré et peuvent entraîner des complications graves. Certaines irrigations médicales répondent à des indications précises."
 claimReviewed: "Les irrigations du côlon vendues pour la détoxification éliminent des toxines et améliorent la santé générale sans danger."
 evidenceReason: "La détoxification n’est pas démontrée. Des infections et perforations sont documentées."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 9
@@ -91,4 +91,6 @@ Signaux d'alerte :
 
 - **CORTECS** · FR — [Décrypter une publicité pour la colothérapie](https://cortecs.org/superieur/exercice-decryptage-de-la-colotherapie-la-nouvelle-therapie-qui-stoppe-plus-de-114-maladies-en-detoxifiant-votre-colon/).
 - **Ada McVean, McGill** · EN — [Le côlon a-t-il besoin d’une détox ?](https://www.mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning).
+- **Cleveland Clinic Health Essentials** · EN — [Why You Should Avoid Colon Cleansing](https://health.clevelandclinic.org/colon-cleansing-is-it-safe) (13 juin 2025 ; repères cliniques grand public distinguant la préparation digestive médicale de l'hydrothérapie commerciale du côlon et détaillant les risques de perforation et de déséquilibre électrolytique).
+- **NCAHF via *Quackwatch*** · EN — [NCAHF Position Paper on Colonic Irrigation](https://quackwatch.org/ncahf/pp/colonic/) (mise en ligne le 3 décembre 2020, texte de position ancien ; synthèse historique réfutant le concept d'« auto-intoxication » et rappelant les complications infectieuses et mécaniques documentées).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/hydrotherapie-du-colon/).

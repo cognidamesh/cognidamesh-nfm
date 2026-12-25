@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Des conseils de mode de vie peuvent être utiles. Les « cures alcalines » et le vitalisme restent sans justification clinique. Renoncer à un traitement efficace ou adopter un régime très restrictif peut être dangereux."
 claimReviewed: "Des cures alcalines naturopathiques corrigent une « acidose tissulaire » alimentaire et préviennent le cancer."
 evidenceReason: "Aucune prévention démontrée du cancer par cure alcaline. Les régimes restrictifs exposent à des carences."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 11
@@ -100,6 +100,8 @@ La naturopathie cumule des risques sur les quatre axes de vigilance clinique et 
 - **Inserm, Canal Détox** · FR — [Jeûne et cancer, quels protocoles ont été évalués ?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/).
 - **Julie Pacorel, AFP Factuel** · FR — [Enquête sur les promesses de guérison par le jeûne](https://factuel.afp.com/doc.afp.com.34HP8J9).
 - **AFP Factuel** · FR — [Régimes alcalins et cancer](https://factuel.afp.com/doc.afp.com.34NB77D).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Pushing Naturopathy in Canada](https://sciencebasedmedicine.org/pushing-naturopathy-in-canada/) (11 janvier 2023 ; analyse critique des campagnes promouvant les naturopathes en soins primaires, soulignant l'hétérogénéité des pratiques et les écarts avec la médecine fondée sur les preuves).
+- **Barry L. Beyerstein, *Quackwatch*** · EN — [Naturopathy: A Critical Analysis](https://quackwatch.org/naturopathy/general/beyerstein/) (12 mai 2004, texte d'archive ; distingue les conseils d'hygiène de vie courants du vitalisme et des modalités non validées intégrées aux cursus de naturopathie).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/naturopathie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
 
 #### Contexte et témoignages
@@ -117,3 +119,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 
 - Méta de Choc · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/).
 - CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
+
+**Récits et témoignages**
+
+- **Britt M. Hermes, *Skeptical Inquirer*** · EN — [Beware the Naturopathic Cancer Quack](https://skepticalinquirer.org/2020/03/beware-the-naturopathic-cancer-quack/) (Vol. 44, n° 2, 3 mars 2020 ; témoignage critique et enquête d'une ancienne naturopathe diplômée aux États-Unis sur les pratiques oncologiques non validées et les lacunes de formation).

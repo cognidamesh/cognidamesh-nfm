@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Biological inheritance of specific memories is unproven. Evidence on family constellations remains weak. False memories and family estrangement are concerns."
 claimReviewed: "Specific ancestral traumas are inherited as biological memories and can be identified through psychogenealogy."
 evidenceReason: "Transmission of specific memories is unproven. Suggestion can induce false memories."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 33
@@ -121,6 +121,8 @@ Warning signs to watch for:
 - **AFIS** · FR — [Review of Nicolas Gaillard’s book on apparent coincidences in dates](https://www.afis.org/Les-illusions-de-la-psychogenealogie).
 - **AFIS** · FR — [Epigenetics and psychogenealogy claims](https://www.afis.org/La-psychogenealogie-peut-elle-sortir-de-son-statut-de-pseudo-science-grace-a-l).
 - **Agence Science-Presse** · FR — [A 2015 media case study, the limits of an isolated result](https://www.sciencepresse.qc.ca/actualite/2015/09/17/trauma-transmis-genetiquement).
+- **Natália Pasternak & Carlos Orsi, *The Skeptic*** · EN — [Family Constellation: the pseudoscience retraumatising victims at the approval of Brazilian courts](https://www.skeptic.org.uk/2022/04/family-constellation-the-pseudoscience-retraumatising-victims-at-the-approval-of-brazilian-courts/) (8 April 2022, updated 7 March 2023; critique of Bert Hellinger's family constellations examining its doctrinal premises, pseudoscientific rhetoric, and institutional misuse in courts).
+- **Tara-Lyn Camilleri, *The Conversation*** · EN — [Trauma is carried in your DNA. But science reveals a more complicated story](https://theconversation.com/trauma-is-carried-in-your-dna-but-science-reveals-a-more-complicated-story-259057) (1 July 2025; explains why trauma effects are not hard-coded in DNA and contrasts claims of biological memory inheritance with phenotypic plasticity and caregiving environments).
 
 #### Background and personal accounts
 

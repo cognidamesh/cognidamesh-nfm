@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "NLP's core tenets (VAKOG sensory systems, eye-accessing cues, brain reprogramming) are experimentally refuted, and clinical reviews find insufficient evidence of specific efficacy. Misuse is reported in coaching and 'total biology' offshoots."
 claimReviewed: "Neuro-linguistic programming (NLP) relies on validated neuropsychological principles (VAKOG systems, eye-accessing cues) and constitutes an effective psychotherapy."
 evidenceReason: "Its core tenets (eye-accessing cues, sensory representational systems) are experimentally refuted, and systematic reviews find insufficient evidence of specific clinical efficacy."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 44
@@ -108,6 +108,8 @@ Warning signs to watch for:
 - **AFIS** · FR — [Programmation neuro-linguistique : des formations sur décalogue](https://www.afis.org/Programmation-neuro-linguistique-des-formations-sur-decalogue) (critique of the commercial NLP certification market).
 - **UNADFI** · FR — [Programmation Neurolinguistique](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/programmation-neurolinguistique/) (critical overview and warning signs around misuses).
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (context on brief personal-development approaches).
+- **Martin Parkinson, *The Skeptic*** · EN — [A Brief Introduction to NLP (Neuro Linguistic Programming)](https://www.skeptic.org.uk/2003/08/intro-to-nlp/) (Vol. 16, No. 3, 11 August 2003, updated 23 June 2021, archival review; critical breakdown of NLP's origins, preferred sensory representational systems, and eye-accessing cue claims).
+- **Adam R. Nicholls, *The Conversation*** · EN — [Five unscientific methods some sports coaches use](https://theconversation.com/five-unscientific-methods-some-sports-coaches-use-99422) (9 July 2018; summarizes the lack of convincing empirical evidence for NLP alongside learning styles and Brain Gym in coaching programs).
 
 #### Background and personal accounts
 

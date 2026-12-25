@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A massage can be relaxing. A small difference in anxiety has been reported compared with ordinary foot massage. Evidence does not validate the organ map or its use for diagnosis."
 claimReviewed: "Pressing specific reflex zones of the foot relieves pain more effectively than a comparable massage."
 evidenceReason: "Pain relief specific to reflex points remains unproven against comparable massage."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 31
@@ -118,3 +118,5 @@ Warning signs to watch for:
 
 - **Kathleen Couillard, Agence Science-Presse** · FR — [Why compare with massage? Active comparisons are lacking in oncology](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2025/01/15/demontre-efficacite-reflexologie-non).
 - **Jonathan Jarry, McGill** · EN — [What a control massage lets us test](https://www.mcgill.ca/oss/article/health-pseudoscience/reflexology-research-doesnt-put-its-best-foot-forward).
+- **Stephen Barrett, *Quackwatch*** · EN — [Reflexology: A Close Look](https://quackwatch.org/related/reflex/) (revised 28 March 2015; overview of zone-therapy claims, diagnostic chart studies, and the 2011 systematic review by Ernst et al.).
+- **Cancer Research UK** · EN — [Reflexology](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/reflexology) (last reviewed 17 June 2022; patient-facing summary stating that reflexology cannot prevent or cure disease and noting mixed, small-scale symptom trials).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune fiabilité diagnostique démontrée dans les affections étudiées. Un résultat rassurant à tort peut retarder la prise en charge médicale."
 claimReviewed: "Une carte de l’iris permet de dépister les cancers et les maladies rénales."
 evidenceReason: "Les tests en aveugle invalident le diagnostic par l’iris. Un résultat rassurant peut retarder le bilan."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -90,6 +90,8 @@ Le recours à un appareil optique haute définition, à un vocabulaire anatomiqu
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Comparer les cartes iriennes à l’anatomie](https://www.afis.org/Qu-est-ce-que-l-iridologie).
+- **Stephen Barrett, *Quackwatch*** · EN — [Iridology is Nonsense](https://quackwatch.org/related/iridology/) (1er décembre 2026, mis à jour le 2 décembre 2026 ; synthèse complète des allégations iridologiques et des études diagnostiques négatives, citant la revue de l'université Griffith de 2023 et un article ophtalmologique de 2026).
+- **C. Eugene Emery, Jr., *Quackwatch*** · EN — [Iridology: Do the Eyes Have It?](https://quackwatch.org/related/emery/) (20 août 2004, éd. orig. 1989, texte d'archive ; distingue les vrais signes oculaires comme la maladie de Wilson du diagnostic par cartographie irienne non validé, en citant les essais en aveugle classiques publiés dans *JAMA* et *BMJ*).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/iridologie/).
 
 #### Contexte et témoignages
@@ -99,3 +101,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Méthode et notes de lecture**
 
 - CORTECS · FR — [En pratique, la naturopathie, ça donne quoi ?](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/).
+
+**Récits et témoignages**
+
+- **Joshua David Mather, Sr., *Quackwatch*** · EN — [Confessions of a Former Iridologist](https://quackwatch.org/related/confessions/) (10 septembre 2004, témoignage d'archive ; récit d'un ancien iridologue certifié détaillant les formations suivies, les limites constatées et les raisons de son retrait de la pratique).

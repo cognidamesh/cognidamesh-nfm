@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distinct from licensed physiotherapy and academic movement science, applied or energetic kinesiology relies on manual muscle testing lacking diagnostic validity (Inserm 2017), while Brain Gym is an unsubstantiated educational neuromyth flagged by MIVILUDES and CNOMK."
 claimReviewed: "Applied and energetic kinesiology diagnoses diseases, allergies, or deficiencies through manual muscle testing, and educational kinesiology (Brain Gym) improves learning by integrating brain hemispheres."
 evidenceReason: "Diagnostic manual muscle testing performs no better than chance (Inserm 2017, Schwartz 2014, Lüdtke 2001), and Brain Gym is an unsubstantiated educational neuromyth, amid serious MIVILUDES and CNOMK warnings."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 47
@@ -125,6 +125,8 @@ Warning signs to watch for:
 - **UNADFI** · FR — [La kinésiologie décortiquée par l'Inserm](https://www.unadfi.org/non-classe/la-kinesiologie-decortiquee-par-l-inserm/) (accessible summary of the 2017 Inserm appraisal).
 - **CORTECS** · FR — [La Kinésiologie Appliquée à l'épreuve du CorteX](https://cortecs.org/science-croyances/la-kinesiologie-appliquee-a-lepreuve-du-cortex/) (experimental protocol and methodological critique of muscle testing).
 - **McGill Office for Science and Society (OSS)** · EN — [The Neuro Emotional Technique Is a Bizarre Hybrid of Chiropractic, Acupuncture, and Applied Kinesiology](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience/neuro-emotional-technique-bizarre-hybrid-chiropractic-acupuncture-and-applied-kinesiology) (clear distinction between academic kinesiology and applied kinesiology).
+- **Stephen Barrett, *Quackwatch*** · EN — [Applied Kinesiology: Muscle-Testing for “Allergies” and “Nutrient Deficiencies”](https://quackwatch.org/chiropractic/dd/ak/) (28 March 2003, archival review; detailed critique of George Goodheart's manual muscle testing, distinct from academic kinesiology).
+- **Matt Wall, *The Conversation*** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (26 August 2014; accessible overview of educational neuromyths, including *Brain Gym* and its commercial spin-offs).
 
 #### Background and personal accounts
 

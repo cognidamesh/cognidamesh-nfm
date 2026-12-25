@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Bee venom acupuncture (apipuncture) carries a documented life-threatening risk of fatal anaphylaxis and DIC without solid proof of specific efficacy. Honey has narrow uses and is strictly contraindicated under 12 months; royal jelly and propolis hold no approved health claims in Europe."
 claimReviewed: "Apitherapy and bee venom acupuncture (live bee stings or venom injections, propolis, royal jelly, bee pollen) effectively treat chronic pain, arthritis, infections, or autoimmune diseases."
 evidenceReason: "Bee venom acupuncture carries a documented life-threatening risk of fatal anaphylaxis and DIC without robust proof of specific efficacy; while medical-grade honey has narrow uses (selected wound dressings, acute cough in children over 1 year — strictly contraindicated under 12 months), curative claims for hive supplements or bee venom are unsubstantiated."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 60
@@ -119,3 +119,4 @@ Warning signs to watch for:
 - **VIDAL** · FR — [Propolis — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/propolis.html) (European regulatory status and sensitization risks).
 - **McGill OSS** · EN — [Real Gold or Fool's Gold: The Controversies of Bee Pollen](https://www.mcgill.ca/oss/article/critical-thinking-student-contributors-health-and-nutrition/real-gold-or-fools-gold-controversies-bee-pollen) (critical look at bee-pollen claims).
 - **McGill OSS** · EN — [A Bite into the Science of Venoms](https://www.mcgill.ca/oss/article/medical-history-did-you-know/bite-science-venoms) (scientific overview of venoms in medicine).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Bee Venom is Snake Oil](https://sciencebasedmedicine.org/bee-venom-is-snake-oil/) (25 April 2018; critical overview of bee venom acupuncture covering the 2018 death of a Spanish woman after bee venom acupuncture, the UK Food Standards Agency action on bee-venom honey, and the gap between preclinical findings and clinical evidence).

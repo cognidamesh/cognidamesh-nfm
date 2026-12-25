@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le gui ajouté aux soins usuels n’a pas prolongé la survie dans l’essai sur le cancer du pancréas avancé. Le danger tient au renoncement aux soins et aux flambées de rougeole observées dans certains groupes sous-vaccinés."
 claimReviewed: "Les injections de gui peuvent remplacer les traitements anticancéreux et prolonger la survie."
 evidenceReason: "Le gui ne justifie aucun remplacement des soins anticancéreux. Aucun gain de survie établi dans MISTRAL."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 16
@@ -92,6 +92,9 @@ Les résultats sur le gui concernent des extraits et des indications précises. 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **AFIS** · FR — [Principes de la médecine anthroposophique](https://www.afis.org/La-medecine-anthroposophique).
+- **Pablo Rougerie, *Science Feedback* (*Health Feedback*)** · EN — [Can mistletoe cure cancer?](https://science.feedback.org/can-mistletoe-cure-cancer/) (16 mai 2023 ; vérification factuelle consacrée aux extraits de gui *Viscum album* / Iscador en oncologie, aux biais méthodologiques et conflits d'intérêts relevés dans les essais de survie (notamment par la revue systématique de Freuding et coll., 2019) et aux positions du NCI et du NCCIH).
+- **Simon Singh & Edzard Ernst, Good Thinking Society** · EN — [Good Thinking About… Anthroposophic Medicine](https://goodthinkingsociety.org/projects/good-thinking-about/good-thinking-about-anthroposophic-medicine/) (26 mars 2015, mis à jour le 30 mars 2015 ; fiche synthétique extraite de *Trick or Treatment?* résumant les postulats anthroposophiques, les extraits fermentés de gui, les préparations d'inspiration homéopathique et les risques associés).
+- **David Gorski, *Science-Based Medicine*** · EN — [A University of Michigan Medical School alumnus confronts anthroposophic medicine at his alma mater](https://sciencebasedmedicine.org/a-university-of-michigan-medical-school-alumnus-confronts-anthroposophic-medicine-at-his-alma-mater/) (14 mars 2011, mis à jour le 13 juillet 2017 ; analyse d'un chirurgien oncologue examinant les postulats médicaux anthroposophiques, l'Iscador, les préparations homéopathiques et la sous-vaccination documentée dans certains milieux anthroposophiques).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Contexte et témoignages

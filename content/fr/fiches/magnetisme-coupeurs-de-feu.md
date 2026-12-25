@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun fluide ni biochamp thérapeutique n'est détectable en aveugle et les études contrôlées ne montrent pas d'amélioration clinique objective des douleurs ou radiodermites. Risques documentés de retard aux soins, d'exercice illégal et de dérives."
 claimReviewed: "Les magnétiseurs et coupeurs de feu transmettent un fluide ou une énergie qui soulage objectivement les brûlures, les radiodermites et les maladies chroniques, y compris à distance."
 evidenceReason: "Aucun biochamp n'est détectable en aveugle et les études contrôlées ne montrent pas d'amélioration clinique objective ni de la consommation d'antalgiques ; risques de perte de chance et de dérives."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 42
@@ -118,6 +118,9 @@ Signaux d'alerte à surveiller :
 - **AFIS** · FR — [Démagnétisation des temps modernes](https://www.afis.org/Demagnetisation-des-temps-modernes-4966) (mise en perspective historique et expérimentale du magnétisme).
 - **UNADFI** · FR — [Regain de popularité pour les coupeurs de feu](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/regain-de-popularite-pour-les-coupeurs-de-feu/) (éclairage sur la place des coupeurs de feu face aux soins oncologiques et aux alertes MIVILUDES).
 - **UNADFI** · FR — [Pourquoi l'essor des rebouteux et des magnétiseurs ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/pourquoi-lessor-des-rebouteux-et-des-magnetiseurs/) (analyse des ressorts sociaux et des risques d'emprise).
+- **Jann Bellamy, *Science-Based Medicine*** · EN — [“Imbalanced Energy Field” is not a valid diagnosis and therapeutic touch is pseudoscience, so why can’t nurses just give it up?](https://sciencebasedmedicine.org/imbalanced-energy-field-is-not-a-valid-diagnosis-and-therapeutic-touch-is-pseudoscience-so-why-cant-nurses-just-give-it-up/) (12 août 2021 ; présente une évaluation rapide des preuves de 2021 sur le toucher thérapeutique/biochamp ne trouvant aucune preuve de haute qualité et examine son maintien dans certains manuels infirmiers).
+- **Mahlon W. Wagner, *The Skeptic*** · EN — [Therapeutic Touch: another health scam from America](https://www.skeptic.org.uk/2011/10/therapeutic-touch-another-health-scam-from-america/) (1er octobre 2011, mis à jour le 23 décembre 2022, texte d'archive ; critique historique et expérimentale des allégations de « champ énergétique humain » sans contact, abordant les tests en aveugle de détection manuelle).
+- **Stephen Barrett, *Quackwatch*** · EN — [Some Thoughts about Faith Healing](https://quackwatch.org/related/faith/) (27 décembre 2009, mis à jour le 25 novembre 2020, texte d'archive ; synthèse critique sur la guérison par la foi et les prétendues guérisons miraculeuses, revenant sur les enquêtes historiques et l'absence de guérisons objectives vérifiées).
 
 #### Contexte et témoignages
 

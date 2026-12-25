@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice thérapeutique démontré. Des complications oculaires et un cas de déséquilibre métabolique grave ont été décrits. Leur fréquence n’est pas connue."
 claimReviewed: "Boire de l’urine ou l’appliquer sur une plaie ou dans l’œil traite une maladie."
 evidenceReason: "Aucun bénéfice thérapeutique établi. Des complications oculaires et métaboliques sont documentées."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 26
@@ -96,6 +96,7 @@ Les pressions pour abandonner le suivi médical ou s’isoler de son entourage s
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Poison Control** · EN — [Distinguer les expositions accidentelles et les usages sur une plaie ou dans l’œil](https://www.poison.org/articles/urine).
+- **Science Feedback** · EN — [Social media claims of urine therapy benefits not backed by scientific evidence](https://science.feedback.org/review/social-media-claims-urine-therapy-benefits-not-backed-scientific-evidence/) (7 juin 2025 ; vérification classée « Unsupported » analysant les allégations virales sur l'urinothérapie et rappelant les risques liés aux bactéries et aux déchets métaboliques).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/urinotherapie/).
 
 #### Contexte et témoignages

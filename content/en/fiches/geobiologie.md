@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Dowsing and earth-ray shielding discs fail double-blind tests (48.1% accuracy, p = 0.689). Lacking physical plausibility, habitat geobiology fuels nocebo distress and commercial exploitation—distinct from academic geobiology or calibrated electrical testing."
 claimReviewed: "Habitat geobiology (dowsing, neutralization of Hartmann grids and earth rays, harmonizing devices) detects and remedies invisible environmental hazards causing human illness or livestock disorders."
 evidenceReason: "Dowsing and earth-ray shielding discs fail double-blind testing (48.1% accuracy, p = 0.689), 46 blinded provocation studies refute biophysical causality in favor of nocebo mechanisms, the French Academy of Medicine classifies dowsing as occultism, and public authorities explicitly refuse to promote geobiology."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 55
@@ -111,3 +111,6 @@ Warning signs to watch for:
 - **UNADFI** · FR — [Quand la géobiologie s'invite dans l'expertise publique](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/quand-la-geobiologie-sinvite-dans-lexpertise-publique/) (institutional vigilance notes).
 - **UNADFI** · FR — [La géobiologie : nouveau business ésotérique](https://www.unadfi.org/actualites/groupes-et-mouvances/la-geobiologie-nouveau-business-esoterique/) (analysis of the commercial market).
 - **Méta de Choc** · FR — [La géobiologie de l'habitat](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/la-geobiologie-de-lhabitat/) (audio background on the history and claims of the practice).
+- **Pete Etchells, *The Guardian*** · EN — [Bad vibrations: what's the evidence for geopathic stress?](https://www.theguardian.com/science/head-quarters/2015/aug/20/bad-vibrations-whats-the-evidence-for-geopathic-stress) (20 August 2015, updated 14 February 2018; science column reviewing claims that earth vibrations and dowsing-identified "geopathic stress" cause cancer or other illnesses, finding no supporting evidence).
+- **J. T. Enright, *Skeptical Inquirer*** · EN — [Testing Dowsing: The Failure of the Munich Experiments](https://skepticalinquirer.org/1999/01/testing-dowsing-the-failure-of-the-munich-experiments/) (Vol. 23, No. 1, 1 January 1999, updated 13 January 2023, archival analysis; statistical reanalysis of the Munich/Scheunen experiments involving alleged "earth rays," showing results consistent with chance).
+- **Sarah Loughran, *The Conversation*** · EN — [Can you be allergic to your Wi-Fi?](https://theconversation.com/can-you-be-allergic-to-your-wi-fi-46935) (6 September 2015; accessible explanation of blinded provocation findings and the role of the nocebo effect in symptoms attributed to electromagnetic fields).

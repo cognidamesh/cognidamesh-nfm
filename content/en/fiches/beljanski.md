@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "There is no established benefit for cancer survival or remission. An exploratory trial of RNA fragments studied platelet recovery. Forgoing oncology treatment poses a major risk."
 claimReviewed: "Beljanski products can replace cancer treatment and improve survival."
 evidenceReason: "No proven survival benefit. Replacing cancer treatment risks losing a chance of recovery."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 17
@@ -83,6 +83,7 @@ It is **established** that no phase III clinical trial proves anticancer efficac
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **MSKCC *About Herbs*** · EN — [Pao pereira](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pao-pereira) (updated 23 May 2025; monograph on the *Geissospermum vellosii* bark extract marketed in alternative oncology, noting that only preclinical data exist and that human safety and efficacy remain undetermined).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/beljanski/).
 
 #### Background and personal accounts

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No reliable diagnostic performance has been demonstrated for the conditions studied. False reassurance may delay medical care."
 claimReviewed: "Mapping the iris can detect cancer and kidney disease."
 evidenceReason: "Blinded tests refute diagnosis from iris maps. False reassurance may delay evaluation."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 24
@@ -90,6 +90,8 @@ High-definition slit-lamp cameras, technical vocabulary, and detailed colored ir
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Comparing iris charts with anatomy](https://www.afis.org/Qu-est-ce-que-l-iridologie).
+- **Stephen Barrett, *Quackwatch*** · EN — [Iridology is Nonsense](https://quackwatch.org/related/iridology/) (1 December 2026, updated 2 December 2026; comprehensive overview of iris-chart claims and negative diagnostic studies, referencing the 2023 Griffith University review and a 2026 ophthalmic position paper).
+- **C. Eugene Emery, Jr., *Quackwatch*** · EN — [Iridology: Do the Eyes Have It?](https://quackwatch.org/related/emery/) (20 August 2004, orig. 1989, archival review; distinguishes legitimate eye signs such as Wilson's disease from unvalidated iris-mapping diagnosis, citing classic blinded trials in *JAMA* and *BMJ*).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/iridologie/).
 
 #### Background and personal accounts
@@ -99,3 +101,7 @@ These documents describe debates and individual experiences. They cannot establi
 **Methods and book reviews**
 
 - CORTECS · FR — [En pratique, la naturopathie, ça donne quoi ?](https://cortecs.org/science-croyances/en-pratique-la-naturopathie-ca-donne-quoi/).
+
+**Personal accounts**
+
+- **Joshua David Mather, Sr., *Quackwatch*** · EN — [Confessions of a Former Iridologist](https://quackwatch.org/related/confessions/) (10 September 2004, archival personal account; former certified iridologist describing training pathways, clinical limitations, and reasons for leaving the practice).

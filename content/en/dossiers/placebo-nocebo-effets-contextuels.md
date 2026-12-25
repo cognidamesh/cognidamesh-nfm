@@ -3,7 +3,7 @@ title: "Placebo, nocebo, and contextual effects: mechanisms, limits, and methodo
 slug: "placebo-nocebo-effets-contextuels"
 section: "dossiers"
 summary: "Scientific overview of clinical trial terminology, blinding and sham controls, neurobiology, open-label placebos, nocebo harms, and ethical boundaries with non-conventional practices."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "12 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -195,6 +195,9 @@ See how these criteria apply to [homeopathy](/en/fiches/homeopathie/), [acupunct
 - **Richard Monvoisin** · FR — [Low back pain and sham treatment](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
 - **Stéphane Korsia-Meffre, VIDAL** · FR — [How an individual N-of-1 trial works](https://www.vidal.fr/actualites/26936-etudes-n-of-1-un-outil-d-evaluation-et-de-pedagogie-trop-peu-employe.html).
 - **Inserm, Canal Détox** · FR — [Understanding placebo and nocebo](https://presse.inserm.fr/canal-detox/effet-placebo-effet-nocebo-aucun-effet-vraiment/).
+- **Christopher Labos, McGill OSS** · EN — [Placebo effect is real, and complicated](https://www.mcgill.ca/oss/article/medical-critical-thinking/placebo-effect-real-and-complicated) (8 December 2023; accessible overview of placebo mechanisms, regression to the mean, and ethical limits on prescribing inactive treatments).
+- **Ben Colagiuri & Cosette Saunders, *The Conversation*** · EN — [You can catch the ‘nocebo’ effect from family, friends – even social media. But what is it, actually?](https://theconversation.com/you-can-catch-the-nocebo-effect-from-family-friends-even-social-media-but-what-is-it-actually-249844) (20 March 2025; explainer on social learning and media expectations driving nocebo responses).
+- **Mike Hall, *The Skeptic*** · EN — [Placebo surgery: why performing fake operations doesn't actually help anyone](https://www.skeptic.org.uk/2025/01/placebo-surgery-why-performing-fake-operations-doesnt-actually-help-anyone/) (20 January 2025; accessible review of sham-controlled surgical trials and why subjective improvements after fake procedures reflect methodological artifacts and contextual effects).
 
 #### Background and personal accounts
 

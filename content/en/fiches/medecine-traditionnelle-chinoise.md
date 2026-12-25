@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Energetic framework (Qi, meridians) lacking biological plausibility and undermined by severe publication and randomization bias. Its herbal pharmacopoeia carries documented risks of carcinogenic aristolochic acid nephropathy and serious liver injury."
 claimReviewed: "Traditional Chinese Medicine (herbal pharmacopoeia, moxibustion, energetic diagnosis) is a scientifically validated medical system made safe by its antiquity."
 evidenceReason: "Unvalidated energetic framework and severe trial bias. Documented risks of carcinogenic aristolochic acid nephropathy and serious hepatotoxicity."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 38
@@ -120,6 +120,9 @@ Warning signs to watch for:
 - **AFIS** · FR — [La médecine traditionnelle chinoise va-t-elle se réfugier en France ?](https://www.afis.org/La-medecine-traditionnelle-chinoise-va-t-elle-se-refugier-en-France) (historical and epistemological perspective on Western TCM promotion).
 - **UNADFI** · FR — [Les dangers des remèdes de la médecine traditionnelle chinoise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/les-dangers-des-remedes-de-la-medecine-traditionnelle-chinoise/) (summary of toxicological and regulatory alerts).
 - **UNADFI** · FR — [Premier campus européen de « médecine traditionnelle chinoise »](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/premier-campus-europeen-de-medecine-traditionnelle-chinoise/) (monitoring of unrecognized private training campuses).
+- **Jonathan Jarry, McGill OSS** · EN — [No, Traditional Chinese Medicine Has Not Been Vindicated by Science](https://www.mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition/no-traditional-chinese-medicine-has-not-been-vindicated-science) (10 November 2023; review of the modern 20th-century codification of TCM and critique of a bioinformatics paper hyped as scientific validation).
+- **Scott Gavura, *Science-Based Medicine*** · EN — [What’s in your Traditional Chinese Medicine?](https://sciencebasedmedicine.org/whats-in-your-traditional-chinese-medicine/) (17 December 2015; pharmacist's review of an Australian analytical study detecting undeclared pharmaceuticals, heavy metals, and animal DNA in commercial TCM products).
+- **Edzard Ernst, *Skeptical Inquirer*** · EN — [European Experts Demand Consistent Proof of Traditional Chinese Medicine](https://skepticalinquirer.org/2020/01/european-experts-demand-consistent-proof-of-traditional-chinese-medicine/) (Vol. 44, No. 1, 2 January 2020; accessible summary of the November 2019 EASAC/FEAM joint statement calling for uniform evidence standards regarding WHO's ICD-11 TCM chapter).
 
 #### Background and personal accounts
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient humoral system (doshas) lacking robust clinical validation and carrying documented hazards of lead, mercury, and arsenic poisoning (especially in rasa shastra) as well as severe ashwagandha-related liver injury."
 claimReviewed: "Ayurvedic medicine balances doshas using traditional herbal and rasa shastra preparations to safely and effectively treat chronic diseases."
 evidenceReason: "Unvalidated humoral doctrine and scarce clinical evidence. Documented risks of lead, mercury, and arsenic poisoning, plus severe liver injury (ashwagandha)."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 39
@@ -112,6 +112,8 @@ Warning signs to watch for:
 - **McGill Office for Science and Society (OSS)** · EN — [Ayurveda Can Harm Your Liver](https://mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition-pseudoscience/ayurveda-can-harm-your-liver) (explainer on liver toxicity and heavy-metal contamination).
 - **AFIS** · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences) (commentary on institutional legitimation of traditional medicines).
 - **UNADFI** · FR — [Le succès de l'Ayurveda et de la firme Patanjali](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-succes-de-layurveda-et-de-la-firme-patanjali/) (overview of the commercial industrialization of Ayurveda).
+- **Harriet Hall, *Skeptical Inquirer*** · EN — [Ayurveda: Ancient Superstition, Not Science](https://skepticalinquirer.org/2021/01/ayurveda-ancient-superstition-not-science/) (Vol. 45, No. 1, 5 January 2021; critical review of the humoral *dosha* framework, the appeal-to-antiquity fallacy, and the lack of rigorous clinical trials).
+- **Cancer Research UK** · EN — [Ayurvedic medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/ayurvedic-medicine) (last reviewed 14 June 2022; patient-facing summary stating there is no reliable evidence that Ayurveda prevents, treats, or cures cancer and noting potential severe side effects).
 
 #### Background and personal accounts
 

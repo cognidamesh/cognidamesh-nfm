@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Industrial oxidizing biocide marketed as a miracle cure with no proven clinical efficacy. Ingestion causes caustic injury, methemoglobinemia, acute hemolysis, and acute kidney injury."
 claimReviewed: "MMS (acidified sodium chlorite releasing chlorine dioxide) cures autism, cancer, malaria, HIV, or COVID-19."
 evidenceReason: "No proven clinical efficacy. Caustic industrial bleach causing methemoglobinemia, hemolysis, and acute kidney injury."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 36
@@ -106,6 +106,8 @@ Warning signs to watch for:
 - **McGill Office for Science and Society (OSS)** · EN — [Nonsense About the Coronavirus Goes Viral](https://www.mcgill.ca/oss/article/health-pseudoscience/nonsense-about-coronavirus-goes-viral) (fact-check on antiviral claims spread during the pandemic).
 - **UNADFI** · FR — [Risques du MMS comme pseudo-thérapie](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/risques-du-mms-comme-pseudo-therapie/) (watchdog overview of risks and promotion).
 - **UNADFI** · FR — [Genesis II et le MMS](https://www.unadfi.org/actualites/groupes-et-mouvances/genesis-ii-et-le-mms/) (profile of the pseudo-religious organization promoting MMS).
+- **Flora Teoh (ed.), *Science Feedback* (*Health Feedback*)** · EN — [Bleaching agent chlorine dioxide is toxic, isn’t cure for autism](https://science.feedback.org/review/bleaching-agent-chlorine-dioxide-toxic-isnt-cure-autism/) (5 December 2024; fact-check summarizing chlorine dioxide toxicity, regulatory warnings, and the lack of evidence behind autism protocols).
+- **David Gorski, *Science-Based Medicine*** · EN — [Bleaching away what ails you: The Genesis II Church is still selling Miracle Mineral Supplement as a cure-all](https://sciencebasedmedicine.org/miracle-mineral-supplement-as-a-cure-all/) (22 April 2019; detailed review of MMS promotion by the Genesis II Church, protocols administered to autistic children, and FDA warnings).
 
 #### Background and personal accounts
 

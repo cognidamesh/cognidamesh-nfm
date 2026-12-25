@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Only a few regulated standardized plant extracts show targeted clinical signals, tempered by bias and severe drug interactions. Most unverified herbal claims lack clinical proof and carry hepatotoxicity risks."
 claimReviewed: "Herbal remedies and phytotherapy preparations offer an effective, safe alternative to conventional drugs, including for depressive, anxiety, or cognitive disorders."
 evidenceReason: "Only a few regulated standardized extracts (such as St John's wort granted well-established use status by EMA/HMPC for mild-to-moderate depression) show a clinical signal, yet NCCIH flags inconsistent effectiveness and ANSM documents severe drug interactions; evidence is lacking for ginkgo, valerian, kava, and 'detox' supplements, and severe herb-induced liver injury is documented."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 48
@@ -141,6 +141,9 @@ Warning signs to watch for:
 - **AFIS** · FR — [Phytothérapie : la santé par les plantes](https://www.afis.org/Phytotherapie-la-sante-par-les-plantes) (critical analysis of claims and safety gaps in herbal preparations).
 - **VIDAL** · FR — [Millepertuis (*Hypericum perforatum*)](https://www.vidal.fr/parapharmacie/phytotherapie-plantes/millepertuis-hypericum-perforatum.html) (consumer sheet detailing precautions and drug interactions).
 - **VIDAL** · FR — [La phytothérapie dans le traitement de la dépression](https://www.vidal.fr/maladies/psychisme/depression-adulte/phytotherapie-plantes.html) (clinical overview for patients).
+- **Jonathan Jarry, McGill OSS** · EN — [Do You Know What’s Inside Your Herbal Medicine?](https://www.mcgill.ca/oss/article/health-pseudoscience/do-you-know-whats-inside-your-herbal-medicine) (5 December 2019; explainer on DNA barcoding, species substitution, and contamination issues in commercial herbal supplements).
+- **Cancer Research UK** · EN — [Herbal medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/herbal-medicine) (last reviewed 24 May 2022; patient-facing summary stating there is insufficient evidence to use herbal medicine as a cancer treatment, noting regulatory variability, side effects, and drug interactions).
+- **Stephen Barrett, *Quackwatch*** · EN — [The Herbal Minefield](https://quackwatch.org/related/herbs/) (revised 23 November 2013, archival review; contrasts standardized drugs with batch-variable raw herbs and outlines regulatory gaps and self-medication hazards).
 
 #### Background and personal accounts
 

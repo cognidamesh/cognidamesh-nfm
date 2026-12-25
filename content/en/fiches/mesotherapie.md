@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Heterogeneous trials suggest possible pain relief. Serious infections have been reported. France prohibits several methods of destroying fat cells for cosmetic purposes."
 claimReviewed: "For musculoskeletal pain, mesotherapy provides greater relief than systemic medication."
 evidenceReason: "Comparisons for muscle and joint pain vary substantially between trials."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 7
@@ -92,4 +92,13 @@ Warning signs to watch for:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Ministère français de la Santé** · FR — [An older leaflet distinguishing infiltration from mesotherapy](https://sante.gouv.fr/IMG/pdf/depliant_mesotherapie.pdf#page=2).
+- ***Quackwatch*** · EN — [Mesotherapy Not Proven As a Safe Alternative to Liposuction](https://quackwatch.org/related/meso/) (revised 29 November 2007, archival note; summary of the 2005 American Society of Plastic Surgeons report cautioning against cosmetic injection lipolysis claims).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/mesotherapie/).
+
+#### Background and personal accounts
+
+These documents provide historical context and documented investigations. They cannot establish effectiveness or how often harms occur.
+
+**Archives and investigations**
+
+- ***Quackwatch*** · EN — [Outbreak of Mesotherapy-Associated Skin Reactions](https://quackwatch.org/related/meso2/) (11 November 2005, archival report; reprint of a 2005 CDC investigation into 14 cases of prolonged mycobacterial skin infections linked to unlicensed mesotherapy injections).

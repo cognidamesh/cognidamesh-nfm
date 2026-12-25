@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "MBCT is an option for some adults at high risk of depressive relapse. Anxiety outcomes vary by program and comparator. Adverse effects have been documented."
 claimReviewed: "A clinical mindfulness-based cognitive therapy program can prevent depressive relapse in some adults."
 evidenceReason: "MBCT is a documented option to prevent depressive relapse versus usual care, with no established superiority over active psychological controls."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 21
@@ -166,6 +166,9 @@ Avoid any program that promises rapid brain transformation, claims zero risk, im
 
 - **Élisabeth Feytit, Méta de Choc** · FR — [Meditation, episodes 6.6 on adverse experiences and 6.7 on schools. The eleven-part series includes personal accounts and studies](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-meditation/).
 - **Jonathan Jarry, Agence Science-Presse** · FR — [Making sense of composite outcomes in meditation trials](https://www.sciencepresse.qc.ca/actualites-scientifiques/detecteur-rumeurs/2025/09/03/meditation-pleine-conscience-efficace-prouve).
+- **Jonathan Jarry, McGill OSS** · EN — [Mindfulness Meditation Often Fails the Scientific Test](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/mindfulness-meditation-often-fails-scientific-test) (19 January 2024; accessible review of mindfulness meta-analyses explaining why control-group selection shapes reported benefits alongside commercial app hype).
+- **Miguel Farias, *The Conversation*** · EN — [Meditation can be harmful – and can even make mental health problems worse](https://theconversation.com/meditation-can-be-harmful-and-can-even-make-mental-health-problems-worse-230435) (19 July 2024; overview of adverse experiences such as anxiety, depression, dissociation, and depersonalization documented in meditation research and the need for informed consent).
+- **Stuart Vyse, *Skeptical Inquirer*** · EN — [Is Meditating Bad for You?](https://skepticalinquirer.org/exclusive/is-meditating-bad-for-you/) (13 October 2026; nuanced methodological assessment of qualitative adverse-event studies such as Lindahl et al. 2017, distinguishing documented challenges from claims about overall incidence).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/meditation/).
 
 #### Background and personal accounts

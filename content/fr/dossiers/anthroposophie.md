@@ -3,7 +3,7 @@ title: "Anthroposophie : doctrine, pédagogie, biodynamie, santé et écosystèm
 slug: "anthroposophie"
 section: "dossiers"
 summary: "Analyse sourcée de l'anthroposophie au-delà de la santé : cosmologie de Rudolf Steiner, écoles Steiner-Waldorf, agriculture biodynamique, médecine, écosystème économique et repères critiques."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "22 min"
 author: "Cognidamesh-NFM"
 order: 3
@@ -273,6 +273,9 @@ Dossiers et fiches associés — [Médecine anthroposophique](/fr/fiches/medecin
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **AFIS** · FR — [Anthroposophie, biodynamie, médecine, éducation : une ambition ésotérique globale ?](https://www.afis.org/Anthroposophie-biodynamie-medecine-education-une-ambition-esoterique-globale) ; [Cultiver avec la Lune : superstition ou technique validée ?](https://www.afis.org/Cultiver-avec-la-Lune-superstition-ou-technique-validee) ; [Les écoles Steiner-Waldorf, l'anthroposophie et la vaccination](https://www.afis.org/Les-ecoles-Steiner-Waldorf-et-la-vaccination).
+- **Michael Marshall, *The Skeptic*** · EN — [Rudolf Steiner: psychic, cult leader, cancer quack, and pseudoscience polymath](https://www.skeptic.org.uk/2026/12/rudolf-steiner-psychic-cult-leader-cancer-quack-and-pseudoscience-polymath/) (21 décembre 2026 ; synthèse biographique et critique couvrant le parcours de Rudolf Steiner, l'agriculture biodynamique, la médecine anthroposophique dont les préparations au gui, la pédagogie Steiner-Waldorf et les passages relatifs à une hiérarchie raciale).
+- **David Mountain, *Skeptical Inquirer*** · EN — [Environmentalism and the Fringe](https://skepticalinquirer.org/2021/06/environmentalism-and-the-fringe/) (Vol. 45, n° 4, 22 juin 2021 ; revue critique replaçant l'agriculture biodynamique de Rudolf Steiner parmi les courants ésotériques associés à l'écologie).
+- **Jonathan Jarry, McGill OSS** · EN — [The World Health Organization Has a Pseudoscience Problem](https://www.mcgill.ca/oss/article/critical-thinking-pseudoscience/world-health-organization-has-pseudoscience-problem) (28 avril 2023 ; analyse critique consacrée au document de référence de l'OMS de 2023 sur la formation en médecine anthroposophique et à son glossaire).
 - **Collectif NoFakeMed** · FR (ressource externe indépendante, non affiliée) — [Médecine anthroposophique](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Contexte et témoignages

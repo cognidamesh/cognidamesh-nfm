@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Distinguer les psychothérapies psychodynamiques brèves de la cure analytique classique. Pour l’autisme pédiatrique, les approches psychanalytiques étaient non consensuelles en 2012 et sont explicitement non recommandées par la HAS en 2026."
 claimReviewed: "Une psychothérapie psychodynamique brève peut diminuer les symptômes dépressifs chez l’adulte."
 evidenceReason: "Chez l’adulte, certaines psychothérapies psychodynamiques brèves peuvent réduire les symptômes dépressifs. Ce résultat ne valide pas la cure analytique classique."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 22
@@ -112,6 +112,7 @@ Soyez particulièrement vigilant devant tout discours qui rejette en bloc les ne
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **La Menace Théoriste** · FR — [Chronologie des positions de la HAS sur l’autisme en 2012 et 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
+- **Anna Järvinen, *The Skeptic*** · EN — [Psychoanalysis: Science or Pseudoscience? Examining the status of Freudian theory](https://www.skeptic.org.uk/2021/07/psychoanalysis-science-or-pseudoscience-examining-the-status-of-freudian-theory/) (27 juillet 2021, éd. orig. Vol. 16, n° 1, 2003, analyse d'archive ; passe en revue les débats épistémologiques sur la réfutabilité et le statut empirique de la théorie freudienne classique).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/psychanalyse/).
 
 #### Contexte et témoignages
@@ -130,6 +131,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - La Menace Théoriste · FR — [La Psychanalyse : entre pseudoscience et dérives sectaires](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/).
 - CORTECS · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/).
 - Richard Monvoisin · FR — [Le packing](https://www.monvoisin.xyz/le-packing/).
+- **Richard Bates, *The Conversation*** · EN — [France’s autism problem – and its roots in psychoanalysis](https://theconversation.com/frances-autism-problem-and-its-roots-in-psychoanalysis-94210) (17 avril 2018 ; mise en perspective historique et institutionnelle de l'influence de la psychanalyse infantile dans l'accompagnement de l'autisme en France et des débats sur la culpabilisation maternelle).
 
 **Récits et témoignages**
 

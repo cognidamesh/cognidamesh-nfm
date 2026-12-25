@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Biocide industriel oxydant détourné en faux remède universel sans aucune efficacité clinique démontrée. Son ingestion expose à des lésions caustiques, une méthémoglobinémie, une hémolyse et une insuffisance rénale aiguë."
 claimReviewed: "Le MMS (chlorite de sodium acidifié libérant du dioxyde de chlore) guérit l'autisme, le cancer, le paludisme, le VIH ou la COVID-19."
 evidenceReason: "Aucune efficacité clinique démontrée. Biocide industriel caustique exposant à une méthémoglobinémie, une hémolyse et une insuffisance rénale aiguë."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 36
@@ -106,6 +106,8 @@ Signaux d'alerte devant conduire à refuser le produit et à signaler l'offre au
 - **McGill Office for Science and Society (OSS)** · EN — [Nonsense About the Coronavirus Goes Viral](https://www.mcgill.ca/oss/article/health-pseudoscience/nonsense-about-coronavirus-goes-viral) (mise au point sur les allégations antivirales diffusées durant la pandémie).
 - **UNADFI** · FR — [Risques du MMS comme pseudo-thérapie](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/risques-du-mms-comme-pseudo-therapie/) (synthèse de vigilance associative).
 - **UNADFI** · FR — [Genesis II et le MMS](https://www.unadfi.org/actualites/groupes-et-mouvances/genesis-ii-et-le-mms/) (présentation de l'organisation pseudo-religieuse promotrice du MMS).
+- **Flora Teoh (éd.), *Science Feedback* (*Health Feedback*)** · EN — [Bleaching agent chlorine dioxide is toxic, isn’t cure for autism](https://science.feedback.org/review/bleaching-agent-chlorine-dioxide-toxic-isnt-cure-autism/) (5 décembre 2024 ; vérification factuelle résumant la toxicité du dioxyde de chlore, les alertes sanitaires et l'absence de fondement des protocoles ciblant l'autisme).
+- **David Gorski, *Science-Based Medicine*** · EN — [Bleaching away what ails you: The Genesis II Church is still selling Miracle Mineral Supplement as a cure-all](https://sciencebasedmedicine.org/miracle-mineral-supplement-as-a-cure-all/) (22 avril 2019 ; analyse médicale détaillée de la promotion du MMS par la Genesis II Church, des protocoles administrés à des enfants autistes et des mises en garde de la FDA).
 
 #### Contexte et témoignages
 

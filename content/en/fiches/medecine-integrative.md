@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Supportive care can help during and after cancer treatment. The “integrative” label cannot guarantee the efficacy of each practice. Check for interactions and avoid replacing effective treatment."
 claimReviewed: "The “integrative medicine” label guarantees that the treatments offered relieve symptoms and prolong survival in people with cancer."
 evidenceReason: "Some supportive care measures relieve symptoms. The label alone cannot establish a survival benefit. Each intervention requires its own assessment."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 30
@@ -134,6 +134,9 @@ Practical safeguards for patients:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **INCa** · FR — [Discussing complementary care with the cancer team (web archive of 12 July 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
+- **Jonathan Jarry, McGill OSS** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (29 October 2020; explainer analyzing how unvalidated practices enter academic hospitals under the "integrative medicine" label).
+- **Edzard Ernst, *The Skeptic*** · EN — [Integrative medicine: Mixing cow pie with apple pie](https://www.skeptic.org.uk/2021/03/integrative-medicine-mixing-cow-pie-with-apple-pie/) (12 March 2021; point-by-point critique of common definitions of integrative medicine and their adoption of principles already belonging to evidence-based care).
+- **David Gorski, *Science-Based Medicine*** · EN — [“Integrative” medicine versus “alternative” medicine](https://sciencebasedmedicine.org/integrative-medicine-versus-alternative-medicine/) (15 May 2016; discussion of the terminological shift from "alternative" to "complementary" and "integrative" medicine and its implications for evidentiary standards).
 
 #### Background and personal accounts
 

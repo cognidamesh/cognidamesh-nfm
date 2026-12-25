@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Zero clinical trials indexed in PubMed or Cochrane, an implausible esoteric framework (32 channeled cranial points), and official warnings from MIVILUDES and CNOM over undue influence, high training costs, and targeting of disabled minors."
 claimReviewed: "Access Bars (Access Consciousness) releases electromagnetic charges across 32 cranial points to treat anxiety, depression, disability, or promote weight loss."
 evidenceReason: "Zero studies indexed in PubMed or Cochrane, implausible esoteric mechanism, and risks of undue influence, illegal practice, and targeting of vulnerable minors reported by MIVILUDES and CNOM."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 43
@@ -91,6 +91,8 @@ Warning signs to watch for:
 
 - **UNADFI** · FR — [Que sait-on de ? L'Access Bars Consciousness](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/que-sait-on-de-laccess-bars-consciousness/) (summary of origins, tiered paid training, and early official reports).
 - **UNADFI** · FR — [L'Access Bars, une méthode inquiétante](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/laccess-bars-une-methode-inquietante/) (monitoring note on undue influence and wellness-market expansion).
+- **Jonathan Jarry, McGill OSS** · EN — [Rasputin, Phrenology, and Dark Allegations: The Madness of Access Consciousness](https://www.mcgill.ca/oss/article/critical-thinking/rasputin-phrenology-and-dark-allegations-madness-access-consciousness) (12 July 2024; critical overview of Access Consciousness and the 32 cranial "bars," reviewing its historical origins, weak cited studies, and reported concerns over undue influence).
+- **David Gorski, *Science-Based Medicine*** · EN — [Access Consciousness: Phrenology fused with energy medicine](https://sciencebasedmedicine.org/access-consciousness-phrenology-fused-with-energy-medicine/) (8 July 2024, updated 14 July 2024; critical analysis comparing Access Bars to phrenology and energy medicine, noting anti-psychiatry rhetoric and analogies with Scientology).
 
 #### Background and personal accounts
 
@@ -101,3 +103,7 @@ These documents describe debates and critical investigations. They cannot establ
 - **Méta de Choc** · FR — [Les soins énergétiques](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-soins-energetiques/) (documentary episode examining energetic healing claims including Access Bars).
 - **Méta de Choc** · FR — [L'Univers a parlé](https://metadechoc.fr/annonce/scoop-6-l-univers-a-parle/) (archive note mentioning Access Bars sessions).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (brief entry on Access Bars and claimed cranial energy bars).
+
+**Archives and commentary**
+
+- **Harriet Hall, *Science-Based Medicine*** · EN — [Access Consciousness: A New Version of Phrenology?](https://sciencebasedmedicine.org/access-consciousness-a-new-version-of-phrenology/) (30 March 2021; background commentary summarizing a 2021 CBC News investigation into the license revocation of a Nova Scotia social worker who combined therapy with Access Consciousness sessions).

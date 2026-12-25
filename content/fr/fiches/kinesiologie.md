@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distincte de la masso-kinésithérapie DE et des sciences du mouvement, la kinésiologie appliquée ou énergétique repose sur un test musculaire sans validité diagnostique (Inserm 2017) et Brain Gym constitue un neuromythe scolaire sans preuve, avec des alertes graves MIVILUDES et CNOMK."
 claimReviewed: "La kinésiologie appliquée et énergétique diagnostique des maladies, allergies ou carences par test musculaire manuel, et la kinésiologie éducative (Brain Gym) améliore les apprentissages scolaires en intégrant les hémisphères cérébraux."
 evidenceReason: "Le test musculaire diagnostique est expérimentalement indistinguable du hasard (Inserm 2017, Schwartz 2014, Lüdtke 2001) et Brain Gym est un neuromythe scolaire sans preuve, avec de graves alertes MIVILUDES et CNOMK."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 47
@@ -125,6 +125,8 @@ Signaux d'alerte à repérer :
 - **UNADFI** · FR — [La kinésiologie décortiquée par l'Inserm](https://www.unadfi.org/non-classe/la-kinesiologie-decortiquee-par-l-inserm/) (synthèse grand public de l'expertise Inserm 2017).
 - **CORTECS** · FR — [La Kinésiologie Appliquée à l'épreuve du CorteX](https://cortecs.org/science-croyances/la-kinesiologie-appliquee-a-lepreuve-du-cortex/) (protocole expérimental et critique méthodologique du test musculaire).
 - **McGill Office for Science and Society (OSS)** · EN — [The Neuro Emotional Technique Is a Bizarre Hybrid of Chiropractic, Acupuncture, and Applied Kinesiology](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience/neuro-emotional-technique-bizarre-hybrid-chiropractic-acupuncture-and-applied-kinesiology) (distinction claire entre kinésiologie universitaire et kinésiologie appliquée).
+- **Stephen Barrett, *Quackwatch*** · EN — [Applied Kinesiology: Muscle-Testing for “Allergies” and “Nutrient Deficiencies”](https://quackwatch.org/chiropractic/dd/ak/) (28 mars 2003, texte d'archive ; analyse critique détaillée du test musculaire de George Goodheart, distinct de la kinésiologie universitaire).
+- **Matt Wall, *The Conversation*** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (26 août 2014 ; vulgarisation sur les neuromythes en éducation, abordant *Brain Gym* et ses dérivés commerciaux).
 
 #### Contexte et témoignages
 

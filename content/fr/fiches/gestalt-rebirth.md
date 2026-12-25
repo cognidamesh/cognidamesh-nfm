@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le rebirthing coercitif a causé des décès d'enfants par asphyxie (interdit par la loi au Colorado). L'hyperventilation prolongée chute de 45,5 % le débit sanguin cérébral sans essai curatif probant, et la MIVILUDES alerte sur les faux souvenirs et décompensations, distincts de la psychothérapie Gestalt encadrée."
 claimReviewed: "Le rebirthing, la respiration holotropique et les approches dérivées permettent de guérir les traumatismes ou troubles d'attachement en revivant sa naissance ou par hyperventilation prolongée sans risque majeur."
 evidenceReason: "Le rebirthing coercitif est interdit par la loi dans le Colorado après des décès par asphyxie et condamné par l'APSAC ; l'hyperventilation prolongée réduit de 45,5 % le débit sanguin cérébral sans essai clinique curatif probant, et la MIVILUDES alerte sur les faux souvenirs induits et décompensations psychotiques."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 56
@@ -112,3 +112,12 @@ Signaux d'alerte :
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (synthèse sur les approches néo-expérientielles).
 - **AFIS** · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique) (analyse critique des méthodes de régression).
 - **AFIS** · FR — [La biologie totale à la Sorbonne](https://www.afis.org/La-biologie-totale-a-la-Sorbonne) (mise en perspective sur les techniques respiratoires alternatives).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Holotropic Breathwork](https://sciencebasedmedicine.org/holotropic-breathwork/) (23 octobre 2019 ; synthèse critique de la respiration holotropique de Stanislav Grof expliquant comment l'hypocapnie induit des sensations altérées, l'absence de validation clinique solide et les risques physiologiques).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les enquêtes documentées. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+**Archives et débats**
+
+- **Larry Sarner, *Quackwatch*** · EN — [“Rebirthers” Receive 16-Year Prison Terms](https://quackwatch.org/consumer-education/News/rebirthing/) (19 juin 2001, dépêche d'archive ; résume les condamnations prononcées en 2001 au Colorado après le décès de Candace Newmaker lors d'une séance de rebirthing coercitif et l'adoption de la loi Candace's Law).

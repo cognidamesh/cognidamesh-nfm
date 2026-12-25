@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L’héritage biologique de souvenirs précis n’est pas établi. Les études sur les constellations familiales restent fragiles. Le risque de faux souvenirs et de ruptures familiales appelle à la vigilance."
 claimReviewed: "Les traumatismes précis des ancêtres sont transmis comme souvenirs biologiques et peuvent être identifiés par la psychogénéalogie."
 evidenceReason: "La transmission de souvenirs précis n’est pas établie. Les suggestions peuvent induire de faux souvenirs."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 33
@@ -121,6 +121,8 @@ Signaux devant alerter :
 - **AFIS** · FR — [Note de lecture sur le livre de Nicolas Gaillard et les coïncidences de dates](https://www.afis.org/Les-illusions-de-la-psychogenealogie).
 - **AFIS** · FR — [Épigénétique et promesses de la psychogénéalogie](https://www.afis.org/La-psychogenealogie-peut-elle-sortir-de-son-statut-de-pseudo-science-grace-a-l).
 - **Agence Science-Presse** · FR — [Étude de cas médiatique de 2015, les limites d’un résultat isolé](https://www.sciencepresse.qc.ca/actualite/2015/09/17/trauma-transmis-genetiquement).
+- **Natália Pasternak et Carlos Orsi, *The Skeptic*** · EN — [Family Constellation: the pseudoscience retraumatising victims at the approval of Brazilian courts](https://www.skeptic.org.uk/2022/04/family-constellation-the-pseudoscience-retraumatising-victims-at-the-approval-of-brazilian-courts/) (8 avril 2022, mis à jour le 7 mars 2023 ; critique des constellations familiales de Bert Hellinger examinant ses postulats doctrinaux, sa rhétorique pseudoscientifique et son usage contesté dans la justice brésilienne).
+- **Tara-Lyn Camilleri, *The Conversation*** · EN — [Trauma is carried in your DNA. But science reveals a more complicated story](https://theconversation.com/trauma-is-carried-in-your-dna-but-science-reveals-a-more-complicated-story-259057) (1er juillet 2025 ; explique pourquoi les effets du traumatisme ne sont pas gravés dans l'ADN et distingue l'idée d'hérédité biologique de souvenirs de la plasticité phénotypique et de l'environnement parental).
 
 #### Contexte et témoignages
 

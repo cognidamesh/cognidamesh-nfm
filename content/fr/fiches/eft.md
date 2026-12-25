@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les essais de démantèlement et réanalyses indépendantes réfutent l'efficacité spécifique du tapotement sur des « méridiens énergétiques », les effets observés s'expliquant par des ingrédients de TCC intégrés. Ni le NICE ni les recommandations VA/DoD ne conseillent l'EFT en routine."
 claimReviewed: "Le tapotement des points de méridiens en EFT (Emotional Freedom Techniques) constitue un mécanisme thérapeutique spécifique validé pour le TSPT, l'anxiété et des pathologies somatiques."
 evidenceReason: "Les essais de démantèlement et réanalyses indépendantes ne montrent pas d'efficacité spécifique du tapotement sur méridiens ; NICE (NG116/6) et VA/DoD (2023) ne recommandent pas l'EFT en soin de routine."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 46
@@ -108,6 +108,8 @@ Signaux d'alerte à surveiller :
 
 - **AFIS** · FR — [Réveiller les neurones du bonheur](https://www.afis.org/Reveiller-les-neurones-du-bonheur) (chronique critique sur les promesses et tarifs commerciaux de l'EFT).
 - **McGill Office for Science and Society (OSS)** · EN — [Cracked Science 27: Tapping Into Emotional Freedom Technique](https://www.mcgill.ca/oss/article/health-videos/cracked-science-27-tapping-emotional-freedom-technique) (vulgarisation vidéo et écrite sur le mélange d'exposition et de tapotement).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Emotional Freedom Technique – Acupuncture for the Mind](https://sciencebasedmedicine.org/emotional-freedom-technique-acupuncture-for-the-mind/) (27 avril 2022 ; évaluation critique des postulats énergétiques de l'EFT et des biais méthodologiques d'essais qui ne séparent pas le tapotement de l'exposition ou de la relaxation classiques).
+- **Peter Panayi, *The Skeptic*** · EN — [Therapy on tap: Thought Field Therapy offers superficial solutions to deep disturbances](https://www.skeptic.org.uk/2020/11/thought-field-therapy/) (17 novembre 2020 ; analyse d'un doctorant en psychologie clinique examinant la Thought Field Therapy, précurseur direct de l'EFT, et l'écart entre témoignages et essais de démantèlement).
 
 #### Contexte et témoignages
 

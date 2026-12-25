@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des essais hétérogènes suggèrent un bénéfice antalgique. Des infections graves ont été rapportées. La France interdit plusieurs procédés de destruction des cellules graisseuses à visée esthétique."
 claimReviewed: "Pour les douleurs musculo-squelettiques, la mésothérapie soulage mieux que les médicaments administrés par voie générale."
 evidenceReason: "Pour les douleurs musculaires et articulaires, les comparaisons entre traitements restent hétérogènes."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 7
@@ -92,4 +92,13 @@ Signaux d'alerte :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Ministère français de la Santé** · FR — [Distinguer infiltration et mésothérapie, dépliant historique](https://sante.gouv.fr/IMG/pdf/depliant_mesotherapie.pdf#page=2).
+- ***Quackwatch*** · EN — [Mesotherapy Not Proven As a Safe Alternative to Liposuction](https://quackwatch.org/related/meso/) (révisé le 29 novembre 2007, note d'archive ; résumé du rapport 2005 de l'American Society of Plastic Surgeons mettant en garde contre les promesses de lipolyse esthétique par injections).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/mesotherapie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les enquêtes documentées. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+**Archives et enquêtes**
+
+- ***Quackwatch*** · EN — [Outbreak of Mesotherapy-Associated Skin Reactions](https://quackwatch.org/related/meso2/) (11 novembre 2005, rapport d'archive ; republication d'une enquête du CDC de 2005 portant sur 14 cas d'infections cutanées prolongées à mycobactéries après mésothérapie non autorisée).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For chronic low back pain, results depend on outcome and comparator. Superiority over stretching is unproven. Claims of cures and coercion in some groups warrant caution."
 claimReviewed: "Postural yoga is more effective than other suitable exercise for chronic low back pain."
 evidenceReason: "For chronic low back pain, yoga has shown no clear advantage over other adapted exercises."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 23
@@ -112,6 +112,9 @@ For safe practice, stick to secular classes framed frankly as physical exercise 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Sébastien Point, AFIS** · FR — [Optics and the Bates method, for eye yoga only](https://www.afis.org/Yoga-des-yeux-circulez-y-a-rien-a-voir).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Yoga Woo](https://sciencebasedmedicine.org/yoga-woo/) (31 July 2013, archival commentary; separates ordinary low-impact stretching and limited chronic low-back-pain evidence from unsubstantiated spiritual or detoxification claims in yoga classes).
+- **Cancer Research UK** · EN — [Yoga](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/yoga) (last reviewed 20 April 2022; patient-facing summary stating there is no evidence yoga cures or prevents cancer, reviewing small supportive-care studies, and noting posture safety precautions).
+- **Neil Tuttle, *The Conversation*** · EN — [Can yoga really wreck your body?](https://theconversation.com/can-yoga-really-wreck-your-body-4948) (22 January 2012, archival commentary; physiotherapist perspective weighing rare severe injuries and joint risks of extreme postures against the broader benefits of regular physical activity).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/yoga/).
 
 #### Background and personal accounts

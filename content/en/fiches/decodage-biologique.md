@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated anticancer benefit. The proposed explanations contradict tumor biology. The major risk is foregoing treatment."
 claimReviewed: "Resolving a psychological conflict can cure cancer according to Hamer’s method."
 evidenceReason: "Resolving a conflict does not cure cancer. Delaying care can compromise survival."
-updated: "2026-12-14"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 28
@@ -123,6 +123,8 @@ Immediate red flags for patients and families:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Different forms of biological decoding](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
+- **David Gorski, *Science-Based Medicine*** · EN — [The “Iron Rule of Cancer”: The dangerous cancer quackery that is the “German New Medicine”](https://sciencebasedmedicine.org/the-iron-rule-of-cancer-the-new-german-medicine-and-cancer-quackery/) (5 October 2009, updated 7 March 2010, archival review; detailed oncology critique of Ryke Geerd Hamer's five biological laws and the lethal hazards of abandoning standard cancer care).
+- **David Gorski, *Science-Based Medicine*** · EN — [Biologie Totale and other bastard offspring of Ryke Geerd Hamer’s German New Medicine](https://sciencebasedmedicine.org/biologie-totale-the-french-cousin-to-the-cancer-quackery-known-as-the-german-new-medicine/) (8 March 2010, updated 9 March 2010, archival review; traces how Claude Sabbah's Biologie Totale and related offshoots adapted Hamer's claims in France and Quebec, citing Radio-Canada reporting).
 
 #### Background and personal accounts
 

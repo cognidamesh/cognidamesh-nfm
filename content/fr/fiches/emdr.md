@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "L’EMDR fait partie des psychothérapies recommandées pour le trouble de stress post-traumatique. Les indications varient avec l’âge. Le rôle propre des mouvements oculaires reste débattu."
 claimReviewed: "L’EMDR pratiquée par un clinicien formé réduit les symptômes de stress post-traumatique chez l’adulte."
 evidenceReason: "Le bénéfice concerne le trouble de stress post-traumatique traité selon un protocole évalué."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 19
@@ -111,6 +111,8 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 - **CN2R** · FR — [Portail d'orientation pour trouver une aide spécialisée](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
 - **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR et stress post-traumatique](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
+- **Gerald M. Rosen et Loren Pankratz, *Skeptical Inquirer*** · EN — [Eye Movement Therapies, Purple Hats, and the Sagan Standard](https://skepticalinquirer.org/2024/08/eye-movement-therapies-purple-hats-and-the-sagan-standard/) (Vol. 48, n° 5, 22 août 2024 ; analyse critique du débat « chapeau violet » sur l'apport spécifique éventuel des mouvements oculaires au-delà des ingrédients cognitivo-comportementaux déjà établis dans le TSPT).
+- **Steven Novella, *Science-Based Medicine*** · EN — [EMDR Is Still Dubious](https://sciencebasedmedicine.org/emdr-is-still-dubious/) (23 octobre 2024, mis à jour le 12 juin 2025 ; critique méthodologique d'une méta-analyse étendant l'EMDR à la dépression, soulignant la qualité limitée des études et l'absence de démonstration claire du mécanisme oculaire — à lire en regard des recommandations TSPT ci-dessus).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).
 
 #### Contexte et témoignages
@@ -120,6 +122,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - AFIS · FR — [L'EMDR : ça marche... même si on ne bouge pas les yeux ! (2008)](https://www.afis.org/L-EMDR-ca-marche-meme-si-on-ne-bouge-pas-les-yeux).
+- **Gerald M. Rosen et Loren Pankratz, *Skeptical Inquirer*** · EN — [A Photograph Exposes EMDR’s True Origins](https://skepticalinquirer.org/2026/04/a-photograph-exposes-emdrs-true-origins/) (Vol. 50, n° 3, 27 avril 2026 ; note historique documentant l'implication antérieure de Francine Shapiro dans des ateliers de PNL avant le récit fondateur de l'EMDR de 1987).
 
 **Méthode et notes de lecture**
 

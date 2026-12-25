@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No rigorous clinical evidence establishes specific efficacy for shiatsu or the existence of meridians. Unrecognized medically in France, it may feel relaxing like ordinary massage yet carries rare cervical vascular risks and care-disruption concerns."
 claimReviewed: "Shiatsu works by rebalancing vital energy (Qi/Ki) along meridians and provides specific therapeutic efficacy beyond a standard relaxation massage."
 evidenceReason: "No rigorous clinical evidence establishes specific efficacy for shiatsu or the existence of meridians. The practice is not medically recognized in France, and rare vascular complications following neck pressure have been reported."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 52
@@ -120,3 +120,5 @@ Warning signs to watch for:
 - **AFIS** · FR — [La promotion des pseudo-médecines par le ministère des Armées](https://www.afis.org/La-promotion-des-pseudo-medecines-par-le-ministere-des-Armees) (institutional context).
 - **UNADFI** · FR — [Pratiques non conventionnelles à visées thérapeutiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/) (public vigilance guide on unvalidated therapies).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (introductory overview on the lack of evidence for energy therapies).
+- **Cancer Research UK** · EN — [Shiatsu](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/shiatsu) (last reviewed 7 June 2022; patient-facing summary stating there is no scientific evidence that shiatsu prevents or cures any disease and noting the lack of robust trials for cancer symptoms).
+- **Stephen Barrett, *Quackwatch*** · EN — [Massage Therapy: Riddled with Quackery](https://quackwatch.org/related/massage/) (revised 9 March 2006, archival review; separates standard relaxation massage from unvalidated meridian-based modalities including shiatsu).

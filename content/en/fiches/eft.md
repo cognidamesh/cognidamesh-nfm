@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Dismantling trials and independent reanalyses refute specific efficacy for acupoint tapping, as observed gains stem from embedded CBT ingredients. Neither NICE nor VA/DoD guidelines recommend EFT for routine clinical care."
 claimReviewed: "Tapping on acupoints in Emotional Freedom Techniques (EFT) is a validated specific therapeutic mechanism for PTSD, anxiety, and somatic conditions."
 evidenceReason: "Dismantling trials and independent reanalyses show no specific efficacy for acupoint tapping; NICE (NG116/6) and VA/DoD (2023) do not recommend EFT as routine care."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 46
@@ -108,6 +108,8 @@ Warning signs to watch for:
 
 - **AFIS** · FR — [Réveiller les neurones du bonheur](https://www.afis.org/Reveiller-les-neurones-du-bonheur) (critical column on EFT marketing promises and session fees).
 - **McGill Office for Science and Society (OSS)** · EN — [Cracked Science 27: Tapping Into Emotional Freedom Technique](https://www.mcgill.ca/oss/article/health-videos/cracked-science-27-tapping-emotional-freedom-technique) (accessible critique separating exposure from tapping).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Emotional Freedom Technique – Acupuncture for the Mind](https://sciencebasedmedicine.org/emotional-freedom-technique-acupuncture-for-the-mind/) (27 April 2022; critical evaluation of acupoint-tapping premises and methodological weaknesses in EFT trials that fail to separate tapping from ordinary exposure or relaxation).
+- **Peter Panayi, *The Skeptic*** · EN — [Therapy on tap: Thought Field Therapy offers superficial solutions to deep disturbances](https://www.skeptic.org.uk/2020/11/thought-field-therapy/) (17 November 2020; review by a clinical psychology PhD researcher examining Thought Field Therapy, EFT's direct precursor, and the gap between anecdotal claims and dismantling evidence).
 
 #### Background and personal accounts
 

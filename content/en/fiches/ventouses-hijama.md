@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient manual practice with poorly established, heterogeneous specific effects. Wet cupping (hijama) with skin incisions and fire cupping carry serious risks of bacterial and viral infection, burns, and blood loss."
 claimReviewed: "Cupping and hijama draw out \"impure blood\" or toxins to cure chronic pain, infections, or metabolic diseases."
 evidenceReason: "Specific effects are poorly established and heterogeneous; wet cupping and fire cupping carry risks of severe infection (S. aureus, HCV), burns, and blood loss."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 41
@@ -106,6 +106,8 @@ Warning signs to watch for:
 - **Inserm — Canal Détox** · FR — [Ventouses, crèmes, massages… Des traitements efficaces contre la cellulite, vraiment ?](https://presse.inserm.fr/canal-detox/ventouses-cremes-massages-des-traitements-efficaces-contre-la-cellulite-vraiment/) (critical look at cosmetic suction claims).
 - **AFIS** · FR — [Ventouses, hijama, cupping : une pratique thérapeutique à la mode sans preuve scientifique](https://www.afis.org/Ventouses-hijama-cupping-une-pratique-therapeutique-a-la-mode-sans-preuve) (scientific and historical overview).
 - **UNADFI** · FR — [La médecine prophétique islamique prospère dans les angles morts du système de santé](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/la-medecine-prophetique-islamique-prospere-dans-les-angles-morts-du-systeme-de-sante/) (watchdog analysis of networks and drift risks).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Cupping – Olympic Pseudoscience](https://sciencebasedmedicine.org/cupping-olympic-pseudoscience/) (10 August 2016; critical appraisal of dry and wet cupping claims popularized during the 2016 Olympic Games, highlighting lack of convincing specific efficacy).
+- **Nick Tiller, *Skeptical Inquirer*** · EN — [Phelps Dives Deeper into the Pseudoscience of Cupping](https://skepticalinquirer.org/exclusive/phelps-dives-deeper-into-the-pseudoscience-of-cupping/) (31 October 2023; commentary by an exercise physiologist on athlete endorsements, commercial cupping devices, and the shift away from traditional energy claims).
 
 #### Background and personal accounts
 

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Possible benefits for some symptoms vary by activity. Evidence in dementia remains too uncertain for a conclusion. Replacing established care can cause harm."
 claimReviewed: "Art therapy workshops improve depressive symptoms and well-being during cancer care."
 evidenceReason: "In cancer care, possible benefits for depression and quality of life remain uncertain. Most studies involved music, limiting conclusions about visual arts."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 27
@@ -135,3 +135,4 @@ Warning signs to watch for:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Cochrane** · EN — [Plain-language summary of the dementia review cited above](https://www.cochrane.org/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
+- **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (last reviewed 8 June 2022; patient-facing overview presenting art therapy strictly as emotional support in cancer care, summarizing observational surveys and noting that sessions can surface distressing emotions requiring a qualified therapist).

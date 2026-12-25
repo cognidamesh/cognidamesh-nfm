@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No psychometric foundation validates the Enneagram's nine personality types or arrows. With no demonstrated benefit for mental health or professional training, it exposes participants to Barnum-effect manipulation, workplace coercion, and false memories."
 claimReviewed: "The Enneagram is a scientifically validated psychometric tool for classifying individuals into nine personality types and durably improving mental health or workplace performance."
 evidenceReason: "No clustering study has empirically derived the nine types across 104 samples, no sustained well-being benefit has been shown in medical training, and MIVILUDES flags it as a pseudoscientific New Age practice carrying risks of Barnum-effect manipulation, workplace coercion, and false memories."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 53
@@ -105,3 +105,5 @@ Warning signs to watch for:
 - **AFIS** · FR — [Effet « Forer », effet « Barnum » ou validation subjective](https://www.afis.org/Effet-Forer-effet-Barnum-ou-validation-subjective) (explanation of the Barnum effect).
 - **Méta de Choc** · FR — [Manipulation et développement personnel en entreprise](https://metadechoc.fr/podcast/manipulation-et-developpement-personnel-en-entreprise/) (audio investigation of workplace coaching tools).
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (practical guide to spotting unvalidated training).
+- **Sarah Sloat, *Inverse*** · EN — [Why one popular personality test is "pseudoscientific at best"](https://www.inverse.com/mind-body/enneagram-personality-test-experts-explain) (28 September 2020; interviews with personality psychologists Luke Smillie, Sanjay Srivastava, and Rodica Damian explaining why the Enneagram's top-down types lack empirical validation compared with Big Five and HEXACO models, with caution against workplace use).
+- **Nick Haslam, *The Conversation*** · EN — [Introvert or extrovert, normal or abnormal: the problem with personality types](https://theconversation.com/introvert-or-extrovert-normal-or-abnormal-the-problem-with-personality-types-28906) (30 July 2014, archival explainer; discusses why categorical personality typologies generally fail to match dimensional evidence and can encourage rigid labeling, without addressing the Enneagram specifically).

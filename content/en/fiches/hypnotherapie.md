@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Hypnosis can reduce pain and anxiety around medical procedures. A reduction in sedative doses remains uncertain. Pain relief in irritable bowel syndrome is modest."
 claimReviewed: "Hypnosis alongside anesthesia reduces pain during some procedures."
 evidenceReason: "There is evidence of pain relief during selected procedures as an adjunct to anesthesia."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 20
@@ -120,4 +120,6 @@ Before consulting any practitioner outside a hospital, check whether they hold a
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Frédérique Robin, AFIS** · FR — [Suggestion and false memories](https://www.afis.org/Hypnose-et-faux-souvenirs).
+- **Simone Peters, *The Conversation*** · EN — [Hypnotherapy: panacea or placebo?](https://theconversation.com/hypnotherapy-panacea-or-placebo-8674) (21 November 2012, archival explainer; distinguishes stage myths from clinical hypnotherapy, outlining targeted evidence in pain and irritable bowel syndrome alongside costs and qualification requirements).
+- **Cancer Research UK** · EN — [Hypnotherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/hypnotherapy) (last reviewed 3 October 2022; patient-facing summary reviewing small studies on procedural pain and anxiety and flagging contraindications including psychosis, personality disorders, and epilepsy).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/hypnotherapie/).

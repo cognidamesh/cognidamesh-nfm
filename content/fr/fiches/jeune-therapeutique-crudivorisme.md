@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune preuve clinique ne soutient le jeûne thérapeutique, les cures détox ou les régimes crudivores contre le cancer ou les maladies chroniques. Ces pratiques exposent à la dénutrition, la sarcopénie, des carences graves et à une perte de chance."
 claimReviewed: "Le jeûne thérapeutique, les cures détox et le crudivorisme éliminent les toxines et guérissent ou préviennent le cancer et les maladies chroniques."
 evidenceReason: "Aucune efficacité clinique anticancéreuse ou « détox » démontrée. Risques graves de dénutrition, sarcopénie, carences en B12, perte osseuse et perte de chance."
-updated: "2026-12-21"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 37
@@ -125,6 +125,8 @@ Signaux d'alerte devant inciter à une vigilance immédiate :
 - **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (analyse des kits « détox » commerciaux).
 - **UNADFI** · FR — [Le jeûne contre le cancer : absence de preuves scientifiques et risques avérés](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/le-jeune-contre-le-cancer-absence-de-preuves-scientifiques-et-risques-averes/) (synthèse sur les risques en oncologie).
 - **UNADFI** · FR — [Les scientifiques se prononcent sur les dangers du crudivorisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/les-scientifiques-se-prononcent-sur-les-dangers-du-crudivorisme/) (rappel des risques de carences).
+- **Justin Stebbing, *The Conversation*** · EN — [Why fasting won’t cleanse your body – or beat cancer](https://theconversation.com/why-fasting-wont-cleanse-your-body-or-beat-cancer-267555) (27 octobre 2025 ; mise au point d'un oncologue réfutant les promesses virales de jeûne hydrique de 21 jours censé « affamer » le cancer et rappelant les risques métaboliques et de dénutrition).
+- **Cancer Research UK** · EN — [Alternative cancer diets](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/alternative-cancer-diets) (dernière révision le 6 novembre 2023 ; guide grand public couvrant la thérapie Gerson, le régime macrobiotique et le jeûne, soulignant l'absence de preuve curative et les risques de perte de poids et de dénutrition).
 
 #### Contexte et témoignages
 

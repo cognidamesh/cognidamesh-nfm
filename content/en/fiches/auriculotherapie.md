@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Some forms of ear stimulation may reduce anxiety before surgery. Evidence does not establish Nogier’s map or a lasting benefit for smoking cessation."
 claimReviewed: "Selecting ear points according to Nogier’s map specifically relieves chronic pain."
 evidenceReason: "Pain relief specific to the choice of ear points remains unproven."
-updated: "2026-12-14"
+updated: "2026-12-25"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -98,6 +98,9 @@ Key warning signs include:
 
 - **AFIS** · FR — [The Alimi trial and its control](https://www.afis.org/Vrai-et-faux-placebo).
 - **AFIS** · FR — [The history of smoking cessation claims](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
+- **Jonathan Jarry, McGill OSS** · EN — [Bad Science Lends a Friendly Ear to Ear Seeds](https://www.mcgill.ca/oss/article/pseudoscience/bad-science-lends-friendly-ear-ear-seeds) (29 August 2019; critical explainer on ear acupressure seeds and the inverted-fetus ear map proposed by Paul Nogier).
+- **Harriet Hall, *Skeptical Inquirer*** · EN — [Stick It In Your Ear! How Not To Do Science](https://skepticalinquirer.org/2016/10/stick-it-in-your-ear-how-not-to-do-science/) (Vol. 40, No. 3, online 20 October 2016; methodological critique of unblinded ear acupuncture trials and Paul Nogier's claims).
+- **David Gorski, *Science-Based Medicine*** · EN — [Battlefield acupuncture revisited: That’s it? That‘s all Col. Niemtzow’s got?](https://sciencebasedmedicine.org/battlefield-acupuncture-revisited-thats-it-thats-all-col-niemtzows-got/) (22 December 2008; historical appraisal of the preliminary studies cited to support military auricular "battlefield acupuncture").
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/auriculotherapie/).
 
 #### Background and personal accounts

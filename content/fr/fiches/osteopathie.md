@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pour les douleurs du dos, les bénéfices sont modestes et variables. Aucun bénéfice spécifique établi de la thérapie craniosacrée dans les coliques du nourrisson. Les données de sécurité pédiatrique restent incomplètes."
 claimReviewed: "Les manipulations ostéopathiques améliorent les capacités fonctionnelles des adultes lombalgiques davantage qu’un traitement simulé, dans une mesure cliniquement utile."
 evidenceReason: "Dans la lombalgie, les écarts de capacité fonctionnelle face à une simulation sont modestes ou incertains."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 4
@@ -109,6 +109,9 @@ Signaux d'alerte à surveiller :
 
 - **Richard Monvoisin** · FR — [Une différence statistique est-elle perceptible pour le patient ?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
 - **Richard Monvoisin** · FR — [Commentaire sur la revue craniosacrée de 2024, sans données indépendantes supplémentaires](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/).
+- **Jonathan Jarry, McGill OSS** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (14 octobre 2022 ; synthèse nuancée distinguant les médecins ostéopathes américains des ostéopathes non-médecins et évaluant la faiblesse des preuves cliniques manuelles).
+- **Jonathan Jarry, McGill OSS** · EN — [Even the Best Scientific Studies Can Lie: The Case of Craniosacral Therapy](https://www.mcgill.ca/oss/article/pseudoscience/even-best-scientific-studies-can-lie-case-craniosacral-therapy) (6 février 2020 ; éclairage méthodologique montrant comment l'agrégation de petits essais biaisés peut fausser une méta-analyse sur la thérapie cranio-sacrée).
+- **Stephen Barrett, *Quackwatch*** · EN — [Why Cranial Therapy Is Silly](https://quackwatch.org/related/cranial/) (15 mai 2004, révisé le 11 février 2018 ; mise au point critique sur les postulats anatomiques de la thérapie cranio-sacrée, mentionnant la revue systématique *PLoS ONE* de 2016).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Argumentaire (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 
 #### Contexte et témoignages

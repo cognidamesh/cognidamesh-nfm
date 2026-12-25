@@ -3,7 +3,7 @@ title: "Effets placebo, nocebo et effets contextuels : mécanismes, limites et p
 slug: "placebo-nocebo-effets-contextuels"
 section: "dossiers"
 summary: "Mise au point scientifique sur la terminologie, les essais contrôlés, les bases neurobiologiques, l'effet nocebo, les placebos en ouvert et l'usage rhétorique du placebo dans les pratiques non conventionnelles."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -195,6 +195,9 @@ Retrouvez ces repères sur l'[homéopathie](/fr/fiches/homeopathie/), l'[acupunc
 - **Richard Monvoisin** · FR — [Lombalgie, comment comparer deux gestes ?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
 - **Stéphane Korsia-Meffre, VIDAL** · FR — [Comment fonctionne un essai individuel N-of-1 ?](https://www.vidal.fr/actualites/26936-etudes-n-of-1-un-outil-d-evaluation-et-de-pedagogie-trop-peu-employe.html).
 - **Inserm, Canal Détox** · FR — [Distinguer placebo et nocebo](https://presse.inserm.fr/canal-detox/effet-placebo-effet-nocebo-aucun-effet-vraiment/).
+- **Christopher Labos, McGill OSS** · EN — [Placebo effect is real, and complicated](https://www.mcgill.ca/oss/article/medical-critical-thinking/placebo-effect-real-and-complicated) (8 décembre 2023 ; synthèse accessible sur les mécanismes de l'effet placebo, la régression vers la moyenne et les limites éthiques de la prescription de traitements inactifs).
+- **Ben Colagiuri & Cosette Saunders, *The Conversation*** · EN — [You can catch the ‘nocebo’ effect from family, friends – even social media. But what is it, actually?](https://theconversation.com/you-can-catch-the-nocebo-effect-from-family-friends-even-social-media-but-what-is-it-actually-249844) (20 mars 2025 ; article de vulgarisation sur le rôle de l'apprentissage social et des attentes médiatiques dans l'effet nocebo).
+- **Mike Hall, *The Skeptic*** · EN — [Placebo surgery: why performing fake operations doesn't actually help anyone](https://www.skeptic.org.uk/2025/01/placebo-surgery-why-performing-fake-operations-doesnt-actually-help-anyone/) (20 janvier 2025 ; vulgarisation sur les essais chirurgicaux à groupe simulé et la distinction entre artefact méthodologique, effet contextuel et bénéfice spécifique).
 
 #### Contexte et témoignages
 

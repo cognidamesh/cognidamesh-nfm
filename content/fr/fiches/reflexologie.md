@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Un massage peut détendre. Par rapport à un massage ordinaire du pied, un petit écart est rapporté sur l’anxiété. Les données ne valident pas la carte des organes ni son usage diagnostique."
 claimReviewed: "La pression de zones réflexes précises du pied soulage la douleur plus efficacement qu’un massage comparable."
 evidenceReason: "Un avantage antalgique lié aux points réflexes reste à établir face à un massage comparable."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 31
@@ -118,3 +118,5 @@ Signaux d'alerte :
 
 - **Kathleen Couillard, Agence Science-Presse** · FR — [Pourquoi comparer au massage ? En cancérologie, il manque des comparaisons actives](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2025/01/15/demontre-efficacite-reflexologie-non).
 - **Jonathan Jarry, McGill** · EN — [Ce qu’un massage témoin permet de tester](https://www.mcgill.ca/oss/article/health-pseudoscience/reflexology-research-doesnt-put-its-best-foot-forward).
+- **Stephen Barrett, *Quackwatch*** · EN — [Reflexology: A Close Look](https://quackwatch.org/related/reflex/) (révisé le 28 mars 2015 ; vue d'ensemble des allégations de thérapie zonale, des tests de cartographie diagnostique et de la revue systématique d'Ernst et al. de 2011).
+- **Cancer Research UK** · EN — [Reflexology](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/reflexology) (dernière révision le 17 juin 2022 ; fiche grand public rappelant que la réflexologie ne prévient ni ne guérit aucune maladie et soulignant la petite taille et l'hétérogénéité des essais symptomatiques).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Dans la lombalgie chronique, les résultats varient selon le critère et le groupe témoin. Aucune supériorité établie sur les étirements. Les promesses de guérison et l’emprise dans certains groupes appellent à la vigilance."
 claimReviewed: "Le yoga postural est plus efficace que d’autres exercices adaptés contre la lombalgie chronique."
 evidenceReason: "Dans la lombalgie chronique, le yoga n’a pas montré de supériorité nette sur les autres exercices adaptés."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 23
@@ -112,6 +112,9 @@ Pour une pratique sereine, privilégiez des cours laïcs présentés comme de l'
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Sébastien Point, AFIS** · FR — [Optique et méthode Bates, uniquement pour le yoga des yeux](https://www.afis.org/Yoga-des-yeux-circulez-y-a-rien-a-voir).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Yoga Woo](https://sciencebasedmedicine.org/yoga-woo/) (31 juillet 2013, chronique d'archive ; sépare les effets ordinaires d'exercice doux et les preuves limitées dans la lombalgie chronique des allégations spirituelles ou de détoxification ajoutées à certains cours).
+- **Cancer Research UK** · EN — [Yoga](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/yoga) (dernière révision le 20 avril 2022 ; fiche grand public rappelant l'absence de preuve que le yoga guérit ou prévient le cancer, résumant les petites études de soins de support et précisant les précautions posturales).
+- **Neil Tuttle, *The Conversation*** · EN — [Can yoga really wreck your body?](https://theconversation.com/can-yoga-really-wreck-your-body-4948) (22 janvier 2012, chronique d'archive ; analyse d'un physiothérapeute mettant en balance les blessures graves rares et risques articulaires des postures extrêmes face aux bénéfices généraux de l'activité physique régulière).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/yoga/).
 
 #### Contexte et témoignages

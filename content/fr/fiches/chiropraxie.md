@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Lombalgie, bénéfice modeste comparable à d’autres soins. Des dissections artérielles ont été observées après manipulation du cou. Les registres de cas ne mesurent ni le risque par séance ni la part causée par le geste."
 claimReviewed: "Chez l’adulte souffrant de lombalgie chronique, les manipulations vertébrales apportent un soulagement supérieur à celui des autres traitements recommandés."
 evidenceReason: "Dans la lombalgie chronique, les essais ne montrent pas de supériorité des manipulations sur les autres soins recommandés pour soulager la douleur à court terme."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 3
@@ -114,6 +114,8 @@ Signaux d'alerte à repérer avant ou pendant un suivi :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **NCCIH** · EN — [Mobilisation, manipulation et risques](https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know).
+- **Sam Homola, *Science-Based Medicine*** · EN — [Chiropractic Vertebral Subluxations: Science vs. Pseudoscience](https://sciencebasedmedicine.org/chiropractic-vertebral-subluxations-science-vs-pseudoscience/) (1er octobre 2010 ; analyse d'un chiropracteur retraité distinguant la subluxation orthopédique du concept vitaliste non vérifié de subluxation chiropratique).
+- **Jonathan Jarry, McGill OSS** · EN — [The Crank Magnetism of Chiropractors](https://www.mcgill.ca/oss/article/medical-pseudoscience/crank-magnetism-chiropractors) (2 janvier 2026 ; synthèse examinant comment les croyances autour de la subluxation coexistent, chez une partie de la profession, avec des allégations extra-musculosquelettiques et de la réticence vaccinale).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/chiropraxie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 
 #### Contexte et témoignages

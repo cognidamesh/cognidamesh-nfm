@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Adding mistletoe to usual care did not improve survival in an advanced pancreatic cancer trial. Major risks include foregoing treatment and measles outbreaks observed in some undervaccinated communities."
 claimReviewed: "Mistletoe injections can replace cancer treatment and prolong survival."
 evidenceReason: "Mistletoe cannot replace cancer treatment. MISTRAL found no significant survival gain."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 16
@@ -92,6 +92,9 @@ Mistletoe findings apply to specific extracts and indications. Measles investiga
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **AFIS** · FR — [Principles of anthroposophic medicine](https://www.afis.org/La-medecine-anthroposophique).
+- **Pablo Rougerie, *Science Feedback* (*Health Feedback*)** · EN — [Can mistletoe cure cancer?](https://science.feedback.org/can-mistletoe-cure-cancer/) (16 May 2023; fact-check reviewing *Viscum album* / Iscador extracts in oncology, methodological flaws and conflicts of interest documented in survival trials (notably by the Freuding et al. 2019 systematic review), and NCI/NCCIH positions).
+- **Simon Singh & Edzard Ernst, Good Thinking Society** · EN — [Good Thinking About… Anthroposophic Medicine](https://goodthinkingsociety.org/projects/good-thinking-about/good-thinking-about-anthroposophic-medicine/) (26 March 2015, updated 30 March 2015; concise summary from *Trick or Treatment?* covering anthroposophic premises, fermented mistletoe extracts, homeopathy-style preparations, and associated risks).
+- **David Gorski, *Science-Based Medicine*** · EN — [A University of Michigan Medical School alumnus confronts anthroposophic medicine at his alma mater](https://sciencebasedmedicine.org/a-university-of-michigan-medical-school-alumnus-confronts-anthroposophic-medicine-at-his-alma-mater/) (14 March 2011, updated 13 July 2017; surgical oncologist's critique examining anthroposophic medical claims, Iscador, homeopathic remedies, and documented under-vaccination in some anthroposophic communities).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Background and personal accounts

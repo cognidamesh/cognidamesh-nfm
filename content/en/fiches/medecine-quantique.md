@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Misuse of quantum physics terminology lacking biological plausibility or proven clinical efficacy. Bioresonance tests are invalid (AWMF 2024 guideline) and several devices face FDA enforcement actions and French physiotherapy bans."
 claimReviewed: "Quantum medicine and bioresonance diagnose and rebalance cellular electromagnetic or vibrational fields to treat allergies, pain, or cancer."
 evidenceReason: "Complete misuse of quantum physics, invalid diagnostic tests (AWMF 2024), and devices targeted by FDA enforcement and French physiotherapy regulators."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 40
@@ -111,6 +111,8 @@ Warning signs to watch for:
 - **McGill Office for Science and Society (OSS)** · EN — [Quantum University Misuses Physics to Train Fake Doctors](https://www.mcgill.ca/oss/article/medical-critical-thinking-pseudoscience/quantum-university-misuses-physics-train-fake-doctors) (assessment of unrecognized "quantum medicine" diplomas).
 - **UNADFI** · FR — [Comment expliquer le succès de la « médecine quantique » ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/comment-expliquer-le-succes-de-la-medecine-quantique/) (analysis of commercial and psychological appeal).
 - **UNADFI** · FR — [Thérapies énergétiques : un détournement de concepts scientifiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/therapies-energetiques-un-detournement-de-concepts-scientifiques/) (watchdog monitoring of energetic claims).
+- **Sadri Hassani, *Skeptical Inquirer*** · EN — [Deepak Chopra’s "Physics"](https://skepticalinquirer.org/2016/05/deepak-chopras-physics/) (Vol. 40, No. 1, 2 May 2016; physicist's critique addressing the misuse of quantum mechanics, energy, and field terminology in "quantum healing" claims).
+- **Stephen Barrett, *Quackwatch*** · EN — [Quack “Electrodiagnostic” Devices](https://quackwatch.org/related/electro/) (revised 14 February 2018, archival review; overview of electroacupuncture according to Voll, electrodermal screening, and bioresonance devices, summarizing negative double-blind studies and regulatory actions).
 
 #### Background and personal accounts
 

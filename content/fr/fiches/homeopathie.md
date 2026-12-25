@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice clinique robuste face au placebo. Les faibles signaux sur deux critères ne justifient pas de remplacer un traitement éprouvé ou une vaccination. Les basses dilutions peuvent contenir des substances actives."
 claimReviewed: "Les nosodes homéopathiques protègent de la rougeole et peuvent remplacer la vaccination."
 evidenceReason: "Remplacer une vaccination par des nosodes laisse la personne sans protection démontrée."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 10
@@ -102,6 +102,9 @@ Contrairement à une idée répandue, « sans molécule active » ne signifie pa
 
 - **AFIS** · FR — [Les principes de l’homéopathie](https://www.afis.org/Qu-est-ce-que-l-homeopathie).
 - **Catherine Crépeau, Agence Science-Presse** · FR — [Cinq mythes sur l’homéopathie (2019), à lire en distinguant hautes et basses dilutions](https://www.scientifique-en-chef.gouv.qc.ca/impact-recherche/5-mythes-tenaces-sur-lhomeopathie/).
+- **Joe Schwarcz, McGill OSS** · EN — [Homeopathy is scientifically implausible](https://www.mcgill.ca/oss/article/medical-pseudoscience/homeopathy-scientifically-implausible) (12 janvier 2024 ; rappel des principes de Hahnemann, des hautes dilutions au-delà de la limite d'Avogadro et de l'absence d'efficacité spécifique au-delà du placebo).
+- **Scott Gavura, *Science-Based Medicine*** · EN — [Homeopathy: Magical thinking, not medicine](https://sciencebasedmedicine.org/homeopathy-magical-thinking-not-medicine/) (19 décembre 2024 ; synthèse d'un pharmacien abordant l'implausibilité pharmacologique, les rapports institutionnels britannique et australien et les enjeux de réglementation).
+- **Cancer Research UK** · EN — [Homeopathy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/homeopathy) (dernière révision le 13 octobre 2022 ; fiche grand public oncologique rappelant l'absence de preuve scientifique de prévention ou de traitement du cancer et la faiblesse des petites études symptomatiques).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Argumentaire (FR)](https://nofakemed.fr/argumentaire-homeopathie/) · [Tribune (FR)](https://nofakemed.fr/la-tribune-homeopathie/) · [Tribune (EN)](https://nofakemed.fr/tribune-homeopathie-english/).
 
 #### Contexte et témoignages

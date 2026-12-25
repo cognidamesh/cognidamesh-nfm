@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pratiqué comme activité physique adaptée d'équilibre, le Tai-Chi réduit les chutes chez les personnes âgées à domicile sans surpasser d'autres exercices adaptés. Les allégations liées au Qi, au cancer ou au cœur restent faibles, biaisées ou infondées."
 claimReviewed: "Le Qi Gong et le Tai-Chi-Chuan agissent en rééquilibrant l'énergie vitale (Qi) et offrent une efficacité thérapeutique supérieure à une activité physique adaptée conventionnelle."
 evidenceReason: "Comme activité physique adaptée d'équilibre, le Tai-Chi réduit le risque de chutes chez les seniors (haute certitude sur le nombre de chuteurs), sans supériorité établie sur d'autres exercices adaptés ni validation du Qi ; les preuves sur le Qi Gong, la prévention cardiovasculaire ou le cancer restent faibles, biaisées ou absentes."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 50
@@ -116,6 +116,7 @@ Signaux d'alerte :
 
 - **AFIS** · FR — [Les académiciens baissent les bras](https://www.afis.org/Les-academiciens-baissent-les-bras) (analyse critique du rapport de l'Académie de médecine de 2013 sur les thérapies complémentaires).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (repères synthétiques sur la distinction entre activité physique et théories énergétiques).
+- **Samuel Nyman, *The Conversation*** · EN — [Tai chi health benefits? What the research says](https://theconversation.com/tai-chi-health-benefits-what-the-research-says-130630) (14 février 2020 ; synthèse accessible sur les bénéfices potentiels d'équilibre, soulignant que la supériorité sur d'autres activités physiques adaptées n'est pas établie).
 
 #### Contexte et témoignages
 

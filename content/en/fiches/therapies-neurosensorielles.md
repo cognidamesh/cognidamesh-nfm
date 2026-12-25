@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No reliable benefit of auditory integration training for language in autistic children. French HAS guidance explicitly advises against Tomatis in this setting. The main risk is delayed access to appropriate care."
 claimReviewed: "Auditory integration training, including the Tomatis method, improves language in autistic children."
 evidenceReason: "No reliable benefit of auditory integration training for language in autistic children."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 25
@@ -104,4 +104,7 @@ Before paying for any sensory program for a child, consult the child's pediatric
 - **Dérives scolaires** · FR — [Monitoring the claims of the Quertant method in education](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
 - **Autisme Info Service** · FR — [Autism news and French institutional guidance portal](https://www.autismeinfoservice.fr/actualites/autisme/).
 - **Maison de l’autisme** · FR — [Choosing interventions for a child](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Auditory Integration Training](https://sciencebasedmedicine.org/auditory-integration-training/) (26 June 2013, archival review; evaluates auditory integration training and the Tomatis method, noting the lack of evidence supporting their use for autism spectrum disorders).
+- **Stephen Barrett, *Quackwatch*** · EN — [Mental Help: Procedures to Avoid](https://quackwatch.org/related/mentserve/) (9 November 2008, updated 8 November 2023, archival review; covers Bérard's Auditory Integration Training and the 1997 FDA import ban on Tomatis "Electric Ear" devices alongside other unvalidated mental-health procedures).
+- **Association for Science in Autism Treatment (ASAT)** · EN — [Auditory Integration Training (AIT)](https://asatonline.org/for-parents/learn-more-about-specific-treatments/auditory-integration-training-ait/) (12 November 2013, updated 13 January 2021; parent-facing summary classifying AIT and the Tomatis method as untested, citing the 2002/2004 ASHA position and the 2011 Cochrane review).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/therapies-neurosensorielles/).

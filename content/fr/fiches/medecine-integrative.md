@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des soins de support peuvent aider pendant et après les traitements du cancer. Le label « intégratif » ne garantit pas l’efficacité de chaque pratique. Vérifier les interactions et éviter les substitutions."
 claimReviewed: "Le label « médecine intégrative » garantit que les soins proposés soulagent les symptômes et prolongent la survie en cancérologie."
 evidenceReason: "Certains soins de support soulagent des symptômes. Le label seul ne permet pas de conclure à un gain de survie. Chaque intervention doit être évaluée séparément."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 30
@@ -134,6 +134,9 @@ Points de vigilance pour les patients :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **INCa** · FR — [Parler des approches complémentaires à l’équipe soignante (archive Web du 12 juillet 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
+- **Jonathan Jarry, McGill OSS** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (29 octobre 2020 ; analyse expliquant comment des pratiques non validées pénètrent les hôpitaux universitaires sous l'étiquette « médecine intégrative »).
+- **Edzard Ernst, *The Skeptic*** · EN — [Integrative medicine: Mixing cow pie with apple pie](https://www.skeptic.org.uk/2021/03/integrative-medicine-mixing-cow-pie-with-apple-pie/) (12 mars 2021 ; critique point par point des définitions usuelles de la médecine intégrative et de leur reprise de principes déjà intégrés aux soins fondés sur les preuves).
+- **David Gorski, *Science-Based Medicine*** · EN — [“Integrative” medicine versus “alternative” medicine](https://sciencebasedmedicine.org/integrative-medicine-versus-alternative-medicine/) (15 mai 2016 ; analyse du glissement terminologique de « médecine alternative » vers « complémentaire » puis « intégrative » et de ses conséquences sur les exigences de preuve).
 
 #### Contexte et témoignages
 

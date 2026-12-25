@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Lifestyle advice can help. Clinical evidence does not support alkaline regimens or vitalism. Forgoing effective treatment or following a highly restrictive diet can cause harm."
 claimReviewed: "Naturopathic alkaline regimens correct diet-induced “tissue acidosis” and prevent cancer."
 evidenceReason: "Alkaline regimens have no proven cancer prevention benefit. Restrictive diets can cause deficiencies."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 11
@@ -98,6 +98,8 @@ Trials of combined programs do not validate claims about “detoxification” or
 - **Inserm, Canal Détox** · FR — [Which fasting protocols have been studied in cancer?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/).
 - **Julie Pacorel, AFP Factuel** · FR — [Investigating claims that fasting cures cancer](https://factuel.afp.com/doc.afp.com.34HP8J9).
 - **AFP Factuel** · FR — [Alkaline diets and cancer](https://factuel.afp.com/doc.afp.com.34NB77D).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Pushing Naturopathy in Canada](https://sciencebasedmedicine.org/pushing-naturopathy-in-canada/) (11 January 2023; critique of campaigns promoting naturopaths as primary-care providers, highlighting practice heterogeneity and divergence from evidence-based standards).
+- **Barry L. Beyerstein, *Quackwatch*** · EN — [Naturopathy: A Critical Analysis](https://quackwatch.org/naturopathy/general/beyerstein/) (12 May 2004, archival review; separates standard lifestyle advice from vitalism and unvalidated modalities taught in naturopathic curricula).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/naturopathie/) · [Position paper (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
 
 #### Background and personal accounts
@@ -115,3 +117,7 @@ These documents describe debates and individual experiences. They cannot establi
 
 - Méta de Choc · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/).
 - CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
+
+**Personal accounts**
+
+- **Britt M. Hermes, *Skeptical Inquirer*** · EN — [Beware the Naturopathic Cancer Quack](https://skepticalinquirer.org/2020/03/beware-the-naturopathic-cancer-quack/) (Vol. 44, No. 2, 3 March 2020; personal account and critique by a former licensed U.S. naturopath examining unvalidated oncology practices and training gaps).

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique rigoureuse n'établit d'efficacité spécifique des bols chantants, des fréquences 432/528 Hz ou de la protéodie (0 essai clinique humain dans PubMed). Distincte de la musicothérapie clinique, la sonothérapie expose au risque de perte de chance si elle se substitue aux soins."
 claimReviewed: "La sonothérapie (bols tibétains, diapasons, fréquences 432 Hz et protéodie) exerce une action thérapeutique spécifique sur les maladies organiques, la douleur, les acouphènes ou les troubles psychiques."
 evidenceReason: "La seule revue systématique sur les bols chantants (4 études) refuse toute recommandation clinique, l'essai sur bol frappé ne montre aucun effet objectif face au silence, la protéodie ne compte aucun essai clinique humain dans PubMed (une seule étude expérimentale sur le pois, PMID 32995644) et les allégations vibratoires ou anticancéreuses sont dénuées de base physique."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 54
@@ -112,3 +112,11 @@ Signaux d'alerte :
 - **UNADFI** · FR — [Salon Marjolaine : gare aux promesses illusoires](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/salon-marjolaine-gare-aux-promesses-illusoires/) (signalements de dérives en salon bien-être).
 - **UNADFI** · FR — [Annulation d'un projet pseudo-médico-artistique](https://www.unadfi.org/actualites/groupes-et-mouvances/annulation-dun-projet-pseudo-medico-artistique/) (alerte sur un projet en milieu scolaire).
 - **Méta de Choc** · FR — [Les énergies vibratoires](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (analyse critique du vocabulaire vibratoire contemporain).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les expériences individuelles. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+**Récits et témoignages**
+
+- **David Weinberg, *The Skeptic*** · EN — [A not-so-sound therapy: my Biofield Tuning experience](https://www.skeptic.org.uk/2025/12/a-not-so-sound-therapy-my-biofield-tuning-experience/) (3 décembre 2025 ; récit critique de terrain d'un médecin universitaire lors d'une séance de « biofield tuning » aux diapasons, mettant en évidence le détournement de notions de physique).

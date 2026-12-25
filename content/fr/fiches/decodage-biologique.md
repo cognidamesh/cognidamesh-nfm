@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice anticancéreux démontré. Les explications proposées contredisent la biologie tumorale. Le risque majeur est le renoncement aux traitements."
 claimReviewed: "Résoudre un conflit psychique peut guérir un cancer selon la méthode Hamer."
 evidenceReason: "La résolution d’un conflit ne guérit pas un cancer. Reporter les soins peut compromettre la survie."
-updated: "2026-12-14"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 28
@@ -123,6 +123,8 @@ Signaux devant alerter immédiatement un patient ou ses proches :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Les variantes du décodage biologique](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
+- **David Gorski, *Science-Based Medicine*** · EN — [The “Iron Rule of Cancer”: The dangerous cancer quackery that is the “German New Medicine”](https://sciencebasedmedicine.org/the-iron-rule-of-cancer-the-new-german-medicine-and-cancer-quackery/) (5 octobre 2009, mis à jour le 7 mars 2010, texte d'archive ; analyse oncologique détaillée des cinq lois biologiques de Ryke Geerd Hamer et des dangers mortels de l'arrêt des traitements conventionnels).
+- **David Gorski, *Science-Based Medicine*** · EN — [Biologie Totale and other bastard offspring of Ryke Geerd Hamer’s German New Medicine](https://sciencebasedmedicine.org/biologie-totale-the-french-cousin-to-the-cancer-quackery-known-as-the-german-new-medicine/) (8 mars 2010, mis à jour le 9 mars 2010, texte d'archive ; retrace comment la Biologie Totale de Claude Sabbah et des courants dérivés ont adapté les thèses de Hamer en France et au Québec, à partir d'enquêtes de Radio-Canada).
 
 #### Contexte et témoignages
 

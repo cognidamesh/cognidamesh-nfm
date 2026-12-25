@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La MBCT est une option chez certains adultes à risque élevé de rechute dépressive. Pour l’anxiété, les résultats varient selon le programme et le comparateur. Des effets indésirables sont documentés."
 claimReviewed: "Un programme clinique de thérapie cognitive basée sur la pleine conscience peut prévenir les rechutes dépressives chez certains adultes."
 evidenceReason: "La MBCT est une option documentée pour prévenir les rechutes dépressives face aux soins usuels, sans supériorité établie sur les contrôles psychologiques actifs."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 21
@@ -166,6 +166,9 @@ Gardez vos distances avec tout programme qui promet une transformation cérébra
 
 - **Élisabeth Feytit, Méta de Choc** · FR — [La méditation, épisodes 6.6 sur les effets indésirables et 6.7 sur l’école. La série en onze parties mêle témoignages et études](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-meditation/).
 - **Jonathan Jarry, Agence Science-Presse** · FR — [Comment lire les critères composites dans les essais de méditation](https://www.sciencepresse.qc.ca/actualites-scientifiques/detecteur-rumeurs/2025/09/03/meditation-pleine-conscience-efficace-prouve).
+- **Jonathan Jarry, McGill OSS** · EN — [Mindfulness Meditation Often Fails the Scientific Test](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/mindfulness-meditation-often-fails-scientific-test) (19 janvier 2024 ; revue vulgarisée des méta-analyses sur la pleine conscience expliquant l'impact du choix des groupes témoins face aux promesses commerciales des applications).
+- **Miguel Farias, *The Conversation*** · EN — [Meditation can be harmful – and can even make mental health problems worse](https://theconversation.com/meditation-can-be-harmful-and-can-even-make-mental-health-problems-worse-230435) (19 juillet 2024 ; synthèse sur les effets indésirables tels qu'anxiété, dépression, dissociation et dépersonnalisation documentés dans la recherche sur la méditation et la nécessité d'un consentement éclairé).
+- **Stuart Vyse, *Skeptical Inquirer*** · EN — [Is Meditating Bad for You?](https://skepticalinquirer.org/exclusive/is-meditating-bad-for-you/) (13 octobre 2026 ; évaluation méthodologique nuancée des études qualitatives sur les effets indésirables comme Lindahl et al. 2017, distinguant les cas documentés des estimations d'incidence globale).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/meditation/).
 
 #### Contexte et témoignages

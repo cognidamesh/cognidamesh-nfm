@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Si la marche en forêt et l'accès aux espaces verts soutiennent l'activité physique et la détente générale (OMS Europe 2016), aucune efficacité thérapeutique spécifique de la sylvothérapie n'est établie (certitude GRADE très faible, aucun effet sur la tension artérielle en ECR)."
 claimReviewed: "La sylvothérapie (bains de forêt ou shinrin-yoku) constitue une thérapie spécifique capable de prévenir ou traiter l'hypertension, la dépression, les troubles immunitaires ou les maladies organiques grâce aux phytoncides et à l'énergie des arbres."
 evidenceReason: "Si la marche en espace vert contribue au bien-être général, les méta-analyses récentes montrent une certitude GRADE très faible, des biais majeurs (absence d'aveugle, valeurs basales déséquilibrées, comparateurs urbains stressants) et aucune efficacité spécifique démontrée sur les maladies organiques ou la pression artérielle en ECR."
-updated: "2026-12-21"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 59
@@ -106,3 +106,4 @@ Signaux d'alerte :
 - **AFIS** · FR — [Arbres à calme… Dialogue avec nos lecteurs : sylvothérapie](https://www.afis.org/Arbres-a-calme) (distinction entre agrément d'une promenade en forêt et pensée magique).
 - **AFIS** · FR — [Dossier Sylvothérapie](https://www.afis.org/+-Sylvotherapie-+) (articles critiques complémentaires sur les bains de forêt).
 - **McGill OSS** · EN — [Niagara Falls and the Nebulous Positive Effects of Negative Ions](https://www.mcgill.ca/oss/article/environment-general-science/niagara-falls-and-nebulous-positive-effects-negative-ions) (examen des allégations thérapeutiques liées aux « ions négatifs » en milieu naturel).
+- **Brian Eggo, *The Skeptic*** · EN — [Spending time outdoors is healthy and great – we don’t need to sell it as “forest bathing”!](https://www.skeptic.org.uk/2022/08/spending-time-outdoors-is-healthy-and-great-we-dont-need-to-sell-it-as-forest-bathing/) (17 août 2022, mis à jour le 23 décembre 2022 ; distingue les effets ordinaires de la marche en plein air des promesses excessives du « shinrin-yoku » et rappelle son origine japonaise des années 1980).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique énergétique fondée en 1922 sans fondement biophysique ni efficacité spécifique démontrée face au placebo ; les effets ressentis relèvent du contexte et son usage expose à des risques de perte de chance et d'emprise."
 claimReviewed: "Le Reiki canalise une énergie universelle par imposition des mains ou à distance pour soulager la douleur, l'anxiété, la dépression ou accompagner des pathologies graves comme le cancer."
 evidenceReason: "Aucun biochamp n'est détectable en aveugle et aucune efficacité spécifique supérieure au placebo n'est démontrée ; son usage expose à des pertes de chance et à des risques d'emprise documentés."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 35
@@ -173,6 +173,9 @@ Signaux d'alerte devant inciter à la prudence :
 - **SKEPP** · NL — [Reiki](https://skepp.be/alternatieve-behandelingen/reiki) (fiche d'information critique belge sur l'absence de base biophysique et clinique).
 - **Association Française pour l'Information Scientifique (AFIS)** · FR — [Les dangers des croyances New Age](https://www.afis.org/Les-dangers-des-croyances-New-Age) (analyse des glissements entre bien-être New Age et dérives thérapeutiques).
 - **UNADFI** · FR — [Le Reiki et ses dérives](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/reiki-et-ses-derives/) (dossier associatif de vigilance sur les signalements et les risques d'emprise).
+- **Jonathan Jarry, McGill OSS** · EN — [Should We Take Reiki Seriously?](https://www.mcgill.ca/oss/article/health-pseudoscience/should-we-take-reiki-seriously) (19 février 2020 ; synthèse accessible sur les origines du reiki, l'hypothèse non mesurable d'« énergie vitale » et sa présence dans certains centres hospitaliers malgré la faiblesse des preuves cliniques).
+- **David Gorski, *Science-Based Medicine*** · EN — [No, editors of The Atlantic, reiki does not work](https://sciencebasedmedicine.org/no-editors-of-the-atlantic-reiki-does-not-work/) (9 mars 2020 ; réponse critique à un article grand public favorable au reiki, rappelant les effets contextuels, les limites des études sans aveugle et les risques d'intégration hospitalière).
+- **Thomas J. Wheeler, *Skeptical Inquirer*** · EN — [Responding to a Burst of Reiki from Turkey](https://skepticalinquirer.org/exclusive/responding-to-a-burst-of-reiki-from-turkey/) (18 mars 2026 ; analyse méthodologique des essais sur le reiki publiés en 2024–2025 en Turquie dans des revues infirmières, relevant le déséquilibre d'attention des groupes témoins, l'absence de contrôle de l'aveugle et l'omission des explications contextuelles).
 
 #### Contexte et témoignages
 

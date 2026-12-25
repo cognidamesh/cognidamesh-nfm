@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Coercive rebirthing has caused fatal child asphyxiation (banned by law in Colorado). Prolonged hyperventilation slashes cerebral blood flow by 45.5% without robust clinical efficacy trials, and MIVILUDES warns of induced false memories and psychosis—distinct from regulated Gestalt psychotherapy."
 claimReviewed: "Rebirthing, holotropic breathwork, and related neo-experiential methods safely heal trauma or attachment disorders by reliving birth or practicing prolonged hyperventilation."
 evidenceReason: "Coercive rebirthing is banned by statute in Colorado following fatal asphyxiation and condemned by APSAC; prolonged hyperventilation cuts cerebral blood flow by 45.5% without robust clinical efficacy trials, and MIVILUDES warns of induced false memories and psychotic decompensation."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 56
@@ -112,3 +112,12 @@ Warning signs to watch for:
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (summary on neo-experiential practices).
 - **AFIS** · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique) (critical analysis of regression therapies).
 - **AFIS** · FR — [La biologie totale à la Sorbonne](https://www.afis.org/La-biologie-totale-a-la-Sorbonne) (context on alternative breathwork techniques).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Holotropic Breathwork](https://sciencebasedmedicine.org/holotropic-breathwork/) (23 October 2019; critical overview of Stanislav Grof's hyperventilation method explaining how hypocapnia produces altered sensations while noting the lack of robust clinical validation and physiological risks).
+
+#### Background and personal accounts
+
+These documents provide historical context and documented investigations. They cannot establish effectiveness or how often harms occur.
+
+**Archives and commentary**
+
+- **Larry Sarner, *Quackwatch*** · EN — [“Rebirthers” Receive 16-Year Prison Terms](https://quackwatch.org/consumer-education/News/rebirthing/) (19 June 2001, archival news report; summarizes the 2001 Colorado convictions following the fatal coercive rebirthing session involving Candace Newmaker and passage of Candace's Law).

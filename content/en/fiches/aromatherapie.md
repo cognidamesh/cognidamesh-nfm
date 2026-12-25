@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Peppermint oil capsules may offer short-term relief in irritable bowel syndrome. Essential oils can cause poisoning, especially in young children."
 claimReviewed: "Enteric-coated peppermint oil capsules relieve symptoms of irritable bowel syndrome."
 evidenceReason: "Some peppermint oil capsules may relieve symptoms in the short term. Certainty is very low and adverse events are more common than with placebo."
-updated: "2026-12-16"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 12
@@ -97,6 +97,8 @@ It is **established** that essential oils contain potent molecules with document
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Catherine Crépeau, Agence Science-Presse** · FR — [Lavender and endocrine effects, interpreting a safety signal](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2021/09/14/huile-lavande-perturbateur-endocrinien-prouve).
+- **Joe Nickell, *Skeptical Inquirer*** · EN — [Aromatherapy: ‘Healing’ by the Scents of Smell](https://skepticalinquirer.org/2021/04/aromatherapy-healing-by-the-scents-of-smell/) (Vol. 45, No. 3, 30 April 2021; historical and critical overview of aromatherapy's therapeutic and energetic claims beyond contextual relaxation).
+- **Jonathan Jarry, McGill OSS** · EN — [Step Right Up! Essential Oils Boost Your Memory (Maybe Not)!](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition-pseudoscience/step-right-essential-oils-boost-your-memory-maybe-not) (25 August 2023; methodological appraisal of a small, industry-funded study on overnight essential-oil diffusion and memory claims).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/aromatherapie/) · [Position paper (FR)](https://nofakemed.fr/argumentaire-aromatherapie/).
 
 #### Background and personal accounts
@@ -117,3 +119,4 @@ These documents describe debates and individual experiences. They cannot establi
 - Méta de Choc · FR — [MLM ou arnaque pyramidale ?](https://metadechoc.fr/podcast/mlm-ou-arnaque-pyramidale/).
 - Méta de Choc · FR — [Comment le New Age cible les femmes](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/).
 - CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
+- **Harriet Hall, *Science-Based Medicine*** · EN — [dōTERRA: Multilevel Marketing of Essential Oils](https://sciencebasedmedicine.org/doterra-multilevel-marketing-of-essential-oils/) (22 January 2013, updated 11 June 2019; critical background examining multilevel marketing practices around essential oils and the gap between promotional claims and clinical evidence).

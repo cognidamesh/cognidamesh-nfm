@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les postulats propres de la PNL (systèmes VAKOG, lecture des mouvements oculaires, « reprogrammation ») sont expérimentalement réfutés et les synthèses cliniques concluent à l'insuffisance de preuves spécifiques. Dérives signalées en coaching et hybridation avec la biologie totale."
 claimReviewed: "La programmation neuro-linguistique (PNL) repose sur des lois neuropsychologiques validées (systèmes VAKOG, mouvements oculaires) et constitue une psychothérapie efficace."
 evidenceReason: "Ses postulats propres (mouvements oculaires, systèmes sensoriels) sont expérimentalement réfutés et les revues systématiques concluent à un manque de preuves d'efficacité clinique spécifique."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 44
@@ -108,6 +108,8 @@ Signaux d'alerte à repérer :
 - **AFIS** · FR — [Programmation neuro-linguistique : des formations sur décalogue](https://www.afis.org/Programmation-neuro-linguistique-des-formations-sur-decalogue) (décryptage du marché des formations certifiantes en PNL).
 - **UNADFI** · FR — [Programmation Neurolinguistique](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/programmation-neurolinguistique/) (présentation critique et points de vigilance sur les usages dévoyés).
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (mise en contexte des approches brèves de développement personnel).
+- **Martin Parkinson, *The Skeptic*** · EN — [A Brief Introduction to NLP (Neuro Linguistic Programming)](https://www.skeptic.org.uk/2003/08/intro-to-nlp/) (Vol. 16, n° 3, 11 août 2003, mis à jour le 23 juin 2021, texte d'archive ; analyse critique des origines de la PNL, des systèmes sensoriels préférentiels et des allégations liées aux mouvements oculaires).
+- **Adam R. Nicholls, *The Conversation*** · EN — [Five unscientific methods some sports coaches use](https://theconversation.com/five-unscientific-methods-some-sports-coaches-use-99422) (9 juillet 2018 ; résume l'absence de preuve empirique convaincante pour la PNL, aux côtés des styles d'apprentissage et de la Brain Gym, dans les formations de coaching).
 
 #### Contexte et témoignages
 

@@ -3,7 +3,7 @@ title: "Anthroposophy: doctrine, schooling, biodynamics, health, and institution
 slug: "anthroposophie"
 section: "dossiers"
 summary: "Evidence-based review of anthroposophy beyond medicine: Rudolf Steiner's cosmology, Steiner-Waldorf schools, biodynamic farming, health care, economic ecosystem, and critical benchmarks."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "22 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -273,6 +273,9 @@ Related dossiers and sheets — [Anthroposophic Medicine](/en/fiches/medecine-an
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **AFIS** · FR — [Anthroposophie, biodynamie, médecine, éducation : une ambition ésotérique globale ?](https://www.afis.org/Anthroposophie-biodynamie-medecine-education-une-ambition-esoterique-globale); [Cultiver avec la Lune : superstition ou technique validée ?](https://www.afis.org/Cultiver-avec-la-Lune-superstition-ou-technique-validee); [Les écoles Steiner-Waldorf, l'anthroposophie et la vaccination](https://www.afis.org/Les-ecoles-Steiner-Waldorf-et-la-vaccination).
+- **Michael Marshall, *The Skeptic*** · EN — [Rudolf Steiner: psychic, cult leader, cancer quack, and pseudoscience polymath](https://www.skeptic.org.uk/2026/12/rudolf-steiner-psychic-cult-leader-cancer-quack-and-pseudoscience-polymath/) (21 December 2026; biographical and critical overview covering Rudolf Steiner's trajectory, biodynamic agriculture, anthroposophic medicine including mistletoe preparations, Steiner-Waldorf schooling, and racial-hierarchy passages).
+- **David Mountain, *Skeptical Inquirer*** · EN — [Environmentalism and the Fringe](https://skepticalinquirer.org/2021/06/environmentalism-and-the-fringe/) (Vol. 45, No. 4, 22 June 2021; critical review situating Rudolf Steiner's biodynamic agriculture within broader esoteric currents in environmentalism).
+- **Jonathan Jarry, McGill OSS** · EN — [The World Health Organization Has a Pseudoscience Problem](https://www.mcgill.ca/oss/article/critical-thinking-pseudoscience/world-health-organization-has-pseudoscience-problem) (28 April 2023; critical explainer examining the 2023 WHO training benchmark document on anthroposophic medicine and its glossary terminology).
 - **Collectif NoFakeMed** · FR (independent external resource, unaffiliated) — [Anthroposophic medicine (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Background and personal accounts

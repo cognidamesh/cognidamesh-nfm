@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Bénéfices possibles sur certains symptômes, avec des résultats variables selon l’activité. Les données restent trop incertaines dans la démence. Le remplacement de soins expose à une perte de chance."
 claimReviewed: "Les ateliers d’art-thérapie améliorent les symptômes dépressifs et le bien-être pendant les soins oncologiques."
 evidenceReason: "En oncologie, les bénéfices possibles sur la dépression et la qualité de vie sont incertains. Les études portent surtout sur la musique, ce qui limite les conclusions sur les arts plastiques."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 27
@@ -135,3 +135,4 @@ Signaux devant alerter :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Cochrane** · FR — [Résumé grand public de la revue sur la démence déjà citée](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
+- **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (dernière révision le 8 juin 2022 ; fiche grand public présentant l'art-thérapie comme un soutien émotionnel en oncologie, synthétisant les études disponibles et rappelant qu'elle peut faire émerger des émotions pénibles nécessitant un encadrement qualifié).

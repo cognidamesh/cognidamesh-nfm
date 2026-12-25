@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice démontré sur la survie ou la rémission du cancer. L’essai exploratoire sur des fragments d’ARN portait sur les plaquettes. Renoncer au traitement oncologique expose à un risque majeur."
 claimReviewed: "Les produits Beljanski peuvent remplacer un traitement anticancéreux et améliorer la survie."
 evidenceReason: "Aucun gain de survie établi. Remplacer un traitement anticancéreux expose à une perte de chance."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 17
@@ -83,6 +83,7 @@ Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une ef
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
+- **MSKCC *About Herbs*** · EN — [Pao pereira](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pao-pereira) (mis à jour le 23 mai 2025 ; monographie dédiée à l'extrait d'écorce de *Geissospermum vellosii* commercialisé en oncologie alternative, rappelant que seules des données précliniques existent et que la sécurité et l'efficacité chez l'humain ne sont pas établies).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/beljanski/).
 
 #### Contexte et témoignages

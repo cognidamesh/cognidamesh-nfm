@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Energy-based practice founded in 1922 with no biophysical basis or proven specific efficacy beyond placebo; perceived relaxation reflects contextual effects while use carries documented risks of delayed care and undue influence."
 claimReviewed: "Reiki channels universal life energy through hands-on or distant healing to relieve pain, anxiety, depression, or support serious illnesses such as cancer."
 evidenceReason: "No energy field is detectable under blinded conditions and no specific efficacy beyond placebo is established; its use carries documented risks of delayed care and undue influence."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 35
@@ -173,6 +173,9 @@ Warning signs to watch for:
 - **SKEPP** · NL — [Reiki](https://skepp.be/alternatieve-behandelingen/reiki) (Belgian critical explainer on the lack of biophysical and clinical evidence).
 - **Association Française pour l'Information Scientifique (AFIS)** · FR — [Les dangers des croyances New Age](https://www.afis.org/Les-dangers-des-croyances-New-Age) (discussion of overlaps between New Age wellness beliefs and therapeutic drift).
 - **UNADFI** · FR — [Le Reiki et ses dérives](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/reiki-et-ses-derives/) (French watchdog overview of complaints and undue-influence risks).
+- **Jonathan Jarry, McGill OSS** · EN — [Should We Take Reiki Seriously?](https://www.mcgill.ca/oss/article/health-pseudoscience/should-we-take-reiki-seriously) (19 February 2020; accessible review of Reiki's origins, unmeasurable "life force energy" claims, and adoption by some academic hospitals despite weak clinical evidence).
+- **David Gorski, *Science-Based Medicine*** · EN — [No, editors of The Atlantic, reiki does not work](https://sciencebasedmedicine.org/no-editors-of-the-atlantic-reiki-does-not-work/) (9 March 2020; critical response to favorable mainstream media coverage of Reiki, explaining contextual effects, unblinded study flaws, and the risks of integrating energy healing into hospitals).
+- **Thomas J. Wheeler, *Skeptical Inquirer*** · EN — [Responding to a Burst of Reiki from Turkey](https://skepticalinquirer.org/exclusive/responding-to-a-burst-of-reiki-from-turkey/) (18 March 2026; methodological review of 2024–2025 nursing-faculty Reiki trials from Turkey highlighting unequal attention controls, missing blinding checks, and neglected placebo explanations).
 
 #### Background and personal accounts
 

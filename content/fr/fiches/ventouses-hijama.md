@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique manuelle ancienne aux effets propres mal établis et très hétérogènes. La modalité humide avec scarifications (hijama) et les ventouses à chaud exposent à des infections bactériennes et virales graves, des brûlures et une spoliation sanguine."
 claimReviewed: "Les ventouses et l'hijama extraient le \"sang impur\" ou les toxines pour guérir les douleurs chroniques, les infections ou les maladies métaboliques."
 evidenceReason: "Effets propres mal établis et hétérogènes ; l'hijama humide et les ventouses à chaud exposent à des infections graves (S. aureus, VHC), brûlures et spoliation sanguine."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 41
@@ -106,6 +106,8 @@ Signaux d'alerte devant conduire à renoncer à une séance :
 - **Inserm — Canal Détox** · FR — [Ventouses, crèmes, massages… Des traitements efficaces contre la cellulite, vraiment ?](https://presse.inserm.fr/canal-detox/ventouses-cremes-massages-des-traitements-efficaces-contre-la-cellulite-vraiment/) (évaluation critique des promesses esthétiques).
 - **AFIS** · FR — [Ventouses, hijama, cupping : une pratique thérapeutique à la mode sans preuve scientifique](https://www.afis.org/Ventouses-hijama-cupping-une-pratique-therapeutique-a-la-mode-sans-preuve) (synthèse scientifique et historique).
 - **UNADFI** · FR — [La médecine prophétique islamique prospère dans les angles morts du système de santé](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/la-medecine-prophetique-islamique-prospere-dans-les-angles-morts-du-systeme-de-sante/) (analyse des réseaux et risques de dérives).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Cupping – Olympic Pseudoscience](https://sciencebasedmedicine.org/cupping-olympic-pseudoscience/) (10 août 2016 ; analyse critique des allégations sur les ventouses sèches et humides popularisées lors des Jeux olympiques de 2016, soulignant l'absence d'efficacité spécifique convaincante).
+- **Nick Tiller, *Skeptical Inquirer*** · EN — [Phelps Dives Deeper into the Pseudoscience of Cupping](https://skepticalinquirer.org/exclusive/phelps-dives-deeper-into-the-pseudoscience-of-cupping/) (31 octobre 2023 ; analyse d'un physiologiste de l'exercice sur la promotion par des athlètes, les dispositifs commerciaux de ventouses et le glissement sémantique loin des discours énergétiques traditionnels).
 
 #### Contexte et témoignages
 

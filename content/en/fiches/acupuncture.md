@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pain relief compared with sham treatment is often modest. Acupuncture may help with some forms of vomiting. These findings do not establish the existence of meridians or an antitumor effect."
 claimReviewed: "Traditional acupuncture relieves chronic low back pain in adults more effectively than sham needling."
 evidenceReason: "For chronic low back pain, the average benefit over sham needling is small and of uncertain clinical relevance."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -127,6 +127,9 @@ Practical red flags include:
 
 - **Valentin Ruggeri, AFIS** · FR — [How the choice of control affects the result](https://www.afis.org/L-acupuncture-est-elle-efficace).
 - **AFIS** · FR — [Pneumothorax after acupuncture, a case cannot establish frequency](https://www.afis.org/Quand-l-aiguille-d-acupuncture-atteint-le-poumon).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Acupuncture Doesn’t Work](https://sciencebasedmedicine.org/acupuncture-doesnt-work/) (19 June 2013; open-access commentary and reprint of the 2013 *Anesthesia & Analgesia* debate essay with David Colquhoun on sham controls and prior plausibility).
+- **Sébastien Point, *Skeptical Inquirer*** · EN — [Laser Acupuncture: High-Tech Placebo](https://skepticalinquirer.org/2019/09/laser-acupuncture-high-tech-placebo/) (Vol. 43, No. 5, 5 September 2019; physical and methodological appraisal of low-level laser acupuncture claims).
+- **Cancer Research UK** · EN — [Acupuncture](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/acupuncture) (last reviewed 30 May 2022; patient-facing summary stating that acupuncture cannot treat or cure cancer while reviewing symptom-management research and rare serious risks).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/acupuncture/).
 
 #### Background and personal accounts

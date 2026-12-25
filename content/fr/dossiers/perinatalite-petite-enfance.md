@@ -3,7 +3,7 @@ title: "Périnatalité et petite enfance : repères scientifiques face aux allé
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthèse des risques documentés et de l'état des preuves autour de la grossesse, de l'allaitement et du nourrisson face aux pratiques non conventionnelles."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "18 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -252,6 +252,9 @@ Fiches associées — [Aromathérapie](/fr/fiches/aromatherapie/), [Lithothérap
 
 - **Boris Gourévitch, AFIS** · FR — [Boissons végétales et préparations pour nourrissons](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes).
 - **mpedia** · FR — [Douleurs d’allaitement, que faire évaluer avant une intervention ?](https://www.mpedia.fr/art-quand-allaiter-fait-mal/).
+- **John Snyder, *Science-Based Medicine*** · EN — [Amber Waves of Woo](https://sciencebasedmedicine.org/amber-waves-of-woo/) (11 avril 2014 ; analyse pédiatrique des allégations sur l'absorption d'acide succinique par les colliers d'ambre et des risques de strangulation).
+- **Joe Schwarcz, McGill OSS** · EN — [Why are homeopathic teething “remedies” having adverse reactions in infants?](https://www.mcgill.ca/oss/article/you-asked/if-homeopathic-teething-remedies-are-essentially-nothing-how-do-they-have-adverse-effect-infants) (20 février 2017 ; brève mise au point expliquant les alertes de la FDA et la variabilité des concentrations en belladone dans les comprimés de dentition homéopathiques).
+- **Clay Jones, *Science-Based Medicine*** · EN — [Vaginal Seeding: To Swab or Not to Swab Your Newborn Baby](https://sciencebasedmedicine.org/vaginal-seeding-to-swab-or-not-to-swab-your-newborn-baby/) (10 février 2017 ; synthèse pédiatrique sur l'absence de bénéfice démontré de l'ensemencement vaginal et les risques infectieux néonataux, notamment le streptocoque B).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Tribune (FR)](https://nofakemed.fr/la-tribune-perinatalite/) · [Freinectomies, argumentaire de 2022 (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
 
 #### Contexte et témoignages

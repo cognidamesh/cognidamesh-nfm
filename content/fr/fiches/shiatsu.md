@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique rigoureuse n'établit une efficacité spécifique du shiatsu ou l'existence des méridiens. Non reconnu médicalement en France, il peut procurer une détente banale mais expose à de rares complications vasculaires cervicales et à un risque de rupture de suivi médical."
 claimReviewed: "Le shiatsu agit en rééquilibrant la circulation énergétique (Ki) le long des méridiens et possède une efficacité thérapeutique spécifique au-delà d'un massage de détente."
 evidenceReason: "Aucune preuve clinique rigoureuse n'établit d'efficacité spécifique du shiatsu ni l'existence des méridiens. La pratique n'est pas reconnue médicalement en France et des complications vasculaires rares après pressions cervicales sont documentées."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 52
@@ -120,3 +120,5 @@ Signaux d'alerte :
 - **AFIS** · FR — [La promotion des pseudo-médecines par le ministère des Armées](https://www.afis.org/La-promotion-des-pseudo-medecines-par-le-ministere-des-Armees) (mise en perspective institutionnelle).
 - **UNADFI** · FR — [Pratiques non conventionnelles à visées thérapeutiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/) (repères de vigilance sur les soins non validés).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (synthèse introductive sur l'absence de fondement des thérapies énergétiques).
+- **Cancer Research UK** · EN — [Shiatsu](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/shiatsu) (dernière révision le 7 juin 2022 ; fiche grand public indiquant l'absence de preuve scientifique de prévention ou de guérison et la pénurie d'essais robustes sur les symptômes liés au cancer).
+- **Stephen Barrett, *Quackwatch*** · EN — [Massage Therapy: Riddled with Quackery](https://quackwatch.org/related/massage/) (révisé le 9 mars 2006, texte d'archive ; distingue le massage de relaxation courant des pratiques énergétiques non validées fondées sur les méridiens, dont le shiatsu).

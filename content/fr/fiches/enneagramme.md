@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun fondement psychométrique ne valide les neuf types de l'ennéagramme ni ses flèches. Sans bénéfice démontré en santé mentale ou en formation, la pratique expose à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
 claimReviewed: "L'ennéagramme constitue un outil psychométrique scientifiquement validé permettant de classer les individus en neuf types de personnalité et d'améliorer durablement la santé mentale ou l'efficacité professionnelle."
 evidenceReason: "Aucune étude par clustering n'a dérivé empiriquement les neuf types (104 échantillons analysés), aucun bénéfice durable de bien-être n'est démontré en formation médicale, et la MIVILUDES signale une pratique pseudo-scientifique exposant à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 53
@@ -105,3 +105,5 @@ Signaux d'alerte :
 - **AFIS** · FR — [Effet « Forer », effet « Barnum » ou validation subjective](https://www.afis.org/Effet-Forer-effet-Barnum-ou-validation-subjective) (explication du mécanisme psychologique d'adhésion).
 - **Méta de Choc** · FR — [Manipulation et développement personnel en entreprise](https://metadechoc.fr/podcast/manipulation-et-developpement-personnel-en-entreprise/) (enquête audio sur les outils de coaching en milieu professionnel).
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (éclairage pratique sur les formations non validées).
+- **Sarah Sloat, *Inverse*** · EN — [Why one popular personality test is "pseudoscientific at best"](https://www.inverse.com/mind-body/enneagram-personality-test-experts-explain) (28 septembre 2020 ; entretiens avec les psychologues de la personnalité Luke Smillie, Sanjay Srivastava et Rodica Damian expliquant l'absence de validation empirique des neuf types face aux modèles Big Five et HEXACO et les risques liés à l'usage en entreprise).
+- **Nick Haslam, *The Conversation*** · EN — [Introvert or extrovert, normal or abnormal: the problem with personality types](https://theconversation.com/introvert-or-extrovert-normal-or-abnormal-the-problem-with-personality-types-28906) (30 juillet 2014, article d'archive ; explique pourquoi les typologies catégorielles de personnalité ne reflètent pas les dimensions continues observées et favorisent l'étiquetage rigide, sans traiter spécifiquement de l'ennéagramme).

@@ -8,7 +8,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Trials in anxiety have yielded mixed results. The proposed vibrational mechanism is unsubstantiated, and replacing psychological or psychiatric care with these remedies can delay effective support."
 claimReviewed: "Bach flower remedies can replace recommended care for anxiety or ADHD."
 evidenceReason: "Trials do not support replacing care for anxiety or ADHD with these remedies."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 13
@@ -89,6 +89,9 @@ The favorable anxiety finding in a specific population needs confirmation. It do
 
 - **Sébastien Point, AFIS** · FR — [Origin and selection of the 38 remedies](https://www.afis.org/Les-elixirs-du-Dr-Bach-c-est-le-bouquet).
 - **CORTECS** · FR — [An exercise in critical appraisal](https://cortecs.org/la-zetetique/elements-de-critique-des-pseudomedecines-exemple-des-elixirs-floraux-de-bach/).
+- **Harriet Hall, *Science-Based Medicine*** · EN — [Bach Flower Remedies](https://sciencebasedmedicine.org/bach-flower-remedies/) (22 May 2012; critical review of Edward Bach's intuitive selection method, the implausibility of the vibrational mechanism, and controlled-trial reviews).
+- **Joe Schwarcz, McGill OSS** · EN — [What are Bach flower remedies?](https://www.mcgill.ca/oss/article/news-quackery-you-asked/you-asked-what-are-bach-flower-remedies) (20 March 2017; concise explainer on the preparation of flower essences in spring water and the absence of benefit over placebo for anxiety).
+- **Ken Harvey & Joanne Dean, *The Conversation*** · EN — [Science or Snake Oil: do ‘rescue remedies’ ease stress?](https://theconversation.com/science-or-snake-oil-do-rescue-remedies-ease-stress-89146) (30 July 2018; appraisal of *Rescue Remedy*, the six placebo-controlled trials finding no specific effect, and Australian regulatory listing rules).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/fleurs-de-bach/).
 
 #### Background and personal accounts

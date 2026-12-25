@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "L’hypnose peut atténuer la douleur et l’anxiété autour d’un geste médical. La réduction des doses de sédatifs reste incertaine. Dans l’intestin irritable, le bénéfice sur la douleur est modeste."
 claimReviewed: "L’hypnose en complément de l’anesthésie atténue la douleur pendant certains gestes."
 evidenceReason: "Un bénéfice sur la douleur est documenté pour certains gestes en complément de l’anesthésie."
-updated: "2026-12-15"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 20
@@ -120,4 +120,6 @@ Avant toute consultation en ville, vérifiez si le praticien détient un diplôm
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Frédérique Robin, AFIS** · FR — [Suggestion et faux souvenirs](https://www.afis.org/Hypnose-et-faux-souvenirs).
+- **Simone Peters, *The Conversation*** · EN — [Hypnotherapy: panacea or placebo?](https://theconversation.com/hypnotherapy-panacea-or-placebo-8674) (21 novembre 2012, article d'archive ; distingue les clichés de spectacle de l'hypnothérapie clinique, présentant les données ciblées sur la douleur et le syndrome de l'intestin irritable ainsi que le coût et les exigences de qualification).
+- **Cancer Research UK** · EN — [Hypnotherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/hypnotherapy) (dernière révision le 3 octobre 2022 ; fiche grand public résumant les petites études sur la douleur et l'anxiété procédurales et signalant les contre-indications telles que psychose, troubles de la personnalité et épilepsie).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/hypnotherapie/).

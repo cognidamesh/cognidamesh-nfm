@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système conceptuel énergétique (Qi, méridiens) dépourvu de plausibilité biologique et marqué par un biais massif des essais cliniques publiés. La pharmacopée expose à des néphropathies cancérogènes aux acides aristolochiques et à des hépatotoxicités graves."
 claimReviewed: "La médecine traditionnelle chinoise (pharmacopée, moxibustion, diagnostic énergétique) forme un système médical scientifiquement validé et sans danger grâce à son ancienneté."
 evidenceReason: "Corpus énergétique non validé et biais massifs des essais. Risques documentés de néphropathie cancérogène aux acides aristolochiques et d'hépatotoxicité grave."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 38
@@ -120,6 +120,9 @@ Signaux d'alerte à repérer :
 - **AFIS** · FR — [La médecine traditionnelle chinoise va-t-elle se réfugier en France ?](https://www.afis.org/La-medecine-traditionnelle-chinoise-va-t-elle-se-refugier-en-France) (point historique et épistémologique sur la diffusion occidentale de la MTC).
 - **UNADFI** · FR — [Les dangers des remèdes de la médecine traditionnelle chinoise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/les-dangers-des-remedes-de-la-medecine-traditionnelle-chinoise/) (rappel des alertes toxicologiques et réglementaires).
 - **UNADFI** · FR — [Premier campus européen de « médecine traditionnelle chinoise »](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/premier-campus-europeen-de-medecine-traditionnelle-chinoise/) (veille sur l'implantation d'établissements privés non reconnus).
+- **Jonathan Jarry, McGill OSS** · EN — [No, Traditional Chinese Medicine Has Not Been Vindicated by Science](https://www.mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition/no-traditional-chinese-medicine-has-not-been-vindicated-science) (10 novembre 2023 ; mise au point sur la codification moderne de la MTC au XXe siècle et critique d'une étude bio-informatique présentée à tort comme une validation scientifique).
+- **Scott Gavura, *Science-Based Medicine*** · EN — [What’s in your Traditional Chinese Medicine?](https://sciencebasedmedicine.org/whats-in-your-traditional-chinese-medicine/) (17 décembre 2015 ; commentaire d'un pharmacien sur une étude analytique australienne révélant des substances médicamenteuses, métaux lourds et ADN animaux non déclarés dans des produits commerciaux de MTC).
+- **Edzard Ernst, *Skeptical Inquirer*** · EN — [European Experts Demand Consistent Proof of Traditional Chinese Medicine](https://skepticalinquirer.org/2020/01/european-experts-demand-consistent-proof-of-traditional-chinese-medicine/) (Vol. 44, n° 1, 2 janvier 2020 ; synthèse accessible du communiqué conjoint EASAC/FEAM de novembre 2019 demandant des exigences de preuve uniformes face au chapitre MTC de la CIM-11 de l'OMS).
 
 #### Contexte et témoignages
 

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Short-term psychodynamic therapies differ from classical psychoanalysis. For autism in children, French guidance reported lack of consensus in 2012. HAS explicitly recommends against psychoanalytic approaches in 2026."
 claimReviewed: "Short-term psychodynamic psychotherapy can reduce depressive symptoms in adults."
 evidenceReason: "Some brief psychodynamic therapies can reduce depressive symptoms in adults. This finding does not establish the efficacy of classical psychoanalysis."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 22
@@ -112,6 +112,7 @@ Be wary of claims that reject neuroscience and statistical evaluation as incompa
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **La Menace Théoriste** · FR — [How French autism guidance changed from 2012 to 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
+- **Anna Järvinen, *The Skeptic*** · EN — [Psychoanalysis: Science or Pseudoscience? Examining the status of Freudian theory](https://www.skeptic.org.uk/2021/07/psychoanalysis-science-or-pseudoscience-examining-the-status-of-freudian-theory/) (27 July 2021, orig. Vol. 16, No. 1, 2003, archival analysis; reviews epistemological debates over the testability and empirical status of classical Freudian theory).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/psychanalyse/).
 
 #### Background and personal accounts
@@ -130,6 +131,7 @@ These documents describe debates and individual experiences. They cannot establi
 - La Menace Théoriste · FR — [La Psychanalyse : entre pseudoscience et dérives sectaires](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/).
 - CORTECS · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/).
 - Richard Monvoisin · FR — [Le packing](https://www.monvoisin.xyz/le-packing/).
+- **Richard Bates, *The Conversation*** · EN — [France’s autism problem – and its roots in psychoanalysis](https://theconversation.com/frances-autism-problem-and-its-roots-in-psychoanalysis-94210) (17 April 2018; historical and policy background explaining the legacy of child psychoanalysis in French autism services and the resulting maternal-blame debates).
 
 **Personal accounts**
 

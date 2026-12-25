@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "While walking in forests and access to green spaces support physical activity and general well-being (WHO Europe 2016), no specific therapeutic efficacy is established for forest therapy (very low GRADE certainty, no blood-pressure effect in RCTs)."
 claimReviewed: "Forest therapy (sylvotherapy or shinrin-yoku) acts as a specific medical intervention capable of preventing or treating hypertension, depression, immune dysfunction, or organic diseases via phytoncides and tree energy."
 evidenceReason: "While walking in green spaces supports general well-being, recent meta-analyses report very low GRADE certainty, major methodological flaws (lack of blinding, baseline imbalances, stressful urban comparators), and no proven specific efficacy for organic diseases or blood pressure in RCTs."
-updated: "2026-12-21"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 59
@@ -106,3 +106,4 @@ Warning signs to watch for:
 - **AFIS** · FR — [Arbres à calme… Dialogue avec nos lecteurs : sylvothérapie](https://www.afis.org/Arbres-a-calme) (contrasting ordinary forest enjoyment with magical thinking).
 - **AFIS** · FR — [Dossier Sylvothérapie](https://www.afis.org/+-Sylvotherapie-+) (additional critical analyses of forest bathing claims).
 - **McGill OSS** · EN — [Niagara Falls and the Nebulous Positive Effects of Negative Ions](https://www.mcgill.ca/oss/article/environment-general-science/niagara-falls-and-nebulous-positive-effects-negative-ions) (review of health claims around ambient "negative ions").
+- **Brian Eggo, *The Skeptic*** · EN — [Spending time outdoors is healthy and great – we don’t need to sell it as “forest bathing”!](https://www.skeptic.org.uk/2022/08/spending-time-outdoors-is-healthy-and-great-we-dont-need-to-sell-it-as-forest-bathing/) (17 August 2022, updated 23 December 2022; distinguishes the ordinary enjoyment of outdoor walks from exaggerated "shinrin-yoku" wellness claims and clarifies its 1980s Japanese origin).

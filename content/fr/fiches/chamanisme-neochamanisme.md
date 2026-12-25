@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le néochamanisme mêle croyances ésotériques et substances puissantes hors contrôle médical. L'ayahuasca est classée stupéfiant en France (risques sérotoninergiques et psychotiques) et le venin de grenouille kambo provoque des complications mortelles, dans un contexte documenté d'emprise."
 claimReviewed: "Les retraites néochamaniques (ayahuasca, kambo, rituels de « purge ») constituent des thérapies naturelles sûres et efficaces pour guérir traumatismes, addictions, dépression ou cancers."
 evidenceReason: "L'ayahuasca est classée stupéfiant en France et expose à des syndromes sérotoninergiques et troubles psychotiques ; le kambo expose à des décès (mort subite, hyponatrémie mortelle, rupture œsophagienne), dans un contexte d'emprise documenté."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 45
@@ -124,6 +124,9 @@ Signaux d'alerte impératifs :
 - **UNADFI** · FR — [Que sait-on de ? L'AYAHUASCA](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/que-sait-on-de-l-ayahuasca/) (point juridique et sanitaire sur la décoction et son usage en Europe).
 - **UNADFI** · FR — [Infiltration dans la multinationale des drogues psychédéliques, au cœur du New Age](https://www.unadfi.org/actualites/groupes-et-mouvances/infiltration-dans-la-multinationale-des-drogues-psychedeliques-au-coeur-du-new-age/) (enquête sur l'organisation commerciale de retraites psychédéliques).
 - **UNADFI** · FR — [Multiplication des retraites psychédéliques secrètes](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/multiplication-des-retraites-psychedeliques-secretes/) (veille sur la diffusion clandestine en France).
+- **Colin Davidson, *The Conversation*** · EN — [Ayahuasca: just how safe is this psychoactive brew?](https://theconversation.com/ayahuasca-just-how-safe-is-this-psychoactive-brew-194475) (16 novembre 2022 ; vulgarisation pharmacologique résumant une enquête portant sur plus de 10 000 usagers d'ayahuasca concernant les effets indésirables physiques et psychiatriques, et soulignant l'absence d'essais randomisés d'ampleur).
+- **Martin Williams, *The Conversation*** · EN — [Illegal, occasionally deadly, and not much fun. What is the frog toxin Kambô and why do people use it?](https://theconversation.com/illegal-occasionally-deadly-and-not-much-fun-what-is-the-frog-toxin-kambo-and-why-do-people-use-it-205401) (16 mai 2023 ; synthèse sur les rituels au venin de grenouille kambo, les accidents graves dont convulsions et décès, ainsi que les interdictions au Brésil et en Australie).
+- **Robyn Lowe, *The Skeptic*** · EN — [Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals](https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/) (4 décembre 2026 ; analyse de la commercialisation des cérémonies kambo abordant les risques toxicologiques, l'absence de fondement clinique et les enjeux de bien-être animal).
 
 #### Contexte et témoignages
 

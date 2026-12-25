@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Seuls quelques extraits végétaux standardisés montrent un signal clinique ciblé, mais sous réserve d'interactions graves et de biais. La majorité des promesses d'herboristerie libre manquent de preuves et exposent à des hépatotoxicités."
 claimReviewed: "Les préparations de phytothérapie et d'herboristerie constituent une alternative efficace et sans danger aux médicaments conventionnels, y compris pour des troubles anxieux, cognitifs ou dépressifs."
 evidenceReason: "Seuls quelques extraits standardisés encadrés (dont le millepertuis reconnu en usage bien établi par l'EMA/HMPC dans la dépression légère à modérée) présentent un signal clinique, mais le NCCIH souligne des preuves inconstantes et l'ANSM documente des interactions médicamenteuses graves ; les preuves manquent pour le ginkgo, la valériane, le kava et les compléments « détox », tandis que des hépatites aiguës sévères sont documentées."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 48
@@ -141,6 +141,9 @@ Signaux d'alerte :
 - **AFIS** · FR — [Phytothérapie : la santé par les plantes](https://www.afis.org/Phytotherapie-la-sante-par-les-plantes) (analyse critique des promesses et risques des préparations végétales).
 - **VIDAL** · FR — [Millepertuis (*Hypericum perforatum*)](https://www.vidal.fr/parapharmacie/phytotherapie-plantes/millepertuis-hypericum-perforatum.html) (fiche d'information sur les précautions et interactions).
 - **VIDAL** · FR — [La phytothérapie dans le traitement de la dépression](https://www.vidal.fr/maladies/psychisme/depression-adulte/phytotherapie-plantes.html) (synthèse pratique à destination des patients).
+- **Jonathan Jarry, McGill OSS** · EN — [Do You Know What’s Inside Your Herbal Medicine?](https://www.mcgill.ca/oss/article/health-pseudoscience/do-you-know-whats-inside-your-herbal-medicine) (5 décembre 2019 ; vulgarisation sur l'identification par code-barres ADN, les substitutions d'espèces et les contaminations dans les compléments à base de plantes).
+- **Cancer Research UK** · EN — [Herbal medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/herbal-medicine) (dernière révision le 24 mai 2022 ; fiche grand public rappelant l'insuffisance des preuves pour traiter le cancer, la variabilité réglementaire et les risques d'effets indésirables et d'interactions médicamenteuses).
+- **Stephen Barrett, *Quackwatch*** · EN — [The Herbal Minefield](https://quackwatch.org/related/herbs/) (révisé le 23 novembre 2013, texte d'archive ; distingue les médicaments standardisés des plantes brutes variables d'un lot à l'autre et expose les limites réglementaires et risques d'automédication).
 
 #### Contexte et témoignages
 

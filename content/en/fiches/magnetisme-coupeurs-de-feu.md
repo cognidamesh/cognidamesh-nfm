@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No healing fluid or biofield is detectable under blinded conditions, and controlled studies show no objective improvement in pain, burns, or radiation dermatitis. Documented risks include delayed care, illegal practice, and abuse."
 claimReviewed: "Magnetic healers and fire-cutters transmit a fluid or biofield energy that objectively heals burns, radiation dermatitis, and chronic diseases, including at a distance."
 evidenceReason: "No biofield is detectable under blinded conditions, and controlled studies show no objective improvement in clinical toxicities or analgesic use, alongside risks of delayed care and abuse."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 42
@@ -118,6 +118,9 @@ Warning signs to watch for:
 - **AFIS** · FR — [Démagnétisation des temps modernes](https://www.afis.org/Demagnetisation-des-temps-modernes-4966) (historical and experimental perspective on magnetic healing).
 - **UNADFI** · FR — [Regain de popularité pour les coupeurs de feu](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/regain-de-popularite-pour-les-coupeurs-de-feu/) (overview of fire-cutters in oncology contexts and MIVILUDES warnings).
 - **UNADFI** · FR — [Pourquoi l'essor des rebouteux et des magnétiseurs ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/pourquoi-lessor-des-rebouteux-et-des-magnetiseurs/) (social drivers and undue influence risks).
+- **Jann Bellamy, *Science-Based Medicine*** · EN — [“Imbalanced Energy Field” is not a valid diagnosis and therapeutic touch is pseudoscience, so why can’t nurses just give it up?](https://sciencebasedmedicine.org/imbalanced-energy-field-is-not-a-valid-diagnosis-and-therapeutic-touch-is-pseudoscience-so-why-cant-nurses-just-give-it-up/) (12 August 2021; reviews a 2021 rapid evidence assessment on biofield/therapeutic touch finding no high-quality evidence of benefit and discusses its persistence in nursing manuals).
+- **Mahlon W. Wagner, *The Skeptic*** · EN — [Therapeutic Touch: another health scam from America](https://www.skeptic.org.uk/2011/10/therapeutic-touch-another-health-scam-from-america/) (1 October 2011, updated 23 December 2022, archival review; historical and experimental critique of non-contact "human energy field" healing claims, covering blinded tests of hand-field detection).
+- **Stephen Barrett, *Quackwatch*** · EN — [Some Thoughts about Faith Healing](https://quackwatch.org/related/faith/) (27 December 2009, updated 25 November 2020, archival review; critical synthesis on faith healing and alleged miracle cures, reviewing historical investigations and lack of verified objective recoveries).
 
 #### Background and personal accounts
 

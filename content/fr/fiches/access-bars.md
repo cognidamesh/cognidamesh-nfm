@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune étude clinique indexée dans PubMed ou Cochrane, fondement ésotérique implausible (32 points crâniens reçus par canalisation) et signalements officiels de la MIVILUDES et du CNOM concernant l'emprise, les coûts et l'exposition d'enfants handicapés."
 claimReviewed: "Access Bars (Access Consciousness) libère les charges électromagnétiques de 32 points crâniens pour guérir ou traiter l'anxiété, la dépression, le handicap ou la perte de poids."
 evidenceReason: "Zéro étude indexée dans PubMed ou Cochrane, mécanisme ésotérique implausible et risques d'emprise, d'exercice illégal et de dérives auprès de mineurs vulnérables signalés par la MIVILUDES et le CNOM."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 43
@@ -91,6 +91,8 @@ Signaux devant alerter :
 
 - **UNADFI** · FR — [Que sait-on de ? L'Access Bars Consciousness](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/que-sait-on-de-laccess-bars-consciousness/) (synthèse sur les origines, le système de formations payantes et les premiers signalements).
 - **UNADFI** · FR — [L'Access Bars, une méthode inquiétante](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/laccess-bars-une-methode-inquietante/) (point de vigilance sur l'emprise et la pénétration du marché du bien-être).
+- **Jonathan Jarry, McGill OSS** · EN — [Rasputin, Phrenology, and Dark Allegations: The Madness of Access Consciousness](https://www.mcgill.ca/oss/article/critical-thinking/rasputin-phrenology-and-dark-allegations-madness-access-consciousness) (12 juillet 2024 ; synthèse critique sur Access Consciousness et les 32 « barres » crâniennes, examinant ses origines, la faiblesse des études invoquées et les signalements de dérives).
+- **David Gorski, *Science-Based Medicine*** · EN — [Access Consciousness: Phrenology fused with energy medicine](https://sciencebasedmedicine.org/access-consciousness-phrenology-fused-with-energy-medicine/) (8 juillet 2024, mis à jour le 14 juillet 2024 ; analyse critique comparant Access Bars à la phrénologie et aux pratiques énergétiques, relevant le discours anti-psychiatrie et les rapprochements avec la Scientologie).
 
 #### Contexte et témoignages
 
@@ -101,3 +103,7 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 - **Méta de Choc** · FR — [Les soins énergétiques](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-soins-energetiques/) (épisode documentaire abordant notamment le discours d'Access Bars).
 - **Méta de Choc** · FR — [L'Univers a parlé](https://metadechoc.fr/annonce/scoop-6-l-univers-a-parle/) (billet d'archive évoquant le recours aux soins énergétiques et à Access Bars).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (notice synthétique sur Access Bars et les « barres d'énergie » crâniennes).
+
+**Archives et débats**
+
+- **Harriet Hall, *Science-Based Medicine*** · EN — [Access Consciousness: A New Version of Phrenology?](https://sciencebasedmedicine.org/access-consciousness-a-new-version-of-phrenology/) (30 mars 2021 ; billet de contexte résumant une enquête de CBC News de 2021 sur la radiation d'une travailleuse sociale en Nouvelle-Écosse ayant associé thérapie et séances d'Access Consciousness).

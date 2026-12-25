@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No curative efficacy is established for therapeutic ruqyah, camel urine or raw milk (WHO MERS-CoV warning; 0/20 cancer responses and 7 deaths after refusing care), or wet hijama (fatal infections). Private spiritual comfort without medical claims or physical procedures lies outside this assessment."
 claimReviewed: "Prophetic medicine (therapeutic ruqyah, wet cupping hijama, camel urine or raw milk, and purported universal remedies) cures cancers, severe infections, or psychiatric disorders."
 evidenceReason: "No curative efficacy is established; WHO warns against MERS-CoV and brucellosis from camel urine or raw milk (0 clinical benefit and 7 deaths after refusing cancer care among 20 patients), wet hijama carries fatal infectious risks, and MIVILUDES warns of care delays and abuse in pseudo-therapeutic ruqyah."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 57
@@ -110,3 +110,11 @@ Warning signs to watch for:
 - **UNADFI** · FR — [Inquiétudes autour du développement de la médecine prophétique musulmane](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/inquietudes-autour-du-developpement-de-la-medecine-prophetique-musulmane/) (vigilance and medical safety notes).
 - **UNADFI** · FR — [Une praticienne de hijama sanctionnée dans le Val-d'Oise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/une-praticienne-de-hijama-sanctionnee-dans-le-val-doise/) (court ruling on illegal practice of medicine).
 - **AFIS** · FR — [Ventouses, hijama, cupping : une pratique thérapeutique à la mode sans preuve scientifique](https://www.afis.org/Ventouses-hijama-cupping-une-pratique-therapeutique-a-la-mode-sans-preuve) (critical overview of cupping and bloodletting).
+
+#### Background and personal accounts
+
+These documents provide context on public debates and institutional dynamics. They cannot establish effectiveness or how often harms occur.
+
+**Contextual analyses**
+
+- **Kiarash Aramesh, *Science-Based Medicine*** · EN — [Islamic Medicine and the Biopolitics of Antiscience in Iran](https://sciencebasedmedicine.org/islamic-medicine-and-the-biopolitics-of-antiscience-in-iran/) (13 March 2025; bioethics essay documenting institutional and online promotion of unscientific "Islamic medicine" in Iran and reported care delays in oncology and during COVID-19).

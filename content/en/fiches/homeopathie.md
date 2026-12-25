@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
 claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
 evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -102,6 +102,9 @@ These isolated findings do not establish a robust clinical effect. Improvement a
 
 - **AFIS** · FR — [The principles of homeopathy](https://www.afis.org/Qu-est-ce-que-l-homeopathie).
 - **Catherine Crépeau, Agence Science-Presse** · FR — [Five myths about homeopathy (2019), bearing in mind the difference between high and low dilutions](https://www.scientifique-en-chef.gouv.qc.ca/impact-recherche/5-mythes-tenaces-sur-lhomeopathie/).
+- **Joe Schwarcz, McGill OSS** · EN — [Homeopathy is scientifically implausible](https://www.mcgill.ca/oss/article/medical-pseudoscience/homeopathy-scientifically-implausible) (12 January 2024; overview of Hahnemann's principles, ultra-molecular dilutions beyond Avogadro's limit, and the absence of specific efficacy beyond placebo).
+- **Scott Gavura, *Science-Based Medicine*** · EN — [Homeopathy: Magical thinking, not medicine](https://sciencebasedmedicine.org/homeopathy-magical-thinking-not-medicine/) (19 December 2024; pharmacist's overview covering pharmacological implausibility, the UK House of Commons and Australian NHMRC reviews, and regulatory issues).
+- **Cancer Research UK** · EN — [Homeopathy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/homeopathy) (last reviewed 13 October 2022; patient-facing summary stating there is no scientific evidence that homeopathy prevents or treats cancer and noting the weakness of small symptom-management studies).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Position paper (FR)](https://nofakemed.fr/argumentaire-homeopathie/) · [Opinion piece (FR)](https://nofakemed.fr/la-tribune-homeopathie/) · [Opinion piece (EN)](https://nofakemed.fr/tribune-homeopathie-english/).
 
 #### Background and personal accounts

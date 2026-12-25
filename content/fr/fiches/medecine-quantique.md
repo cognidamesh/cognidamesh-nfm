@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Détournement des concepts de la physique quantique sans plausibilité biologique ni efficacité clinique démontrée. Les tests de biorésonance sont invalides (recommandation AWMF 2024) et plusieurs dispositifs font l'objet de mesures coercitives de la FDA et d'interdictions ordinales."
 claimReviewed: "La médecine quantique et la biorésonance diagnostiquent et rééquilibrent les champs électromagnétiques ou vibratoires cellulaires pour traiter allergies, douleurs ou cancers."
 evidenceReason: "Détournement complet de la physique quantique, tests diagnostiques invalides (AWMF 2024) et dispositifs visés par des mesures coercitives FDA et l'Ordre des kinésithérapeutes."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 40
@@ -111,6 +111,8 @@ Signaux d'alerte devant inciter à la vigilance :
 - **McGill Office for Science and Society (OSS)** · EN — [Quantum University Misuses Physics to Train Fake Doctors](https://www.mcgill.ca/oss/article/medical-critical-thinking-pseudoscience/quantum-university-misuses-physics-train-fake-doctors) (analyse des diplômes privés en « médecine quantique »).
 - **UNADFI** · FR — [Comment expliquer le succès de la « médecine quantique » ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/comment-expliquer-le-succes-de-la-medecine-quantique/) (éclairage sur les ressorts commerciaux et psychologiques).
 - **UNADFI** · FR — [Thérapies énergétiques : un détournement de concepts scientifiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/therapies-energetiques-un-detournement-de-concepts-scientifiques/) (veille associative sur les dérives énergétiques).
+- **Sadri Hassani, *Skeptical Inquirer*** · EN — [Deepak Chopra’s "Physics"](https://skepticalinquirer.org/2016/05/deepak-chopras-physics/) (Vol. 40, n° 1, 2 mai 2016 ; analyse d'un physicien démontant l'emploi abusif du vocabulaire de la mécanique quantique, de l'énergie et des champs dans le « quantum healing »).
+- **Stephen Barrett, *Quackwatch*** · EN — [Quack “Electrodiagnostic” Devices](https://quackwatch.org/related/electro/) (révisé le 14 février 2018, texte d'archive ; revue critique des appareils d'électroacupuncture selon Voll, d'électrodiagnostic cutané et de biorésonance, résumant les études en double aveugle négatives et les actions réglementaires).
 
 #### Contexte et témoignages
 

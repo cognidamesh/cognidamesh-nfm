@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For low back pain, modest benefits are similar to other care. Arterial dissections have been reported after neck manipulation. Case registries cannot establish the risk per session or the proportion caused by manipulation."
 claimReviewed: "For adults with chronic low back pain, spinal manipulation provides greater relief than other recommended treatments."
 evidenceReason: "For chronic low back pain, the trials reviewed showed no greater short-term pain relief with spinal manipulation than with other recommended care."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 3
@@ -114,6 +114,8 @@ Warning signs to watch for include:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **NCCIH** · EN — [Mobilization, manipulation and risks](https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know).
+- **Sam Homola, *Science-Based Medicine*** · EN — [Chiropractic Vertebral Subluxations: Science vs. Pseudoscience](https://sciencebasedmedicine.org/chiropractic-vertebral-subluxations-science-vs-pseudoscience/) (1 October 2010; review by a retired chiropractor distinguishing orthopedic subluxations from the unverified vitalistic subluxation concept).
+- **Jonathan Jarry, McGill OSS** · EN — [The Crank Magnetism of Chiropractors](https://www.mcgill.ca/oss/article/medical-pseudoscience/crank-magnetism-chiropractors) (2 January 2026; overview of how subluxation beliefs in parts of the profession coexist with non-musculoskeletal claims and vaccine hesitancy).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/chiropraxie/) · [Position paper (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 
 #### Background and personal accounts

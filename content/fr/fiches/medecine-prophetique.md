@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune efficacité curative n'est démontrée pour la roqya thérapeutique, l'urine ou le lait cru de chamelle (alerte OMS MERS-CoV ; 0/20 réponse en cancer et 7 décès après refus de soins) ni la hijama humide (infections mortelles). Un accompagnement spirituel privé sans promesse médicale ni acte physique relève d'un tout autre registre."
 claimReviewed: "La médecine prophétique (roqya thérapeutique, hijama humide, urine ou lait cru de chamelle et remèdes dits universels) guérit les cancers, les infections graves ou les troubles psychiatriques."
 evidenceReason: "Aucune efficacité curative n'est démontrée ; l'OMS met en garde contre le MERS-CoV et la brucellose via l'urine ou le lait cru de chamelle (0 bénéfice et 7 décès après refus de soins chez 20 patients cancéreux), la hijama expose à des infections mortelles et la MIVILUDES alerte sur les retards de soins et violences en roqya."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 57
@@ -110,3 +110,11 @@ Signaux d'alerte :
 - **UNADFI** · FR — [Inquiétudes autour du développement de la médecine prophétique musulmane](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/inquietudes-autour-du-developpement-de-la-medecine-prophetique-musulmane/) (repères de vigilance et enjeux médicaux).
 - **UNADFI** · FR — [Une praticienne de hijama sanctionnée dans le Val-d'Oise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/une-praticienne-de-hijama-sanctionnee-dans-le-val-doise/) (rappel sur l'exercice illégal de la médecine).
 - **AFIS** · FR — [Ventouses, hijama, cupping : une pratique thérapeutique à la mode sans preuve scientifique](https://www.afis.org/Ventouses-hijama-cupping-une-pratique-therapeutique-a-la-mode-sans-preuve) (mise en perspective critique des ventouses et saignées).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats publics et les enjeux institutionnels. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+**Analyses de contexte**
+
+- **Kiarash Aramesh, *Science-Based Medicine*** · EN — [Islamic Medicine and the Biopolitics of Antiscience in Iran](https://sciencebasedmedicine.org/islamic-medicine-and-the-biopolitics-of-antiscience-in-iran/) (13 mars 2025 ; analyse bioéthique documentant la promotion institutionnelle et en ligne d'une « médecine islamique » anti-scientifique en Iran ainsi que des cas rapportés de retard de soins en oncologie et pendant la pandémie de COVID-19).

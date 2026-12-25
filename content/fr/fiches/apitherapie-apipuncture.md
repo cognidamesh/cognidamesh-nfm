@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L'apipuncture (piqûres d'abeilles ou venin) expose à un risque vital d'anaphylaxie mortelle et de CIVD sans preuve solide d'efficacité spécifique. Le miel a des usages restreints et reste contre-indiqué avant 12 mois ; gelée royale et propolis n'ont aucune allégation de santé validée en Europe."
 claimReviewed: "L'apithérapie et l'apipuncture (piqûres d'abeilles vivantes ou injections de venin, propolis, gelée royale, pollen) traitent efficacement les douleurs chroniques, les rhumatismes, les infections ou les maladies auto-immunes."
 evidenceReason: "L'apipuncture comporte un risque vital avéré d'anaphylaxie mortelle et de CIVD sans preuve clinique robuste d'efficacité spécifique ; si le miel a des usages restreints (pansements médicaux ciblés, toux aiguë après 1 an mais contre-indiqué avant 12 mois), aucune allégation curative des compléments apicoles ou du venin n'est validée."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 60
@@ -119,3 +119,4 @@ Signaux d'alerte :
 - **VIDAL** · FR — [Propolis — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/propolis.html) (cadre réglementaire européen et risques de sensibilisation).
 - **McGill OSS** · EN — [Real Gold or Fool's Gold: The Controversies of Bee Pollen](https://www.mcgill.ca/oss/article/critical-thinking-student-contributors-health-and-nutrition/real-gold-or-fools-gold-controversies-bee-pollen) (évaluation des promesses autour du pollen d'abeille).
 - **McGill OSS** · EN — [A Bite into the Science of Venoms](https://www.mcgill.ca/oss/article/medical-history-did-you-know/bite-science-venoms) (mise en perspective scientifique des venins en thérapeutique).
+- **Steven Novella, *Science-Based Medicine*** · EN — [Bee Venom is Snake Oil](https://sciencebasedmedicine.org/bee-venom-is-snake-oil/) (25 avril 2018 ; synthèse critique sur l'apipuncture au venin d'abeille, évoquant le décès d'une patiente espagnole en 2018 après apipuncture, l'intervention de la FSA britannique sur le miel au venin d'abeille et l'écart entre données précliniques et preuves cliniques).

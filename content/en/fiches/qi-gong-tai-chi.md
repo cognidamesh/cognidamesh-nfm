@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Practiced as adapted balance exercise, Tai Chi reduces falls among community-dwelling older adults without outperforming other tailored exercises. Claims regarding Qi, cardiovascular prevention, or cancer remain weak, biased, or unfounded."
 claimReviewed: "Qigong and Tai Chi Chuan work by rebalancing vital energy (Qi) and provide greater therapeutic efficacy than conventional adapted physical activity."
 evidenceReason: "As adapted balance exercise, Tai Chi reduces the risk of falling in older adults (high certainty for number of fallers), without proven superiority over other adapted exercises or validation of Qi; evidence for Qigong, cardiovascular prevention, or cancer care remains weak, biased, or absent."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 50
@@ -116,6 +116,7 @@ Warning signs to watch for:
 
 - **AFIS** · FR — [Les académiciens baissent les bras](https://www.afis.org/Les-academiciens-baissent-les-bras) (critique of the 2013 French Academy of Medicine report on complementary therapies).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (concise guide separating physical activity from energetic claims).
+- **Samuel Nyman, *The Conversation*** · EN — [Tai chi health benefits? What the research says](https://theconversation.com/tai-chi-health-benefits-what-the-research-says-130630) (14 February 2020; accessible research summary noting potential balance benefits while highlighting that superiority over other adapted exercises remains unproven).
 
 #### Background and personal accounts
 

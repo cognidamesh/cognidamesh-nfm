@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No clinical evidence supports therapeutic fasting, detox cures, or raw-food diets for treating or preventing cancer or chronic disease. These practices carry serious risks of malnutrition, sarcopenia, severe deficiencies, and delayed care."
 claimReviewed: "Therapeutic fasting, detox diets, and strict raw-foodism eliminate toxins and cure or prevent cancer and chronic diseases."
 evidenceReason: "No proven anticancer or detox efficacy. Serious risks of malnutrition, sarcopenia, vitamin B12 deficiency, bone loss, and loss of chance."
-updated: "2026-12-21"
+updated: "2026-12-25"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 37
@@ -125,6 +125,8 @@ Warning signs to watch for:
 - **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (assessment of commercial detox kits).
 - **UNADFI** · FR — [Le jeûne contre le cancer : absence de preuves scientifiques et risques avérés](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/le-jeune-contre-le-cancer-absence-de-preuves-scientifiques-et-risques-averes/) (watchdog overview of oncology risks).
 - **UNADFI** · FR — [Les scientifiques se prononcent sur les dangers du crudivorisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/les-scientifiques-se-prononcent-sur-les-dangers-du-crudivorisme/) (summary of deficiency risks).
+- **Justin Stebbing, *The Conversation*** · EN — [Why fasting won’t cleanse your body – or beat cancer](https://theconversation.com/why-fasting-wont-cleanse-your-body-or-beat-cancer-267555) (27 October 2025; oncologist's explainer refuting viral 21-day water-fasting claims about "starving" cancer and outlining metabolic and malnutrition risks).
+- **Cancer Research UK** · EN — [Alternative cancer diets](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/alternative-cancer-diets) (last reviewed 6 November 2023; patient guide covering Gerson therapy, macrobiotic diets, and fasting, highlighting the lack of curative evidence alongside weight-loss and undernourishment risks).
 
 #### Background and personal accounts
 

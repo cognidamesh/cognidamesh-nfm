@@ -8,7 +8,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Les essais sur l’anxiété donnent des résultats discordants. Le mécanisme « vibratoire » n’est pas validé et remplacer les soins psychologiques ou psychiatriques par ces élixirs peut retarder une prise en charge utile."
 claimReviewed: "Les fleurs de Bach peuvent remplacer les soins recommandés contre l’anxiété ou le TDAH."
 evidenceReason: "Les essais ne justifient pas de remplacer les soins de l’anxiété ou du TDAH par ces élixirs."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 13
@@ -89,6 +89,9 @@ Le signal favorable sur l’anxiété dans une population particulière appelle 
 
 - **Sébastien Point, AFIS** · FR — [Origine et sélection des 38 essences](https://www.afis.org/Les-elixirs-du-Dr-Bach-c-est-le-bouquet).
 - **CORTECS** · FR — [Exercice de lecture critique des arguments](https://cortecs.org/la-zetetique/elements-de-critique-des-pseudomedecines-exemple-des-elixirs-floraux-de-bach/).
+- **Harriet Hall, *Science-Based Medicine*** · EN — [Bach Flower Remedies](https://sciencebasedmedicine.org/bach-flower-remedies/) (22 mai 2012 ; analyse critique de la sélection intuitive d'Edward Bach, de l'implausibilité du mécanisme vibratoire et des revues d'essais contrôlés).
+- **Joe Schwarcz, McGill OSS** · EN — [What are Bach flower remedies?](https://www.mcgill.ca/oss/article/news-quackery-you-asked/you-asked-what-are-bach-flower-remedies) (20 mars 2017 ; mise au point concise sur la préparation des élixirs floraux à l'eau de source et sur l'absence de supériorité face au placebo dans l'anxiété).
+- **Ken Harvey & Joanne Dean, *The Conversation*** · EN — [Science or Snake Oil: do ‘rescue remedies’ ease stress?](https://theconversation.com/science-or-snake-oil-do-rescue-remedies-ease-stress-89146) (30 juillet 2018 ; analyse du *Rescue Remedy*, des six essais contrôlés contre placebo sans effet spécifique et de l'encadrement réglementaire australien).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/fleurs-de-bach/).
 
 #### Contexte et témoignages

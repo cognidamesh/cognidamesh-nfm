@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La menthe poivrée en capsules pourrait soulager temporairement l’intestin irritable. Les huiles essentielles peuvent provoquer des intoxications, surtout chez les jeunes enfants."
 claimReviewed: "Les capsules gastrorésistantes d’huile de menthe poivrée soulagent les symptômes du syndrome de l’intestin irritable."
 evidenceReason: "Certaines capsules de menthe poivrée pourraient soulager les symptômes à court terme. La certitude est très faible et les effets indésirables plus fréquents qu’avec le placebo."
-updated: "2026-12-16"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 12
@@ -97,6 +97,8 @@ Il est donc **établi** que les huiles essentielles exercent des effets pharmaco
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Catherine Crépeau, Agence Science-Presse** · FR — [Lavande et effets endocriniens, comment interpréter un signal ?](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2021/09/14/huile-lavande-perturbateur-endocrinien-prouve).
+- **Joe Nickell, *Skeptical Inquirer*** · EN — [Aromatherapy: ‘Healing’ by the Scents of Smell](https://skepticalinquirer.org/2021/04/aromatherapy-healing-by-the-scents-of-smell/) (Vol. 45, n° 3, 30 avril 2021 ; synthèse historique et critique des allégations thérapeutiques et énergétiques de l'aromathérapie au-delà de la détente contextuelle).
+- **Jonathan Jarry, McGill OSS** · EN — [Step Right Up! Essential Oils Boost Your Memory (Maybe Not)!](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition-pseudoscience/step-right-essential-oils-boost-your-memory-maybe-not) (25 août 2023 ; décryptage méthodologique d'une petite étude financée par l'industrie portant sur la diffusion nocturne d'huiles essentielles et les allégations sur la mémoire).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/aromatherapie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-aromatherapie/).
 
 #### Contexte et témoignages
@@ -117,3 +119,4 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - Méta de Choc · FR — [MLM ou arnaque pyramidale ?](https://metadechoc.fr/podcast/mlm-ou-arnaque-pyramidale/).
 - Méta de Choc · FR — [Comment le New Age cible les femmes](https://metadechoc.fr/podcast/comment-le-new-age-cible-les-femmes/).
 - CERBER · FR — [Ciblage des femmes](https://cercle-bien-etre-rationnel.fr/autres/ciblage-des-femmes/).
+- **Harriet Hall, *Science-Based Medicine*** · EN — [dōTERRA: Multilevel Marketing of Essential Oils](https://sciencebasedmedicine.org/doterra-multilevel-marketing-of-essential-oils/) (22 janvier 2013, mis à jour le 11 juin 2019 ; analyse de contexte sur le marketing multiniveau des huiles essentielles et le décalage entre discours promotionnels et preuves cliniques).

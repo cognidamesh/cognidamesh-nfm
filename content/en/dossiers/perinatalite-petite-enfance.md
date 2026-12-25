@@ -3,7 +3,7 @@ title: "Perinatal health and early childhood: scientific bearings on unvalidated
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthesis of documented hazards and clinical evidence surrounding pregnancy, breastfeeding, and infancy across non-conventional practices."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "18 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -252,6 +252,9 @@ Related reviews — [Aromatherapy](/en/fiches/aromatherapie/), [Crystal healing]
 
 - **Boris Gourévitch, AFIS** · FR — [Plant drinks and infant formula](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes).
 - **mpedia** · FR — [What to assess before a procedure for breastfeeding pain](https://www.mpedia.fr/art-quand-allaiter-fait-mal/).
+- **John Snyder, *Science-Based Medicine*** · EN — [Amber Waves of Woo](https://sciencebasedmedicine.org/amber-waves-of-woo/) (11 April 2014; pediatric critique of Baltic amber teething necklace claims regarding succinic acid absorption and strangulation hazards).
+- **Joe Schwarcz, McGill OSS** · EN — [Why are homeopathic teething “remedies” having adverse reactions in infants?](https://www.mcgill.ca/oss/article/you-asked/if-homeopathic-teething-remedies-are-essentially-nothing-how-do-they-have-adverse-effect-infants) (20 February 2017; concise Q&A explaining FDA warnings and variable belladonna content in homeopathic teething tablets).
+- **Clay Jones, *Science-Based Medicine*** · EN — [Vaginal Seeding: To Swab or Not to Swab Your Newborn Baby](https://sciencebasedmedicine.org/vaginal-seeding-to-swab-or-not-to-swab-your-newborn-baby/) (10 February 2017; pediatric overview of unestablished benefits and neonatal infection risks, including Group B streptococcus, cited by obstetric guidelines).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Opinion piece (FR)](https://nofakemed.fr/la-tribune-perinatalite/) · [Frenectomies, 2022 position paper (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
 
 #### Background and personal accounts

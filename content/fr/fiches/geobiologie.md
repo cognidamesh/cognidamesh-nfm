@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "La radiesthésie et les disques anti-ondes telluriques échouent en double aveugle (48,1 % au pendule, p = 0,689). Sans base physique, la géobiologie de l'habitat alimente l'effet nocebo et des fraudes commerciales, sans lien avec la géobiologie académique ni les mesures électriques du GPSE."
 claimReviewed: "La géobiologie de l'habitat (radiesthésie, neutralisation des réseaux Hartmann et ondes telluriques, dispositifs harmonisateurs) détecte et corrige des nuisances invisibles responsables de maladies humaines ou de troubles en élevage."
 evidenceReason: "La radiesthésie et les disques anti-ondes telluriques échouent en double aveugle (48,1 % d'identification, p = 0,689), 46 études de provocation réfutent la causalité biophysique au profit d'un effet nocebo, l'Académie de médecine classe la radiesthésie dans l'occultisme et les pouvoirs publics réaffirment ne pas encourager la géobiologie."
-updated: "2026-12-22"
+updated: "2026-12-25"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 55
@@ -111,3 +111,6 @@ Signaux d'alerte :
 - **UNADFI** · FR — [Quand la géobiologie s'invite dans l'expertise publique](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/quand-la-geobiologie-sinvite-dans-lexpertise-publique/) (repères de vigilance institutionnelle).
 - **UNADFI** · FR — [La géobiologie : nouveau business ésotérique](https://www.unadfi.org/actualites/groupes-et-mouvances/la-geobiologie-nouveau-business-esoterique/) (éclairage sur l'offre commerciale).
 - **Méta de Choc** · FR — [La géobiologie de l'habitat](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/la-geobiologie-de-lhabitat/) (chronique audio sur l'histoire et les ressorts de la pratique).
+- **Pete Etchells, *The Guardian*** · EN — [Bad vibrations: what's the evidence for geopathic stress?](https://www.theguardian.com/science/head-quarters/2015/aug/20/bad-vibrations-whats-the-evidence-for-geopathic-stress) (20 août 2015, mis à jour le 14 février 2018 ; chronique scientifique examinant les allégations reliant vibrations telluriques, sourcellerie et maladies telles que le cancer, sans preuve à l'appui).
+- **J. T. Enright, *Skeptical Inquirer*** · EN — [Testing Dowsing: The Failure of the Munich Experiments](https://skepticalinquirer.org/1999/01/testing-dowsing-the-failure-of-the-munich-experiments/) (Vol. 23, n° 1, 1er janvier 1999, mis à jour le 13 janvier 2023, analyse d'archive ; réanalyse statistique des expériences de Munich/Scheunen portant sur les supposés « rayons telluriques », concluant à des résultats compatibles avec le hasard).
+- **Sarah Loughran, *The Conversation*** · EN — [Can you be allergic to your Wi-Fi?](https://theconversation.com/can-you-be-allergic-to-your-wi-fi-46935) (6 septembre 2015 ; vulgarisation sur les études de provocation en aveugle et le rôle de l'effet nocebo dans les symptômes attribués aux champs électromagnétiques).
