@@ -20,6 +20,7 @@ function doiReferences(text) {
 
 function normalizeReadingUrl(url) {
   return url
+    .replace(/^\/fr\//, '/en/')
     .replace('https://www.cochrane.org/fr/evidence/', 'https://www.cochrane.org/evidence/')
     .replace('https://www.ema.europa.eu/fr/documents/', 'https://www.ema.europa.eu/en/documents/')
     .replace('_fr.pdf', '_en.pdf')

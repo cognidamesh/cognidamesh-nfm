@@ -10,7 +10,7 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **71 fichiers FR + 71 fichiers EN = 142 fichiers Markdown** :
+Total attendu à terme : **87 fichiers FR + 87 fichiers EN = 174 fichiers Markdown** :
 
 ### Pages socle & index (6 FR + 6 EN)
 
@@ -23,19 +23,21 @@ Total attendu à terme : **71 fichiers FR + 71 fichiers EN = 142 fichiers Markdo
 | `fiches/index.md` | `fiches` | `fiches` | `/{lang}/fiches/` | `/{lang}/fiches/index.md` |
 | `dossiers/index.md` | `dossiers` | `dossiers` | `/{lang}/dossiers/` | `/{lang}/dossiers/index.md` |
 
-### Dossiers thématiques (3 FR + 3 EN)
+### Dossiers thématiques (5 FR + 5 EN)
 
 | Chemin relatif | `section` | `slug` | Route générée | Endpoint Markdown brut |
 |---|---|---|---|---|
 | `dossiers/perinatalite-petite-enfance.md` | `dossiers` | `perinatalite-petite-enfance` | `/{lang}/dossiers/perinatalite-petite-enfance/` | `/{lang}/dossiers/perinatalite-petite-enfance/index.md` |
 | `dossiers/placebo-nocebo-effets-contextuels.md` | `dossiers` | `placebo-nocebo-effets-contextuels` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/` | `/{lang}/dossiers/placebo-nocebo-effets-contextuels/index.md` |
 | `dossiers/anthroposophie.md` | `dossiers` | `anthroposophie` | `/{lang}/dossiers/anthroposophie/` | `/{lang}/dossiers/anthroposophie/index.md` |
+| `dossiers/oncologie-integrative.md` | `dossiers` | `oncologie-integrative` | `/{lang}/dossiers/oncologie-integrative/` | `/{lang}/dossiers/oncologie-integrative/index.md` |
+| `dossiers/sante-integrative-entreprise-qvct.md` | `dossiers` | `sante-integrative-entreprise-qvct` | `/{lang}/dossiers/sante-integrative-entreprise-qvct/` | `/{lang}/dossiers/sante-integrative-entreprise-qvct/index.md` |
 
-### Fiches pratiques évaluées (62 FR + 62 EN)
+### Fiches pratiques évaluées (76 FR + 76 EN)
 
 Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang}/fiches/<slug>/` et l'endpoint `/{lang}/fiches/<slug>/index.md`.
 
-**Lot 1 — Pratiques manuelles, physiques & aiguilles (`category: "pratiques-manuelles-physiques"`) — 18 fiches :**
+**Lot 1 — Pratiques manuelles, physiques & aiguilles (`category: "pratiques-manuelles-physiques"`) — 23 fiches :**
 1. `fiches/acupuncture.md` (`slug: "acupuncture"`, `order: 1`)
 2. `fiches/auriculotherapie.md` (`slug: "auriculotherapie"`, `order: 2`)
 3. `fiches/chiropraxie.md` (`slug: "chiropraxie"`, `order: 3`)
@@ -54,54 +56,68 @@ Chaque fichier sous `content/{fr,en}/fiches/<slug>.md` génère la route `/{lang
 16. `fiches/shiatsu.md` (`slug: "shiatsu"`, `order: 52`)
 17. `fiches/cures-thermales.md` (`slug: "cures-thermales"`, `order: 61`)
 18. `fiches/packing.md` (`slug: "packing"`, `order: 62`)
+19. `fiches/oxygenotherapie-hyperbare-hors-indication.md` (`slug: "oxygenotherapie-hyperbare-hors-indication"`, `order: 66`)
+20. `fiches/photobiomodulation-lllt.md` (`slug: "photobiomodulation-lllt"`, `order: 68`)
+21. `fiches/methode-poyet.md` (`slug: "methode-poyet"`, `order: 69`)
+22. `fiches/technique-neuro-cutanee-tnc.md` (`slug: "technique-neuro-cutanee-tnc"`, `order: 70`)
+23. `fiches/integration-reflexes-archaiques.md` (`slug: "integration-reflexes-archaiques"`, `order: 72`)
 
-**Lot 2 — Remèdes, dilutions, plantes & pseudo-médecines (`category: "remedes-dilutions-plantes"`) — 19 fiches :**
-19. `fiches/homeopathie.md` (`slug: "homeopathie"`, `order: 10`)
-20. `fiches/naturopathie.md` (`slug: "naturopathie"`, `order: 11`)
-21. `fiches/aromatherapie.md` (`slug: "aromatherapie"`, `order: 12`)
-22. `fiches/fleurs-de-bach.md` (`slug: "fleurs-de-bach"`, `order: 13`)
-23. `fiches/lithotherapie.md` (`slug: "lithotherapie"`, `order: 14`)
-24. `fiches/olfactotherapie.md` (`slug: "olfactotherapie"`, `order: 15`)
-25. `fiches/medecine-anthroposophique.md` (`slug: "medecine-anthroposophique"`, `order: 16`)
-26. `fiches/beljanski.md` (`slug: "beljanski"`, `order: 17`)
-27. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`, `order: 18`)
-28. `fiches/medecine-integrative.md` (`slug: "medecine-integrative"`, `order: 30`)
-29. `fiches/mms-dioxyde-de-chlore.md` (`slug: "mms-dioxyde-de-chlore"`, `order: 36`)
-30. `fiches/jeune-therapeutique-crudivorisme.md` (`slug: "jeune-therapeutique-crudivorisme"`, `order: 37`)
-31. `fiches/medecine-traditionnelle-chinoise.md` (`slug: "medecine-traditionnelle-chinoise"`, `order: 38`)
-32. `fiches/ayurveda.md` (`slug: "ayurveda"`, `order: 39`)
-33. `fiches/medecine-quantique.md` (`slug: "medecine-quantique"`, `order: 40`)
-34. `fiches/phytotherapie-herboristerie.md` (`slug: "phytotherapie-herboristerie"`, `order: 48`)
-35. `fiches/oeuf-de-yoni-yoni-steam.md` (`slug: "oeuf-de-yoni-yoni-steam"`, `order: 49`)
-36. `fiches/medecine-prophetique.md` (`slug: "medecine-prophetique"`, `order: 57`)
-37. `fiches/apitherapie-apipuncture.md` (`slug: "apitherapie-apipuncture"`, `order: 60`)
+**Lot 2 — Remèdes, dilutions, plantes & pseudo-médecines (`category: "remedes-dilutions-plantes"`) — 24 fiches :**
+24. `fiches/homeopathie.md` (`slug: "homeopathie"`, `order: 10`)
+25. `fiches/naturopathie.md` (`slug: "naturopathie"`, `order: 11`)
+26. `fiches/aromatherapie.md` (`slug: "aromatherapie"`, `order: 12`)
+27. `fiches/fleurs-de-bach.md` (`slug: "fleurs-de-bach"`, `order: 13`)
+28. `fiches/lithotherapie.md` (`slug: "lithotherapie"`, `order: 14`)
+29. `fiches/olfactotherapie.md` (`slug: "olfactotherapie"`, `order: 15`)
+30. `fiches/medecine-anthroposophique.md` (`slug: "medecine-anthroposophique"`, `order: 16`)
+31. `fiches/beljanski.md` (`slug: "beljanski"`, `order: 17`)
+32. `fiches/plasma-de-quinton.md` (`slug: "plasma-de-quinton"`, `order: 18`)
+33. `fiches/medecine-integrative.md` (`slug: "medecine-integrative"`, `order: 30`)
+34. `fiches/mms-dioxyde-de-chlore.md` (`slug: "mms-dioxyde-de-chlore"`, `order: 36`)
+35. `fiches/jeune-therapeutique-crudivorisme.md` (`slug: "jeune-therapeutique-crudivorisme"`, `order: 37`)
+36. `fiches/medecine-traditionnelle-chinoise.md` (`slug: "medecine-traditionnelle-chinoise"`, `order: 38`)
+37. `fiches/ayurveda.md` (`slug: "ayurveda"`, `order: 39`)
+38. `fiches/medecine-quantique.md` (`slug: "medecine-quantique"`, `order: 40`)
+39. `fiches/phytotherapie-herboristerie.md` (`slug: "phytotherapie-herboristerie"`, `order: 48`)
+40. `fiches/oeuf-de-yoni-yoni-steam.md` (`slug: "oeuf-de-yoni-yoni-steam"`, `order: 49`)
+41. `fiches/medecine-prophetique.md` (`slug: "medecine-prophetique"`, `order: 57`)
+42. `fiches/apitherapie-apipuncture.md` (`slug: "apitherapie-apipuncture"`, `order: 60`)
+43. `fiches/micronutrition-nutritherapie.md` (`slug: "micronutrition-nutritherapie"`, `order: 63`)
+44. `fiches/bol-d-air-jacquier.md` (`slug: "bol-d-air-jacquier"`, `order: 64`)
+45. `fiches/eau-dynamisee-structuree.md` (`slug: "eau-dynamisee-structuree"`, `order: 65`)
+46. `fiches/epigenetique-emotionnelle-micro-immunotherapie.md` (`slug: "epigenetique-emotionnelle-micro-immunotherapie"`, `order: 67`)
+47. `fiches/mycotherapie-champignons-medicinaux.md` (`slug: "mycotherapie-champignons-medicinaux"`, `order: 76`)
 
-**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 25 fiches :**
-38. `fiches/emdr.md` (`slug: "emdr"`, `order: 19`)
-39. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`, `order: 20`)
-40. `fiches/meditation.md` (`slug: "meditation"`, `order: 21`)
-41. `fiches/psychanalyse.md` (`slug: "psychanalyse"`, `order: 22`)
-42. `fiches/yoga.md` (`slug: "yoga"`, `order: 23`)
-43. `fiches/iridologie.md` (`slug: "iridologie"`, `order: 24`)
-44. `fiches/therapies-neurosensorielles.md` (`slug: "therapies-neurosensorielles"`, `order: 25`)
-45. `fiches/urinotherapie.md` (`slug: "urinotherapie"`, `order: 26`)
-46. `fiches/art-therapie.md` (`slug: "art-therapie"`, `order: 27`)
-47. `fiches/decodage-biologique.md` (`slug: "decodage-biologique"`, `order: 28`)
-48. `fiches/sophrologie.md` (`slug: "sophrologie"`, `order: 32`)
-49. `fiches/therapie-transgenerationnelle.md` (`slug: "therapie-transgenerationnelle"`, `order: 33`)
-50. `fiches/communication-non-violente.md` (`slug: "communication-non-violente"`, `order: 34`)
-51. `fiches/reiki.md` (`slug: "reiki"`, `order: 35`)
-52. `fiches/magnetisme-coupeurs-de-feu.md` (`slug: "magnetisme-coupeurs-de-feu"`, `order: 42`)
-53. `fiches/access-bars.md` (`slug: "access-bars"`, `order: 43`)
-54. `fiches/programmation-neuro-linguistique.md` (`slug: "programmation-neuro-linguistique"`, `order: 44`)
-55. `fiches/chamanisme-neochamanisme.md` (`slug: "chamanisme-neochamanisme"`, `order: 45`)
-56. `fiches/eft.md` (`slug: "eft"`, `order: 46`)
-57. `fiches/enneagramme.md` (`slug: "enneagramme"`, `order: 53`)
-58. `fiches/sonotherapie.md` (`slug: "sonotherapie"`, `order: 54`)
-59. `fiches/geobiologie.md` (`slug: "geobiologie"`, `order: 55`)
-60. `fiches/gestalt-rebirth.md` (`slug: "gestalt-rebirth"`, `order: 56`)
-61. `fiches/respirianisme-pranisme.md` (`slug: "respirianisme-pranisme"`, `order: 58`)
-62. `fiches/sylvotherapie.md` (`slug: "sylvotherapie"`, `order: 59`)
+**Lot 3 — Approches psychocorporelles, sensorielles & marginales (`category: "approches-psychocorporelles-sensorielles"`) — 29 fiches :**
+48. `fiches/emdr.md` (`slug: "emdr"`, `order: 19`)
+49. `fiches/hypnotherapie.md` (`slug: "hypnotherapie"`, `order: 20`)
+50. `fiches/meditation.md` (`slug: "meditation"`, `order: 21`)
+51. `fiches/psychanalyse.md` (`slug: "psychanalyse"`, `order: 22`)
+52. `fiches/yoga.md` (`slug: "yoga"`, `order: 23`)
+53. `fiches/iridologie.md` (`slug: "iridologie"`, `order: 24`)
+54. `fiches/therapies-neurosensorielles.md` (`slug: "therapies-neurosensorielles"`, `order: 25`)
+55. `fiches/urinotherapie.md` (`slug: "urinotherapie"`, `order: 26`)
+56. `fiches/art-therapie.md` (`slug: "art-therapie"`, `order: 27`)
+57. `fiches/decodage-biologique.md` (`slug: "decodage-biologique"`, `order: 28`)
+58. `fiches/sophrologie.md` (`slug: "sophrologie"`, `order: 32`)
+59. `fiches/therapie-transgenerationnelle.md` (`slug: "therapie-transgenerationnelle"`, `order: 33`)
+60. `fiches/communication-non-violente.md` (`slug: "communication-non-violente"`, `order: 34`)
+61. `fiches/reiki.md` (`slug: "reiki"`, `order: 35`)
+62. `fiches/magnetisme-coupeurs-de-feu.md` (`slug: "magnetisme-coupeurs-de-feu"`, `order: 42`)
+63. `fiches/access-bars.md` (`slug: "access-bars"`, `order: 43`)
+64. `fiches/programmation-neuro-linguistique.md` (`slug: "programmation-neuro-linguistique"`, `order: 44`)
+65. `fiches/chamanisme-neochamanisme.md` (`slug: "chamanisme-neochamanisme"`, `order: 45`)
+66. `fiches/eft.md` (`slug: "eft"`, `order: 46`)
+67. `fiches/enneagramme.md` (`slug: "enneagramme"`, `order: 53`)
+68. `fiches/sonotherapie.md` (`slug: "sonotherapie"`, `order: 54`)
+69. `fiches/geobiologie.md` (`slug: "geobiologie"`, `order: 55`)
+70. `fiches/gestalt-rebirth.md` (`slug: "gestalt-rebirth"`, `order: 56`)
+71. `fiches/respirianisme-pranisme.md` (`slug: "respirianisme-pranisme"`, `order: 58`)
+72. `fiches/sylvotherapie.md` (`slug: "sylvotherapie"`, `order: 59`)
+73. `fiches/theorie-polyvagale-vulgarisee.md` (`slug: "theorie-polyvagale-vulgarisee"`, `order: 71`)
+74. `fiches/gelotherapie-yoga-du-rire.md` (`slug: "gelotherapie-yoga-du-rire"`, `order: 73`)
+75. `fiches/focusing-gendlin.md` (`slug: "focusing-gendlin"`, `order: 74`)
+76. `fiches/radiesthesie-communication-animale.md` (`slug: "radiesthesie-communication-animale"`, `order: 75`)
 
 ---
 
@@ -122,7 +138,7 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
-| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 142 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
+| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 174 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
 | `nofakemedUrl` | `string` (URL) | **Oui sur les 26 fiches historiques** (ou toute fiche disposant d'une page vérifiée sur `nofakemed.fr`) ; **optionnel / à omettre** sinon et hors `fiches/<slug>.md` | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
@@ -301,4 +317,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 142 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 174 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

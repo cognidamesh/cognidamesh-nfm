@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pour les douleurs du dos, les bénéfices sont modestes et variables. Aucun bénéfice spécifique établi de la thérapie craniosacrée dans les coliques du nourrisson. Les données de sécurité pédiatrique restent incomplètes."
 claimReviewed: "Les manipulations ostéopathiques améliorent les capacités fonctionnelles des adultes lombalgiques davantage qu’un traitement simulé, dans une mesure cliniquement utile."
 evidenceReason: "Dans la lombalgie, les écarts de capacité fonctionnelle face à une simulation sont modestes ou incertains."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 4
@@ -38,7 +38,7 @@ Cette synthèse distingue :
 
 L'ostéopathie a été créée en 1874 aux États-Unis par le médecin Andrew Taylor Still. Rejetant la pharmacopée rudimentaire de son époque, Still défendait une conception vitaliste selon laquelle « la structure gouverne la fonction » : toute perturbation mécanique de l'organisme entraverait la libre circulation du sang et des fluides, provoquant la maladie.
 
-À ce socle musculo-squelettique initial se sont ajoutées au XXe siècle l'ostéopathie crânienne (proposée par William Garner Sutherland autour d'un supposé « mouvement respiratoire primaire » des os du crâne) puis l'ostéopathie viscérale et fasciale. En pratique contemporaine, certains praticiens se cantonnent aux troubles mécaniques bénins du dos ou des articulations, quand d'autres promettent d'agir sur les migraines, le reflux gastro-œsophagien, les otites, l'infertilité, le stress émotionnel ou le développement du nourrisson (voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/)).
+À ce socle musculo-squelettique initial se sont ajoutées au XXe siècle l'ostéopathie crânienne (proposée par William Garner Sutherland autour d'un supposé « mouvement respiratoire primaire » des os du crâne), puis l'ostéopathie viscérale, fasciale et ses déclinaisons fluidiques ou informationnelles telle la [méthode Poyet](/fr/fiches/methode-poyet/). En pratique contemporaine, certains praticiens se cantonnent aux troubles mécaniques bénins du dos ou des articulations, quand d'autres promettent d'agir sur les migraines, le reflux gastro-œsophagien, les otites, l'infertilité, le stress émotionnel ou le développement du nourrisson (voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/)).
 
 ## 3. Plausibilité biologique et cadre réglementaire
 

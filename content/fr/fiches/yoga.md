@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Dans la lombalgie chronique, les résultats varient selon le critère et le groupe témoin. Aucune supériorité établie sur les étirements. Les promesses de guérison et l’emprise dans certains groupes appellent à la vigilance."
 claimReviewed: "Le yoga postural est plus efficace que d’autres exercices adaptés contre la lombalgie chronique."
 evidenceReason: "Dans la lombalgie chronique, le yoga n’a pas montré de supériorité nette sur les autres exercices adaptés."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 23
@@ -41,7 +41,7 @@ Sur le plan commercial, les promesses dépassent souvent le cadre sportif : ré�
 
 La plausibilité biologique du yoga postural tient aux mécanismes bien connus de l'activité physique adaptée : renforcement progressif du tronc, mobilité articulaire, étirement musculaire, baisse de l'appréhension du mouvement et apaisement respiratoire. Rien dans ces bénéfices n'est propre aux postures indiennes traditionnelles.
 
-En revanche, l'appareil théorique énergétique souvent invoqué — circulation du *prana* dans des canaux invisibles (*nadis*), éveil de la *kundalini* le long de la colonne, chakras ou « nettoyage lymphatique par torsions » — ne correspond à aucune structure anatomique ni à aucun processus physiologique mesurable. Il en va de même pour le « yoga des yeux » inspiré de la méthode Bates : la réfraction oculaire dépend de la géométrie de la cornée, du cristallin et de la longueur axiale du globe oculaire, des paramètres physiques que les mouvements des muscles extra-oculaires ne remodèlent pas durablement.
+En revanche, l'appareil théorique énergétique souvent invoqué — circulation du *prana* dans des canaux invisibles (*nadis*), éveil de la *kundalini* le long de la colonne, chakras ou « nettoyage lymphatique par torsions » — ne correspond à aucune structure anatomique ni à aucun processus physiologique mesurable. Il en va de même pour le **« yoga des yeux »** inspiré de la méthode Bates : la réfraction oculaire dépend de la géométrie de la cornée, du cristallin et de la longueur axiale du globe oculaire, des paramètres physiques que les mouvements des muscles extra-oculaires ne remodèlent pas durablement. Il convient ainsi de distinguer nettement le yoga postural adapté (activité physique encadrée) du « yoga des yeux », dépourvu de preuve ophtalmologique pour corriger les troubles de la réfraction et sans rapport avec la rééducation orthoptique validée.
 
 ### Absence d'encadrement médical en France
 

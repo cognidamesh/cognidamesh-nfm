@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "For chronic low back pain, results depend on outcome and comparator. Superiority over stretching is unproven. Claims of cures and coercion in some groups warrant caution."
 claimReviewed: "Postural yoga is more effective than other suitable exercise for chronic low back pain."
 evidenceReason: "For chronic low back pain, yoga has shown no clear advantage over other adapted exercises."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 23
@@ -41,7 +41,7 @@ Commercial marketing routinely goes well beyond fitness: claiming hormonal rebal
 
 Postural yoga's biological plausibility rests entirely on well-established mechanisms of adapted physical activity: progressive trunk strengthening, joint mobility, muscular stretching, reduced fear of movement, and respiratory relaxation. None of these physiological benefits depends on traditional Indian cosmology.
 
-Conversely, energetic doctrines often attached to classes (vital *prana* flowing along invisible *nadis*, awakening spinal *kundalini*, chakras, or "lymphatic cleansing through twists") correspond to no known anatomical structure or measurable physiological pathway. The same holds for "eye yoga" (derived from the Bates method): refractive errors depend on corneal curvature, lens flexibility, and axial eyeball length, physical dimensions that extraocular muscle exercises cannot permanently reshape.
+Conversely, energetic doctrines often attached to classes (vital *prana* flowing along invisible *nadis*, awakening spinal *kundalini*, chakras, or "lymphatic cleansing through twists") correspond to no known anatomical structure or measurable physiological pathway. The same holds for **"eye yoga"** (derived from the Bates method): refractive errors depend on corneal curvature, lens flexibility, and axial eyeball length, physical dimensions that extraocular muscle exercises cannot permanently reshape. Adapted postural yoga (supervised physical activity) should therefore be clearly distinguished from "eye yoga," which lacks ophthalmological evidence for correcting refractive errors and must not be confused with evidence-based orthoptic rehabilitation.
 
 ### Lack of healthcare regulation in France
 

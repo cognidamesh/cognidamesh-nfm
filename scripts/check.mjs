@@ -29,8 +29,8 @@ const ISSUE_TEMPLATES_DIR = path.resolve('.github/ISSUE_TEMPLATE');
 const SCAFFOLD_ONLY = process.argv.includes('--scaffold-only');
 
 const MIN_SKILL_COUNT = 3;
-const MIN_DOSSIER_COUNT = 3;
-const MIN_FICHE_COUNT = 62;
+const MIN_DOSSIER_COUNT = 5;
+const MIN_FICHE_COUNT = 76;
 const MIN_RECIPE_GUIDE_COUNT = 6;
 
 const CANONICAL_CATEGORIES = Object.keys(CATEGORIES);
@@ -1434,7 +1434,9 @@ export function runChecks() {
       `Double-escaped HTML entity detected in dist/${relHtml}`
     );
     assert(
-      !/\sid="[^"]*-(?:amp|quot|39)-[^"]*"/i.test(html),
+      !/\sid="[^"]*-(?:amp|quot)-[^"]*"/i.test(html) &&
+        !/\sid="(?:[^"]*-)?(?:[cdjlmnst]|qu)-39-[^"]*"/i.test(html) &&
+        !/\sid="[^"]*-39-(?:s|t|re|ve|ll|d|m)(?:-[^"]*)?"/i.test(html),
       `Corrupted heading ID detected in dist/${relHtml}`
     );
     assert(!/\sstyle="/i.test(html), `Inline style attribute detected in dist/${relHtml}`);

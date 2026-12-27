@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated anticancer benefit. The proposed explanations contradict tumor biology. The major risk is foregoing treatment."
 claimReviewed: "Resolving a psychological conflict can cure cancer according to Hamer’s method."
 evidenceReason: "Resolving a conflict does not cure cancer. Delaying care can compromise survival."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 28
@@ -90,7 +90,7 @@ When someone feels brief relief during a biological decoding session, that feeli
 
 **MIVILUDES** has long ranked Hamer's method, Total Biology, and biological decoding among the highest-risk sectarian drifts in healthcare. In its **Health and Sectarian Drift Guide (2018, pp. 14–16)**, **2021 Report (pp. 89–92)**, and **2022–2024 Report (pp. 51, 53)**, alongside the **French Senate Inquiry Report No. 480 (2013, pp. 39, 48, 248)**, authorities document recurring harms:
 
-- **Abandonment or delay of life-saving care:** portraying chemotherapy, surgery, or pain control as obstacles to a "healing phase," leading to preventable deaths documented in official case reports.
+- **Abandonment or delay of life-saving care:** portraying chemotherapy, surgery, or pain control as obstacles to a "healing phase," leading to preventable deaths documented in official case reports. Such guilt-inducing narratives can also target pregnancy or young children's health (see [Perinatal Health and Early Childhood](/en/dossiers/perinatalite-petite-enfance/)).
 - **Moral guilt and family estrangement:** patients are told they caused their tumor by failing to resolve a conflict, or urged to sever ties with relatives labeled as sources of pathogenic trauma.
 - **Financial and psychological control:** escalating paid sessions, costly workshops, and unaccredited trainings that turn vulnerable patients into recruiters or practitioners.
 

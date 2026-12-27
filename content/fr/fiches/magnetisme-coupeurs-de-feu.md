@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun fluide ni biochamp thérapeutique n'est détectable en aveugle et les études contrôlées ne montrent pas d'amélioration clinique objective des douleurs ou radiodermites. Risques documentés de retard aux soins, d'exercice illégal et de dérives."
 claimReviewed: "Les magnétiseurs et coupeurs de feu transmettent un fluide ou une énergie qui soulage objectivement les brûlures, les radiodermites et les maladies chroniques, y compris à distance."
 evidenceReason: "Aucun biochamp n'est détectable en aveugle et les études contrôlées ne montrent pas d'amélioration clinique objective ni de la consommation d'antalgiques ; risques de perte de chance et de dérives."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 42
@@ -77,7 +77,7 @@ Enfin, aucune revue systématique active et indépendante de la *Cochrane Databa
 
 ## Risques documentés, pertes de chance et vigilance
 
-La majorité des coupeurs de feu sollicités pour une radiodermite interviennent en complément du traitement oncologique. Le risque change radicalement dès que le praticien se présente comme une alternative à la médecine ou installe une relation d'emprise.
+La majorité des coupeurs de feu sollicités pour une radiodermite interviennent en complément du traitement oncologique (pour distinguer les soins de support validés des pratiques non démontrées en cancérologie, consulter le dossier [Oncologie intégrative : soins de support validés versus pratiques à risque](/fr/dossiers/oncologie-integrative/)). Le risque change radicalement dès que le praticien se présente comme une alternative à la médecine ou installe une relation d'emprise.
 
 - **Substitution de soins et retards critiques :** une enquête française publiée par **Herbreteau et coll. (2023)** (`PMID 36653226`) auprès de `67` guérisseurs analysés sur `148` sollicités montre que `68,2 %` se déclarent magnétiseurs, `95,5 %` imposent les mains pour transmettre une énergie et `10,9 %` jugent leur pratique plus efficace que la médecine conventionnelle. Dans les brûlures pédiatriques graves, la cohorte hospitalière de **Gallaher et coll. (2020)** (`PMID 32631652`, `1 689` enfants) illustre la hausse de mortalité associée au passage préalable par un guérisseur traditionnel avant l'admission spécialisée (`OR = 1,91`, IC 95 % `1,09–3,33`).
 - **Sous-déclaration des effets indésirables :** dans la revue palliative de **Pontes-Gomes et Reis-Pina (2026)** (`PMID 42108752`), une seule étude sur neuf surveillait activement les événements indésirables, y relevant un événement grave potentiellement lié à l'intervention.

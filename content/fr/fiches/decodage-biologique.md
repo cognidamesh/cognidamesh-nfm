@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice anticancéreux démontré. Les explications proposées contredisent la biologie tumorale. Le risque majeur est le renoncement aux traitements."
 claimReviewed: "Résoudre un conflit psychique peut guérir un cancer selon la méthode Hamer."
 evidenceReason: "La résolution d’un conflit ne guérit pas un cancer. Reporter les soins peut compromettre la survie."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 28
@@ -90,7 +90,7 @@ Lorsqu'un patient ressent un soulagement passager lors d'une séance de décodag
 
 La **MIVILUDES** classe de longue date la méthode Hamer, la biologie totale et le décodage biologique parmi les pratiques présentant le risque le plus grave de dérive sectaire en santé. Dans son **Guide Santé et dérives sectaires (2018, pp. 14–16)** ainsi que dans ses **Rapports d'activité 2021 (pp. 89–92)** et **2022–2024 (pp. 51 et 53)**, la mission interministérielle et la commission d'enquête du **Sénat (Rapport n° 480, 2013, pp. 39, 48 et 248)** documentent plusieurs mécanismes récurrents de mise en danger :
 
-- **Abandon ou retard de soins vitaux :** présentation des chimiothérapies, de la chirurgie ou de l'antalgie comme des « blocages de la phase de guérison », ayant conduit à des décès évitables (tels que les cas documentés dans les rapports MIVILUDES).
+- **Abandon ou retard de soins vitaux :** présentation des chimiothérapies, de la chirurgie ou de l'antalgie comme des « blocages de la phase de guérison », ayant conduit à des décès évitables (tels que les cas documentés dans les rapports MIVILUDES). Ces discours culpabilisants peuvent également viser la grossesse ou la santé des jeunes enfants (voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/)).
 - **Culpabilisation morale du patient et rupture familiale :** le malade est tenu pour responsable de sa tumeur (« vous n'avez pas résolu votre conflit ») ou invité à couper les ponts avec un proche désigné comme source du traumatisme pathogène.
 - **Emprise financière et psychologique :** multiplication de séances, de stages onéreux et de « formations » non reconnues visant à transformer d'anciens patients vulnérables en praticiens ou rabatteurs.
 

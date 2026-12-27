@@ -429,6 +429,19 @@
     "checked": "2026-12-22"
   },
   {
+    "id": "CD006237",
+    "pmid": "33052607",
+    "doi": "10.1002/14651858.CD006237.pub4",
+    "year": 2020,
+    "group": "Cochrane Work Review Group",
+    "funding": "Sources of support vérifiées sur texte intégral OpenAlex (W2171828568) — interne : Coronel Institute of Occupational Health (Pays-Bas, salaires K. Nieuwenhuijsen et B. Faber), Trimbos Instituut (C. van der Feltz-Cornelis), Federal Institute for Occupational Safety and Health (Allemagne, A. Neumeyer-Gromen), Finnish Institute of Occupational Health (Finlande, J. Verbeek), University Medical Center Groningen (U. Bültmann), Dutch Research Center for Insurance Medicine (soutien/formation), Radboud UMC Nijmegen (A. Verhoeven) ; externe : KIS programme, Ministry of Social Affairs and Employment (Pays-Bas, petite subvention pour la première version). Aucun financement CAM Field.",
+    "interests": "COI internes déclarés : Karen Nieuwenhuijsen est auteure d'un essai inclus (Noordik 2013) ; Hiske Hees (mise à jour 2014) est auteure de Hees 2013 ; Christina van der Feltz-Cornelis (versions 2008 et 2014) est auteure de Vlasveld 2013 et déclare une subvention institutionnelle sans restriction d'Eli Lilly, des honoraires Benecke et des droits d'auteur de livres de psychiatrie. Aucun auteur n'a évalué l'éligibilité ou le risque de biais de ses propres essais ; Babs Faber, Jos Verbeek, Angela Neumeyer-Gromen, Arco Verhoeven et Ute Bültmann ne déclarent aucun conflit connu.",
+    "bias": "45 études (40 ECR et 5 essais randomisés en grappes, 88 bras, 12 109 participants analysés sur 13 669 inclus) ; risques de biais les plus fréquents sur l'arrêt maladie : biais de détection (27 études) et biais d'attrition (22 études).",
+    "certainty": "GRADE modérée pour la réduction des jours d'arrêt à <= 1 an par intervention travail + clinique conventionnelle (SMD -0,25 ; IC 95 % -0,38 à -0,12 ; 9 études ; ~25 jours/an) ; haute certitude d'absence d'effet au-delà d'un an (RR 0,96 ; IC 95 % 0,85 à 1,09 ; 2 études) ; faible certitude pour l'intervention orientée travail seule (SMD +0,39 ; IC 95 % 0,04 à 0,74 ; 2 études).",
+    "status": "Version active publiée le 14 octobre 2020 (Issue 10, mise à jour de CD006237.pub3). PubMed et Crossref confirment l'absence de retrait et de rétractation ; texte intégral vérifié via OpenAlex Content (PMC8094165).",
+    "checked": "2026-12-27"
+  },
+  {
     "id": "CD006240",
     "pmid": "17636838",
     "doi": "10.1002/14651858.CD006240.pub2",
@@ -596,6 +609,19 @@
     "certainty": "Baisse de pression systolique observée avec la réserpine. Tolérance selon la dose insuffisamment établie.",
     "status": "PubMed/PMC ne signalent aucun retrait ni version plus récente. Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD007731",
+    "pmid": "27045603",
+    "doi": "10.1002/14651858.CD007731.pub3",
+    "year": 2016,
+    "group": "Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group",
+    "funding": "Aucun financement externe ou CAM Field identifié sur les métadonnées PubMed/Europe PMC ni dans le texte intégral fourni ; à confirmer dans les sections éditoriales complètes.",
+    "interests": "Déclaration PubMed (CoiStatement) : aucun auteur n'est impliqué dans des essais cliniques ni ne détient d'intérêt financier direct sur le sujet de la revue.",
+    "bias": "Cinq petits ECR (n = 373) tous recrutés en Chine (4/5 publiés en chinois), sans description adéquate de la randomisation ni de la dissimulation d'allocation. He 1997 présente un déséquilibre 100 vs 60 et n'analyse que 10 patients en hématologie avec omission de critères préspécifiés ; Zhang 2000 répartit par ordre d'inclusion (biais de sélection élevé) ; 3/5 essais sont ouverts (biais de détection sur Karnofsky). Divergence interne documentée sur Analysis 1.1 (RR 1,50 ; IC 95 % 0,90–2,51) : P = 0,12 dans Effects of interventions contre P = 0,02 dans le résumé, 1,27 dans le résumé simplifié et 1,25 dans les implications pratiques. Seconde divergence interne détectée sur Analysis 2.1 (leucocytes, Yan 1998, p. 14) : MD 1,52 ; IC 95 % 0,59–2,45 avec P = 0,12 imprimé contre P = 0,001358 en recalcul bilatéral (explications techniques non frauduleuses plausibles : faute de frappe ou report de P = 0,12 depuis Analysis 1.1, erreur d'arrondi ou d'imputation des écarts-types avant/après avec R = 0,5, ou décalage d'export entre graphique RevMan et texte narratif).",
+    "certainty": "Aucune évaluation GRADE publiée dans la revue ; aucune donnée de survie à long terme ; qualité méthodologique jugée globalement insatisfaisante par les auteurs ; activité NK non significative (I² = 94 %).",
+    "status": "PubMed et Crossref confirment le statut actif (version .pub3 du 5 avril 2016, mise à jour de .pub2 / PMID 22696372) sans rétractation ni erratum. Texte intégral fourni licitement (17 pp., pdf-sanitize exit_code 0 ; verdict SUSPICIOUS pour caractères INVISIBLE_UNICODE bénins Skia/PDF sans injection en pp. 1–2 [ocr_sanitized], pp. 3–17 native_verified).",
+    "checked": "2026-12-27"
   },
   {
     "id": "CD008112",
@@ -830,6 +856,19 @@
     "certainty": "Qualité modérée sur certains critères face à l’absence d’intervention, très faible face à d’autres exercices dans le cancer du sein.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD010922",
+    "pmid": "27737490",
+    "doi": "10.1002/14651858.CD010922.pub2",
+    "year": 2016,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Soutien de recherche hors gouvernement américain (Research Support, Non-U.S. Gov't) déclaré dans la notice PubMed ; sources détaillées de la revue à confirmer dans le texte intégral éditeur.",
+    "interests": "Les quatre auteurs (Tao Xiong, Hongju Chen, Rong Luo, Dezhi Mu) déclarent n'avoir aucun conflit d'intérêts connu (« none known »).",
+    "bias": "Un seul essai contrôlé randomisé inclus (60 enfants avec TSA, HBOT contre simulacre), petit effectif, biais de sélection, intervalles de confiance larges et suivi court ; biais géographiques et de publication à surveiller.",
+    "certainty": "Certitude GRADE faible pour l'absence d'amélioration des symptômes principaux et associés du TSA ; augmentation statistiquement significative des effets indésirables (barotraumatismes auriculaires mineurs, Peto OR 3,87 et 4,40).",
+    "status": "PubMed et Crossref confirment la version publiée en octobre 2016 (éditée sans changement de conclusions en Issue 11, 2016) sans retrait ni rétractation ; consultation directe du texte intégral éditeur en attente, statut éditorial actuel à confirmer auprès de l'éditeur.",
+    "checked": "2026-12-27"
   },
   {
     "id": "CD011065",

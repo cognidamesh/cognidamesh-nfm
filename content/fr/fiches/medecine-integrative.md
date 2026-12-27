@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des soins de support peuvent aider pendant et après les traitements du cancer. Le label « intégratif » ne garantit pas l’efficacité de chaque pratique. Vérifier les interactions et éviter les substitutions."
 claimReviewed: "Le label « médecine intégrative » garantit que les soins proposés soulagent les symptômes et prolongent la survie en cancérologie."
 evidenceReason: "Certains soins de support soulagent des symptômes. Le label seul ne permet pas de conclure à un gain de survie. Chaque intervention doit être évaluée séparément."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 30
@@ -36,7 +36,7 @@ Le terme peut désigner des **soins oncologiques de support** comme la prise en 
 
 L'**Organisation mondiale de la santé (OMS)** emploie de son côté le sigle *TCIM* (*Traditional, Complementary and Integrative Medicine*) et décrit la médecine intégrative comme une approche interdisciplinaire fondée sur les preuves, tout en publiant avec son *Global Traditional Medicine Centre* une cartographie (*Evidence Gap Map*) qui met en évidence d'importants manques de données cliniques.
 
-En France et en Europe francophone, le terme circule tantôt dans des services hospitaliers d'oncologie qui l'assimilent aux soins de support, tantôt dans des cliniques privées, des congrès ou des annuaires de [naturopathes](/fr/fiches/naturopathie/) et de praticiens non réglementés qui y voient un sésame vers la légitimité médicale.
+En France et en Europe francophone, le terme circule tantôt dans des services hospitaliers d'oncologie qui l'assimilent aux soins de support (voir le dossier [Oncologie intégrative : soins de support validés versus pratiques à risque](/fr/dossiers/oncologie-integrative/)), tantôt dans des cliniques privées, des congrès ou des annuaires de [naturopathes](/fr/fiches/naturopathie/) et de praticiens non réglementés qui y voient un sésame vers la légitimité médicale. On observe également un pivot commercial vers les entreprises et la prévention au travail (QVCT), où des ateliers bien-être et des approches non validées sont parfois commercialisés sous cette même étiquette (voir le dossier [Santé intégrative et prévention en entreprise (QVCT)](/fr/dossiers/sante-integrative-entreprise-qvct/)).
 
 ## Plausibilité biologique et cadre réglementaire
 

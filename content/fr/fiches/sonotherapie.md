@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique rigoureuse n'établit d'efficacité spécifique des bols chantants, des fréquences 432/528 Hz ou de la protéodie (0 essai clinique humain dans PubMed). Distincte de la musicothérapie clinique, la sonothérapie expose au risque de perte de chance si elle se substitue aux soins."
 claimReviewed: "La sonothérapie (bols tibétains, diapasons, fréquences 432 Hz et protéodie) exerce une action thérapeutique spécifique sur les maladies organiques, la douleur, les acouphènes ou les troubles psychiques."
 evidenceReason: "La seule revue systématique sur les bols chantants (4 études) refuse toute recommandation clinique, l'essai sur bol frappé ne montre aucun effet objectif face au silence, la protéodie ne compte aucun essai clinique humain dans PubMed (une seule étude expérimentale sur le pois, PMID 32995644) et les allégations vibratoires ou anticancéreuses sont dénuées de base physique."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 54
@@ -33,7 +33,7 @@ La plausibilité biologique est hybride (**P2**) : le repos dans un lieu calme f
 
 Sous l'étiquette de « sonothérapie » ou « thérapie vibratoire » se regroupent des pratiques très différentes : massages aux bols métalliques dits tibétains (en réalité souvent fabriqués dans l'Himalaya indien ou népalais pour le marché contemporain), bains sonores aux bols en cristal de quartz ou gongs, application de diapasons sur le corps, diffusion de musiques accordées à `432 Hz` plutôt qu'à `440 Hz`, ou encore diffusion de séquences musicales dites « protéodies ».
 
-Les promoteurs promettent couramment d'« harmoniser les chakras », de « restructurer l'eau cellulaire », de réduire le stress ou les acouphènes, voire d'accompagner ou de traiter des pathologies lourdes comme la dépression, la sclérose en plaques ou le cancer. La **protéodie**, développée à partir des années 1990 en France et exploitée commercialement sous la marque Génodics, affirme pour sa part influencer l'expression des protéines chez les plantes, les animaux ou l'humain grâce à des mélodies associées aux acides aminés via de prétendues « ondes d'échelle ».
+Les promoteurs promettent couramment d'« harmoniser les chakras », de « restructurer l'eau cellulaire », de réduire le stress ou les acouphènes, voire d'accompagner ou de traiter des pathologies lourdes comme la dépression, la sclérose en plaques ou le cancer. La **protéodie**, développée à partir des années 1990 en France et exploitée commercialement sous la marque Génodics, affirme pour sa part influencer l'expression des protéines chez les plantes, les animaux ou l'humain grâce à des mélodies associées aux acides aminés via de prétendues « ondes d'échelle ». Dans le même registre, des offres commerciales d'« **herboristerie sonore** », de « **chant des plantes** » ou de « **cymatiques** » thérapeutiques transposent des figures acoustiques ou des signaux bioélectriques végétaux en prétendus remèdes vibratoires, sans plausibilité biophysique ni démonstration clinique.
 
 ## Plausibilité biologique et cadre réglementaire
 

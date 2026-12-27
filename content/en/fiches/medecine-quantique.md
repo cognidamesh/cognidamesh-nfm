@@ -7,8 +7,8 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Misuse of quantum physics terminology lacking biological plausibility or proven clinical efficacy. Bioresonance tests are invalid (AWMF 2024 guideline) and several devices face FDA enforcement actions and French physiotherapy bans."
 claimReviewed: "Quantum medicine and bioresonance diagnose and rebalance cellular electromagnetic or vibrational fields to treat allergies, pain, or cancer."
 evidenceReason: "Complete misuse of quantum physics, invalid diagnostic tests (AWMF 2024), and devices targeted by FDA enforcement and French physiotherapy regulators."
-updated: "2026-12-25"
-readingTime: "10 min read"
+updated: "2026-12-27"
+readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 40
 license: "CC-BY-SA-4.0"
@@ -20,7 +20,7 @@ In the Cognidamesh-NFM framework, quantum medicine, bioenergy, and bioresonance 
 
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Quantum therapy, bioenergy, *MedBed*, *BioHealer*, or *Healy* devices for cancer, stroke, Lyme disease, or pain | Scientifically refuted or major hazard | Complete physical implausibility (`PMID 11088215`); zero supporting clinical trials; FDA import alerts and warning letters (`Import Alert 89-08`, 2020 and 2023 letters); banned for French physiotherapists (CNOMK, updated 11 September 2026). |
+| Quantum therapy, bioenergy, scalar-wave generators (`SWD`/`SWS`), "holographic body," *MedBed*, *BioHealer*, or *Healy* devices for cancer, stroke, Lyme disease, or pain | Scientifically refuted or major hazard | Complete physical implausibility (`PMID 11088215`); zero supporting clinical trials; FDA import alerts and warning letters (`Import Alert 89-08`, 2020 and 2023 letters); banned for French physiotherapists (CNOMK, updated 11 September 2026). |
 | Bioresonance (MORA / BIT) for allergies, atopic dermatitis, or digestive complaints | Scientifically refuted or major hazard | Negative in double-blind trial for atopic dermatitis (`PMID 9066509`); rejected as unvalidated for diagnosis and therapy (`PMID 20963379`, AWMF 2024 guideline `PMID 38756207`). |
 | Conventional medical imaging and lasers relying on quantum physics (MRI, PET, radiation therapy) | Out of scope | Rigorously validated medical technologies sharing no mechanism or evidence base with commercial "quantum medicine." |
 
@@ -39,6 +39,14 @@ Promoters claim that every organ, allergen, microbe, or diseased cell broadcasts
 Quantum mechanics accurately describes subatomic particles, chemical bonds, and isolated systems kept near absolute zero. Inside warm, wet biological tissue (around 310 K), relentless thermal collisions destroy macroscopic quantum coherence almost instantaneously. In a landmark calculation published in *Physical Review E*, physicist **Max Tegmark (2000)** (`PMID 11088215`) showed that decoherence timescales in neurons and biological matter fall between `10⁻¹³` and `10⁻²⁰` seconds, many orders of magnitude faster than physiological neural timescales (`10⁻³` to `10⁻¹` seconds).
 
 Consequently, "quantum vibrational medicine," "healing scalar waves," and therapeutic frequency transfer via skin impedance or unpowered chambers do not exist (**P0**). In a classic critique, **Ernst (2004)** (`PMID 15249751`) highlighted bioresonance as a textbook example of pseudoscientific jargon borrowing physics vocabulary to disguise physically meaningless claims as medical breakthroughs. Computerized "biofeedback" boxes at most register ordinary skin conductance (heavily confounded by sweat and electrode pressure) while generating elaborate automated readouts.
+
+### Scalar waves (SWD / Konstantin Meyl) and the "holographic body"
+
+Commercial variants of "quantum medicine" include low-voltage devices marketed as **scalar wave** generators (`SWD` for *Scalar Wave Device*, alongside `SWS` and `SWG` models), derived from self-published writings by German engineer **Konstantin Meyl** on alleged "potential vortices" inspired by Nikola Tesla. In French-speaking markets, these devices are sometimes bundled into **"holographic body"** (*corps-hologramme*) seminars or protocols combining alleged frequency transfer, herbal products, and traditional healing references for chronic or degenerative illnesses.
+
+In established electromagnetic physics (**P0**), Maxwell's equations show that freely propagating electromagnetic waves in vacuum or biological tissue are **transverse**, with no autonomous longitudinal "scalar" electric waves suited for therapy. Critical technical reviews in electrical engineering and physics — notably **Thomas F. Eibert** (*Technische Universität München*, 2003) and the mathematical commentary by **Dietrich Kühlke** (*Journal of Scientific Exploration*) — show that Meyl's formalism yields no longitudinal scalar electric wave solutions and that experimental tests of his demonstration kits detect no anomaly beyond conventional electromagnetic coupling. Moreover, a `CE` mark covering electrical safety or electromagnetic compatibility on a consumer unit never equals clinical medical-device validation under EU Regulation 2017/745.
+
+These devices and protocols lack any clinical validation. Targeted **PubMed searches conducted on December 27, 2026** returned **`0` results** for `"Konstantin Meyl"[All Fields] OR ("scalar wave"[All Fields] AND ("therapy"[All Fields] OR "medicine"[All Fields] OR "healing"[All Fields]))` and **`0` results** for `"corps hologramme"[All Fields] OR "corps-hologramme"[All Fields] OR "holographic body"[All Fields]` (limitation: these queries cover only PubMed/MEDLINE and do not include non-indexed grey literature). On the regulatory side, this lack of evidence aligns with the **FDA** framework applied to unapproved frequency or "life force" devices marketed for serious conditions (`Import Alert 89-08`, 2020 and 2023 *Warning Letters*) and the **CNOMK** ban prohibiting French physiotherapists from using or promoting quantum therapy and related vibrational claims on its *List of Illusory Techniques* (`tableau_techniques_illusoires_final-240726.pdf` and `tableau_techniques_illusoires_final-14092026_en_fin.pdf`, available via the Order's official portal).
 
 ### Regulatory posture in France and the United States
 
@@ -113,6 +121,7 @@ Warning signs to watch for:
 - **UNADFI** · FR — [Thérapies énergétiques : un détournement de concepts scientifiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/therapies-energetiques-un-detournement-de-concepts-scientifiques/) (watchdog monitoring of energetic claims).
 - **Sadri Hassani, *Skeptical Inquirer*** · EN — [Deepak Chopra’s "Physics"](https://skepticalinquirer.org/2016/05/deepak-chopras-physics/) (Vol. 40, No. 1, 2 May 2016; physicist's critique addressing the misuse of quantum mechanics, energy, and field terminology in "quantum healing" claims).
 - **Stephen Barrett, *Quackwatch*** · EN — [Quack “Electrodiagnostic” Devices](https://quackwatch.org/related/electro/) (revised 14 February 2018, archival review; overview of electroacupuncture according to Voll, electrodermal screening, and bioresonance devices, summarizing negative double-blind studies and regulatory actions).
+- **Thomas F. Eibert, *Technische Universität München*** · EN — [A Critical Consideration of the Theories by Konstantin Meyl](https://portal.fis.tum.de/en/publications/eine-kritische-betrachtung-der-theorien-von-konstantin-meyl/) (2003, university institutional record; critical electrical-engineering review of Konstantin Meyl's scalar-wave claims and demonstration kits).
 
 #### Background and personal accounts
 

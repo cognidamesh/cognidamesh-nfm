@@ -10,7 +10,8 @@
       "fiches/homeopathie",
       "fiches/naturopathie",
       "fiches/reiki",
-      "fiches/jeune-therapeutique-crudivorisme"
+      "fiches/jeune-therapeutique-crudivorisme",
+      "dossiers/oncologie-integrative"
     ],
     "population": "Personnes atteintes de cancers curables",
     "intervention": "Recours déclaré à une approche complémentaire chez 258 personnes",
@@ -324,7 +325,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/40450658/",
     "locator": "Courneya et coll., 2025, CHALLENGE, résultats et conclusion du résumé",
     "pages": [
-      "fiches/medecine-integrative"
+      "fiches/medecine-integrative",
+      "dossiers/oncologie-integrative"
     ],
     "population": "889 personnes après chirurgie et chimiothérapie adjuvante pour un cancer du côlon",
     "intervention": "Programme structuré d’exercice pendant trois ans",
@@ -997,7 +999,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/28922780/",
     "locator": "Johnson et coll., JNCI, 2018, résumé",
     "pages": [
-      "fiches/jeune-therapeutique-crudivorisme"
+      "fiches/jeune-therapeutique-crudivorisme",
+      "dossiers/oncologie-integrative"
     ],
     "population": "Patients atteints de cancers non métastatiques (280 en médecine alternative exclusive appariés 2:1 à 560 témoins)",
     "intervention": "Recours exclusif aux médecines alternatives sans traitement conventionnel",
@@ -2669,7 +2672,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/11934908/",
     "locator": "McCarney et coll., 2002, résumé",
     "pages": [
-      "fiches/geobiologie"
+      "fiches/geobiologie",
+      "fiches/radiesthesie-communication-animale"
     ],
     "population": "6 praticiens radiesthésistes évaluant 156 paires de flacons",
     "intervention": "Identification par radiesthésie au pendule de Bryonia 12 CH",
@@ -2795,7 +2799,7 @@
     "comparator": "Mesure cérébrale de référence (ligne de base intra-sujet)",
     "outcome": "Débit sanguin cérébral global dans la substance grise",
     "duration": "Mesure aiguë et post-aiguë",
-    "result": "Chute de 45,5 % du débit sanguin cérébral global dans la substance grise (29,81 contre 16,24 ml/100 g/min, t(29) = -10,69, p < 0,001).",
+    "result": "Chute de 45,5 % du débit sanguin cérébral de la matière grise globale (29,81 ± 7,58 contre 16,24 ± 4,35 mL/100 g/min, t(29) = -10,69, p < 0,001).",
     "limitations": "Échantillon de 30 pratiquants expérimentés sans bras témoin randomisé ni évaluation d'efficacité clinique.",
     "values": [
       "30",
@@ -4471,6 +4475,668 @@
       "Hilt",
       "EQUC-positive",
       "sterile"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35716539/",
+    "locator": "Lam CS et coll., Phytomedicine 2022;103:154247",
+    "pages": [
+      "fiches/micronutrition-nutritherapie",
+      "dossiers/oncologie-integrative"
+    ],
+    "population": "Patients atteints de cancer inclus dans 28 études pharmaco-épidémiologiques en vie réelle",
+    "intervention": "Co-administration de produits à base de plantes ou compléments et de médicaments anticancéreux",
+    "comparator": "Absence de comparateur unique (revue exploratoire d'études observationnelles)",
+    "outcome": "Répartition des plans d'étude et médicaments anticancéreux les plus fréquemment étudiés pour un risque d'interaction",
+    "duration": "Bases interrogées depuis leur création jusqu'en mai 2021",
+    "result": "Sur 28 études incluses, 18 étaient transversales (64,3 %), 5 des cohortes rétrospectives (17,9 %) et 2 des cohortes prospectives (7,1 %). Les trois anticancéreux les plus étudiés étaient le tamoxifène (11 études, 39,3 %), le cyclophosphamide (6, 21,4 %) et le paclitaxel (6, 21,4 %).",
+    "limitations": "Prépondérance d'études transversales identifiant des interactions potentielles via des bases de données plutôt que des événements cliniques imputés avec certitude.",
+    "values": [
+      "28",
+      "18",
+      "64.3",
+      "5",
+      "17.9",
+      "2",
+      "7.1",
+      "11",
+      "39.3",
+      "6",
+      "21.4"
+    ],
+    "fr": [
+      "Lam",
+      "transversales",
+      "tamoxifène",
+      "cyclophosphamide",
+      "paclitaxel"
+    ],
+    "en": [
+      "Lam",
+      "cross-sectional",
+      "tamoxifen",
+      "cyclophosphamide",
+      "paclitaxel"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14500975/",
+    "locator": "Fecko CJ et coll., Science 2003;301(5640):1698-1702",
+    "pages": [
+      "fiches/eau-dynamisee-structuree"
+    ],
+    "population": "Eau liquide (élongation OH de HOD dilué dans D2O)",
+    "intervention": "Spectroscopie infrarouge femtoseconde",
+    "comparator": "Dynamique moléculaire atomistique de l'eau",
+    "outcome": "Période d'oscillation de la liaison hydrogène et temps de décroissance des corrélations vibrationnelles",
+    "duration": "Échelle temporelle femtoseconde à picoseconde",
+    "result": "Oscillation amortie de la liaison hydrogène d'une période de 170 femtosecondes et déclin des corrélations vibrationnelles sur une échelle de 1,2 picoseconde liés aux réorganisations structurales collectives.",
+    "limitations": "Étude de chimie physique fondamentale sur HOD/D2O ; ne teste aucune intervention clinique humaine.",
+    "values": [
+      "170",
+      "1.2"
+    ],
+    "fr": [
+      "Fecko",
+      "femtosecondes",
+      "picoseconde"
+    ],
+    "en": [
+      "Fecko",
+      "femtoseconds",
+      "picosecond"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34433948/",
+    "locator": "Yang J et coll., Nature 2021;596(7873):531-535",
+    "pages": [
+      "fiches/eau-dynamisee-structuree"
+    ],
+    "population": "Eau liquide pure excitée sur la vibration d'élongation OH",
+    "intervention": "Diffusion électronique ultrarapide en phase liquide",
+    "comparator": "Simulations de dynamique moléculaire",
+    "outcome": "Contraction transitoire de la distance de liaison hydrogène et délai de thermalisation",
+    "duration": "Échelle temporelle femtoseconde à picoseconde",
+    "result": "Contraction transitoire de la liaison hydrogène d'environ 0,04 Å sur une échelle de 80 femtosecondes, suivie d'une thermalisation en environ 1 picoseconde.",
+    "limitations": "Étude expérimentale de physique de la matière condensée ; démontre la labilité ultrarapide du réseau de liaisons hydrogène sans évaluer de dispositif commercial.",
+    "values": [
+      "0.04",
+      "80",
+      "1"
+    ],
+    "fr": [
+      "Yang",
+      "femtosecondes",
+      "picoseconde"
+    ],
+    "en": [
+      "Yang",
+      "femtosecond",
+      "picosecond"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27737490/",
+    "locator": "Xiong T et coll., Cochrane Database Syst Rev 2016;10:CD010922.pub2",
+    "pages": [
+      "fiches/oxygenotherapie-hyperbare-hors-indication"
+    ],
+    "population": "60 enfants présentant un trouble du spectre de l'autisme (1 ECR inclus)",
+    "intervention": "Oxygénothérapie hyperbare (HBOT)",
+    "comparator": "Procédure simulée (sham)",
+    "outcome": "Symptômes principaux du TSA et effets indésirables (barotraumatismes auriculaires mineurs)",
+    "duration": "Suivi court issu de l'essai unique inclus (recherche jusqu'au 10 décembre 2015)",
+    "result": "Aucune amélioration des interactions sociales, de la communication, du comportement ni des fonctions cognitives (certitude GRADE faible). Hausse significative des effets indésirables : nombre total d'événements Peto OR 3,87 (IC 95 % 1,53–9,82) et enfants concernés Peto OR 4,40 (IC 95 % 1,33–14,48).",
+    "limitations": "Un seul petit essai randomisé inclus, biais de sélection, intervalles de confiance larges et suivi court ; statut éditorial actuel à confirmer auprès de l'éditeur.",
+    "values": [
+      "60",
+      "3.87",
+      "1.53",
+      "9.82",
+      "4.40",
+      "1.33",
+      "14.48"
+    ],
+    "fr": [
+      "Xiong",
+      "GRADE",
+      "barotraumatismes"
+    ],
+    "en": [
+      "Xiong",
+      "GRADE",
+      "barotrauma"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22577817/",
+    "locator": "Ghanizadeh A, Med Gas Res 2012;2:13",
+    "pages": [
+      "fiches/oxygenotherapie-hyperbare-hors-indication"
+    ],
+    "population": "Enfants atteints de trouble du spectre de l'autisme (18 publications identifiées)",
+    "intervention": "Oxygénothérapie hyperbare (HBOT)",
+    "comparator": "Comparateurs variés dont seulement 2 essais contrôlés randomisés en double aveugle",
+    "outcome": "Réplication des effets rapportés sur les symptômes de l'autisme",
+    "duration": "Revue systématique publiée en 2012",
+    "result": "Sur 18 publications recensées, seuls 2 essais étaient randomisés et contrôlés en double aveugle ; les effets suggérés par certaines études non contrôlées ne sont pas répliqués.",
+    "limitations": "Revue antérieure à la synthèse Cochrane de 2016 ; hétérogénéité et faible nombre d'essais rigoureux.",
+    "values": [
+      "18",
+      "2"
+    ],
+    "fr": [
+      "Ghanizadeh",
+      "double aveugle",
+      "répliqués"
+    ],
+    "en": [
+      "Ghanizadeh",
+      "double-blind",
+      "replicated"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36122322/",
+    "locator": "Mao JJ et coll., J Clin Oncol 2022;40(34):3998-4024",
+    "pages": [
+      "dossiers/oncologie-integrative"
+    ],
+    "population": "Adultes atteints de cancer présentant des douleurs liées à la maladie ou aux traitements",
+    "intervention": "Approches intégratives ciblées (acupuncture, réflexologie, acupression, hypnose procédurale, massage)",
+    "comparator": "Soins usuels et comparateurs variés issus de la littérature synthétisée (1990–2021)",
+    "outcome": "Intensité douloureuse, soulagement des symptômes et événements indésirables",
+    "duration": "Revue de littérature couvrant 1990 à 2021 (227 études)",
+    "result": "Recommandations de force modérée et de niveau de preuve intermédiaire pour des indications ciblées chez l'adulte ; qualité des preuves faible ou non concluante pour les produits naturels et insuffisante en pédiatrie.",
+    "limitations": "Données insuffisantes ou non concluantes pour les produits naturels, les autres approches psychocorporelles et la population pédiatrique.",
+    "values": [
+      "227"
+    ],
+    "fr": [
+      "Mao",
+      "douleur",
+      "intermédiaire|modérée",
+      "produits naturels"
+    ],
+    "en": [
+      "Mao",
+      "pain",
+      "intermediate|moderate",
+      "natural products"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37582238/",
+    "locator": "Carlson LE et coll., J Clin Oncol 2023;41(28):4562-4591",
+    "pages": [
+      "dossiers/oncologie-integrative"
+    ],
+    "population": "Adultes vivant avec un cancer et présentant des symptômes d'anxiété ou de dépression",
+    "intervention": "Interventions psychocorporelles et complémentaires (pleine conscience, yoga, relaxation, musicothérapie, réflexologie, acupuncture, tai-chi/qi gong)",
+    "comparator": "Comparateurs variés issus de revues systématiques et essais randomisés (1990–2023)",
+    "outcome": "Symptômes d'anxiété et de dépression mesurés par échelles psychométriques validées",
+    "duration": "Revue couvrant 1990 à 2023 (110 études : 30 revues systématiques et 80 ECR)",
+    "result": "Recommandations ciblées pendant et après les traitements selon le symptôme, notamment pour les interventions basées sur la pleine conscience et le yoga.",
+    "limitations": "Risque de biais élevé dans plusieurs essais, absence de standardisation des interventions, manque de diversité des échantillons et rareté des groupes contrôles actifs.",
+    "values": [
+      "110",
+      "30",
+      "80"
+    ],
+    "fr": [
+      "Carlson",
+      "anxiété",
+      "dépression",
+      "biais"
+    ],
+    "en": [
+      "Carlson",
+      "anxiety",
+      "depression",
+      "bias"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38754041/",
+    "locator": "Bower JE et coll., J Clin Oncol 2024;42(20):2456-2487",
+    "pages": [
+      "dossiers/oncologie-integrative"
+    ],
+    "population": "Adultes traités pour un cancer et survivants présentant une fatigue liée au cancer",
+    "intervention": "Exercice physique, TCC, programmes de pleine conscience, tai-chi/qi gong, yoga, acupression, moxibustion et ginseng américain",
+    "comparator": "Comparateurs variés issus des essais contrôlés randomisés (2013–2023)",
+    "outcome": "Sévérité de la fatigue liée au cancer",
+    "duration": "Mise à jour fondée sur 113 ECR publiés entre 2013 et 2023",
+    "result": "Exercice, TCC, pleine conscience et tai-chi/qi gong recommandés pendant le traitement ; autres compléments alimentaires sans effet démontré sur la fatigue.",
+    "limitations": "Certitude et qualité globales des preuves faibles à modérées ; aucune conclusion démontrée sur la survie.",
+    "values": [
+      "113"
+    ],
+    "fr": [
+      "Bower",
+      "fatigue",
+      "exercice",
+      "compléments"
+    ],
+    "en": [
+      "Bower",
+      "fatigue",
+      "exercise",
+      "supplements"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31286228/",
+    "locator": "Zadik Y et coll., Support Care Cancer 2019;27(10):3969-3983",
+    "pages": [
+      "dossiers/oncologie-integrative",
+      "fiches/photobiomodulation-lllt"
+    ],
+    "population": "Patients traités par greffe de cellules souches hématopoïétiques ou radiothérapie/radio-chimiothérapie de la tête et du cou",
+    "intervention": "Photobiomodulation (laser et thérapies lumineuses selon 1 à 2 protocoles validés)",
+    "comparator": "Soins usuels ou absence de photobiomodulation selon les études incluses",
+    "outcome": "Prévention de la mucite orale et de la douleur associée",
+    "duration": "Revue systématique et recommandations cliniques MASCC/ISOO publiées en 2019",
+    "result": "Recommandation strictement en prévention dans 3 situations cliniques précises ; absence de recommandation possible (No Guideline Possible) pour le traitement de la mucite constituée ou induite par chimiothérapie seule.",
+    "limitations": "Hétérogénéité clinique importante et preuves insuffisantes pour la mucite déjà constituée ou due à la chimiothérapie seule.",
+    "values": [
+      "3"
+    ],
+    "fr": [
+      "Zadik",
+      "mucite",
+      "prévention",
+      "recommandation"
+    ],
+    "en": [
+      "Zadik",
+      "mucositis",
+      "prevention",
+      "No Guideline Possible|no guideline"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37230290/",
+    "locator": "Grossman P, Biol Psychol 2023;180:108589",
+    "pages": [
+      "fiches/theorie-polyvagale-vulgarisee"
+    ],
+    "population": "Revue critique de la littérature neurophysiologique, anatomique et évolutive sur la théorie polyvagale",
+    "intervention": "Évaluation des 5 prémisses fondamentales de la théorie polyvagale (PVT)",
+    "comparator": "Connaissances établies en physiologie cardiovasculaire, neuroanatomie et évolution des vertébrés",
+    "outcome": "Validité empirique et conceptuelle des prémisses et de l'usage de l'arythmie sinusale respiratoire (RSA)",
+    "duration": "Synthèse publiée en 2023",
+    "result": "Les 5 prémisses fondamentales de la théorie polyvagale s'avèrent intenables ou hautement implausibles ; l'équivalence entre RSA et tonus vagal général ou cardiaque constitue une erreur de catégorie.",
+    "limitations": "Revue narrative critique à auteur unique portant sur les fondements théoriques plutôt que méta-analyse d'essais cliniques.",
+    "values": [
+      "5"
+    ],
+    "fr": [
+      "Grossman",
+      "prémisses",
+      "RSA|arythmie sinusale respiratoire"
+    ],
+    "en": [
+      "Grossman",
+      "premises",
+      "RSA|respiratory sinus arrhythmia"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41768017/",
+    "locator": "Grossman P et coll., Clin Neuropsychiatry 2026;23(1):100-112",
+    "pages": [
+      "fiches/theorie-polyvagale-vulgarisee"
+    ],
+    "population": "Collectif international de 39 auteurs (Paul Grossman + 38 experts invités sur 39 sollicités en physiologie vagale, évolution et comportement social)",
+    "intervention": "Évaluation critique de la théorie polyvagale (PVT) et commentaire sur Porges (2025)",
+    "comparator": "État des connaissances en fonction autonome et évolution des vertébrés",
+    "outcome": "Validité des 5 axes centraux de la PVT (RSA, noyaux vagaux, évolution du vague, comportement social mammalien, interprétation de la littérature)",
+    "duration": "Article d'évaluation publié en 2026",
+    "result": "Accord unanime des 39 auteurs (38 experts ayant accepté aux côtés du premier auteur) : la PVT est jugée intenable au regard des données neurophysiologiques et évolutives existantes.",
+    "limitations": "Évaluation conceptuelle et physiologique n'ayant pas pour objet de comparer des explications alternatives des liens entre fonction vagale et processus psychologiques.",
+    "values": [
+      "39",
+      "38",
+      "5"
+    ],
+    "fr": [
+      "Grossman",
+      "39",
+      "intenable"
+    ],
+    "en": [
+      "Grossman",
+      "39",
+      "untenable"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41935430/",
+    "locator": "Park SH & Kim EY, Res Dev Disabil 2026;172:105269",
+    "pages": [
+      "fiches/integration-reflexes-archaiques"
+    ],
+    "population": "Enfants inclus dans 23 essais contrôlés randomisés issus de 1 406 articles criblés",
+    "intervention": "Thérapie d'intégration sensorielle (Sensory Integration Therapy, SIT — distincte de RMTi et MNRI®)",
+    "comparator": "Groupes contrôles des essais randomisés inclus",
+    "outcome": "Compétences motrices, fonctionnement quotidien, objectifs individualisés, équilibre, construction visuelle et traitement sensoriel",
+    "duration": "Revue systématique et méta-analyse publiée en 2026",
+    "result": "Effets significatifs de la SIT sur la motricité (SMD = 0,46 ; IC 95 % 0,03–0,89), le fonctionnement quotidien (SMD = 0,62 ; IC 95 % 0,16–1,08) et les objectifs individualisés (SMD = 1,71 ; IC 95 % 0,80–2,62) ; absence d'effet significatif sur l'équilibre, la construction visuelle et le traitement sensoriel.",
+    "limitations": "Évalue exclusivement la SIT en ergothérapie et ne s'applique en aucun cas aux programmes commerciaux RMTi ou MNRI®.",
+    "values": [
+      "23",
+      "1406",
+      "0.46",
+      "0.03",
+      "0.89",
+      "0.62",
+      "0.16",
+      "1.08",
+      "1.71",
+      "0.80",
+      "2.62"
+    ],
+    "fr": [
+      "Park",
+      "SIT|intégration sensorielle",
+      "MNRI|RMTi"
+    ],
+    "en": [
+      "Park",
+      "SIT|sensory integration",
+      "MNRI|RMTi"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33052607/",
+    "locator": "Nieuwenhuijsen et coll., Cochrane Database Syst Rev, 2020 (CD006237.pub4), résumé et texte intégral",
+    "pages": [
+      "dossiers/sante-integrative-entreprise-qvct"
+    ],
+    "population": "12 109 participants analysés (13 669 inclus) dans 45 essais randomisés ou en grappes portant sur des salariés dépressifs",
+    "intervention": "Intervention orientée travail combinée à un soin clinique conventionnel (ou intervention travail seule)",
+    "comparator": "Soins usuels",
+    "outcome": "Jours d'arrêt maladie à <= 1 an et maintien hors emploi au-delà d'un an",
+    "duration": "Suivi jusqu'à 1 an et au-delà d'un an",
+    "result": "Combinaison travail + soin clinique conventionnel : SMD -0,25 (IC 95 % -0,38 à -0,12 ; 9 études ; certitude modérée, soit ~25 jours/an en moins) ; aucun effet > 1 an (RR 0,96 ; IC 95 % 0,85 à 1,09 ; haute certitude) ; travail seul : SMD +0,39 (IC 95 % 0,04 à 0,74 ; faible certitude).",
+    "limitations": "Zéro pratique de médecine intégrative ou complémentaire évaluée ; biais de détection (27 études) et d'attrition (22 études) ; COI internes déclarés (Noordik 2013, Hees 2013, Vlasveld 2013) encadrés.",
+    "values": [
+      "45",
+      "12109",
+      "-0.25",
+      "-0.38",
+      "-0.12",
+      "9",
+      "25",
+      "0.96",
+      "0.85",
+      "1.09",
+      "0.39",
+      "0.04",
+      "0.74"
+    ],
+    "fr": [
+      "Nieuwenhuijsen",
+      "CD006237",
+      "dépression|dépressif"
+    ],
+    "en": [
+      "Nieuwenhuijsen",
+      "CD006237",
+      "depress"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32236498/",
+    "locator": "Duchaine et coll., JAMA Psychiatry, 2020, résumé et texte intégral",
+    "pages": [
+      "dossiers/sante-integrative-entreprise-qvct"
+    ],
+    "population": "130 056 travailleurs dans 13 études prospectives incluses dans 6 méta-analyses (23 études retenues en revue systématique)",
+    "intervention": "Exposition à des stresseurs psychosociaux au travail (job strain, déséquilibre effort-récompense)",
+    "comparator": "Travailleurs non exposés",
+    "outcome": "Arrêt maladie pour trouble mental diagnostiqué objectivement",
+    "duration": "Études prospectives publiées jusqu'en février 2019",
+    "result": "Surrisque associé aux faibles récompenses (RR 1,76 ; IC 95 % 1,49–2,08), au déséquilibre effort-récompense (RR 1,66 ; IC 95 % 1,37–2,00) et au job strain (RR 1,47 ; IC 95 % 1,24–1,74).",
+    "limitations": "Étude strictement observationnelle portant sur des stresseurs organisationnels ; zéro occurrence de pratique de médecine intégrative ou complémentaire.",
+    "values": [
+      "13",
+      "130056",
+      "1.47",
+      "1.24",
+      "1.74",
+      "1.66",
+      "1.37",
+      "2.00"
+    ],
+    "fr": [
+      "Duchaine",
+      "job strain",
+      "observationnelle"
+    ],
+    "en": [
+      "Duchaine",
+      "job strain",
+      "observational"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31029483/",
+    "locator": "van der Wal CN & Kok RN, Soc Sci Med 2019;232:473-488",
+    "pages": [
+      "fiches/gelotherapie-yoga-du-rire"
+    ],
+    "population": "1 986 participants dans 29 études contrôlées (86 études incluses en revue systématique), dont 894 participants en essais contrôlés randomisés",
+    "intervention": "Thérapies induisant le rire (rire simulé / yoga du rire ou rire spontané humoristique)",
+    "comparator": "Groupes témoins (majoritairement sans intervention ou liste d'attente)",
+    "outcome": "Scores de dépression (et anxiété/stress rapportés en sous-groupes)",
+    "duration": "Interventions multi-séances jusqu'à décembre 2017",
+    "result": "Effet combiné sur la dépression dans les essais randomisés (7 comparaisons) : g = 0,48 (IC 95 % : 0,21 à 0,75 ; I² = 55 %) ; études quasi-expérimentales (15 comparaisons) : g = 0,74 (IC 95 % : 0,43 à 1,06 ; I² = 79 %).",
+    "limitations": "Qualité méthodologique globale faible, risque substantiel de biais dans toutes les études, zéro essai préenregistré, 12 études <= 20 participants par bras, effets réduits après ajustement du biais de publication.",
+    "values": [
+      "86",
+      "29",
+      "1986",
+      "894",
+      "7",
+      "0.48",
+      "0.21",
+      "0.75",
+      "55"
+    ],
+    "fr": [
+      "van der Wal",
+      "dépression",
+      "biais|randomisés"
+    ],
+    "en": [
+      "van der Wal",
+      "depression",
+      "bias|randomized"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40177337/",
+    "locator": "Schünemann O, Jansen A, Willutzki U & Heinrichs N, Clin Psychol Eur 2025;7(1):e9709 (PMC11960564)",
+    "pages": [
+      "fiches/focusing-gendlin"
+    ],
+    "population": "50 études comparatives issues du corpus de 114 études évaluées par le GSBP allemand",
+    "intervention": "Sous-approches de psychothérapie humaniste-expérientielle",
+    "comparator": "Autres psychothérapies actives (notamment thérapies cognitivo-comportementales, TCC)",
+    "outcome": "Efficacité comparative modérée par l'allégeance des chercheurs et la qualité du traitement (bona fide)",
+    "duration": "Ré-analyse systématique et méta-régression publiée en 2025",
+    "result": "Seulement 10 % des études présentaient une allégeance envers le bras humaniste ; aucune preuve claire d'un impact global de l'allégeance ou du statut bona fide (modérateurs significatifs dans 2/5 et 1/5 comparaisons seulement).",
+    "limitations": "Risques de biais méthodologiques fréquents ; tous les auteurs sont formés aux TCC et impliqués dans des instances allemandes évaluant les psychothérapies.",
+    "values": [
+      "50",
+      "10",
+      "2",
+      "5",
+      "1"
+    ],
+    "fr": [
+      "Schünemann",
+      "allégeance",
+      "bona fide"
+    ],
+    "en": [
+      "Schünemann",
+      "allegiance",
+      "bona fide"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+    "locator": "Flückiger C, Del Re AC, Wampold BE & Horvath AO, Psychotherapy (Chic) 2018;55(4):316-340",
+    "pages": [
+      "fiches/focusing-gendlin"
+    ],
+    "population": "Plus de 30 000 patients dans 295 études indépendantes (1978-2017)",
+    "intervention": "Psychothérapie en face à face (et par Internet, k = 23) toutes orientations confondues",
+    "comparator": "Association continue entre alliance thérapeutique mesurée et issue clinique (méta-analyse à trois niveaux)",
+    "outcome": "Corrélation alliance-issue thérapeutique",
+    "duration": "Synthèse couvrant la littérature 1978-2017",
+    "result": "Corrélation globale en face à face : r = 0,278 (IC 95 % : 0,256 à 0,299 ; p < 0,0001 ; équivalent d = 0,579) ; en ligne : r = 0,275 (k = 23).",
+    "limitations": "Mesure un facteur relationnel commun (alliance thérapeutique), distinct de l'allégeance des chercheurs, et ne prouve pas la supériorité spécifique d'une école thérapeutique.",
+    "values": [
+      "295",
+      "30000",
+      "0.278",
+      "0.256",
+      "0.299",
+      "0.579"
+    ],
+    "fr": [
+      "Flückiger",
+      "alliance"
+    ],
+    "en": [
+      "Flückiger",
+      "alliance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29877514/",
+    "locator": "Olson JA, Jeyanesan E & Raz A, Neurosci Conscious 2017;2017(1):nix014 (PMC5858027)",
+    "pages": [
+      "fiches/radiesthesie-communication-animale"
+    ],
+    "population": "80 participants dans l'étude 1 et 40 participants dans l'étude 2 de réplication",
+    "intervention": "Tâche de détection visuelle par interrogation mentale d'un pendule (réponses oui/non)",
+    "comparator": "Réponse verbale consciente",
+    "outcome": "Exactitude de détection et biais de réponse (théorie de détection du signal)",
+    "duration": "Deux expériences de laboratoire (2017)",
+    "result": "Précision faible dans les deux conditions (53 % au pendule contre 57 % verbalement) ; différence de biais de réponse (d = 1,10 dans l'étude 1 ; d = 0,47 dans l'étude 2).",
+    "limitations": "Tâche cognitive interne (détection visuelle de lettres) confirmant l'effet idéomoteur, non un mécanisme de perception à distance.",
+    "values": [
+      "80",
+      "53",
+      "57",
+      "1.10",
+      "40",
+      "0.47"
+    ],
+    "fr": [
+      "Olson",
+      "pendule",
+      "idéomot"
+    ],
+    "en": [
+      "Olson",
+      "pendulum",
+      "ideomotor"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34607165/",
+    "locator": "Cantergi D, Awasthi B & Friedman J, Hum Mov Sci 2021;80:102879",
+    "pages": [
+      "fiches/radiesthesie-communication-animale"
+    ],
+    "population": "Participants enregistrés par capture de mouvement durant la tâche de l'illusion du pendule de Chevreul",
+    "intervention": "Manipulation d'un pendule de 40 cm",
+    "comparator": "Manipulation d'un pendule de 80 cm",
+    "outcome": "Amplitude des micromouvements des doigts et réussite de l'oscillation apparente",
+    "duration": "Expérience biomécanique publiée en 2021",
+    "result": "Succès significativement plus élevé avec le pendule de 40 cm qu'avec celui de 80 cm, expliqué par des micromouvements involontaires des doigts proches de la fréquence de résonance.",
+    "limitations": "Étude biomécanique de laboratoire démontrant l'origine musculaire involontaire de l'illusion de Chevreul.",
+    "values": [
+      "40",
+      "80"
+    ],
+    "fr": [
+      "Cantergi",
+      "Chevreul",
+      "idéomot"
+    ],
+    "en": [
+      "Cantergi",
+      "Chevreul",
+      "ideomotor"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27045603/",
+    "locator": "Jin X et al., Cochrane Database Syst Rev 2016;(4):CD007731.pub3 (texte intégral, Abstract & Effects of interventions §2)",
+    "pages": [
+      "fiches/mycotherapie-champignons-medicinaux"
+    ],
+    "population": "Patients atteints de cancer confirmé par biopsie, recrutés exclusivement en Chine (5 petits ECR, n = 373)",
+    "intervention": "Extraits commerciaux de Ganoderma lucidum seuls ou en adjuvant à la chimio/radiothérapie",
+    "comparator": "Placebo ou chimio/radiothérapie seule",
+    "outcome": "Réponse tumorale selon critères OMS (Analysis 1.1) et survie à long terme",
+    "duration": "Suivi court terme des 5 ECR inclus (aucune donnée de survie à long terme)",
+    "result": "Monothérapie (Gao 2003b) : 0 réponse tumorale complète ou partielle dans les deux bras. En adjuvant (2 essais cancer du poumon, Yan 1998 et Zhang 2000) : RR 1,50 ; IC 95 % 0,90–2,51 ; P = 0,12 (non significatif dans Effects of interventions), contre P = 0,02 imprimé dans le résumé.",
+    "limitations": "Aucune grille GRADE, 0 donnée de survie à long terme, risque de biais élevé (He 1997, Zhang 2000, 3/5 essais ouverts), divergence interne non expliquée entre résumé (P = 0,02 / 1,27 / 1,25) et corps (P = 0,12), aucune mise à jour depuis 2016.",
+    "values": [
+      "5",
+      "373",
+      "1.50",
+      "0.90",
+      "2.51",
+      "0.12",
+      "0.02"
+    ],
+    "fr": [
+      "Jin",
+      "survie",
+      "non significatif"
+    ],
+    "en": [
+      "Jin",
+      "survival",
+      "non-significant"
+    ]
+  },
+  {
+    "source": "https://www.anses.fr/system/files/NUT-2022-AUTO-0158.pdf",
+    "locator": "ANSES, Avis n° 2022-AUTO-0158 du 1er octobre 2026, §§ 3.3.1, 3.5 et 4 (pp. 21–22, 30–32)",
+    "pages": [
+      "fiches/mycotherapie-champignons-medicinaux"
+    ],
+    "population": "Signalements français de nutrivigilance (2009–1er octobre 2024) impliquant shiitaké, reishi ou maïtaké en compléments alimentaires",
+    "intervention": "Consommation de compléments alimentaires contenant du shiitaké, du reishi et/ou du maïtaké",
+    "comparator": "Évaluation d'imputabilité par le GT Nutrivigilance (cas sans groupe contrôle)",
+    "outcome": "Effets indésirables d'imputabilité au moins possible",
+    "duration": "Période 2009 au 1er octobre 2024",
+    "result": "38 signalements reçus, dont 19 cas d'imputabilité au moins possible (11 shiitaké, 10 reishi, 6 maïtaké ; plusieurs produits associant plusieurs espèces) : atteintes cutanées, hépatiques et digestives.",
+    "limitations": "Sous-déclaration inhérente à la vigilance passive, co-expositions fréquentes, confusion taxonomique (reishi, maïtaké) empêchant l'attribution à une espèce unique hors shiitaké.",
+    "values": [
+      "38",
+      "19"
+    ],
+    "fr": [
+      "ANSES",
+      "nutrivigilance",
+      "hépatique"
+    ],
+    "en": [
+      "ANSES",
+      "nutrivigilance",
+      "hepatic"
     ]
   }
 ]

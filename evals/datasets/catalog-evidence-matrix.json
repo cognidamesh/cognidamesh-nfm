@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 71,
-    "fiches": 62,
-    "dossiers": 3,
+    "perLanguage": 87,
+    "fiches": 76,
+    "dossiers": 5,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
-    "preuves-limitees-ou-contradictoires": 13,
-    "absence-de-preuve-efficacite-specifique": 14,
-    "refute-ou-risque-majeur": 33,
+    "preuves-limitees-ou-contradictoires": 17,
+    "absence-de-preuve-efficacite-specifique": 17,
+    "refute-ou-risque-majeur": 40,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -167,6 +167,19 @@
       "nofakemedUrl": "https://nofakemed.fr/beljanski/"
     },
     {
+      "slug": "bol-d-air-jacquier",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Bol d'Air Jacquier (oxygénation biocatalytique aux pinènes)",
+      "titleEn": "Bol d'Air Jacquier (Biocatalytic Pinene Oxygenation)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/bol-d-air-jacquier/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/bol-d-air-jacquier/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/bol-d-air-jacquier/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/bol-d-air-jacquier/index.md",
+      "order": 64,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "chamanisme-neochamanisme",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -232,6 +245,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "eau-dynamisee-structuree",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Eau dynamisée, structurée ou informée",
+      "titleEn": "Energized, Structured or \"Informed\" Water",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/eau-dynamisee-structuree/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/eau-dynamisee-structuree/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/eau-dynamisee-structuree/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/eau-dynamisee-structuree/index.md",
+      "order": 65,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "eft",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -268,6 +294,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/enneagramme/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/enneagramme/index.md",
       "order": 53,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "epigenetique-emotionnelle-micro-immunotherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Épigénétique émotionnelle et micro-immunothérapie (BI(G)MED)",
+      "titleEn": "Emotional Epigenetics and Micro-Immunotherapy (BI(G)MED)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/epigenetique-emotionnelle-micro-immunotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/epigenetique-emotionnelle-micro-immunotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/epigenetique-emotionnelle-micro-immunotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/epigenetique-emotionnelle-micro-immunotherapie/index.md",
+      "order": 67,
       "nofakemedUrl": null
     },
     {
@@ -308,6 +347,32 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/fleurs-de-bach/index.md",
       "order": 13,
       "nofakemedUrl": "https://nofakemed.fr/fleurs-de-bach/"
+    },
+    {
+      "slug": "focusing-gendlin",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Focusing de Gendlin et psychothérapies humanistes-expérientielles",
+      "titleEn": "Gendlin's Focusing and Humanistic-Experiential Psychotherapies",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/focusing-gendlin/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/focusing-gendlin/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/focusing-gendlin/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/focusing-gendlin/index.md",
+      "order": 74,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "gelotherapie-yoga-du-rire",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Gélothérapie, yoga du rire et dispositifs de « rire thérapeutique »",
+      "titleEn": "Gelotherapy, Laughter Yoga and \"Therapeutic Laughter\" Devices",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/gelotherapie-yoga-du-rire/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/gelotherapie-yoga-du-rire/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/gelotherapie-yoga-du-rire/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/gelotherapie-yoga-du-rire/index.md",
+      "order": 73,
+      "nofakemedUrl": null
     },
     {
       "slug": "geobiologie",
@@ -386,6 +451,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hypnotherapie/index.md",
       "order": 20,
       "nofakemedUrl": "https://nofakemed.fr/hypnotherapie/"
+    },
+    {
+      "slug": "integration-reflexes-archaiques",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Intégration des réflexes archaïques (RMTi / MNRI®)",
+      "titleEn": "Primitive Reflex Integration (RMTi / MNRI®)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/integration-reflexes-archaiques/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/integration-reflexes-archaiques/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/integration-reflexes-archaiques/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/integration-reflexes-archaiques/index.md",
+      "order": 72,
+      "nofakemedUrl": null
     },
     {
       "slug": "iridologie",
@@ -544,6 +622,19 @@
       "nofakemedUrl": "https://nofakemed.fr/mesotherapie/"
     },
     {
+      "slug": "methode-poyet",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Méthode Poyet (ostéopathie fluidique et informationnelle)",
+      "titleEn": "Poyet Method (Fluidic and Informational Osteopathy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-poyet/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-poyet/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-poyet/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-poyet/index.md",
+      "order": 69,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "methode-wim-hof-bains-glaces",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -570,6 +661,19 @@
       "nofakemedUrl": "https://nofakemed.fr/microkinesitherapie/"
     },
     {
+      "slug": "micronutrition-nutritherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Micronutrition, nutrithérapie et promesses « microbiote »",
+      "titleEn": "Micronutrition, Nutritherapy and \"Microbiome\" Health Claims",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/micronutrition-nutritherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/micronutrition-nutritherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/micronutrition-nutritherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/micronutrition-nutritherapie/index.md",
+      "order": 63,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "mms-dioxyde-de-chlore",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -580,6 +684,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/mms-dioxyde-de-chlore/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/mms-dioxyde-de-chlore/index.md",
       "order": 36,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "mycotherapie-champignons-medicinaux",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Mycothérapie et champignons médicinaux",
+      "titleEn": "Mycotherapy and Medicinal Mushrooms",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/mycotherapie-champignons-medicinaux/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/mycotherapie-champignons-medicinaux/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/mycotherapie-champignons-medicinaux/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/mycotherapie-champignons-medicinaux/index.md",
+      "order": 76,
       "nofakemedUrl": null
     },
     {
@@ -635,6 +752,19 @@
       "nofakemedUrl": "https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/"
     },
     {
+      "slug": "oxygenotherapie-hyperbare-hors-indication",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Oxygénothérapie hyperbare hors indication (caissons mHBOT et usages non validés)",
+      "titleEn": "Off-Label Hyperbaric Oxygen Therapy (Mild HBOT and Unproven Uses)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/oxygenotherapie-hyperbare-hors-indication/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/oxygenotherapie-hyperbare-hors-indication/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/oxygenotherapie-hyperbare-hors-indication/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/oxygenotherapie-hyperbare-hors-indication/index.md",
+      "order": 66,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "packing",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -645,6 +775,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/packing/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/packing/index.md",
       "order": 62,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "photobiomodulation-lllt",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Photobiomodulation (LED et lasers basse énergie)",
+      "titleEn": "Photobiomodulation (LED and Low-Level Laser Therapy, LLLT)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/photobiomodulation-lllt/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/photobiomodulation-lllt/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/photobiomodulation-lllt/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/photobiomodulation-lllt/index.md",
+      "order": 68,
       "nofakemedUrl": null
     },
     {
@@ -710,6 +853,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/qi-gong-tai-chi/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/qi-gong-tai-chi/index.md",
       "order": 50,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "radiesthesie-communication-animale",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Radiesthésie, pendules, baguettes coudées et communication animale",
+      "titleEn": "Dowsing, Pendulums, Divining Rods and Animal Communication",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/radiesthesie-communication-animale/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/radiesthesie-communication-animale/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/radiesthesie-communication-animale/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/radiesthesie-communication-animale/index.md",
+      "order": 75,
       "nofakemedUrl": null
     },
     {
@@ -801,6 +957,32 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/sylvotherapie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/sylvotherapie/index.md",
       "order": 59,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "technique-neuro-cutanee-tnc",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Technique Neuro-Cutanée (TNC)",
+      "titleEn": "Neuro-Cutaneous Technique (NCT)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/technique-neuro-cutanee-tnc/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/technique-neuro-cutanee-tnc/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/technique-neuro-cutanee-tnc/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/technique-neuro-cutanee-tnc/index.md",
+      "order": 70,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "theorie-polyvagale-vulgarisee",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Théorie polyvagale vulgarisée et « corégulation du système nerveux »",
+      "titleEn": "Popularized Polyvagal Theory and \"Nervous System Co-Regulation\"",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/theorie-polyvagale-vulgarisee/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/theorie-polyvagale-vulgarisee/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/theorie-polyvagale-vulgarisee/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/theorie-polyvagale-vulgarisee/index.md",
+      "order": 71,
       "nofakemedUrl": null
     },
     {
@@ -899,6 +1081,26 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/anthroposophie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/anthroposophie/index.md",
       "order": 3
+    },
+    {
+      "slug": "oncologie-integrative",
+      "titleFr": "Oncologie intégrative : soins de support validés versus pratiques à risque",
+      "titleEn": "Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices",
+      "urlFr": "https://nfm.cognidamesh.org/fr/dossiers/oncologie-integrative/",
+      "urlEn": "https://nfm.cognidamesh.org/en/dossiers/oncologie-integrative/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/oncologie-integrative/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/oncologie-integrative/index.md",
+      "order": 4
+    },
+    {
+      "slug": "sante-integrative-entreprise-qvct",
+      "titleFr": "Santé intégrative et prévention en entreprise (QVCT)",
+      "titleEn": "Integrative Health and Workplace Prevention (Wellbeing at Work)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/dossiers/sante-integrative-entreprise-qvct/",
+      "urlEn": "https://nfm.cognidamesh.org/en/dossiers/sante-integrative-entreprise-qvct/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/dossiers/sante-integrative-entreprise-qvct/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/dossiers/sante-integrative-entreprise-qvct/index.md",
+      "order": 5
     }
   ],
   "corePages": [

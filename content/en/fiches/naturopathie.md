@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Lifestyle advice can help. Clinical evidence does not support alkaline regimens or vitalism. Forgoing effective treatment or following a highly restrictive diet can cause harm."
 claimReviewed: "Naturopathic alkaline regimens correct diet-induced “tissue acidosis” and prevent cancer."
 evidenceReason: "Alkaline regimens have no proven cancer prevention benefit. Restrictive diets can cause deficiencies."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 11
@@ -32,7 +32,7 @@ As an autonomous theoretical and therapeutic system, naturopathy has no scientif
 
 Modern naturopathy took shape between the late 19th and mid-20th centuries through figures such as Sebastian Kneipp, Benedict Lust in the United States, and Pierre-Valentin Marchesseau in France. Marchesseau codified the doctrine around three non-scientific pillars: "vitalism" (an inner self-healing life force), "humorism" (the belief that disease stems from bodily fluids getting "clogged" by waste), and "causalism" (removing alleged root causes through natural cleanses).
 
-In practice, consultations often open with a "vitality assessment" relying on unvalidated tools such as [iridology](/en/fiches/iridologie/), pulse reading, or dietary questionnaires. Protocols mix restrictive diets, water or dry fasts, purges, [colonic hydrotherapy](/en/fiches/hydrotherapie-du-colon/), expensive supplements, [aromatherapy](/en/fiches/aromatherapie/), or [Bach flower remedies](/en/fiches/fleurs-de-bach/). Claims range from relieving chronic fatigue to managing autoimmune disorders and, in radical circles, replacing conventional cancer care.
+In practice, consultations often open with a "vitality assessment" relying on unvalidated tools such as [iridology](/en/fiches/iridologie/), pulse reading, or dietary questionnaires. Protocols mix restrictive diets, water or dry fasts, purges, [colonic hydrotherapy](/en/fiches/hydrotherapie-du-colon/), expensive supplements, [aromatherapy](/en/fiches/aromatherapie/), or [Bach flower remedies](/en/fiches/fleurs-de-bach/). Claims range from relieving chronic fatigue to managing autoimmune disorders (including claims observed around multiple sclerosis) and, in radical circles, replacing conventional cancer care (see [Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices](/en/dossiers/oncologie-integrative/)). Commercial offerings also extend to branded spin-offs such as *Adaptologie®* and to **animal naturopathy**, which risks delaying veterinary diagnosis or treatment when used instead of qualified care (in France, diagnosing and treating animals is legally reserved to licensed veterinarians under Rural and Maritime Fishing Code Art. L.243-1, cited here as a general framework without accusing individuals).
 
 ## Biological plausibility and regulatory framework
 

@@ -8,7 +8,7 @@
 
 - **Site status & liability disclaimer:** Cognidamesh-NFM is a **website under construction**. The entire project (website, practice sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills) is provided **"as is"**, and **all liability is disclaimed for any use of this project**.
 - **Contribution policy (AI agents only):** To avoid inconsistent manual edits, schema drift, or unsourced claims, **contributions to this project are restricted exclusively to AI agents** operating under automated verification guardrails. (Human readers—patients, families, journalists, and clinicians—remain the intended public audience.)
-- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, and `anthroposophie`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
+- **Bilingual 1:1 scope:** Evaluated practice sheets (`/fr/fiches/`, `/en/fiches/`), thematic dossiers (`/fr/dossiers/`, `/en/dossiers/`, including `perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, `anthroposophie`, `oncologie-integrative`, and `sante-integrative-entreprise-qvct`), and methodological/core pages (`methodologie`, `a-propos`, `confidentialite`), mirrored identically in **French (`/fr/`)** and **English (`/en/`)**.
 - **No on-site changelogs:** Website pages do not include changelogs, corrections logs, or revision histories; the GitHub commit history provides the full change record.
 - **Privacy:** Static website built directly from Markdown sources. Zero tracking cookies, zero external fonts, zero third-party trackers or advertising.
 - **Dual licensing:** Website source code and tooling are licensed under **Apache 2.0** (`Apache-2.0`, published at `/LICENSE.txt`). All Markdown content (practice sheets, dossiers, core pages, `AGENTS.md`, documentation, and Agent Skills) is licensed under **CC BY-SA 4.0** (`CC-BY-SA-4.0`, published at `/LICENSE-CONTENT.txt`). Third-party citations, trademarks, and external references (including Tier 1 authorities and Tier 2 links such as the independent Collectif NoFakeMed) remain the property of their respective rights holders.
@@ -23,7 +23,7 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 |---|---|---|---|
 | Agent guide | `https://nfm.cognidamesh.org/AGENTS.md` (lowercase mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
 | LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes grouped by category, with one-line summaries and CLI install command |
-| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 62 practice sheets, and core pages |
+| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 76 practice sheets, and core pages |
 | Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` (compact single-language: `/api/catalog.fr.json`, `/api/catalog.en.json`) | JSON | Structured catalog (`schemaVersion: "1.1.0"`, entries with `slug`, `kind`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `claimReviewed`, `evidenceReason`, `summary`, `keywords`, `updated`, `readingTime`, `author`, `license`, `order`, `url`, `markdownUrl`, plus optional `nofakemedUrl` on practice sheets when a verified Collectif NoFakeMed page exists), `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), taxonomies, counts, `installPrompts`, and skill checksums |
 | Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
 | Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata, `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), versions, `sha256` checksums, and URLs of downloadable Agent Skills |
@@ -42,7 +42,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (71 pages per language: 62 evaluated practice sheets, 3 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (87 pages per language: 76 evaluated practice sheets, 5 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -146,11 +146,11 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 
 For human-readable walkthroughs with ready-to-copy prompts (covering installation, nuanced practice lookup, social-media debunking, perinatal triage, out-of-catalog abstention, bilingual switching, and prompt-injection resistance), see `recipes/` in the repository (kept distinct from the technical verification suite in `qa/`).
 
-## 5. Reference Catalog Index (62 Practices, 3 Dossiers, 6 Core Pages)
+## 5. Reference Catalog Index (76 Practices, 5 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
-**`pratiques-manuelles-physiques` (18):**
+**`pratiques-manuelles-physiques` (23):**
 - `acupuncture` — Acupuncture / Acupuncture
 - `auriculotherapie` — Auriculotherapy / Auriculothérapie
 - `chiropraxie` — Chiropractic / Chiropraxie
@@ -159,22 +159,30 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `fasciatherapie` — Fasciatherapy / Fasciathérapie
 - `hydrotherapie-du-colon` — Colon hydrotherapy / Hydrothérapie du côlon
 - `hydrotomie-percutanee` — Percutaneous hydrotomy / Hydrotomie percutanée
+- `integration-reflexes-archaiques` — Primitive Reflex Integration (RMTi / MNRI®) / Intégration des réflexes archaïques (RMTi / MNRI®)
 - `kinesiologie` — Applied and Educational Kinesiology (Brain Gym) / Kinésiologie appliquée et éducative (Brain Gym)
 - `mesotherapie` — Mesotherapy / Mésothérapie
+- `methode-poyet` — Poyet Method (Fluidic and Informational Osteopathy) / Méthode Poyet (ostéopathie fluidique et informationnelle)
 - `methode-wim-hof-bains-glaces` — Wim Hof Method and Therapeutic Ice Baths / Méthode Wim Hof et bains d'eau glacée thérapeutiques
 - `microkinesitherapie` — Microkinesitherapy / Microkinésithérapie
 - `osteopathie` — Osteopathy / Ostéopathie
+- `oxygenotherapie-hyperbare-hors-indication` — Off-Label Hyperbaric Oxygen Therapy (Mild HBOT and Unproven Uses) / Oxygénothérapie hyperbare hors indication (caissons mHBOT et usages non validés)
 - `packing` — Packing Therapy (Cold Wet Body Wraps in Autism) / Packing (enveloppement humide froid dans l'autisme)
+- `photobiomodulation-lllt` — Photobiomodulation (LED and Low-Level Laser Therapy, LLLT) / Photobiomodulation (LED et lasers basse énergie)
 - `qi-gong-tai-chi` — Qigong and Tai Chi Chuan (Energetic Claims versus Adapted Physical Activity) / Qi Gong et Tai-Chi-Chuan (allégations énergétiques versus activité physique adaptée)
 - `reflexologie` — Reflexology / Réflexologie
 - `shiatsu` — Shiatsu / Shiatsu
+- `technique-neuro-cutanee-tnc` — Neuro-Cutaneous Technique (NCT) / Technique Neuro-Cutanée (TNC)
 - `ventouses-hijama` — Cupping Therapy and Hijama / Ventouses, hijama et cupping
 
-**`remedes-dilutions-plantes` (19):**
+**`remedes-dilutions-plantes` (24):**
 - `apitherapie-apipuncture` — Apitherapy and Bee Venom Acupuncture / Apithérapie et apipuncture (piqûres d'abeilles)
 - `aromatherapie` — Aromatherapy / Aromathérapie
 - `ayurveda` — Ayurveda (Ayurvedic Medicine) / Ayurvéda (médecine ayurvédique)
 - `beljanski` — Beljanski Method and Products / Méthode et produits Beljanski
+- `bol-d-air-jacquier` — Bol d'Air Jacquier (Biocatalytic Pinene Oxygenation) / Bol d'Air Jacquier (oxygénation biocatalytique aux pinènes)
+- `eau-dynamisee-structuree` — Energized, Structured or "Informed" Water / Eau dynamisée, structurée ou informée
+- `epigenetique-emotionnelle-micro-immunotherapie` — Emotional Epigenetics and Micro-Immunotherapy (BI(G)MED) / Épigénétique émotionnelle et micro-immunothérapie (BI(G)MED)
 - `fleurs-de-bach` — Bach Flower Remedies / Fleurs de Bach
 - `homeopathie` — Homeopathy / Homéopathie
 - `jeune-therapeutique-crudivorisme` — Therapeutic Fasting, Detox Diets, Raw-Foodism, and Anti-Cancer Diets / Jeûne thérapeutique, « détox », crudivorisme et régimes anti-cancer
@@ -184,14 +192,16 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `medecine-prophetique` — Prophetic Medicine and Therapeutic Ruqyah / Médecine prophétique et roqya à visée thérapeutique
 - `medecine-quantique` — Quantum Medicine, Bioenergy, and Bioresonance / Médecine quantique, bioénergie et biorésonance
 - `medecine-traditionnelle-chinoise` — Traditional Chinese Medicine (Beyond Acupuncture Alone) / Médecine traditionnelle chinoise (hors acupuncture seule)
+- `micronutrition-nutritherapie` — Micronutrition, Nutritherapy and "Microbiome" Health Claims / Micronutrition, nutrithérapie et promesses « microbiote »
 - `mms-dioxyde-de-chlore` — Chlorine Dioxide and MMS (Miracle Mineral Solution) / Dioxyde de chlore et MMS (Miracle Mineral Solution)
+- `mycotherapie-champignons-medicinaux` — Mycotherapy and Medicinal Mushrooms / Mycothérapie et champignons médicinaux
 - `naturopathie` — Naturopathy / Naturopathie
 - `oeuf-de-yoni-yoni-steam` — Yoni Eggs and Vaginal Steaming (Yoni Steam) / Œufs de yoni et bains de vapeur vaginaux (yoni steam)
 - `olfactotherapie` — Olfactotherapy / Olfactothérapie
 - `phytotherapie-herboristerie` — Phytotherapy and Herbalism with Unsubstantiated Claims / Phytothérapie et herboristerie à allégations non validées
 - `plasma-de-quinton` — Quinton Marine Plasma / Plasma de Quinton
 
-**`approches-psychocorporelles-sensorielles` (25):**
+**`approches-psychocorporelles-sensorielles` (29):**
 - `access-bars` — Access Bars (Access Consciousness) / Access Bars (Access Consciousness)
 - `art-therapie` — Art Therapy / Art-thérapie
 - `chamanisme-neochamanisme` — Therapeutic Shamanism and Neoshamanism (Ayahuasca, Kambo) / Chamanisme et néochamanisme thérapeutique (ayahuasca, kambo)
@@ -200,6 +210,8 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `eft` — EFT — Emotional Freedom Techniques (Energy Psychology) / EFT — Emotional Freedom Techniques (psychologie énergétique)
 - `emdr` — EMDR (Eye Movement Desensitization and Reprocessing) / EMDR (désensibilisation et retraitement par les mouvements oculaires)
 - `enneagramme` — Enneagram (Psychotherapeutic and Coaching Uses) / Ennéagramme (usages psychothérapeutiques et coaching)
+- `focusing-gendlin` — Gendlin's Focusing and Humanistic-Experiential Psychotherapies / Focusing de Gendlin et psychothérapies humanistes-expérientielles
+- `gelotherapie-yoga-du-rire` — Gelotherapy, Laughter Yoga and "Therapeutic Laughter" Devices / Gélothérapie, yoga du rire et dispositifs de « rire thérapeutique »
 - `geobiologie` — Habitat Geobiology (Health, Housing, and Domotherapy) / Géobiologie (santé, habitat et domothérapie)
 - `gestalt-rebirth` — Rebirthing, Holotropic Breathwork, and Related Practices / Rebirth (rebirthing), respiration holotropique et dérivés
 - `hypnotherapie` — Hypnotherapy / Hypnothérapie
@@ -208,11 +220,13 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `meditation` — Meditation and Mindfulness / Méditation et pleine conscience
 - `programmation-neuro-linguistique` — Therapeutic Neuro-Linguistic Programming (NLP) / Programmation neuro-linguistique (PNL) thérapeutique
 - `psychanalyse` — Psychoanalysis / Psychanalyse
+- `radiesthesie-communication-animale` — Dowsing, Pendulums, Divining Rods and Animal Communication / Radiesthésie, pendules, baguettes coudées et communication animale
 - `reiki` — Reiki / Reiki
 - `respirianisme-pranisme` — Breatharianism (Pranic Nourishment, Inedia) and Sungazing / Respirianisme (pranisme, inédie) et sungazing
 - `sonotherapie` — Sound Therapy, Singing Bowls, and Sound Baths (Including Proteody) / Sonothérapie, bols tibétains et bains sonores (dont protéodie)
 - `sophrologie` — Sophrology / Sophrologie
 - `sylvotherapie` — Forest Therapy and Forest Bathing (Shinrin-Yoku) / Sylvothérapie et bains de forêt (shinrin-yoku)
+- `theorie-polyvagale-vulgarisee` — Popularized Polyvagal Theory and "Nervous System Co-Regulation" / Théorie polyvagale vulgarisée et « corégulation du système nerveux »
 - `therapie-transgenerationnelle` — Transgenerational Therapy / Thérapie transgénérationnelle
 - `therapies-neurosensorielles` — Unvalidated Neurosensory Therapies / Thérapies neurosensorielles non validées
 - `urinotherapie` — Urine Therapy (Amaroli) / Urinothérapie (amaroli)
@@ -223,6 +237,8 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `perinatalite-petite-enfance` — Perinatal health and early childhood: scientific bearings on unvalidated claims / Périnatalité et petite enfance : repères scientifiques face aux allégations non validées
 - `placebo-nocebo-effets-contextuels` — Placebo, nocebo, and contextual effects: mechanisms, limits, and methodological pitfalls / Effets placebo, nocebo et effets contextuels : mécanismes, limites et pièges méthodologiques
 - `anthroposophie` — Anthroposophy: doctrine, schooling, biodynamics, health, and institutional ecosystem / Anthroposophie : doctrine, pédagogie, biodynamie, santé et écosystème institutionnel
+- `oncologie-integrative` — Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices / Oncologie intégrative : soins de support validés versus pratiques à risque
+- `sante-integrative-entreprise-qvct` — Integrative Health and Workplace Prevention (Wellbeing at Work) / Santé intégrative et prévention en entreprise (QVCT)
 
 ### Core & Index Pages (`/{fr|en}/...`)
 

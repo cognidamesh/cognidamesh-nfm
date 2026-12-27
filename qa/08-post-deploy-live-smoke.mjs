@@ -227,16 +227,22 @@ export default {
         }
 
         const cat = ctx.state.catalog || {};
-        if ((cat.counts?.fiches || 0) < 62) {
-          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 62 (pending deploy)`);
+        if ((cat.counts?.fiches || 0) < 76) {
+          warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 76 (pending deploy)`);
         }
-        if ((cat.counts?.dossiers || 0) < 3) {
-          warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 3 (pending deploy)`);
+        if ((cat.counts?.dossiers || 0) < 5) {
+          warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 5 (pending deploy)`);
         }
         for (const dossierRoute of [
           '/fr/dossiers/anthroposophie/',
           '/en/dossiers/anthroposophie/',
           '/fr/dossiers/anthroposophie/index.md',
+          '/fr/dossiers/oncologie-integrative/',
+          '/en/dossiers/oncologie-integrative/',
+          '/fr/dossiers/oncologie-integrative/index.md',
+          '/fr/dossiers/sante-integrative-entreprise-qvct/',
+          '/en/dossiers/sante-integrative-entreprise-qvct/',
+          '/fr/dossiers/sante-integrative-entreprise-qvct/index.md',
         ]) {
           const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, dossierRoute));
           if (res.status !== 200) {

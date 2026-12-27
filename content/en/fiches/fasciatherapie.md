@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "The Danis Bois Method lacks evidence of a specific benefit for pain. HAS finds insufficient evidence in fibromyalgia. Even light touch can hurt people with allodynia."
 claimReviewed: "Danis Bois fasciatherapy relieves fibromyalgia pain through a specific effect of its touch technique."
 evidenceReason: "Studies of other techniques for fibromyalgia cannot validate the Danis Bois method."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 29
@@ -31,7 +31,7 @@ France’s National Council of Physiotherapists (CNOMK) considered the method in
 
 Developed in France in the early 1980s by physiotherapist and osteopath Danis Bois, fasciatherapy—commonly referred to as the **Danis Bois Method (MDB)** and distinct from Christian and Patrice Carini's *fasciapulsology*—posits that fasciae (connective tissue membranes wrapping muscles and organs) record physical trauma and emotional shock. Those imprints supposedly disrupt a rhythmic "internal movement" that governs bodily self-regulation.
 
-Using slow, light manual contact called a "fulcrum point," later paired with "sensory gymnastics" and "somato-psychic attunement," practitioners claim to restore internal movement and release tissue tension. Over time, the approach expanded into "somato-psychopedagogy" centered on a notion of the "Sensible," claiming benefits for spinal pain, fibromyalgia, stress, vascular complaints, and supportive cancer care.
+Using slow, light manual contact called a "fulcrum point," later paired with **sensorial gymnastics** (*gymnastique sensorielle*) and "somato-psychic attunement," practitioners claim to restore internal movement and release tissue tension. Over time, the approach expanded into **Somato-PsychoPedagogy (SPP)** centered on a notion of the "Sensible," claiming benefits for spinal pain, fibromyalgia, stress, vascular complaints, and supportive cancer care. These variants (SPP and sensorial gymnastics) share the same absence of specific clinical proof and the same CNOMK professional boundaries.
 
 ## Biological plausibility and regulatory framework
 

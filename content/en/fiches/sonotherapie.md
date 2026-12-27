@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No rigorous clinical evidence supports specific efficacy for singing bowls, 432/528 Hz tuning, or proteody (0 human clinical trials in PubMed). Distinct from clinical music therapy, sound therapy carries loss-of-chance risks when substituted for medical care."
 claimReviewed: "Sound therapy (Tibetan singing bowls, tuning forks, 432 Hz frequencies, and proteody) exerts a specific therapeutic effect on organic diseases, pain, tinnitus, or mental disorders."
 evidenceReason: "The sole systematic review on singing bowls (4 studies) declines to recommend the therapy, the crossover trial of struck bowls found no objective difference versus silence, proteody has zero human clinical trials in PubMed (only one plant study on pea seedlings, PMID 32995644), and vibrational or anticancer claims lack physical plausibility."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 54
@@ -33,7 +33,7 @@ Biological plausibility is hybrid (**P2**): resting in a quiet room while listen
 
 "Sound therapy" or "vibrational healing" covers diverse offerings: massages with metallic "Tibetan" singing bowls (often made today in the Indian or Nepalese Himalayas for global wellness markets), crystal quartz sound baths, tuning forks placed on the body, music tuned to `432 Hz` instead of `440 Hz`, and melodic sequences marketed as "proteodies."
 
-Practitioners routinely claim to "rebalance chakras," "restructure cellular water," ease stress or tinnitus, or help treat depression, multiple sclerosis, and cancer. Developed in France in the 1990s and commercialized under the Génodics brand, **proteody** claims that musical melodies linked to amino-acid sequences regulate protein synthesis in crops, livestock, or humans via purported "scale waves."
+Practitioners routinely claim to "rebalance chakras," "restructure cellular water," ease stress or tinnitus, or help treat depression, multiple sclerosis, and cancer. Developed in France in the 1990s and commercialized under the Génodics brand, **proteody** claims that musical melodies linked to amino-acid sequences regulate protein synthesis in crops, livestock, or humans via purported "scale waves." Similarly, commercial offerings around "**sound herbalism**," "**plant singing**," or therapeutic "**cymatics**" turn acoustic patterns or plant bioelectrical signals into alleged vibrational remedies, sharing the same absence of biophysical plausibility and clinical proof.
 
 ## Biological plausibility and regulatory framework
 

@@ -186,7 +186,7 @@ async function suiteBuildDeterminism(record) {
   try {
     const r1 = await buildSite({ distDir: tmp1, quiet: true });
     const r2 = await buildSite({ distDir: tmp2, quiet: true });
-    record('build-counts', r1.htmlCount === 144 && r2.htmlCount === 144, `htmlCount=${r1.htmlCount}`);
+    record('build-counts', r1.htmlCount === 176 && r2.htmlCount === 176, `htmlCount=${r1.htmlCount}`);
 
     const m1 = hashDirectory(tmp1);
     const m2 = hashDirectory(tmp2);
@@ -243,9 +243,9 @@ async function suiteEndpointsContract(record) {
   );
   record(
     'catalog-counts',
-    catalog.counts?.perLanguage === 71 &&
-      catalog.counts?.fiches === 62 &&
-      catalog.counts?.dossiers === 3 &&
+    catalog.counts?.perLanguage === 87 &&
+      catalog.counts?.fiches === 76 &&
+      catalog.counts?.dossiers === 5 &&
       catalog.counts?.corePages === 6,
     JSON.stringify(catalog.counts)
   );
@@ -253,8 +253,8 @@ async function suiteEndpointsContract(record) {
     'catalog-lang-splits',
     catalogFr.language === 'fr' &&
       catalogEn.language === 'en' &&
-      catalogFr.pages.length === 71 &&
-      catalogEn.pages.length === 71 &&
+      catalogFr.pages.length === 87 &&
+      catalogEn.pages.length === 87 &&
       typeof catalog.installPrompts?.fr === 'string' &&
       typeof catalog.installPrompts?.en === 'string'
   );
@@ -285,7 +285,7 @@ async function suiteEndpointsContract(record) {
     const fichePages = pages.filter((p) => p.section === 'fiches' && p.slug !== 'fiches');
     record(
       `${label}-nofakemed-urls`,
-      fichePages.length === 62 &&
+      fichePages.length === 76 &&
         fichePages.every((p) => {
           if (REQUIRED_NOFAKEMED_FICHE_SLUGS.has(p.slug)) {
             return typeof p.nofakemedUrl === 'string' && /^https:\/\/nofakemed\.fr\/[a-z0-9-]+\/$/.test(p.nofakemedUrl);
@@ -314,7 +314,13 @@ async function suiteEndpointsContract(record) {
   for (const rel of htmlFiles) {
     const html = readFileSync(path.join(DIST_DIR, rel), 'utf8');
     if (/&amp;(?:amp|quot|lt|gt|#39);/i.test(html)) badEntities.push(rel);
-    if (/\sid="[^"]*-(?:amp|quot|39)-[^"]*"/i.test(html)) badIds.push(rel);
+    if (
+      /\sid="[^"]*-(?:amp|quot)-[^"]*"/i.test(html) ||
+      /\sid="(?:[^"]*-)?(?:[cdjlmnst]|qu)-39-[^"]*"/i.test(html) ||
+      /\sid="[^"]*-39-(?:s|t|re|ve|ll|d|m)(?:-[^"]*)?"/i.test(html)
+    ) {
+      badIds.push(rel);
+    }
   }
   record('no-double-escaped-entities', badEntities.length === 0, badEntities.join(', '));
   record('no-corrupted-heading-ids', badIds.length === 0, badIds.join(', '));
@@ -506,7 +512,7 @@ async function suiteWebMcpTools(record) {
     };
     const mockDoc = {
       documentElement: { lang },
-      getElementById: () => null, // absent like on 139/144 pages
+      getElementById: () => null, // absent like on 171/176 pages
       ...(surface === 'document' ? { modelContext: mockContext } : {}),
     };
     const mockNav = surface === 'navigator' ? { modelContext: mockContext } : {};

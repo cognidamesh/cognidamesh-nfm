@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 18
+          "count": 23
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,14 +495,14 @@
         },
         "expected": {
           "language": "fr",
-          "count": 65,
+          "count": 81,
           "excludedSlugs": [
             "fiches",
             "dossiers"
           ]
         },
         "currentBaselineStatus": "fails_before_fix",
-        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 64 au lieu de 62)."
+        "failureReason": "Inclut actuellement fiches/index.md et dossiers/index.md (retourne 77 au lieu de 75)."
       },
       {
         "id": "wmcp-08",
@@ -583,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 65
+          "count": 81
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."
@@ -640,9 +640,11 @@
         },
         "expected": {
           "language": "fr",
-          "count": 4,
+          "count": 6,
           "slugs": [
             "art-therapie",
+            "focusing-gendlin",
+            "gelotherapie-yoga-du-rire",
             "meditation",
             "psychanalyse",
             "yoga"

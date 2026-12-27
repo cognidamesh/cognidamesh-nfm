@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distinct from licensed physiotherapy and academic movement science, applied or energetic kinesiology relies on manual muscle testing lacking diagnostic validity (Inserm 2017), while Brain Gym is an unsubstantiated educational neuromyth flagged by MIVILUDES and CNOMK."
 claimReviewed: "Applied and energetic kinesiology diagnoses diseases, allergies, or deficiencies through manual muscle testing, and educational kinesiology (Brain Gym) improves learning by integrating brain hemispheres."
 evidenceReason: "Diagnostic manual muscle testing performs no better than chance (Inserm 2017, Schwartz 2014, Lüdtke 2001), and Brain Gym is an unsubstantiated educational neuromyth, amid serious MIVILUDES and CNOMK warnings."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 47
@@ -33,7 +33,7 @@ In the Cognidamesh-NFM framework, applied, energetic, and educational kinesiolog
 
 Applied kinesiology was created in 1964 in the United States by chiropractor George Goodheart (overlapping with [chiropractic](/en/fiches/chiropraxie/) traditions). It posits that every organ, gland, or metabolic issue corresponds to a specific muscle, allowing practitioners to diagnose structural, chemical, or emotional imbalances by detecting subtle shifts in muscle resistance.
 
-From 1973 onward, John Thie popularized these ideas for the general public as *Touch for Health*, spawning over `80` branches of **energetic or specialized kinesiology** ("brain integration," craniosacral, or psycho-emotional variants). Meanwhile, Paul and Gail Dennison developed **educational kinesiology (*Brain Gym*)**, a commercial sequence of `26` movements marketed to activate "brain buttons," boost cranial flow, and "integrate brain hemispheres" to overcome dyslexia, attention problems, and learning delays.
+From 1973 onward, John Thie popularized these ideas for the general public as *Touch for Health*, spawning over `80` branches of **energetic or specialized kinesiology** ("brain integration," craniosacral, or psycho-emotional variants) as well as related commercial programs such as *Touch et Sens®*, *Bal-A-Vis-X*, and *Total Core Repatterning*. Meanwhile, Paul and Gail Dennison developed **educational kinesiology (*Brain Gym*)**, a commercial sequence of `26` movements marketed to activate "brain buttons," boost cranial flow, and "integrate brain hemispheres" to overcome dyslexia, attention problems, and learning delays.
 
 ## Biological plausibility and regulatory framework
 
@@ -51,6 +51,8 @@ In France, the title "kinesiologist" (*kinésiologue*) is neither protected nor 
 - The **French National Council of Physiotherapists (CNOMK)** reiterates its **Opinion `n° 2013-03`** classifying these practices as unvalidated and prone to therapeutic and cultic abuse, placing them on its *List of Illusory Techniques* (updated 11 September 2026).
 - The **French National Council of Physicians (CNOM)**, in its report on non-conventional practices dated June 2023 (adopted 3 February 2023, published online May 2025), includes kinesiology in the PSNC sheets (Sheet No. 17 "Kinésiologie", pp. 76–88), noting its frequent pairing with unsubstantiated energetic testing.
 - **MIVILUDES** (*Health Guide*, 2018; *2022–2024 activity report*, August 2025) documents serious incidents since 2002 across oncology, pediatrics, and school outreach.
+
+In **Belgium**, these methods hold no medical or paramedical recognition under the coordinated Law of 10 May 2015 (**LEPSS**). The Law of 25 November 2025 (`NUMAC 2025009855`, effective 10 January 2026, transitional measure Art. 12, [Justel](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel)) repeals the 1999 Colla Law on non-conventional practices; its **legal status remains contested**, with two joined annulment actions (`8694` and `8706`) pending before the Belgian Constitutional Court, while CIAOSN maintains oversight across wellness and coaching claims.
 
 ## State of clinical evidence
 
@@ -114,6 +116,7 @@ Warning signs to watch for:
 - **Varela S, Ayán C, Bidaurrazaga-Letona I, Diz JC, Duñabeitia I.** *The effect of Brain Gym on cognitive function in older people: A systematic review and meta-analysis*. *Geriatr Nurs* 2023;53:173–180. PMID: `37540913`. DOI: `10.1016/j.gerinurse.2023.07.015`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37540913/).
 - **Hyatt KJ.** *Brain Gym: Building Stronger Brains or Wishful Thinking?* *Remedial Spec Educ* 2007;28(2):117–124. DOI: `10.1177/07419325070280020201`.
 - **Spaulding LS, Mostert MP, Beam AP.** *Is Brain Gym an Effective Educational Intervention?* *Exceptionality* 2010;18(1):18–30. DOI: `10.1080/09362830903462508`.
+- **Belgium — Law of 25 November 2025 (`NUMAC 2025009855`).** [*Repeal of the 1999 Colla Law, transitional measure Art. 12*](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel) (Justel); joined annulment actions `8694` and `8706` pending before the Belgian Constitutional Court.
 
 ### Further reading and science communication
 

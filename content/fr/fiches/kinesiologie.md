@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distincte de la masso-kinésithérapie DE et des sciences du mouvement, la kinésiologie appliquée ou énergétique repose sur un test musculaire sans validité diagnostique (Inserm 2017) et Brain Gym constitue un neuromythe scolaire sans preuve, avec des alertes graves MIVILUDES et CNOMK."
 claimReviewed: "La kinésiologie appliquée et énergétique diagnostique des maladies, allergies ou carences par test musculaire manuel, et la kinésiologie éducative (Brain Gym) améliore les apprentissages scolaires en intégrant les hémisphères cérébraux."
 evidenceReason: "Le test musculaire diagnostique est expérimentalement indistinguable du hasard (Inserm 2017, Schwartz 2014, Lüdtke 2001) et Brain Gym est un neuromythe scolaire sans preuve, avec de graves alertes MIVILUDES et CNOMK."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 47
@@ -33,7 +33,7 @@ Dans le référentiel Cognidamesh-NFM, la kinésiologie appliquée, énergétiqu
 
 La kinésiologie appliquée a été fondée en 1964 aux États-Unis par le chiropracteur George Goodheart (en lien avec l'univers de la [chiropraxie](/fr/fiches/chiropraxie/)). Elle postule que chaque organe, glande ou trouble métabolique est relié à un muscle spécifique et qu'une modification infime du tonus musculaire permet de diagnostiquer des déséquilibres structurels, chimiques ou psychiques.
 
-À partir de 1973, John Thie a diffusé ces idées vers le grand public sous le nom de *Touch for Health* (« Santé par le toucher »), ouvrant la voie à plus de `80` variantes de **kinésiologies énergétiques ou spécialisées** (dont l'« intégration cérébrale », la kinésiologie cranio-sacrée ou psycho-émotionnelle). Parallèlement, Paul et Gail Dennison ont conçu la **kinésiologie éducative (*Brain Gym*)**, une méthode commerciale de `26` exercices moteurs censés « allumer les boutons du cerveau », stimuler la circulation crânienne et « intégrer les hémisphères cérébraux » pour corriger dyslexie, troubles attentionnels et difficultés scolaires.
+À partir de 1973, John Thie a diffusé ces idées vers le grand public sous le nom de *Touch for Health* (« Santé par le toucher »), ouvrant la voie à plus de `80` variantes de **kinésiologies énergétiques ou spécialisées** (dont l'« intégration cérébrale », la kinésiologie cranio-sacrée ou psycho-émotionnelle), ainsi qu'à des déclinaisons commerciales connexes telles que *Touch et Sens®*, *Bal-A-Vis-X* ou *Total Core Repatterning*. Parallèlement, Paul et Gail Dennison ont conçu la **kinésiologie éducative (*Brain Gym*)**, une méthode commerciale de `26` exercices moteurs censés « allumer les boutons du cerveau », stimuler la circulation crânienne et « intégrer les hémisphères cérébraux » pour corriger dyslexie, troubles attentionnels et difficultés scolaires.
 
 ## Plausibilité biologique et cadre réglementaire
 
@@ -51,6 +51,8 @@ En France, le titre de « kinésiologue » n'est ni protégé ni reconnu par le 
 - Le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** rappelle son **avis `n° 2013-03`** qualifiant ces pratiques de non validées et susceptibles d'entraîner des dérives thérapeutiques et sectaires, et les inscrit dans son *Tableau des techniques illusoires* (à jour au 11 septembre 2026).
 - Le **Conseil national de l'Ordre des médecins (CNOM)**, dans son rapport sur les pratiques de soins non conventionnelles daté de juin 2023 (adopté le 3 février 2023, mis en ligne en mai 2025), répertorie la kinésiologie dans les fiches PSNC (fiche n° 17 « Kinésiologie », pp. 76–88), notant son association fréquente à d'autres démarches sans fondement comme le test énergétique.
 - La **MIVILUDES** (*Guide Santé*, 2018 ; *Rapport d'activité 2022–2024*, août 2025) documente depuis 2002 des dérives majeures, tant en oncologie et en pédiatrie que lors d'interventions présentées dans les écoles.
+
+En **Belgique**, ces approches ne bénéficient d'aucune reconnaissance médicale ou paramédicale au titre de la loi coordonnée du 10 mai 2015 (**LEPSS**). La loi du 25 novembre 2025 (`NUMAC 2025009855`, entrée en vigueur le 10 janvier 2026, mesure transitoire art. 12, [Justel](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel)) abroge la loi Colla de 1999 sur les pratiques non conventionnelles ; son **statut juridique reste toutefois contesté**, deux recours en annulation joints (`8694` et `8706`) étant pendants devant la Cour constitutionnelle belge, tandis que le CIAOSN maintient sa vigilance dans le champ du bien-être et de l'accompagnement.
 
 ## État des preuves cliniques
 
@@ -114,6 +116,7 @@ Signaux d'alerte à repérer :
 - **Varela S, Ayán C, Bidaurrazaga-Letona I, Diz JC, Duñabeitia I.** *The effect of Brain Gym on cognitive function in older people: A systematic review and meta-analysis*. *Geriatr Nurs* 2023;53:173–180. PMID : `37540913`. DOI : `10.1016/j.gerinurse.2023.07.015`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37540913/).
 - **Hyatt KJ.** *Brain Gym: Building Stronger Brains or Wishful Thinking?* *Remedial Spec Educ* 2007;28(2):117–124. DOI : `10.1177/07419325070280020201`.
 - **Spaulding LS, Mostert MP, Beam AP.** *Is Brain Gym an Effective Educational Intervention?* *Exceptionality* 2010;18(1):18–30. DOI : `10.1080/09362830903462508`.
+- **Belgique — Loi du 25 novembre 2025 (`NUMAC 2025009855`).** [*Abrogation de la loi Colla de 1999, mesure transitoire art. 12*](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel) (Justel) ; recours en annulation joints `8694` et `8706` pendants devant la Cour constitutionnelle belge.
 
 ### Lectures complémentaires et vulgarisation scientifique
 

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Supportive care can help during and after cancer treatment. The “integrative” label cannot guarantee the efficacy of each practice. Check for interactions and avoid replacing effective treatment."
 claimReviewed: "The “integrative medicine” label guarantees that the treatments offered relieve symptoms and prolong survival in people with cancer."
 evidenceReason: "Some supportive care measures relieve symptoms. The label alone cannot establish a survival benefit. Each intervention requires its own assessment."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 30
@@ -36,7 +36,7 @@ In the late 1990s in the United States, several academic centers adopted the lab
 
 The **World Health Organization (WHO)** uses the umbrella *TCIM* (*Traditional, Complementary and Integrative Medicine*) and describes integrative medicine as an interdisciplinary, evidence-based model, while its Global Traditional Medicine Centre publishes an *Evidence Gap Map* documenting substantial shortages of reliable clinical data.
 
-Across French-speaking Europe, the term is used inconsistently: some hospital oncology departments apply it to standard supportive care, while private clinics, commercial directories, and [naturopathy](/en/fiches/naturopathie/) advocates invoke it to confer medical prestige on unvalidated methods.
+Across French-speaking Europe, the term is used inconsistently: some hospital oncology departments apply it to standard supportive care (see [Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices](/en/dossiers/oncologie-integrative/)), while private clinics, commercial directories, and [naturopathy](/en/fiches/naturopathie/) advocates invoke it to confer medical prestige on unvalidated methods. A commercial pivot toward corporate wellness and workplace prevention (wellbeing at work / QVCT) is also visible, bundling wellness workshops and unvalidated practices under the same umbrella (see [Integrative Health and Workplace Prevention (Wellbeing at Work)](/en/dossiers/sante-integrative-entreprise-qvct/)).
 
 ## Biological plausibility and regulatory framework
 

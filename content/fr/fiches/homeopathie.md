@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice clinique robuste face au placebo. Les faibles signaux sur deux critères ne justifient pas de remplacer un traitement éprouvé ou une vaccination. Les basses dilutions peuvent contenir des substances actives."
 claimReviewed: "Les nosodes homéopathiques protègent de la rougeole et peuvent remplacer la vaccination."
 evidenceReason: "Remplacer une vaccination par des nosodes laisse la personne sans protection démontrée."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 10
@@ -35,7 +35,7 @@ Le médecin allemand Samuel Hahnemann formule les principes de l'homéopathie en
 
 Pour limiter la toxicité des extraits végétaux, minéraux ou animaux utilisés, Hahnemann introduit des dilutions successives au centième (notées CH, pour *centésimale hahnemannienne*) ou au dixième (DH), entrecoupées de secousses vigoureuses appelées « dynamisations » ou « succussions ». Selon la doctrine homéopathique, plus la dilution progresse, plus l'activité thérapeutique de la préparation augmenterait.
 
-Sur le marché actuel, ces préparations se présentent sous forme de granules de saccharose et de lactose, de gouttes alcoolisées ou de pommades. Leurs promoteurs leur attribuent un champ d'action très large : infections ORL récidivantes, syndromes grippaux, rhinites allergiques, troubles digestifs fonctionnels, anxiété, poussées dentaires du nourrisson, accompagnement des effets secondaires de chimiothérapies, voire prétendue « prévention » infectieuse.
+Sur le marché actuel, ces préparations se présentent sous forme de granules de saccharose et de lactose, de gouttes alcoolisées ou de pommades. Certaines variantes commerciales se réclament également d'une homéopathie « sans substance » ou « informationnelle » (telle `HoMShaM®`), qui s'inscrit dans la même logique d'absence de molécule active sans mécanisme physique ni démonstration clinique supplémentaire. Leurs promoteurs leur attribuent un champ d'action très large : infections ORL récidivantes, syndromes grippaux, rhinites allergiques, troubles digestifs fonctionnels, anxiété, poussées dentaires du nourrisson, accompagnement des effets secondaires de chimiothérapies, voire prétendue « prévention » infectieuse.
 
 ## Plausibilité biologique et cadre réglementaire
 
@@ -46,6 +46,8 @@ Pour contourner cette absence de principe actif, l'hypothèse dite de la « mém
 Le statut réglementaire explique pourtant la présence de ces produits en officine. En Europe, la directive [2001/83/CE (article 14)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083) accorde aux médicaments homéopathiques sans indication thérapeutique revendiquée une procédure d'enregistrement simplifiée. Celle-ci les dispense de fournir des essais cliniques prouvant leur efficacité, dès lors que le degré de dilution garantit leur innocuité (au plus un dix-millième de la teinture mère).
 
 En France, la Haute Autorité de Santé (HAS) a évalué l'ensemble de ces spécialités en juin 2019 et conclu à une efficacité insuffisante pour justifier une prise en charge collective. À la suite de cet avis et des décrets n° 2019-904 et n° 2019-905, le déremboursement total par l'Assurance maladie est devenu effectif le 1er janvier 2021.
+
+En Belgique, la loi du 25 novembre 2025 (`NUMAC 2025009855`, entrée en vigueur le 10 janvier 2026, assortie d'une mesure transitoire à son article 12) abroge la loi Colla de 1999 relative aux pratiques non conventionnelles ([Justel](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel)). Son **statut juridique demeure toutefois contesté** : deux recours en annulation joints (numéros **`8694`** et **`8706`**) sont pendants devant la Cour constitutionnelle belge.
 
 ## État des preuves cliniques
 
@@ -89,6 +91,7 @@ Contrairement à une idée répandue, « sans molécule active » ne signifie pa
 - **Gartlehner G et al. (2022)** — *Assessing the magnitude of reporting bias in trials of homeopathy*, *BMJ Evidence-Based Medicine*, DOI [`10.1136/bmjebm-2021-111846`](https://doi.org/10.1136/bmjebm-2021-111846) (PMID `35292534`).
 - **FDA (2022)** — [*Homeopathic Drug Products: Guidance for FDA Staff and Industry*](https://www.fda.gov/media/163755/download).
 - **Directive 2001/83/CE** — [Enregistrement simplifié des médicaments homéopathiques (EUR-Lex)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32001L0083).
+- **Belgique — Loi du 25 novembre 2025 (`NUMAC 2025009855`)** — [Abrogation de la loi Colla de 1999, mesure transitoire art. 12 (Justel)](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel) ; recours en annulation joints **`8694`** et **`8706`** pendants devant la Cour constitutionnelle belge.
 - **Maddox J, Randi J, Stewart WW (1988)** — *"High-dilution" experiments a delusion*, *Nature*, 334(6180):287-291 (`PMID 2455869`, DOI [`10.1038/334287a0`](https://doi.org/10.1038/334287a0) ; erratum *Nature* 1988;334(6181):368).
 - **Hirst SJ, Hayes NA, Burridge J, Pearce FL, Foreman JC (1993)** — *Human basophil degranulation is not triggered by very dilute antiserum against human IgE*, *Nature*, 366(6455):525-527 (`PMID 8255290`, DOI [`10.1038/366525a0`](https://doi.org/10.1038/366525a0)).
 - **Posadzki P, Alotaibi A, Ernst E (2012)** — *Adverse effects of homeopathy: a systematic review of published case reports and case series*, *Int J Clin Pract*, 66(12):1178-1188 (`PMID 23163497`, DOI [`10.1111/ijcp.12026`](https://doi.org/10.1111/ijcp.12026)).

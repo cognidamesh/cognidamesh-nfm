@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune preuve clinique rigoureuse ne valide les promesses curatives ou immunitaires de la méthode Wim Hof. Les essais récents sont négatifs ou sans avantage sur la respiration lente, tandis que la pratique expose à un risque vital de noyade et d'arythmies."
 claimReviewed: "La méthode Wim Hof et les bains d'eau glacée permettent de contrôler volontairement le système immunitaire, de réduire l'inflammation chronique et de traiter le stress, la dépression ou les maladies auto-immunes."
 evidenceReason: "Aucun essai clinique rigoureux ne confirme d'efficacité thérapeutique (les essais contrôlés récents sont négatifs ou sans avantage sur la respiration lente) et la pratique expose à des risques vitaux graves : syncope hypoxique, noyade, choc thermique et arythmies cardiaques par conflit autonome."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 51
@@ -33,7 +33,7 @@ La plausibilité biologique est hybride (**P2**) : les réactions aiguës à l'h
 
 Élaborée aux Pays-Bas à partir de la fin des années 2000 autour de la figure publique de Wim Hof (surnommé *The Iceman*), la méthode associe trois composantes : des cycles d'hyperventilation volontaire suivis d'apnées poumons vides, une exposition répétée au froid intense (douches froides, bains glacés, immersions en eau libre) et des exercices de focalisation mentale.
 
-Le discours commercial et de nombreux stages payants attribuent à ce protocole des effets médicaux ambitieux : stimulation de l'immunité, baisse de l'inflammation chronique, soulagement de la polyarthrite, de la spondylarthrite, de l'asthme ou de la dépression, et capacité présumée à « alcaliniser l'organisme » ou à produire une chaleur interne exceptionnelle grâce à la graisse brune.
+Le discours commercial et de nombreux stages payants attribuent à ce protocole des effets médicaux ambitieux : stimulation de l'immunité, baisse de l'inflammation chronique, soulagement de la polyarthrite, de la spondylarthrite, de l'asthme ou de la dépression, et capacité présumée à « alcaliniser l'organisme » ou à produire une chaleur interne exceptionnelle grâce à la graisse brune. Des déclinaisons commerciales similaires circulent également sous les intitulés « méthode chaud-froid » ou « hormèse » : extrapoler des hypothèses biologiques d'hormèse cellulaire à des bains glacés ou protocoles contrastés non encadrés ne démontre aucune efficacité clinique et ne supprime pas les risques cardiovasculaires ou de syncope.
 
 ## Plausibilité biologique et cadre réglementaire
 

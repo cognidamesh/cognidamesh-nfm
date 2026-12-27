@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "La méthode Danis Bois ne dispose pas de preuves d’un bénéfice propre sur la douleur. La HAS juge les données insuffisantes dans la fibromyalgie. Un toucher même léger peut être douloureux en cas d’allodynie."
 claimReviewed: "La fasciathérapie selon Danis Bois soulage les douleurs de la fibromyalgie par un effet propre à son toucher."
 evidenceReason: "Dans la fibromyalgie, les études sur d’autres techniques ne valident pas la méthode Danis Bois."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 29
@@ -31,7 +31,7 @@ Le Conseil national de l’Ordre des masseurs-kinésithérapeutes (CNOMK) a jug�
 
 Créée en France au début des années 1980 par le kinésithérapeute et ostéopathe Danis Bois, la fasciathérapie — couramment désignée comme **Méthode Danis Bois (MDB)**, distincte de la *fasciapulsologie* développée par Christian et Patrice Carini — postule que les fascias (membranes de tissu conjonctif enveloppant muscles et organes) garderaient l'empreinte des traumatismes physiques et des chocs psychologiques. Ces blocages perturberaient un « mouvement interne » rythmique présenté comme le moteur d'autorégulation du corps.
 
-À l'aide d'un toucher lent et léger appelé « point d'appui », complété ensuite par une « gymnastique sensorielle » et un « accordage somato-psychique », le praticien prétend relancer ce mouvement interne et libérer les tensions. La méthode s'est progressivement élargie vers une « somato-psychopédagogie » centrée sur le concept du « Sensible », revendiquant des effets sur les douleurs vertébrales, la fibromyalgie, le stress, les troubles vasculaires ou l'accompagnement en cancérologie.
+À l'aide d'un toucher lent et léger appelé « point d'appui », complété ensuite par une **gymnastique sensorielle** et un « accordage somato-psychique », le praticien prétend relancer ce mouvement interne et libérer les tensions. La méthode s'est progressivement élargie vers une **Somato-PsychoPédagogie (SPP)** centrée sur le concept du « Sensible », revendiquant des effets sur les douleurs vertébrales, la fibromyalgie, le stress, les troubles vasculaires ou l'accompagnement en cancérologie. Ces variantes (SPP et gymnastique sensorielle) partagent la même absence de preuve clinique spécifique et les mêmes limites déontologiques fixées par le CNOMK.
 
 ## Plausibilité biologique et cadre réglementaire
 

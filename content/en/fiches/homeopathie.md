@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
 claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
 evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -35,7 +35,7 @@ German physician Samuel Hahnemann laid out the principles of homeopathy in 1796,
 
 To reduce the toxicity of plant, mineral, or animal extracts, Hahnemann introduced serial hundredfold dilutions (labeled C or CH) or tenfold dilutions (D or DH), punctuated by vigorous shaking called "succussion" or "potentization." According to homeopathic doctrine, higher dilution makes a remedy stronger rather than weaker.
 
-On today's market, products appear as sucrose-and-lactose globules, alcohol drops, or ointments. Advocates promote them for recurrent ENT infections, flu-like illness, allergic rhinitis, functional bowel complaints, anxiety, infant teething, chemotherapy side effects, and even alleged infectious "prevention."
+On today's market, products appear as sucrose-and-lactose globules, alcohol drops, or ointments. Some commercial variants also promote "substance-free" or "informational" homeopathy (such as `HoMShaM®`), which shares the same absence of active molecules, physical plausibility, and clinical proof. Advocates promote them for recurrent ENT infections, flu-like illness, allergic rhinitis, functional bowel complaints, anxiety, infant teething, chemotherapy side effects, and even alleged infectious "prevention."
 
 ## Biological plausibility and regulatory framework
 
@@ -46,6 +46,8 @@ In the late 1980s, proponents put forward the "memory of water" hypothesis to ex
 Regulatory law explains why these preparations still sit on pharmacy shelves. In the European Union, [Directive 2001/83/EC (Article 14)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0083) creates a simplified registration route for homeopathic products carrying no approved therapeutic indication. Manufacturers are exempt from clinical efficacy trials so long as the dilution guarantees safety (no more than 1 part per 10,000 of the mother tincture).
 
 In France, the Haute Autorité de Santé (HAS) reviewed homeopathic medicines in June 2019 and found insufficient clinical benefit to justify public reimbursement. Following French decrees 2019-904 and 2019-905, national health insurance stopped covering them on 1 January 2021.
+
+In Belgium, the Law of 25 November 2025 (`NUMAC 2025009855`, effective 10 January 2026, with a transitional measure under Article 12) repeals the 1999 Colla Law on non-conventional practices ([Justel](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel)). Its **legal status remains contested**: two joined annulment actions (numbers **`8694`** and **`8706`**) are pending before the Belgian Constitutional Court.
 
 ## State of clinical evidence
 
@@ -89,6 +91,7 @@ These isolated findings do not establish a robust clinical effect. Improvement a
 - **Gartlehner G et al. (2022):** *Assessing the magnitude of reporting bias in trials of homeopathy*, *BMJ Evidence-Based Medicine*, DOI [`10.1136/bmjebm-2021-111846`](https://doi.org/10.1136/bmjebm-2021-111846) (PMID `35292534`).
 - **FDA (2022):** [*Homeopathic Drug Products: Guidance for FDA Staff and Industry*](https://www.fda.gov/media/163755/download).
 - **Directive 2001/83/EC:** [Simplified registration of homeopathic products (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0083).
+- **Belgium — Law of 25 November 2025 (`NUMAC 2025009855`):** [Repeal of the 1999 Colla Law, transitional measure Art. 12 (Justel)](https://ejustice.just.fgov.be/eli/loi/2025/11/25/2025009855/justel); joined annulment actions **`8694`** and **`8706`** pending before the Belgian Constitutional Court.
 - **Maddox J, Randi J, Stewart WW (1988):** *"High-dilution" experiments a delusion*, *Nature*, 334(6180):287-291 (`PMID 2455869`, DOI [`10.1038/334287a0`](https://doi.org/10.1038/334287a0); erratum *Nature* 1988;334(6181):368).
 - **Hirst SJ, Hayes NA, Burridge J, Pearce FL, Foreman JC (1993):** *Human basophil degranulation is not triggered by very dilute antiserum against human IgE*, *Nature*, 366(6455):525-527 (`PMID 8255290`, DOI [`10.1038/366525a0`](https://doi.org/10.1038/366525a0)).
 - **Posadzki P, Alotaibi A, Ernst E (2012):** *Adverse effects of homeopathy: a systematic review of published case reports and case series*, *Int J Clin Pract*, 66(12):1178-1188 (`PMID 23163497`, DOI [`10.1111/ijcp.12026`](https://doi.org/10.1111/ijcp.12026)).

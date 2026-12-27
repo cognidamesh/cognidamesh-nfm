@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No rigorous clinical trial backs therapeutic or immune-control claims for the Wim Hof Method. Recent controlled trials show no benefit or no advantage over slow breathing, while hyperventilation near water carries lethal drowning and arrhythmia risks."
 claimReviewed: "The Wim Hof Method and ice baths allow voluntary control of the immune system, reduce chronic inflammation, and treat stress, depression, or autoimmune diseases."
 evidenceReason: "No rigorous clinical trial confirms therapeutic efficacy (recent controlled trials show no benefit or no advantage over slow breathing), while the practice carries severe life-threatening risks including shallow-water blackout, drowning, cold-water shock, and cardiac arrhythmias from autonomic conflict."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 51
@@ -33,7 +33,7 @@ Biological plausibility is hybrid (**P2**): acute effects of cyclic hyperventila
 
 Developed in the Netherlands in the late 2000s around public figure Wim Hof ("The Iceman"), the method combines three elements: rounds of rapid cyclic hyperventilation followed by empty-lung breath holds, intense cold exposure (cold showers, ice baths, open-water swims), and mental focus.
 
-Commercial workshops and online courses claim this combination strengthens immunity, lowers chronic inflammation, relieves rheumatoid arthritis, ankylosing spondylitis, asthma, or depression, "alkalizes the blood," and generates extraordinary internal heat via brown adipose tissue.
+Commercial workshops and online courses claim this combination strengthens immunity, lowers chronic inflammation, relieves rheumatoid arthritis, ankylosing spondylitis, asthma, or depression, "alkalizes the blood," and generates extraordinary internal heat via brown adipose tissue. Similar commercial spin-offs are also marketed as "hot-cold" or "hormesis" methods: extrapolating cellular hormesis hypotheses to unsupervised cold plunges or contrast-therapy protocols neither proves clinical efficacy nor eliminates cardiovascular or syncope risks.
 
 ## Biological plausibility and regulatory framework
 

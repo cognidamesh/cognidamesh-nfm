@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Benefits for back pain are modest and inconsistent. No specific benefit of craniosacral therapy has been established for infant colic. Pediatric safety data remain incomplete."
 claimReviewed: "Osteopathic manipulation provides a clinically meaningful improvement in function over sham treatment for adults with low back pain."
 evidenceReason: "In low back pain, differences in function versus sham are small or uncertain."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 4
@@ -38,7 +38,7 @@ This synthesis separates three tiers of knowledge:
 
 Osteopathy was launched in 1874 in the United States by physician Andrew Taylor Still. Disillusioned with harsh nineteenth-century remedies, Still formulated a vitalist philosophy stating that "structure governs function": mechanical restrictions supposedly blocked blood and fluid circulation, producing disease throughout the body.
 
-During the twentieth century, cranial osteopathy (founded by William Garner Sutherland around a claimed "primary respiratory mechanism" of skull bones) and visceral or fascial branches expanded those claims further. Today, while some practitioners focus solely on uncomplicated mechanical back or joint stiffness, others advertise relief for migraines, acid reflux, recurrent ear infections, infertility, emotional trauma, or infant complaints starting days after birth (see [Perinatal Care and Early Childhood](/en/dossiers/perinatalite-petite-enfance/)).
+During the twentieth century, cranial osteopathy (founded by William Garner Sutherland around a claimed "primary respiratory mechanism" of skull bones) and visceral, fascial, fluidic, or informational offshoots such as the [Poyet method](/en/fiches/methode-poyet/) expanded those claims further. Today, while some practitioners focus solely on uncomplicated mechanical back or joint stiffness, others advertise relief for migraines, acid reflux, recurrent ear infections, infertility, emotional trauma, or infant complaints starting days after birth (see [Perinatal Care and Early Childhood](/en/dossiers/perinatalite-petite-enfance/)).
 
 ## 3. Biological plausibility and regulatory framework
 

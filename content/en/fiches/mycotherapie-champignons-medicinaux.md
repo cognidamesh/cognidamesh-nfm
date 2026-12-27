@@ -1,0 +1,113 @@
+---
+title: "Mycotherapy and Medicinal Mushrooms"
+slug: "mycotherapie-champignons-medicinaux"
+section: "fiches"
+category: "remedes-dilutions-plantes"
+evidenceLevel: "refute-ou-risque-majeur"
+summary: "No proven anticancer benefit as monotherapy and no long-term survival data. Zero EFSA health claims are authorized for shiitake, reishi, or maitake. ANSES (2026) documents hepatic, hematological, and cutaneous adverse events as well as drug-interaction risks."
+claimReviewed: "Extracts of so-called medicinal mushrooms (reishi, shiitake, maitake) boost immunity, prevent or treat cancer, and can be taken safely alongside oncology treatments."
+evidenceReason: "Cochrane review CD007731.pub3 (2016) finds neither standalone anticancer efficacy nor long-term survival data across 5 small Chinese trials at high risk of bias. Zero EFSA health claims are authorized, and ANSES (opinion 2022-AUTO-0158, 2026) documents hepatic, hematological, and cutaneous harms alongside interaction risks with anticoagulants and anticancer agents."
+updated: "2026-12-27"
+readingTime: "10 min read"
+author: "Cognidamesh-NFM"
+order: 76
+license: "CC-BY-SA-4.0"
+---
+
+## At a glance and Cognidamesh-NFM evidence level
+
+Under the Cognidamesh-NFM framework, mycotherapy using food supplements containing shiitake (*Lentinula edodes*), reishi (*Ganoderma lucidum*), or maitake (*Grifola frondosa*) falls overall under **Scientifically refuted or major hazard** when marketed as an anticancer treatment or unsupervised oncology adjunct. This rating reflects three converging findings: the lack of robust clinical evidence for survival or cure, the rejection of all European health claims for these mushrooms, and documented serious adverse events and drug-interaction risks.
+
+In its Cochrane systematic review (`CD007731.pub3`, `PMID 27045603`), **Jin et al. (2016)** conclude that evidence is insufficient to support *Ganoderma lucidum* as first-line cancer treatment and note a complete absence of long-term survival data. In its nutrivigilance opinion dated `1 October 2026` (`2022-AUTO-0158`), the **French Agency for Food, Environmental and Occupational Health & Safety (ANSES)** cannot rule out cutaneous and digestive harms (shiitake), hepatic and hematological harms (reishi), or significant drug interactions, notably with anticoagulants and anticancer therapies.
+
+| Common claim or use | Cognidamesh-NFM evidence level | Factual summary |
+|---|---|---|
+| Culinary consumption of properly cooked edible mushrooms | Outside therapeutic claims | Everyday food use distinct from concentrated extracts; thorough cooking is required for shiitake to avoid flagellate dermatitis (`ANSES 2021-AUTO-0058`, `PMID 35404185`). |
+| "Immunity," "vitality," "blood-sugar," or "adaptogen" supplement claims | No evidence of specific efficacy | **Zero authorized health claims** by EFSA and the European Commission (`EC Reg. 1924/2006`; negative 2011 EFSA opinions `2061`, `2244`, and `2228`). |
+| Anticancer claims, recurrence prevention, or unsupervised oncology use | Scientifically refuted or major hazard | No standalone antitumor efficacy or survival data (`CD007731.pub3`, `PMID 27045603`); disease claims prohibited on foods (`EU Reg. 1169/2011`, Art. 7(3)); interaction risks (CYP450, anticoagulants, anticancer drugs) and loss of chance (`ANSES 2022-AUTO-0158`). |
+
+- **Biological plausibility: hybrid (P2).** These fungi genuinely contain bioactive compounds studied *in vitro* and in animal models (beta-glucans, polysaccharides, triterpenes), yet experimental activity establishes neither clinically meaningful benefit in humans nor safety of concentrated commercial extracts.
+- **Overall risk profile: high.** Documented direct clinical risks (liver injury, aplastic anemia/pancytopenia, dermatitis, CYP450 and warfarin interactions), high risk of loss of chance in oncology, taxonomic confusion on product labels, and lack of harmonized EU regulation for fungal supplements.
+
+> **For information only:** this sheet summarizes scientific evidence and regulatory rules. It does not constitute medical advice or diagnosis. Never take mushroom-based supplements during cancer, anticoagulant, or immunosuppressive therapy without approval from your physician or pharmacist. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [Integrative oncology](/en/dossiers/oncologie-integrative/).
+
+## Origins and therapeutic claims
+
+Shiitake (*Lentinula edodes*), reishi or *lingzhi* (*Ganoderma lucidum*), and maitake (*Grifola frondosa*) are mushrooms native to East Asia, used both as food and in certain [Traditional Chinese Medicine](/en/fiches/medecine-traditionnelle-chinoise/) practices. In Europe, they are now widely marketed as powders, capsules, ampoules, hydro-alcoholic extracts, enriched coffees, or multi-species blends.
+
+In "mycotherapy" marketing and at some [integrative medicine](/en/fiches/medecine-integrative/) events, these products are pitched as "adaptogens" said to "boost natural defenses," "regulate blood sugar," ease chronic fatigue, or support chemotherapy and radiotherapy. As with related offers in [micronutrition](/en/fiches/micronutrition-nutritherapie/) and [unsubstantiated phytotherapy](/en/fiches/phytotherapie-herboristerie/), their commercial appeal relies on stretching preclinical laboratory findings into clinical promises for patients.
+
+## Biological plausibility and regulatory framework
+
+### From *in vitro* beta-glucans to the clinical gap (P2)
+
+Polysaccharides—especially beta-glucans—and triterpenes (such as ganoderic acids in reishi) interact *in vitro* with innate immune receptors (CR-3, dectin-1, TLR-2) and exhibit cytotoxicity in certain animal or human cell lines. This partial mechanistic plausibility (**P2**) does not establish real-world oral bioavailability in humans, dosing consistency across extraction methods, or clinical benefit on survival, recurrence, or quality of life.
+
+**ANSES (`2022-AUTO-0158`, October 2026)** further highlights a major characterization flaw: while shiitake refers to a single unambiguous species (`Lentinula edodes (Berk.) Pegler`), the common names "reishi" (*lingzhi*) and "maitake," along with truncated scientific labels, encompass **at least six distinct species** within *Ganoderma* (over `300` described species) and **three species** associated with maitake. The agency also stresses contamination risks from trace metal elements and microorganisms during cultivation or storage, and recommends genetic sequencing and full chemical characterization of extracts.
+
+### French and European regulatory framework
+
+- **Zero authorized EFSA health claims (`Regulation (EC) No 1924/2006`):** in 2011, the European Food Safety Authority (EFSA) issued unfavorable opinions for claims that shiitake and maitake "help maintain natural immune defenses" (IDs `3774` and `2064`, insufficiently defined), that maitake "helps control blood glucose" (ID `2556`, insufficiently characterized), and that reishi "stimulates the body in exhaustion" (ID `4407`, insufficiently defined). Accordingly, the European Commission authorized none of these claims.
+- **Ban on therapeutic claims (`Regulation (EU) No 1169/2011`, Art. 7(3)):** labeling and advertising for foods or food supplements may not attribute to them properties of preventing, treating, or curing a human disease.
+- **Novel Food status (`Regulation (EU) 2015/2283` and Implementing Regulation `2017/2470`):** fruiting bodies of shiitake, reishi, and maitake are conventional foods, whereas **dehydrated mycelium powder** is an unauthorized novel food. Only one specific shiitake mycelial extract has been authorized in selected foods and supplements.
+- **Exclusion from the French positive list:** following the 2008 Afssa opinion (`2007-SA-0231`), the French Order of 24 June 2014 (printed with a typographical slip as "2024" on p. 8 and correctly dated "24 June 2014" on p. 32 of the ANSES opinion) excludes mushrooms from the positive list of plants authorized in food supplements. At EU level (`Directive 2002/46/EC`), there is no harmonized list governing mushrooms in food supplements.
+
+## State of clinical evidence
+
+The main independent systematic evaluation of reishi in oncology is Cochrane review `CD007731.pub3`, published on `5 April 2016` by **Jin, Ruiz Beguerie, Sze, and Chan** (`PMID 27045603`, `DOI 10.1002/14651858.CD007731.pub3`, `PMC6353236`), overseen by the independent *Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group* (PubMed conflict-of-interest statement: no author involved in clinical trials or holding direct financial interest; Crossref record clean, with no retraction or erratum). The review includes `5` small randomized controlled trials enrolling `373` patients recruited exclusively in China (`4` published solely in Chinese and `1` in English, `Gao 2003b`), with no GRADE certainty rating and zero long-term survival data. In the monotherapy trial (`Gao 2003b`), zero complete or partial tumor responses occurred in either the *G. lucidum* or placebo arm. For tumor response alongside chemotherapy or radiotherapy in lung cancer (`2` pooled trials: `Yan 1998` and `Zhang 2000`), the *Effects of interventions* section explicitly reports a **statistically non-significant** result (`RR 1.50; 95% CI 0.90 to 2.51; P = 0.12`), whereas the main abstract prints `P = 0.02`; the plain language summary retains `1.27`, and the practice implications cite `1.25`. This internal inconsistency represents an editorial discrepancy with plausible non-fraudulent technical causes, including partial carry-over from the prior `.pub2` version (2012, `PMID 22696372`), intermediate rounding, or display differences between statistical models in RevMan.
+
+The remaining endpoints in `CD007731.pub3` show substantial methodological limitations noted by the authors themselves:
+
+- **Trial quality and high risk of bias:** none of the trials adequately described random sequence generation or allocation concealment. In `Zhang 2000`, subjects were assigned by enrollment order (high risk of selection bias). In `He 1997` (`160` enrolled), group sizes were heavily imbalanced (`100` versus `60`), only `10` patients appeared in the hematological analysis without explanation, and several pre-stated outcomes were omitted from the results. Three of five trials were open-label, exposing the subjective Karnofsky quality-of-life score to detection bias.
+- **Surrogate immune markers and heterogeneity:** NK-cell activity was statistically non-significant with extreme heterogeneity (`SMD 0.45; 95% CI -1.60 to 2.50; P = 0.67; I² = 94%`, opposite directions of effect between `Gao 2003b` and `Zhang 2000`). Leukocyte count rested on a single trial (`Yan 1998`, `MD 1.52; 95% CI 0.59 to 2.45; P = 0.12`) (a second internal editorial discrepancy: a 95% CI excluding zero corresponds to a two-sided recalculated `P = 0.0014`, plausibly due to a typographical carry-over from `Analysis 1.1`, standard-deviation imputation rounding, or a RevMan export mismatch). Reported mean increases in `CD3` (`+3.91%`), `CD4` (`+3.05%`), `CD8` (`+2.02%`), and the `CD4/CD8` ratio (`+0.12`) come from small heterogeneous trials whose direction reversed in `Zhang 2000`.
+- **Quality of life (Karnofsky score):** the dichotomous pooling of `3` mostly open-label trials (`Gao 2003b`, `He 1997`, `Yan 1998`) suggested more patients improved (`RR 2.51; 95% CI 1.86 to 3.40; P < 0.01`), whereas continuous data from `Zhang 2000` were non-significant (`MD 12.70; 95% CI -4.72 to 30.12; P = 0.15`).
+- **No update since 2016 and French oncology guidance:** although the review planned biennial updates, no newer version has been published as of consultation. In France, the **INCa / NACRe Network (2020)** collective report advises against dietary supplements during and after cancer treatment outside biologically confirmed deficiency and specialist supervision (see also `Lam et al. 2022`, `PMID 35716539`, and `Duan et al. 2025`, `PMID 40624553`).
+
+### Epistemic bearings
+
+- **Established facts:** zero EFSA health claims are authorized for shiitake, reishi, or maitake; dehydrated mycelium powder is an unauthorized EU Novel Food; Cochrane review `CD007731.pub3` finds neither standalone anticancer efficacy nor long-term survival data; ANSES (`2022-AUTO-0158`) documents nutrivigilance cases, hepatic and hematological toxicity reports, and drug-interaction risks.
+- **Inferences:** discrepancies between the abstract (`P = 0.02`), plain language summary (`1.27`), practice implications (`1.25`), and body text (`P = 0.12`) of `CD007731.pub3` make any standalone citation of its abstract unsafe for promoting reishi as an oncology adjunct.
+- **What remains unknown:** long-term effects of standardized fungal extracts on overall survival, true population-level incidence of harms given underreporting, and *in vivo* genotoxicity of reishi (deemed insufficiently documented by ANSES).
+
+## Documented risks, loss of chance, and vigilance
+
+In its opinion of `1 October 2026` (`2022-AUTO-0158`, `66` publications retained after systematic review), **ANSES** reports `38` adverse-event notifications received by the French nutrivigilance system between 2009 and `1 October 2024`, including `19` cases rated at least possibly imputable (several supplements combining multiple species): `11` involved shiitake (`6` likely, `5` possible: `6` cutaneous including `1` flagellate dermatitis after shiitake alone, `3` hepatic with hepatotoxic co-exposures such as reishi or red yeast rice, and `2` other), `10` involved reishi (`3` likely, `7` possible: `4` hepatic including `2` with known hepatotoxic co-medications—tacrolimus and acetaminophen—`4` cutaneous with shiitake co-exposure, and `2` other), and `6` involved maitake (`2` likely, `4` possible, including `1` single-ingredient case of diarrhea with hypereosinophilia and `5` with co-exposures). An additional `11` cases were recorded by French Poison Control Centers between 2010 and November 2022 (dermato-allergic, hepatic, and digestive effects), plus `3` spontaneous Swedish reports (bleeding on warfarin with *G. lucidum* coffee, hyponatremia after a multi-mushroom blend, and thrombophlebitis with elevated transaminases in a `70`-year-old man with prostate cancer).
+
+1. **Hepatic and hematological harms (reishi):** four published case reports describe idiosyncratic acute liver injury occurring from `2` days to `1` year after intake (including `Guedikian et al. 2023`, `PMID 37885515`, involving co-ingestion of 2–3 × 750 mL bottles of vodka over 3 days with baseline fatty liver disease), with two patients having previously taken traditional decoctions uneventfully before switching to commercial supplements. One published report also documents simultaneous acquired aplastic anemia / pancytopenia in a couple (`Choi et al. 2013`, `PMID 23474974`), consistent with a toxic mechanism. ANSES further considers reishi genotoxicity data insufficient to draw conclusions.
+2. **Flagellate dermatitis and allergic reactions (shiitake):** eating raw or undercooked shiitake accounts for roughly a hundred published cases of flagellate dermatitis (linear pruritic eruption), documented in France by `Hérault et al. (2010, PMID 20417363)`, the Poison Control Center study `ANSES 2021-AUTO-0058`, and `Boels et al. (2022, PMID 35404185)`. A similar reaction was reported to French nutrivigilance after taking a single-ingredient shiitake supplement.
+3. **Drug interactions (CYP450, coagulation, oncology):** in human liver microsomes or animal studies, reishi extracts inhibit multiple cytochrome P450 enzymes (`CYP3A4`, `CYP2D6`, `CYP2E1`, `CYP1A2`, `CYP2C9`, `CYP2C19`), including in the presence of anticancer agents (gefitinib, lapatinib, sorafenib). Warfarin interaction reports exist for both maitake (INR elevation, `Hanselin et al. 2010`, `PMID 20040699`) and reishi (INR reduction, plus antiplatelet inhibition above `3,000 mg/day`). **ANSES cannot rule out drug interactions between maitake and anticoagulants, or between reishi and anticoagulants, antiplatelet agents, hypoglycemic or lipid-lowering drugs, immunosuppressants, and anticancer therapies**.
+4. **Contraindicated groups and loss of chance:** due to missing safety data, food supplements containing shiitake, reishi, or maitake are **advised against for pregnant or breastfeeding women, children, and adolescents** (see the [Perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/) dossier). In oncology, presenting these extracts as alternatives to validated therapy risks serious treatment delay or abandonment.
+
+Red flags:
+
+- claims that reishi, shiitake, or maitake extracts "treat cancer," "replace chemotherapy," or "officially boost immunity";
+- labels omitting the full botanical name, plant/fungus part (fruiting body versus mycelium powder), or standardized assay;
+- advice to take these supplements during pregnancy, breastfeeding, or anticoagulant, immunosuppressive, or anticancer therapy without physician approval.
+
+## Sources and further reading
+
+### Evidence reviews, studies and official documents
+
+- **ANSES (1 October 2026).** [*Opinion on the assessment of adverse effects linked to food supplements containing shiitake, reishi, and maitake mushrooms* (Request No. 2022-AUTO-0158, official PDF in French, 72 pp.)](https://www.anses.fr/system/files/NUT-2022-AUTO-0158.pdf).
+- **ANSES (April 2021).** [*Shiitake mushroom poisonings: study of French Poison Control Center cases from 1 January 2014 to 31 December 2019* (Request No. 2021-AUTO-0058, in French)](https://hal.archives-ouvertes.fr/anses-03890767).
+- **Jin X, Ruiz Beguerie J, Sze DM, Chan GC (2016).** *Ganoderma lucidum (Reishi mushroom) for cancer treatment*. *Cochrane Database Syst Rev* 2016;(4):`CD007731.pub3`. PMID: `27045603`. DOI: [`10.1002/14651858.CD007731.pub3`](https://doi.org/10.1002/14651858.CD007731.pub3). `PMC6353236`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27045603/).
+- **INCa & NACRe Network (September 2020).** [*Impact of nutritional factors during and after cancer — Report* (official PDF in French)](https://www.cancer.fr/content/download/4795/file/RappNut2020_112p_web.pdf?version=8) and [NACRe Network summary](https://www.reseaunacre.eu/le-reseau-nacre/publications/rapport-inca-impact-facteurs-nutritionnels-pendant-apres-cancer-2020).
+- **EFSA (2011).** Unfavorable scientific opinions on health claims (Art. 13(1), EC Reg. No 1924/2006): [*shiitake and maitake — immune function* (`ID 3774, 2064`)](https://www.efsa.europa.eu/en/efsajournal/pub/2061), [*maitake — blood glucose* (`ID 2556`)](https://www.efsa.europa.eu/en/efsajournal/pub/2244), and [*reishi — exhaustion* (`ID 4407`)](https://www.efsa.europa.eu/en/efsajournal/pub/2228).
+- **European Union.** [*Regulation (EC) No 1924/2006 on nutrition and health claims made on foods*](https://eur-lex.europa.eu/eli/reg/2006/1924/2014-12-13/eng).
+- **European Union.** [*Regulation (EU) No 1169/2011 on the provision of food information to consumers (Art. 7(3))*](https://eur-lex.europa.eu/eli/reg/2011/1169/oj).
+- **European Commission.** [*Commission Implementing Regulation (EU) 2017/2470 establishing the Union list of novel foods*](https://eur-lex.europa.eu/eli/reg_impl/2017/2470/oj).
+- **Boels D, Greillet C, Langrand J et al. (2022).** *Shiitake dermatitis: experience of the Poison Control Centre Network in France from 2014 to 2019*. *Clin Toxicol (Phila)* 60(8):954–959. PMID: `35404185`. DOI: [`10.1080/15563650.2022.2059496`](https://doi.org/10.1080/15563650.2022.2059496). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35404185/).
+- **Choi MJ, Kim DY, Kim JS, Kim H, Cho SB (2013).** *Acute vesiculobullous hand dermatitis and anagen effluvium in Ganoderma lucidum-induced aplastic crisis*. *Ann Hematol* 92(10):1417–1419. PMID: `23474974`. DOI: [`10.1007/s00277-013-1723-3`](https://doi.org/10.1007/s00277-013-1723-3). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23474974/).
+- **Guedikian R, Kim B, Singh G, Alexander R (2023).** *Ganoderma lingzhi (Reishi Mushroom)-Induced Acute Liver Injury in the Setting of Alcohol Use: A Case Report and Review of the Literature*. *Cureus* 15(9):e45953. PMID: `37885515`. DOI: [`10.7759/cureus.45953`](https://doi.org/10.7759/cureus.45953). `PMC10599861`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37885515/).
+- **Hanselin MR, Vande Griend JP, Linnebur SA (2010).** *INR elevation with maitake extract in combination with warfarin*. *Ann Pharmacother* 44(1):223–224. PMID: `20040699`. DOI: [`10.1345/aph.1M510`](https://doi.org/10.1345/aph.1M510). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20040699/).
+- **Hérault M, Waton J, Bursztejn AC, Schmutz JL, Barbaud A (2010).** *La shiitake dermatitis (dermatose toxique au lentin) est arrivée en France*. *Ann Dermatol Venereol* 137(4):290–293. PMID: `20417363`. DOI: [`10.1016/j.annder.2010.02.007`](https://doi.org/10.1016/j.annder.2010.02.007). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20417363/).
+- **Lam CS, Koon HK, Ma CT et al. (2022).** *Real-world data on herb-drug interactions in oncology: A scoping review of pharmacoepidemiological studies*. *Phytomedicine* 103:154247. PMID: `35716539`. DOI: [`10.1016/j.phymed.2022.154247`](https://doi.org/10.1016/j.phymed.2022.154247). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35716539/).
+- **Duan X, Fan X, Jiang H et al. (2025).** *Herb-drug interactions in oncology: pharmacodynamic/pharmacokinetic mechanisms and risk prediction*. *Chin Med* 20(1):107. PMID: `40624553`. DOI: [`10.1186/s13020-025-01156-4`](https://doi.org/10.1186/s13020-025-01156-4). `PMC12232703`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40624553/).
+
+### Further reading and science communication
+
+*These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
+
+- **VIDAL** · FR — [Shiitake, maitake, reishi: food supplement sheet (in French)](https://www.vidal.fr/parapharmacie/complements-alimentaires/shiitake-maitake-reishi.html) (consumer overview of uses, evidence limits, and precautions).
+- **Jonathan Jarry, McGill OSS** · EN — [The Problems with Adaptogens](https://www.mcgill.ca/oss/article/covid-19-critical-thinking/problems-adaptogens) (9 June 2022; critical review of "adaptogen" claims including reishi).
+- **Joe Schwarcz, McGill OSS** · EN — [Should We Be Eating More Mushrooms? Maybe.](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/should-we-be-eating-more-mushrooms-maybe) (7 June 2023; distinguishing culinary mushroom intake from extrapolated health claims).

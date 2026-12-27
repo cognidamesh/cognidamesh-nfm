@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No healing fluid or biofield is detectable under blinded conditions, and controlled studies show no objective improvement in pain, burns, or radiation dermatitis. Documented risks include delayed care, illegal practice, and abuse."
 claimReviewed: "Magnetic healers and fire-cutters transmit a fluid or biofield energy that objectively heals burns, radiation dermatitis, and chronic diseases, including at a distance."
 evidenceReason: "No biofield is detectable under blinded conditions, and controlled studies show no objective improvement in clinical toxicities or analgesic use, alongside risks of delayed care and abuse."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 42
@@ -77,7 +77,7 @@ No active, independent *Cochrane Database of Systematic Reviews* (CDSR) review s
 
 ## Documented risks, loss of chance, and vigilance
 
-When fire-cutters assist patients alongside standard radiotherapy without charging fees or discouraging medical care, physical risks stay low. Harm escalates sharply once practitioners replace conventional treatment or establish psychological control.
+When fire-cutters assist patients alongside standard radiotherapy without charging fees or discouraging medical care, physical risks stay low (to distinguish validated oncology supportive care from unproven practices, see [Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices](/en/dossiers/oncologie-integrative/)). Harm escalates sharply once practitioners replace conventional treatment or establish psychological control.
 
 - **Treatment substitution and critical delays:** a French survey by **Herbreteau et al. (2023)** (`PMID 36653226`) of `67` traditional healers analyzed out of `148` contacted found that `68.2%` identified as magnetic healers, `95.5%` laid hands on patients to transmit energy, and `10.9%` believed their practice was more effective than conventional medicine. For severe pediatric burns, a hospital cohort by **Gallaher et al. (2020)** (`PMID 32631652`, `1,689` children) illustrates the clinical hazard of prior traditional healer care before hospital admission, showing delayed arrival and increased mortality (`OR = 1.91`, 95% CI `1.09–3.33`).
 - **Under-reporting of harms:** in **Pontes-Gomes and Reis-Pina (2026)** (`PMID 42108752`), only one of nine included studies monitored adverse events, recording one serious adverse event potentially related to the intervention.

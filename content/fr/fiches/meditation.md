@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La MBCT est une option chez certains adultes à risque élevé de rechute dépressive. Pour l’anxiété, les résultats varient selon le programme et le comparateur. Des effets indésirables sont documentés."
 claimReviewed: "Un programme clinique de thérapie cognitive basée sur la pleine conscience peut prévenir les rechutes dépressives chez certains adultes."
 evidenceReason: "La MBCT est une option documentée pour prévenir les rechutes dépressives face aux soins usuels, sans supériorité établie sur les contrôles psychologiques actifs."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 21
@@ -48,7 +48,7 @@ Parallèlement au secteur hospitalier, un marché mondial d'applications mobiles
 
 - **Composante psychocognitive compatible (`P3`) :** dans la MBCT, entraîner l'attention à repérer les pensées automatiques négatives et à s'en décentrer rejoint des mécanismes reconnus des TCC de troisième vague. Cependant, les essais de démantèlement (Williams et al., 2014 ; Shallcross et al., 2015, 2018) n’établissent pas de bénéfice propre à la méditation face à une intervention psychologique active sans méditation.
 - **Allégations neuro-biologiques non répliquées (`P1`) :** l'idée que huit semaines de MBSR augmenteraient durablement le volume de matière grise reposait sur de petites études anciennes. Or les deux essais randomisés contrôlés combinés de **Kral et al. (2022, *Science Advances*, `N = 218`)** comparant huit semaines de MBSR à un contrôle actif validé (HEP) et à une liste d'attente n'ont observé **aucune modification structurale du cerveau** (ni volume, ni densité de matière grise, ni épaisseur corticale). Sur dix-huit mois chez les seniors dans l'essai européen **Age-Well (`NCT02977819`, `N = 137`)**, **Chételat et al. (2022, *JAMA Neurology*)** ne relèvent aucune différence significative de volume (`p = 0,36` pour le cortex cingulaire antérieur ; `p = 0,58` pour l'insula) ni de perfusion (`p = 0,06` ; `p = 0,09`), et **Kaliman et al. (2025)** ne trouvent aucun effet principal sur la longueur des télomères.
-- **Variantes ésotériques (`P0`) :** les discours promettant des « ondes cérébrales de guérison », une « méditation quantique » ou des « champs de conscience unifiés » contredisent les connaissances établies en physique et en neurobiologie.
+- **Variantes ésotériques et glissements cellulaires (`P0`) :** les discours promettant des « ondes cérébrales de guérison », une « méditation quantique », des « champs de conscience unifiés », ou encore des « méditations de régénérescence » censées activer ou réparer les **mitochondries**, contredisent les connaissances établies en physique et en biologie cellulaire et se distinguent nettement des programmes cliniques standardisés (MBSR/MBCT).
 
 ### Cadre réglementaire et note ministérielle sur l’école en France (2026)
 

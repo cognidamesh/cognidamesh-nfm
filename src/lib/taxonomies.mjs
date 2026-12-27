@@ -95,6 +95,24 @@ export const DOSSIER_KEYWORDS = {
     'Weleda',
     'Wala',
   ],
+  'oncologie-integrative': [
+    'oncologie intégrative',
+    'integrative oncology',
+    'soins de support',
+    'supportive care',
+    'ASCO',
+    'SIO',
+    'INCa',
+    'MASCC',
+  ],
+  'sante-integrative-entreprise-qvct': [
+    'QVCT',
+    'santé au travail',
+    'workplace wellbeing',
+    'risques psychosociaux',
+    'burnout',
+    'INRS',
+  ],
 };
 
 export function slugifyHeading(text) {

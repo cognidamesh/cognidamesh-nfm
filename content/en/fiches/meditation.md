@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "MBCT is an option for some adults at high risk of depressive relapse. Anxiety outcomes vary by program and comparator. Adverse effects have been documented."
 claimReviewed: "A clinical mindfulness-based cognitive therapy program can prevent depressive relapse in some adults."
 evidenceReason: "MBCT is a documented option to prevent depressive relapse versus usual care, with no established superiority over active psychological controls."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 21
@@ -48,7 +48,7 @@ Across the field as a whole, meditation receives a **`P2` (hybrid plausibility)*
 
 - **Compatible cognitive-behavioral component (`P3`):** in MBCT, training attention to spot automatic negative thoughts and disengage from rumination aligns with third-wave CBT models. Yet dismantling trials (Williams et al., 2014; Shallcross et al., 2015, 2018) have not established a specific benefit of meditation over an active psychological intervention without meditation.
 - **Unreplicated neurobiological claims (`P1`):** claims that eight weeks of MBSR durably grow gray matter stemmed from small early studies. By contrast, two combined randomized controlled trials by **Kral et al. (2022, *Science Advances*, `N = 218`)** comparing eight weeks of MBSR against a validated active control (HEP) and a waitlist found **no structural brain changes** in global or regional gray-matter volume, density, or cortical thickness. Over eighteen months in older adults in the European **Age-Well trial (`NCT02977819`, `N = 137`)**, **Chételat et al. (2022, *JAMA Neurology*)** found no significant difference in volume (`p = 0.36` for the anterior cingulate cortex; `p = 0.58` for the insula) or perfusion (`p = 0.06`; `p = 0.09`), and **Kaliman et al. (2025)** observed no main effect on telomere length.
-- **Esoteric variants (`P0`):** promises involving "healing brainwaves," "quantum meditation," or "unified consciousness fields" conflict directly with established physics and neurobiology.
+- **Esoteric variants and cellular-biology drifts (`P0`):** promises involving "healing brainwaves," "quantum meditation," "unified consciousness fields," or "regeneration meditations" purported to activate or repair **mitochondria** conflict directly with established physics and cell biology and differ sharply from standardized clinical programs (MBSR/MBCT).
 
 ### Regulatory framework and French guidance for schools (2026)
 
