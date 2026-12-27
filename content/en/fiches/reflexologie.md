@@ -116,7 +116,7 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Kathleen Couillard, Agence Science-Presse** · FR — [Why compare with massage? Active comparisons are lacking in oncology](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2025/01/15/demontre-efficacite-reflexologie-non).
 - **Jonathan Jarry, McGill** · EN — [What a control massage lets us test](https://www.mcgill.ca/oss/article/health-pseudoscience/reflexology-research-doesnt-put-its-best-foot-forward).
 - **Stephen Barrett, *Quackwatch*** · EN — [Reflexology: A Close Look](https://quackwatch.org/related/reflex/) (revised 28 March 2015; overview of zone-therapy claims, diagnostic chart studies, and the 2011 systematic review by Ernst et al.).
 - **Cancer Research UK** · EN — [Reflexology](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/reflexology) (last reviewed 17 June 2022; patient-facing summary stating that reflexology cannot prevent or cure disease and noting mixed, small-scale symptom trials).
+- **Kathleen Couillard, Agence Science-Presse** · FR — [Why compare with massage? Active comparisons are lacking in oncology](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2025/01/15/demontre-efficacite-reflexologie-non).

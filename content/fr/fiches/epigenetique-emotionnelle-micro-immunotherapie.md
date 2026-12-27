@@ -89,4 +89,14 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Des repères connexes figurent sur les fiches [Homéopathie](/fr/fiches/homeopathie/), [Décodage biologique](/fr/fiches/decodage-biologique/) et [Médecine quantique](/fr/fiches/medecine-quantique/).
+- **David Gorski, Science-Based Medicine** · EN — [Epigenetics: It doesn’t mean what quacks think it means](https://sciencebasedmedicine.org/epigenetics-it-doesnt-mean-what-quacks-think-it-means/) (2013-02-04 ; Explique la biologie réelle de l'épigénétique et montre comment les discours alternatifs la détournent pour justifier des thérapies non fondées (ne traite pas de BI(G)MED en particulier)).
+- **Clay Jones, Science-Based Medicine** · EN — [Separating Fact from Fiction: The “Magic” of Epigenetics?](https://sciencebasedmedicine.org/separating-fact-from-fiction-epigenetics/) (2015-05-08 ; Analyse la façon dont le mot « épigénétique » est employé comme argument marketing pour des approches implausibles mêlant stress, énergie et dilutions).
+- **Jeffrey Craig, The Conversation** · EN — [Epigenetics: phenomenon or quackery?](https://theconversation.com/epigenetics-phenomenon-or-quackery-44961) (2015-07-24 ; Mise au point d'un généticien distinguant l'épigénétique scientifique (interactions gènes-environnement) des promesses exagérées du bien-être et de l'héritage émotionnel).
+
+Des repères connexes figurent sur les fiches [Homéopathie](/fr/fiches/homeopathie/), [Décodage biologique](/fr/fiches/decodage-biologique/) et [Médecine quantique](/fr/fiches/medecine-quantique/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Direct-to-Consumer 2: Epigenetic Boogaloo](https://www.mcgill.ca/oss/article/pseudoscience-general-science/direct-consumer-2-epigenetic-boogaloo) (2020-08-13 ; Décryptage critique des kits et promesses commerciales grand public prétendant mesurer ou « inverser » l'âge biologique via l'épigénétique).

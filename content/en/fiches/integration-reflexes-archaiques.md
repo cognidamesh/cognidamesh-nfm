@@ -87,4 +87,14 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet been retained after editorial review for this sheet. For related context on early childhood, educational kinesiology, and clinical evaluation, see [Applied and Educational Kinesiology (Brain Gym)](/en/fiches/kinesiologie/), the [Perinatal health and early childhood dossier](/en/dossiers/perinatalite-petite-enfance/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+- **Harriet Hall, Science-Based Medicine** · EN — [Reflex Integration Therapy](https://sciencebasedmedicine.org/reflex-integration-therapy/) (2018-05-15; Direct skeptical review of primitive-reflex integration programs promoted for autism, ADHD, and neurological conditions without robust clinical testing).
+- **Katherine A. Johnson, Catherine L. McHugh & Thomas Zane, ASAT** · EN — [Is There Science Behind That? Brain Balance](https://asatonline.org/for-parents/becoming-a-savvy-consumer/is-there-science-behind-that-brain-balance/) (2021-07-25; Consumer-facing evidence review of a closely related commercial sensorimotor program marketed for neurodevelopmental disorders (updated 2022-12-31)).
+
+For related context on early childhood, educational kinesiology, and clinical evaluation, see [Applied and Educational Kinesiology (Brain Gym)](/en/fiches/kinesiologie/), the [Perinatal health and early childhood dossier](/en/dossiers/perinatalite-petite-enfance/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Brain Balance](https://sciencebasedmedicine.org/brain-balance/) (2010-09-14; Critical appraisal of a commercial sensorimotor program claiming to address dyslexia, ADHD, and autism (closely related context)).
+- **Matt Wall, The Conversation** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (2014-08-26; Examines how neuroscience jargon and neuromyths are leveraged to lend unwarranted credibility to unproven educational and wellness programs).

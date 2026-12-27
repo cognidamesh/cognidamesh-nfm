@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "Hypnosis can reduce pain and anxiety around medical procedures. A reduction in sedative doses remains uncertain. Pain relief in irritable bowel syndrome is modest."
 claimReviewed: "Hypnosis alongside anesthesia reduces pain during some procedures."
 evidenceReason: "There is evidence of pain relief during selected procedures as an adjunct to anesthesia."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 20
@@ -119,7 +119,10 @@ Before consulting any practitioner outside a hospital, check whether they hold a
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Frédérique Robin, AFIS** · FR — [Suggestion and false memories](https://www.afis.org/Hypnose-et-faux-souvenirs).
 - **Simone Peters, *The Conversation*** · EN — [Hypnotherapy: panacea or placebo?](https://theconversation.com/hypnotherapy-panacea-or-placebo-8674) (21 November 2012, archival explainer; distinguishes stage myths from clinical hypnotherapy, outlining targeted evidence in pain and irritable bowel syndrome alongside costs and qualification requirements).
 - **Cancer Research UK** · EN — [Hypnotherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/hypnotherapy) (last reviewed 3 October 2022; patient-facing summary reviewing small studies on procedural pain and anxiety and flagging contraindications including psychosis, personality disorders, and epilepsy).
+- **Steven Novella, Science-Based Medicine** · EN — [Hypnotherapy For Pain and Other Conditions](https://sciencebasedmedicine.org/hypnotherapy-for-pain-and-other-conditions/) (2012-04-25; Nuanced appraisal highlighting operational-definition challenges in hypnosis research and mixed evidence for managing subjective pain).
+- **Harriet Hall, Skeptical Inquirer** · EN — [Hypnosis Revisited](https://skepticalinquirer.org/2021/03/hypnosis-revisited/) (2021-03-03; Accessible overview from mesmerism to modern hypnosis, separating realistic suggestion effects from myths such as past-life regression or memory recovery).
+- **Cleveland Clinic** · EN — [Hypnosis](https://my.clevelandclinic.org/health/treatments/22676-hypnosis) (2022-04-11; Patient resource framing clinical hypnosis as a potential complementary aid for select symptoms, noting limits and practitioner safeguards (updated 2025-09-30)).
+- **Frédérique Robin, AFIS** · FR — [Suggestion and false memories](https://www.afis.org/Hypnose-et-faux-souvenirs).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/hypnotherapie/).

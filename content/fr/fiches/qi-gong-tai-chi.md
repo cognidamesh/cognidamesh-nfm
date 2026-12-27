@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pratiqué comme activité physique adaptée d'équilibre, le Tai-Chi réduit les chutes chez les personnes âgées à domicile sans surpasser d'autres exercices adaptés. Les allégations liées au Qi, au cancer ou au cœur restent faibles, biaisées ou infondées."
 claimReviewed: "Le Qi Gong et le Tai-Chi-Chuan agissent en rééquilibrant l'énergie vitale (Qi) et offrent une efficacité thérapeutique supérieure à une activité physique adaptée conventionnelle."
 evidenceReason: "Comme activité physique adaptée d'équilibre, le Tai-Chi réduit le risque de chutes chez les seniors (haute certitude sur le nombre de chuteurs), sans supériorité établie sur d'autres exercices adaptés ni validation du Qi ; les preuves sur le Qi Gong, la prévention cardiovasculaire ou le cancer restent faibles, biaisées ou absentes."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 50
@@ -117,6 +117,8 @@ Signaux d'alerte :
 - **AFIS** · FR — [Les académiciens baissent les bras](https://www.afis.org/Les-academiciens-baissent-les-bras) (analyse critique du rapport de l'Académie de médecine de 2013 sur les thérapies complémentaires).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (repères synthétiques sur la distinction entre activité physique et théories énergétiques).
 - **Samuel Nyman, *The Conversation*** · EN — [Tai chi health benefits? What the research says](https://theconversation.com/tai-chi-health-benefits-what-the-research-says-130630) (14 février 2020 ; synthèse accessible sur les bénéfices potentiels d'équilibre, soulignant que la supériorité sur d'autres activités physiques adaptées n'est pas établie).
+- **Stephen Barrett, Quackwatch** · EN — [Be Wary of Acupuncture, Qigong, and “Chinese Medicine”](https://quackwatch.org/related/acu/) (2022-12-06 ; Synthèse critique rappelant que la notion de « qi » ou d'énergie vitale circulant dans des méridiens ne repose sur aucune base physiologique établie (révisée 2024-10-01)).
+- **Joe Nickell, Skeptical Inquirer** · EN — [Claims of Chi: Besting a Tai Chi Master](https://skepticalinquirer.org/2017/01/claims-of-chi-besting-a-tai-chi-master/) (2017-01-01 ; Enquête de terrain examinant de manière critique les démonstrations de projection ou de maîtrise d'une force « chi » dans le Tai-Chi (numéro janv./févr. 2017)).
 
 #### Contexte et témoignages
 
@@ -126,3 +128,7 @@ Ces documents explorent les croyances autour de l'énergie et du sport. Ils ne r
 
 - **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (analyse de la porosité entre préparation physique et pseudo-sciences).
 - **Méta de Choc** · FR — [Les énergies vibratoires](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (contextualisation des discours vitalistes contemporains).
+
+**Archives et débats**
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Energy That Wasn’t There](https://www.mcgill.ca/oss/article/pseudoscience/energy-wasnt-there) (2019-10-31 ; Clarifie la différence entre l'énergie au sens physique et les « énergies vitales » invoquées par les pratiques traditionnelles ou alternatives).

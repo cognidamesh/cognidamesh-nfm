@@ -119,3 +119,12 @@ Points de vigilance :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Nelly Darbois, CORTECS** · FR — [Échange critique sur la méthode Danis Bois (2015)](https://cortecs.org/superieur/linsubmersible-canard-de-bain-la-fasciatherapie-methode-danis-bois/).
+- **Lewis Ingram, The Conversation** · EN — [What is ‘fascia release’ and do I need to do it? A physiotherapy expert unpacks the evidence](https://theconversation.com/what-is-fascia-release-and-do-i-need-to-do-it-a-physiotherapy-expert-unpacks-the-evidence-292606) (2026-11-20 ; Un kinésithérapeute décrypte les allégations populaires de « libération des fascias » et l'écart entre discours bien-être et données empiriques sur le relâchement myofascial).
+- **Paul Ingraham, PainScience** · EN — [Fascia Science Review](https://www.painscience.com/articles/does-fascia-matter.php) (2012-07-25 ; Synthèse critique très documentée (mise à jour 2026-12-19) évaluant si le fascia peut réellement être « déformé » ou « relâché » mécaniquement par le massage manuel).
+- **Cleveland Clinic** · EN — [Myofascial Release Therapy](https://my.clevelandclinic.org/health/treatments/24011-myofascial-release-therapy) (2023-09-05 ; Fiche d'information patient présentant le principe du relâchement myofascial en kinésithérapie/massage et ses précautions d'usage (révisée 2026-06-23)).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Can Airrosti Really Resolve Most Chronic Pain in Just Three Visits?](https://sciencebasedmedicine.org/can-airrosti-really-resolve-most-chronic-pain-in-just-three-visits/) (2014-11-04 ; Analyse sceptique d'une méthode commerciale de manipulation des tissus mous promettant de résoudre rapidement la plupart des douleurs chroniques (contexte parent)).

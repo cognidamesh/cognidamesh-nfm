@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Des études rapportent un soulagement à court terme, mais l’attribution prévisible des groupes et les pertes de suivi limitent les conclusions. L’effet spécifique de la méthode reste incertain."
 claimReviewed: "La sophrologie possède un effet spécifique démontré sur l’anxiété ou la douleur chronique."
 evidenceReason: "Les essais sur l’anxiété et la douleur isolent mal l’apport propre de la technique."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 32
@@ -129,6 +129,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - CORTECS · FR — [La sophrologie caycédienne, entre conte new age et pseudoscience](https://cortecs.org/superieur/la-sophrologie-caycedienne-entre-conte-new-age-et-pseudoscience/).
+- **Michael Porter, The Conversation** · EN — [What happens to your body when you’re stressed – and how breathing can help](https://theconversation.com/what-happens-to-your-body-when-youre-stressed-and-how-breathing-can-help-97046) (2018-06-25 ; Vulgarisation physiologique de la réponse au stress et du rôle général des exercices de respiration contrôlée (modalité parente ; hors sophrologie Caycedo spécifique)).
+- **Cleveland Clinic** · EN — [How To Relax: 7 Techniques To Try](https://health.clevelandclinic.org/how-to-relax) (2025-12-08 ; Présente les techniques de relaxation standard (respiration, détente musculaire, pleine conscience) sur lesquelles la sophrologie s'appuie en partie).
+- **Cleveland Clinic** · EN — [8 Ways To Calm Your Anxiety in the Moment](https://health.clevelandclinic.org/how-to-calm-anxiety) (2025-01-24 ; Fiche pratique sur des stratégies comportementales courantes de régulation de l'anxiété (respiration profonde, recadrage), distinctes d'un traitement médical).
 
 **Veille éducative**
 

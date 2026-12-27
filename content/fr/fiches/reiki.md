@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique énergétique fondée en 1922 sans fondement biophysique ni efficacité spécifique démontrée face au placebo ; les effets ressentis relèvent du contexte et son usage expose à des risques de perte de chance et d'emprise."
 claimReviewed: "Le Reiki canalise une énergie universelle par imposition des mains ou à distance pour soulager la douleur, l'anxiété, la dépression ou accompagner des pathologies graves comme le cancer."
 evidenceReason: "Aucun biochamp n'est détectable en aveugle et aucune efficacité spécifique supérieure au placebo n'est démontrée ; son usage expose à des pertes de chance et à des risques d'emprise documentés."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 35
@@ -170,12 +170,15 @@ Signaux d'alerte devant inciter à la prudence :
 
 - **Cercle du bien-être rationnel (CERBER)** · FR — [Reiki](https://cercle-bien-etre-rationnel.fr/autres/reiki/) (synthèse critique accessible des concepts énergétiques, des facteurs contextuels et des risques de dérive).
 - **Collectif CORTECS / Université Grenoble-Alpes** · FR — [Dossier étudiant 2016 — Protocole expérimental du Reiki et un peu d'histoire](https://cortecs.org/superieur/dossier-etudiant-2016-protocole-experimental-du-reiki-et-un-peu-dhistoire/) (protocole pédagogique en aveugle avec 51 réussites sur 100 essais et mise en garde méthodologique distinguant détection et effets contextuels).
-- **SKEPP** · NL — [Reiki](https://skepp.be/alternatieve-behandelingen/reiki) (fiche d'information critique belge sur l'absence de base biophysique et clinique).
 - **Association Française pour l'Information Scientifique (AFIS)** · FR — [Les dangers des croyances New Age](https://www.afis.org/Les-dangers-des-croyances-New-Age) (analyse des glissements entre bien-être New Age et dérives thérapeutiques).
 - **UNADFI** · FR — [Le Reiki et ses dérives](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/reiki-et-ses-derives/) (dossier associatif de vigilance sur les signalements et les risques d'emprise).
 - **Jonathan Jarry, McGill OSS** · EN — [Should We Take Reiki Seriously?](https://www.mcgill.ca/oss/article/health-pseudoscience/should-we-take-reiki-seriously) (19 février 2020 ; synthèse accessible sur les origines du reiki, l'hypothèse non mesurable d'« énergie vitale » et sa présence dans certains centres hospitaliers malgré la faiblesse des preuves cliniques).
 - **David Gorski, *Science-Based Medicine*** · EN — [No, editors of The Atlantic, reiki does not work](https://sciencebasedmedicine.org/no-editors-of-the-atlantic-reiki-does-not-work/) (9 mars 2020 ; réponse critique à un article grand public favorable au reiki, rappelant les effets contextuels, les limites des études sans aveugle et les risques d'intégration hospitalière).
 - **Thomas J. Wheeler, *Skeptical Inquirer*** · EN — [Responding to a Burst of Reiki from Turkey](https://skepticalinquirer.org/exclusive/responding-to-a-burst-of-reiki-from-turkey/) (18 mars 2026 ; analyse méthodologique des essais sur le reiki publiés en 2024–2025 en Turquie dans des revues infirmières, relevant le déséquilibre d'attention des groupes témoins, l'absence de contrôle de l'aveugle et l'omission des explications contextuelles).
+- **Stephen Barrett, Quackwatch** · EN — [Reiki Is Nonsense](https://quackwatch.org/related/reiki/) (2015-08-22 ; Synthèse sceptique détaillant les prétentions du reiki sur les champs énergétiques et les conclusions des revues critiques sur la faiblesse des essais disponibles (mise à jour web 2022-03-03)).
+- **Carlos Orsi, The Skeptic** · EN — [The relentless march of reiki in public universities in Brazil](https://www.skeptic.org.uk/2025/07/the-relentless-march-of-reiki-in-public-universities-in-brazil/) (2025-07-18 ; Enquête journalistique sur l'institutionnalisation et le financement du reiki au sein d'universités publiques brésiliennes malgré son absence de base scientifique).
+- **Gary Wenk, Psychology Today** · EN — [Reiki Nonsense](https://www.psychologytoday.com/gb/blog/your-brain-food/202006/reiki-nonsense) (2020-06-24 ; Critique d'un neuroscientifique dénonçant l'introduction du reiki à l'hôpital universitaire, l'indétectabilité physique de l'« énergie » invoquée et la faiblesse méthodologique des études publiées en revues prédatrices).
+- **SKEPP** · NL — [Reiki](https://skepp.be/alternatieve-behandelingen/reiki) (fiche d'information critique belge sur l'absence de base biophysique et clinique).
 
 #### Contexte et témoignages
 

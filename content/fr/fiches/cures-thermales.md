@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des essais ouverts rapportent un soulagement symptomatique dans la gonarthrose ou l'insuffisance veineuse, sans pouvoir isoler l'eau minérale de la chaleur, de l'exercice et du repos. Les preuves manquent dans la polyarthrite, les maladies respiratoires ou métaboliques, malgré 290 M€/an remboursés sans évaluation HAS."
 claimReviewed: "Les cures thermales et eaux minérales possèdent une efficacité thérapeutique spécifique démontrée justifiant leur prescription dans un large éventail de maladies chroniques (rhumatologiques, veineuses, respiratoires, métaboliques ou cutanées)."
 evidenceReason: "Certains essais ouverts montrent un soulagement symptomatique dans la gonarthrose ou l'insuffisance veineuse, mais sans aveugle ni séparation des effets contextuels (chaleur, exercices, repos) et souvent financés par la filière ; les preuves manquent ou sont faibles dans la polyarthrite, les maladies respiratoires ou métaboliques, et la Cour des comptes relève l'absence d'évaluation HAS du SMR malgré 290 M€/an remboursés."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 61
@@ -110,3 +110,11 @@ Signaux d'alerte :
 - **AFIS** · FR — [Les cures thermales sont-elles efficaces ?](https://www.afis.org/Les-cures-thermales-sont-elles-efficaces) (analyse méthodologique de l'effet vacances et du financement public).
 - **VIDAL** · FR — [Thermalisme et orientations thérapeutiques : médecine thermale](https://www.vidal.fr/sante/medecine-thermale/thermalisme-therapeutique.html) (présentation des indications administratives françaises).
 - **VIDAL** · FR — [Cures thermales et arthrose](https://www.vidal.fr/maladies/appareil-locomoteur/arthrose-rhumatismes/cures-thermales.html) (repères pratiques pour les patients arthrosiques).
+- **Mazarine Wairy Dupuich, The Conversation** · EN — [Spa holidays in France: ‘taking the waters’ with a doctor’s prescription](https://theconversation.com/spa-holidays-in-france-taking-the-waters-with-a-doctors-prescription-231212) (2024-06-05 ; Explique à un lectorat anglophone le fonctionnement et le remboursement des cures thermales prescrites en France, en soulignant leur singularité européenne).
+- **Cleveland Clinic** · EN — [Types and Health Benefits of Hydrotherapy](https://health.clevelandclinic.org/what-is-hydrotherapy) (2021-11-05 ; Synthèse grand public sur les différentes formes d'hydrothérapie et les usages symptomatiques de l'eau chaude ou froide pour le confort musculaire et articulaire).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Cleveland Clinic** · EN — [Ice or Heat: What’s Better for Soothing Arthritis Pain?](https://health.clevelandclinic.org/heat-or-ice-for-arthritis) (2024-09-06 ; Repères pratiques sur les effets symptomatiques de la chaleur et du froid dans les douleurs arthrosiques, contextualisant l'apport thermique hors allégations spécifiques des eaux minérales).

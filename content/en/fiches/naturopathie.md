@@ -93,13 +93,15 @@ Trials of combined programs do not validate claims about “detoxification” or
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Steven Novella, *Science-Based Medicine*** · EN — [Pushing Naturopathy in Canada](https://sciencebasedmedicine.org/pushing-naturopathy-in-canada/) (11 January 2023; critique of campaigns promoting naturopaths as primary-care providers, highlighting practice heterogeneity and divergence from evidence-based standards).
+- **Barry L. Beyerstein, *Quackwatch*** · EN — [Naturopathy: A Critical Analysis](https://quackwatch.org/naturopathy/general/beyerstein/) (12 May 2004, archival review; separates standard lifestyle advice from vitalism and unvalidated modalities taught in naturopathic curricula).
+- **Jason Gencher, McGill Office for Science and Society** · EN — [Naturally Trained, Medical Pains](https://www.mcgill.ca/oss/article/health-news/naturally-trained-medical-pains) (2017-03-20; Compares claimed naturopathic training with standard medical education and highlights gaps in diagnostic and clinical claims (OSS intern contributor)).
+- **Pablo Rougerie (ed.), Science Feedback** · EN — [Naturopath promotes scientifically unsubstantiated claim that cayenne pepper is “the most powerful blood thinner”](https://science.feedback.org/review/naturopath-promotes-scientifically-unsubstantiated-claim-cayenne-pepper-most-powerful-blood-thinner) (2023-10-19; Fact-check refuting viral claims by a naturopath that cayenne pepper acts as a potent blood thinner capable of substituting for medical therapy).
 - **Sohan Tricoire, CORTECS** · FR — [The foundations of naturopathy](https://cortecs.org/science-croyances/regard-critique-sur-la-naturopathie/).
 - **CORTECS** · FR — [Examples of risks, to read alongside the safety warnings above](https://cortecs.org/science-croyances/les-principaux-dangers-de-la-naturopathie/).
 - **Inserm, Canal Détox** · FR — [Which fasting protocols have been studied in cancer?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/).
 - **Julie Pacorel, AFP Factuel** · FR — [Investigating claims that fasting cures cancer](https://factuel.afp.com/doc.afp.com.34HP8J9).
 - **AFP Factuel** · FR — [Alkaline diets and cancer](https://factuel.afp.com/doc.afp.com.34NB77D).
-- **Steven Novella, *Science-Based Medicine*** · EN — [Pushing Naturopathy in Canada](https://sciencebasedmedicine.org/pushing-naturopathy-in-canada/) (11 January 2023; critique of campaigns promoting naturopaths as primary-care providers, highlighting practice heterogeneity and divergence from evidence-based standards).
-- **Barry L. Beyerstein, *Quackwatch*** · EN — [Naturopathy: A Critical Analysis](https://quackwatch.org/naturopathy/general/beyerstein/) (12 May 2004, archival review; separates standard lifestyle advice from vitalism and unvalidated modalities taught in naturopathic curricula).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/naturopathie/) · [Position paper (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
 
 #### Background and personal accounts
@@ -108,6 +110,7 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **NHS** · EN — [Herbal medicines and complementary therapies](https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/) (2026-05-01; Official NHS guidance separating standard medicine from complementary therapies and advising patients on regulation, safety, and interactions (reviewed 2026-05-01)).
 - AFIS · FR — [Acidose et « déséquilibre acido-basique » : un nouveau fléau ?](https://www.afis.org/Acidose-et-desequilibre-acido-basique-un-nouveau-fleau).
 - La Menace Théoriste · FR — [Le discours de Thierry Casasnovas est-il dangereux ?](https://menace-theoriste.fr/11820-2/).
 - La Menace Théoriste · FR — [Pungao : entre FakeMed et mésinformation médicale](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/).

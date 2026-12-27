@@ -100,4 +100,14 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Les repères transversaux sur l'évaluation des soins de support et les biais contextuels figurent dans le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Hype Around Photobiomodulation](https://www.mcgill.ca/oss/article/medical-critical-thinking/hype-around-photobiomodulation) (2023-01-20 ; Analyse nuancée distinguant les pistes biologiques crédibles de la photobiomodulation du marketing excessif des lasers froids et LED grand public).
+- **Scott Gavura, Science-Based Medicine** · EN — [Red Flags For Red Light Therapy](https://sciencebasedmedicine.org/red-flags-for-red-light-therapy/) (2025-09-25 ; Décrypte les promesses virales des panneaux et masques LED rouges vendus pour l'amaigrissement et le bien-être global sans preuves cliniques solides).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Shedding Light on Light Therapies](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience-technology/shedding-light-light-therapies) (2025-11-19 ; Panorama grand public distinguant les luminothérapies médicalement établies des usages commerciaux non prouvés de la lumière).
+
+Les repères transversaux sur l'évaluation des soins de support et les biais contextuels figurent dans le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Cleveland Clinic** · EN — [Red Light Therapy: Benefits, Side Effects & Uses](https://my.clevelandclinic.org/health/articles/22114-red-light-therapy) (2023-09-07 ; Fiche patient précisant que la thérapie par lumière rouge reste émergente pour certaines indications cutanées et nécessite des essais cliniques supplémentaires (révisée 2025-12-22)).

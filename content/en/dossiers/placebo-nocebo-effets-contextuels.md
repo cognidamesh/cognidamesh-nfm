@@ -3,7 +3,7 @@ title: "Placebo, nocebo, and contextual effects: mechanisms, limits, and methodo
 slug: "placebo-nocebo-effets-contextuels"
 section: "dossiers"
 summary: "Scientific overview of clinical trial terminology, blinding and sham controls, neurobiology, open-label placebos, nocebo harms, and ethical boundaries with non-conventional practices."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "12 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -191,13 +191,16 @@ See how these criteria apply to [homeopathy](/en/fiches/homeopathie/), [acupunct
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Christopher Labos, McGill OSS** · EN — [Placebo effect is real, and complicated](https://www.mcgill.ca/oss/article/medical-critical-thinking/placebo-effect-real-and-complicated) (8 December 2023; accessible overview of placebo mechanisms, regression to the mean, and ethical limits on prescribing inactive treatments).
+- **Ben Colagiuri & Cosette Saunders, *The Conversation*** · EN — [You can catch the ‘nocebo’ effect from family, friends – even social media. But what is it, actually?](https://theconversation.com/you-can-catch-the-nocebo-effect-from-family-friends-even-social-media-but-what-is-it-actually-249844) (20 March 2025; explainer on social learning and media expectations driving nocebo responses).
+- **Mike Hall, *The Skeptic*** · EN — [Placebo surgery: why performing fake operations doesn't actually help anyone](https://www.skeptic.org.uk/2025/01/placebo-surgery-why-performing-fake-operations-doesnt-actually-help-anyone/) (20 January 2025; accessible review of sham-controlled surgical trials and why subjective improvements after fake procedures reflect methodological artifacts and contextual effects).
+- **David Gorski, Science-Based Medicine** · EN — [The myth of the magically powerful placebo returns](https://sciencebasedmedicine.org/the-myth-of-the-magically-powerful-placebo-returns/) (2026-04-27; Recent critique challenging inflated narratives claiming placebos match specific medical treatments and showing how alternative medicine exploits that myth).
+- **Cleveland Clinic** · EN — [What’s the Nocebo Effect? Examples and Effects on Your Health](https://health.clevelandclinic.org/nocebo-effect) (2024-11-19; Accessible medical explainer outlining the nocebo effect and how negative expectations can amplify perceived side effects or pain).
+- **Harvard Health Publishing** · EN — [Statin side effects: Is the power of suggestion at play?](https://www.harvardhealth.org/cholesterol-and-lipids/statin-side-effects-is-the-power-of-suggestion-at-play) (2017-07-01; Illustrates the nocebo effect concretely through trial findings comparing reported muscle symptoms during unblinded versus blinded statin phases).
 - **Monvoisin, Druart & Pinsault, *Placebo* (Éditions les Arènes, 2026, ISBN 979-10-375-1599-5 / 979-10-375-1600-8)** · FR — [Placebo, glossary and book references](https://www.monvoisin.xyz/placebo/).
 - **Richard Monvoisin** · FR — [Low back pain and sham treatment](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
 - **Stéphane Korsia-Meffre, VIDAL** · FR — [How an individual N-of-1 trial works](https://www.vidal.fr/actualites/26936-etudes-n-of-1-un-outil-d-evaluation-et-de-pedagogie-trop-peu-employe.html).
 - **Inserm, Canal Détox** · FR — [Understanding placebo and nocebo](https://presse.inserm.fr/canal-detox/effet-placebo-effet-nocebo-aucun-effet-vraiment/).
-- **Christopher Labos, McGill OSS** · EN — [Placebo effect is real, and complicated](https://www.mcgill.ca/oss/article/medical-critical-thinking/placebo-effect-real-and-complicated) (8 December 2023; accessible overview of placebo mechanisms, regression to the mean, and ethical limits on prescribing inactive treatments).
-- **Ben Colagiuri & Cosette Saunders, *The Conversation*** · EN — [You can catch the ‘nocebo’ effect from family, friends – even social media. But what is it, actually?](https://theconversation.com/you-can-catch-the-nocebo-effect-from-family-friends-even-social-media-but-what-is-it-actually-249844) (20 March 2025; explainer on social learning and media expectations driving nocebo responses).
-- **Mike Hall, *The Skeptic*** · EN — [Placebo surgery: why performing fake operations doesn't actually help anyone](https://www.skeptic.org.uk/2025/01/placebo-surgery-why-performing-fake-operations-doesnt-actually-help-anyone/) (20 January 2025; accessible review of sham-controlled surgical trials and why subjective improvements after fake procedures reflect methodological artifacts and contextual effects).
 
 #### Background and personal accounts
 

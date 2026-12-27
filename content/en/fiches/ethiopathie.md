@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "In 2018, Inserm found no reliable evidence establishing the effectiveness or safety of etiopathy. Neck manipulation carries potential for serious harm. The title of etiopath is unregulated in France."
 claimReviewed: "Etiopathic manipulation provides specific benefits for back pain or digestive disorders."
 evidenceReason: "Available evaluations do not establish specific benefits for back pain or digestive symptoms."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 5
@@ -88,6 +88,10 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (2022-10-14; Reviews the methodological weaknesses and uneven scientific footing of osteopathy (parent modality; does not cover French etiopathy specifically)).
+- **Amie Steel, The Conversation** · EN — [Does osteopathy work?](https://theconversation.com/does-osteopathy-work-98848) (2018-07-18; Accessible overview of osteopathy's history and clinical evaluation, highlighting limitations in pain-research designs (parent modality)).
+- **Steven Novella, Science-Based Medicine** · EN — [Osteopathic Medicine – What Is It?](https://sciencebasedmedicine.org/osteopathic-medicine-what-is-it/) (2020-10-07; Distinguishes full medical training for U.S. DOs from lingering unvalidated osteopathic manipulation concepts (parent-modality context)).
+- **Sam Homola, Science-Based Medicine** · EN — [Spinal Manipulation, Chiropractic, and Subluxation Theory](https://sciencebasedmedicine.org/spinal-manipulation-chiropractic-and-subluxation-theory/) (2023-02-21; Separates mechanical spinal manipulation for select back pain from broad claims that adjustments treat systemic illness (parent modality; does not address etiopathy directly)).
 - AFIS · FR — [Qu'est-ce que l'étiopathie ? (1)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-1).
 - AFIS · FR — [Qu’est-ce que l’étiopathie ? (2)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2).
 - La Menace Théoriste · FR — [L'étiopathie, est-ce bien rationnel ?](https://menace-theoriste.fr/etiopathie/).

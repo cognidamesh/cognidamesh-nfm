@@ -116,3 +116,12 @@ Fiches associées — [Médecine intégrative](/fr/fiches/medecine-integrative/)
 
 - **Asterès** · FR — [La santé mentale des actifs : un coût de 25 milliards d'euros par an](https://asteres.fr/etude/la-sante-mentale-des-actifs-un-cout-de-25-milliards-deuros-par-an/) (novembre 2025, données 2022 ; étude économique de cabinet privé portant sur les pathologies psychiatriques et traitements psychotropes — corpus économique documentaire, ne démontre pas l'efficacité d'offres QVCT intégratives).
 - **Malakoff Humanis** · FR — [L'absentéisme en 2026 : les chiffres](https://www.malakoffhumanis.com/groupe/lecomptoir/absenteisme-en-2026-les-chiffres/) (juin 2026 ; baromètre descriptif de portefeuille d'assureur privé — corpus économique documentaire, ne mesure pas l'efficacité des pratiques intégratives).
+- **Harvard Medical School — Health Care Policy** · EN — [Workplace Wellness Programs Show Little Benefit in Short Term](https://hcp.hms.harvard.edu/news/workplace-wellness-programs-show-little-benefit-short-term) (2019-04-18 ; Résumé accessible d'un grand essai randomisé en entreprise (JAMA) concluant à peu de bénéfices mesurables à court terme des programmes corporate de bien-être).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (2020-10-29 ; Analyse la façon dont l'étiquette « médecine intégrative » sert parfois de cheval de Troie pour introduire des pratiques non prouvées dans les institutions).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Why the Gospel of Wellness Sells](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/why-gospel-wellness-sells) (2022-12-30 ; Note de lecture critique sur l'économie du bien-être et la manière dont elle individualise des problèmes structurels de santé et de travail).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Steven Novella, Science-Based Medicine** · EN — [Taking On the Wellness Industry](https://sciencebasedmedicine.org/taking-on-the-wellness-industry/) (2019-06-12 ; Critique éditoriale du marketing de l'industrie du bien-être et des confusions entretenues entre hygiène de vie fondée sur les preuves et pseudo-thérapies).

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "L’Inserm n’a identifié en 2018 aucune donnée probante sur l’efficacité ou la sécurité de l’étiopathie. Les manipulations cervicales exposent à de possibles complications graves. En France, le titre n’est pas réglementé."
 claimReviewed: "Les manipulations d’étiopathie apportent un bénéfice spécifique dans les douleurs du dos ou les troubles digestifs."
 evidenceReason: "Les évaluations disponibles ne démontrent pas d’effet propre sur le dos ou la digestion."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 5
@@ -92,3 +92,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - AFIS · FR — [Qu’est-ce que l’étiopathie ? (2)](https://www.afis.org/Qu-est-ce-que-l-etiopathie-2).
 - La Menace Théoriste · FR — [L'étiopathie, est-ce bien rationnel ?](https://menace-theoriste.fr/etiopathie/).
 - Richard Monvoisin · FR — [Un étiopathe peut en cacher un autre](https://www.monvoisin.xyz/un-etiopathe-peut-en-cacher-un-autre/).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (2022-10-14 ; Examine les faiblesses méthodologiques et l'hétérogénéité scientifique de l'ostéopathie (modalité parente ; ne traite pas spécifiquement de l'étiopathie française)).
+- **Amie Steel, The Conversation** · EN — [Does osteopathy work?](https://theconversation.com/does-osteopathy-work-98848) (2018-07-18 ; Synthèse accessible sur l'histoire et l'évaluation clinique des manipulations ostéopathiques, soulignant les limites des études sur la douleur (modalité parente)).
+- **Steven Novella, Science-Based Medicine** · EN — [Osteopathic Medicine – What Is It?](https://sciencebasedmedicine.org/osteopathic-medicine-what-is-it/) (2020-10-07 ; Distingue la formation médicale complète des DO américains de la persistance des concepts de manipulation ostéopathique non validés (contexte sur la famille manuelle parente)).
+- **Sam Homola, Science-Based Medicine** · EN — [Spinal Manipulation, Chiropractic, and Subluxation Theory](https://sciencebasedmedicine.org/spinal-manipulation-chiropractic-and-subluxation-theory/) (2023-02-21 ; Distingue la manipulation vertébrale mécanique ponctuelle des théories systémiques affirmant qu'elle traite les maladies organiques (modalité parente ; hors étiopathie directe)).

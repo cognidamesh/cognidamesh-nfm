@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Neoshamanism blends esoteric beliefs with potent substances outside medical supervision. Ayahuasca is a scheduled narcotic in France carrying serotonin toxicity and psychosis risks, while kambo frog venom causes fatal complications alongside documented undue influence."
 claimReviewed: "Neoshamanic retreats (ayahuasca, kambo, 'purging' rituals) are safe, effective natural therapies for trauma, addiction, depression, or cancer."
 evidenceReason: "Ayahuasca is a scheduled narcotic in France carrying serotonin toxicity and psychosis risks, while kambo causes fatal complications (sudden death, fatal hyponatremia, esophageal rupture), within documented contexts of undue influence."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "12 min read"
 author: "Cognidamesh-NFM"
 order: 45
@@ -120,13 +120,14 @@ Critical warning signs:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Colin Davidson, *The Conversation*** · EN — [Ayahuasca: just how safe is this psychoactive brew?](https://theconversation.com/ayahuasca-just-how-safe-is-this-psychoactive-brew-194475) (16 November 2022; pharmacology overview summarizing a survey of over 10,000 ayahuasca users on physical and psychiatric adverse effects and noting the lack of large randomized trials).
+- **Martin Williams, *The Conversation*** · EN — [Illegal, occasionally deadly, and not much fun. What is the frog toxin Kambô and why do people use it?](https://theconversation.com/illegal-occasionally-deadly-and-not-much-fun-what-is-the-frog-toxin-kambo-and-why-do-people-use-it-205401) (16 May 2023; review of kambo frog-secretion rituals, severe adverse events including seizures and fatalities, and bans in Brazil and Australia).
+- **Robyn Lowe, *The Skeptic*** · EN — [Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals](https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/) (4 December 2026; examination of commercialized kambo wellness ceremonies covering toxicological risks, lack of clinical backing, and amphibian welfare concerns).
+- **Cleveland Clinic** · EN — [Ayahuasca: What You Need To Know](https://health.clevelandclinic.org/ayahuasca) (2024-04-04; Medical overview of ayahuasca used in shamanic and neoshamanic ceremonies, detailing psychological risks, cardiovascular effects, and drug interactions).
 - **UNADFI** · FR — [Les dérives du néo-chamanisme](https://www.unadfi.org/actualites/groupes-et-mouvances/les-derives-du-neo-chamanisme/) (overview of abuses reported in neoshamanic workshops).
 - **UNADFI** · FR — [Que sait-on de ? L'AYAHUASCA](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/que-sait-on-de-l-ayahuasca/) (legal and health summary on ayahuasca in Europe).
 - **UNADFI** · FR — [Infiltration dans la multinationale des drogues psychédéliques, au cœur du New Age](https://www.unadfi.org/actualites/groupes-et-mouvances/infiltration-dans-la-multinationale-des-drogues-psychedeliques-au-coeur-du-new-age/) (investigation into commercial psychedelic retreat networks).
 - **UNADFI** · FR — [Multiplication des retraites psychédéliques secrètes](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/multiplication-des-retraites-psychedeliques-secretes/) (monitoring report on clandestine retreats in France).
-- **Colin Davidson, *The Conversation*** · EN — [Ayahuasca: just how safe is this psychoactive brew?](https://theconversation.com/ayahuasca-just-how-safe-is-this-psychoactive-brew-194475) (16 November 2022; pharmacology overview summarizing a survey of over 10,000 ayahuasca users on physical and psychiatric adverse effects and noting the lack of large randomized trials).
-- **Martin Williams, *The Conversation*** · EN — [Illegal, occasionally deadly, and not much fun. What is the frog toxin Kambô and why do people use it?](https://theconversation.com/illegal-occasionally-deadly-and-not-much-fun-what-is-the-frog-toxin-kambo-and-why-do-people-use-it-205401) (16 May 2023; review of kambo frog-secretion rituals, severe adverse events including seizures and fatalities, and bans in Brazil and Australia).
-- **Robyn Lowe, *The Skeptic*** · EN — [Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals](https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/) (4 December 2026; examination of commercialized kambo wellness ceremonies covering toxicological risks, lack of clinical backing, and amphibian welfare concerns).
 
 #### Background and personal accounts
 
@@ -135,3 +136,8 @@ These documents describe debates and critical investigations. They cannot establ
 **Podcasts and accounts**
 
 - **Méta de Choc** · FR — [Chamanisme et néochamanisme](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/chamanisme-et-neochamanisme/) (4-episode documentary series on the invention of neoshamanism and risks of undue influence).
+
+**Archives and commentary**
+
+- **Stephen Barrett, Quackwatch** · EN — [NCCAM Studies of “Energy Medicine” Are a Waste of Money](https://quackwatch.org/nccam/research/energy/) (2011-07-28; Critique of public research spending on unmeasurable subtle energy fields commonly invoked across neoshamanic and biofield healing offers (context)).
+- **Jesse Luke, Science-Based Medicine** · EN — [Johrei: The next energy healing craze?](https://sciencebasedmedicine.org/johrei-the-next-energy-healing-craze/) (2017-07-21; Case study of a modern spiritual energy-healing movement illustrating ritualized healing narratives and the absence of empirical support (context)).

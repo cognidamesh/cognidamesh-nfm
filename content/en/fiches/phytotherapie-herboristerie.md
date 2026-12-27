@@ -138,12 +138,12 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Phytothérapie : la santé par les plantes](https://www.afis.org/Phytotherapie-la-sante-par-les-plantes) (critical analysis of claims and safety gaps in herbal preparations).
-- **VIDAL** · FR — [Millepertuis (*Hypericum perforatum*)](https://www.vidal.fr/parapharmacie/phytotherapie-plantes/millepertuis-hypericum-perforatum.html) (consumer sheet detailing precautions and drug interactions).
-- **VIDAL** · FR — [La phytothérapie dans le traitement de la dépression](https://www.vidal.fr/maladies/psychisme/depression-adulte/phytotherapie-plantes.html) (clinical overview for patients).
 - **Jonathan Jarry, McGill OSS** · EN — [Do You Know What’s Inside Your Herbal Medicine?](https://www.mcgill.ca/oss/article/health-pseudoscience/do-you-know-whats-inside-your-herbal-medicine) (5 December 2019; explainer on DNA barcoding, species substitution, and contamination issues in commercial herbal supplements).
 - **Cancer Research UK** · EN — [Herbal medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/herbal-medicine) (last reviewed 24 May 2022; patient-facing summary stating there is insufficient evidence to use herbal medicine as a cancer treatment, noting regulatory variability, side effects, and drug interactions).
 - **Stephen Barrett, *Quackwatch*** · EN — [The Herbal Minefield](https://quackwatch.org/related/herbs/) (revised 23 November 2013, archival review; contrasts standardized drugs with batch-variable raw herbs and outlines regulatory gaps and self-medication hazards).
+- **AFIS** · FR — [Phytothérapie : la santé par les plantes](https://www.afis.org/Phytotherapie-la-sante-par-les-plantes) (critical analysis of claims and safety gaps in herbal preparations).
+- **VIDAL** · FR — [Millepertuis (*Hypericum perforatum*)](https://www.vidal.fr/parapharmacie/phytotherapie-plantes/millepertuis-hypericum-perforatum.html) (consumer sheet detailing precautions and drug interactions).
+- **VIDAL** · FR — [La phytothérapie dans le traitement de la dépression](https://www.vidal.fr/maladies/psychisme/depression-adulte/phytotherapie-plantes.html) (clinical overview for patients).
 
 #### Background and personal accounts
 

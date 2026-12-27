@@ -114,12 +114,14 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Steven Novella, *Science-Based Medicine*** · EN — [Holotropic Breathwork](https://sciencebasedmedicine.org/holotropic-breathwork/) (23 October 2019; critical overview of Stanislav Grof's hyperventilation method explaining how hypocapnia produces altered sensations while noting the lack of robust clinical validation and physiological risks).
+- **Cleveland Clinic** · EN — [Should You Try Holotropic Breathwork? Here’s What It Does](https://health.clevelandclinic.org/should-you-try-holotropic-breathwork-heres-what-it-does) (2022-04-22; Consumer overview of holotropic breathwork covering hyperventilation-related physical effects and medical contraindications).
+- **Judy Pickard, The Conversation** · EN — [What is ‘breathwork’? And do I need to do it?](https://theconversation.com/what-is-breathwork-and-do-i-need-to-do-it-231192) (2024-06-25; Places contemporary breathwork trends in historical and physiological context, distinguishing gentle breathing from intensive practices).
 - **UNADFI** · FR — [Le rebirth (ou rebirthing)](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/le-rebirth-ou-rebirthing/) (history and documented hazards).
 - **UNADFI** · FR — [L'Association de Gestalt-thérapie déboutée](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/lassociation-de-gestalt-therapie-deboutee/) (associational and legal context).
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (summary on neo-experiential practices).
 - **AFIS** · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique) (critical analysis of regression therapies).
 - **AFIS** · FR — [La biologie totale à la Sorbonne](https://www.afis.org/La-biologie-totale-a-la-Sorbonne) (context on alternative breathwork techniques).
-- **Steven Novella, *Science-Based Medicine*** · EN — [Holotropic Breathwork](https://sciencebasedmedicine.org/holotropic-breathwork/) (23 October 2019; critical overview of Stanislav Grof's hyperventilation method explaining how hypocapnia produces altered sensations while noting the lack of robust clinical validation and physiological risks).
 
 #### Background and personal accounts
 
@@ -128,3 +130,4 @@ These documents provide historical context and documented investigations. They c
 **Archives and commentary**
 
 - **Larry Sarner, *Quackwatch*** · EN — [“Rebirthers” Receive 16-Year Prison Terms](https://quackwatch.org/consumer-education/News/rebirthing/) (19 June 2001, archival news report; summarizes the 2001 Colorado convictions following the fatal coercive rebirthing session involving Candace Newmaker and passage of Candace's Law).
+- **Martin Bier, Skeptical Inquirer** · EN — [The Wim Hof Method: Ice Baths, Risky Breathing, and the Goop Lab](https://skepticalinquirer.org/2024/12/the-wim-hof-method-ice-baths-risky-breathing-and-the-goop-lab/) (2024-12-30; Critical examination of physiological risks tied to voluntary hyperventilation protocols (adjacent risky-breathwork context; Jan/Feb 2025 issue)).

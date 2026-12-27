@@ -90,4 +90,12 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Les repères méthodologiques sur l'effet placebo et l'évaluation des dispositifs de bien-être figurent dans le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
+Les repères méthodologiques sur l'effet placebo et l'évaluation des dispositifs de bien-être figurent dans le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Oxygen Myths That Refuse to Die](https://sciencebasedmedicine.org/oxygen-myths-that-refuse-to-die/) (2014-11-11 ; Décrypte les mythes commerciaux autour des dispositifs et produits d'oxygénation grand public (modalité parente ; ne traite pas spécifiquement du Bol d'Air Jacquier)).
+- **Saul Green, Quackwatch** · EN — [Oxygenation Therapy: Unproven Treatments for Cancer and AIDS](https://quackwatch.org/related/cancer/oxygen/) (2001-06-17 ; Archive critique examinant les hypothèses historiques d'« hypoxie tissulaire » avancées par les promoteurs des thérapies d'oxygénation (modalité parente, révisée le 2020-05-06 ; hors Bol d'Air Jacquier spécifique)).
+- **Steven Novella, Science-Based Medicine** · EN — [Extracorporeal Blood Oxygenation and Ozonation](https://sciencebasedmedicine.org/extracorporeal-blood-oxygenation-and-ozonation/) (2025-12-10 ; Analyse sceptique des promesses de l'industrie du bien-être autour de l'oxygénation/ozonation hors cadre médical (modalité parente ; le Bol d'Air Jacquier n'y est pas évalué directement)).

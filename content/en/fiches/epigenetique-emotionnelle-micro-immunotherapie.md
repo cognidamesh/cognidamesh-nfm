@@ -89,4 +89,14 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet cleared editorial review for this sheet. Related context is available on [Homeopathy](/en/fiches/homeopathie/), [Biological decoding](/en/fiches/decodage-biologique/), and [Quantum medicine](/en/fiches/medecine-quantique/).
+- **David Gorski, Science-Based Medicine** · EN — [Epigenetics: It doesn’t mean what quacks think it means](https://sciencebasedmedicine.org/epigenetics-it-doesnt-mean-what-quacks-think-it-means/) (2013-02-04; Clarifies the actual biology of epigenetics and critiques how alternative-medicine promoters misuse the term to justify unproven claims (does not cover BI(G)MED directly)).
+- **Clay Jones, Science-Based Medicine** · EN — [Separating Fact from Fiction: The “Magic” of Epigenetics?](https://sciencebasedmedicine.org/separating-fact-from-fiction-epigenetics/) (2015-05-08; Examines how epigenetics is repurposed as a marketing buzzword for implausible interventions combining stress reduction, energy concepts, and dilutions).
+- **Jeffrey Craig, The Conversation** · EN — [Epigenetics: phenomenon or quackery?](https://theconversation.com/epigenetics-phenomenon-or-quackery-44961) (2015-07-24; A geneticist's explainer separating evidence-based epigenetics (gene–environment interactions) from exaggerated wellness and emotional-inheritance claims).
+
+Related context is available on [Homeopathy](/en/fiches/homeopathie/), [Biological decoding](/en/fiches/decodage-biologique/), and [Quantum medicine](/en/fiches/medecine-quantique/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Direct-to-Consumer 2: Epigenetic Boogaloo](https://www.mcgill.ca/oss/article/pseudoscience-general-science/direct-consumer-2-epigenetic-boogaloo) (2020-08-13; Critical look at direct-to-consumer kits and wellness claims promising to measure or reverse biological age through epigenetics).

@@ -89,4 +89,12 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet been retained after editorial review for this sheet. For related manual practices and context, see [Osteopathy](/en/fiches/osteopathie/), [Fasciatherapy](/en/fiches/fasciatherapie/), and [Microkinesitherapy](/en/fiches/microkinesitherapie/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+For related manual practices and context, see [Osteopathy](/en/fiches/osteopathie/), [Fasciatherapy](/en/fiches/fasciatherapie/), and [Microkinesitherapy](/en/fiches/microkinesitherapie/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [People who opt for craniosacral therapy should have their head examined](https://www.mcgill.ca/oss/article/controversial-science-news-quackery/people-who-opt-craniosacral-therapy-should-have-their-head-examined) (2017-03-20; Critical explainer on the anatomical implausibility of craniosacral therapy and cerebrospinal-fluid rhythm claims (parent modality; does not cover the Poyet method directly)).
+- **Stephen Barrett, Quackwatch** · EN — [Why Cranial Therapy Is Silly](https://quackwatch.org/related/cranial/) (2004-05-15; Skeptical summary detailing the lack of validity of purported cranial pulsations and skull-suture manipulations (updated 2020-10-01; parent modality)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Craniosacral Therapy Is Bogus but DOs Are Required to Learn It](https://sciencebasedmedicine.org/craniosacral-therapy-is-bogus-but-dos-are-required-to-learn-it/) (2021-05-18; Critical commentary on the continued teaching of cranial manipulation in osteopathic curricula despite lacking scientific support (parent modality)).

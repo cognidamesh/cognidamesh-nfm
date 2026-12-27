@@ -84,4 +84,12 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Pour situer la TNC parmi les pratiques manuelles évaluées, voir les fiches [Ostéopathie](/fr/fiches/osteopathie/), [Fasciathérapie](/fr/fiches/fasciatherapie/) et [Méthode Poyet](/fr/fiches/methode-poyet/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+Pour situer la TNC parmi les pratiques manuelles évaluées, voir les fiches [Ostéopathie](/fr/fiches/osteopathie/), [Fasciathérapie](/fr/fiches/fasciatherapie/) et [Méthode Poyet](/fr/fiches/methode-poyet/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (2022-10-14 ; Analyse des limites méthodologiques de l'ostéopathie (famille parente revendiquée par la TNC ; ne traite pas spécifiquement de la Technique Neuro-Cutanée)).
+- **Paul Ingraham, PainScience** · EN — [Basic Self-Massage Tips for Muscle Knots](https://www.painscience.com/articles/self-massage.php) (2008-08-03 ; Guide pragmatique sur les points gâchettes et l'auto-massage (révisé 2026-09-14), relativisant les promesses de techniques manuelles spécialisées (modalité parente)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Can Airrosti Really Resolve Most Chronic Pain in Just Three Visits?](https://sciencebasedmedicine.org/can-airrosti-really-resolve-most-chronic-pain-in-just-three-visits/) (2014-11-04 ; Exemple critique d'une thérapie manuelle déposée revendiquant un accès privilégié aux causes des douleurs des tissus mous (modalité parente)).

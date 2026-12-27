@@ -89,4 +89,12 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Pour situer cette pratique parmi les approches manuelles évaluées, voir les fiches [Ostéopathie](/fr/fiches/osteopathie/), [Fasciathérapie](/fr/fiches/fasciatherapie/) et [Microkinésithérapie](/fr/fiches/microkinesitherapie/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+Pour situer cette pratique parmi les approches manuelles évaluées, voir les fiches [Ostéopathie](/fr/fiches/osteopathie/), [Fasciathérapie](/fr/fiches/fasciatherapie/) et [Microkinésithérapie](/fr/fiches/microkinesitherapie/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [People who opt for craniosacral therapy should have their head examined](https://www.mcgill.ca/oss/article/controversial-science-news-quackery/people-who-opt-craniosacral-therapy-should-have-their-head-examined) (2017-03-20 ; Vulgarisation critique sur l'invraisemblance anatomique de la thérapie cranio-sacrée et des mouvements du liquide céphalo-rachidien (modalité parente ; hors méthode Poyet spécifique)).
+- **Stephen Barrett, Quackwatch** · EN — [Why Cranial Therapy Is Silly](https://quackwatch.org/related/cranial/) (2004-05-15 ; Synthèse sceptique détaillant l'absence de validité des pulsations crâniennes palpables et des manipulations des sutures du crâne (révisée 2020-10-01 ; modalité parente)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Craniosacral Therapy Is Bogus but DOs Are Required to Learn It](https://sciencebasedmedicine.org/craniosacral-therapy-is-bogus-but-dos-are-required-to-learn-it/) (2021-05-18 ; Analyse critique de l'enseignement persistant de la manipulation crânienne dans les cursus ostéopathiques malgré l'absence de fondement scientifique (modalité parente)).

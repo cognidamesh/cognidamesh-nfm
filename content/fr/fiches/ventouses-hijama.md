@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique manuelle ancienne aux effets propres mal établis et très hétérogènes. La modalité humide avec scarifications (hijama) et les ventouses à chaud exposent à des infections bactériennes et virales graves, des brûlures et une spoliation sanguine."
 claimReviewed: "Les ventouses et l'hijama extraient le \"sang impur\" ou les toxines pour guérir les douleurs chroniques, les infections ou les maladies métaboliques."
 evidenceReason: "Effets propres mal établis et hétérogènes ; l'hijama humide et les ventouses à chaud exposent à des infections graves (S. aureus, VHC), brûlures et spoliation sanguine."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 41
@@ -108,6 +108,8 @@ Signaux d'alerte devant conduire à renoncer à une séance :
 - **UNADFI** · FR — [La médecine prophétique islamique prospère dans les angles morts du système de santé](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/la-medecine-prophetique-islamique-prospere-dans-les-angles-morts-du-systeme-de-sante/) (analyse des réseaux et risques de dérives).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Cupping – Olympic Pseudoscience](https://sciencebasedmedicine.org/cupping-olympic-pseudoscience/) (10 août 2016 ; analyse critique des allégations sur les ventouses sèches et humides popularisées lors des Jeux olympiques de 2016, soulignant l'absence d'efficacité spécifique convaincante).
 - **Nick Tiller, *Skeptical Inquirer*** · EN — [Phelps Dives Deeper into the Pseudoscience of Cupping](https://skepticalinquirer.org/exclusive/phelps-dives-deeper-into-the-pseudoscience-of-cupping/) (31 octobre 2023 ; analyse d'un physiologiste de l'exercice sur la promotion par des athlètes, les dispositifs commerciaux de ventouses et le glissement sémantique loin des discours énergétiques traditionnels).
+- **Robert H. Shmerling, Harvard Health Publishing** · EN — [What exactly is cupping?](https://www.harvardhealth.org/blog/what-exactly-is-cupping-201609301170) (2024-07-29 ; Mise au point médicale sur les ventouses sèches et humides popularisées dans le sport de haut niveau, rappelant le faible niveau de preuve clinique et les effets indésirables possibles).
+- **Nicholas B. Tiller, The Conversation** · EN — [Olympic athletes excel at their sports but are susceptible to unproven alternative therapies](https://theconversation.com/olympic-athletes-excel-at-their-sports-but-are-susceptible-to-unproven-alternative-therapies-165377) (2021-08-05 ; Un physiologiste de l'exercice explique pourquoi l'engouement des athlètes olympiques pour les ventouses ne constitue pas une preuve d'efficacité physiologique).
 
 #### Contexte et témoignages
 
@@ -118,3 +120,7 @@ Ces documents situent les débats et les procédures judiciaires. Ils ne mesuren
 - **UNADFI** · FR — [Une praticienne de hijama sanctionnée dans le Val-d'Oise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/une-praticienne-de-hijama-sanctionnee-dans-le-val-doise/) (compte rendu de sanction judiciaire pour exercice illégal).
 - **UNADFI** · FR — [Arrestation d'un couple pratiquant l'hijama](https://www.unadfi.org/actualites/groupes-et-mouvances/arrestation-d-un-couple-pratiquant-l-hijama/) (relais d'une enquête pénale).
 - **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (épisode consacré aux pratiques non validées dans le sport, dont le cupping).
+
+**Archives et débats**
+
+- **Holly Seale, The Conversation** · EN — [No, you cannot ‘devaccinate’ yourself with snake venom kits, bleach or cupping](https://theconversation.com/no-you-cannot-devaccinate-yourself-with-snake-venom-kits-bleach-or-cupping-177439) (2022-03-02 ; Dément les vidéos virales prétendant que les ventouses humides (hijama) permettraient d'extraire un vaccin de l'organisme après injection).

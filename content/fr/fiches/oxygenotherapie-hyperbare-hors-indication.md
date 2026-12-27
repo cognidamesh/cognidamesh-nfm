@@ -95,3 +95,12 @@ Signaux d'alerte :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Science-Based Medicine** · EN — [Is there no end to unscientific treatments for autism?](https://sciencebasedmedicine.org/is-there-no-end-to-unscientific-treatments-for-autism) (analyse critique de l'usage commercial des caissons hyperbares hors indication dans l'autisme).
+- **Christopher Labos, McGill Office for Science and Society** · EN — [Hyperbaric Oxygen Therapy May Just Be Hot Air for Many](https://www.mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition/hyperbaric-oxygen-therapy-may-just-be-hot-air-many) (2024-09-27 ; Distingue nettement les indications médicales reconnues de l'oxygénothérapie hyperbare des promesses privées hors indication (autisme, Lyme, blessures sportives)).
+- **David Gorski, Science-Based Medicine** · EN — [Quackery (still) kills: A five-year-old boy dies in a hyperbaric oxygen chamber](https://sciencebasedmedicine.org/quackery-still-kills-a-five-year-old-boy-dies-in-a-hyperbaric-oxygen-chamber/) (2025-03-17 ; Analyse réglementaire et de sécurité consécutive au décès d'un enfant de 5 ans dans un caisson hyperbare utilisé hors indication pour un TDAH en 2025).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [So You Want to Pop Into a Hyperbaric Oxygen Chamber to Rid Yourself of Wrinkles?](https://www.mcgill.ca/oss/article/health-pseudoscience/so-you-want-pop-hyperbaric-oxygen-chamber-rid-yourself-wrinkles) (2020-01-16 ; Décrypte l'exploitation esthétique et anti-âge des caissons hyperbares dans des cliniques commerciales en l'absence de preuves solides).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **ASAT** · EN — [ASAT Responds to Charlotte Observer’s “Hyperbaric oxygen therapy is healing many ills”](https://asatonline.org/media_watch/asat-responds-to-charlotte-observers-hyperbaric-oxygen-therapy-is-healing-many-ills/) (2012-09-16 ; Lettre d'archive rappelant la différence entre indications médicales validées de l'OHB et absence de preuve pour son usage dans l'autisme (révisée 2019-11-20)).

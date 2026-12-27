@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le gui ajouté aux soins usuels n’a pas prolongé la survie dans l’essai sur le cancer du pancréas avancé. Le danger tient au renoncement aux soins et aux flambées de rougeole observées dans certains groupes sous-vaccinés."
 claimReviewed: "Les injections de gui peuvent remplacer les traitements anticancéreux et prolonger la survie."
 evidenceReason: "Le gui ne justifie aucun remplacement des soins anticancéreux. Aucun gain de survie établi dans MISTRAL."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 16
@@ -92,10 +92,10 @@ Les résultats sur le gui concernent des extraits et des indications précises. 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **AFIS** · FR — [Principes de la médecine anthroposophique](https://www.afis.org/La-medecine-anthroposophique).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 - **Pablo Rougerie, *Science Feedback* (*Health Feedback*)** · EN — [Can mistletoe cure cancer?](https://science.feedback.org/can-mistletoe-cure-cancer/) (16 mai 2023 ; vérification factuelle consacrée aux extraits de gui *Viscum album* / Iscador en oncologie, aux biais méthodologiques et conflits d'intérêts relevés dans les essais de survie (notamment par la revue systématique de Freuding et coll., 2019) et aux positions du NCI et du NCCIH).
 - **Simon Singh & Edzard Ernst, Good Thinking Society** · EN — [Good Thinking About… Anthroposophic Medicine](https://goodthinkingsociety.org/projects/good-thinking-about/good-thinking-about-anthroposophic-medicine/) (26 mars 2015, mis à jour le 30 mars 2015 ; fiche synthétique extraite de *Trick or Treatment?* résumant les postulats anthroposophiques, les extraits fermentés de gui, les préparations d'inspiration homéopathique et les risques associés).
 - **David Gorski, *Science-Based Medicine*** · EN — [A University of Michigan Medical School alumnus confronts anthroposophic medicine at his alma mater](https://sciencebasedmedicine.org/a-university-of-michigan-medical-school-alumnus-confronts-anthroposophic-medicine-at-his-alma-mater/) (14 mars 2011, mis à jour le 13 juillet 2017 ; analyse d'un chirurgien oncologue examinant les postulats médicaux anthroposophiques, l'Iscador, les préparations homéopathiques et la sous-vaccination documentée dans certains milieux anthroposophiques).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Contexte et témoignages
 
@@ -108,11 +108,14 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - La Menace Théoriste · FR — [Anthroposophie : Entrisme sectaire dans l'INRAe](https://menace-theoriste.fr/anthroposophie-entrisme-sectaire-dans-linrae/).
 - Méta de Choc · FR — [Anthroposophie : le continent dissimulé](https://metadechoc.fr/podcast/anthroposophie-le-continent-dissimule/).
 - CORTECS · FR — [La médecine et ses « alternatives »](https://cortecs.org/la-zetetique/la-medecine-et-ses-qalternativesq-quelques-outils-dautodefense-pour-militant-es/).
+- **William T. Jarvis, Quackwatch** · EN — [Anthroposophical Medicine](https://quackwatch.org/ncahf/articles/a-b/anthro/) (2001-01-15 ; Archive critique détaillant les racines théosophiques et ésotériques de l'anthroposophie de Rudolf Steiner et leurs répercussions sur les soins proposés (révisée 2020-12-08)).
+- **MSKCC About Herbs** · EN — [Mistletoe (European)](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/mistletoe-european) (2026-07-16 ; Monographie actualisée sur le gui européen (Viscum album), produit phare de la médecine anthroposophique en oncologie : résume les études disponibles, limites et risques (mise à jour 2026-07-16)).
 
 **Veille éducative**
 
 - AFIS · FR — [Les écoles Steiner-Waldorf, l'anthroposophie et la vaccination](https://www.afis.org/Les-ecoles-Steiner-Waldorf-et-la-vaccination).
 - Dérives scolaires · FR — [Écoles Steiner-Waldorf : ne laissons pas nos enfants aux mains des gourous scolaires](https://derives-scolaires.fr/ecoles-steiner-waldorf-ne-laissons-pas-nos-enfants-aux-mains-des-gourous-scolaires/).
+- **Kylie Sturgess (ent. Andy Lewis), Skeptical Inquirer** · EN — [Waldorf Steiner and Education – Weird and (Not So) Wonderful Schools](https://skepticalinquirer.org/exclusive/waldorf-steiner-and-education/) (2012-11-07 ; Entretien critique explorant les croyances pseudoscientifiques sous-jacentes aux écoles Steiner-Waldorf issues de la même mouvance anthroposophique).
 
 **Récits et témoignages**
 

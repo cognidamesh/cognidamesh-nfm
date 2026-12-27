@@ -112,16 +112,16 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Bien-être et fausse médecine : quand la physique quantique est récupérée par les pseudo-sciences](https://www.afis.org/Bien-etre-et-fausse-medecine-quand-la-physique-quantique-est-recuperee-par-les) (analysis of quantum terminology misuse in health claims).
-- **AFIS** · FR — [Les thérapies quantiques revisitent la physique quantique](https://www.afis.org/Les-therapies-quantiques-revisitent-la-physique-quantique) (physics critique of vibrational claims).
-- **AFIS** · FR — [Ondobiologie : l'ésotérisme recyclé](https://www.afis.org/Ondobiologie-l-esoterisme-recycle) (overview of rebranded bioenergy terminology).
 - **McGill Office for Science and Society (OSS)** · EN — [The Healy Is Old Woo in New Clothes](https://www.mcgill.ca/oss/article/critical-thinking-pseudoscience/healy-old-woo-new-clothes) (critical review of wearable frequency devices).
 - **McGill Office for Science and Society (OSS)** · EN — [Quantum University Misuses Physics to Train Fake Doctors](https://www.mcgill.ca/oss/article/medical-critical-thinking-pseudoscience/quantum-university-misuses-physics-train-fake-doctors) (assessment of unrecognized "quantum medicine" diplomas).
-- **UNADFI** · FR — [Comment expliquer le succès de la « médecine quantique » ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/comment-expliquer-le-succes-de-la-medecine-quantique/) (analysis of commercial and psychological appeal).
-- **UNADFI** · FR — [Thérapies énergétiques : un détournement de concepts scientifiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/therapies-energetiques-un-detournement-de-concepts-scientifiques/) (watchdog monitoring of energetic claims).
 - **Sadri Hassani, *Skeptical Inquirer*** · EN — [Deepak Chopra’s "Physics"](https://skepticalinquirer.org/2016/05/deepak-chopras-physics/) (Vol. 40, No. 1, 2 May 2016; physicist's critique addressing the misuse of quantum mechanics, energy, and field terminology in "quantum healing" claims).
 - **Stephen Barrett, *Quackwatch*** · EN — [Quack “Electrodiagnostic” Devices](https://quackwatch.org/related/electro/) (revised 14 February 2018, archival review; overview of electroacupuncture according to Voll, electrodermal screening, and bioresonance devices, summarizing negative double-blind studies and regulatory actions).
 - **Thomas F. Eibert, *Technische Universität München*** · EN — [A Critical Consideration of the Theories by Konstantin Meyl](https://portal.fis.tum.de/en/publications/eine-kritische-betrachtung-der-theorien-von-konstantin-meyl/) (2003, university institutional record; critical electrical-engineering review of Konstantin Meyl's scalar-wave claims and demonstration kits).
+- **AFIS** · FR — [Bien-être et fausse médecine : quand la physique quantique est récupérée par les pseudo-sciences](https://www.afis.org/Bien-etre-et-fausse-medecine-quand-la-physique-quantique-est-recuperee-par-les) (analysis of quantum terminology misuse in health claims).
+- **AFIS** · FR — [Les thérapies quantiques revisitent la physique quantique](https://www.afis.org/Les-therapies-quantiques-revisitent-la-physique-quantique) (physics critique of vibrational claims).
+- **AFIS** · FR — [Ondobiologie : l'ésotérisme recyclé](https://www.afis.org/Ondobiologie-l-esoterisme-recycle) (overview of rebranded bioenergy terminology).
+- **UNADFI** · FR — [Comment expliquer le succès de la « médecine quantique » ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/comment-expliquer-le-succes-de-la-medecine-quantique/) (analysis of commercial and psychological appeal).
+- **UNADFI** · FR — [Thérapies énergétiques : un détournement de concepts scientifiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/therapies-energetiques-un-detournement-de-concepts-scientifiques/) (watchdog monitoring of energetic claims).
 
 #### Background and personal accounts
 

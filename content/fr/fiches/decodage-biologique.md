@@ -125,6 +125,8 @@ Signaux devant alerter immédiatement un patient ou ses proches :
 - **Valentin Ruggeri, AFIS** · FR — [Les variantes du décodage biologique](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
 - **David Gorski, *Science-Based Medicine*** · EN — [The “Iron Rule of Cancer”: The dangerous cancer quackery that is the “German New Medicine”](https://sciencebasedmedicine.org/the-iron-rule-of-cancer-the-new-german-medicine-and-cancer-quackery/) (5 octobre 2009, mis à jour le 7 mars 2010, texte d'archive ; analyse oncologique détaillée des cinq lois biologiques de Ryke Geerd Hamer et des dangers mortels de l'arrêt des traitements conventionnels).
 - **David Gorski, *Science-Based Medicine*** · EN — [Biologie Totale and other bastard offspring of Ryke Geerd Hamer’s German New Medicine](https://sciencebasedmedicine.org/biologie-totale-the-french-cousin-to-the-cancer-quackery-known-as-the-german-new-medicine/) (8 mars 2010, mis à jour le 9 mars 2010, texte d'archive ; retrace comment la Biologie Totale de Claude Sabbah et des courants dérivés ont adapté les thèses de Hamer en France et au Québec, à partir d'enquêtes de Radio-Canada).
+- **Cancer Research UK** · EN — [Does stress cause cancer?](https://www.cancerresearchuk.org/about-cancer/causes-of-cancer/cancer-myths-questions/can-stress-cause-cancer) (2024-12-19 ; Mise au point de référence réfutant le mythe selon lequel le stress psychologique provoquerait directement le cancer (révisée le 2024-12-19)).
+- **Ian Olver, The Conversation** · EN — [Monday’s medical myth: stress causes cancer](https://theconversation.com/mondays-medical-myth-stress-causes-cancer-5313) (2012-02-20 ; Un oncologue explique les mécanismes biologiques de la carcinogenèse et pourquoi trois décennies d'études épidémiologiques écartent le stress comme cause directe).
 
 #### Contexte et témoignages
 
@@ -138,3 +140,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 
 - UNADFI · FR — [Que sait-on de ? La Nouvelle Médecine Germanique (Méthode Hamer)](https://www.unadfi.org/actualites/groupes-et-mouvances/que-sait-on-de-la-nouvelle-medecine-germanique-methode-hamer/).
 - CCMM · FR — [Le décodage biologique dans le viseur de la Miviludes](https://www.ccmm.asso.fr/le-decodage-biologique-dans-le-viseur-de-la-mivilude/).
+
+**Archives et débats**
+
+- **Cancer Research UK News** · EN — [Belief in fake causes of cancer is rife](https://news.cancerresearchuk.org/2018/04/26/belief-in-fake-causes-of-cancer-is-rife-0/) (2018-04-26 ; Compte rendu d'une enquête montrant la fréquence élevée des fausses croyances sur l'origine du cancer, dont le stress perçu à tort comme facteur causal par 43 % des répondants (contexte)).

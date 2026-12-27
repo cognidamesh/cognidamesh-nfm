@@ -87,4 +87,14 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-Aucune ressource externe de vulgarisation scientifique dédiée n'a encore été retenue après vérification éditoriale pour cette fiche. Pour des repères connexes sur la petite enfance, la kinésiologie éducative et l'évaluation clinique, voir la fiche [Kinésiologie appliquée et éducative (Brain Gym)](/fr/fiches/kinesiologie/), le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+- **Harriet Hall, Science-Based Medicine** · EN — [Reflex Integration Therapy](https://sciencebasedmedicine.org/reflex-integration-therapy/) (2018-05-15 ; Évaluation sceptique directe des programmes d'intégration des réflexes archaïques promus pour l'autisme, le TDAH et les troubles neurologiques sans validation solide).
+- **Katherine A. Johnson, Catherine L. McHugh & Thomas Zane, ASAT** · EN — [Is There Science Behind That? Brain Balance](https://asatonline.org/for-parents/becoming-a-savvy-consumer/is-there-science-behind-that-brain-balance/) (2021-07-25 ; Revue grand public des preuves disponibles concernant un programme commercial sensorimoteur proche ciblant les troubles neurodéveloppementaux (révisée 2022-12-31)).
+
+Pour des repères connexes sur la petite enfance, la kinésiologie éducative et l'évaluation clinique, voir la fiche [Kinésiologie appliquée et éducative (Brain Gym)](/fr/fiches/kinesiologie/), le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et la page [Méthodologie](/fr/methodologie/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Brain Balance](https://sciencebasedmedicine.org/brain-balance/) (2010-09-14 ; Analyse critique d'un programme payant de rééducation sensorimotrice promettant de corriger dyslexie, TDAH et autisme (contexte sur la même famille d'offres)).
+- **Matt Wall, The Conversation** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (2014-08-26 ; Décrypte l'usage abusif du vocabulaire des neurosciences (« neuromythes ») pour légitimer des programmes éducatifs et thérapeutiques non validés).

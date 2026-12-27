@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Open-label trials suggest symptomatic relief in knee osteoarthritis or chronic venous insufficiency, without separating mineral water from heat, exercise, and rest. Evidence is weak or absent in rheumatoid arthritis, respiratory, or metabolic diseases, despite €290M/year public spending in France without HAS review."
 claimReviewed: "Spa therapy and mineral thermal cures possess proven specific therapeutic efficacy justifying prescription across a wide range of chronic rheumatic, venous, respiratory, metabolic, or dermatological conditions."
 evidenceReason: "Open-label trials suggest symptomatic relief in knee osteoarthritis or chronic venous insufficiency, but lack blinding, fail to isolate mineral water from heat, exercise, and vacation effects, and are often industry-funded; evidence is weak or lacking in rheumatoid arthritis and respiratory/metabolic claims, with public reimbursement in France occurring without HAS clinical-benefit assessment."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 61
@@ -107,6 +107,14 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Mazarine Wairy Dupuich, The Conversation** · EN — [Spa holidays in France: ‘taking the waters’ with a doctor’s prescription](https://theconversation.com/spa-holidays-in-france-taking-the-waters-with-a-doctors-prescription-231212) (2024-06-05; Explains to English-speaking readers how prescribed thermal spa stays operate and receive reimbursement in France, highlighting their distinctiveness in Europe).
+- **Cleveland Clinic** · EN — [Types and Health Benefits of Hydrotherapy](https://health.clevelandclinic.org/what-is-hydrotherapy) (2021-11-05; Consumer overview of hydrotherapy modalities and symptomatic uses of warm or cold water for muscle and joint comfort).
 - **AFIS** · FR — [Les cures thermales sont-elles efficaces ?](https://www.afis.org/Les-cures-thermales-sont-elles-efficaces) (methodological analysis of the vacation effect and public spending).
 - **VIDAL** · FR — [Thermalisme et orientations thérapeutiques : médecine thermale](https://www.vidal.fr/sante/medecine-thermale/thermalisme-therapeutique.html) (overview of French administrative indications).
 - **VIDAL** · FR — [Cures thermales et arthrose](https://www.vidal.fr/maladies/appareil-locomoteur/arthrose-rhumatismes/cures-thermales.html) (practical patient guidance for osteoarthritis).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Cleveland Clinic** · EN — [Ice or Heat: What’s Better for Soothing Arthritis Pain?](https://health.clevelandclinic.org/heat-or-ice-for-arthritis) (2024-09-06; Practical overview of symptomatic heat and cold application for arthritis pain, putting thermal relief in context independently of mineral-water claims).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Distinguer les psychothérapies psychodynamiques brèves de la cure analytique classique. Pour l’autisme pédiatrique, les approches psychanalytiques étaient non consensuelles en 2012 et sont explicitement non recommandées par la HAS en 2026."
 claimReviewed: "Une psychothérapie psychodynamique brève peut diminuer les symptômes dépressifs chez l’adulte."
 evidenceReason: "Chez l’adulte, certaines psychothérapies psychodynamiques brèves peuvent réduire les symptômes dépressifs. Ce résultat ne valide pas la cure analytique classique."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 22
@@ -112,8 +112,10 @@ Soyez particulièrement vigilant devant tout discours qui rejette en bloc les ne
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **La Menace Théoriste** · FR — [Chronologie des positions de la HAS sur l’autisme en 2012 et 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
-- **Anna Järvinen, *The Skeptic*** · EN — [Psychoanalysis: Science or Pseudoscience? Examining the status of Freudian theory](https://www.skeptic.org.uk/2021/07/psychoanalysis-science-or-pseudoscience-examining-the-status-of-freudian-theory/) (27 juillet 2021, éd. orig. Vol. 16, n° 1, 2003, analyse d'archive ; passe en revue les débats épistémologiques sur la réfutabilité et le statut empirique de la théorie freudienne classique).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/psychanalyse/).
+- **Anna Järvinen, *The Skeptic*** · EN — [Psychoanalysis: Science or Pseudoscience? Examining the status of Freudian theory](https://www.skeptic.org.uk/2021/07/psychoanalysis-science-or-pseudoscience-examining-the-status-of-freudian-theory/) (27 juillet 2021, éd. orig. Vol. 16, n° 1, 2003, analyse d'archive ; passe en revue les débats épistémologiques sur la réfutabilité et le statut empirique de la théorie freudienne classique).
+- **Harriet Hall, Science-Based Medicine** · EN — [Freud Was a Fraud: A Triumph of Pseudoscience](https://sciencebasedmedicine.org/freud-was-a-fraud-a-triumph-of-pseudoscience/) (2017-12-12 ; Recension critique de la biographie de Frederick Crews passant en revue les failles empiriques et historiques de la psychanalyse freudienne classique).
+- **Susan McPherson, The Conversation** · EN — [Psychodynamic therapy – there’s more to it than lying on a couch talking about your childhood](https://theconversation.com/psychodynamic-therapy-theres-more-to-it-than-lying-on-a-couch-talking-about-your-childhood-52514) (2016-01-06 ; Nuance le débat en présentant l'évolution des psychothérapies psychodynamiques brèves contemporaines et leur évaluation distincte du freudisme classique).
 
 #### Contexte et témoignages
 
@@ -132,6 +134,11 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - CORTECS · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/).
 - Richard Monvoisin · FR — [Le packing](https://www.monvoisin.xyz/le-packing/).
 - **Richard Bates, *The Conversation*** · EN — [France’s autism problem – and its roots in psychoanalysis](https://theconversation.com/frances-autism-problem-and-its-roots-in-psychoanalysis-94210) (17 avril 2018 ; mise en perspective historique et institutionnelle de l'influence de la psychanalyse infantile dans l'accompagnement de l'autisme en France et des débats sur la culpabilisation maternelle).
+- **Harriet Hall, Science-Based Medicine** · EN — [Psychology and Psychotherapy: How Much Is Evidence-Based?](https://sciencebasedmedicine.org/psychology-and-psychotherapy-how-much-is-evidence-based/) (2015-03-31 ; Note de lecture sur l'importance d'évaluer rigoureusement les psychothérapies face aux pratiques héritées non testées).
+- **Peter Fonagy, BPS The Psychologist** · EN — [The outcome of psychoanalysis - The hope of a future](https://www.bps.org.uk/psychologist/outcome-psychoanalysis-hope-future) (2000-12-18 ; Archive de la British Psychological Society dressant un bilan critique précoce du manque d'essais contrôlés sur les résultats de la psychanalyse (révisée 2025-09-16)).
+- **Carlos Orsi, Skeptical Inquirer** · EN — [Freud’s Greatest Critic: The Legacy of Frederick Crews](https://skepticalinquirer.org/2026/04/freuds-greatest-critic-the-legacy-of-frederick-crews/) (2026-04-27 ; Rétrospective récente de l'œuvre critique de Frederick Crews et de l'impact des « guerres de la mémoire » sur la crédibilité scientifique de la psychanalyse freudienne (révisée 2026-05-01)).
+- **Christian Jarrett, BPS Research Digest** · EN — [Fresh doubt cast on memories of abuse recovered in therapy](https://www.bps.org.uk/research-digest/fresh-doubt-cast-memories-abuse-recovered-therapy) (2007-08-13 ; Vulgarise des travaux de psychologie cognitive montrant la faible corroboration des souvenirs d'abus retrouvés en thérapie par suggestion ou hypnose (révisée 2023-01-23)).
+- **Romeo Vitelli, Psychology Today** · EN — [Does Psychotherapy Work?](https://www.psychologytoday.com/us/blog/media-spotlight/201305/does-psychotherapy-work) (2013-05-06 ; Retrace la controverse ouverte par Hans Eysenck sur l'absence d'évaluation empirique rigoureuse des études de cas freudiennes classiques).
 
 **Récits et témoignages**
 

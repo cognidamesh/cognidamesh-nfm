@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Short-term psychodynamic therapies differ from classical psychoanalysis. For autism in children, French guidance reported lack of consensus in 2012. HAS explicitly recommends against psychoanalytic approaches in 2026."
 claimReviewed: "Short-term psychodynamic psychotherapy can reduce depressive symptoms in adults."
 evidenceReason: "Some brief psychodynamic therapies can reduce depressive symptoms in adults. This finding does not establish the efficacy of classical psychoanalysis."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 22
@@ -111,8 +111,10 @@ Be wary of claims that reject neuroscience and statistical evaluation as incompa
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **La Menace Théoriste** · FR — [How French autism guidance changed from 2012 to 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
 - **Anna Järvinen, *The Skeptic*** · EN — [Psychoanalysis: Science or Pseudoscience? Examining the status of Freudian theory](https://www.skeptic.org.uk/2021/07/psychoanalysis-science-or-pseudoscience-examining-the-status-of-freudian-theory/) (27 July 2021, orig. Vol. 16, No. 1, 2003, archival analysis; reviews epistemological debates over the testability and empirical status of classical Freudian theory).
+- **Harriet Hall, Science-Based Medicine** · EN — [Freud Was a Fraud: A Triumph of Pseudoscience](https://sciencebasedmedicine.org/freud-was-a-fraud-a-triumph-of-pseudoscience/) (2017-12-12; Critical review of Frederick Crews' reassessment detailing the historical and empirical shortcomings of classical Freudian psychoanalysis).
+- **Susan McPherson, The Conversation** · EN — [Psychodynamic therapy – there’s more to it than lying on a couch talking about your childhood](https://theconversation.com/psychodynamic-therapy-theres-more-to-it-than-lying-on-a-couch-talking-about-your-childhood-52514) (2016-01-06; Adds nuance by outlining contemporary short-term psychodynamic psychotherapies and how their empirical evaluation differs from classical Freudianism).
+- **La Menace Théoriste** · FR — [How French autism guidance changed from 2012 to 2026](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/psychanalyse/).
 
 #### Background and personal accounts
@@ -126,12 +128,17 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Richard Bates, *The Conversation*** · EN — [France’s autism problem – and its roots in psychoanalysis](https://theconversation.com/frances-autism-problem-and-its-roots-in-psychoanalysis-94210) (17 April 2018; historical and policy background explaining the legacy of child psychoanalysis in French autism services and the resulting maternal-blame debates).
+- **Harriet Hall, Science-Based Medicine** · EN — [Psychology and Psychotherapy: How Much Is Evidence-Based?](https://sciencebasedmedicine.org/psychology-and-psychotherapy-how-much-is-evidence-based/) (2015-03-31; Book review emphasizing rigorous empirical testing in psychotherapy compared with untested legacy approaches).
+- **Peter Fonagy, BPS The Psychologist** · EN — [The outcome of psychoanalysis - The hope of a future](https://www.bps.org.uk/psychologist/outcome-psychoanalysis-hope-future) (2000-12-18; Archival British Psychological Society essay offering an early critical appraisal of the limited controlled-trial evidence for psychoanalysis (updated 2025-09-16)).
+- **Carlos Orsi, Skeptical Inquirer** · EN — [Freud’s Greatest Critic: The Legacy of Frederick Crews](https://skepticalinquirer.org/2026/04/freuds-greatest-critic-the-legacy-of-frederick-crews/) (2026-04-27; Recent retrospective examining Frederick Crews' critique and the 'Memory Wars' debate over Freudian psychoanalysis' scientific standing (updated 2026-05-01)).
+- **Christian Jarrett, BPS Research Digest** · EN — [Fresh doubt cast on memories of abuse recovered in therapy](https://www.bps.org.uk/research-digest/fresh-doubt-cast-memories-abuse-recovered-therapy) (2007-08-13; Summarizes cognitive research showing memories of childhood abuse recovered during therapy are far less likely to be independently corroborated (updated 2023-01-23)).
+- **Romeo Vitelli, Psychology Today** · EN — [Does Psychotherapy Work?](https://www.psychologytoday.com/us/blog/media-spotlight/201305/does-psychotherapy-work) (2013-05-06; Reviews the decades-long evaluation debate sparked by Hans Eysenck regarding the lack of rigorous empirical testing in classical Freudian case reports).
 - AFIS · FR — [Autisme : de la mère « réfrigérateur » aux enfants cobayes](https://www.afis.org/Autisme-de-la-mere-refrigerateur-aux-enfants-cobayes).
 - AFIS · FR — [Autisme et psychanalyse : une rhétorique d'esquive et de contradiction](https://www.afis.org/Autisme-et-psychanalyse-une-rhetorique-d-esquive-et-de-contradiction).
 - La Menace Théoriste · FR — [La Psychanalyse : entre pseudoscience et dérives sectaires](https://menace-theoriste.fr/la-psychanalyse-entre-pseudoscience-et-derives-sectaires/).
 - CORTECS · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/).
 - Richard Monvoisin · FR — [Le packing](https://www.monvoisin.xyz/le-packing/).
-- **Richard Bates, *The Conversation*** · EN — [France’s autism problem – and its roots in psychoanalysis](https://theconversation.com/frances-autism-problem-and-its-roots-in-psychoanalysis-94210) (17 April 2018; historical and policy background explaining the legacy of child psychoanalysis in French autism services and the resulting maternal-blame debates).
 
 **Personal accounts**
 

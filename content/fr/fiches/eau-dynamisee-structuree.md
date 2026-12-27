@@ -93,3 +93,12 @@ Signaux d'alerte :
 
 - **AFIS** · FR — [L'eau a-t-elle une mémoire ?](https://www.afis.org/L-eau-a-t-elle-une-memoire) (retour pédagogique sur la controverse historique autour de la « mémoire de l'eau »).
 - **McGill Office for Science and Society** · EN — [Water Quackery](https://www.mcgill.ca/oss/article/health-quackery/water-quackery) (20 mars 2017 ; décryptage grand public des allégations sur l'eau « en clusters » ou « structurée »).
+- **Timothy Schmidt, The Conversation** · EN — [Don’t fall for the snake oil claims of ‘structured water’. A chemist explains why it’s nonsense](https://theconversation.com/dont-fall-for-the-snake-oil-claims-of-structured-water-a-chemist-explains-why-its-nonsense-188159) (2022-08-04 ; Explication claire d'un chimiste réfutant les promesses autour de l'eau « hexagonale », « structurée » ou « EZ » et des filtres vendus à prix fort).
+- **Kevin Folta & Mujahid Hussain, Skeptical Inquirer** · EN — [Structured Water: Distilling the Science from the Non-Potable Claims](https://skepticalinquirer.org/exclusive/structured-water-distilling-the-science-from-the-non-potable-claims/) (2026-08-20 ; Analyse récente confrontant les propriétés physico-chimiques réelles de l'eau aux allégations commerciales d'alignement moléculaire durable).
+- **Brian Dunning, Skeptoid** · EN — [Deconstructing Structured Water](https://skeptoid.com/episodes/1006) (2025-09-16 ; Épisode de vulgarisation démontant le marketing des eaux prétendument « dix fois plus hydratantes » vendues dans l'industrie du bien-être).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Cleveland Clinic** · EN — [Here’s Why Alkaline Water Doesn’t Live Up to the Hype](https://health.clevelandclinic.org/alkaline-water-dont-believe-the-marketing-hype) (2023-02-03 ; Fiche grand public rappelant que l'organisme régule naturellement son pH et que l'eau alcaline ne surpasse pas l'eau ordinaire (modalité voisine)).

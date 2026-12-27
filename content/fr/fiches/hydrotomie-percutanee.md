@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice établi sur les disques ou le cartilage. Les injections comportent des risques infectieux et toxiques. La chambre disciplinaire infirmière a prononcé des sanctions en 2023."
 claimReviewed: "Les injections sous-cutanées d’hydrotomie réhydratent les disques intervertébraux et régénèrent le cartilage sans risque majeur."
 evidenceReason: "La régénération des disques n’est pas établie. Les injections exposent à un risque infectieux."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 8
@@ -97,3 +97,5 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - Le Quotidien du Médecin · FR — [L'Ordre des médecins radie le créateur de l'hydrotomie percutanée (presse)](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee).
+- **Steven Novella, Science-Based Medicine** · EN — [Prolotherapy](https://sciencebasedmedicine.org/prolotherapy/) (2014-06-11 ; Analyse critique des injections répétées de solutions locales visant à « régénérer » les tissus articulaires ou ligamentaires (modalité parente ; ne traite pas de l'hydrotomie percutanée française)).
+- **Grant P. Bagley et al. (republié par Quackwatch)** · EN — [Medicare Policy for Prolotherapy Coverage](https://quackwatch.org/related/prolo/) (2001-04-11 ; Document d'archive reproduisant la décision de non-remboursement de Medicare sur la prolothérapie lombaire faute de preuves suffisantes (modalité parente)).

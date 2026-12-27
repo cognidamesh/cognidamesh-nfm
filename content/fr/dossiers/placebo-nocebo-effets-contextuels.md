@@ -3,7 +3,7 @@ title: "Effets placebo, nocebo et effets contextuels : mécanismes, limites et p
 slug: "placebo-nocebo-effets-contextuels"
 section: "dossiers"
 summary: "Mise au point scientifique sur la terminologie, les essais contrôlés, les bases neurobiologiques, l'effet nocebo, les placebos en ouvert et l'usage rhétorique du placebo dans les pratiques non conventionnelles."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -198,6 +198,9 @@ Retrouvez ces repères sur l'[homéopathie](/fr/fiches/homeopathie/), l'[acupunc
 - **Christopher Labos, McGill OSS** · EN — [Placebo effect is real, and complicated](https://www.mcgill.ca/oss/article/medical-critical-thinking/placebo-effect-real-and-complicated) (8 décembre 2023 ; synthèse accessible sur les mécanismes de l'effet placebo, la régression vers la moyenne et les limites éthiques de la prescription de traitements inactifs).
 - **Ben Colagiuri & Cosette Saunders, *The Conversation*** · EN — [You can catch the ‘nocebo’ effect from family, friends – even social media. But what is it, actually?](https://theconversation.com/you-can-catch-the-nocebo-effect-from-family-friends-even-social-media-but-what-is-it-actually-249844) (20 mars 2025 ; article de vulgarisation sur le rôle de l'apprentissage social et des attentes médiatiques dans l'effet nocebo).
 - **Mike Hall, *The Skeptic*** · EN — [Placebo surgery: why performing fake operations doesn't actually help anyone](https://www.skeptic.org.uk/2025/01/placebo-surgery-why-performing-fake-operations-doesnt-actually-help-anyone/) (20 janvier 2025 ; vulgarisation sur les essais chirurgicaux à groupe simulé et la distinction entre artefact méthodologique, effet contextuel et bénéfice spécifique).
+- **David Gorski, Science-Based Medicine** · EN — [The myth of the magically powerful placebo returns](https://sciencebasedmedicine.org/the-myth-of-the-magically-powerful-placebo-returns/) (2026-04-27 ; Mise au point récente démontant l'idée exagérée selon laquelle les effets placebo égaleraient les traitements spécifiques, et son instrumentalisation par les pseudo-médecines).
+- **Cleveland Clinic** · EN — [What’s the Nocebo Effect? Examples and Effects on Your Health](https://health.clevelandclinic.org/nocebo-effect) (2024-11-19 ; Vulgarisation médicale claire de l'effet nocebo et de la manière dont les attentes négatives peuvent amplifier la perception d'effets indésirables).
+- **Harvard Health Publishing** · EN — [Statin side effects: Is the power of suggestion at play?](https://www.harvardhealth.org/cholesterol-and-lipids/statin-side-effects-is-the-power-of-suggestion-at-play) (2017-07-01 ; Illustre concrètement l'effet nocebo à partir de l'étude des douleurs musculaires rapportées sous statines en ouvert par rapport à l'aveugle).
 
 #### Contexte et témoignages
 

@@ -91,4 +91,11 @@ Warning signs:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- No dedicated secondary reading on Focusing has yet been selected following documentary review.
+- **APA Dictionary of Psychology** · EN — [focusing](https://dictionary.apa.org/focusing) (2018-04-19; Standard reference definition describing the experiential Focusing process developed by Eugene Gendlin within humanistic psychotherapy).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Cleveland Clinic** · EN — [What Is Humanistic Therapy?](https://health.clevelandclinic.org/humanistic-therapy) (2025-02-25; Consumer overview of humanistic psychotherapy (the broader framework of Focusing), covering its core principles and suitability limits).
+- **Cleveland Clinic** · EN — [5 Types of Therapy: Which Is Best for You?](https://health.clevelandclinic.org/types-of-psychotherapy) (2021-10-25; Comparative overview of major psychotherapy families, situating humanistic-experiential approaches alongside cognitive-behavioral therapies).

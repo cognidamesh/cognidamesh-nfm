@@ -100,14 +100,14 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **VIDAL** · FR — [Message d'alerte contre la Solution minérale Miracle (MMS)](https://www.vidal.fr/actualites/23367-message-d-alerte-contre-la-solution-minerale-miracle-qui-pretent-traiter-de-nombreuses-maladies-infectieuses.html) (clinical summary of public-health alerts and lack of medical validity).
-- **VIDAL** · FR — [Un dangereux miracle…](https://www.vidal.fr/actualites/17952-un-dangereux-miracle.html) (pharmacological breakdown of sodium chlorite).
 - **McGill Office for Science and Society (OSS)** · EN — [Miracle Mineral Solution is a Nightmare](https://www.mcgill.ca/oss/article/cancer-controversial-science-health-news-quackery/miracle-mineral-solution-nightmare) (analysis of the chemistry and false autism and cancer claims).
 - **McGill Office for Science and Society (OSS)** · EN — [Nonsense About the Coronavirus Goes Viral](https://www.mcgill.ca/oss/article/health-pseudoscience/nonsense-about-coronavirus-goes-viral) (fact-check on antiviral claims spread during the pandemic).
-- **UNADFI** · FR — [Risques du MMS comme pseudo-thérapie](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/risques-du-mms-comme-pseudo-therapie/) (watchdog overview of risks and promotion).
-- **UNADFI** · FR — [Genesis II et le MMS](https://www.unadfi.org/actualites/groupes-et-mouvances/genesis-ii-et-le-mms/) (profile of the pseudo-religious organization promoting MMS).
 - **Flora Teoh (ed.), *Science Feedback* (*Health Feedback*)** · EN — [Bleaching agent chlorine dioxide is toxic, isn’t cure for autism](https://science.feedback.org/review/bleaching-agent-chlorine-dioxide-toxic-isnt-cure-autism/) (5 December 2024; fact-check summarizing chlorine dioxide toxicity, regulatory warnings, and the lack of evidence behind autism protocols).
 - **David Gorski, *Science-Based Medicine*** · EN — [Bleaching away what ails you: The Genesis II Church is still selling Miracle Mineral Supplement as a cure-all](https://sciencebasedmedicine.org/miracle-mineral-supplement-as-a-cure-all/) (22 April 2019; detailed review of MMS promotion by the Genesis II Church, protocols administered to autistic children, and FDA warnings).
+- **VIDAL** · FR — [Message d'alerte contre la Solution minérale Miracle (MMS)](https://www.vidal.fr/actualites/23367-message-d-alerte-contre-la-solution-minerale-miracle-qui-pretent-traiter-de-nombreuses-maladies-infectieuses.html) (clinical summary of public-health alerts and lack of medical validity).
+- **VIDAL** · FR — [Un dangereux miracle…](https://www.vidal.fr/actualites/17952-un-dangereux-miracle.html) (pharmacological breakdown of sodium chlorite).
+- **UNADFI** · FR — [Risques du MMS comme pseudo-thérapie](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/risques-du-mms-comme-pseudo-therapie/) (watchdog overview of risks and promotion).
+- **UNADFI** · FR — [Genesis II et le MMS](https://www.unadfi.org/actualites/groupes-et-mouvances/genesis-ii-et-le-mms/) (profile of the pseudo-religious organization promoting MMS).
 
 #### Background and personal accounts
 

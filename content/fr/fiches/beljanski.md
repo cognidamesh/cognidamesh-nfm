@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice démontré sur la survie ou la rémission du cancer. L’essai exploratoire sur des fragments d’ARN portait sur les plaquettes. Renoncer au traitement oncologique expose à un risque majeur."
 claimReviewed: "Les produits Beljanski peuvent remplacer un traitement anticancéreux et améliorer la survie."
 evidenceReason: "Aucun gain de survie établi. Remplacer un traitement anticancéreux expose à une perte de chance."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 17
@@ -83,8 +83,10 @@ Il est donc **établi** qu'aucun essai clinique de phase III ne démontre une ef
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **MSKCC *About Herbs*** · EN — [Pao pereira](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pao-pereira) (mis à jour le 23 mai 2025 ; monographie dédiée à l'extrait d'écorce de *Geissospermum vellosii* commercialisé en oncologie alternative, rappelant que seules des données précliniques existent et que la sécurité et l'efficacité chez l'humain ne sont pas établies).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/beljanski/).
+- **MSKCC *About Herbs*** · EN — [Pao pereira](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pao-pereira) (mis à jour le 23 mai 2025 ; monographie dédiée à l'extrait d'écorce de *Geissospermum vellosii* commercialisé en oncologie alternative, rappelant que seules des données précliniques existent et que la sécurité et l'efficacité chez l'humain ne sont pas établies).
+- **MSKCC About Herbs** · EN — [Ginkgo](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginkgo) (2023-08-09 ; Monographie de référence sur Ginkgo biloba (extrait également commercialisé dans la gamme Beljanski), précisant ses usages étudiés et ses risques d'interactions).
+- **NCCIH** · EN — [Cancer and Complementary Health Approaches: What You Need To Know](https://www.nccih.nih.gov/health/cancer-and-complementary-health-approaches-what-you-need-to-know) (2021-10-01 ; Fiche grand public rappelant de ne pas substituer des produits non prouvés aux traitements anticancéreux validés et d'aborder tout complément avec son oncologue (mis à jour octobre 2021)).
 
 #### Contexte et témoignages
 
@@ -97,3 +99,4 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - CORTECS · FR — [Naturopathie et médecine : une relation ambiguë](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/).
+- **Varro E. Tyler, Quackwatch** · EN — [False Tenets of Paraherbalism](https://quackwatch.org/related/paraherbalism/) (1999-08-31 ; Archive de pharmacognosie analysant les sophismes récurrents du marketing « paraherbaliste » autour des extraits de plantes présentés comme traitements miracles).

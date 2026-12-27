@@ -100,9 +100,11 @@ La naturopathie cumule des risques sur les quatre axes de vigilance clinique et 
 - **Inserm, Canal Détox** · FR — [Jeûne et cancer, quels protocoles ont été évalués ?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/).
 - **Julie Pacorel, AFP Factuel** · FR — [Enquête sur les promesses de guérison par le jeûne](https://factuel.afp.com/doc.afp.com.34HP8J9).
 - **AFP Factuel** · FR — [Régimes alcalins et cancer](https://factuel.afp.com/doc.afp.com.34NB77D).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/naturopathie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Pushing Naturopathy in Canada](https://sciencebasedmedicine.org/pushing-naturopathy-in-canada/) (11 janvier 2023 ; analyse critique des campagnes promouvant les naturopathes en soins primaires, soulignant l'hétérogénéité des pratiques et les écarts avec la médecine fondée sur les preuves).
 - **Barry L. Beyerstein, *Quackwatch*** · EN — [Naturopathy: A Critical Analysis](https://quackwatch.org/naturopathy/general/beyerstein/) (12 mai 2004, texte d'archive ; distingue les conseils d'hygiène de vie courants du vitalisme et des modalités non validées intégrées aux cursus de naturopathie).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/naturopathie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-naturopathie/).
+- **Jason Gencher, McGill Office for Science and Society** · EN — [Naturally Trained, Medical Pains](https://www.mcgill.ca/oss/article/health-news/naturally-trained-medical-pains) (2017-03-20 ; Compare la formation revendiquée par les naturopathes nord-américains au cursus médical standard et souligne les limites de leurs affirmations diagnostiques (billet d'un stagiaire OSS)).
+- **Pablo Rougerie (éd.), Science Feedback** · EN — [Naturopath promotes scientifically unsubstantiated claim that cayenne pepper is “the most powerful blood thinner”](https://science.feedback.org/review/naturopath-promotes-scientifically-unsubstantiated-claim-cayenne-pepper-most-powerful-blood-thinner) (2023-10-19 ; Vérification d'allégations virales portées par une naturopathe attribuant au piment de Cayenne un puissant effet anticoagulant sans preuve clinique chez l'humain).
 
 #### Contexte et témoignages
 
@@ -114,6 +116,7 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - La Menace Théoriste · FR — [Le discours de Thierry Casasnovas est-il dangereux ?](https://menace-theoriste.fr/11820-2/).
 - La Menace Théoriste · FR — [Pungao : entre FakeMed et mésinformation médicale](https://menace-theoriste.fr/pungao-entre-fakemed-et-mesinformation-medicale/).
 - CORTECS · FR — [Naturopathie et exercices illégaux de la médecine et de la diététique](https://cortecs.org/science-croyances/naturopathie-et-exercices-illegaux-de-la-medecine-et-de-la-dietetique/).
+- **NHS** · EN — [Herbal medicines and complementary therapies](https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/) (2026-05-01 ; Repères institutionnels du NHS distinguant la médecine standard des thérapies complémentaires et détaillant les précautions d'emploi et risques d'interactions (révisée le 2026-05-01)).
 
 **Emprise et pratiques commerciales**
 

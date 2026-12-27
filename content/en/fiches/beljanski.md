@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "There is no established benefit for cancer survival or remission. An exploratory trial of RNA fragments studied platelet recovery. Forgoing oncology treatment poses a major risk."
 claimReviewed: "Beljanski products can replace cancer treatment and improve survival."
 evidenceReason: "No proven survival benefit. Replacing cancer treatment risks losing a chance of recovery."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 17
@@ -84,6 +84,8 @@ It is **established** that no phase III clinical trial proves anticancer efficac
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **MSKCC *About Herbs*** · EN — [Pao pereira](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pao-pereira) (updated 23 May 2025; monograph on the *Geissospermum vellosii* bark extract marketed in alternative oncology, noting that only preclinical data exist and that human safety and efficacy remain undetermined).
+- **MSKCC About Herbs** · EN — [Ginkgo](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginkgo) (2023-08-09; Reference monograph on Ginkgo biloba (also marketed within the Beljanski range), detailing studied uses and interaction risks).
+- **NCCIH** · EN — [Cancer and Complementary Health Approaches: What You Need To Know](https://www.nccih.nih.gov/health/cancer-and-complementary-health-approaches-what-you-need-to-know) (2021-10-01; Consumer guidance stressing not to replace or delay proven cancer treatments with unproven products and to discuss supplements with an oncology team (updated October 2021)).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/beljanski/).
 
 #### Background and personal accounts
@@ -96,4 +98,5 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Varro E. Tyler, Quackwatch** · EN — [False Tenets of Paraherbalism](https://quackwatch.org/related/paraherbalism/) (1999-08-31; Archival pharmacognosy essay dismantling recurring 'paraherbalism' marketing claims for botanical extracts promoted as miracle cures).
 - CORTECS · FR — [Naturopathie et médecine : une relation ambiguë](https://cortecs.org/science-croyances/naturopathie-et-medecine-une-relation-ambigue/).

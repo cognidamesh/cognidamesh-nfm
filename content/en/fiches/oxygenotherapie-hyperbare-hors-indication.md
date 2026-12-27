@@ -95,3 +95,12 @@ Red flags:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Science-Based Medicine** · EN — [Is there no end to unscientific treatments for autism?](https://sciencebasedmedicine.org/is-there-no-end-to-unscientific-treatments-for-autism) (critical overview of commercial off-label hyperbaric chamber marketing for autism).
+- **Christopher Labos, McGill Office for Science and Society** · EN — [Hyperbaric Oxygen Therapy May Just Be Hot Air for Many](https://www.mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition/hyperbaric-oxygen-therapy-may-just-be-hot-air-many) (2024-09-27; Clearly separates established medical indications for hyperbaric oxygen therapy from private off-label marketing (autism, Lyme, sports recovery)).
+- **David Gorski, Science-Based Medicine** · EN — [Quackery (still) kills: A five-year-old boy dies in a hyperbaric oxygen chamber](https://sciencebasedmedicine.org/quackery-still-kills-a-five-year-old-boy-dies-in-a-hyperbaric-oxygen-chamber/) (2025-03-17; Safety and regulatory commentary following the fatal 2025 hyperbaric-chamber incident involving a five-year-old boy receiving off-label treatment for ADHD).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [So You Want to Pop Into a Hyperbaric Oxygen Chamber to Rid Yourself of Wrinkles?](https://www.mcgill.ca/oss/article/health-pseudoscience/so-you-want-pop-hyperbaric-oxygen-chamber-rid-yourself-wrinkles) (2020-01-16; Examines commercial anti-aging and cosmetic claims for hyperbaric oxygen chambers in the absence of reliable clinical evidence).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **ASAT** · EN — [ASAT Responds to Charlotte Observer’s “Hyperbaric oxygen therapy is healing many ills”](https://asatonline.org/media_watch/asat-responds-to-charlotte-observers-hyperbaric-oxygen-therapy-is-healing-many-ills/) (2012-09-16; Archival media-watch letter distinguishing validated medical uses of HBOT from the lack of evidence supporting it for autism (updated 2019-11-20)).

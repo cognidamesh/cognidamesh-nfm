@@ -89,8 +89,8 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **CORTECS** · FR — [Analyzing an advertisement for colon cleansing](https://cortecs.org/superieur/exercice-decryptage-de-la-colotherapie-la-nouvelle-therapie-qui-stoppe-plus-de-114-maladies-en-detoxifiant-votre-colon/).
 - **Ada McVean, McGill** · EN — [Does the colon need a detox?](https://www.mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning).
 - **Cleveland Clinic Health Essentials** · EN — [Why You Should Avoid Colon Cleansing](https://health.clevelandclinic.org/colon-cleansing-is-it-safe) (13 June 2025; clinical patient guidance distinguishing medical bowel preparation from commercial colon hydrotherapy and outlining perforation and electrolyte risks).
 - **NCAHF via *Quackwatch*** · EN — [NCAHF Position Paper on Colonic Irrigation](https://quackwatch.org/ncahf/pp/colonic/) (posted 3 December 2020, legacy position paper; historical review addressing "autointoxication" claims and documented infectious and mechanical complications).
+- **CORTECS** · FR — [Analyzing an advertisement for colon cleansing](https://cortecs.org/superieur/exercice-decryptage-de-la-colotherapie-la-nouvelle-therapie-qui-stoppe-plus-de-114-maladies-en-detoxifiant-votre-colon/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/hydrotherapie-du-colon/).

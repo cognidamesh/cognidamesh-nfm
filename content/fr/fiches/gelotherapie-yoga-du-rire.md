@@ -100,4 +100,11 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- Aucune lecture complémentaire secondaire dédiée au dispositif ou à la gélothérapie n'a encore été retenue à l'issue du contrôle documentaire.
+- **Mark Crislip, Science-Based Medicine** · EN — [Risibility. The Superior Therapeutic Intervention?](https://sciencebasedmedicine.org/risibility-the-superior-therapeutic-intervention/) (2010-07-30 ; Critique sceptique des allégations médicales attribuées au rire thérapeutique et des biais méthodologiques courants des études de gélothérapie).
+- **Steve Ellen, The Conversation** · EN — [The lowdown on laughter: from boosting immunity to releasing tension](https://theconversation.com/the-lowdown-on-laughter-from-boosting-immunity-to-releasing-tension-56568) (2016-03-22 ; Fait la part des choses entre détente subjective liée au rire et promesses thérapeutiques infondées (immunité, guérison du cancer)).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Laughter Is The Best Medicine](https://www.mcgill.ca/oss/article/health-and-nutrition-trotter-public-science-symposium/laughter-best-medicine) (2017-10-19 ; Billet introductif vulgarisant la distinction entre bien-être psychologique et preuve clinique à propos de l'adage « le rire est le meilleur remède »).

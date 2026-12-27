@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "NLP's core tenets (VAKOG sensory systems, eye-accessing cues, brain reprogramming) are experimentally refuted, and clinical reviews find insufficient evidence of specific efficacy. Misuse is reported in coaching and 'total biology' offshoots."
 claimReviewed: "Neuro-linguistic programming (NLP) relies on validated neuropsychological principles (VAKOG systems, eye-accessing cues) and constitutes an effective psychotherapy."
 evidenceReason: "Its core tenets (eye-accessing cues, sensory representational systems) are experimentally refuted, and systematic reviews find insufficient evidence of specific clinical efficacy."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 44
@@ -103,13 +103,15 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Martin Parkinson, *The Skeptic*** · EN — [A Brief Introduction to NLP (Neuro Linguistic Programming)](https://www.skeptic.org.uk/2003/08/intro-to-nlp/) (Vol. 16, No. 3, 11 August 2003, updated 23 June 2021, archival review; critical breakdown of NLP's origins, preferred sensory representational systems, and eye-accessing cue claims).
+- **Adam R. Nicholls, *The Conversation*** · EN — [Five unscientific methods some sports coaches use](https://theconversation.com/five-unscientific-methods-some-sports-coaches-use-99422) (9 July 2018; summarizes the lack of convincing empirical evidence for NLP alongside learning styles and Brain Gym in coaching programs).
+- **Brian Dunning, Skeptoid** · EN — [NLP: Neuro-linguistic Programming](https://skeptoid.com/episodes/155) (2009-05-26; Skeptical breakdown of NLP's origins and the gap between its scientific-sounding terminology and empirical findings in psychology).
+- **Gary W. Wood, BPS The Psychologist** · EN — [Self-Help and Wellbeing: Ifs, nots, myths, and knots](https://www.bps.org.uk/psychologist/self-help-and-wellbeing-ifs-nots-myths-and-knots) (2020-10-01; Critical excerpt published by the British Psychological Society examining popular self-help myths, including widely marketed NLP claims (updated 2025-09-10)).
 - **AFIS** · FR — [La programmation neurolinguistique ou l'art de manipuler ses semblables](https://www.afis.org/La-programmation-neurolinguistique-ou-l-art-de-manipuler-ses-semblables) (critical overview of NLP's origins and concepts).
 - **AFIS** · FR — [La programmation neuro-linguistique et les mouvements oculaires](https://www.afis.org/La-programmation-neuro-linguistique-et-les-mouvements-oculaires) (detailed look at experimental failure of eye-cue claims).
 - **AFIS** · FR — [Programmation neuro-linguistique : des formations sur décalogue](https://www.afis.org/Programmation-neuro-linguistique-des-formations-sur-decalogue) (critique of the commercial NLP certification market).
 - **UNADFI** · FR — [Programmation Neurolinguistique](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/programmation-neurolinguistique/) (critical overview and warning signs around misuses).
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (context on brief personal-development approaches).
-- **Martin Parkinson, *The Skeptic*** · EN — [A Brief Introduction to NLP (Neuro Linguistic Programming)](https://www.skeptic.org.uk/2003/08/intro-to-nlp/) (Vol. 16, No. 3, 11 August 2003, updated 23 June 2021, archival review; critical breakdown of NLP's origins, preferred sensory representational systems, and eye-accessing cue claims).
-- **Adam R. Nicholls, *The Conversation*** · EN — [Five unscientific methods some sports coaches use](https://theconversation.com/five-unscientific-methods-some-sports-coaches-use-99422) (9 July 2018; summarizes the lack of convincing empirical evidence for NLP alongside learning styles and Brain Gym in coaching programs).
 
 #### Background and personal accounts
 
@@ -122,3 +124,7 @@ These documents describe debates and critical investigations. They cannot establ
 - **Méta de Choc** · FR — [Comment repérer un coaching dangereux ?](https://metadechoc.fr/podcast/comment-reperer-un-coaching-dangereux/) (practical cues for identifying high-risk coaching offers).
 - **Méta de Choc** · FR — [Le business des croyances en entreprise](https://metadechoc.fr/podcast/le-business-des-croyances-en-entreprise/) (investigation into pseudoscientific beliefs in human resources).
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (critique of unregulated training markets).
+
+**Archives and commentary**
+
+- **Stephen Barrett, Quackwatch** · EN — [Mental Help: Procedures to Avoid](https://quackwatch.org/related/mentserve/) (2008-11-09; Critical directory cataloguing questionable or poorly substantiated mental-health interventions to avoid (updated 2023-11-08; broader context)).

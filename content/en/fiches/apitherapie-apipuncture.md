@@ -114,9 +114,9 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [L'apipuncture : ou comment se soigner « naturellement » en massacrant des abeilles](https://www.afis.org/L-apipuncture-ou-comment-se-soigner-naturellement-en-massacrant-des-abeilles) (critical review of therapeutic bee stings).
-- **VIDAL** · FR — [Gelée royale — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/gelee-royale.html) (summary of European rejection of health claims and allergy precautions).
-- **VIDAL** · FR — [Propolis — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/propolis.html) (European regulatory status and sensitization risks).
 - **McGill OSS** · EN — [Real Gold or Fool's Gold: The Controversies of Bee Pollen](https://www.mcgill.ca/oss/article/critical-thinking-student-contributors-health-and-nutrition/real-gold-or-fools-gold-controversies-bee-pollen) (critical look at bee-pollen claims).
 - **McGill OSS** · EN — [A Bite into the Science of Venoms](https://www.mcgill.ca/oss/article/medical-history-did-you-know/bite-science-venoms) (scientific overview of venoms in medicine).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Bee Venom is Snake Oil](https://sciencebasedmedicine.org/bee-venom-is-snake-oil/) (25 April 2018; critical overview of bee venom acupuncture covering the 2018 death of a Spanish woman after bee venom acupuncture, the UK Food Standards Agency action on bee-venom honey, and the gap between preclinical findings and clinical evidence).
+- **AFIS** · FR — [L'apipuncture : ou comment se soigner « naturellement » en massacrant des abeilles](https://www.afis.org/L-apipuncture-ou-comment-se-soigner-naturellement-en-massacrant-des-abeilles) (critical review of therapeutic bee stings).
+- **VIDAL** · FR — [Gelée royale — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/gelee-royale.html) (summary of European rejection of health claims and allergy precautions).
+- **VIDAL** · FR — [Propolis — Complément alimentaire](https://www.vidal.fr/parapharmacie/complements-alimentaires/propolis.html) (European regulatory status and sensitization risks).

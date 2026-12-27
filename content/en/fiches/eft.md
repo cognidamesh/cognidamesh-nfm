@@ -106,10 +106,10 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Réveiller les neurones du bonheur](https://www.afis.org/Reveiller-les-neurones-du-bonheur) (critical column on EFT marketing promises and session fees).
 - **McGill Office for Science and Society (OSS)** · EN — [Cracked Science 27: Tapping Into Emotional Freedom Technique](https://www.mcgill.ca/oss/article/health-videos/cracked-science-27-tapping-emotional-freedom-technique) (accessible critique separating exposure from tapping).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Emotional Freedom Technique – Acupuncture for the Mind](https://sciencebasedmedicine.org/emotional-freedom-technique-acupuncture-for-the-mind/) (27 April 2022; critical evaluation of acupoint-tapping premises and methodological weaknesses in EFT trials that fail to separate tapping from ordinary exposure or relaxation).
 - **Peter Panayi, *The Skeptic*** · EN — [Therapy on tap: Thought Field Therapy offers superficial solutions to deep disturbances](https://www.skeptic.org.uk/2020/11/thought-field-therapy/) (17 November 2020; review by a clinical psychology PhD researcher examining Thought Field Therapy, EFT's direct precursor, and the gap between anecdotal claims and dismantling evidence).
+- **AFIS** · FR — [Réveiller les neurones du bonheur](https://www.afis.org/Reveiller-les-neurones-du-bonheur) (critical column on EFT marketing promises and session fees).
 
 #### Background and personal accounts
 

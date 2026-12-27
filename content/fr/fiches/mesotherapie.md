@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des essais hétérogènes suggèrent un bénéfice antalgique. Des infections graves ont été rapportées. La France interdit plusieurs procédés de destruction des cellules graisseuses à visée esthétique."
 claimReviewed: "Pour les douleurs musculo-squelettiques, la mésothérapie soulage mieux que les médicaments administrés par voie générale."
 evidenceReason: "Pour les douleurs musculaires et articulaires, les comparaisons entre traitements restent hétérogènes."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 7
@@ -92,8 +92,9 @@ Signaux d'alerte :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Ministère français de la Santé** · FR — [Distinguer infiltration et mésothérapie, dépliant historique](https://sante.gouv.fr/IMG/pdf/depliant_mesotherapie.pdf#page=2).
-- ***Quackwatch*** · EN — [Mesotherapy Not Proven As a Safe Alternative to Liposuction](https://quackwatch.org/related/meso/) (révisé le 29 novembre 2007, note d'archive ; résumé du rapport 2005 de l'American Society of Plastic Surgeons mettant en garde contre les promesses de lipolyse esthétique par injections).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/mesotherapie/).
+- ***Quackwatch*** · EN — [Mesotherapy Not Proven As a Safe Alternative to Liposuction](https://quackwatch.org/related/meso/) (révisé le 29 novembre 2007, note d'archive ; résumé du rapport 2005 de l'American Society of Plastic Surgeons mettant en garde contre les promesses de lipolyse esthétique par injections).
+- **Vanessa Ngan (màj Dr Ebtisam Elghblawi), DermNet NZ** · EN — [Mesotherapy](https://dermnetnz.org/topics/mesotherapy) (2018-10-01 ; Fiche dermatologique synthétique retraçant l'origine française de la mésothérapie, ses effets indésirables possibles et l'absence d'autorisation FDA ou d'aval de l'ASPS).
 
 #### Contexte et témoignages
 
@@ -102,3 +103,5 @@ Ces documents situent les débats et les enquêtes documentées. Ils ne mesurent
 **Archives et enquêtes**
 
 - ***Quackwatch*** · EN — [Outbreak of Mesotherapy-Associated Skin Reactions](https://quackwatch.org/related/meso2/) (11 novembre 2005, rapport d'archive ; republication d'une enquête du CDC de 2005 portant sur 14 cas d'infections cutanées prolongées à mycobactéries après mésothérapie non autorisée).
+- **Christopher Rudge, The Conversation** · EN — [Botox and fillers to come under greater scrutiny by the medical regulator. Will it be too little too late?](https://theconversation.com/botox-and-fillers-to-come-under-greater-scrutiny-by-the-medical-regulator-will-it-be-too-little-too-late-212866) (2023-09-06 ; Éclairage réglementaire sur le durcissement des contrôles publicitaires et de consentement visant les injections esthétiques non chirurgicales (contexte voisin)).
+- **Cleveland Clinic** · EN — [Cellulite: What It Is, Causes, Location & Treatment](https://my.clevelandclinic.org/health/diseases/17694-cellulite) (2023-08-24 ; Fiche patient décrivant brièvement la mésothérapie parmi les options proposées contre la cellulite et rappelant le caractère temporaire ou limité des traitements disponibles (révisée 2026-02-25)).

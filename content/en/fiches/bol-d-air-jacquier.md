@@ -90,4 +90,12 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet cleared editorial review for this sheet. Methodological background on placebo and contextual effects is available in the dossier [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) and on the [Methodology](/en/methodologie/) page.
+Methodological background on placebo and contextual effects is available in the dossier [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) and on the [Methodology](/en/methodologie/) page.
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Oxygen Myths That Refuse to Die](https://sciencebasedmedicine.org/oxygen-myths-that-refuse-to-die/) (2014-11-11; Examines commercial claims surrounding consumer oxygenation products and wellness devices (parent modality; does not cover Bol d'Air Jacquier directly)).
+- **Saul Green, Quackwatch** · EN — [Oxygenation Therapy: Unproven Treatments for Cancer and AIDS](https://quackwatch.org/related/cancer/oxygen/) (2001-06-17; Archival critical review of historical tissue-hypoxia claims used to promote oxygenation therapies (parent modality, updated 2020-05-06; does not address Bol d'Air Jacquier specifically)).
+- **Steven Novella, Science-Based Medicine** · EN — [Extracorporeal Blood Oxygenation and Ozonation](https://sciencebasedmedicine.org/extracorporeal-blood-oxygenation-and-ozonation/) (2025-12-10; Skeptical review of wellness-industry oxygenation and ozonation marketing claims outside standard medicine (parent modality; Bol d'Air Jacquier is not evaluated directly)).

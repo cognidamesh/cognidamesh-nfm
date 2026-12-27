@@ -133,10 +133,10 @@ Practical safeguards for patients:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **INCa** · FR — [Discussing complementary care with the cancer team (web archive of 12 July 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 - **Jonathan Jarry, McGill OSS** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (29 October 2020; explainer analyzing how unvalidated practices enter academic hospitals under the "integrative medicine" label).
 - **Edzard Ernst, *The Skeptic*** · EN — [Integrative medicine: Mixing cow pie with apple pie](https://www.skeptic.org.uk/2021/03/integrative-medicine-mixing-cow-pie-with-apple-pie/) (12 March 2021; point-by-point critique of common definitions of integrative medicine and their adoption of principles already belonging to evidence-based care).
 - **David Gorski, *Science-Based Medicine*** · EN — [“Integrative” medicine versus “alternative” medicine](https://sciencebasedmedicine.org/integrative-medicine-versus-alternative-medicine/) (15 May 2016; discussion of the terminological shift from "alternative" to "complementary" and "integrative" medicine and its implications for evidentiary standards).
+- **INCa** · FR — [Discussing complementary care with the cancer team (web archive of 12 July 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 
 #### Background and personal accounts
 
@@ -144,6 +144,9 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Stephen Barrett, Quackwatch** · EN — [Be Wary of “Alternative,” “Complementary,” and “Integrative” Health Methods](https://quackwatch.org/related/altwary/) (2022-04-17; Critical overview tracing how questionable practices adopt labels such as complementary or integrative medicine, advocating classification by evidence).
+- **Cancer Research UK** · EN — [The safety of complementary and alternative therapies](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/about/safety) (2022-04-13; Patient safety guide detailing potential interactions between complementary products such as antioxidant supplements and standard cancer therapies).
+- **John Dwyer, The Conversation** · EN — [Panacea or placebo: doctors should only practise evidence‑based medicine](https://theconversation.com/panacea-or-placebo-doctors-should-only-practise-evidence-based-medicine-2212) (2011-07-10; Australian physician commentary arguing that doctors should strictly restrict clinical practice to evidence-based interventions rather than unproven alternatives).
 - AFIS · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences).
 - La Menace Théoriste · FR — [Un congrès de fausses médecines à l'Université de Clermont-Ferrand](https://menace-theoriste.fr/un-congres-de-fausses-medecines-a-luniversite-de-clermont-ferrand/).
 - La Menace Théoriste · FR — [Charlatanisme à la faculté de médecine de Nantes](https://menace-theoriste.fr/charlatanisme-a-la-faculte-de-medecine-de-nantes/).

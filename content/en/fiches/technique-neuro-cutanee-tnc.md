@@ -84,4 +84,12 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet been retained after editorial review for this sheet. For related manual practices and context, see [Osteopathy](/en/fiches/osteopathie/), [Fasciatherapy](/en/fiches/fasciatherapie/), and [Poyet Method](/en/fiches/methode-poyet/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+For related manual practices and context, see [Osteopathy](/en/fiches/osteopathie/), [Fasciatherapy](/en/fiches/fasciatherapie/), and [Poyet Method](/en/fiches/methode-poyet/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (2022-10-14; Examines methodological shortcomings of osteopathy (parent family cited by NCT; does not evaluate the Neuro-Cutaneous Technique directly)).
+- **Paul Ingraham, PainScience** · EN — [Basic Self-Massage Tips for Muscle Knots](https://www.painscience.com/articles/self-massage.php) (2008-08-03; Pragmatic guide to myofascial trigger points and self-massage (updated 2026-09-14), tempering claims made for proprietary manual methods (parent modality)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Can Airrosti Really Resolve Most Chronic Pain in Just Three Visits?](https://sciencebasedmedicine.org/can-airrosti-really-resolve-most-chronic-pain-in-just-three-visits/) (2014-11-04; Critical case study of a branded manual-release method claiming rapid resolution of soft-tissue pain (parent modality)).

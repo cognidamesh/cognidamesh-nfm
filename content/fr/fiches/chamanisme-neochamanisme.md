@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Le néochamanisme mêle croyances ésotériques et substances puissantes hors contrôle médical. L'ayahuasca est classée stupéfiant en France (risques sérotoninergiques et psychotiques) et le venin de grenouille kambo provoque des complications mortelles, dans un contexte documenté d'emprise."
 claimReviewed: "Les retraites néochamaniques (ayahuasca, kambo, rituels de « purge ») constituent des thérapies naturelles sûres et efficaces pour guérir traumatismes, addictions, dépression ou cancers."
 evidenceReason: "L'ayahuasca est classée stupéfiant en France et expose à des syndromes sérotoninergiques et troubles psychotiques ; le kambo expose à des décès (mort subite, hyponatrémie mortelle, rupture œsophagienne), dans un contexte d'emprise documenté."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "12 min"
 author: "Cognidamesh-NFM"
 order: 45
@@ -127,6 +127,7 @@ Signaux d'alerte impératifs :
 - **Colin Davidson, *The Conversation*** · EN — [Ayahuasca: just how safe is this psychoactive brew?](https://theconversation.com/ayahuasca-just-how-safe-is-this-psychoactive-brew-194475) (16 novembre 2022 ; vulgarisation pharmacologique résumant une enquête portant sur plus de 10 000 usagers d'ayahuasca concernant les effets indésirables physiques et psychiatriques, et soulignant l'absence d'essais randomisés d'ampleur).
 - **Martin Williams, *The Conversation*** · EN — [Illegal, occasionally deadly, and not much fun. What is the frog toxin Kambô and why do people use it?](https://theconversation.com/illegal-occasionally-deadly-and-not-much-fun-what-is-the-frog-toxin-kambo-and-why-do-people-use-it-205401) (16 mai 2023 ; synthèse sur les rituels au venin de grenouille kambo, les accidents graves dont convulsions et décès, ainsi que les interdictions au Brésil et en Australie).
 - **Robyn Lowe, *The Skeptic*** · EN — [Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals](https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/) (4 décembre 2026 ; analyse de la commercialisation des cérémonies kambo abordant les risques toxicologiques, l'absence de fondement clinique et les enjeux de bien-être animal).
+- **Cleveland Clinic** · EN — [Ayahuasca: What You Need To Know](https://health.clevelandclinic.org/ayahuasca) (2024-04-04 ; Synthèse grand public sur l'ayahuasca utilisée dans certains rituels chamaniques/néochamaniques, détaillant ses risques cardiovasculaires, psychiatriques et interactions médicamenteuses).
 
 #### Contexte et témoignages
 
@@ -135,3 +136,8 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 **Podcasts et témoignages**
 
 - **Méta de Choc** · FR — [Chamanisme et néochamanisme](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/chamanisme-et-neochamanisme/) (série documentaire en quatre épisodes sur l'invention du néochamanisme et ses risques d'emprise).
+
+**Archives et débats**
+
+- **Stephen Barrett, Quackwatch** · EN — [NCCAM Studies of “Energy Medicine” Are a Waste of Money](https://quackwatch.org/nccam/research/energy/) (2011-07-28 ; Analyse critique des financements publics consacrés aux « champs énergétiques subtils » invérifiables invoqués par diverses pratiques néochamaniques et énergétiques (contexte)).
+- **Jesse Luke, Science-Based Medicine** · EN — [Johrei: The next energy healing craze?](https://sciencebasedmedicine.org/johrei-the-next-energy-healing-craze/) (2017-07-21 ; Étude de cas d'un courant contemporain de guérison spirituelle et énergétique illustrant les mécanismes d'emprunt rituel et l'absence de fondement scientifique (contexte)).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No psychometric foundation validates the Enneagram's nine personality types or arrows. With no demonstrated benefit for mental health or professional training, it exposes participants to Barnum-effect manipulation, workplace coercion, and false memories."
 claimReviewed: "The Enneagram is a scientifically validated psychometric tool for classifying individuals into nine personality types and durably improving mental health or workplace performance."
 evidenceReason: "No clustering study has empirically derived the nine types across 104 samples, no sustained well-being benefit has been shown in medical training, and MIVILUDES flags it as a pseudoscientific New Age practice carrying risks of Barnum-effect manipulation, workplace coercion, and false memories."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 53
@@ -99,11 +99,19 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Sarah Sloat, *Inverse*** · EN — [Why one popular personality test is "pseudoscientific at best"](https://www.inverse.com/mind-body/enneagram-personality-test-experts-explain) (28 September 2020; interviews with personality psychologists Luke Smillie, Sanjay Srivastava, and Rodica Damian explaining why the Enneagram's top-down types lack empirical validation compared with Big Five and HEXACO models, with caution against workplace use).
+- **Nick Haslam, *The Conversation*** · EN — [Introvert or extrovert, normal or abnormal: the problem with personality types](https://theconversation.com/introvert-or-extrovert-normal-or-abnormal-the-problem-with-personality-types-28906) (30 July 2014, archival explainer; discusses why categorical personality typologies generally fail to match dimensional evidence and can encourage rigid labeling, without addressing the Enneagram specifically).
+- **Brian Dunning, Skeptoid** · EN — [The Conspirituality of Enneagrams](https://skeptoid.com/episodes/925) (2024-02-27; Critical episode tracing the esoteric origins of the Enneagram and explaining its lack of psychometric validity despite rising self-help popularity).
 - **UNADFI** · FR — [Que sait-on de ? L'Ennéagramme](https://www.unadfi.org/actualites/groupes-et-mouvances/que-sait-on-de-l-enneagramme/) (historical background and vigilance notes).
 - **UNADFI** · FR — [Alerte sur les formations à l'ennéagramme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/alerte-sur-les-formations-a-l-enneagramme/) (overview of workplace expansion).
 - **AFIS** · FR — [Zoom back camera ! La face cachée de l'ennéagramme](https://www.afis.org/Zoom-back-camera) (critical review of its origins and claims).
 - **AFIS** · FR — [Effet « Forer », effet « Barnum » ou validation subjective](https://www.afis.org/Effet-Forer-effet-Barnum-ou-validation-subjective) (explanation of the Barnum effect).
 - **Méta de Choc** · FR — [Manipulation et développement personnel en entreprise](https://metadechoc.fr/podcast/manipulation-et-developpement-personnel-en-entreprise/) (audio investigation of workplace coaching tools).
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (practical guide to spotting unvalidated training).
-- **Sarah Sloat, *Inverse*** · EN — [Why one popular personality test is "pseudoscientific at best"](https://www.inverse.com/mind-body/enneagram-personality-test-experts-explain) (28 September 2020; interviews with personality psychologists Luke Smillie, Sanjay Srivastava, and Rodica Damian explaining why the Enneagram's top-down types lack empirical validation compared with Big Five and HEXACO models, with caution against workplace use).
-- **Nick Haslam, *The Conversation*** · EN — [Introvert or extrovert, normal or abnormal: the problem with personality types](https://theconversation.com/introvert-or-extrovert-normal-or-abnormal-the-problem-with-personality-types-28906) (30 July 2014, archival explainer; discusses why categorical personality typologies generally fail to match dimensional evidence and can encourage rigid labeling, without addressing the Enneagram specifically).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Clearer Thinking, Psychology Today** · EN — [Why You Shouldn't Always Trust Personality Tests](https://www.psychologytoday.com/us/blog/clearer-thinking-today/202504/why-you-shouldnt-always-trust-personality-tests) (2025-04-09; Explains why sorting people into rigid personality types adds noise and lowers predictive accuracy compared with continuous trait models).
+- **Elissar Gerges, The Skeptic** · EN — [The problem with Myers-Briggs: personality can’t be put into such neat little boxes](https://www.skeptic.org.uk/2026/08/the-problem-with-myers-briggs-personality-cant-be-put-into-such-neat-little-boxes/) (2026-08-31; Skeptical review of a closely related typology (MBTI) illustrating subjective validation biases and poor reliability in box-based personality sorting).

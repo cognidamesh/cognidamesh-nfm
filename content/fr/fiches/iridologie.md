@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune fiabilité diagnostique démontrée dans les affections étudiées. Un résultat rassurant à tort peut retarder la prise en charge médicale."
 claimReviewed: "Une carte de l’iris permet de dépister les cancers et les maladies rénales."
 evidenceReason: "Les tests en aveugle invalident le diagnostic par l’iris. Un résultat rassurant peut retarder le bilan."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 24
@@ -90,9 +90,12 @@ Le recours à un appareil optique haute définition, à un vocabulaire anatomiqu
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Valentin Ruggeri, AFIS** · FR — [Comparer les cartes iriennes à l’anatomie](https://www.afis.org/Qu-est-ce-que-l-iridologie).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/iridologie/).
 - **Stephen Barrett, *Quackwatch*** · EN — [Iridology is Nonsense](https://quackwatch.org/related/iridology/) (1er décembre 2026, mis à jour le 2 décembre 2026 ; synthèse complète des allégations iridologiques et des études diagnostiques négatives, citant la revue de l'université Griffith de 2023 et un article ophtalmologique de 2026).
 - **C. Eugene Emery, Jr., *Quackwatch*** · EN — [Iridology: Do the Eyes Have It?](https://quackwatch.org/related/emery/) (20 août 2004, éd. orig. 1989, texte d'archive ; distingue les vrais signes oculaires comme la maladie de Wilson du diagnostic par cartographie irienne non validé, en citant les essais en aveugle classiques publiés dans *JAMA* et *BMJ*).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/iridologie/).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Looking at Iridology](https://www.mcgill.ca/oss/article/pseudoscience-history/looking-iridology) (2021-12-30 ; Retrace l'anecdote fondatrice de Peczely et rappelle les échecs systématiques des tests diagnostiques en aveugle ainsi que les risques de faux diagnostics).
+- **Steven Novella, Science-Based Medicine** · EN — [Iridology](https://sciencebasedmedicine.org/iridology/) (2011-12-21 ; Analyse critique démontrant l'invraisemblance anatomique d'une cartographie irienne des organes et les résultats négatifs des études contrôlées (révisée 2017-10-19)).
+- **The Skeptic (UK)** · EN — [From the archives: In the eye of the beholder – Keeping an eye on iridology](https://www.skeptic.org.uk/1989/10/from-the-archives-in-the-eye-of-the-beholder-keeping-an-eye-on-iridology/) (1989-10-07 ; Chronique d'archive britannique illustrant la critique précoce des prétentions diagnostiques de l'iridologie aux côtés d'autres pratiques non validées (révisée 2023-11-29)).
 
 #### Contexte et témoignages
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient manual practice with poorly established, heterogeneous specific effects. Wet cupping (hijama) with skin incisions and fire cupping carry serious risks of bacterial and viral infection, burns, and blood loss."
 claimReviewed: "Cupping and hijama draw out \"impure blood\" or toxins to cure chronic pain, infections, or metabolic diseases."
 evidenceReason: "Specific effects are poorly established and heterogeneous; wet cupping and fire cupping carry risks of severe infection (S. aureus, HCV), burns, and blood loss."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 41
@@ -102,12 +102,14 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Steven Novella, *Science-Based Medicine*** · EN — [Cupping – Olympic Pseudoscience](https://sciencebasedmedicine.org/cupping-olympic-pseudoscience/) (10 August 2016; critical appraisal of dry and wet cupping claims popularized during the 2016 Olympic Games, highlighting lack of convincing specific efficacy).
+- **Nick Tiller, *Skeptical Inquirer*** · EN — [Phelps Dives Deeper into the Pseudoscience of Cupping](https://skepticalinquirer.org/exclusive/phelps-dives-deeper-into-the-pseudoscience-of-cupping/) (31 October 2023; commentary by an exercise physiologist on athlete endorsements, commercial cupping devices, and the shift away from traditional energy claims).
+- **Robert H. Shmerling, Harvard Health Publishing** · EN — [What exactly is cupping?](https://www.harvardhealth.org/blog/what-exactly-is-cupping-201609301170) (2024-07-29; Physician-authored overview of dry and wet cupping popularized by athletes, emphasizing weak clinical proof and potential skin or infection risks).
+- **Nicholas B. Tiller, The Conversation** · EN — [Olympic athletes excel at their sports but are susceptible to unproven alternative therapies](https://theconversation.com/olympic-athletes-excel-at-their-sports-but-are-susceptible-to-unproven-alternative-therapies-165377) (2021-08-05; An exercise physiologist explains why elite athletes' visible adoption of cupping reflects culture and placebo rather than proven physiological efficacy).
 - **Inserm — Canal Détox** · FR — [Des techniques miracles pour récupérer plus vite après l'effort et tenir toute la durée des JO, vraiment ?](https://presse.inserm.fr/canal-detox/des-techniques-miracles-pour-recuperer-plus-vite-apres-leffort-et-tenir-toute-la-duree-des-jo-vraiment/) (explainer on cupping claims in athletic recovery).
 - **Inserm — Canal Détox** · FR — [Ventouses, crèmes, massages… Des traitements efficaces contre la cellulite, vraiment ?](https://presse.inserm.fr/canal-detox/ventouses-cremes-massages-des-traitements-efficaces-contre-la-cellulite-vraiment/) (critical look at cosmetic suction claims).
 - **AFIS** · FR — [Ventouses, hijama, cupping : une pratique thérapeutique à la mode sans preuve scientifique](https://www.afis.org/Ventouses-hijama-cupping-une-pratique-therapeutique-a-la-mode-sans-preuve) (scientific and historical overview).
 - **UNADFI** · FR — [La médecine prophétique islamique prospère dans les angles morts du système de santé](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/la-medecine-prophetique-islamique-prospere-dans-les-angles-morts-du-systeme-de-sante/) (watchdog analysis of networks and drift risks).
-- **Steven Novella, *Science-Based Medicine*** · EN — [Cupping – Olympic Pseudoscience](https://sciencebasedmedicine.org/cupping-olympic-pseudoscience/) (10 August 2016; critical appraisal of dry and wet cupping claims popularized during the 2016 Olympic Games, highlighting lack of convincing specific efficacy).
-- **Nick Tiller, *Skeptical Inquirer*** · EN — [Phelps Dives Deeper into the Pseudoscience of Cupping](https://skepticalinquirer.org/exclusive/phelps-dives-deeper-into-the-pseudoscience-of-cupping/) (31 October 2023; commentary by an exercise physiologist on athlete endorsements, commercial cupping devices, and the shift away from traditional energy claims).
 
 #### Background and personal accounts
 
@@ -118,3 +120,7 @@ These documents describe debates and legal proceedings. They cannot establish ef
 - **UNADFI** · FR — [Une praticienne de hijama sanctionnée dans le Val-d'Oise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/une-praticienne-de-hijama-sanctionnee-dans-le-val-doise/) (report on criminal sentencing for illegal practice of medicine).
 - **UNADFI** · FR — [Arrestation d'un couple pratiquant l'hijama](https://www.unadfi.org/actualites/groupes-et-mouvances/arrestation-d-un-couple-pratiquant-l-hijama/) (coverage of a criminal investigation).
 - **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (podcast examining unvalidated sports recovery practices including cupping).
+
+**Archives and commentary**
+
+- **Holly Seale, The Conversation** · EN — [No, you cannot ‘devaccinate’ yourself with snake venom kits, bleach or cupping](https://theconversation.com/no-you-cannot-devaccinate-yourself-with-snake-venom-kits-bleach-or-cupping-177439) (2022-03-02; Debunks viral social-media videos falsely claiming wet cupping can draw vaccines back out of the body after injection).

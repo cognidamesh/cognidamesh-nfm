@@ -127,10 +127,10 @@ Plusieurs signaux doivent alerter avant de consulter :
 
 - **Valentin Ruggeri, AFIS** · FR — [Pourquoi le choix du témoin change le résultat](https://www.afis.org/L-acupuncture-est-elle-efficace).
 - **AFIS** · FR — [Pneumothorax après acupuncture, un cas ne donne pas une fréquence](https://www.afis.org/Quand-l-aiguille-d-acupuncture-atteint-le-poumon).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/acupuncture/).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Acupuncture Doesn’t Work](https://sciencebasedmedicine.org/acupuncture-doesnt-work/) (19 juin 2013 ; commentaire en libre accès reprenant l'essai de débat publié avec David Colquhoun dans *Anesthesia & Analgesia* en 2013 sur les témoins simulés et la plausibilité préalable).
 - **Sébastien Point, *Skeptical Inquirer*** · EN — [Laser Acupuncture: High-Tech Placebo](https://skepticalinquirer.org/2019/09/laser-acupuncture-high-tech-placebo/) (Vol. 43, n° 5, 5 septembre 2019 ; analyse physique et méthodologique des allégations entourant l'acupuncture au laser de basse énergie).
 - **Cancer Research UK** · EN — [Acupuncture](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/acupuncture) (dernière révision le 30 mai 2022 ; fiche grand public rappelant que l'acupuncture ne traite ni ne guérit le cancer et présentant la recherche symptomatique ainsi que les risques graves rares).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/acupuncture/).
 
 #### Contexte et témoignages
 

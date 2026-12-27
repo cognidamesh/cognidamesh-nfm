@@ -100,4 +100,11 @@ Warning signs:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- No dedicated secondary reading on gelotherapy or commercial laughter devices has yet been selected following documentary review.
+- **Mark Crislip, Science-Based Medicine** · EN — [Risibility. The Superior Therapeutic Intervention?](https://sciencebasedmedicine.org/risibility-the-superior-therapeutic-intervention/) (2010-07-30; Skeptical review of medical claims surrounding therapeutic laughter and common methodological weaknesses in gelotherapy studies).
+- **Steve Ellen, The Conversation** · EN — [The lowdown on laughter: from boosting immunity to releasing tension](https://theconversation.com/the-lowdown-on-laughter-from-boosting-immunity-to-releasing-tension-56568) (2016-03-22; Separates subjective stress relief from unsupported therapeutic claims about laughter boosting immunity or curing cancer).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Laughter Is The Best Medicine](https://www.mcgill.ca/oss/article/health-and-nutrition-trotter-public-science-symposium/laughter-best-medicine) (2017-10-19; Short science-communication piece contextualizing psychological well-being versus clinical proof behind the adage that laughter is the best medicine).

@@ -113,10 +113,10 @@ Signaux d'alerte à repérer avant ou pendant un suivi :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/chiropraxie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 - **NCCIH** · EN — [Mobilisation, manipulation et risques](https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know).
 - **Sam Homola, *Science-Based Medicine*** · EN — [Chiropractic Vertebral Subluxations: Science vs. Pseudoscience](https://sciencebasedmedicine.org/chiropractic-vertebral-subluxations-science-vs-pseudoscience/) (1er octobre 2010 ; analyse d'un chiropracteur retraité distinguant la subluxation orthopédique du concept vitaliste non vérifié de subluxation chiropratique).
 - **Jonathan Jarry, McGill OSS** · EN — [The Crank Magnetism of Chiropractors](https://www.mcgill.ca/oss/article/medical-pseudoscience/crank-magnetism-chiropractors) (2 janvier 2026 ; synthèse examinant comment les croyances autour de la subluxation coexistent, chez une partie de la profession, avec des allégations extra-musculosquelettiques et de la réticence vaccinale).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/chiropraxie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 
 #### Contexte et témoignages
 

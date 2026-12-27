@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No curative efficacy is established for therapeutic ruqyah, camel urine or raw milk (WHO MERS-CoV warning; 0/20 cancer responses and 7 deaths after refusing care), or wet hijama (fatal infections). Private spiritual comfort without medical claims or physical procedures lies outside this assessment."
 claimReviewed: "Prophetic medicine (therapeutic ruqyah, wet cupping hijama, camel urine or raw milk, and purported universal remedies) cures cancers, severe infections, or psychiatric disorders."
 evidenceReason: "No curative efficacy is established; WHO warns against MERS-CoV and brucellosis from camel urine or raw milk (0 clinical benefit and 7 deaths after refusing cancer care among 20 patients), wet hijama carries fatal infectious risks, and MIVILUDES warns of care delays and abuse in pseudo-therapeutic ruqyah."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 57
@@ -106,6 +106,8 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **MSKCC About Herbs** · EN — [Nigella sativa](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/nigella-sativa) (2025-05-23; Evidence-based monograph on black cumin seed (Nigella sativa), commonly promoted in prophetic medicine, noting it is not proven to treat cancer in humans).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Black Cumin- the New Miracle Cure?](https://www.mcgill.ca/oss/article/controversial-science-food-health-you-asked/you-asked-black-cumin-seed-really-cure-all-things-one-newsletter-purports) (2017-03-20; Accessible debunking of marketing claims portraying black cumin seed as a panacea for infections, pain, and chronic conditions).
 - **UNADFI** · FR — [La médecine prophétique islamique prospère dans les angles morts du système de santé](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/la-medecine-prophetique-islamique-prospere-dans-les-angles-morts-du-systeme-de-sante/) (analysis of spread factors and care-disruption risks).
 - **UNADFI** · FR — [Inquiétudes autour du développement de la médecine prophétique musulmane](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/inquietudes-autour-du-developpement-de-la-medecine-prophetique-musulmane/) (vigilance and medical safety notes).
 - **UNADFI** · FR — [Une praticienne de hijama sanctionnée dans le Val-d'Oise](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/une-praticienne-de-hijama-sanctionnee-dans-le-val-doise/) (court ruling on illegal practice of medicine).
@@ -118,3 +120,4 @@ These documents provide context on public debates and institutional dynamics. Th
 **Contextual analyses**
 
 - **Kiarash Aramesh, *Science-Based Medicine*** · EN — [Islamic Medicine and the Biopolitics of Antiscience in Iran](https://sciencebasedmedicine.org/islamic-medicine-and-the-biopolitics-of-antiscience-in-iran/) (13 March 2025; bioethics essay documenting institutional and online promotion of unscientific "Islamic medicine" in Iran and reported care delays in oncology and during COVID-19).
+- **Christiane Gruber, The Conversation** · EN — [Long before face masks, Islamic healers tried to ward off disease with their version of PPE](https://theconversation.com/long-before-face-masks-islamic-healers-tried-to-ward-off-disease-with-their-version-of-ppe-138409) (2020-05-20; Historical perspective on premodern religious and talismanic protective rituals used against epidemics in Islamic societies).

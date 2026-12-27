@@ -118,4 +118,13 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Lewis Ingram, The Conversation** · EN — [What is ‘fascia release’ and do I need to do it? A physiotherapy expert unpacks the evidence](https://theconversation.com/what-is-fascia-release-and-do-i-need-to-do-it-a-physiotherapy-expert-unpacks-the-evidence-292606) (2026-11-20; A physiotherapist examines popular fascia-release claims and contrasts wellness rhetoric with empirical evidence on myofascial release).
+- **Paul Ingraham, PainScience** · EN — [Fascia Science Review](https://www.painscience.com/articles/does-fascia-matter.php) (2012-07-25; Extensively referenced critical review (updated 2026-12-19) assessing whether fascia can actually be mechanically deformed or released by manual therapy).
+- **Cleveland Clinic** · EN — [Myofascial Release Therapy](https://my.clevelandclinic.org/health/treatments/24011-myofascial-release-therapy) (2023-09-05; Patient-facing overview describing myofascial release techniques and general precautions (updated 2026-06-23)).
 - **Nelly Darbois, CORTECS** · FR — [Debate on the Danis Bois method (2015)](https://cortecs.org/superieur/linsubmersible-canard-de-bain-la-fasciatherapie-methode-danis-bois/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [Can Airrosti Really Resolve Most Chronic Pain in Just Three Visits?](https://sciencebasedmedicine.org/can-airrosti-really-resolve-most-chronic-pain-in-just-three-visits/) (2014-11-04; Skeptical evaluation of a branded soft-tissue manual-therapy approach claiming rapid resolution of most chronic pain (parent-modality context)).

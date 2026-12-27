@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune étude clinique indexée dans PubMed ou Cochrane, fondement ésotérique implausible (32 points crâniens reçus par canalisation) et signalements officiels de la MIVILUDES et du CNOM concernant l'emprise, les coûts et l'exposition d'enfants handicapés."
 claimReviewed: "Access Bars (Access Consciousness) libère les charges électromagnétiques de 32 points crâniens pour guérir ou traiter l'anxiété, la dépression, le handicap ou la perte de poids."
 evidenceReason: "Zéro étude indexée dans PubMed ou Cochrane, mécanisme ésotérique implausible et risques d'emprise, d'exercice illégal et de dérives auprès de mineurs vulnérables signalés par la MIVILUDES et le CNOM."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 43
@@ -107,3 +107,5 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 **Archives et débats**
 
 - **Harriet Hall, *Science-Based Medicine*** · EN — [Access Consciousness: A New Version of Phrenology?](https://sciencebasedmedicine.org/access-consciousness-a-new-version-of-phrenology/) (30 mars 2021 ; billet de contexte résumant une enquête de CBC News de 2021 sur la radiation d'une travailleuse sociale en Nouvelle-Écosse ayant associé thérapie et séances d'Access Consciousness).
+- **Peter Panayi, The Skeptic** · EN — [Therapy on tap: Thought Field Therapy offers superficial solutions to deep disturbances](https://www.skeptic.org.uk/2020/11/thought-field-therapy/) (2020-11-17 ; Critique d'une « psychologie énergétique » voisine (TFT/EFT) promettant une libération émotionnelle rapide par stimulation de points corporels sans preuves solides (contexte parent)).
+- **Gerald M. Rosen & Loren Pankratz, Skeptical Inquirer** · EN — [Eye Movement Therapies, Purple Hats, and the Sagan Standard](https://skepticalinquirer.org/2024/08/eye-movement-therapies-purple-hats-and-the-sagan-standard/) (2024-08-22 ; Présente le concept de « thérapie au chapeau violet » où des gestes rituels non essentiels accompagnent des techniques de relaxation ou d'exposition déjà connues (contexte méthodologique)).

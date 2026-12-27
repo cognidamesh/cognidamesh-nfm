@@ -115,10 +115,10 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
+- **UNADFI** · FR — [Le féminin sacré, une mouvance qui préoccupe](https://www.unadfi.org/actualites/groupes-et-mouvances/le-feminin-sacre-une-mouvance-qui-preoccupe/) (analyse des dérives spirituelles et thérapeutiques associées).
 - **Cleveland Clinic** · EN — [Yoni Eggs: Are They Safe?](https://health.clevelandclinic.org/are-yoni-eggs-safe) (explication clinique des risques mécaniques, infectieux et musculaires).
 - **Cleveland Clinic** · EN — [Vaginal Steaming: What Is It and Is It Safe?](https://health.clevelandclinic.org/vaginal-steaming) (repères médicaux sur les dangers thermiques et microbiologiques de la vapeur vaginale).
 - **McGill Office for Science and Society (OSS)** · EN — [Review: "A User's Guide to Cheating Death"](https://www.mcgill.ca/oss/article/health-reviews/review-users-guide-cheating-death) (éclairage sur la commercialisation des produits de bien-être non prouvés).
-- **UNADFI** · FR — [Le féminin sacré, une mouvance qui préoccupe](https://www.unadfi.org/actualites/groupes-et-mouvances/le-feminin-sacre-une-mouvance-qui-preoccupe/) (analyse des dérives spirituelles et thérapeutiques associées).
 
 #### Contexte et témoignages
 

@@ -98,10 +98,10 @@ Plusieurs points doivent inciter à la prudence :
 
 - **AFIS** · FR — [L’essai Alimi et le choix d’un témoin](https://www.afis.org/Vrai-et-faux-placebo).
 - **AFIS** · FR — [Histoire des promesses de sevrage tabagique](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/auriculotherapie/).
 - **Jonathan Jarry, McGill OSS** · EN — [Bad Science Lends a Friendly Ear to Ear Seeds](https://www.mcgill.ca/oss/article/pseudoscience/bad-science-lends-friendly-ear-ear-seeds) (29 août 2019 ; analyse critique des billes auriculaires et de la cartographie en fœtus inversé proposée par Paul Nogier).
 - **Harriet Hall, *Skeptical Inquirer*** · EN — [Stick It In Your Ear! How Not To Do Science](https://skepticalinquirer.org/2016/10/stick-it-in-your-ear-how-not-to-do-science/) (Vol. 40, n° 3, en ligne le 20 octobre 2016 ; critique méthodologique des essais d'acupuncture auriculaire sans aveugle et des hypothèses de Paul Nogier).
 - **David Gorski, *Science-Based Medicine*** · EN — [Battlefield acupuncture revisited: That’s it? That‘s all Col. Niemtzow’s got?](https://sciencebasedmedicine.org/battlefield-acupuncture-revisited-thats-it-thats-all-col-niemtzows-got/) (22 décembre 2008 ; analyse historique des études préliminaires invoquées pour promouvoir l'acupuncture auriculaire militaire « battlefield acupuncture »).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/auriculotherapie/).
 
 #### Contexte et témoignages
 

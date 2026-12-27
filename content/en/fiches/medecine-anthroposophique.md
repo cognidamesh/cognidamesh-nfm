@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Adding mistletoe to usual care did not improve survival in an advanced pancreatic cancer trial. Major risks include foregoing treatment and measles outbreaks observed in some undervaccinated communities."
 claimReviewed: "Mistletoe injections can replace cancer treatment and prolong survival."
 evidenceReason: "Mistletoe cannot replace cancer treatment. MISTRAL found no significant survival gain."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 16
@@ -91,10 +91,10 @@ Mistletoe findings apply to specific extracts and indications. Measles investiga
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Principles of anthroposophic medicine](https://www.afis.org/La-medecine-anthroposophique).
 - **Pablo Rougerie, *Science Feedback* (*Health Feedback*)** · EN — [Can mistletoe cure cancer?](https://science.feedback.org/can-mistletoe-cure-cancer/) (16 May 2023; fact-check reviewing *Viscum album* / Iscador extracts in oncology, methodological flaws and conflicts of interest documented in survival trials (notably by the Freuding et al. 2019 systematic review), and NCI/NCCIH positions).
 - **Simon Singh & Edzard Ernst, Good Thinking Society** · EN — [Good Thinking About… Anthroposophic Medicine](https://goodthinkingsociety.org/projects/good-thinking-about/good-thinking-about-anthroposophic-medicine/) (26 March 2015, updated 30 March 2015; concise summary from *Trick or Treatment?* covering anthroposophic premises, fermented mistletoe extracts, homeopathy-style preparations, and associated risks).
 - **David Gorski, *Science-Based Medicine*** · EN — [A University of Michigan Medical School alumnus confronts anthroposophic medicine at his alma mater](https://sciencebasedmedicine.org/a-university-of-michigan-medical-school-alumnus-confronts-anthroposophic-medicine-at-his-alma-mater/) (14 March 2011, updated 13 July 2017; surgical oncologist's critique examining anthroposophic medical claims, Iscador, homeopathic remedies, and documented under-vaccination in some anthroposophic communities).
+- **AFIS** · FR — [Principles of anthroposophic medicine](https://www.afis.org/La-medecine-anthroposophique).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/medecine-anthroposophique/).
 
 #### Background and personal accounts
@@ -103,6 +103,8 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **William T. Jarvis, Quackwatch** · EN — [Anthroposophical Medicine](https://quackwatch.org/ncahf/articles/a-b/anthro/) (2001-01-15; Archival critical summary tracing Rudolf Steiner's esoteric anthroposophical doctrines and their influence on clinical claims (updated 2020-12-08)).
+- **MSKCC About Herbs** · EN — [Mistletoe (European)](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/mistletoe-european) (2026-07-16; Updated monograph on European mistletoe (widely used in anthroposophic oncology), summarizing clinical research limits and adverse effects (updated 2026-07-16)).
 - AFIS · FR — [Anthroposophie, biodynamie, médecine, éducation : une ambition ésotérique globale ?](https://www.afis.org/Anthroposophie-biodynamie-medecine-education-une-ambition-esoterique-globale).
 - La Menace Théoriste · FR — [Les secrets de l'anthroposophie](https://menace-theoriste.fr/les-secrets-de-lanthroposophie/).
 - La Menace Théoriste · FR — [Anthroposophie : Entrisme sectaire dans l'INRAe](https://menace-theoriste.fr/anthroposophie-entrisme-sectaire-dans-linrae/).
@@ -111,6 +113,7 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Education monitoring**
 
+- **Kylie Sturgess (ent. Andy Lewis), Skeptical Inquirer** · EN — [Waldorf Steiner and Education – Weird and (Not So) Wonderful Schools](https://skepticalinquirer.org/exclusive/waldorf-steiner-and-education/) (2012-11-07; Critical interview examining the pseudoscientific and esoteric worldview underlying Steiner-Waldorf schools connected to the anthroposophical movement).
 - AFIS · FR — [Les écoles Steiner-Waldorf, l'anthroposophie et la vaccination](https://www.afis.org/Les-ecoles-Steiner-Waldorf-et-la-vaccination).
 - Dérives scolaires · FR — [Écoles Steiner-Waldorf : ne laissons pas nos enfants aux mains des gourous scolaires](https://derives-scolaires.fr/ecoles-steiner-waldorf-ne-laissons-pas-nos-enfants-aux-mains-des-gourous-scolaires/).
 

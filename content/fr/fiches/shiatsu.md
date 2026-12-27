@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique rigoureuse n'établit une efficacité spécifique du shiatsu ou l'existence des méridiens. Non reconnu médicalement en France, il peut procurer une détente banale mais expose à de rares complications vasculaires cervicales et à un risque de rupture de suivi médical."
 claimReviewed: "Le shiatsu agit en rééquilibrant la circulation énergétique (Ki) le long des méridiens et possède une efficacité thérapeutique spécifique au-delà d'un massage de détente."
 evidenceReason: "Aucune preuve clinique rigoureuse n'établit d'efficacité spécifique du shiatsu ni l'existence des méridiens. La pratique n'est pas reconnue médicalement en France et des complications vasculaires rares après pressions cervicales sont documentées."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 52
@@ -122,3 +122,11 @@ Signaux d'alerte :
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (synthèse introductive sur l'absence de fondement des thérapies énergétiques).
 - **Cancer Research UK** · EN — [Shiatsu](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/shiatsu) (dernière révision le 7 juin 2022 ; fiche grand public indiquant l'absence de preuve scientifique de prévention ou de guérison et la pénurie d'essais robustes sur les symptômes liés au cancer).
 - **Stephen Barrett, *Quackwatch*** · EN — [Massage Therapy: Riddled with Quackery](https://quackwatch.org/related/massage/) (révisé le 9 mars 2006, texte d'archive ; distingue le massage de relaxation courant des pratiques énergétiques non validées fondées sur les méridiens, dont le shiatsu).
+- **Cleveland Clinic** · EN — [What Is Acupressure and Does It Work?](https://health.clevelandclinic.org/acupressure-points) (2025-01-30 ; Synthèse grand public sur l'acupression (principe manuel partagé avec le shiatsu), précisant ses usages de détente et l'absence de remplacement d'un traitement médical).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Scott Gavura, Science-Based Medicine** · EN — [Australia ends insurance subsidies for naturopathy, homeopathy, and more](https://sciencebasedmedicine.org/australia-ends-insurance-subsidies-for-naturopathy-homeopathy-and-more/) (2017-10-19 ; Commente la décision australienne de supprimer les subventions d'assurance privée pour 17 thérapies non validées faute de preuves suffisantes d'efficacité (contexte politique)).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Acupressure Eco Mat a Long Way From ‘Nailing It’](https://www.mcgill.ca/oss/article/controversial-science-news-quirky-science/acupressure-eco-mat-long-way-nailing-it) (2017-03-20 ; Critique de la théorie des méridiens et du qi appliquée aux dispositifs d'acupression grand public, rappelant la faiblesse globale des essais cliniques disponibles).

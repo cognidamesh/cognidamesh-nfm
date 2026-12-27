@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Never inject a drinkable seawater ampoule. No regenerative effect has been established. Nasal irrigation acts locally and seawater ampoules cannot replace oral rehydration solution for infants."
 claimReviewed: "Oral Quinton marine plasma ampoules can be injected to regenerate spinal discs."
 evidenceReason: "Oral ampoules must never be injected. Disc regeneration is unproven."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 18
@@ -92,3 +92,11 @@ These studies do not establish that marine plasma injections regenerate tissue. 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/plasma-de-quinton/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [ASEA, ORMUS, and Alchemy](https://sciencebasedmedicine.org/asea-ormus-and-alchemy/) (2015-07-28; Skeptical review of saltwater supplements marketed with pseudoscientific language (parent modality; does not cover the Quinton brand directly)).
+- **Daniela Padres, McGill Office for Science and Society** · EN — [Is Seawater Really the Antidote for Cuts and Scrapes?](https://www.mcgill.ca/oss/article/medical-student-contributors-did-you-know/seawater-really-antidote-cuts-and-scrapes) (2024-07-19; Evaluates the myth that seawater speeds wound healing and highlights infection risks from non-sterile ocean water (student contributor article; parent context)).
+- **Cleveland Clinic** · EN — [How Healthy Is Sparkling or Mineral Water?](https://health.clevelandclinic.org/how-healthy-is-your-favorite-sparkling-or-mineral-water) (2021-03-18; Puts mineral and sodium content of specialty waters into perspective relative to plain tap water (general nutritional context)).

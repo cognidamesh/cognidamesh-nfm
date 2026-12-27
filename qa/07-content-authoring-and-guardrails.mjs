@@ -387,5 +387,73 @@ export default {
         return `${files.length} altérations cliniques ou bibliographiques rejetées`;
       },
     },
+    {
+      id: 'reject-tier2-parity-and-language-order',
+      title: 'Test négatif 7 : rejeter un écart d’ensemble Palier 2 ou une violation d’ordre linguistique FR/EN',
+      manual: {
+        description:
+          'Dans une copie isolée, vérifier que scripts/check.mjs rejette (a) une URL Palier 2 retirée d’une seule langue, (b) une puce EN avant une puce FR sur /fr/ et (c) une puce FR avant une puce EN sur /en/.',
+        commands: () => ['npm run qa -- 07-content-authoring-and-guardrails'],
+        expected: [
+          'Code de sortie non nul pour FR/EN publication or reading mismatch et Tier 2 language order violation sur /fr/ et /en/',
+        ],
+      },
+      async run(ctx) {
+        const tmpRoot = ctx.state.tmpRoot;
+        const frTarget = path.join(tmpRoot, 'content/fr/fiches/homeopathie.md');
+        const enTarget = path.join(tmpRoot, 'content/en/fiches/homeopathie.md');
+        const frOriginal = readFileSync(frTarget, 'utf8');
+        const enOriginal = readFileSync(enTarget, 'utf8');
+
+        const moveLineBefore = (content, needle, beforeNeedle) => {
+          const lines = content.split('\n');
+          const fromIdx = lines.findIndex((line) => line.includes(needle));
+          const toIdx = lines.findIndex((line) => line.includes(beforeNeedle));
+          assert(fromIdx !== -1 && toIdx !== -1 && fromIdx > toIdx, `Could not move "${needle}" before "${beforeNeedle}"`);
+          const [moved] = lines.splice(fromIdx, 1);
+          lines.splice(toIdx, 0, moved);
+          return lines.join('\n');
+        };
+
+        try {
+          // (a) Tier 2 URL set mismatch between FR and EN (EN keeps valid EN-first order)
+          const enLines = enOriginal.split('\n');
+          const crukIdx = enLines.findIndex((line) => line.startsWith('- **Cancer Research UK**'));
+          assert(crukIdx !== -1, 'Could not find Cancer Research UK bullet in en/fiches/homeopathie.md');
+          enLines.splice(crukIdx, 1);
+          writeFileSync(enTarget, enLines.join('\n'), 'utf8');
+          const rMismatch = runCheckIn(tmpRoot);
+          assert.notEqual(rMismatch.status, 0, 'Expected Tier 2 URL set mismatch to fail check.mjs');
+          assert.match(rMismatch.output, /FR\/EN publication or reading mismatch on fiches\/homeopathie/);
+          writeFileSync(enTarget, enOriginal, 'utf8');
+
+          // (b) Language order violation on /fr/ (EN bullet before FR bullet)
+          writeFileSync(
+            frTarget,
+            moveLineBefore(frOriginal, '- **Joe Schwarcz, McGill OSS**', '- **AFIS**'),
+            'utf8'
+          );
+          const rFrOrder = runCheckIn(tmpRoot);
+          assert.notEqual(rFrOrder.status, 0, 'Expected FR Tier 2 order violation to fail check.mjs');
+          assert.match(rFrOrder.output, /Tier 2 language order violation in content\/fr\/fiches\/homeopathie\.md/);
+          writeFileSync(frTarget, frOriginal, 'utf8');
+
+          // (c) Language order violation on /en/ (FR bullet before EN bullet)
+          writeFileSync(
+            enTarget,
+            moveLineBefore(enOriginal, '- **AFIS**', '- **Joe Schwarcz, McGill OSS**'),
+            'utf8'
+          );
+          const rEnOrder = runCheckIn(tmpRoot);
+          assert.notEqual(rEnOrder.status, 0, 'Expected EN Tier 2 order violation to fail check.mjs');
+          assert.match(rEnOrder.output, /Tier 2 language order violation in content\/en\/fiches\/homeopathie\.md/);
+
+          return 'Écart d’ensemble Palier 2 et violations d’ordre linguistique (/fr/ et /en/) rejetés';
+        } finally {
+          writeFileSync(frTarget, frOriginal, 'utf8');
+          writeFileSync(enTarget, enOriginal, 'utf8');
+        }
+      },
+    },
   ],
 };

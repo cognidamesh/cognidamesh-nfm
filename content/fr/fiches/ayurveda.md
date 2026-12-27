@@ -109,9 +109,9 @@ Signaux d'alerte devant inciter à la prudence :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **McGill Office for Science and Society (OSS)** · EN — [Ayurveda Can Harm Your Liver](https://mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition-pseudoscience/ayurveda-can-harm-your-liver) (vulgarisation des cas d'hépatotoxicité et des contaminations métalliques).
 - **AFIS** · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences) (analyse de la légitimation institutionnelle des médecines traditionnelles).
 - **UNADFI** · FR — [Le succès de l'Ayurveda et de la firme Patanjali](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-succes-de-layurveda-et-de-la-firme-patanjali/) (éclairage sur l'industrialisation commerciale de l'ayurvéda).
+- **McGill Office for Science and Society (OSS)** · EN — [Ayurveda Can Harm Your Liver](https://mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition-pseudoscience/ayurveda-can-harm-your-liver) (vulgarisation des cas d'hépatotoxicité et des contaminations métalliques).
 - **Harriet Hall, *Skeptical Inquirer*** · EN — [Ayurveda: Ancient Superstition, Not Science](https://skepticalinquirer.org/2021/01/ayurveda-ancient-superstition-not-science/) (Vol. 45, n° 1, 5 janvier 2021 ; revue critique du modèle humoral des *doshas*, du sophisme d'appel à l'ancienneté et de l'absence d'essais cliniques robustes).
 - **Cancer Research UK** · EN — [Ayurvedic medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/ayurvedic-medicine) (dernière révision le 14 juin 2022 ; fiche grand public rappelant l'absence de preuve fiable pour prévenir, traiter ou guérir le cancer et signalant les risques d'effets indésirables graves).
 

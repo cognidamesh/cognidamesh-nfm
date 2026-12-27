@@ -91,5 +91,14 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Does water have a memory? (in French)](https://www.afis.org/L-eau-a-t-elle-une-memoire) (educational overview of the historical "water memory" controversy).
 - **McGill Office for Science and Society** · EN — [Water Quackery](https://www.mcgill.ca/oss/article/health-quackery/water-quackery) (20 March 2017; explainer addressing claims about "clustered" and "structured" water).
+- **Timothy Schmidt, The Conversation** · EN — [Don’t fall for the snake oil claims of ‘structured water’. A chemist explains why it’s nonsense](https://theconversation.com/dont-fall-for-the-snake-oil-claims-of-structured-water-a-chemist-explains-why-its-nonsense-188159) (2022-08-04; Clear chemistry explainer debunking claims about 'hexagonal', 'structured', or 'EZ' water and expensive commercial structuring filters).
+- **Kevin Folta & Mujahid Hussain, Skeptical Inquirer** · EN — [Structured Water: Distilling the Science from the Non-Potable Claims](https://skepticalinquirer.org/exclusive/structured-water-distilling-the-science-from-the-non-potable-claims/) (2026-08-20; Recent critical review contrasting the real physical chemistry of liquid water with commercial claims of lasting molecular alignment).
+- **Brian Dunning, Skeptoid** · EN — [Deconstructing Structured Water](https://skeptoid.com/episodes/1006) (2025-09-16; Science-communication episode dissecting marketing claims of structured waters purported to hydrate far better than ordinary drinking water).
+- **AFIS** · FR — [Does water have a memory? (in French)](https://www.afis.org/L-eau-a-t-elle-une-memoire) (educational overview of the historical "water memory" controversy).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Cleveland Clinic** · EN — [Here’s Why Alkaline Water Doesn’t Live Up to the Hype](https://health.clevelandclinic.org/alkaline-water-dont-believe-the-marketing-hype) (2023-02-03; Consumer overview explaining that the body tightly regulates its own pH and that alkaline water marketing overstates benefits (adjacent claim)).

@@ -107,11 +107,11 @@ Practical warning signs include:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Richard Monvoisin** · FR — [Can patients feel a statistically significant difference?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
-- **Richard Monvoisin** · FR — [Commentary on the 2024 craniosacral review, with no additional independent data](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/).
 - **Jonathan Jarry, McGill OSS** · EN — [Osteopathy Needs Science to Lend a Hand](https://www.mcgill.ca/oss/article/medical-health-and-nutrition/osteopathy-needs-science-lend-hand) (14 October 2022; nuanced overview distinguishing U.S. osteopathic physicians from non-physician osteopaths and reviewing the weak clinical evidence for manual claims).
 - **Jonathan Jarry, McGill OSS** · EN — [Even the Best Scientific Studies Can Lie: The Case of Craniosacral Therapy](https://www.mcgill.ca/oss/article/pseudoscience/even-best-scientific-studies-can-lie-case-craniosacral-therapy) (6 February 2020; methodological walkthrough illustrating how pooling small, biased trials can inflate meta-analysis results in craniosacral therapy).
 - **Stephen Barrett, *Quackwatch*** · EN — [Why Cranial Therapy Is Silly](https://quackwatch.org/related/cranial/) (15 May 2004, revised 11 February 2018; critical background on the anatomical premises of craniosacral therapy, citing the 2016 *PLoS ONE* systematic review).
+- **Richard Monvoisin** · FR — [Can patients feel a statistically significant difference?](https://www.monvoisin.xyz/les-osteos-tombent-sur-un-os-comparaison-dosteopathie-et-de-placebo-dosteopathie-dans-les-cas-de-lombalgie/).
+- **Richard Monvoisin** · FR — [Commentary on the 2024 craniosacral review, with no additional independent data](https://www.monvoisin.xyz/nouvelle-revue-systematique-sur-la-therapie-osteopathique-cranio-sacree-faut-il-insister/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Position paper (FR)](https://nofakemed.fr/argumentaire-osteopathie-chiropraxie/).
 
 #### Background and personal accounts

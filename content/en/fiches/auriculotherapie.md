@@ -96,11 +96,11 @@ Key warning signs include:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [The Alimi trial and its control](https://www.afis.org/Vrai-et-faux-placebo).
-- **AFIS** · FR — [The history of smoking cessation claims](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
 - **Jonathan Jarry, McGill OSS** · EN — [Bad Science Lends a Friendly Ear to Ear Seeds](https://www.mcgill.ca/oss/article/pseudoscience/bad-science-lends-friendly-ear-ear-seeds) (29 August 2019; critical explainer on ear acupressure seeds and the inverted-fetus ear map proposed by Paul Nogier).
 - **Harriet Hall, *Skeptical Inquirer*** · EN — [Stick It In Your Ear! How Not To Do Science](https://skepticalinquirer.org/2016/10/stick-it-in-your-ear-how-not-to-do-science/) (Vol. 40, No. 3, online 20 October 2016; methodological critique of unblinded ear acupuncture trials and Paul Nogier's claims).
 - **David Gorski, *Science-Based Medicine*** · EN — [Battlefield acupuncture revisited: That’s it? That‘s all Col. Niemtzow’s got?](https://sciencebasedmedicine.org/battlefield-acupuncture-revisited-thats-it-thats-all-col-niemtzows-got/) (22 December 2008; historical appraisal of the preliminary studies cited to support military auricular "battlefield acupuncture").
+- **AFIS** · FR — [The Alimi trial and its control](https://www.afis.org/Vrai-et-faux-placebo).
+- **AFIS** · FR — [The history of smoking cessation claims](https://www.afis.org/Sevrage-tabagique-et-pseudo-sciences).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/auriculotherapie/).
 
 #### Background and personal accounts

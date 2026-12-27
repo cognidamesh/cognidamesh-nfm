@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -121,11 +121,14 @@ Selected publications can be reliable sources for science popularization and sum
 - **AFIS, Agence Science-Presse, AFP Factuel and Inserm’s Canal Détox.** Prefer articles explaining comparators and limitations. An agency’s educational article plays a different role from its formal assessment.
 - **La Tronche en Biais and La Menace Théoriste.** Select dated analyses or documented passages. Check timestamps and sources for videos.
 - **Méta de Choc and CERBER.** Individual accounts help explain a person’s experience and cannot estimate risk.
-- **McGill, VIDAL and mpedia.** Identify author, audience and language. Count an adaptation and its original as one source.
+- **McGill Office for Science and Society (OSS), VIDAL and mpedia.** Identify author, audience and language. Count an adaptation and its original as one source.
+- **English-language science-popularization outlets (*Science-Based Medicine*, *Skeptical Inquirer*, *The Skeptic*, *Quackwatch*, *The Conversation*, *Cancer Research UK*, *Science Feedback*).** These reliable secondary resources complement French-language outlets when international critical coverage helps explain a practice or claim, without carrying the same evidentiary authority as official health bodies.
 - **Richard Monvoisin and CORTECS.** Distinguish student work, essays and scientific publications. The [companion site](https://www.monvoisin.xyz/placebo/) provides references for *Placebo* by Monvoisin, Druart and Pinsault (2026).
 - **Free Binder.** [Critical appraisal exercise](https://medium.com/@freebinder/de-la-m%C3%A9thodologie-de-pleine-conscience-d131f31d4be7) covering 21 works suggested by readers. The sample is not exhaustive.
 - **Dérives scolaires.** Compare [education monitoring](https://derives-scolaires.fr/meditation-de-pleine-conscience/) with ministry documents. Consult clinical reviews for health outcomes.
 - **Collectif NoFakeMed *(independent external French medical collective, not affiliated with Cognidamesh-NFM)*:** the independent medical collective at [nofakemed.fr](https://nofakemed.fr/) publishes critical practice sheets and thematic arguments on non-conventional healthcare practices. Cognidamesh-NFM practice sheets and relevant dossiers link to the corresponding page on nofakemed.fr for complementary reading, with no editorial or organizational affiliation, no textual copying, and without those links ever establishing an evidence grade on their own.
+
+**Bilingual parity and language-first ordering in Tier 2:** the `/fr/` and `/en/` editions of each practice sheet or dossier keep the exact same set of normalized Tier 2 URLs (separately for the main list and for `Background and personal accounts`, with zero intra-page or cross-tier duplicates). Inside every bullet list, links written in the page's current language are always listed first: `FR` then `EN`/other resources on `/fr/`, and `EN` then `FR`/other resources on `/en/`.
 
 ## Non-diagnostic scope and disclaimer of liability
 

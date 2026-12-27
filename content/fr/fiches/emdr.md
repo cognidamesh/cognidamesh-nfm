@@ -109,11 +109,11 @@ Sur le plan rhétorique, méfiez-vous des discours qui présentent le mouvement 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **CN2R** · FR — [Portail d'orientation pour trouver une aide spécialisée](https://cn2r.fr/jai-besoin-daide/chercher-de-laide/).
-- **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Inserm, Canal Détox** · FR — [EMDR et stress post-traumatique](https://presse.inserm.fr/canal-detox/lemdr-pour-traiter-le-stress-post-traumatique-vraiment-2/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).
+- **National Center for PTSD** · EN — [Guide patient sur l’EMDR dans le stress post-traumatique](https://www.ptsd.va.gov/understand_tx/emdr.asp).
 - **Gerald M. Rosen et Loren Pankratz, *Skeptical Inquirer*** · EN — [Eye Movement Therapies, Purple Hats, and the Sagan Standard](https://skepticalinquirer.org/2024/08/eye-movement-therapies-purple-hats-and-the-sagan-standard/) (Vol. 48, n° 5, 22 août 2024 ; analyse critique du débat « chapeau violet » sur l'apport spécifique éventuel des mouvements oculaires au-delà des ingrédients cognitivo-comportementaux déjà établis dans le TSPT).
 - **Steven Novella, *Science-Based Medicine*** · EN — [EMDR Is Still Dubious](https://sciencebasedmedicine.org/emdr-is-still-dubious/) (23 octobre 2024, mis à jour le 12 juin 2025 ; critique méthodologique d'une méta-analyse étendant l'EMDR à la dépression, soulignant la qualité limitée des études et l'absence de démonstration claire du mécanisme oculaire — à lire en regard des recommandations TSPT ci-dessus).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/emdr/).
 
 #### Contexte et témoignages
 

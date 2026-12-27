@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "L’hypnose peut atténuer la douleur et l’anxiété autour d’un geste médical. La réduction des doses de sédatifs reste incertaine. Dans l’intestin irritable, le bénéfice sur la douleur est modeste."
 claimReviewed: "L’hypnose en complément de l’anesthésie atténue la douleur pendant certains gestes."
 evidenceReason: "Un bénéfice sur la douleur est documenté pour certains gestes en complément de l’anesthésie."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 20
@@ -120,6 +120,9 @@ Avant toute consultation en ville, vérifiez si le praticien détient un diplôm
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Frédérique Robin, AFIS** · FR — [Suggestion et faux souvenirs](https://www.afis.org/Hypnose-et-faux-souvenirs).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/hypnotherapie/).
 - **Simone Peters, *The Conversation*** · EN — [Hypnotherapy: panacea or placebo?](https://theconversation.com/hypnotherapy-panacea-or-placebo-8674) (21 novembre 2012, article d'archive ; distingue les clichés de spectacle de l'hypnothérapie clinique, présentant les données ciblées sur la douleur et le syndrome de l'intestin irritable ainsi que le coût et les exigences de qualification).
 - **Cancer Research UK** · EN — [Hypnotherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/hypnotherapy) (dernière révision le 3 octobre 2022 ; fiche grand public résumant les petites études sur la douleur et l'anxiété procédurales et signalant les contre-indications telles que psychose, troubles de la personnalité et épilepsie).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/hypnotherapie/).
+- **Steven Novella, Science-Based Medicine** · EN — [Hypnotherapy For Pain and Other Conditions](https://sciencebasedmedicine.org/hypnotherapy-for-pain-and-other-conditions/) (2012-04-25 ; Évalue de manière nuancée la difficulté à définir et isoler expérimentalement l'hypnose médicale ainsi que le niveau de preuve pour la douleur subjective).
+- **Harriet Hall, Skeptical Inquirer** · EN — [Hypnosis Revisited](https://skepticalinquirer.org/2021/03/hypnosis-revisited/) (2021-03-03 ; Revue accessible de l'histoire du mesmérisme à l'hypnose moderne, distinguant relaxation/suggestion réalistes et mythes (régression de vies antérieures, récupération de souvenirs)).
+- **Cleveland Clinic** · EN — [Hypnosis](https://my.clevelandclinic.org/health/treatments/22676-hypnosis) (2022-04-11 ; Fiche patient encadrant l'hypnothérapie comme outil complémentaire potentiel de gestion de symptômes, en précisant ses limites et précautions (révisée 2025-09-30)).

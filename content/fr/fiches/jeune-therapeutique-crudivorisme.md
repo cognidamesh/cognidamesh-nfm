@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune preuve clinique ne soutient le jeûne thérapeutique, les cures détox ou les régimes crudivores contre le cancer ou les maladies chroniques. Ces pratiques exposent à la dénutrition, la sarcopénie, des carences graves et à une perte de chance."
 claimReviewed: "Le jeûne thérapeutique, les cures détox et le crudivorisme éliminent les toxines et guérissent ou préviennent le cancer et les maladies chroniques."
 evidenceReason: "Aucune efficacité clinique anticancéreuse ou « détox » démontrée. Risques graves de dénutrition, sarcopénie, carences en B12, perte osseuse et perte de chance."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 37
@@ -121,12 +121,15 @@ Signaux d'alerte devant inciter à une vigilance immédiate :
 - **AFIS** · FR — [Le jeûne et la santé](https://www.afis.org/Le-jeune-et-la-sante) (analyse scientifique des allégations autour du jeûne).
 - **AFIS** · FR — [Régimes, aliments ou nutriments anti-cancer : de quoi parle-t-on ?](https://www.afis.org/Regimes-aliments-ou-nutriments-anti-cancer-de-quoi-parle-t-on) (distinction entre prévention nutritionnelle et promesses curatives).
 - **AFIS** · FR — [Détox : info ou intox ?](https://www.afis.org/Detox-info-ou-intox) (décryptage du mythe de la détoxification).
-- **McGill Office for Science and Society (OSS)** · EN — [Debunking Detox: Your Colon Doesn't Need Cleaning!](https://mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning) (explication physiologique du fonctionnement hépatique, rénal et intestinal).
-- **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (analyse des kits « détox » commerciaux).
 - **UNADFI** · FR — [Le jeûne contre le cancer : absence de preuves scientifiques et risques avérés](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/le-jeune-contre-le-cancer-absence-de-preuves-scientifiques-et-risques-averes/) (synthèse sur les risques en oncologie).
 - **UNADFI** · FR — [Les scientifiques se prononcent sur les dangers du crudivorisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/les-scientifiques-se-prononcent-sur-les-dangers-du-crudivorisme/) (rappel des risques de carences).
+- **McGill Office for Science and Society (OSS)** · EN — [Debunking Detox: Your Colon Doesn't Need Cleaning!](https://mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning) (explication physiologique du fonctionnement hépatique, rénal et intestinal).
+- **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (analyse des kits « détox » commerciaux).
 - **Justin Stebbing, *The Conversation*** · EN — [Why fasting won’t cleanse your body – or beat cancer](https://theconversation.com/why-fasting-wont-cleanse-your-body-or-beat-cancer-267555) (27 octobre 2025 ; mise au point d'un oncologue réfutant les promesses virales de jeûne hydrique de 21 jours censé « affamer » le cancer et rappelant les risques métaboliques et de dénutrition).
 - **Cancer Research UK** · EN — [Alternative cancer diets](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/alternative-cancer-diets) (dernière révision le 6 novembre 2023 ; guide grand public couvrant la thérapie Gerson, le régime macrobiotique et le jeûne, soulignant l'absence de preuve curative et les risques de perte de poids et de dénutrition).
+- **Flora Teoh (éd.), Science Feedback** · EN — [Claim that fasting regenerates the human immune system is unsupported, only based on study in mice](https://science.feedback.org/review/claim-that-fasting-regenerates-the-human-immune-system-is-unsupported-based-on-study-in-mice/) (2019-09-27 ; Fact-check évaluant comme non étayée l'extrapolation selon laquelle un jeûne de trois jours régénérerait l'ensemble du système immunitaire humain, fondée uniquement sur des données murines).
+- **NCCIH** · EN — [“Detoxes” and “Cleanses”: What You Need To Know](https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know) (2025-03-01 ; Fiche factuelle faisant le point sur l'absence de preuves solides des cures « détox » et jeûnes prolongés commerciaux ainsi que sur leurs risques nutritionnels (mise à jour mars 2025)).
+- **Cleveland Clinic** · EN — [Detox or Cleanse: What To Know Before You Start](https://health.clevelandclinic.org/detox-cleanse) (2024-03-18 ; Synthèse grand public rappelant que les organes (foie, reins) assurent naturellement l'élimination sans recourir aux cures restrictives ou aux jus « purifiants »).
 
 #### Contexte et témoignages
 

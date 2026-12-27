@@ -110,3 +110,12 @@ Signaux d'alerte :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **J. T. Enright, *Skeptical Inquirer*** · EN — [Testing Dowsing: The Failure of the Munich Experiments](https://skepticalinquirer.org/1999/01/testing-dowsing-the-failure-of-the-munich-experiments/) (vol. 23, n° 1, 1er janvier 1999, mis à jour le 13 janvier 2023 ; réanalyse statistique des expériences de Munich/Scheunen concluant à des résultats compatibles avec le hasard).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Dowsing: Dowse It Work?](https://www.mcgill.ca/oss/article/pseudoscience-environment/dowsing-dowse-it-work) (2023-03-17 ; Vulgarisation récente rappelant l'échec constant de la radiesthésie/sourcellerie en conditions contrôlées et l'explication par l'effet idéomoteur).
+- **Cici Chen, McGill Office for Science and Society** · EN — [Talking to Animals… Telepathically? The Science Behind Pet Communication](https://www.mcgill.ca/oss/article/critical-thinking-student-contributors-pseudoscience/talking-animals-telepathically-science-behind-pet-communication) (2026-05-28 ; Analyse dédiée à la « communication animale » télépathique expliquant le rôle de la lecture froide, des biais cognitifs et l'absence de preuve scientifique (contributeur étudiant)).
+- **Brian Dunning, Skeptoid** · EN — [Dowsing: Water Witchcraft](https://skeptoid.com/episodes/791) (2021-08-03 ; Épisode de vulgarisation retraçant l'histoire, les tests expérimentaux et les coûts économiques de la radiesthésie).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Kevin Hoover, Skeptoid** · EN — [Ideomotor Response](https://skeptoid.com/episodes/451) (2015-01-27 ; Explique clairement la réponse idéomotrice — mouvements musculaires involontaires — à l'origine de l'illusion des pendules et baguettes coudées).

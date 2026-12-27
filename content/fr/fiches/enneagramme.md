@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun fondement psychométrique ne valide les neuf types de l'ennéagramme ni ses flèches. Sans bénéfice démontré en santé mentale ou en formation, la pratique expose à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
 claimReviewed: "L'ennéagramme constitue un outil psychométrique scientifiquement validé permettant de classer les individus en neuf types de personnalité et d'améliorer durablement la santé mentale ou l'efficacité professionnelle."
 evidenceReason: "Aucune étude par clustering n'a dérivé empiriquement les neuf types (104 échantillons analysés), aucun bénéfice durable de bien-être n'est démontré en formation médicale, et la MIVILUDES signale une pratique pseudo-scientifique exposant à l'effet Barnum, à l'emprise en entreprise et aux faux souvenirs."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 53
@@ -107,3 +107,11 @@ Signaux d'alerte :
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (éclairage pratique sur les formations non validées).
 - **Sarah Sloat, *Inverse*** · EN — [Why one popular personality test is "pseudoscientific at best"](https://www.inverse.com/mind-body/enneagram-personality-test-experts-explain) (28 septembre 2020 ; entretiens avec les psychologues de la personnalité Luke Smillie, Sanjay Srivastava et Rodica Damian expliquant l'absence de validation empirique des neuf types face aux modèles Big Five et HEXACO et les risques liés à l'usage en entreprise).
 - **Nick Haslam, *The Conversation*** · EN — [Introvert or extrovert, normal or abnormal: the problem with personality types](https://theconversation.com/introvert-or-extrovert-normal-or-abnormal-the-problem-with-personality-types-28906) (30 juillet 2014, article d'archive ; explique pourquoi les typologies catégorielles de personnalité ne reflètent pas les dimensions continues observées et favorisent l'étiquetage rigide, sans traiter spécifiquement de l'ennéagramme).
+- **Brian Dunning, Skeptoid** · EN — [The Conspirituality of Enneagrams](https://skeptoid.com/episodes/925) (2024-02-27 ; Épisode critique retraçant les origines ésotériques de l'ennéagramme et démontrant l'absence de validité psychométrique derrière son usage en développement personnel).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Clearer Thinking, Psychology Today** · EN — [Why You Shouldn't Always Trust Personality Tests](https://www.psychologytoday.com/us/blog/clearer-thinking-today/202504/why-you-shouldnt-always-trust-personality-tests) (2025-04-09 ; Explique pourquoi le découpage des individus en catégories rigides réduit la précision prédictive des tests de personnalité populaires par rapport aux dimensions continues).
+- **Elissar Gerges, The Skeptic** · EN — [The problem with Myers-Briggs: personality can’t be put into such neat little boxes](https://www.skeptic.org.uk/2026/08/the-problem-with-myers-briggs-personality-cant-be-put-into-such-neat-little-boxes/) (2026-08-31 ; Analyse sceptique d'une typologie de personnalité voisine (MBTI) illustrant les biais d'adhésion subjective et le manque de fiabilité de la catégorisation en types).

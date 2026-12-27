@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L'unique essai contrôlé randomisé français sur le packing (Delion et coll., 2018) ne montre aucune différence entre enveloppement humide froid et drap sec (p = 0,55) et manque de groupe sans enveloppement. La HAS (2012, 2018, 2026), le KCE belge (2014) et la circulaire de 2016 s'opposent à cette pratique."
 claimReviewed: "Le packing (enveloppement corporel dans des draps humides et froids) constitue une prise en charge thérapeutique efficace des comportements graves dans les troubles du spectre de l'autisme."
 evidenceReason: "L'essai français Delion et coll. (2018) n'a montré aucune différence entre enveloppement humide froid et drap sec (p = 0,55) et manquait de bras sans enveloppement ; la HAS (2012, 2018, et février 2026 « preuve de leur absence d'effet »), le KCE (2014) et la circulaire ministérielle de 2016 (mise en danger / lutte contre la maltraitance) proscrivent cette pratique."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 62
@@ -104,6 +104,7 @@ Signaux d'alerte :
 - **CORTECS** · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/) (contexte institutionnel en France autour de l'autisme).
 - **La Menace Théoriste** · FR — [HAS : la psychanalyse doit laisser les autistes tranquilles](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (retour sur l'évolution des recommandations HAS 2012–2026).
 - **Virginia Hughes, *The Transmitter* (*Spectrum*)** · EN — [Packing heat](https://www.thetransmitter.org/spectrum/packing-heat/) (4 février 2011 ; commentaire d'archive de vulgarisation scientifique résumant la lettre internationale de chercheurs en autisme opposés au *packing* en France).
+- **Marta Zaraska, The Transmitter (Spectrum)** · EN — [France faces down its outdated notions about autism](https://www.thetransmitter.org/spectrum/france-faces-outdated-notions-autism/) (2018-01-10 ; Enquête de vulgarisation retraçant le retard français dans la prise en charge de l'autisme et les controverses autour de la psychanalyse et du packing).
 
 #### Contexte et témoignages
 
@@ -112,3 +113,8 @@ Ces documents situent les débats et les prises de position associatives. Ils ne
 **Prises de position associatives**
 
 - **Disability Rights International** · EN — [French Government Announces Recommendations to End Torturous Practice Against Children With Autism](https://www.driadvocacy.org/news/french-government-announces-recommendations-end-torturous-practice-against-children-autism) (13 mars 2012 ; communiqué associatif documentant les réactions internationales relatives aux droits humains après les recommandations HAS/ANESM de 2012 sur le *packing*).
+
+**Archives et débats**
+
+- **Neuroskeptic, Discover Magazine** · EN — ["Packing" Autistic Kids: A French Scandal](https://www.discovermagazine.com/packing-autistic-kids-a-french-scandal-1697) (2011-01-24 ; Billet d'archive résumant l'appel international de 2011 de chercheurs en autisme dénonçant la pratique du packing (enveloppements humides froids)).
+- **David Celiberti, ASAT** · EN — [A Review of The Complete Guide to Autism Treatments](https://asatonline.org/research-treatment/book-reviews/a-review-of-the-complete-guide-to-autism-treatments/) (2013-11-19 ; Recension citant explicitement le packing parmi les interventions dépourvues de preuve scientifique répertoriées dans la littérature sur l'autisme (révisée 2018-12-04)).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No clinical evidence supports therapeutic fasting, detox cures, or raw-food diets for treating or preventing cancer or chronic disease. These practices carry serious risks of malnutrition, sarcopenia, severe deficiencies, and delayed care."
 claimReviewed: "Therapeutic fasting, detox diets, and strict raw-foodism eliminate toxins and cure or prevent cancer and chronic diseases."
 evidenceReason: "No proven anticancer or detox efficacy. Serious risks of malnutrition, sarcopenia, vitamin B12 deficiency, bone loss, and loss of chance."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 37
@@ -117,16 +117,19 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **McGill Office for Science and Society (OSS)** · EN — [Debunking Detox: Your Colon Doesn't Need Cleaning!](https://mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning) (physiological overview of liver, kidney, and colon function).
+- **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (assessment of commercial detox kits).
+- **Justin Stebbing, *The Conversation*** · EN — [Why fasting won’t cleanse your body – or beat cancer](https://theconversation.com/why-fasting-wont-cleanse-your-body-or-beat-cancer-267555) (27 October 2025; oncologist's explainer refuting viral 21-day water-fasting claims about "starving" cancer and outlining metabolic and malnutrition risks).
+- **Cancer Research UK** · EN — [Alternative cancer diets](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/alternative-cancer-diets) (last reviewed 6 November 2023; patient guide covering Gerson therapy, macrobiotic diets, and fasting, highlighting the lack of curative evidence alongside weight-loss and undernourishment risks).
+- **Flora Teoh (ed.), Science Feedback** · EN — [Claim that fasting regenerates the human immune system is unsupported, only based on study in mice](https://science.feedback.org/review/claim-that-fasting-regenerates-the-human-immune-system-is-unsupported-based-on-study-in-mice/) (2019-09-27; Fact-check rating as unsupported claims that a three-day fast regenerates the entire human immune system, noting the cited study was conducted in mice).
+- **NCCIH** · EN — [“Detoxes” and “Cleanses”: What You Need To Know](https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know) (2025-03-01; Factual consumer overview summarizing the lack of convincing evidence for commercial detoxes and juice cleanses alongside potential safety risks (updated March 2025)).
+- **Cleveland Clinic** · EN — [Detox or Cleanse: What To Know Before You Start](https://health.clevelandclinic.org/detox-cleanse) (2024-03-18; Consumer health guide explaining that the liver and kidneys already eliminate waste naturally, questioning marketing promises behind restrictive cleanses).
 - **Inserm — Canal Détox** · FR — [Jeûner pour lutter contre le cancer, vraiment ?](https://presse.inserm.fr/canal-detox/jeuner-pour-lutter-contre-le-cancer-vraiment/) (explainer on the gap between animal studies and human clinical trials).
 - **AFIS** · FR — [Le jeûne et la santé](https://www.afis.org/Le-jeune-et-la-sante) (scientific analysis of fasting claims).
 - **AFIS** · FR — [Régimes, aliments ou nutriments anti-cancer : de quoi parle-t-on ?](https://www.afis.org/Regimes-aliments-ou-nutriments-anti-cancer-de-quoi-parle-t-on) (distinction between dietary prevention and curative promises).
 - **AFIS** · FR — [Détox : info ou intox ?](https://www.afis.org/Detox-info-ou-intox) (debunking the detoxification myth).
-- **McGill Office for Science and Society (OSS)** · EN — [Debunking Detox: Your Colon Doesn't Need Cleaning!](https://mcgill.ca/oss/article/medical-critical-thinking-you-asked/debunking-detox-your-colon-doesnt-need-cleaning) (physiological overview of liver, kidney, and colon function).
-- **McGill Office for Science and Society (OSS)** · EN — [You Don't Need a Binder in Your Detox Kit, and You Don't Need a Detox Kit](https://mcgill.ca/oss/article/critical-thinking-health-and-nutrition/you-dont-need-binder-your-detox-kit-and-you-dont-need-detox-kit) (assessment of commercial detox kits).
 - **UNADFI** · FR — [Le jeûne contre le cancer : absence de preuves scientifiques et risques avérés](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/le-jeune-contre-le-cancer-absence-de-preuves-scientifiques-et-risques-averes/) (watchdog overview of oncology risks).
 - **UNADFI** · FR — [Les scientifiques se prononcent sur les dangers du crudivorisme](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-hygienistes-et-traditionnelles/les-scientifiques-se-prononcent-sur-les-dangers-du-crudivorisme/) (summary of deficiency risks).
-- **Justin Stebbing, *The Conversation*** · EN — [Why fasting won’t cleanse your body – or beat cancer](https://theconversation.com/why-fasting-wont-cleanse-your-body-or-beat-cancer-267555) (27 October 2025; oncologist's explainer refuting viral 21-day water-fasting claims about "starving" cancer and outlining metabolic and malnutrition risks).
-- **Cancer Research UK** · EN — [Alternative cancer diets](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/alternative-cancer-diets) (last reviewed 6 November 2023; patient guide covering Gerson therapy, macrobiotic diets, and fasting, highlighting the lack of curative evidence alongside weight-loss and undernourishment risks).
 
 #### Background and personal accounts
 

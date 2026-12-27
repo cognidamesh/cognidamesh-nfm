@@ -120,6 +120,8 @@ Signaux d'alerte :
 - **AFIS** · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique) (analyse critique des méthodes de régression).
 - **AFIS** · FR — [La biologie totale à la Sorbonne](https://www.afis.org/La-biologie-totale-a-la-Sorbonne) (mise en perspective sur les techniques respiratoires alternatives).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Holotropic Breathwork](https://sciencebasedmedicine.org/holotropic-breathwork/) (23 octobre 2019 ; synthèse critique de la respiration holotropique de Stanislav Grof expliquant comment l'hypocapnie induit des sensations altérées, l'absence de validation clinique solide et les risques physiologiques).
+- **Cleveland Clinic** · EN — [Should You Try Holotropic Breathwork? Here’s What It Does](https://health.clevelandclinic.org/should-you-try-holotropic-breathwork-heres-what-it-does) (2022-04-22 ; Présentation grand public de la respiration holotropique, incluant ses effets physiques liés à l'hyperventilation et ses contre-indications médicales).
+- **Judy Pickard, The Conversation** · EN — [What is ‘breathwork’? And do I need to do it?](https://theconversation.com/what-is-breathwork-and-do-i-need-to-do-it-231192) (2024-06-25 ; Replace les modes actuelles de « breathwork » dans leur contexte historique et physiologique, en distinguant respiration calme et techniques intensives).
 
 #### Contexte et témoignages
 
@@ -128,3 +130,4 @@ Ces documents situent les débats et les enquêtes documentées. Ils ne mesurent
 **Archives et débats**
 
 - **Larry Sarner, *Quackwatch*** · EN — [“Rebirthers” Receive 16-Year Prison Terms](https://quackwatch.org/consumer-education/News/rebirthing/) (19 juin 2001, dépêche d'archive ; résume les condamnations prononcées en 2001 au Colorado après le décès de Candace Newmaker lors d'une séance de rebirthing coercitif et l'adoption de la loi Candace's Law).
+- **Martin Bier, Skeptical Inquirer** · EN — [The Wim Hof Method: Ice Baths, Risky Breathing, and the Goop Lab](https://skepticalinquirer.org/2024/12/the-wim-hof-method-ice-baths-risky-breathing-and-the-goop-lab/) (2024-12-30 ; Analyse critique des risques physiologiques des protocoles d'hyperventilation volontaire (famille de pratiques respiratoires à risque ; publié dans le numéro janv./févr. 2025)).

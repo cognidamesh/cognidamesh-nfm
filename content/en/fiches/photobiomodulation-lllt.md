@@ -100,4 +100,14 @@ Red flags:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-No dedicated external science-communication resource has yet been retained after editorial review for this sheet. Cross-cutting context on supportive care and contextual biases is available in the [Integrative Oncology dossier](/en/dossiers/oncologie-integrative/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Hype Around Photobiomodulation](https://www.mcgill.ca/oss/article/medical-critical-thinking/hype-around-photobiomodulation) (2023-01-20; Nuanced review separating credible biological avenues in photobiomodulation from exaggerated marketing of consumer cold lasers and LED devices).
+- **Scott Gavura, Science-Based Medicine** · EN — [Red Flags For Red Light Therapy](https://sciencebasedmedicine.org/red-flags-for-red-light-therapy/) (2025-09-25; Examines viral social-media claims for red-light panels and masks marketed for fat loss and broad wellness without robust clinical support).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Shedding Light on Light Therapies](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience-technology/shedding-light-light-therapies) (2025-11-19; Accessible overview distinguishing established medical light therapies from unproven commercial light-based wellness claims).
+
+Cross-cutting context on supportive care and contextual biases is available in the [Integrative Oncology dossier](/en/dossiers/oncologie-integrative/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Cleveland Clinic** · EN — [Red Light Therapy: Benefits, Side Effects & Uses](https://my.clevelandclinic.org/health/articles/22114-red-light-therapy) (2023-09-07; Patient overview emphasizing that red-light therapy remains emerging for certain skin issues and requires further clinical trials (updated 2025-12-22)).

@@ -114,5 +114,14 @@ Related reviews — [Integrative Medicine](/en/fiches/medecine-integrative/), [M
 
 *These complementary resources provide educational or economic documentary context without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Harvard Medical School — Health Care Policy** · EN — [Workplace Wellness Programs Show Little Benefit in Short Term](https://hcp.hms.harvard.edu/news/workplace-wellness-programs-show-little-benefit-short-term) (2019-04-18; Plain-language summary of a large randomized workplace trial (JAMA) finding limited short-term health or cost benefits from corporate wellness programs).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (2020-10-29; Examines how the 'integrative medicine' label can act as a Trojan horse introducing unproven practices into mainstream institutions).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Why the Gospel of Wellness Sells](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/why-gospel-wellness-sells) (2022-12-30; Critical book review examining the wellness economy and how it individualizes structural health and workplace pressures).
 - **Asterès** · FR — [La santé mentale des actifs : un coût de 25 milliards d'euros par an](https://asteres.fr/etude/la-sante-mentale-des-actifs-un-cout-de-25-milliards-deuros-par-an/) (November 2025, 2022 data; private-consultancy economic study covering psychiatric diagnoses and psychotropic prescriptions — economic documentary corpus, does not prove efficacy of integrative workplace wellbeing offers).
 - **Malakoff Humanis** · FR — [L'absentéisme en 2026 : les chiffres](https://www.malakoffhumanis.com/groupe/lecomptoir/absenteisme-en-2026-les-chiffres/) (June 2026; descriptive private insurer portfolio barometer — economic documentary corpus, does not measure efficacy of integrative practices).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Steven Novella, Science-Based Medicine** · EN — [Taking On the Wellness Industry](https://sciencebasedmedicine.org/taking-on-the-wellness-industry/) (2019-06-12; Critical commentary on wellness-industry marketing and how it blurs evidence-based lifestyle habits with pseudoscientific therapies).

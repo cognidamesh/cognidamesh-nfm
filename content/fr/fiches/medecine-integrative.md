@@ -147,6 +147,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - AFIS · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences).
 - La Menace Théoriste · FR — [Un congrès de fausses médecines à l'Université de Clermont-Ferrand](https://menace-theoriste.fr/un-congres-de-fausses-medecines-a-luniversite-de-clermont-ferrand/).
 - La Menace Théoriste · FR — [Charlatanisme à la faculté de médecine de Nantes](https://menace-theoriste.fr/charlatanisme-a-la-faculte-de-medecine-de-nantes/).
+- **Stephen Barrett, Quackwatch** · EN — [Be Wary of “Alternative,” “Complementary,” and “Integrative” Health Methods](https://quackwatch.org/related/altwary/) (2022-04-17 ; Analyse sémantique critique du glissement lexical entre médecine alternative, complémentaire et intégrative, proposant de classer les méthodes selon leur plausibilité et leurs preuves).
+- **Cancer Research UK** · EN — [The safety of complementary and alternative therapies](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/about/safety) (2022-04-13 ; Recommandations de sécurité patient détaillant les risques d'interactions entre approches complémentaires (ex. compléments antioxydants) et traitements anticancéreux conventionnels).
+- **John Dwyer, The Conversation** · EN — [Panacea or placebo: doctors should only practise evidence‑based medicine](https://theconversation.com/panacea-or-placebo-doctors-should-only-practise-evidence-based-medicine-2212) (2011-07-10 ; Tribune d'un médecin australien défendant le principe selon lequel les cliniciens ne devraient prescrire que des interventions fondées sur des preuves scientifiques).
 
 **Méthode et notes de lecture**
 

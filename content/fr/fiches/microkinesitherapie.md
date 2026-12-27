@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Un petit essai randomisé a rapporté une amélioration à court terme dans le syndrome de l’intestin irritable. Il ne suffit pas à établir l’efficacité de la méthode. La fiabilité de la micropalpation reste à démontrer."
 claimReviewed: "La microkinésithérapie procure un soulagement spécifique et durable des symptômes du syndrome de l’intestin irritable."
 evidenceReason: "Un petit essai sur l’intestin irritable ne suffit pas à démontrer un bénéfice durable."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6
@@ -93,3 +93,6 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - Richard Monvoisin · FR — [Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Energy That Wasn’t There](https://www.mcgill.ca/oss/article/pseudoscience/energy-wasnt-there) (2019-10-31 ; Explique pourquoi la notion d'« énergie vitale » détectable au toucher ne correspond à aucune grandeur physique mesurable (modalité parente ; hors microkinésithérapie directe)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Therapeutic Touch Pseudoscience: The Tooth Fairy Strikes Again](https://sciencebasedmedicine.org/therapeutic-touch-pseudoscience-the-tooth-fairy-strikes-again/) (2016-05-31 ; Illustre la « science de la petite souris » appliquée aux thérapies par palpation énergétique non vérifiées (modalité parente ; hors microkinésithérapie spécifique)).
+- **Larry Sarner, Quackwatch** · EN — [Therapeutic Touch: Responses to Objections to the JAMA Paper](https://quackwatch.org/related/ttresponse/) (2019-11-01 ; Archive détaillant le test expérimental classique montrant l'incapacité des praticiens du toucher thérapeutique à détecter un champ énergétique humain (modalité parente)).

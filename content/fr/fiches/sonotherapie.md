@@ -107,11 +107,14 @@ Signaux d'alerte :
 
 - **AFIS** · FR — [Protéodie : la petite musique qui nuit](https://www.afis.org/Proteodie-la-petite-musique-qui-nuit) (analyse physique des allégations Génodics et des déclinaisons ORL).
 - **AFIS** · FR — [Comment la musique transforme notre cerveau](https://www.afis.org/Comment-la-musique-transforme-notre-cerveau) (repères neuroscientifiques sur l'écoute musicale).
-- **McGill OSS** · EN — [Is That Plausible?](https://www.mcgill.ca/oss/article/quackery/plausible) (examen critique des diapasons thérapeutiques face au cancer et à la sclérose en plaques).
-- **McGill OSS** · EN — [Music can Charm Beasts and Plants into Higher Productivity](https://www.mcgill.ca/oss/article/controversial-science-health-quirky-science/music-can-charm-beasts-and-plants-higher-productivity) (retour sur les allégations autour des bols en cristal).
 - **UNADFI** · FR — [Salon Marjolaine : gare aux promesses illusoires](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/salon-marjolaine-gare-aux-promesses-illusoires/) (signalements de dérives en salon bien-être).
 - **UNADFI** · FR — [Annulation d'un projet pseudo-médico-artistique](https://www.unadfi.org/actualites/groupes-et-mouvances/annulation-dun-projet-pseudo-medico-artistique/) (alerte sur un projet en milieu scolaire).
 - **Méta de Choc** · FR — [Les énergies vibratoires](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (analyse critique du vocabulaire vibratoire contemporain).
+- **McGill OSS** · EN — [Is That Plausible?](https://www.mcgill.ca/oss/article/quackery/plausible) (examen critique des diapasons thérapeutiques face au cancer et à la sclérose en plaques).
+- **McGill OSS** · EN — [Music can Charm Beasts and Plants into Higher Productivity](https://www.mcgill.ca/oss/article/controversial-science-health-quirky-science/music-can-charm-beasts-and-plants-higher-productivity) (retour sur les allégations autour des bols en cristal).
+- **Elisa J. Sobo, The Conversation** · EN — [A beginner’s guide to sound baths − what they are, how to choose a good one and what the research shows](https://theconversation.com/a-beginners-guide-to-sound-baths-what-they-are-how-to-choose-a-good-one-and-what-the-research-shows-220024) (2024-01-10 ; Une anthropologue médicale distingue l'expérience subjective de détente offerte par les bains sonores de la faiblesse des études cliniques sur leurs promesses thérapeutiques).
+- **Cleveland Clinic** · EN — [What Is a Sound Bath?](https://health.clevelandclinic.org/sound-bath) (2022-11-29 ; Présentation grand public des bains sonores (gongs, bols chantants) les situant comme outil de relaxation plutôt que traitement médical avéré).
+- **Brian Dunning, Skeptoid** · EN — [Binaural Beats: Not Digital Drugs](https://skeptoid.com/episodes/147) (2009-03-31 ; Explique le mécanisme auditif réel des battements binauraux et démonte les promesses commerciales d'effets psychoactifs ou médicaux spectaculaires).
 
 #### Contexte et témoignages
 

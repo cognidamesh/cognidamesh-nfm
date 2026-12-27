@@ -152,9 +152,12 @@ Related reviews — [Integrative Medicine](/en/fiches/medecine-integrative/), [M
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **INCa** · FR — [Talking to your care team about complementary approaches (Web archive, July 12, 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 - **Jonathan Jarry, McGill OSS** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (October 29, 2020; analysis of how unproven practices enter hospitals under an integrative label).
 - **David Gorski, *Science-Based Medicine*** · EN — [“Integrative” medicine versus “alternative” medicine](https://sciencebasedmedicine.org/integrative-medicine-versus-alternative-medicine/) (May 15, 2016; critique of the terminological shift and its impact on evidentiary standards).
+- **Cancer Research UK** · EN — [Alternative cancer treatment clinics](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/alternative-cancer-treatment-clinics) (2022-05-05; Patient warning distinguishing supervised complementary support from costly alternative clinics selling unproven and potentially hazardous cancer regimens).
+- **Susan Wagner, Memorial Sloan Kettering Cancer Center** · EN — [The Truth Behind Four Natural Cancer “Cures”](https://www.mskcc.org/news/truth-behind-three-natural-cures) (2024-06-25; Evaluates four natural products commonly marketed online as cancer cures, emphasizing evidence gaps and dialogue with oncology teams (updated 2025-07-01)).
+- **NCCIH** · EN — [Cancer and Complementary Health Approaches: What You Need To Know](https://www.nccih.nih.gov/health/cancer-and-complementary-health-approaches-what-you-need-to-know) (2021-10-01; Federal patient summary stressing that no complementary approach prevents or cures cancer, though select practices may ease symptoms alongside standard care (updated October 2021)).
+- **INCa** · FR — [Talking to your care team about complementary approaches (Web archive, July 12, 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
 - **AFIS** · FR — [Living with and after cancer](https://www.afis.org/Vivre-avec-vivre-apres).
 
 #### Background and personal accounts

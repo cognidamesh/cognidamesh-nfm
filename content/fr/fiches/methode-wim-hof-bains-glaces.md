@@ -121,6 +121,6 @@ Ces documents rapportent des enquêtes publiques, avertissements d'acteurs et r�
 
 **Enquêtes et avertissements**
 
+- **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (mise en perspective des pratiques extrêmes dans le milieu sportif).
 - **Channel NewsAsia** · EN — [Coroner cautions against practising Wim Hof breathing method underwater after man drowns](https://www.channelnewsasia.com/singapore/wim-hof-breathing-method-coroner-man-drown-2436121) (compte rendu d'enquête médico-légale à Singapour).
 - **Wim Hof Method** · EN — [What is Shallow Water Blackout?](https://www.wimhofmethod.com/what-is-shallow-water-blackout) (avertissement officiel de l'organisation interdisant la pratique respiratoire dans ou près de l'eau).
-- **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (mise en perspective des pratiques extrêmes dans le milieu sportif).

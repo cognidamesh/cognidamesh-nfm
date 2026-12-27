@@ -122,9 +122,11 @@ Immediate red flags for patients and families:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Valentin Ruggeri, AFIS** · FR — [Different forms of biological decoding](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
 - **David Gorski, *Science-Based Medicine*** · EN — [The “Iron Rule of Cancer”: The dangerous cancer quackery that is the “German New Medicine”](https://sciencebasedmedicine.org/the-iron-rule-of-cancer-the-new-german-medicine-and-cancer-quackery/) (5 October 2009, updated 7 March 2010, archival review; detailed oncology critique of Ryke Geerd Hamer's five biological laws and the lethal hazards of abandoning standard cancer care).
 - **David Gorski, *Science-Based Medicine*** · EN — [Biologie Totale and other bastard offspring of Ryke Geerd Hamer’s German New Medicine](https://sciencebasedmedicine.org/biologie-totale-the-french-cousin-to-the-cancer-quackery-known-as-the-german-new-medicine/) (8 March 2010, updated 9 March 2010, archival review; traces how Claude Sabbah's Biologie Totale and related offshoots adapted Hamer's claims in France and Quebec, citing Radio-Canada reporting).
+- **Cancer Research UK** · EN — [Does stress cause cancer?](https://www.cancerresearchuk.org/about-cancer/causes-of-cancer/cancer-myths-questions/can-stress-cause-cancer) (2024-12-19; Authoritative myth-busting page clarifying that psychological stress does not directly cause cancer (reviewed 2024-12-19)).
+- **Ian Olver, The Conversation** · EN — [Monday’s medical myth: stress causes cancer](https://theconversation.com/mondays-medical-myth-stress-causes-cancer-5313) (2012-02-20; An oncologist explains cellular causes of cancer and why decades of human studies fail to establish stress as a direct cause).
+- **Valentin Ruggeri, AFIS** · FR — [Different forms of biological decoding](https://www.afis.org/Decodage-biologique-peut-on-deprogrammer-les-maladies).
 
 #### Background and personal accounts
 
@@ -138,3 +140,7 @@ These documents describe debates and individual experiences. They cannot establi
 
 - UNADFI · FR — [Que sait-on de ? La Nouvelle Médecine Germanique (Méthode Hamer)](https://www.unadfi.org/actualites/groupes-et-mouvances/que-sait-on-de-la-nouvelle-medecine-germanique-methode-hamer/).
 - CCMM · FR — [Le décodage biologique dans le viseur de la Miviludes](https://www.ccmm.asso.fr/le-decodage-biologique-dans-le-viseur-de-la-mivilude/).
+
+**Archives and commentary**
+
+- **Cancer Research UK News** · EN — [Belief in fake causes of cancer is rife](https://news.cancerresearchuk.org/2018/04/26/belief-in-fake-causes-of-cancer-is-rife-0/) (2018-04-26; Summary of survey research documenting widespread myths about cancer causes, with 43% mistakenly attributing cancer to stress (context)).

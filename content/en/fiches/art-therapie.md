@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Possible benefits for some symptoms vary by activity. Evidence in dementia remains too uncertain for a conclusion. Replacing established care can cause harm."
 claimReviewed: "Art therapy workshops improve depressive symptoms and well-being during cancer care."
 evidenceReason: "In cancer care, possible benefits for depression and quality of life remain uncertain. Most studies involved music, limiting conclusions about visual arts."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 27
@@ -136,3 +136,11 @@ Warning signs to watch for:
 
 - **Cochrane** · EN — [Plain-language summary of the dementia review cited above](https://www.cochrane.org/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
 - **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (last reviewed 8 June 2022; patient-facing overview presenting art therapy strictly as emotional support in cancer care, summarizing observational surveys and noting that sessions can surface distressing emotions requiring a qualified therapist).
+- **Iain Perkes, The Conversation** · EN — [Lost for words? Research shows art therapy brings benefits for mental health](https://theconversation.com/lost-for-words-research-shows-art-therapy-brings-benefits-for-mental-health-221309) (2024-04-09; Accessible overview distinguishing structured art therapy from recreational art-making and summarizing potential mental-health benefits).
+- **Joanna Jaaniste, The Conversation** · EN — [Creative arts therapies can help people with dementia socialise and express their grief](https://theconversation.com/creative-arts-therapies-can-help-people-with-dementia-socialise-and-express-their-grief-114623) (2019-05-09; Explores supportive uses of creative arts therapies for people living with dementia, focusing on social engagement and quality of life).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Sally Marlow & Kate Johnstone, BPS The Psychologist** · EN — [The power of the arts](https://www.bps.org.uk/psychologist/power-arts) (2017-06-08; British Psychological Society feature examining links between creative practice, emotional expression, and mental-health support (updated 2025-09-16)).

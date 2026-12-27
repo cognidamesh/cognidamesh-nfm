@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No established benefit for discs or cartilage. Injections carry infection and toxicity risks. The national nursing disciplinary chamber imposed sanctions in 2023."
 claimReviewed: "Subcutaneous hydrotomy injections rehydrate spinal discs and regenerate cartilage without major risk."
 evidenceReason: "Disc regeneration is unproven. Injections carry a risk of infection."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 8
@@ -96,4 +96,6 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Steven Novella, Science-Based Medicine** · EN — [Prolotherapy](https://sciencebasedmedicine.org/prolotherapy/) (2014-06-11; Critical appraisal of repeated local injections marketed to regenerate joint or ligament tissue (parent modality; does not evaluate French percutaneous hydrotomy directly)).
+- **Grant P. Bagley et al. (reprinted by Quackwatch)** · EN — [Medicare Policy for Prolotherapy Coverage](https://quackwatch.org/related/prolo/) (2001-04-11; Archival reprint of the U.S. Medicare non-coverage memo declining prolotherapy for chronic low back pain due to insufficient evidence (parent modality)).
 - Le Quotidien du Médecin · FR — [L'Ordre des médecins radie le créateur de l'hydrotomie percutanée (press report)](https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/lordre-des-medecins-radie-le-createur-de-lhydrotomie-percutanee).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L’héritage biologique de souvenirs précis n’est pas établi. Les études sur les constellations familiales restent fragiles. Le risque de faux souvenirs et de ruptures familiales appelle à la vigilance."
 claimReviewed: "Les traumatismes précis des ancêtres sont transmis comme souvenirs biologiques et peuvent être identifiés par la psychogénéalogie."
 evidenceReason: "La transmission de souvenirs précis n’est pas établie. Les suggestions peuvent induire de faux souvenirs."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 33
@@ -132,6 +132,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 
 - AFIS · FR — [Quelques thérapies folkloriques d'inspiration psychanalytique](https://www.afis.org/Quelques-therapies-folkloriques-d-inspiration-psychanalytique).
 - La Menace Théoriste · FR — [Constellations familiales : Imposture à l'université ?](https://menace-theoriste.fr/constellations-familiales-imposture-a-luniversite/).
+- **Diane McIntosh, Psychology Today** · EN — [The Epigenetics of Childhood Trauma](https://www.psychologytoday.com/us/blog/psyched-up/201909/the-epigenetics-of-childhood-trauma) (2019-09-20 ; Rappelle que les études mécanistiques sur l'épigénétique du stress précoce reposent surtout sur l'animal et appellent à la prudence face aux extrapolations cliniques hâtives (révisée 2026-10-12)).
+- **Psychology Today (éd. Lybi Ma)** · EN — [Intergenerational Trauma](https://www.psychologytoday.com/sg/basics/intergenerational-trauma) (2026-11-13 ; Synthèse grand public distinguant la transmission psychologique et comportementale avérée du stress familial des hypothèses biologiques encore débattues (révisée 2026-11-13)).
+- **David Gorski, Science-Based Medicine** · EN — [Biologie Totale and other bastard offspring of Ryke Geerd Hamer’s German New Medicine](https://sciencebasedmedicine.org/biologie-totale-the-french-cousin-to-the-cancer-quackery-known-as-the-german-new-medicine/) (2010-03-08 ; Analyse sceptique de courants francophones (Biologie Totale) mêlant conflits psychiques ou familiaux et causalité cancéreuse sans fondement biomédical (contexte adjacent)).
 
 **Méthode et notes de lecture**
 

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A small randomized trial reported short-term improvement in irritable bowel syndrome. This finding alone is insufficient to establish the method’s effectiveness. The reliability of micropalpation remains unproven."
 claimReviewed: "Microkinesitherapy provides specific and lasting relief from irritable bowel syndrome symptoms."
 evidenceReason: "One small trial in irritable bowel syndrome cannot establish lasting benefit."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -92,4 +92,7 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Energy That Wasn’t There](https://www.mcgill.ca/oss/article/pseudoscience/energy-wasnt-there) (2019-10-31; Explains why putative healing energy detected by touch does not correspond to any measurable physical quantity (parent modality; does not cover microkinesitherapy directly)).
+- **Harriet Hall, Science-Based Medicine** · EN — [Therapeutic Touch Pseudoscience: The Tooth Fairy Strikes Again](https://sciencebasedmedicine.org/therapeutic-touch-pseudoscience-the-tooth-fairy-strikes-again/) (2016-05-31; Illustrates 'tooth fairy science' applied to unverified subtle-touch and energy-palpation claims (parent modality; does not address microkinesitherapy directly)).
+- **Larry Sarner, Quackwatch** · EN — [Therapeutic Touch: Responses to Objections to the JAMA Paper](https://quackwatch.org/related/ttresponse/) (2019-11-01; Archival piece reviewing the classic blinded experiment showing therapeutic-touch practitioners failed to detect a human energy field (parent modality)).
 - Richard Monvoisin · FR — [Le matériel « thérapies manuelles » : rapports au Conseil national de l'Ordre](https://www.monvoisin.xyz/le-materiel-therapies-manuelles-rapports-au-conseil-national-de-lordre-et-autres/).

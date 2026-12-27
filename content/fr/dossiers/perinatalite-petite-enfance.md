@@ -3,7 +3,7 @@ title: "Périnatalité et petite enfance : repères scientifiques face aux allé
 slug: "perinatalite-petite-enfance"
 section: "dossiers"
 summary: "Synthèse des risques documentés et de l'état des preuves autour de la grossesse, de l'allaitement et du nourrisson face aux pratiques non conventionnelles."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "18 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -252,10 +252,10 @@ Fiches associées — [Aromathérapie](/fr/fiches/aromatherapie/), [Lithothérap
 
 - **Boris Gourévitch, AFIS** · FR — [Boissons végétales et préparations pour nourrissons](https://www.afis.org/Que-penser-des-jus-vegetaux-pour-l-alimentation-des-nourrissons-et-des-jeunes).
 - **mpedia** · FR — [Douleurs d’allaitement, que faire évaluer avant une intervention ?](https://www.mpedia.fr/art-quand-allaiter-fait-mal/).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Tribune (FR)](https://nofakemed.fr/la-tribune-perinatalite/) · [Freinectomies, argumentaire de 2022 (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
 - **John Snyder, *Science-Based Medicine*** · EN — [Amber Waves of Woo](https://sciencebasedmedicine.org/amber-waves-of-woo/) (11 avril 2014 ; analyse pédiatrique des allégations sur l'absorption d'acide succinique par les colliers d'ambre et des risques de strangulation).
 - **Joe Schwarcz, McGill OSS** · EN — [Why are homeopathic teething “remedies” having adverse reactions in infants?](https://www.mcgill.ca/oss/article/you-asked/if-homeopathic-teething-remedies-are-essentially-nothing-how-do-they-have-adverse-effect-infants) (20 février 2017 ; brève mise au point expliquant les alertes de la FDA et la variabilité des concentrations en belladone dans les comprimés de dentition homéopathiques).
 - **Clay Jones, *Science-Based Medicine*** · EN — [Vaginal Seeding: To Swab or Not to Swab Your Newborn Baby](https://sciencebasedmedicine.org/vaginal-seeding-to-swab-or-not-to-swab-your-newborn-baby/) (10 février 2017 ; synthèse pédiatrique sur l'absence de bénéfice démontré de l'ensemencement vaginal et les risques infectieux néonataux, notamment le streptocoque B).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Tribune (FR)](https://nofakemed.fr/la-tribune-perinatalite/) · [Freinectomies, argumentaire de 2022 (FR)](https://nofakemed.fr/argumentaire-freinectomies-abusives/).
 
 #### Contexte et témoignages
 
@@ -276,6 +276,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 - La Menace Théoriste · FR — [Ema Krusi et le business de la « naissance souveraine » : issue dramatique](https://menace-theoriste.fr/ema-krusi-et-le-business-de-la-naissance-souveraine-issue-dramatique/).
 - CERBER · FR — [Ostéopathie](https://cercle-bien-etre-rationnel.fr/autres/osteopathie/).
 - Richard Monvoisin · FR — [Une gorgée de flore vaginale pour le bébé ?](https://www.monvoisin.xyz/une-gorgee-de-flore-vaginale-pour-le-bebe-tous-vos-retours/).
+- **Edzard Ernst, The Skeptic** · EN — [New systematic review finds zero evidence that osteopathy is useful for treating children](https://www.skeptic.org.uk/2022/09/new-systematic-review-finds-zero-evidence-that-osteopathy-is-useful-for-treating-children/) (2022-09-28 ; Commentaire d'une revue systématique concluant à l'absence de preuves d'efficacité de l'ostéopathie pédiatrique malgré sa promotion fréquente auprès des nourrissons (révisé 2022-11-02)).
+- **Cleveland Clinic** · EN — [What To Know About Consuming Placenta and Placenta Pills](https://health.clevelandclinic.org/placenta-encapsulation) (2025-05-12 ; Mise au point obstétricale rappelant que la placentophagie (gélules de placenta) n'apporte aucun bénéfice démontré mais expose à des risques infectieux).
+- **Claire McCarthy, Harvard Health Publishing** · EN — [What is a tongue-tie? What parents need to know](https://www.harvardhealth.org/blog/what-is-a-tongue-tie-what-parents-need-to-know-202402073015) (2024-02-07 ; Repères pédiatriques nuancés sur le frein de langue restrictif et les critères cliniques avant d'envisager une frénotomie chez le nourrisson).
 
 **Emprise et pratiques commerciales**
 

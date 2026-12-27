@@ -91,4 +91,11 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- Aucune lecture complémentaire secondaire dédiée au Focusing n'a encore été retenue à l'issue du contrôle documentaire.
+- **APA Dictionary of Psychology** · EN — [focusing](https://dictionary.apa.org/focusing) (2018-04-19 ; Définition encyclopédique de référence décrivant le Focusing expérientiel développé par Eugene Gendlin dans le champ des psychothérapies humanistes).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Cleveland Clinic** · EN — [What Is Humanistic Therapy?](https://health.clevelandclinic.org/humanistic-therapy) (2025-02-25 ; Présentation grand public des psychothérapies humanistes (cadre global du Focusing), exposant leurs principes d'empathie et leurs limites d'indication).
+- **Cleveland Clinic** · EN — [5 Types of Therapy: Which Is Best for You?](https://health.clevelandclinic.org/types-of-psychotherapy) (2021-10-25 ; Panorama comparatif des grandes approches psychothérapeutiques permettant de situer les courants humanistes/expérientiels face aux thérapies cognitivo-comportementales).

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "While walking in forests and access to green spaces support physical activity and general well-being (WHO Europe 2016), no specific therapeutic efficacy is established for forest therapy (very low GRADE certainty, no blood-pressure effect in RCTs)."
 claimReviewed: "Forest therapy (sylvotherapy or shinrin-yoku) acts as a specific medical intervention capable of preventing or treating hypertension, depression, immune dysfunction, or organic diseases via phytoncides and tree energy."
 evidenceReason: "While walking in green spaces supports general well-being, recent meta-analyses report very low GRADE certainty, major methodological flaws (lack of blinding, baseline imbalances, stressful urban comparators), and no proven specific efficacy for organic diseases or blood pressure in RCTs."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 59
@@ -103,7 +103,10 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Arbres à calme… Dialogue avec nos lecteurs : sylvothérapie](https://www.afis.org/Arbres-a-calme) (contrasting ordinary forest enjoyment with magical thinking).
-- **AFIS** · FR — [Dossier Sylvothérapie](https://www.afis.org/+-Sylvotherapie-+) (additional critical analyses of forest bathing claims).
 - **McGill OSS** · EN — [Niagara Falls and the Nebulous Positive Effects of Negative Ions](https://www.mcgill.ca/oss/article/environment-general-science/niagara-falls-and-nebulous-positive-effects-negative-ions) (review of health claims around ambient "negative ions").
 - **Brian Eggo, *The Skeptic*** · EN — [Spending time outdoors is healthy and great – we don’t need to sell it as “forest bathing”!](https://www.skeptic.org.uk/2022/08/spending-time-outdoors-is-healthy-and-great-we-dont-need-to-sell-it-as-forest-bathing/) (17 August 2022, updated 23 December 2022; distinguishes the ordinary enjoyment of outdoor walks from exaggerated "shinrin-yoku" wellness claims and clarifies its 1980s Japanese origin).
+- **Cleveland Clinic** · EN — [Forest Bathing: What It Is and Its Potential Benefits](https://health.clevelandclinic.org/why-forest-therapy-can-be-good-for-your-body-and-mind) (2023-12-06; Consumer overview of shinrin-yoku (forest bathing), highlighting general outdoor relaxation benefits without claiming disease cures).
+- **Julie Corliss, Harvard Health Publishing** · EN — [The health benefits of forest bathing](https://www.harvardhealth.org/heart-health/the-health-benefits-of-forest-bathing) (2026-08-03; Recent medical editorial describing forest bathing as an accessible nature-immersion habit associated with lower stress levels).
+- **Jeffrey Craig, The Conversation** · EN — [Why a walk in the woods really does help your body and your soul](https://theconversation.com/why-a-walk-in-the-woods-really-does-help-your-body-and-your-soul-53227) (2016-01-31; Science explainer covering studied hypotheses linking green-space exposure to well-being while noting that exact mechanisms remain under investigation).
+- **AFIS** · FR — [Arbres à calme… Dialogue avec nos lecteurs : sylvothérapie](https://www.afis.org/Arbres-a-calme) (contrasting ordinary forest enjoyment with magical thinking).
+- **AFIS** · FR — [Dossier Sylvothérapie](https://www.afis.org/+-Sylvotherapie-+) (additional critical analyses of forest bathing claims).

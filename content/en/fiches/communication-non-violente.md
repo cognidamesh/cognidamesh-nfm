@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Short training shows gains on self-reported empathy scales, with no effect on implicit cognitive tasks and no clinical or neuroscientific validation. Misuse in asymmetrical or therapeutic settings warrants strict caution."
 claimReviewed: "Nonviolent Communication (NVC) has neuroscience-validated specific therapeutic or relational efficacy to heal trauma, manage anger, and resolve conflicts."
 evidenceReason: "No clinical or neuroscientific validation is established: observed training gains remain mostly self-reported, non-specific, and vulnerable to misuse in therapeutic or asymmetrical settings."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 34
@@ -167,3 +167,9 @@ These documents describe debates and individual experiences. They cannot establi
 **Personal account and critical podcast**
 
 - Méta de Choc · FR — [CNV : une communication sans violence ? (*Shocking ! #27*, 5 episodes, February 2023)](https://metadechoc.fr/podcast/cnv-une-communication-sans-violence/) (critical podcast and personal account by a pseudonymous former practitioner; its 2023 remarks on the lack of studies should be read alongside the systematic and scoping reviews published in 2024–2026).
+
+**Archives and commentary**
+
+- **Rachel McLaren, Psychology Today** · EN — [Communication Can't Solve All Your Problems](https://www.psychologytoday.com/us/blog/conflict-and-communication/202501/communication-cant-solve-all-your-problems) (2025-02-28; Outlines psychological limits of direct communication and perceptual biases that prevent effortless mutual understanding (general interpersonal-communication context)).
+- **Cleveland Clinic** · EN — [How To Become More Assertive](https://health.clevelandclinic.org/how-to-be-assertive) (2023-08-16; Consumer mental-health overview of assertive communication principles resembling the problem–feeling–request structure, without endorsing a proprietary method).
+- **Barbara Robles-Ramamurthy, Psychology Today** · EN — [Enhancing Connections: The Power of Nonviolent Communication](https://www.psychologytoday.com/us/blog/collective-healing/202401/enhancing-connections-the-power-of-nonviolent-communication) (2024-01-08; Accessible overview of Marshall Rosenberg's four NVC components (observation, feeling, need, request); clinical commentary without controlled efficacy evaluation).

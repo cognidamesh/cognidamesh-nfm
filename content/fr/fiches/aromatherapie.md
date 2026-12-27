@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La menthe poivrée en capsules pourrait soulager temporairement l’intestin irritable. Les huiles essentielles peuvent provoquer des intoxications, surtout chez les jeunes enfants."
 claimReviewed: "Les capsules gastrorésistantes d’huile de menthe poivrée soulagent les symptômes du syndrome de l’intestin irritable."
 evidenceReason: "Certaines capsules de menthe poivrée pourraient soulager les symptômes à court terme. La certitude est très faible et les effets indésirables plus fréquents qu’avec le placebo."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 12
@@ -97,9 +97,12 @@ Il est donc **établi** que les huiles essentielles exercent des effets pharmaco
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Catherine Crépeau, Agence Science-Presse** · FR — [Lavande et effets endocriniens, comment interpréter un signal ?](https://www.sciencepresse.qc.ca/actualite/detecteur-rumeurs/2021/09/14/huile-lavande-perturbateur-endocrinien-prouve).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/aromatherapie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-aromatherapie/).
 - **Joe Nickell, *Skeptical Inquirer*** · EN — [Aromatherapy: ‘Healing’ by the Scents of Smell](https://skepticalinquirer.org/2021/04/aromatherapy-healing-by-the-scents-of-smell/) (Vol. 45, n° 3, 30 avril 2021 ; synthèse historique et critique des allégations thérapeutiques et énergétiques de l'aromathérapie au-delà de la détente contextuelle).
 - **Jonathan Jarry, McGill OSS** · EN — [Step Right Up! Essential Oils Boost Your Memory (Maybe Not)!](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition-pseudoscience/step-right-essential-oils-boost-your-memory-maybe-not) (25 août 2023 ; décryptage méthodologique d'une petite étude financée par l'industrie portant sur la diffusion nocturne d'huiles essentielles et les allégations sur la mémoire).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/aromatherapie/) · [Argumentaire (FR)](https://nofakemed.fr/argumentaire-aromatherapie/).
+- **Brian Dunning, Skeptoid** · EN — [Aromatherapy: Sniffing Essential Oils](https://skeptoid.com/episodes/405) (2014-03-11 ; Distingue l'usage olfactif récréatif des huiles essentielles des revendications médicales non prouvées (immunité, guérison de pathologies) portées par leur marché).
+- **Sonia Hines, The Conversation** · EN — [Aromatherapy: panacea or placebo?](https://theconversation.com/aromatherapy-panacea-or-placebo-9270) (2012-10-31 ; Synthèse accessible sur l'absence de preuves convaincantes démontrant que l'aromathérapie produit des effets thérapeutiques spécifiques au-delà de la détente).
+- **Stephen Barrett, Quackwatch** · EN — [Aromatherapy: Making Dollars Out Of Scents](https://quackwatch.org/related/aroma/) (2001-08-22 ; Article d'archive décryptant l'argumentaire marketing attribuant des propriétés vitalistes ou anti-infectieuses universelles aux essences végétales).
 
 #### Contexte et témoignages
 

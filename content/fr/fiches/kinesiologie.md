@@ -130,6 +130,8 @@ Signaux d'alerte à repérer :
 - **McGill Office for Science and Society (OSS)** · EN — [The Neuro Emotional Technique Is a Bizarre Hybrid of Chiropractic, Acupuncture, and Applied Kinesiology](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience/neuro-emotional-technique-bizarre-hybrid-chiropractic-acupuncture-and-applied-kinesiology) (distinction claire entre kinésiologie universitaire et kinésiologie appliquée).
 - **Stephen Barrett, *Quackwatch*** · EN — [Applied Kinesiology: Muscle-Testing for “Allergies” and “Nutrient Deficiencies”](https://quackwatch.org/chiropractic/dd/ak/) (28 mars 2003, texte d'archive ; analyse critique détaillée du test musculaire de George Goodheart, distinct de la kinésiologie universitaire).
 - **Matt Wall, *The Conversation*** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (26 août 2014 ; vulgarisation sur les neuromythes en éducation, abordant *Brain Gym* et ses dérivés commerciaux).
+- **Harriet Hall, Skeptical Inquirer** · EN — [Applied Kinesiology and Other Chiropractic Delusions](https://skepticalinquirer.org/2020/05/applied-kinesiology-and-other-chiropractic-delusions/) (2020-05-04 ; Synthèse sceptique détaillant l'absence de validité du test musculaire en kinésiologie appliquée et les échecs répétés des essais en double aveugle).
+- **Shaun Sellars, The Skeptic** · EN — [Regulators take action against dentist offering applied kinesiology and cranial osteopathy](https://www.skeptic.org.uk/2022/05/regulators-take-action-against-dentist-offering-applied-kinesiology-and-cranial-osteopathy/) (2022-05-04 ; Retrace la sanction disciplinaire prise au Royaume-Uni contre un dentiste proposant de la kinésiologie appliquée avec des allégations non fondées (révisé 2022-11-02)).
 
 #### Contexte et témoignages
 
@@ -139,3 +141,4 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 
 - **La Menace Théoriste** · FR — [Connaissez-vous la Kinésiologie ?](https://menace-theoriste.fr/connaissez-vous-la-kinesiologie/) (billet critique sur le test musculaire et la confusion avec les kinésithérapeutes).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (notice synthétique sur la kinésiologie appliquée).
+- **Steven Novella, Science-Based Medicine** · EN — [Quantum Neurology](https://sciencebasedmedicine.org/quantum-neurology/) (2013-09-18 ; Critique d'une variante commerciale réemployant le vocabulaire quantique autour du test musculaire et des manipulations chiropratiques (contexte parent)).

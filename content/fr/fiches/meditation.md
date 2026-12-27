@@ -166,10 +166,10 @@ Gardez vos distances avec tout programme qui promet une transformation cérébra
 
 - **Élisabeth Feytit, Méta de Choc** · FR — [La méditation, épisodes 6.6 sur les effets indésirables et 6.7 sur l’école. La série en onze parties mêle témoignages et études](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-meditation/).
 - **Jonathan Jarry, Agence Science-Presse** · FR — [Comment lire les critères composites dans les essais de méditation](https://www.sciencepresse.qc.ca/actualites-scientifiques/detecteur-rumeurs/2025/09/03/meditation-pleine-conscience-efficace-prouve).
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/meditation/).
 - **Jonathan Jarry, McGill OSS** · EN — [Mindfulness Meditation Often Fails the Scientific Test](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/mindfulness-meditation-often-fails-scientific-test) (19 janvier 2024 ; revue vulgarisée des méta-analyses sur la pleine conscience expliquant l'impact du choix des groupes témoins face aux promesses commerciales des applications).
 - **Miguel Farias, *The Conversation*** · EN — [Meditation can be harmful – and can even make mental health problems worse](https://theconversation.com/meditation-can-be-harmful-and-can-even-make-mental-health-problems-worse-230435) (19 juillet 2024 ; synthèse sur les effets indésirables tels qu'anxiété, dépression, dissociation et dépersonnalisation documentés dans la recherche sur la méditation et la nécessité d'un consentement éclairé).
 - **Stuart Vyse, *Skeptical Inquirer*** · EN — [Is Meditating Bad for You?](https://skepticalinquirer.org/exclusive/is-meditating-bad-for-you/) (13 octobre 2026 ; évaluation méthodologique nuancée des études qualitatives sur les effets indésirables comme Lindahl et al. 2017, distinguant les cas documentés des estimations d'incidence globale).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/meditation/).
 
 #### Contexte et témoignages
 
@@ -178,6 +178,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Archives et débats**
 
 - AFIS · FR — [Quand la méditation et les croyances donnent prétexte à des dérives sectaires et thérapeutiques](https://www.afis.org/Quand-la-meditation-et-les-croyances-donnent-pretexte-a-des-derives-sectaires).
+- **NCCIH** · EN — [Meditation and Mindfulness: Effectiveness and Safety](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety) (2022-06-01 ; Synthèse institutionnelle mesurée sur les indications potentielles de la méditation/pleine conscience, ses limites méthodologiques et ses précautions de sécurité (mise à jour juin 2022)).
+- **Edo Shonin, William Van Gordon & Mark D. Griffiths, BPS The Psychologist** · EN — [Mindfulness in psychology - a breath of fresh air?](https://www.bps.org.uk/psychologist/mindfulness-psychology-breath-fresh-air) (2014-12-08 ; Bilan académique interrogeant l'écart entre l'essor rapide des programmes de pleine conscience occidentaux et la qualité méthodologique des preuves (révisé 2025-09-16)).
+- **Maria Auxiliadora Sanchez Ledesma & Robert T. Muller, Psychology Today** · EN — [Mindfulness Meditation May Have Downsides](https://www.psychologytoday.com/us/blog/talking-about-trauma/202408/mindfulness-meditation-may-have-downsides) (2024-09-23 ; Documente les effets indésirables possibles de la pleine conscience (aggravation de l'anxiété, dissociation, reviviscences traumatiques) et l'insuffisance de leur dépistage).
 
 **Emprise et pratiques commerciales**
 

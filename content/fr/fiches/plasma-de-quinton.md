@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ne jamais injecter une ampoule buvable d’eau de mer. Aucun effet de régénération démontré. Les lavages nasaux ont un usage local et les ampoules ne remplacent pas une solution de réhydratation orale pour nourrisson."
 claimReviewed: "Les ampoules buvables de plasma de Quinton peuvent être injectées pour régénérer les disques intervertébraux."
 evidenceReason: "Les ampoules buvables ne doivent pas être injectées. Aucun effet régénérateur démontré sur les disques."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 18
@@ -92,3 +92,11 @@ Ces études ne valident pas la régénération des tissus par injection de plasm
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/plasma-de-quinton/).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Harriet Hall, Science-Based Medicine** · EN — [ASEA, ORMUS, and Alchemy](https://sciencebasedmedicine.org/asea-ormus-and-alchemy/) (2015-07-28 ; Critique sceptique des solutions salines commercialisées avec un vernis pseudo-scientifique (modalité parente ; ne traite pas spécifiquement de la marque Quinton)).
+- **Daniela Padres, McGill Office for Science and Society** · EN — [Is Seawater Really the Antidote for Cuts and Scrapes?](https://www.mcgill.ca/oss/article/medical-student-contributors-did-you-know/seawater-really-antidote-cuts-and-scrapes) (2024-07-19 ; Évalue le mythe de l'eau de mer cicatrisante et rappelle les risques infectieux d'une eau marine non stérile (article de contributeur étudiant ; contexte parent)).
+- **Cleveland Clinic** · EN — [How Healthy Is Sparkling or Mineral Water?](https://health.clevelandclinic.org/how-healthy-is-your-favorite-sparkling-or-mineral-water) (2021-03-18 ; Met en perspective les apports minéraux des eaux de boisson et leur teneur en sodium face à l'eau du robinet (contexte nutritionnel général)).

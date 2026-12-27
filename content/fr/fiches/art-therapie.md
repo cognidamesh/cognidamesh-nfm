@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Bénéfices possibles sur certains symptômes, avec des résultats variables selon l’activité. Les données restent trop incertaines dans la démence. Le remplacement de soins expose à une perte de chance."
 claimReviewed: "Les ateliers d’art-thérapie améliorent les symptômes dépressifs et le bien-être pendant les soins oncologiques."
 evidenceReason: "En oncologie, les bénéfices possibles sur la dépression et la qualité de vie sont incertains. Les études portent surtout sur la musique, ce qui limite les conclusions sur les arts plastiques."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 27
@@ -136,3 +136,11 @@ Signaux devant alerter :
 
 - **Cochrane** · FR — [Résumé grand public de la revue sur la démence déjà citée](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
 - **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (dernière révision le 8 juin 2022 ; fiche grand public présentant l'art-thérapie comme un soutien émotionnel en oncologie, synthétisant les études disponibles et rappelant qu'elle peut faire émerger des émotions pénibles nécessitant un encadrement qualifié).
+- **Iain Perkes, The Conversation** · EN — [Lost for words? Research shows art therapy brings benefits for mental health](https://theconversation.com/lost-for-words-research-shows-art-therapy-brings-benefits-for-mental-health-221309) (2024-04-09 ; Synthèse accessible distinguant l'art-thérapie encadrée de la simple pratique artistique et résumant les bénéfices potentiels en santé mentale).
+- **Joanna Jaaniste, The Conversation** · EN — [Creative arts therapies can help people with dementia socialise and express their grief](https://theconversation.com/creative-arts-therapies-can-help-people-with-dementia-socialise-and-express-their-grief-114623) (2019-05-09 ; Explore les usages de soutien des thérapies par les arts créatifs auprès des personnes vivant avec une démence (qualité de vie, lien social)).
+
+#### Contexte et témoignages
+
+Ces documents situent les débats et les modalités parentes. Ils ne mesurent ni l'efficacité ni la fréquence des risques.
+
+- **Sally Marlow & Kate Johnstone, BPS The Psychologist** · EN — [The power of the arts](https://www.bps.org.uk/psychologist/power-arts) (2017-06-08 ; Article culturel de la British Psychological Society examinant les liens entre création artistique, expression émotionnelle et accompagnement en santé mentale (révisé 2025-09-16)).

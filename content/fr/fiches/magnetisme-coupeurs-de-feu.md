@@ -121,6 +121,7 @@ Signaux d'alerte à surveiller :
 - **Jann Bellamy, *Science-Based Medicine*** · EN — [“Imbalanced Energy Field” is not a valid diagnosis and therapeutic touch is pseudoscience, so why can’t nurses just give it up?](https://sciencebasedmedicine.org/imbalanced-energy-field-is-not-a-valid-diagnosis-and-therapeutic-touch-is-pseudoscience-so-why-cant-nurses-just-give-it-up/) (12 août 2021 ; présente une évaluation rapide des preuves de 2021 sur le toucher thérapeutique/biochamp ne trouvant aucune preuve de haute qualité et examine son maintien dans certains manuels infirmiers).
 - **Mahlon W. Wagner, *The Skeptic*** · EN — [Therapeutic Touch: another health scam from America](https://www.skeptic.org.uk/2011/10/therapeutic-touch-another-health-scam-from-america/) (1er octobre 2011, mis à jour le 23 décembre 2022, texte d'archive ; critique historique et expérimentale des allégations de « champ énergétique humain » sans contact, abordant les tests en aveugle de détection manuelle).
 - **Stephen Barrett, *Quackwatch*** · EN — [Some Thoughts about Faith Healing](https://quackwatch.org/related/faith/) (27 décembre 2009, mis à jour le 25 novembre 2020, texte d'archive ; synthèse critique sur la guérison par la foi et les prétendues guérisons miraculeuses, revenant sur les enquêtes historiques et l'absence de guérisons objectives vérifiées).
+- **Cancer Research UK** · EN — [Healing](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/healing) (2022-10-14 ; Fiche patient sur la guérison spirituelle/énergétique (équivalent anglophone proche du magnétisme), indiquant qu'aucune preuve fiable ne soutient un effet thérapeutique sur le cancer).
 
 #### Contexte et témoignages
 
@@ -131,3 +132,8 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 - **Méta de Choc** · FR — [Les soins énergétiques](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-soins-energetiques/) (épisode documentaire consacré aux croyances autour des soins énergétiques et du magnétisme).
 - **La Menace Théoriste** · FR — [Les Coupeurs de Feu [PSNC]](https://menace-theoriste.fr/les-coupeurs-de-feu-psnc/) (bilan critique des allégations autour des barreurs de feu).
 - **La Menace Théoriste** · FR — [Ils soignent avec les énergies — TenL 159](https://menace-theoriste.fr/ils-soignent-avec-les-energies-tenl-159/) (discussion critique sur les thérapies dites énergétiques).
+
+**Archives et débats**
+
+- **Harriet Hall, Skeptical Inquirer** · EN — [Science Envy in Alternative Medicine](https://skepticalinquirer.org/2019/07/science-envy-in-alternative-medicine/) (2019-07-02 ; Analyse les stratégies de vernis scientifique employées par les promoteurs de thérapies énergétiques reposant sur des champs humains inexistants (contexte)).
+- **Philippa Martyr, The Conversation** · EN — [From Marie Kondo’s tuning fork to vibrators for ‘hysteria’: a short, shaky history of curing with vibrations](https://theconversation.com/from-marie-kondos-tuning-fork-to-vibrators-for-hysteria-a-short-shaky-history-of-curing-with-vibrations-127443) (2019-11-21 ; Mise en perspective historique des pratiques de guérison par « vibrations » ou « fluides » jusqu'aux objets bien-être contemporains sans bénéfice mesuré).

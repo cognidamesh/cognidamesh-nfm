@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The sole French randomized controlled trial on packing (Delion et al., 2018) found no difference between cold wet wraps and dry wraps (p = 0.55) and lacked a no-wrap arm. French (HAS 2012, 2018, 2026; 2016 circular) and Belgian (KCE 2014) authorities advise against or prohibit the practice."
 claimReviewed: "Packing therapy (wrapping children in cold wet sheets) is an effective therapeutic intervention for severe behaviours in autism spectrum disorder."
 evidenceReason: "The French trial by Delion et al. (2018) found no difference between wet and dry wraps (p = 0.55) and lacked a no-wrap control arm; French and Belgian health authorities (HAS 2012, 2018, and Feb 2026 'evidence of lack of effect'; KCE 2014; 2016 ministerial circular treating packing as endangerment) formally advise against or prohibit its use."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 62
@@ -98,12 +98,13 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Virginia Hughes, *The Transmitter* (*Spectrum*)** · EN — [Packing heat](https://www.thetransmitter.org/spectrum/packing-heat/) (4 February 2011; archival science-news commentary summarizing the 2011 international letter of autism researchers opposing wet-wrap packing in France).
+- **Marta Zaraska, The Transmitter (Spectrum)** · EN — [France faces down its outdated notions about autism](https://www.thetransmitter.org/spectrum/france-faces-outdated-notions-autism/) (2018-01-10; In-depth reporting on France's slow shift away from psychoanalytic approaches to autism and the controversies surrounding packing).
 - **AFIS** · FR — [Le « packing », la camisole glacée des enfants autistes](https://www.afis.org/Le-packing-la-camisole-glacee-des-enfants-autistes) (critical analysis of the initial controversy).
 - **AFIS** · FR — [Le « packing » confirmé malgré l'absence d'intérêt thérapeutique prouvé !](https://www.afis.org/Le-packing-confirme-malgre-l-absence-d-interet-therapeutique-prouve) (commentary on the 2010 HCSP opinion).
 - **Richard Monvoisin** · FR — [Le packing](https://www.monvoisin.xyz/le-packing/) (historical and methodological synthesis on cold wet wraps).
 - **CORTECS** · FR — [Le Mur ou la psychanalyse à l'épreuve de l'autisme](https://cortecs.org/politique-societe/psychologie-le-mur-ou-la-psychanalyse-a-lepreuve-de-lautisme/) (institutional background in France around autism care).
 - **La Menace Théoriste** · FR — [HAS : la psychanalyse doit laisser les autistes tranquilles](https://menace-theoriste.fr/has-la-psychanalyse-doit-laisser-les-autistes-tranquilles/) (timeline of HAS guidelines from 2012 to 2026).
-- **Virginia Hughes, *The Transmitter* (*Spectrum*)** · EN — [Packing heat](https://www.thetransmitter.org/spectrum/packing-heat/) (4 February 2011; archival science-news commentary summarizing the 2011 international letter of autism researchers opposing wet-wrap packing in France).
 
 #### Background and personal accounts
 
@@ -112,3 +113,8 @@ These documents provide context on public debates and advocacy statements. They 
 **Advocacy statements**
 
 - **Disability Rights International** · EN — [French Government Announces Recommendations to End Torturous Practice Against Children With Autism](https://www.driadvocacy.org/news/french-government-announces-recommendations-end-torturous-practice-against-children-autism) (13 March 2012; advocacy statement documenting international human-rights reactions to the 2012 HAS and ANESM recommendations on packing).
+
+**Archives and commentary**
+
+- **Neuroskeptic, Discover Magazine** · EN — ["Packing" Autistic Kids: A French Scandal](https://www.discovermagazine.com/packing-autistic-kids-a-french-scandal-1697) (2011-01-24; Archival science blog post summarizing the 2011 international researchers' consensus statement criticizing cold wet-sheet packing in autism).
+- **David Celiberti, ASAT** · EN — [A Review of The Complete Guide to Autism Treatments](https://asatonline.org/research-treatment/book-reviews/a-review-of-the-complete-guide-to-autism-treatments/) (2013-11-19; Book review explicitly citing packing among unsubstantiated autism interventions documented in parent-guidance literature (updated 2018-12-04)).

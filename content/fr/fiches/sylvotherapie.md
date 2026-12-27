@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Si la marche en forêt et l'accès aux espaces verts soutiennent l'activité physique et la détente générale (OMS Europe 2016), aucune efficacité thérapeutique spécifique de la sylvothérapie n'est établie (certitude GRADE très faible, aucun effet sur la tension artérielle en ECR)."
 claimReviewed: "La sylvothérapie (bains de forêt ou shinrin-yoku) constitue une thérapie spécifique capable de prévenir ou traiter l'hypertension, la dépression, les troubles immunitaires ou les maladies organiques grâce aux phytoncides et à l'énergie des arbres."
 evidenceReason: "Si la marche en espace vert contribue au bien-être général, les méta-analyses récentes montrent une certitude GRADE très faible, des biais majeurs (absence d'aveugle, valeurs basales déséquilibrées, comparateurs urbains stressants) et aucune efficacité spécifique démontrée sur les maladies organiques ou la pression artérielle en ECR."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 59
@@ -107,3 +107,6 @@ Signaux d'alerte :
 - **AFIS** · FR — [Dossier Sylvothérapie](https://www.afis.org/+-Sylvotherapie-+) (articles critiques complémentaires sur les bains de forêt).
 - **McGill OSS** · EN — [Niagara Falls and the Nebulous Positive Effects of Negative Ions](https://www.mcgill.ca/oss/article/environment-general-science/niagara-falls-and-nebulous-positive-effects-negative-ions) (examen des allégations thérapeutiques liées aux « ions négatifs » en milieu naturel).
 - **Brian Eggo, *The Skeptic*** · EN — [Spending time outdoors is healthy and great – we don’t need to sell it as “forest bathing”!](https://www.skeptic.org.uk/2022/08/spending-time-outdoors-is-healthy-and-great-we-dont-need-to-sell-it-as-forest-bathing/) (17 août 2022, mis à jour le 23 décembre 2022 ; distingue les effets ordinaires de la marche en plein air des promesses excessives du « shinrin-yoku » et rappelle son origine japonaise des années 1980).
+- **Cleveland Clinic** · EN — [Forest Bathing: What It Is and Its Potential Benefits](https://health.clevelandclinic.org/why-forest-therapy-can-be-good-for-your-body-and-mind) (2023-12-06 ; Présentation grand public du shinrin-yoku (bain de forêt) mettant en avant les bénéfices plausibles de détente en plein air sans survendre de guérison spécifique).
+- **Julie Corliss, Harvard Health Publishing** · EN — [The health benefits of forest bathing](https://www.harvardhealth.org/heart-health/the-health-benefits-of-forest-bathing) (2026-08-03 ; Synthèse médicale récente décrivant le bain de forêt comme une pratique accessible de contact avec la nature pouvant contribuer à réduire le stress).
+- **Jeffrey Craig, The Conversation** · EN — [Why a walk in the woods really does help your body and your soul](https://theconversation.com/why-a-walk-in-the-woods-really-does-help-your-body-and-your-soul-53227) (2016-01-31 ; Vulgarisation scientifique des pistes explorées (biodiversité, espaces verts, réduction du stress) tout en rappelant que les mécanismes précis restent à l'étude).

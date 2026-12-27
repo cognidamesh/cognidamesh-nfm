@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No established specific benefit for Fournil’s psycho-energetic method. Short-term relaxation and smell training after an infection address separate questions."
 claimReviewed: "Gilles Fournil’s method treats psychological trauma by using scents to act on chakras."
 evidenceReason: "Studies on smell recovery cannot establish a chakra-based treatment for psychological trauma."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 15
@@ -86,5 +86,8 @@ Olfactory training trials assess neither chakras nor the treatment of psychologi
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Aromatherapy: Fragrant Medicine or Stinky Pseudoscience?](https://www.mcgill.ca/oss/article/health-and-nutrition-quackery/aromatherapy-fragrant-medicine-or-stinky-pseudoscience) (2017-09-28; Critically evaluates therapeutic claims around inhaled or topical essential oils (parent modality; does not address French olfactotherapy directly)).
+- **Cancer Research UK** · EN — [Aromatherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/aromatherapy) (2022-05-31; Plain-language patient sheet noting aromatherapy does not treat cancer though it may aid relaxation, with guidance on potential adverse effects (parent modality)).
+- **NCCIH** · EN — [Aromatherapy](https://www.nccih.nih.gov/health/aromatherapy) (2020-01-01; Factual consumer summary outlining limited evidence and safety risks (allergies, interactions, toxicity if ingested) of essential-oil inhalation and topical use (parent modality)).
 - **Camille Ferdenzi, Inserm** · FR — [Loss of smell and olfactory training, 2021 interview](https://www.inserm.fr/actualite/covid-19-et-odorat-anosmies-persistantes-sont-frequentes-et-impactent-qualite-vie/).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/olfactotherapie/).

@@ -110,10 +110,10 @@ Warning signs to watch for:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **McGill Office for Science and Society (OSS)** · EN — [Ayurveda Can Harm Your Liver](https://mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition-pseudoscience/ayurveda-can-harm-your-liver) (explainer on liver toxicity and heavy-metal contamination).
-- **AFIS** · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences) (commentary on institutional legitimation of traditional medicines).
-- **UNADFI** · FR — [Le succès de l'Ayurveda et de la firme Patanjali](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-succes-de-layurveda-et-de-la-firme-patanjali/) (overview of the commercial industrialization of Ayurveda).
 - **Harriet Hall, *Skeptical Inquirer*** · EN — [Ayurveda: Ancient Superstition, Not Science](https://skepticalinquirer.org/2021/01/ayurveda-ancient-superstition-not-science/) (Vol. 45, No. 1, 5 January 2021; critical review of the humoral *dosha* framework, the appeal-to-antiquity fallacy, and the lack of rigorous clinical trials).
 - **Cancer Research UK** · EN — [Ayurvedic medicine](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/ayurvedic-medicine) (last reviewed 14 June 2022; patient-facing summary stating there is no reliable evidence that Ayurveda prevents, treats, or cures cancer and noting potential severe side effects).
+- **AFIS** · FR — [Quand l'Organisation mondiale de la santé fait la promotion de pseudo-sciences](https://www.afis.org/Quand-l-Organisation-mondiale-de-la-sante-fait-la-promotion-de-pseudo-sciences) (commentary on institutional legitimation of traditional medicines).
+- **UNADFI** · FR — [Le succès de l'Ayurveda et de la firme Patanjali](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-succes-de-layurveda-et-de-la-firme-patanjali/) (overview of the commercial industrialization of Ayurveda).
 
 #### Background and personal accounts
 

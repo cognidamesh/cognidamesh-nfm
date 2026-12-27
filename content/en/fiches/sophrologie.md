@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Studies report short-term relief, but predictable allocation and loss to follow-up limit interpretation. The method’s specific effect remains uncertain."
 claimReviewed: "Sophrology has a demonstrated specific effect on anxiety or chronic pain."
 evidenceReason: "Trials in anxiety and pain struggle to isolate the technique’s specific contribution."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 32
@@ -128,6 +128,9 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **Michael Porter, The Conversation** · EN — [What happens to your body when you’re stressed – and how breathing can help](https://theconversation.com/what-happens-to-your-body-when-youre-stressed-and-how-breathing-can-help-97046) (2018-06-25; Physiological explainer on the stress response and the general role of controlled breathing exercises (parent modality; does not cover Caycedo sophrology directly)).
+- **Cleveland Clinic** · EN — [How To Relax: 7 Techniques To Try](https://health.clevelandclinic.org/how-to-relax) (2025-12-08; Outlines standard relaxation techniques (breathing, muscle relaxation, mindfulness) overlapping with components used in sophrology).
+- **Cleveland Clinic** · EN — [8 Ways To Calm Your Anxiety in the Moment](https://health.clevelandclinic.org/how-to-calm-anxiety) (2025-01-24; Practical guide to common behavioral anxiety-regulation tools (deep breathing, reframing), distinct from medical treatment).
 - CORTECS · FR — [La sophrologie caycédienne, entre conte new age et pseudoscience](https://cortecs.org/superieur/la-sophrologie-caycedienne-entre-conte-new-age-et-pseudoscience/).
 
 **Education monitoring**

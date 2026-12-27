@@ -164,11 +164,11 @@ Avoid any program that promises rapid brain transformation, claims zero risk, im
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Élisabeth Feytit, Méta de Choc** · FR — [Meditation, episodes 6.6 on adverse experiences and 6.7 on schools. The eleven-part series includes personal accounts and studies](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-meditation/).
-- **Jonathan Jarry, Agence Science-Presse** · FR — [Making sense of composite outcomes in meditation trials](https://www.sciencepresse.qc.ca/actualites-scientifiques/detecteur-rumeurs/2025/09/03/meditation-pleine-conscience-efficace-prouve).
 - **Jonathan Jarry, McGill OSS** · EN — [Mindfulness Meditation Often Fails the Scientific Test](https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/mindfulness-meditation-often-fails-scientific-test) (19 January 2024; accessible review of mindfulness meta-analyses explaining why control-group selection shapes reported benefits alongside commercial app hype).
 - **Miguel Farias, *The Conversation*** · EN — [Meditation can be harmful – and can even make mental health problems worse](https://theconversation.com/meditation-can-be-harmful-and-can-even-make-mental-health-problems-worse-230435) (19 July 2024; overview of adverse experiences such as anxiety, depression, dissociation, and depersonalization documented in meditation research and the need for informed consent).
 - **Stuart Vyse, *Skeptical Inquirer*** · EN — [Is Meditating Bad for You?](https://skepticalinquirer.org/exclusive/is-meditating-bad-for-you/) (13 October 2026; nuanced methodological assessment of qualitative adverse-event studies such as Lindahl et al. 2017, distinguishing documented challenges from claims about overall incidence).
+- **Élisabeth Feytit, Méta de Choc** · FR — [Meditation, episodes 6.6 on adverse experiences and 6.7 on schools. The eleven-part series includes personal accounts and studies](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine-2/la-meditation/).
+- **Jonathan Jarry, Agence Science-Presse** · FR — [Making sense of composite outcomes in meditation trials](https://www.sciencepresse.qc.ca/actualites-scientifiques/detecteur-rumeurs/2025/09/03/meditation-pleine-conscience-efficace-prouve).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/meditation/).
 
 #### Background and personal accounts
@@ -177,6 +177,9 @@ These documents describe debates and individual experiences. They cannot establi
 
 **Archives and commentary**
 
+- **NCCIH** · EN — [Meditation and Mindfulness: Effectiveness and Safety](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety) (2022-06-01; Measured federal summary of research on meditation and mindfulness, outlining evidence limits and safety considerations (updated June 2022)).
+- **Edo Shonin, William Van Gordon & Mark D. Griffiths, BPS The Psychologist** · EN — [Mindfulness in psychology - a breath of fresh air?](https://www.bps.org.uk/psychologist/mindfulness-psychology-breath-fresh-air) (2014-12-08; Academic commentary asking whether empirical study quality keeps pace with rapid commercialization and claims around mindfulness-based programs (updated 2025-09-16)).
+- **Maria Auxiliadora Sanchez Ledesma & Robert T. Muller, Psychology Today** · EN — [Mindfulness Meditation May Have Downsides](https://www.psychologytoday.com/us/blog/talking-about-trauma/202408/mindfulness-meditation-may-have-downsides) (2024-09-23; Discusses documented adverse reactions to mindfulness meditation (worsened anxiety, trauma re-experiencing) and gaps in monitoring within programs).
 - AFIS · FR — [Quand la méditation et les croyances donnent prétexte à des dérives sectaires et thérapeutiques](https://www.afis.org/Quand-la-meditation-et-les-croyances-donnent-pretexte-a-des-derives-sectaires).
 
 **Undue influence and marketing**

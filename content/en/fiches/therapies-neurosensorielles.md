@@ -101,10 +101,10 @@ Before paying for any sensory program for a child, consult the child's pediatric
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **Dérives scolaires** · FR — [Monitoring the claims of the Quertant method in education](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
-- **Autisme Info Service** · FR — [Autism news and French institutional guidance portal](https://www.autismeinfoservice.fr/actualites/autisme/).
-- **Maison de l’autisme** · FR — [Choosing interventions for a child](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Auditory Integration Training](https://sciencebasedmedicine.org/auditory-integration-training/) (26 June 2013, archival review; evaluates auditory integration training and the Tomatis method, noting the lack of evidence supporting their use for autism spectrum disorders).
 - **Stephen Barrett, *Quackwatch*** · EN — [Mental Help: Procedures to Avoid](https://quackwatch.org/related/mentserve/) (9 November 2008, updated 8 November 2023, archival review; covers Bérard's Auditory Integration Training and the 1997 FDA import ban on Tomatis "Electric Ear" devices alongside other unvalidated mental-health procedures).
 - **Association for Science in Autism Treatment (ASAT)** · EN — [Auditory Integration Training (AIT)](https://asatonline.org/for-parents/learn-more-about-specific-treatments/auditory-integration-training-ait/) (12 November 2013, updated 13 January 2021; parent-facing summary classifying AIT and the Tomatis method as untested, citing the 2002/2004 ASHA position and the 2011 Cochrane review).
+- **Dérives scolaires** · FR — [Monitoring the claims of the Quertant method in education](https://derives-scolaires.fr/methode-quertant-ou-training-neuro-sensoriel-tns/).
+- **Autisme Info Service** · FR — [Autism news and French institutional guidance portal](https://www.autismeinfoservice.fr/actualites/autisme/).
+- **Maison de l’autisme** · FR — [Choosing interventions for a child](https://maisondelautisme.gouv.fr/fiches-pratiques/interventions-enfant-autiste).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/therapies-neurosensorielles/).

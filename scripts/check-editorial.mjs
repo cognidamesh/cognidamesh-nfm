@@ -27,17 +27,82 @@ function normalizeReadingUrl(url) {
     .replace('https://eur-lex.europa.eu/legal-content/FR/', 'https://eur-lex.europa.eu/legal-content/EN/');
 }
 
-function readingLinks(text, lang) {
+const LANG_MARKER_RE = /(?:·\s*([A-Z]{2}(?:\/[A-Z]{2})+)|·\s*(FR|EN|NL|DE)\b|\((FR|EN|NL|DE)(?:\/(FR|EN|NL|DE))?\))/g;
+
+function splitReadingSection(text, lang, file) {
   const header = lang === 'fr'
     ? '### Lectures complémentaires et vulgarisation scientifique'
     : '### Further reading and science communication';
-  const links = [];
+  const contextHeaderRe = lang === 'fr'
+    ? /^#### Contexte et témoignages$/m
+    : /^#### Background and personal accounts$/m;
   const parts = text.split(header);
   assert.equal(parts.length, 2, `Missing or duplicated ${header}`);
-  marked.walkTokens(marked.lexer(parts[1]), (token) => {
+  const contextParts = parts[1].split(contextHeaderRe);
+  assert(contextParts.length <= 2, `Duplicate context heading in ${file}`);
+  return {
+    tier2Text: parts[1],
+    mainText: contextParts[0],
+    contextText: contextParts[1] ?? '',
+    hasContext: contextParts.length === 2,
+  };
+}
+
+function extractLinks(markdown) {
+  const links = [];
+  marked.walkTokens(marked.lexer(markdown), (token) => {
     if (token.type === 'link') links.push(token.href);
   });
   return links;
+}
+
+export function classifyTier2Item(item) {
+  const links = [];
+  marked.walkTokens([item], (token) => {
+    if (token.type === 'link') links.push(token.href);
+  });
+  if (links.length === 0) return null;
+  if (links.some((href) => /(?:^|\/\/)(?:[a-z0-9-]+\.)*nofakemed\.fr(?:\/|$)/i.test(href))) {
+    return links.some((href) => href.includes('tribune-homeopathie-english')) ? 'en' : 'fr';
+  }
+  const langs = new Set();
+  let multiLangCombo = false;
+  for (const match of item.text.matchAll(LANG_MARKER_RE)) {
+    if (match[1]) {
+      multiLangCombo = true;
+      for (const part of match[1].split('/')) langs.add(part);
+    } else if (match[4]) {
+      multiLangCombo = true;
+      langs.add(match[3]);
+      langs.add(match[4]);
+    } else {
+      langs.add(match[2] || match[3]);
+    }
+  }
+  if (multiLangCombo || langs.size !== 1) return 'other';
+  const [only] = langs;
+  if (only === 'FR') return 'fr';
+  if (only === 'EN') return 'en';
+  return 'other';
+}
+
+function checkTier2LanguageOrder(tier2Text, lang, file) {
+  marked.walkTokens(marked.lexer(tier2Text), (token) => {
+    if (token.type !== 'list') return;
+    let seenOtherLang = false;
+    for (const item of token.items) {
+      const itemLang = classifyTier2Item(item);
+      if (itemLang === null) continue;
+      if (itemLang === lang) {
+        assert(
+          !seenOtherLang,
+          `Tier 2 language order violation in ${file}: "${lang}" item appears after non-"${lang}" item (${item.text.slice(0, 80)})`,
+        );
+      } else {
+        seenOtherLang = true;
+      }
+    }
+  });
 }
 
 function tier1Links(text, lang) {
@@ -140,14 +205,25 @@ export function checkEditorial(pages) {
       const body = text.split(/^## (?:6\. )?Sources /m)[0];
       assert(body.length < text.length, `No source boundary in ${file}`);
       const referencesOnPage = references(text);
-      const links = readingLinks(text, lang);
+      const { tier2Text, mainText, contextText, hasContext } = splitReadingSection(text, lang, file);
+      const mainLinks = extractLinks(mainText);
+      const contextLinks = contextText ? extractLinks(contextText) : [];
+      const links = [...mainLinks, ...contextLinks];
       const t1Links = tier1Links(text, lang);
       for (const link of links) {
         assert(!t1Links.has(link), `Cross-tier duplicate link in Tier 1 and Tier 2 on ${file}: ${link}`);
       }
       const cdsr = new Set(text.match(/\bCD\d{6}\b/g) ?? []);
-      const current = { pmids: referencesOnPage, dois: doiReferences(text), cdsr, links: links.map(normalizeReadingUrl) };
       assert.equal(new Set(links).size, links.length, `Duplicate reading on ${file}`);
+      checkTier2LanguageOrder(tier2Text, lang, file);
+      const current = {
+        pmids: referencesOnPage,
+        dois: doiReferences(text),
+        cdsr,
+        hasContext,
+        mainLinks: new Set(mainLinks.map(normalizeReadingUrl)),
+        contextLinks: new Set(contextLinks.map(normalizeReadingUrl)),
+      };
       if (lang === 'fr') french = current;
       else assert.deepEqual(current, french, `FR/EN publication or reading mismatch on ${page}`);
       referencesOnPage.forEach((pmid) => pmids.add(pmid));

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Des formations courtes améliorent des scores auto-rapportés d'empathie, sans effet sur les tests cognitifs implicites ni validation clinique ou neuroscientifique. Des dérives et usages abusifs appellent à la vigilance."
 claimReviewed: "La Communication NonViolente (CNV) possède une efficacité thérapeutique ou relationnelle spécifique validée par les neurosciences pour guérir les traumatismes, gérer la colère et résoudre les conflits."
 evidenceReason: "Aucune validation clinique ni neuroscientifique n'est établie : les gains observés en formation restent surtout auto-déclarés, non spécifiques et exposés à des dérives en contexte thérapeutique ou asymétrique."
-updated: "2026-12-22"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 34
@@ -167,3 +167,9 @@ Ces documents situent les débats et les expériences individuelles. Ils ne mesu
 **Témoignage et analyse critique**
 
 - Méta de Choc · FR — [CNV : une communication sans violence ? (*Shocking ! #27*, 5 épisodes, février 2023)](https://metadechoc.fr/podcast/cnv-une-communication-sans-violence/) (podcast critique et témoignage d'un ancien praticien sous pseudonyme ; les constats de 2023 sur l'absence d'études doivent être actualisés à la lumière des revues systématiques et exploratoires publiées en 2024–2026).
+
+**Archives et débats**
+
+- **Rachel McLaren, Psychology Today** · EN — [Communication Can't Solve All Your Problems](https://www.psychologytoday.com/us/blog/conflict-and-communication/202501/communication-cant-solve-all-your-problems) (2025-02-28 ; Rappelle les limites psychologiques de la communication directe et les biais de perception qui freinent la compréhension mutuelle (éclairage général sur la communication interpersonnelle)).
+- **Cleveland Clinic** · EN — [How To Become More Assertive](https://health.clevelandclinic.org/how-to-be-assertive) (2023-08-16 ; Fiche grand public présentant des repères de communication assertive proches de la structure « observation–sentiment–demande » sans cautionner une méthode déposée).
+- **Barbara Robles-Ramamurthy, Psychology Today** · EN — [Enhancing Connections: The Power of Nonviolent Communication](https://www.psychologytoday.com/us/blog/collective-healing/202401/enhancing-connections-the-power-of-nonviolent-communication) (2024-01-08 ; Présentation accessible des quatre composantes de la CNV de Marshall Rosenberg (observation, sentiment, besoin, demande) ; billet d'opinion clinique sans évaluation d'efficacité contrôlée).

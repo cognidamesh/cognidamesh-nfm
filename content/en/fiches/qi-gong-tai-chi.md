@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Practiced as adapted balance exercise, Tai Chi reduces falls among community-dwelling older adults without outperforming other tailored exercises. Claims regarding Qi, cardiovascular prevention, or cancer remain weak, biased, or unfounded."
 claimReviewed: "Qigong and Tai Chi Chuan work by rebalancing vital energy (Qi) and provide greater therapeutic efficacy than conventional adapted physical activity."
 evidenceReason: "As adapted balance exercise, Tai Chi reduces the risk of falling in older adults (high certainty for number of fallers), without proven superiority over other adapted exercises or validation of Qi; evidence for Qigong, cardiovascular prevention, or cancer care remains weak, biased, or absent."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 50
@@ -114,9 +114,11 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Samuel Nyman, *The Conversation*** · EN — [Tai chi health benefits? What the research says](https://theconversation.com/tai-chi-health-benefits-what-the-research-says-130630) (14 February 2020; accessible research summary noting potential balance benefits while highlighting that superiority over other adapted exercises remains unproven).
+- **Stephen Barrett, Quackwatch** · EN — [Be Wary of Acupuncture, Qigong, and “Chinese Medicine”](https://quackwatch.org/related/acu/) (2022-12-06; Critical overview noting that claims about 'qi' circulating through meridians lack an established physiological basis (updated 2024-10-01)).
+- **Joe Nickell, Skeptical Inquirer** · EN — [Claims of Chi: Besting a Tai Chi Master](https://skepticalinquirer.org/2017/01/claims-of-chi-besting-a-tai-chi-master/) (2017-01-01; Field investigation critically examining claims of projecting or wielding a mysterious 'chi' force in tai chi demonstrations (Jan/Feb 2017 issue)).
 - **AFIS** · FR — [Les académiciens baissent les bras](https://www.afis.org/Les-academiciens-baissent-les-bras) (critique of the 2013 French Academy of Medicine report on complementary therapies).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (concise guide separating physical activity from energetic claims).
-- **Samuel Nyman, *The Conversation*** · EN — [Tai chi health benefits? What the research says](https://theconversation.com/tai-chi-health-benefits-what-the-research-says-130630) (14 February 2020; accessible research summary noting potential balance benefits while highlighting that superiority over other adapted exercises remains unproven).
 
 #### Background and personal accounts
 
@@ -126,3 +128,7 @@ These documents examine cultural beliefs surrounding energy and sport. They are 
 
 - **Méta de Choc** · FR — [Les croyances dans le sport](https://metadechoc.fr/podcast/les-croyances-dans-le-sport/) (analysis of pseudoscientific beliefs in athletic training).
 - **Méta de Choc** · FR — [Les énergies vibratoires](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (background on contemporary vitalist narratives).
+
+**Archives and commentary**
+
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [The Energy That Wasn’t There](https://www.mcgill.ca/oss/article/pseudoscience/energy-wasnt-there) (2019-10-31; Clarifies the difference between energy in physics and putative 'vital energies' invoked in traditional or alternative-health narratives).

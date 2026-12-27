@@ -122,14 +122,16 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **McGill Office for Science and Society (OSS)** · EN — [The Neuro Emotional Technique Is a Bizarre Hybrid of Chiropractic, Acupuncture, and Applied Kinesiology](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience/neuro-emotional-technique-bizarre-hybrid-chiropractic-acupuncture-and-applied-kinesiology) (clear distinction between academic kinesiology and applied kinesiology).
+- **Stephen Barrett, *Quackwatch*** · EN — [Applied Kinesiology: Muscle-Testing for “Allergies” and “Nutrient Deficiencies”](https://quackwatch.org/chiropractic/dd/ak/) (28 March 2003, archival review; detailed critique of George Goodheart's manual muscle testing, distinct from academic kinesiology).
+- **Matt Wall, *The Conversation*** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (26 August 2014; accessible overview of educational neuromyths, including *Brain Gym* and its commercial spin-offs).
+- **Harriet Hall, Skeptical Inquirer** · EN — [Applied Kinesiology and Other Chiropractic Delusions](https://skepticalinquirer.org/2020/05/applied-kinesiology-and-other-chiropractic-delusions/) (2020-05-04; Skeptical overview explaining why applied kinesiology muscle testing lacks biological plausibility and repeatedly fails double-blind diagnostic trials).
+- **Shaun Sellars, The Skeptic** · EN — [Regulators take action against dentist offering applied kinesiology and cranial osteopathy](https://www.skeptic.org.uk/2022/05/regulators-take-action-against-dentist-offering-applied-kinesiology-and-cranial-osteopathy/) (2022-05-04; Covers UK regulatory action against a dentist struck off after promoting unsubstantiated claims for applied kinesiology and cranial osteopathy (updated 2022-11-02)).
 - **AFIS** · FR — [Brain Gym, une légende pédagogique parmi d'autres](https://www.afis.org/Brain-Gym-une-legende-pedagogique-parmi-d-autres) (critical analysis of *Brain Gym* educational neuromyths).
 - **UNADFI** · FR — [Que sait-on de la kinésiologie ?](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/que-sait-on-de-la-kinesiologie-2/) (overview of origins, branches, and undue influence risks).
 - **UNADFI** · FR — [Les infiltrations de la Kinésiologie](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/les-infiltrations-de-la-kinesiologie/) (monitoring report on school and training outreach).
 - **UNADFI** · FR — [La kinésiologie décortiquée par l'Inserm](https://www.unadfi.org/non-classe/la-kinesiologie-decortiquee-par-l-inserm/) (accessible summary of the 2017 Inserm appraisal).
 - **CORTECS** · FR — [La Kinésiologie Appliquée à l'épreuve du CorteX](https://cortecs.org/science-croyances/la-kinesiologie-appliquee-a-lepreuve-du-cortex/) (experimental protocol and methodological critique of muscle testing).
-- **McGill Office for Science and Society (OSS)** · EN — [The Neuro Emotional Technique Is a Bizarre Hybrid of Chiropractic, Acupuncture, and Applied Kinesiology](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience/neuro-emotional-technique-bizarre-hybrid-chiropractic-acupuncture-and-applied-kinesiology) (clear distinction between academic kinesiology and applied kinesiology).
-- **Stephen Barrett, *Quackwatch*** · EN — [Applied Kinesiology: Muscle-Testing for “Allergies” and “Nutrient Deficiencies”](https://quackwatch.org/chiropractic/dd/ak/) (28 March 2003, archival review; detailed critique of George Goodheart's manual muscle testing, distinct from academic kinesiology).
-- **Matt Wall, *The Conversation*** · EN — [How neuroscience is being used to spread quackery in business and education](https://theconversation.com/how-neuroscience-is-being-used-to-spread-quackery-in-business-and-education-30342) (26 August 2014; accessible overview of educational neuromyths, including *Brain Gym* and its commercial spin-offs).
 
 #### Background and personal accounts
 
@@ -137,5 +139,6 @@ These documents describe debates and critical investigations. They cannot establ
 
 **Articles and entries**
 
+- **Steven Novella, Science-Based Medicine** · EN — [Quantum Neurology](https://sciencebasedmedicine.org/quantum-neurology/) (2013-09-18; Critique of a branded chiropractic spin-off blending quantum buzzwords with muscle-testing claims (parent-modality context)).
 - **La Menace Théoriste** · FR — [Connaissez-vous la Kinésiologie ?](https://menace-theoriste.fr/connaissez-vous-la-kinesiologie/) (critical article on muscle testing and confusion with licensed physiotherapists).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (brief entry on applied kinesiology).

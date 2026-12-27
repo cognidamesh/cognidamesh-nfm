@@ -153,9 +153,12 @@ Fiches associées — [Médecine intégrative](/fr/fiches/medecine-integrative/)
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **INCa** · FR — [Parler des approches complémentaires à l'équipe soignante (archive Web du 12 juillet 2026)](https://web.archive.org/web/20260712215044/https://www.cancer.fr/personnes-malades/parcours-de-soins/medecines-complementaires).
+- **AFIS** · FR — [Vivre avec, vivre après](https://www.afis.org/Vivre-avec-vivre-apres).
 - **Jonathan Jarry, McGill OSS** · EN — [Beware the Trojan Horse of Integrative Medicine](https://www.mcgill.ca/oss/article/critical-thinking-health/beware-trojan-horse-integrative-medicine) (29 octobre 2020 ; analyse de la pénétration de pratiques non validées sous l'étiquette intégrative).
 - **David Gorski, *Science-Based Medicine*** · EN — [“Integrative” medicine versus “alternative” medicine](https://sciencebasedmedicine.org/integrative-medicine-versus-alternative-medicine/) (15 mai 2016 ; analyse du glissement terminologique et de ses conséquences sur le niveau de preuve).
-- **AFIS** · FR — [Vivre avec, vivre après](https://www.afis.org/Vivre-avec-vivre-apres).
+- **Cancer Research UK** · EN — [Alternative cancer treatment clinics](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/alternative-cancer-treatment-clinics) (2022-05-05 ; Distinction claire entre soins complémentaires encadrés et cliniques alternatives coûteuses proposant des traitements anticancéreux non validés et potentiellement dangereux).
+- **Susan Wagner, Memorial Sloan Kettering Cancer Center** · EN — [The Truth Behind Four Natural Cancer “Cures”](https://www.mskcc.org/news/truth-behind-three-natural-cures) (2024-06-25 ; Décrypte quatre remèdes naturels souvent promus comme traitements anticancéreux miracles en ligne et rappelle l'importance de la concertation avec l'oncologue (révisé 2025-07-01)).
+- **NCCIH** · EN — [Cancer and Complementary Health Approaches: What You Need To Know](https://www.nccih.nih.gov/health/cancer-and-complementary-health-approaches-what-you-need-to-know) (2021-10-01 ; Fiche publique rappelant qu'aucune approche complémentaire ne guérit le cancer mais que certaines peuvent accompagner les symptômes sans remplacer les soins standards (mise à jour octobre 2021)).
 
 #### Contexte et témoignages
 

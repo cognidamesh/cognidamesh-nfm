@@ -105,10 +105,13 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
-- **AFIS** · FR — [Protéodie : la petite musique qui nuit](https://www.afis.org/Proteodie-la-petite-musique-qui-nuit) (physical critique of Génodics and tinnitus claims).
-- **AFIS** · FR — [Comment la musique transforme notre cerveau](https://www.afis.org/Comment-la-musique-transforme-notre-cerveau) (neuroscience background on music listening).
 - **McGill OSS** · EN — [Is That Plausible?](https://www.mcgill.ca/oss/article/quackery/plausible) (critique of tuning-fork claims for cancer and multiple sclerosis).
 - **McGill OSS** · EN — [Music can Charm Beasts and Plants into Higher Productivity](https://www.mcgill.ca/oss/article/controversial-science-health-quirky-science/music-can-charm-beasts-and-plants-higher-productivity) (review of crystal singing-bowl claims).
+- **Elisa J. Sobo, The Conversation** · EN — [A beginner’s guide to sound baths − what they are, how to choose a good one and what the research shows](https://theconversation.com/a-beginners-guide-to-sound-baths-what-they-are-how-to-choose-a-good-one-and-what-the-research-shows-220024) (2024-01-10; A medical anthropologist contrasts subjective relaxation from sound baths with the limited clinical evidence supporting broader healing claims).
+- **Cleveland Clinic** · EN — [What Is a Sound Bath?](https://health.clevelandclinic.org/sound-bath) (2022-11-29; Patient-oriented overview describing sound baths (gongs, singing bowls) as relaxation practices rather than proven medical therapies).
+- **Brian Dunning, Skeptoid** · EN — [Binaural Beats: Not Digital Drugs](https://skeptoid.com/episodes/147) (2009-03-31; Explains the auditory illusion behind binaural beats and challenges exaggerated claims portraying them as potent digital drugs or medical treatments).
+- **AFIS** · FR — [Protéodie : la petite musique qui nuit](https://www.afis.org/Proteodie-la-petite-musique-qui-nuit) (physical critique of Génodics and tinnitus claims).
+- **AFIS** · FR — [Comment la musique transforme notre cerveau](https://www.afis.org/Comment-la-musique-transforme-notre-cerveau) (neuroscience background on music listening).
 - **UNADFI** · FR — [Salon Marjolaine : gare aux promesses illusoires](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/salon-marjolaine-gare-aux-promesses-illusoires/) (reports on wellness trade-fair claims).
 - **UNADFI** · FR — [Annulation d'un projet pseudo-médico-artistique](https://www.unadfi.org/actualites/groupes-et-mouvances/annulation-dun-projet-pseudo-medico-artistique/) (alert regarding a school-based sound project).
 - **Méta de Choc** · FR — [Les énergies vibratoires](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-energies-vibratoires/) (critical examination of vibrational rhetoric).

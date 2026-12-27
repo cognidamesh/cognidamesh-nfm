@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les postulats propres de la PNL (systèmes VAKOG, lecture des mouvements oculaires, « reprogrammation ») sont expérimentalement réfutés et les synthèses cliniques concluent à l'insuffisance de preuves spécifiques. Dérives signalées en coaching et hybridation avec la biologie totale."
 claimReviewed: "La programmation neuro-linguistique (PNL) repose sur des lois neuropsychologiques validées (systèmes VAKOG, mouvements oculaires) et constitue une psychothérapie efficace."
 evidenceReason: "Ses postulats propres (mouvements oculaires, systèmes sensoriels) sont expérimentalement réfutés et les revues systématiques concluent à un manque de preuves d'efficacité clinique spécifique."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 44
@@ -110,6 +110,8 @@ Signaux d'alerte à repérer :
 - **UNADFI** · FR — [Que sait-on de ? Les nouvelles thérapies](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/psychotherapie-et-developpement-personnel/que-sait-on-de-les-nouvelles-therapies/) (mise en contexte des approches brèves de développement personnel).
 - **Martin Parkinson, *The Skeptic*** · EN — [A Brief Introduction to NLP (Neuro Linguistic Programming)](https://www.skeptic.org.uk/2003/08/intro-to-nlp/) (Vol. 16, n° 3, 11 août 2003, mis à jour le 23 juin 2021, texte d'archive ; analyse critique des origines de la PNL, des systèmes sensoriels préférentiels et des allégations liées aux mouvements oculaires).
 - **Adam R. Nicholls, *The Conversation*** · EN — [Five unscientific methods some sports coaches use](https://theconversation.com/five-unscientific-methods-some-sports-coaches-use-99422) (9 juillet 2018 ; résume l'absence de preuve empirique convaincante pour la PNL, aux côtés des styles d'apprentissage et de la Brain Gym, dans les formations de coaching).
+- **Brian Dunning, Skeptoid** · EN — [NLP: Neuro-linguistic Programming](https://skeptoid.com/episodes/155) (2009-05-26 ; Décryptage sceptique de la naissance de la PNL et de l'écart entre son jargon pseudoscientifique et les données empiriques issues de la psychologie).
+- **Gary W. Wood, BPS The Psychologist** · EN — [Self-Help and Wellbeing: Ifs, nots, myths, and knots](https://www.bps.org.uk/psychologist/self-help-and-wellbeing-ifs-nots-myths-and-knots) (2020-10-01 ; Extrait critique publié par la British Psychological Society examinant les mythes du développement personnel, dont plusieurs procédés populaires issus de la PNL (révisé 2025-09-10)).
 
 #### Contexte et témoignages
 
@@ -122,3 +124,7 @@ Ces documents situent les débats et les enquêtes critiques. Ils ne mesurent ni
 - **Méta de Choc** · FR — [Comment repérer un coaching dangereux ?](https://metadechoc.fr/podcast/comment-reperer-un-coaching-dangereux/) (repères pratiques face aux offres de coaching).
 - **Méta de Choc** · FR — [Le business des croyances en entreprise](https://metadechoc.fr/podcast/le-business-des-croyances-en-entreprise/) (éclairage sur la diffusion de concepts pseudo-scientifiques dans les ressources humaines).
 - **Méta de Choc** · FR — [Formations bullshit : comment les éviter ?](https://metadechoc.fr/podcast/formations-bullshit-comment-les-eviter/) (analyse du marché des formations non certifiées).
+
+**Archives et débats**
+
+- **Stephen Barrett, Quackwatch** · EN — [Mental Help: Procedures to Avoid](https://quackwatch.org/related/mentserve/) (2008-11-09 ; Répertoire critique recensant plusieurs techniques psychothérapeutiques contestées ou insuffisamment étayées à éviter en santé mentale (révisé 2023-11-08 ; contexte global)).

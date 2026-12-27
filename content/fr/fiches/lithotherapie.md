@@ -85,10 +85,10 @@ Le contact d’un objet familier, l’attention et le rituel de détente peuvent
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
+- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Argumentaire (FR)](https://nofakemed.fr/argumentaire-lithotherapie/).
 - **Christopher French, The Skeptic** · EN — [Retour de l’auteur sur deux expériences non publiées en revue](https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/).
 - **Steven Novella, *Science-Based Medicine*** · EN — [Crystal Healing](https://sciencebasedmedicine.org/crystal-healing/) (18 septembre 2019 ; analyse du renouveau commercial de la lithothérapie, de la pensée magique par analogie de couleur et de l'absence de fondement physique ou clinique).
 - **Joe Schwarcz, McGill OSS** · EN — [A Tryst with Amethyst](https://www.mcgill.ca/oss/article/history-general-science/tryst-amethyst) (23 février 2021 ; vulgarisation chimique et historique retraçant le quartz améthyste, des mythes antiques aux bijoux « métaphysiques » et pendentifs anti-ondes sans base scientifique).
-- **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Argumentaire (FR)](https://nofakemed.fr/argumentaire-lithotherapie/).
 
 #### Contexte et témoignages
 

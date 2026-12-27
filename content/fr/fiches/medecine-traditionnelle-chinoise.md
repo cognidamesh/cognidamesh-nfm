@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système conceptuel énergétique (Qi, méridiens) dépourvu de plausibilité biologique et marqué par un biais massif des essais cliniques publiés. La pharmacopée expose à des néphropathies cancérogènes aux acides aristolochiques et à des hépatotoxicités graves."
 claimReviewed: "La médecine traditionnelle chinoise (pharmacopée, moxibustion, diagnostic énergétique) forme un système médical scientifiquement validé et sans danger grâce à son ancienneté."
 evidenceReason: "Corpus énergétique non validé et biais massifs des essais. Risques documentés de néphropathie cancérogène aux acides aristolochiques et d'hépatotoxicité grave."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 38
@@ -123,6 +123,9 @@ Signaux d'alerte à repérer :
 - **Jonathan Jarry, McGill OSS** · EN — [No, Traditional Chinese Medicine Has Not Been Vindicated by Science](https://www.mcgill.ca/oss/article/medical-critical-thinking-health-and-nutrition/no-traditional-chinese-medicine-has-not-been-vindicated-science) (10 novembre 2023 ; mise au point sur la codification moderne de la MTC au XXe siècle et critique d'une étude bio-informatique présentée à tort comme une validation scientifique).
 - **Scott Gavura, *Science-Based Medicine*** · EN — [What’s in your Traditional Chinese Medicine?](https://sciencebasedmedicine.org/whats-in-your-traditional-chinese-medicine/) (17 décembre 2015 ; commentaire d'un pharmacien sur une étude analytique australienne révélant des substances médicamenteuses, métaux lourds et ADN animaux non déclarés dans des produits commerciaux de MTC).
 - **Edzard Ernst, *Skeptical Inquirer*** · EN — [European Experts Demand Consistent Proof of Traditional Chinese Medicine](https://skepticalinquirer.org/2020/01/european-experts-demand-consistent-proof-of-traditional-chinese-medicine/) (Vol. 44, n° 1, 2 janvier 2020 ; synthèse accessible du communiqué conjoint EASAC/FEAM de novembre 2019 demandant des exigences de preuve uniformes face au chapitre MTC de la CIM-11 de l'OMS).
+- **NCCIH** · EN — [Traditional Chinese Medicine: What You Need To Know](https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know) (2019-04-01 ; Fiche d'information publique résumant les résultats mitigés sur la pharmacopée chinoise et les risques documentés de contamination ou d'adultération (mise à jour avril 2019)).
+- **Stephen Barrett, Quackwatch** · EN — [Be Wary of Acupuncture, Qigong, and “Chinese Medicine”](https://quackwatch.org/related/acu/) (2022-12-06 ; Mise au point critique sur les fondements préscientifiques de la médecine traditionnelle chinoise et les limites méthodologiques d'une partie de sa littérature clinique (révisée 2024-10-01)).
+- **Yan Liu, The Conversation** · EN — [Poison or cure? Traditional Chinese medicine shows that context can make all the difference](https://theconversation.com/poison-or-cure-traditional-chinese-medicine-shows-that-context-can-make-all-the-difference-163337) (2021-08-23 ; Contextualisation historique sur l'usage traditionnel de substances toxiques dans la pharmacopée chinoise et les enjeux modernes de sécurité pharmacologique).
 
 #### Contexte et témoignages
 

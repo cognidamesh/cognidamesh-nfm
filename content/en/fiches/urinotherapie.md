@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated therapeutic benefit. Eye complications and a case of severe metabolic imbalance have been reported. Their frequency is unknown."
 claimReviewed: "Drinking urine or applying it to a wound or eye treats disease."
 evidenceReason: "No established treatment benefit. Eye injuries and metabolic complications have been reported."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -97,6 +97,9 @@ Pressure to abandon medical follow-up or become isolated from family and friends
 
 - **Poison Control** · EN — [Accidental exposure, wounds and contact with the eye](https://www.poison.org/articles/urine).
 - **Science Feedback** · EN — [Social media claims of urine therapy benefits not backed by scientific evidence](https://science.feedback.org/review/social-media-claims-urine-therapy-benefits-not-backed-scientific-evidence/) (7 June 2025; fact-check rated "Unsupported" reviewing viral urine-therapy claims and explaining microbial and waste-product risks).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [I’ll take a pass on autourine therapy](https://www.mcgill.ca/oss/article/controversial-science-health-news/joe-schwarcz-ill-take-pass-autourine-therapy) (2017-03-20; Examines the biological implausibility of autourine therapy claims (ingestion or injection) and warns against dehydration risks if substituted for drinking water).
+- **Dipa Kamdar, The Conversation** · EN — [Drinking pee to improve health is an ancient practice – but the risks outweigh the evidence](https://theconversation.com/drinking-pee-to-improve-health-is-an-ancient-practice-but-the-risks-outweigh-the-evidence-253353) (2025-04-07; Recent accessible review contrasting social-media urophagia trends with the absence of clinical benefits and known microbiological or metabolic hazards).
+- **Mark Crislip, Science-Based Medicine** · EN — [Recycle](https://sciencebasedmedicine.org/recycle/) (2011-09-23; Infectious-disease physician's skeptical commentary reviewing renal excretion physiology and the lack of medical rationale for urine therapy).
 - **Collectif NoFakeMed** · independent external resource, unaffiliated — [Review of the practice (FR)](https://nofakemed.fr/urinotherapie/).
 
 #### Background and personal accounts

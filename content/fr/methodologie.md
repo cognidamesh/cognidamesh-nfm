@@ -3,7 +3,7 @@ title: "Méthodologie d'évaluation et échelle des preuves"
 slug: "methodologie"
 section: "pages"
 summary: "Principes d'analyse des preuves cliniques, plausibilité biologique, effets contextuels et grille de risques utilisée par Cognidamesh-NFM."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 1
@@ -121,11 +121,14 @@ Les textes sélectionnés peuvent **résumer les connaissances scientifiques** e
 - **AFIS, Agence Science-Presse, AFP Factuel et Canal Détox de l’Inserm.** Privilégier les articles qui rendent le comparateur et les limites compréhensibles. Un article pédagogique d’agence se distingue de son expertise collective.
 - **La Tronche en Biais et La Menace Théoriste.** Retenir une analyse datée ou un passage documenté. Pour une vidéo, vérifier le minutage et les références.
 - **Méta de Choc et CERBER.** Un récit individuel aide à comprendre un parcours et ne donne pas une fréquence de risque.
-- **McGill, VIDAL et mpedia.** Identifier l’auteur, le public visé et la langue. Éviter de compter une adaptation et son original comme deux avis indépendants.
+- **McGill Office for Science and Society (OSS), VIDAL et mpedia.** Identifier l’auteur, le public visé et la langue. Éviter de compter une adaptation et son original comme deux avis indépendants.
+- **Sources anglophones de vulgarisation scientifique (*Science-Based Medicine*, *Skeptical Inquirer*, *The Skeptic*, *Quackwatch*, *The Conversation*, *Cancer Research UK*, *Science Feedback*).** Ces ressources fiables complètent les sources francophones lorsque la littérature critique internationale éclaire une pratique ou une allégation, sans disposer d'une autorité probante équivalente aux agences sanitaires officielles.
 - **Richard Monvoisin et CORTECS.** Distinguer travaux étudiants, billets et publications scientifiques. Pour *Placebo* de Monvoisin, Druart et Pinsault (2026), le [site compagnon](https://www.monvoisin.xyz/placebo/) donne accès aux références du livre.
 - **Free Binder.** [Exercice de lecture critique](https://medium.com/@freebinder/de-la-m%C3%A9thodologie-de-pleine-conscience-d131f31d4be7) sur 21 travaux signalés par des internautes. Cette sélection n’est pas exhaustive.
 - **Dérives scolaires.** [Veille éducative](https://derives-scolaires.fr/meditation-de-pleine-conscience/) à rapprocher des textes ministériels. Pour les effets cliniques, consulter les synthèses médicales.
 - **Collectif NoFakeMed *(ressource externe indépendante, non affiliée à Cognidamesh-NFM)* :** le collectif médical indépendant [nofakemed.fr](https://nofakemed.fr/) publie des fiches et argumentaires critiques sur les pratiques de soin non conventionnelles. Les fiches pratiques et dossiers pertinents de Cognidamesh-NFM renvoient vers la page correspondante sur nofakemed.fr pour lecture complémentaire, sans affiliation éditoriale ni organisationnelle, sans reprise textuelle, et sans que ces liens ne fondent jamais à eux seuls le niveau de preuve attribué.
+
+**Parité bilingue et tri par langue en Palier 2 :** les versions `/fr/` et `/en/` d'une même fiche ou d'un même dossier conservent exactement le même ensemble d'URLs normalisées en Palier 2 (séparément pour la liste principale et pour `Contexte et témoignages`, sans doublon intra-page ni inter-paliers). Dans chaque liste à puces, les liens rédigés dans la langue de la page apparaissent toujours en premier : ressources `FR` puis `EN`/autres sur `/fr/`, ressources `EN` puis `FR`/autres sur `/en/`.
 
 ## Cadre d'usage non diagnostique et clause de non-responsabilité
 

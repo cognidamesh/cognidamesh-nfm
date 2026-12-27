@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucun bénéfice spécifique établi pour la méthode psycho-énergétique de Fournil. Une détente passagère et la rééducation de l’odorat après une infection répondent à des questions distinctes."
 claimReviewed: "La méthode de Gilles Fournil traite les traumatismes psychiques en agissant sur les chakras par les odeurs."
 evidenceReason: "Les études sur la récupération de l’odorat ne valident pas le traitement des traumatismes par les chakras."
-updated: "2026-12-15"
+updated: "2026-12-27"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 15
@@ -88,3 +88,6 @@ Les essais de rééducation olfactive n’évaluent ni les chakras ni le traitem
 
 - **Camille Ferdenzi, Inserm** · FR — [Anosmie et rééducation olfactive, entretien de 2021](https://www.inserm.fr/actualite/covid-19-et-odorat-anosmies-persistantes-sont-frequentes-et-impactent-qualite-vie/).
 - **Collectif NoFakeMed** · ressource externe indépendante, non affiliée — [Fiche sur la pratique (FR)](https://nofakemed.fr/olfactotherapie/).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Aromatherapy: Fragrant Medicine or Stinky Pseudoscience?](https://www.mcgill.ca/oss/article/health-and-nutrition-quackery/aromatherapy-fragrant-medicine-or-stinky-pseudoscience) (2017-09-28 ; Évalue de façon sceptique les promesses thérapeutiques des huiles essentielles inhalées ou appliquées (modalité parente ; ne couvre pas l'olfactothérapie française de Fournil)).
+- **Cancer Research UK** · EN — [Aromatherapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/aromatherapy) (2022-05-31 ; Fiche patient claire rappelant que l'aromathérapie ne traite pas le cancer mais peut accompagner la détente, avec vigilance sur les effets indésirables (modalité parente)).
+- **NCCIH** · EN — [Aromatherapy](https://www.nccih.nih.gov/health/aromatherapy) (2020-01-01 ; Fiche factuelle synthétisant les données limitées et les risques (allergies, interactions, toxicité par ingestion) associés à l'inhalation ou l'application d'huiles essentielles (modalité parente)).

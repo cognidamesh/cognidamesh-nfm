@@ -110,3 +110,12 @@ Warning signs:
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
 - **J. T. Enright, *Skeptical Inquirer*** · EN — [Testing Dowsing: The Failure of the Munich Experiments](https://skepticalinquirer.org/1999/01/testing-dowsing-the-failure-of-the-munich-experiments/) (vol. 23, no. 1, 1 January 1999, updated 13 January 2023; statistical reanalysis of the Munich/Scheunen experiments concluding the results are compatible with chance).
+- **Jonathan Jarry, McGill Office for Science and Society** · EN — [Dowsing: Dowse It Work?](https://www.mcgill.ca/oss/article/pseudoscience-environment/dowsing-dowse-it-work) (2023-03-17; Recent explainer reviewing the consistent failure of dowsing under controlled tests and explaining its illusion via the ideomotor effect).
+- **Cici Chen, McGill Office for Science and Society** · EN — [Talking to Animals… Telepathically? The Science Behind Pet Communication](https://www.mcgill.ca/oss/article/critical-thinking-student-contributors-pseudoscience/talking-animals-telepathically-science-behind-pet-communication) (2026-05-28; Dedicated analysis of telepathic pet communication detailing cold reading, cognitive biases, and the lack of scientific evidence (student contributor)).
+- **Brian Dunning, Skeptoid** · EN — [Dowsing: Water Witchcraft](https://skeptoid.com/episodes/791) (2021-08-03; Science-communication episode examining the history, experimental tests, and economic costs of water dowsing).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Kevin Hoover, Skeptoid** · EN — [Ideomotor Response](https://skeptoid.com/episodes/451) (2015-01-27; Clearly explains the ideomotor response — unconscious muscular movement — underlying the illusion of pendulums and divining rods).

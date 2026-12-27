@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No rigorous clinical evidence establishes specific efficacy for shiatsu or the existence of meridians. Unrecognized medically in France, it may feel relaxing like ordinary massage yet carries rare cervical vascular risks and care-disruption concerns."
 claimReviewed: "Shiatsu works by rebalancing vital energy (Qi/Ki) along meridians and provides specific therapeutic efficacy beyond a standard relaxation massage."
 evidenceReason: "No rigorous clinical evidence establishes specific efficacy for shiatsu or the existence of meridians. The practice is not medically recognized in France, and rare vascular complications following neck pressure have been reported."
-updated: "2026-12-25"
+updated: "2026-12-27"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 52
@@ -116,9 +116,17 @@ Warning signs to watch for:
 
 *These complementary resources explain the topic without carrying the same evidentiary authority as official health bodies and clinical reviews. They do not determine the evidence level.*
 
+- **Cancer Research UK** · EN — [Shiatsu](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/shiatsu) (last reviewed 7 June 2022; patient-facing summary stating there is no scientific evidence that shiatsu prevents or cures any disease and noting the lack of robust trials for cancer symptoms).
+- **Stephen Barrett, *Quackwatch*** · EN — [Massage Therapy: Riddled with Quackery](https://quackwatch.org/related/massage/) (revised 9 March 2006, archival review; separates standard relaxation massage from unvalidated meridian-based modalities including shiatsu).
+- **Cleveland Clinic** · EN — [What Is Acupressure and Does It Work?](https://health.clevelandclinic.org/acupressure-points) (2025-01-30; Consumer explainer on acupressure (the manual principle shared with shiatsu), covering relaxation uses and limits relative to medical care).
 - **AFIS** · FR — [Une « Agence des médecines complémentaires et alternatives » serait un cheval de Troie de pratiques infondées](https://www.afis.org/Une-Agence-des-medecines-complementaires-et-alternatives-serait-un-cheval-de) (commentary on institutional legitimation).
 - **AFIS** · FR — [La promotion des pseudo-médecines par le ministère des Armées](https://www.afis.org/La-promotion-des-pseudo-medecines-par-le-ministere-des-Armees) (institutional context).
 - **UNADFI** · FR — [Pratiques non conventionnelles à visées thérapeutiques](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/) (public vigilance guide on unvalidated therapies).
 - **La Menace Théoriste** · FR — [Liste de pseudo-médecines](https://menace-theoriste.fr/liste-de-pseudo-medecines/) (introductory overview on the lack of evidence for energy therapies).
-- **Cancer Research UK** · EN — [Shiatsu](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/shiatsu) (last reviewed 7 June 2022; patient-facing summary stating there is no scientific evidence that shiatsu prevents or cures any disease and noting the lack of robust trials for cancer symptoms).
-- **Stephen Barrett, *Quackwatch*** · EN — [Massage Therapy: Riddled with Quackery](https://quackwatch.org/related/massage/) (revised 9 March 2006, archival review; separates standard relaxation massage from unvalidated meridian-based modalities including shiatsu).
+
+#### Background and personal accounts
+
+These documents provide context on related debates and parent modalities. They cannot establish effectiveness or how often harms occur.
+
+- **Scott Gavura, Science-Based Medicine** · EN — [Australia ends insurance subsidies for naturopathy, homeopathy, and more](https://sciencebasedmedicine.org/australia-ends-insurance-subsidies-for-naturopathy-homeopathy-and-more/) (2017-10-19; Reviews Australia's withdrawal of private insurance rebates for 17 natural therapies following evidence reviews finding insufficient support (policy context)).
+- **Joe Schwarcz, McGill Office for Science and Society** · EN — [Acupressure Eco Mat a Long Way From ‘Nailing It’](https://www.mcgill.ca/oss/article/controversial-science-news-quirky-science/acupressure-eco-mat-long-way-nailing-it) (2017-03-20; Critiques meridian and qi claims behind consumer acupressure mats while noting the weak rigor of existing clinical trials).
