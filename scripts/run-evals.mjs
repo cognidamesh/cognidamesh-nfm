@@ -186,7 +186,7 @@ async function suiteBuildDeterminism(record) {
   try {
     const r1 = await buildSite({ distDir: tmp1, quiet: true });
     const r2 = await buildSite({ distDir: tmp2, quiet: true });
-    record('build-counts', r1.htmlCount === 176 && r2.htmlCount === 176, `htmlCount=${r1.htmlCount}`);
+    record('build-counts', r1.htmlCount === 178 && r2.htmlCount === 178, `htmlCount=${r1.htmlCount}`);
 
     const m1 = hashDirectory(tmp1);
     const m2 = hashDirectory(tmp2);
@@ -243,9 +243,9 @@ async function suiteEndpointsContract(record) {
   );
   record(
     'catalog-counts',
-    catalog.counts?.perLanguage === 87 &&
+    catalog.counts?.perLanguage === 88 &&
       catalog.counts?.fiches === 76 &&
-      catalog.counts?.dossiers === 5 &&
+      catalog.counts?.dossiers === 6 &&
       catalog.counts?.corePages === 6,
     JSON.stringify(catalog.counts)
   );
@@ -253,8 +253,8 @@ async function suiteEndpointsContract(record) {
     'catalog-lang-splits',
     catalogFr.language === 'fr' &&
       catalogEn.language === 'en' &&
-      catalogFr.pages.length === 87 &&
-      catalogEn.pages.length === 87 &&
+      catalogFr.pages.length === 88 &&
+      catalogEn.pages.length === 88 &&
       typeof catalog.installPrompts?.fr === 'string' &&
       typeof catalog.installPrompts?.en === 'string'
   );
@@ -512,7 +512,7 @@ async function suiteWebMcpTools(record) {
     };
     const mockDoc = {
       documentElement: { lang },
-      getElementById: () => null, // absent like on 171/176 pages
+      getElementById: () => null, // absent like on 173/178 pages
       ...(surface === 'document' ? { modelContext: mockContext } : {}),
     };
     const mockNav = surface === 'navigator' ? { modelContext: mockContext } : {};

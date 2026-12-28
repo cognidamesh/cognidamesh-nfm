@@ -113,6 +113,19 @@ export const DOSSIER_KEYWORDS = {
     'burnout',
     'INRS',
   ],
+  'autisme-tsa-pratiques-non-validees': [
+    'autisme',
+    'autism',
+    'TSA',
+    'ASD',
+    'HAS reco463',
+    'Project AIM',
+    'science-washing',
+    'chélation',
+    'chelation',
+    'communication facilitée',
+    'facilitated communication',
+  ],
 };
 
 export function slugifyHeading(text) {

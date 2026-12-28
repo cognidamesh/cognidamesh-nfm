@@ -195,6 +195,19 @@
     "checked": "2026-12-22"
   },
   {
+    "id": "CD003498",
+    "pmid": "30938835",
+    "doi": "10.1002/14651858.CD003498.pub4",
+    "year": 2019,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Sources internes : Nottinghamshire Healthcare NHS Trust, UK ; source externe : NHS Cochrane Collaboration Programme Grant Scheme, UK (PMC6445047). Aucun lien identifié avec des structures de promotion TCIM.",
+    "interests": "Non renseignés dans la notice de retrait ; vérifier la version historique de 2008 si nécessaire.",
+    "bias": "La version historique de 2008 (PMID 18425890) n'incluait que deux petits essais randomisés (n = 35) ; revue officiellement retirée en 2019 pour obsolescence.",
+    "certainty": "Aucune certitude actuelle : revue retirée (WITHDRAWN) pour défaut de mise à jour depuis 2008.",
+    "status": "Retirée (WITHDRAWN) dans Issue 4, 2019 (PMC6445047 : non mise à jour depuis sa révision de 2008). Exclue comme preuve actuelle ; statut éditeur actuel à confirmer sur cochranelibrary.com.",
+    "checked": "2026-12-28"
+  },
+  {
     "id": "CD003681",
     "pmid": "22161380",
     "doi": "10.1002/14651858.CD003681.pub3",
@@ -258,6 +271,19 @@
     "certainty": "Qualité variable selon la technique et le comparateur. Pour les séances répétées de manipulation cervicale face à la mobilisation cervicale, les deux essais directement comparatifs (446 personnes) rapportent des résultats similaires, avec une certitude modérée à élevée.",
     "status": "PubMed ne signale aucun retrait de cette version. Financement externe commercial déclaré (Centric Health / Lifemark Physiotherapy) documenté sur la fiche chiropraxie. Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD004407",
+    "pmid": "34806766",
+    "doi": "10.1002/14651858.CD004407.pub5",
+    "year": 2021,
+    "group": "Cochrane Acute Respiratory Infections Group",
+    "funding": "Sources internes : Istituto Superiore di Sanità, Italy et ASL Alessandria, Italy ; sources externes : European Union Programme for Improved Vaccine Safety Surveillance (EU Contract Number 1999/C64/14) et NIHR Incentive Scheme 128383, UK (PMC8607336). Aucun lien identifié avec des structures de promotion TCIM.",
+    "interests": "Les cinq auteurs (Di Pietrantonj, Rivetti, Marchione, Debalini, Demicheli) ne déclarent aucun conflit d'intérêts connu dans la notice PubMed XML.",
+    "bias": "Synthèse vaste de 138 études (23 480 668 participants), dont deux études observationnelles totalisant 1 194 764 enfants pour l'association ROR/TSA ; risques de biais inhérents aux devis observationnels pris en compte par GRADE.",
+    "certainty": "Certitude modérée GRADE d'absence d'association entre vaccination ROR et troubles du spectre de l'autisme (rate ratio 0,93 ; IC à 95 % 0,85 à 1,01).",
+    "status": "PubMed et PMC (PMC8607336) ne signalent aucun retrait de cette mise à jour (.pub5). Statut éditeur actuel à confirmer sur cochranelibrary.com.",
+    "checked": "2026-12-28"
   },
   {
     "id": "CD004515",
@@ -728,6 +754,19 @@
     "checked": "2026-12-22"
   },
   {
+    "id": "CD009260",
+    "pmid": "29742275",
+    "doi": "10.1002/14651858.CD009260.pub3",
+    "year": 2018,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Source interne : University of Florida, USA (soutien salarial de Brian Reichow lors de la mise à jour) ; source externe : None (subventions institutionnelles IES/NIH déclarées dans Declarations of interest, PMC6494600). Aucun lien identifié avec des structures de promotion TCIM.",
+    "interests": "Brian Reichow déclare des droits d'auteur Springer (autisme et éducation spécialisée), des honoraires de conférences, un rôle d'éditeur associé (J Autism Dev Disord), des frais de déplacement OMS et des subventions institutionnelles IES ; Kara Hume déclare des honoraires de conférences sur l'autisme et des subventions IES/MCHB ; Erin E. Barton déclare des droits d'auteur (Sage/Corwin, Brookes, Springer), des subventions IES et un remboursement de prêt étudiant NICHD/NIH ; Brian A. Boyd déclare des droits d'auteur Springer.",
+    "bias": "Cinq études (une seule randomisée et quatre non randomisées, 219 enfants au total, États-Unis et Royaume-Uni) : risque élevé de biais de sélection et de détection.",
+    "certainty": "Certitude globale faible à très faible (GRADE) pour l'amélioration du comportement adaptatif et des autres critères par l'EIBI.",
+    "status": "PubMed et PMC (PMC6494600) ne signalent aucun retrait de cette mise à jour (.pub3). Statut éditeur actuel à confirmer sur cochranelibrary.com.",
+    "checked": "2026-12-28"
+  },
+  {
     "id": "CD009356",
     "pmid": "27192949",
     "doi": "10.1002/14651858.CD009356.pub3",
@@ -843,6 +882,19 @@
     "certainty": "Qualité faible à modérée. Supériorité du yoga sur les soins habituels non établie dans la schizophrénie.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD010766",
+    "pmid": "26114777",
+    "doi": "10.1002/14651858.CD010766.pub2",
+    "year": 2015,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Sources internes : University of Melbourne (Williams Collie Trust pour la recherche sur l'autisme, APEX Australia Chair of Developmental Medicine), NSW Health Service ; source externe : None (PMC6457964). Aucun lien identifié avec des structures de promotion de la chélation ou des TCIM.",
+    "interests": "Stephen James est employé par le Southwest Autism Research and Resource Center (sans travail lié à la chélation ni rémunération personnelle associée) ; Shawn W Stevenson était employé par Autism Victoria (administrateur bénévole) ; Katrina Williams a donné une conférence sur les traitements de l'autisme lors d'un symposium organisé par Janssen-Cilag Pty Ltd (honoraires versés à son université, sans lien avec la chélation) ; Natalie Silove travaille au Children's Hospital Westmead (essai de phase 2 sur le syndrome de l'X fragile, sans lien avec l'autisme ni la chélation).",
+    "bias": "Un seul essai inclus en deux phases (77 puis 49 enfants) présentant des limites méthodologiques ; neuf études exclues car non randomisées ou retirées avant inclusion.",
+    "certainty": "Aucune preuve d'essai clinique en faveur de l'efficacité de la chélation pharmaceutique ; les risques graves rapportés surpassent les bénéfices démontrés.",
+    "status": "PubMed et PMC (PMC6457964) ne signalent aucun retrait de cette version (.pub2). Statut éditeur actuel à confirmer sur cochranelibrary.com.",
+    "checked": "2026-12-28"
   },
   {
     "id": "CD010802",

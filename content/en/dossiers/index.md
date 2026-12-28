@@ -2,8 +2,8 @@
 title: "Thematic dossiers"
 slug: "dossiers"
 section: "dossiers"
-summary: "Start with a concern about your child, a question about how to interpret a study, or a guide to anthroposophy."
-updated: "2026-12-20"
+summary: "Start with a concern about your child, a question about how to interpret a study, a guide to anthroposophy, or autism (ASD)."
+updated: "2026-12-28"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -26,6 +26,10 @@ To help interpret clinical trial findings, the second thematic dossier addresses
 ## I have a question about anthroposophy, a Waldorf school, or a Demeter product
 
 Beyond health care, the third dossier examines **[anthroposophy](/en/dossiers/anthroposophie/)** as a broader system: Rudolf Steiner's cosmology and writings, Steiner-Waldorf schools, biodynamic farming and the Demeter label (separating organic agronomy from esoteric preparations), medical care and vaccination, the economic ecosystem, case law, and a practical four-criteria checklist.
+
+## I am looking for guidance on autism (ASD)
+
+The dossier **[Autism (ASD): Evidence-Based Support Versus Unproven Practices and Science-Washing](/en/dossiers/autisme-tsa-pratiques-non-validees/)** brings together official guidelines (HAS `reco463` 2026, NICE, Inserm, WHO, KCE), care for co-occurring conditions, an overview of unproven or hazardous practices (packing, MMS, off-label hyperbaric chambers, chelation, unindicated GFCF diets, vaccine–autism myth, facilitated communication/RPM, neurofeedback, primitive reflexes, psychoanalysis), an analysis of bibliographic science-washing, and a practical verification checklist.
 
 ## Connection to practice sheets and methodology
 

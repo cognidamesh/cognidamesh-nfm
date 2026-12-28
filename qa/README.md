@@ -57,9 +57,9 @@ make qa-all                                             # Run build + check + ev
 | ID | Scope | Steps | Objective | Automated Command |
 |---|---|---:|---|---|
 | `01-build-and-hygiene` | `local` | 4 | Clean build, `npm run check`, zero trackers or cookies, CSP, and public hygiene | `npm run qa -- 01` / `make qa-01` |
-| `02-local-site-navigation-bilingual` | `local` | 4 | FR/EN navigation, language switcher, 5 thematic dossiers (perinatal, placebo, anthroposophy, integrative oncology, workplace prevention/QVCT), HTTP 200 across all 174 routes, `404` `noindex` | `npm run qa -- 02` / `make qa-02` |
+| `02-local-site-navigation-bilingual` | `local` | 4 | FR/EN navigation, language switcher, 6 thematic dossiers (perinatal, placebo, anthroposophy, integrative oncology, workplace prevention/QVCT, autism ASD), HTTP 200 across all 176 routes, `404` `noindex` | `npm run qa -- 02` / `make qa-02` |
 | `03-ui-filtering-and-client-js` | `local` | 4 | Client JS syntax, DOM hooks, text/category/evidence filters, empty state, reset, and AI prompt copy button | `npm run qa -- 03` / `make qa-03` |
-| `04-ai-endpoints-discovery` | `local` | 7 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 174 `<route>index.md` files, HTML `<link>` tags, JSON-LD `ClaimReview` | `npm run qa -- 04` / `make qa-04` |
+| `04-ai-endpoints-discovery` | `local` | 7 | `/AGENTS.md`, `/agents.md`, `/llms.txt`, `/{fr,en}/llms.txt`, `/api/catalog*.json`, `/skills/index.json` SHA-256, 176 `<route>index.md` files, HTML `<link>` tags, JSON-LD `ClaimReview` | `npm run qa -- 04` / `make qa-04` |
 | `05-agent-skills-install-and-validate` | `local` | 4 | Isolated skill install from `AGENTS.md`, YAML frontmatter and SHA-256 checks, non-overwrite and symlink guards | `npm run qa -- 05` / `make qa-05` |
 | `06-webmcp-tools-scenario` | `local` | 4 | WebMCP registration (`document.modelContext` and `navigator.modelContext`) and queries on all 3 read-only tools | `npm run qa -- 06` / `make qa-06` |
 | `07-content-authoring-and-guardrails` | `local` | 8 | Isolated temp-copy negative tests proving `scripts/check.mjs` rejects parity breaks, bad frontmatter, broken links, forbidden tokens, and ambiguous source-tier regressions | `npm run qa -- 07` / `make qa-07` |
@@ -137,7 +137,7 @@ curl -sS "http://127.0.0.1:8080/fr/dossiers/placebo-nocebo-effets-contextuels/" 
 curl -sS "http://127.0.0.1:8080/fr/dossiers/anthroposophie/" | grep -iE "Steiner-Waldorf|Demeter|biodynam" | head -n 5
 ```
 
-4. **Check all 174 catalog routes and `404` `noindex` behavior** (`all-catalog-routes-and-404`):
+4. **Check all 176 catalog routes and `404` `noindex` behavior** (`all-catalog-routes-and-404`):
 
 ```bash
 curl -sS "http://127.0.0.1:8080/api/catalog.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log("FR:", d.pages.fr.length, "EN:", d.pages.en.length);'
@@ -148,7 +148,7 @@ curl -sS -i "http://127.0.0.1:8080/fr/route-inexistante/" | head -n 12
 - [ ] `/`, `/fr/`, and `/en/` return HTTP `200`, with `<html lang="fr">`, `<html lang="en">`, non-empty `<h1>`, and non-empty `<title>`.
 - [ ] All core FR/EN pairs return HTTP `200` and include exact mirror links plus `hreflang="fr"` / `hreflang="en"`.
 - [ ] The perinatal dossier covers `vitamine K`, `frénotomie`/`frenotomy`, and `KISS`; the placebo/nocebo dossier cites primary literature (`Hróbjartsson`, `SAMSON`, `Beecher`) and the official companion URL (`monvoisin.xyz/placebo/`) without publisher/store links; the anthroposophy dossier covers `Steiner-Waldorf`, `Demeter`, and biodynamics; all three dossiers display the canonical Tier 1 and Tier 2 subsection headings in FR and EN.
-- [ ] Catalog counts show 87 FR + 87 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
+- [ ] Catalog counts show 88 FR + 88 EN routes (all HTTP `200` in automated checks) and `/fr/route-inexistante/` returns HTTP `404` with `noindex`.
 
 ---
 
@@ -230,8 +230,8 @@ curl -sS "http://127.0.0.1:8080/fr/fiches/homeopathie/" | grep -E '<link rel="(d
 
 **Checklist:**
 - [ ] All 5 root guide/llms endpoints return HTTP `200`, `/AGENTS.md` equals `/agents.md`, and `llms.txt` files follow `llmstxt.org` structure (`#`, `>`, flat `##`, `## Optional`).
-- [ ] `/api/catalog.json` reports `schemaVersion: "1.1.0"` and `counts: { perLanguage: 87, fiches: 76, dossiers: 5, corePages: 6 }`; `catalog.{fr,en}.json` each list 87 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
-- [ ] `/index.md` and all 174 `markdownUrl` paths return HTTP `200` with valid YAML frontmatter (`---`).
+- [ ] `/api/catalog.json` reports `schemaVersion: "1.1.0"` and `counts: { perLanguage: 88, fiches: 76, dossiers: 6, corePages: 6 }`; `catalog.{fr,en}.json` each list 88 pages; `/skills/index.json` SHA-256 digests match the 3 `SKILL.md` files.
+- [ ] `/index.md` and all 176 `markdownUrl` paths return HTTP `200` with valid YAML frontmatter (`---`).
 - [ ] HTML pages advertise `<link rel="describedby" type="text/markdown" href="https://nfm.cognidamesh.org/AGENTS.md">` and `<link rel="alternate" type="text/markdown" href="https://nfm.cognidamesh.org/<route>index.md">`.
 
 ---

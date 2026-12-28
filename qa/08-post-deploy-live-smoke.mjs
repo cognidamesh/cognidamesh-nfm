@@ -230,8 +230,8 @@ export default {
         if ((cat.counts?.fiches || 0) < 76) {
           warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 76 (pending deploy)`);
         }
-        if ((cat.counts?.dossiers || 0) < 5) {
-          warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 5 (pending deploy)`);
+        if ((cat.counts?.dossiers || 0) < 6) {
+          warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 6 (pending deploy)`);
         }
         for (const dossierRoute of [
           '/fr/dossiers/anthroposophie/',
@@ -243,6 +243,9 @@ export default {
           '/fr/dossiers/sante-integrative-entreprise-qvct/',
           '/en/dossiers/sante-integrative-entreprise-qvct/',
           '/fr/dossiers/sante-integrative-entreprise-qvct/index.md',
+          '/fr/dossiers/autisme-tsa-pratiques-non-validees/',
+          '/en/dossiers/autisme-tsa-pratiques-non-validees/',
+          '/fr/dossiers/autisme-tsa-pratiques-non-validees/index.md',
         ]) {
           const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, dossierRoute));
           if (res.status !== 200) {

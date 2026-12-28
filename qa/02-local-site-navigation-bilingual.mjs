@@ -14,6 +14,7 @@ const CORE_BILINGUAL_ROUTES = [
   ['/fr/dossiers/anthroposophie/', '/en/dossiers/anthroposophie/'],
   ['/fr/dossiers/oncologie-integrative/', '/en/dossiers/oncologie-integrative/'],
   ['/fr/dossiers/sante-integrative-entreprise-qvct/', '/en/dossiers/sante-integrative-entreprise-qvct/'],
+  ['/fr/dossiers/autisme-tsa-pratiques-non-validees/', '/en/dossiers/autisme-tsa-pratiques-non-validees/'],
 ];
 
 export default {
@@ -125,9 +126,9 @@ export default {
     },
     {
       id: 'perinatal-and-placebo-dossiers',
-      title: 'Vérifier les 5 dossiers thématiques (périnatalité, placebo/nocebo, anthroposophie, oncologie intégrative, QVCT) (FR & EN)',
+      title: 'Vérifier les 6 dossiers thématiques (périnatalité, placebo/nocebo, anthroposophie, oncologie intégrative, QVCT, autisme TSA) (FR & EN)',
       manual: {
-        description: 'Vérifier la présence des repères scientifiques primaires et liens bibliographiques officiels dans les cinq dossiers.',
+        description: 'Vérifier la présence des repères scientifiques primaires et liens bibliographiques officiels dans les six dossiers.',
         urls: (baseUrl) => [
           `${baseUrl}/fr/dossiers/perinatalite-petite-enfance/`,
           `${baseUrl}/en/dossiers/perinatalite-petite-enfance/`,
@@ -139,6 +140,8 @@ export default {
           `${baseUrl}/en/dossiers/oncologie-integrative/`,
           `${baseUrl}/fr/dossiers/sante-integrative-entreprise-qvct/`,
           `${baseUrl}/en/dossiers/sante-integrative-entreprise-qvct/`,
+          `${baseUrl}/fr/dossiers/autisme-tsa-pratiques-non-validees/`,
+          `${baseUrl}/en/dossiers/autisme-tsa-pratiques-non-validees/`,
         ],
         commands: (baseUrl) => [
           `curl -sS "${baseUrl}/fr/dossiers/perinatalite-petite-enfance/" | grep -iE "vitamine K|frénotomie|KISS" | head -n 5`,
@@ -146,12 +149,13 @@ export default {
           `curl -sS "${baseUrl}/fr/dossiers/anthroposophie/" | grep -iE "Steiner-Waldorf|Demeter|biodynam" | head -n 5`,
           `curl -sS "${baseUrl}/fr/dossiers/oncologie-integrative/" | grep -iE "INCa|DGOS|MASCC" | head -n 5`,
           `curl -sS "${baseUrl}/fr/dossiers/sante-integrative-entreprise-qvct/" | grep -iE "CD006237|QVCT|CIAOSN" | head -n 5`,
+          `curl -sS "${baseUrl}/fr/dossiers/autisme-tsa-pratiques-non-validees/" | grep -iE "reco463|Project AIM|CD009260" | head -n 5`,
         ],
         expected: [
           'Dossier périnatalité : mentionne vitamine K, frénotomie/frenotomy, syndrome de KISS',
           'Dossier placebo/nocebo : cite les références primaires (Hróbjartsson, SAMSON, Beecher) et le site compagnon (monvoisin.xyz/placebo/) sans lien marchand',
           'Dossier anthroposophie : couvre Steiner-Waldorf, biodynamie/Demeter, volet santé et hiérarchie Palier 1 / Palier 2',
-          'Dossiers oncologie intégrative et QVCT : hiérarchie Palier 1 / Palier 2 canonique et repères primaires en FR/EN',
+          'Dossiers oncologie intégrative, QVCT et autisme TSA : hiérarchie Palier 1 / Palier 2 canonique et repères primaires en FR/EN',
         ],
       },
       async run(ctx) {
@@ -239,6 +243,8 @@ export default {
           ['/en/dossiers/oncologie-integrative/', 6, /INCa|DGOS|MASCC/i],
           ['/fr/dossiers/sante-integrative-entreprise-qvct/', 5, /CD006237|QVCT|CIAOSN/i],
           ['/en/dossiers/sante-integrative-entreprise-qvct/', 5, /CD006237|wellbeing|CIAOSN/i],
+          ['/fr/dossiers/autisme-tsa-pratiques-non-validees/', 5, /reco463|Project AIM|CD009260/i],
+          ['/en/dossiers/autisme-tsa-pratiques-non-validees/', 5, /reco463|Project AIM|CD009260/i],
         ]) {
           const html = await (await fetchWithTimeout(joinUrl(ctx.baseUrl, route))).text();
           const list = html.match(/<ol class="dossier-topics">(.+?)<\/ol>/)?.[1];
@@ -260,12 +266,12 @@ export default {
             );
           }
         }
-        return '5 dossiers FR/EN (périnatalité, placebo/nocebo, anthroposophie, oncologie intégrative, QVCT) complets, sourcés et hiérarchisés (Palier 1 / Palier 2)';
+        return '6 dossiers FR/EN (périnatalité, placebo/nocebo, anthroposophie, oncologie intégrative, QVCT, autisme TSA) complets, sourcés et hiérarchisés (Palier 1 / Palier 2)';
       },
     },
     {
       id: 'all-catalog-routes-and-404',
-      title: 'Vérifier HTTP 200 sur les 174 routes du catalogue et HTTP 404 noindex sur route absente',
+      title: 'Vérifier HTTP 200 sur les 176 routes du catalogue et HTTP 404 noindex sur route absente',
       manual: {
         description: 'Parcourir programmatiquement toutes les routes de /api/catalog.json et tester la page 404.',
         commands: (baseUrl) => [
@@ -273,7 +279,7 @@ export default {
           `curl -sS -i "${baseUrl}/fr/route-inexistante/" | head -n 12`,
         ],
         expected: [
-          '174/174 routes HTML (87 FR + 87 EN) répondent HTTP 200',
+          '176/176 routes HTML (88 FR + 88 EN) répondent HTTP 200',
           '/fr/route-inexistante/ répond HTTP 404 avec balise meta robots noindex',
         ],
       },
@@ -293,14 +299,14 @@ export default {
             checked += 1;
           }
         }
-        assert.equal(checked, 174, `Expected 174 catalog routes, checked ${checked}`);
+        assert.equal(checked, 176, `Expected 176 catalog routes, checked ${checked}`);
 
         const notFoundRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/route-inexistante-recipe-check/'));
         assert.equal(notFoundRes.status, 404, `Expected 404 on nonexistent route, got ${notFoundRes.status}`);
         const notFoundHtml = await notFoundRes.text();
         assert.equal(notFoundHtml.includes('noindex'), true, '404 response must include noindex');
 
-        return `${checked}/174 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
+        return `${checked}/176 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
       },
     },
   ],

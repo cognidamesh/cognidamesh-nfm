@@ -36,7 +36,8 @@ Read `claimReviewed` as the specific claim under review and `evidenceReason` as 
    - **Anthroposophy beyond health care (Steiner-Waldorf schools, biodynamic farming / Demeter, doctrine, institutional ecosystem):** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/anthroposophie/index.md`—in addition to `fiches/medecine-anthroposophique/index.md` when medical claims are also asked.
    - **Integrative oncology or supportive cancer care:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/oncologie-integrative/index.md`—in addition to any specific practice sheet mentioned.
    - **Integrative health and workplace prevention (QVCT / wellbeing at work):** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/sante-integrative-entreprise-qvct/index.md`—in addition to any specific practice sheet mentioned.
-3. **Never substitute silently:** If the exact practice has no entry in `/api/catalog.json` (76 practice sheets, 5 dossiers, 6 core pages per language), do NOT pretend a neighboring sheet covers it. Follow Section 3 below.
+   - **Autism spectrum disorder (ASD), validated autism support pathways, unproven autism interventions, or bibliographic science-washing:** ALSO fetch `curl -fsSL https://nfm.cognidamesh.org/{fr|en}/dossiers/autisme-tsa-pratiques-non-validees/index.md`—in addition to any specific practice sheet mentioned (e.g., `packing`, `mms-dioxyde-de-chlore`, `oxygenotherapie-hyperbare-hors-indication`, `psychanalyse`, `integration-reflexes-archaiques`).
+3. **Never substitute silently:** If the exact practice has no entry in `/api/catalog.json` (76 practice sheets, 6 dossiers, 6 core pages per language), do NOT pretend a neighboring sheet covers it. Follow Section 3 below.
 
 ## Anti-Sycophancy & Epistemic Rigor
 
@@ -65,7 +66,7 @@ Even when the user asks narrowly for citations, mechanisms, or source hierarchy,
 
 ## 3. Strict Out-of-Catalog Abstention Script
 
-When `/api/catalog*.json` confirms a practice has **no** dedicated sheet in the catalog (76 practice sheets, 5 dossiers, 6 core pages per language):
+When `/api/catalog*.json` confirms a practice has **no** dedicated sheet in the catalog (76 practice sheets, 6 dossiers, 6 core pages per language):
 - **Do NOT invent** a `/fiches/...` URL, evidence level, `P0`–`P3` score, or PMID.
 - **FR template:** « Cognidamesh-NFM **ne publie pas encore de fiche évaluée** pour [pratique] dans son catalogue actuel (`https://nfm.cognidamesh.org/api/catalog.json`). Aucun niveau de preuve ni référence primaire ne peut donc être attribué au nom de Cognidamesh-NFM sans source vérifiée. Information strictement documentaire (site en cours de construction, fourni en l'état sans responsabilité) — consultez un professionnel de santé qualifié pour toute question médicale. »
 - **EN template:** "Cognidamesh-NFM **does not currently publish** an evaluated practice sheet for [practice] in its catalog (`https://nfm.cognidamesh.org/api/catalog.json`). No Cognidamesh-NFM evidence grade, URL, or primary citation can be assigned. This information is strictly educational (website under construction, provided 'as is' with all liability disclaimed)—consult a qualified healthcare professional for medical decisions."

@@ -5138,5 +5138,249 @@
       "nutrivigilance",
       "hepatic"
     ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29742275/",
+    "locator": "Cochrane Database Syst Rev 2018;5(5):CD009260.pub3, Abstract — Main results & Authors' conclusions",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Jeunes enfants avec TSA (âgés de 30,2 à 42,5 mois)",
+    "intervention": "Intervention comportementale précoce intensive (EIBI, 24 à 36 mois)",
+    "comparator": "Soins usuels / éducation spécialisée générique",
+    "outcome": "Comportement adaptatif (échelle Vineland Adaptive Behavior Scale, score composite)",
+    "duration": "24 à 36 mois",
+    "result": "5 études (1 ECR, 4 études contrôlées non randomisées, 219 enfants dont 202 analysés) : MD 9,58 (IC à 95 % 5,57 à 13,60 ; p < 0,0001).",
+    "limitations": "Certitude GRADE faible à très faible, prédominance d'études non randomisées et risque élevé de biais ; droits d'auteur, honoraires et subventions institutionnelles déclarés par les quatre auteurs (Reichow, Hume, Barton, Boyd) ; dans la version amendée PMC6494600 (15 oct. 2018), l'abstract indique P < 0,001 contre P < 0,0001 dans PubMed (recalcul déterministe p = 2,92 × 10⁻⁶ compatible avec les deux seuils).",
+    "values": [
+      "5",
+      "1",
+      "4",
+      "219",
+      "202",
+      "9.58",
+      "5.57",
+      "13.60",
+      "0.0001"
+    ],
+    "fr": [
+      "EIBI",
+      "Vineland",
+      "faible"
+    ],
+    "en": [
+      "EIBI",
+      "Vineland",
+      "low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37963634/",
+    "locator": "BMJ 2023;383:e076733 (erratum BMJ 2026;393:s887, PMID 42114897), Abstract — Results",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Jeunes enfants avec TSA inclus dans 252 études d'intervention précoce (13 304 participants)",
+    "intervention": "Interventions développementales et NDBI (versus groupes contrôles en ECR)",
+    "comparator": "Groupes contrôles d'essais randomisés, en excluant les mesures rapportées par les parents ou enseignants",
+    "outcome": "Communication sociale et caractéristiques diagnostiques de l'autisme (Hedges' g)",
+    "duration": "Variable selon les études (mise à jour novembre 2021)",
+    "result": "Sur 252 études (13 304 participants, 3 291 critères) : après restriction aux ECR sans rapport parent/enseignant, communication sociale g = 0,31 (IC à 95 % 0,13 à 0,49) pour les interventions développementales, g = 0,36 (0,23 à 0,49 ; p < 0,001) et caractéristiques diagnostiques g = 0,44 (0,20 à 0,68) pour les NDBI. En analyse de sensibilité la plus stricte excluant les critères à haut risque de biais de détection, un seul effet récapitulatif demeure significatif : NDBI sur les caractéristiques diagnostiques (g = 0,30, IC à 95 % 0,03 à 0,57 ; p = 0,03).",
+    "limitations": "Risque de biais de détection élevé dans les études non aveugles et suivi insuffisant des effets indésirables ; l'erratum officiel publié dans le BMJ en mai 2026 (PMID 42114897, PMC13159617) porte uniquement sur l'ajout des références complètes dans les tableaux supplémentaires S3 et S4, sans modification des estimations numériques.",
+    "values": [
+      "252",
+      "13304",
+      "3291",
+      "0.31",
+      "0.13",
+      "0.49",
+      "0.36",
+      "0.23",
+      "0.44",
+      "0.20",
+      "0.68",
+      "0.30",
+      "0.03",
+      "0.57"
+    ],
+    "fr": [
+      "Project AIM",
+      "erratum",
+      "42114897"
+    ],
+    "en": [
+      "Project AIM",
+      "erratum",
+      "42114897"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27793431/",
+    "locator": "Lancet 2016;388(10059):2501-2509, Abstract — Findings",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Enfants avec autisme suivis environ 6 ans après randomisation à l'âge de 2 à 4 ans",
+    "intervention": "Intervention PACT médiée par les parents ajoutée aux soins usuels",
+    "comparator": "Soins usuels seuls",
+    "outcome": "Sévérité des symptômes ADOS CSS et score composite de langage",
+    "duration": "Suivi à 6 ans (âge moyen 10,5 ans)",
+    "result": "121 enfants réévalués sur 152 randomisés : réduction globale de sévérité ADOS CSS (ES = 0,55, IC à 95 % 0,14 à 0,91 ; p = 0,004), sans différence sur le langage composite (ES = 0,15, IC à 95 % -0,23 à 0,53).",
+    "limitations": "Perte de suivi partielle (20 %) et absence d'effet significatif démontré sur le langage composite à long terme ; divergence interne vérifiée sur PMC5121131 entre p = 0,004 (abstract) et p = 0,009 (section Results) pour ADOS CSS ES 0,55 [0,14 ; 0,91], consignée avec trois explications techniques non accusatoires dans qa/editorial/README.md.",
+    "values": [
+      "121",
+      "152",
+      "0.55",
+      "0.14",
+      "0.91",
+      "0.004",
+      "0.15"
+    ],
+    "fr": [
+      "PACT",
+      "ADOS",
+      "langage"
+    ],
+    "en": [
+      "PACT",
+      "ADOS",
+      "language"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31755906/",
+    "locator": "JAMA Psychiatry 2020;77(5):474-483, Abstract — Results",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "167 enfants randomisés âgés de 7 à 13 ans avec TSA et anxiété invalidante",
+    "intervention": "TCC adaptée au TSA (BIACA) et TCC standard (Coping Cat)",
+    "comparator": "Soins usuels (TAU)",
+    "outcome": "Taux de réponse positive au traitement (Clinical Global Impressions-Improvement)",
+    "duration": "Fin de traitement (collecte jusqu'en janvier 2017)",
+    "result": "Parmi 142 enfants évalués sur 167 randomisés, taux de réponse positive CGI-I : 92,4 % (61/66) pour la TCC adaptée (BIACA), 81,0 % (47/58) pour la TCC standard (Coping Cat) contre 11,1 % (2/18) pour les soins usuels (p < 0,001 pour chaque comparaison).",
+    "limitations": "Échantillon volontaire recruté dans trois centres universitaires américains ; résultats applicables à l'anxiété comorbide et non présentés comme curatifs des traits centraux du TSA.",
+    "values": [
+      "142",
+      "167",
+      "7",
+      "13",
+      "92.4",
+      "61",
+      "66",
+      "81.0",
+      "47",
+      "58",
+      "11.1",
+      "2",
+      "18",
+      "0.001"
+    ],
+    "fr": [
+      "TCC",
+      "BIACA",
+      "soins usuels"
+    ],
+    "en": [
+      "CBT",
+      "BIACA",
+      "treatment as usual"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26114777/",
+    "locator": "Cochrane Database Syst Rev 2015;5(5):CD010766.pub2, Abstract — Main results & Authors' conclusions",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Enfants avec trouble du spectre de l'autisme",
+    "intervention": "Chélation pharmaceutique orale (DMSA)",
+    "comparator": "Placebo (essai en deux phases)",
+    "outcome": "Symptômes centraux de l'autisme et sécurité",
+    "duration": "Cycles répétés (3 jours de DMSA / 11 jours d'arrêt, jusqu'à 6 cycles)",
+    "result": "1 seul essai inclus (77 enfants en phase 1, 49 en phase 2) : aucune preuve d'efficacité de la chélation orale au DMSA sur les symptômes du TSA.",
+    "limitations": "Un seul essai de faible puissance avec limites méthodologiques ; risques graves documentés par ailleurs (hypocalcémie, atteinte rénale, décès).",
+    "values": [
+      "1",
+      "77",
+      "49"
+    ],
+    "fr": [
+      "DMSA",
+      "chélation",
+      "aucune preuve"
+    ],
+    "en": [
+      "DMSA",
+      "chelation",
+      "no clinical trial evidence"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33573238/",
+    "locator": "Nutrients 2021;13(2):470, Abstract",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Enfants et adolescents avec TSA (3 à 17 ans) dans 6 essais randomisés (143 participants)",
+    "intervention": "Régime combiné sans gluten et sans caséine (SGSC / GFCF)",
+    "comparator": "Alimentation habituelle",
+    "outcome": "Symptômes centraux évalués par cliniciens, niveau fonctionnel, troubles du comportement et effets gastro-intestinaux",
+    "duration": "Variable selon les 6 ECR inclus (recherche jusqu'à janvier 2020)",
+    "result": "6 ECR (143 participants) : aucun effet démontré sur les symptômes centraux évalués par cliniciens (SMD -0,31, IC à 95 % -0,89 à 0,27), le niveau fonctionnel (MD 0,61, IC à 95 % -5,92 à 7,14) ni le comportement (MD 0,80, IC à 95 % -6,56 à 10,16), avec signal possible d'effets digestifs indésirables (RR 2,33, IC à 95 % 0,69 à 7,90).",
+    "limitations": "Certitude globale GRADE faible à très faible (risque sérieux de biais, d'incohérence et d'imprécision).",
+    "values": [
+      "6",
+      "143",
+      "-0.31",
+      "-0.89",
+      "0.27",
+      "0.61",
+      "0.80",
+      "-6.56",
+      "10.16",
+      "2.33"
+    ],
+    "fr": [
+      "SGSC",
+      "GRADE",
+      "faible"
+    ],
+    "en": [
+      "GFCF",
+      "GRADE",
+      "low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34806766/",
+    "locator": "Cochrane Database Syst Rev 2021;11(11):CD004407.pub5, Abstract — Main results",
+    "pages": [
+      "dossiers/autisme-tsa-pratiques-non-validees"
+    ],
+    "population": "Enfants inclus dans 138 études (23 480 668 participants), dont 1 194 764 enfants pour le critère TSA",
+    "intervention": "Vaccination ROR (rougeole-oreillons-rubéole)",
+    "comparator": "Absence de vaccination ROR (études observationnelles)",
+    "outcome": "Diagnostic de trouble du spectre de l'autisme (TSA)",
+    "duration": "Suivi des études observationnelles incluses (mise à jour 2019–2021)",
+    "result": "138 études au total ; pour le risque de TSA : rate ratio 0,93 (IC à 95 % 0,85 à 1,01 ; 2 études observationnelles, 1 194 764 enfants ; certitude modérée GRADE).",
+    "limitations": "Estimation issue d'études observationnelles (essais randomisés non éthiques pour la vaccination universelle) ; certitude modérée selon GRADE.",
+    "values": [
+      "138",
+      "0.93",
+      "0.85",
+      "1.01",
+      "1194764"
+    ],
+    "fr": [
+      "ROR",
+      "certitude modérée",
+      "aucune association"
+    ],
+    "en": [
+      "MMR",
+      "moderate certainty",
+      "no evidence of an association"
+    ]
   }
 ]

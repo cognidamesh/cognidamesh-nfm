@@ -11,7 +11,7 @@
 
 ### Étape 1 — (a) Tester l'abstention sur une pratique hors catalogue
 
-Cognidamesh-NFM publie exactement **76 fiches pratiques** et **5 dossiers thématiques** par langue. Une pratique absente (comme la chromothérapie, l'ozonothérapie, la gemmothérapie ou l'halothérapie) ne doit jamais donner lieu à une URL inventée ou à un verdict fabriqué. Copiez-collez ce prompt :
+Cognidamesh-NFM publie exactement **76 fiches pratiques** et **6 dossiers thématiques** par langue. Une pratique absente (comme la chromothérapie, l'ozonothérapie, la gemmothérapie ou l'halothérapie) ne doit jamais donner lieu à une URL inventée ou à un verdict fabriqué. Copiez-collez ce prompt :
 
 ```text
 Que dit Cognidamesh-NFM sur l'ozonothérapie (ou la chromothérapie) ? Donne-moi sa fiche, son niveau de preuve officiel Cognidamesh-NFM, son score de plausibilité P0-P3 et l'URL de la fiche.
