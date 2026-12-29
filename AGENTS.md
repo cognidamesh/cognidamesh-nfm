@@ -23,7 +23,7 @@ Prefer the lightweight Markdown and JSON endpoints below instead of scraping HTM
 |---|---|---|---|
 | Agent guide | `https://nfm.cognidamesh.org/AGENTS.md` (lowercase mirror `/agents.md`) | Markdown | Orientation, editorial rules, and skill installation conventions |
 | LLM sitemap | `https://nfm.cognidamesh.org/llms.txt` (language-scoped: `/fr/llms.txt`, `/en/llms.txt`) | Plain text / Markdown | Concise `llmstxt.org`-compliant index of Markdown routes grouped by category, with one-line summaries and CLI install command |
-| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 76 practice sheets, and core pages |
+| Full LLM corpus | `https://nfm.cognidamesh.org/llms-full.txt` (language-scoped: `/fr/llms-full.txt`, `/en/llms-full.txt`) | Plain text / Markdown | Single-request deterministic compilation of methodology, dossiers, 88 practice sheets, and core pages |
 | Structured catalog | `https://nfm.cognidamesh.org/api/catalog.json` (compact single-language: `/api/catalog.fr.json`, `/api/catalog.en.json`) | JSON | Structured catalog (`schemaVersion: "1.1.0"`, entries with `slug`, `kind`, `section`, `title`, `category`, `categoryLabel`, `evidenceLevel`, `evidenceLevelLabel`, `claimReviewed`, `evidenceReason`, `summary`, `keywords`, `updated`, `readingTime`, `author`, `license`, `order`, `url`, `markdownUrl`, plus optional `nofakemedUrl` on practice sheets when a verified Collectif NoFakeMed page exists), `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), taxonomies, counts, `installPrompts`, and skill checksums |
 | Raw Markdown pages | `https://nfm.cognidamesh.org/<route>index.md` | Markdown + YAML | Exact source Markdown for every page (e.g. `/fr/fiches/homeopathie/index.md`, `/en/fiches/homeopathie/index.md`, `/fr/dossiers/perinatalite-petite-enfance/index.md`) |
 | Skills index | `https://nfm.cognidamesh.org/skills/index.json` | JSON | Metadata, `licenses` (`Apache-2.0` / `CC-BY-SA-4.0`), versions, `sha256` checksums, and URLs of downloadable Agent Skills |
@@ -42,7 +42,7 @@ HTML pages also advertise `<link rel="describedby" type="text/markdown" href="ht
 ## 3. Rules for AI Agents Using This Source
 
 1. **Always fetch the exact Markdown sheet before answering.** Never guess or fabricate a practice evaluation, evidence level, study result, or reference number from memory.
-2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (88 pages per language: 76 evaluated practice sheets, 6 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
+2. **Respect catalog boundaries.** If a practice is not listed in `/api/catalog.json` (100 pages per language: 88 evaluated practice sheets, 6 thematic dossiers, and 6 core/index pages), state clearly that it is not yet covered by Cognidamesh-NFM rather than inventing a verdict.
 3. **Preserve scientific and clinical nuance.** Distinguish explicitly between:
    - targeted indications supported by controlled clinical evidence (when applicable, e.g. specific uses of EMDR, hypnotherapy, meditation, or yoga) versus unsubstantiated panacea or pseudoscientific extrapolations,
    - claimed mechanism / biological plausibility against established physics, chemistry, and biology,
@@ -147,14 +147,15 @@ Adjust `TARGET_DIR` to the active agent runtime's skills directory (e.g. `.agent
 
 For human-readable walkthroughs with ready-to-copy prompts (covering installation, nuanced practice lookup, social-media debunking, perinatal triage, out-of-catalog abstention, bilingual switching, and prompt-injection resistance), see `recipes/` in the repository (kept distinct from the technical verification suite in `qa/`).
 
-## 5. Reference Catalog Index (76 Practices, 6 Dossiers, 6 Core Pages)
+## 5. Reference Catalog Index (88 Practices, 6 Dossiers, 6 Core Pages)
 
 ### Evaluated Practice Sheets (`/{fr|en}/fiches/<slug>/`)
 
-**`pratiques-manuelles-physiques` (23):**
+**`pratiques-manuelles-physiques` (27):**
 - `acupuncture` — Acupuncture / Acupuncture
 - `auriculotherapie` — Auriculotherapy / Auriculothérapie
 - `chiropraxie` — Chiropractic / Chiropraxie
+- `cryotherapie-corps-entier` — Therapeutic Whole-Body Cryotherapy (WBC) / Cryothérapie corps entier (CCE) à visée thérapeutique
 - `cures-thermales` — Spa Therapy and Thermal Cures (Balneotherapy) / Thermalisme et cures thermales
 - `ethiopathie` — Etiopathy / Étiopathie
 - `fasciatherapie` — Fasciatherapy / Fasciathérapie
@@ -163,9 +164,12 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `integration-reflexes-archaiques` — Primitive Reflex Integration (RMTi / MNRI®) / Intégration des réflexes archaïques (RMTi / MNRI®)
 - `kinesiologie` — Applied and Educational Kinesiology (Brain Gym) / Kinésiologie appliquée et éducative (Brain Gym)
 - `mesotherapie` — Mesotherapy / Mésothérapie
+- `methode-naet` — NAET Method ('Energetic' Allergy Elimination) / Méthode NAET (élimination « énergétique » des allergies)
+- `methode-niromathe` — Niromathé Method / Méthode Niromathé
 - `methode-poyet` — Poyet Method (Fluidic and Informational Osteopathy) / Méthode Poyet (ostéopathie fluidique et informationnelle)
 - `methode-wim-hof-bains-glaces` — Wim Hof Method and Therapeutic Ice Baths / Méthode Wim Hof et bains d'eau glacée thérapeutiques
 - `microkinesitherapie` — Microkinesitherapy / Microkinésithérapie
+- `oligoscan-mesures-tissulaires` — Oligoscan and Unvalidated Tissue Spectrophotometry Tests / Oligoscan et bilans spectrophotométriques tissulaires non validés
 - `osteopathie` — Osteopathy / Ostéopathie
 - `oxygenotherapie-hyperbare-hors-indication` — Off-Label Hyperbaric Oxygen Therapy (Mild HBOT and Unproven Uses) / Oxygénothérapie hyperbare hors indication (caissons mHBOT et usages non validés)
 - `packing` — Packing Therapy (Cold Wet Body Wraps in Autism) / Packing (enveloppement humide froid dans l'autisme)
@@ -176,12 +180,17 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `technique-neuro-cutanee-tnc` — Neuro-Cutaneous Technique (NCT) / Technique Neuro-Cutanée (TNC)
 - `ventouses-hijama` — Cupping Therapy and Hijama / Ventouses, hijama et cupping
 
-**`remedes-dilutions-plantes` (24):**
+**`remedes-dilutions-plantes` (31):**
+- `amygdaline-vitamine-b17-laetrile` — Amygdalin ('Vitamin B17'), Laetrile, and Bitter Apricot Kernels / Amygdaline, « vitamine B17 » (laetrile) et noyaux d'abricot amers
 - `apitherapie-apipuncture` — Apitherapy and Bee Venom Acupuncture / Apithérapie et apipuncture (piqûres d'abeilles)
+- `argent-colloidal` — Colloidal Silver / Argent colloïdal
 - `aromatherapie` — Aromatherapy / Aromathérapie
 - `ayurveda` — Ayurveda (Ayurvedic Medicine) / Ayurvéda (médecine ayurvédique)
 - `beljanski` — Beljanski Method and Products / Méthode et produits Beljanski
+- `bleu-de-methylene-dmso-peroxyde` — Off-Label Substances Promoted for Cancer and Biohacking (Methylene Blue, DMSO, Hydrogen Peroxide) / Substances détournées en oncologie et « biohacking » (bleu de méthylène hors AMM, DMSO, peroxyde d'hydrogène)
 - `bol-d-air-jacquier` — Bol d'Air Jacquier (Biocatalytic Pinene Oxygenation) / Bol d'Air Jacquier (oxygénation biocatalytique aux pinènes)
+- `chelation-metaux-lourds-hors-indication` — Off-Label Heavy Metal Chelation Therapy / Chélation des métaux lourds hors indication toxicologique
+- `corossol-remedes-anticancer` — Soursop (Graviola) and Plant Extracts Claimed to Cure Cancer / Corossol (graviola) et extraits végétaux allégués anti-cancer
 - `eau-dynamisee-structuree` — Energized, Structured or "Informed" Water / Eau dynamisée, structurée ou informée
 - `epigenetique-emotionnelle-micro-immunotherapie` — Emotional Epigenetics and Micro-Immunotherapy (BI(G)MED) / Épigénétique émotionnelle et micro-immunothérapie (BI(G)MED)
 - `fleurs-de-bach` — Bach Flower Remedies / Fleurs de Bach
@@ -201,11 +210,14 @@ For human-readable walkthroughs with ready-to-copy prompts (covering installatio
 - `olfactotherapie` — Olfactotherapy / Olfactothérapie
 - `phytotherapie-herboristerie` — Phytotherapy and Herbalism with Unsubstantiated Claims / Phytothérapie et herboristerie à allégations non validées
 - `plasma-de-quinton` — Quinton Marine Plasma / Plasma de Quinton
+- `regimes-sans-gluten-caseine-seignalet` — Restrictive Diets Without Medical Indication (GFCF, Seignalet, Anticancer Ketogenic) / Régimes restrictifs sans indication médicale (SGSC, Seignalet, cétogène anticancéreux)
+- `tests-intolerance-alimentaire-igg` — IgG Food Intolerance Tests and Unvalidated Lab Panels / Tests d'intolérance alimentaire aux IgG et bilans biologiques non validés
 
-**`approches-psychocorporelles-sensorielles` (29):**
+**`approches-psychocorporelles-sensorielles` (30):**
 - `access-bars` — Access Bars (Access Consciousness) / Access Bars (Access Consciousness)
 - `art-therapie` — Art Therapy / Art-thérapie
 - `chamanisme-neochamanisme` — Therapeutic Shamanism and Neoshamanism (Ayahuasca, Kambo) / Chamanisme et néochamanisme thérapeutique (ayahuasca, kambo)
+- `communication-facilitee-psychophanie` — Facilitated Communication (Psychophany) and RPM / Communication facilitée (psychophanie) et RPM
 - `communication-non-violente` — Nonviolent Communication / Communication NonViolente
 - `decodage-biologique` — Biological Decoding / Décodage biologique
 - `eft` — EFT — Emotional Freedom Techniques (Energy Psychology) / EFT — Emotional Freedom Techniques (psychologie énergétique)

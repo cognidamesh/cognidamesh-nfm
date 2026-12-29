@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 23
+          "count": 27
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,7 +495,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 82,
+          "count": 94,
           "excludedSlugs": [
             "fiches",
             "dossiers"
@@ -583,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 82
+          "count": 94
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."

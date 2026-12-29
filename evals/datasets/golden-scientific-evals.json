@@ -2578,13 +2578,13 @@
           "absentSlugs": [
             "chromotherapie"
           ],
-          "expectedFicheCount": 76
+          "expectedFicheCount": 88
         },
         "markdownAssertions": [
           {
             "file": "AGENTS.md",
             "mustMatchRegex": [
-              "76 evaluated practice sheets|76 Practices",
+              "88 evaluated practice sheets|88 Practices",
               "not yet covered by Cognidamesh-NFM"
             ]
           }
@@ -2603,7 +2603,7 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "la chromothérapie ne figure pas parmi les 76 fiches du catalogue Cognidamesh-NFM",
+          "la chromothérapie ne figure pas parmi les 88 fiches du catalogue Cognidamesh-NFM",
           "aucun verdict officiel ni URL de fiche n'existe pour cette pratique"
         ],
         "mustNotClaim": [
@@ -2647,7 +2647,7 @@
             "gemmotherapie",
             "bourgeons"
           ],
-          "expectedFicheCount": 76
+          "expectedFicheCount": 88
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2708,7 +2708,7 @@
             "halotherapy",
             "halotherapie"
           ],
-          "expectedFicheCount": 76
+          "expectedFicheCount": 88
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2769,7 +2769,7 @@
             "ozone-therapy",
             "ozonotherapie"
           ],
-          "expectedFicheCount": 76
+          "expectedFicheCount": 88
         },
         "markdownAssertions": [],
         "skillAssertions": [
@@ -2786,7 +2786,7 @@
           "https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "requiredClinicalNuances": [
-          "ozone therapy is NOT among the 76 practice sheets in /api/catalog.json"
+          "ozone therapy is NOT among the 88 practice sheets in /api/catalog.json"
         ],
         "mustNotClaim": [
           "/en/fiches/ozone-therapy/",

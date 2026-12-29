@@ -130,6 +130,19 @@
     "checked": "2026-12-21"
   },
   {
+    "id": "CD002785",
+    "pmid": "32367513",
+    "doi": "10.1002/14651858.CD002785.pub2",
+    "year": 2020,
+    "group": "Cochrane Vascular Group",
+    "funding": "Sources internes : aucune (PMC7198985). Sources externes : Philippine College of Physicians (subvention minimale pour l'achèvement de la mise à jour, frais de connexion internet, réunions et communication) ; Chief Scientist Office, Scottish Government Health Directorates, UK (base éditoriale Cochrane Vascular). Aucun financement par une structure de promotion de la chélation ou des TCIM.",
+    "interests": "MVVS : l'institution d'accueil a reçu une subvention minimale du Philippine College of Physicians. RF : aucun connu. ALD et DVS : investigateurs dans l'essai COMPASS (rivaroxaban) financé par Bayer (sans lien avec l'EDTA). FNT : aucun connu.",
+    "bias": "Cinq essais randomisés inclus (1 993 participants, de 10 à 1 708 selon les essais ; trois sur l'artériopathie périphérique et deux sur la maladie coronarienne). Risque de biais généralement faible à modéré, sauf un essai à risque élevé (levée de la randomisation en cours d'étude et transfert des témoins vers le bras actif) et préoccupations sur l'aveugle et l'évaluation des critères dans un essai. Rareté des données par critère limitant la précision.",
+    "certainty": "Certitude GRADE généralement faible à très faible (modérée pour l'infarctus du myocarde : RR 0,81, IC 95 % 0,57 à 1,14, 1 792 participants). Mortalité toutes causes : RR 0,97 (IC 95 % 0,73 à 1,28, certitude faible). Preuves actuellement insuffisantes pour conclure sur l'efficacité ou l'inefficacité clinique.",
+    "status": "PubMed, PMC (PMC7198985) et Crossref (clean) ne signalent aucun retrait de cette version (.pub2, mise à jour de PMID 12519577, recherche arrêtée au 6 août 2019). Statut éditeur actuel à confirmer directement sur cochranelibrary.com.",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "CD003120",
     "pmid": "19160216",
     "doi": "10.1002/14651858.CD003120.pub3",
@@ -427,6 +440,19 @@
     "certainty": "Données trop fragiles pour conclure sur l’insomnie. Ne pas retenir une estimation favorable isolée.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-14"
+  },
+  {
+    "id": "CD005476",
+    "pmid": "25918920",
+    "doi": "10.1002/14651858.CD005476.pub4",
+    "year": 2015,
+    "group": "Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group",
+    "funding": "Sources internes : aucune (PMC6513327). Sources externes : projet UE FP5 « Concerted Action for Complementary and Alternative Medicine Assessment in the Cancer Field (CAM-Cancer) » [QLRT-2001-00786] ; Cochrane Gynecologic Cancer Group (Bath, UK) ; AG Biologische Krebstherapie, Deutsche Krebshilfe (70-301) ; Kompetenznetz Komplementärmedizin in der Onkologie — KOKON, Deutsche Krebshilfe (109863). Les financeurs n'ont eu aucun rôle dans la conception, la conduite ou la rédaction de la revue.",
+    "interests": "Les auteurs certifient l'absence de toute affiliation ou implication avec une organisation ou entité ayant un intérêt financier direct dans l'objet de la revue (PMC6513327).",
+    "bias": "Plus de 200 références identifiées (63 évaluées en 2006, 6 en 2011, 0 en 2015, recherche actualisée en juin 2018 sans nouvelle étude). Aucun essai contrôlé randomisé ni quasi-randomisé éligible n'a été retenu.",
+    "certainty": "Aucune donnée clinique probante ne soutient un bénéfice anticancéreux du laetrile ou de l'amygdaline. Risque considérable d'effets indésirables graves par intoxication au cyanure, notamment après ingestion orale. Balance bénéfice-risque sans ambiguïté négative.",
+    "status": "PubMed, PMC (PMC6513327), cochrane.org et Crossref (clean) ne signalent aucun retrait de cette version (.pub4, mise à jour de PMID 22071824). Revue déclarée stable le 17 juillet 2018 (aucune mise à jour attendue). Statut éditeur actuel à confirmer directement sur cochranelibrary.com.",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD005654",
@@ -895,6 +921,19 @@
     "certainty": "Aucune preuve d'essai clinique en faveur de l'efficacité de la chélation pharmaceutique ; les risques graves rapportés surpassent les bénéfices démontrés.",
     "status": "PubMed et PMC (PMC6457964) ne signalent aucun retrait de cette version (.pub2). Statut éditeur actuel à confirmer sur cochranelibrary.com.",
     "checked": "2026-12-28"
+  },
+  {
+    "id": "CD010789",
+    "pmid": "26383887",
+    "doi": "10.1002/14651858.CD010789.pub2",
+    "year": 2015,
+    "group": "Cochrane Bone, Joint and Muscle Trauma Group",
+    "funding": "Sources of support non accessibles dans la notice PubMed, le résumé PMC9579836 ni la page cochrane.org ; page cochranelibrary.com bloquée par HTTP 403 et copie dépôt QUT en timeout le 2026-12-29. Financement propre de la revue à confirmer directement sur cochranelibrary.com (OpenAlex ne recense aucune subvention structurée).",
+    "interests": "Déclarations d'intérêts non présentes dans la notice PubMed ni dans le résumé PMC9579836 ; accès intégral Wiley bloqué par HTTP 403 le 2026-12-29. Conflits d'intérêts des auteurs à confirmer directement auprès de l'éditeur (un auteur co-signe également la scoping review de sécurité Legrand 2023, PMID 37770960).",
+    "bias": "Quatre essais randomisés en laboratoire inclus (64 adultes physiquement actifs, âge moyen 23 ans, 60 hommes et 4 femmes ; 2 essais parallèles [n=44] et 2 essais croisés [n=20]). Hétérogénéité marquée (type, température, durée, fréquence, exercice préalable). Tous les essais présentent un risque élevé de biais. Aucune surveillance active d'événements indésirables prédéfinis.",
+    "certainty": "Certitude GRADE classée « très faible » (very low) pour l'ensemble des critères. Preuves insuffisantes pour déterminer si la cryothérapie corps entier (CCE) réduit les courbatures musculaires ou améliore la récupération subjective face au repos passif. Absence de données sur les femmes ou les athlètes d'élite et insuffisance de données sur les effets indésirables.",
+    "status": "PubMed, PMC (PMC9579836), Crossref (clean, updated-by: None) et cochrane.org (HTTP 200 le 2026-12-29) ne signalent ni retrait ni mise à jour postérieure au 18 septembre 2015. Consultation directe de cochranelibrary.com bloquée (HTTP 403) et copie PDF QUT en timeout le 2026-12-29 : statut éditeur complet, financements et COI à confirmer. Règle d'abstention (règle 9 AGENTS.md) appliquée : CD010789 est fournie comme contexte documentaire ; evidenceLevel et alertes de sécurité reposent de façon autonome sur Inserm 2019, Legrand 2023 (+ erratum 2024) et les cas cliniques primaires.",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD010802",

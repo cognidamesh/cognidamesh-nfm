@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 88,
-    "fiches": 76,
+    "perLanguage": 100,
+    "fiches": 88,
     "dossiers": 6,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
     "preuves-limitees-ou-contradictoires": 17,
-    "absence-de-preuve-efficacite-specifique": 17,
-    "refute-ou-risque-majeur": 40,
+    "absence-de-preuve-efficacite-specifique": 18,
+    "refute-ou-risque-majeur": 51,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -89,6 +89,19 @@
       "nofakemedUrl": "https://nofakemed.fr/acupuncture/"
     },
     {
+      "slug": "amygdaline-vitamine-b17-laetrile",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Amygdaline, « vitamine B17 » (laetrile) et noyaux d'abricot amers",
+      "titleEn": "Amygdalin ('Vitamin B17'), Laetrile, and Bitter Apricot Kernels",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/amygdaline-vitamine-b17-laetrile/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/amygdaline-vitamine-b17-laetrile/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/amygdaline-vitamine-b17-laetrile/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/amygdaline-vitamine-b17-laetrile/index.md",
+      "order": 82,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "apitherapie-apipuncture",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -99,6 +112,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/apitherapie-apipuncture/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/apitherapie-apipuncture/index.md",
       "order": 60,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "argent-colloidal",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Argent colloïdal",
+      "titleEn": "Colloidal Silver",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/argent-colloidal/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/argent-colloidal/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/argent-colloidal/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/argent-colloidal/index.md",
+      "order": 77,
       "nofakemedUrl": null
     },
     {
@@ -167,6 +193,19 @@
       "nofakemedUrl": "https://nofakemed.fr/beljanski/"
     },
     {
+      "slug": "bleu-de-methylene-dmso-peroxyde",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Substances détournées en oncologie et « biohacking » (bleu de méthylène hors AMM, DMSO, peroxyde d'hydrogène)",
+      "titleEn": "Off-Label Substances Promoted for Cancer and Biohacking (Methylene Blue, DMSO, Hydrogen Peroxide)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/bleu-de-methylene-dmso-peroxyde/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/bleu-de-methylene-dmso-peroxyde/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/bleu-de-methylene-dmso-peroxyde/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/bleu-de-methylene-dmso-peroxyde/index.md",
+      "order": 88,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "bol-d-air-jacquier",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -193,6 +232,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "chelation-metaux-lourds-hors-indication",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Chélation des métaux lourds hors indication toxicologique",
+      "titleEn": "Off-Label Heavy Metal Chelation Therapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/chelation-metaux-lourds-hors-indication/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/chelation-metaux-lourds-hors-indication/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/chelation-metaux-lourds-hors-indication/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chelation-metaux-lourds-hors-indication/index.md",
+      "order": 78,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "chiropraxie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "preuves-limitees-ou-contradictoires",
@@ -206,6 +258,19 @@
       "nofakemedUrl": "https://nofakemed.fr/chiropraxie/"
     },
     {
+      "slug": "communication-facilitee-psychophanie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Communication facilitée (psychophanie) et RPM",
+      "titleEn": "Facilitated Communication (Psychophany) and RPM",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/communication-facilitee-psychophanie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/communication-facilitee-psychophanie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/communication-facilitee-psychophanie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/communication-facilitee-psychophanie/index.md",
+      "order": 83,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "communication-non-violente",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -216,6 +281,32 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/communication-non-violente/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/communication-non-violente/index.md",
       "order": 34,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "corossol-remedes-anticancer",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Corossol (graviola) et extraits végétaux allégués anti-cancer",
+      "titleEn": "Soursop (Graviola) and Plant Extracts Claimed to Cure Cancer",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/corossol-remedes-anticancer/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/corossol-remedes-anticancer/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/corossol-remedes-anticancer/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/corossol-remedes-anticancer/index.md",
+      "order": 81,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "cryotherapie-corps-entier",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Cryothérapie corps entier (CCE) à visée thérapeutique",
+      "titleEn": "Therapeutic Whole-Body Cryotherapy (WBC)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/cryotherapie-corps-entier/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/cryotherapie-corps-entier/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/cryotherapie-corps-entier/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/cryotherapie-corps-entier/index.md",
+      "order": 86,
       "nofakemedUrl": null
     },
     {
@@ -622,6 +713,32 @@
       "nofakemedUrl": "https://nofakemed.fr/mesotherapie/"
     },
     {
+      "slug": "methode-naet",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Méthode NAET (élimination « énergétique » des allergies)",
+      "titleEn": "NAET Method ('Energetic' Allergy Elimination)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-naet/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-naet/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-naet/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-naet/index.md",
+      "order": 79,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "methode-niromathe",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Méthode Niromathé",
+      "titleEn": "Niromathé Method",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-niromathe/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-niromathe/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-niromathe/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-niromathe/index.md",
+      "order": 85,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "methode-poyet",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -737,6 +854,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/olfactotherapie/index.md",
       "order": 15,
       "nofakemedUrl": "https://nofakemed.fr/olfactotherapie/"
+    },
+    {
+      "slug": "oligoscan-mesures-tissulaires",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Oligoscan et bilans spectrophotométriques tissulaires non validés",
+      "titleEn": "Oligoscan and Unvalidated Tissue Spectrophotometry Tests",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/oligoscan-mesures-tissulaires/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/oligoscan-mesures-tissulaires/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/oligoscan-mesures-tissulaires/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/oligoscan-mesures-tissulaires/index.md",
+      "order": 84,
+      "nofakemedUrl": null
     },
     {
       "slug": "osteopathie",
@@ -882,6 +1012,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "regimes-sans-gluten-caseine-seignalet",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Régimes restrictifs sans indication médicale (SGSC, Seignalet, cétogène anticancéreux)",
+      "titleEn": "Restrictive Diets Without Medical Indication (GFCF, Seignalet, Anticancer Ketogenic)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/regimes-sans-gluten-caseine-seignalet/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/regimes-sans-gluten-caseine-seignalet/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/regimes-sans-gluten-caseine-seignalet/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/regimes-sans-gluten-caseine-seignalet/index.md",
+      "order": 80,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "reiki",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -970,6 +1113,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/technique-neuro-cutanee-tnc/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/technique-neuro-cutanee-tnc/index.md",
       "order": 70,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "tests-intolerance-alimentaire-igg",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Tests d'intolérance alimentaire aux IgG et bilans biologiques non validés",
+      "titleEn": "IgG Food Intolerance Tests and Unvalidated Lab Panels",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/tests-intolerance-alimentaire-igg/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/tests-intolerance-alimentaire-igg/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/tests-intolerance-alimentaire-igg/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/tests-intolerance-alimentaire-igg/index.md",
+      "order": 87,
       "nofakemedUrl": null
     },
     {
