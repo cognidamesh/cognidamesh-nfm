@@ -2,7 +2,9 @@ pmid	doi	types	notice_for	study
 480560	10.1001/jama.1979.03300130029014	Journal Article	-	-
 1353653	10.3727/036012992816357819	Case Reports, Journal Article	-	-
 1433763	10.1001/jama.1992.03490220068030	Journal Article, Research Support, U.S. Gov't, P.H.S., Review	-	-
+1471377		Journal Article, Review	-	-
 1960840		Journal Article, Review	-	-
+2107862		Biography, Historical Article, Letter	-	-
 2381026	10.3109/15563659008993479	Case Reports, Journal Article	-	-
 2455869	10.1038/334287a0	News	-	-
 3147081	10.1136/bmj.297.6663.1578	Journal Article	-	-
@@ -13,6 +15,7 @@ pmid	doi	types	notice_for	study
 6363735	10.1001/jama.1984.03340320027021	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 6686049		English Abstract, Journal Article	-	-
 6759107	10.1289/ehp.824613	Journal Article, Review	-	-
+6799165		Journal Article	-	-
 6961033	10.1289/ehp.824657	Journal Article	-	-
 7033783	10.1056/nejm198201283060403	Clinical Trial, Journal Article, Research Support, U.S. Gov't, P.H.S.	-	-
 8094166	10.1016/0140-6736(93)92984-2	Case Reports, Journal Article	-	-
@@ -28,8 +31,11 @@ pmid	doi	types	notice_for	study
 9870976	10.1523/jneurosci.19-01-00484.1999	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 9873751	10.1046/j.1365-2516.1998.440335.x	Journal Article	-	-
 10213874	10.1159/000021201	Journal Article, Systematic Review	-	-
+10390006	10.1038/sj.bjc.6690349	Clinical Trial, Journal Article, Randomized Controlled Trial	-	-
 10436305	10.1159/000012770	Journal Article	-	-
 10440304	10.1016/s0140-6736(98)10166-6	Journal Article	-	-
+10513100		Case Reports, Journal Article	-	-
+10513101		Journal Article	-	-
 10545565	10.1542/peds.104.5.1149	Journal Article	-	-
 10631279	10.1056/nejm200001133420206	Journal Article	-	-
 10636425	10.1001/archopht.118.1.120	Journal Article	-	-
@@ -46,6 +52,7 @@ pmid	doi	types	notice_for	study
 11372012	10.1056/nejm200105243442106	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 11474820	10.1016/s0887-6185(01)00069-x	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 11498597	10.1126/science.1060937	Clinical Trial, Controlled Clinical Trial, Journal Article, Research Support, Non-U.S. Gov't	-	-
+11639143		Biography, Historical Article, Journal Article	-	-
 11686988	10.1002/14651858.cd001360	Journal Article, Systematic Review	-	-
 11799301	10.1159/000057250	Evaluation Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 11872516	10.1192/bjp.180.3.234	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
@@ -56,6 +63,7 @@ pmid	doi	types	notice_for	study
 11971108	10.1212/wnl.58.8.1302	Case Reports, Journal Article	-	-
 12040197	10.1126/science.1071148	Comparative Study, Evaluation Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 12110735	10.1056/nejmoa013259	Clinical Trial, Journal Article, Randomized Controlled Trial, Research Support, U.S. Gov't, Non-P.H.S.	-	-
+12233795		Case Reports, Journal Article	-	-
 12421889	10.1056/nejmoa021134	Journal Article, Research Support, Non-U.S. Gov't, Research Support, U.S. Gov't, P.H.S.	-	-
 12424165	10.1136/bmj.325.7372.1066	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 12509397	10.1093/jnci/95.1.19	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
@@ -84,6 +92,7 @@ pmid	doi	types	notice_for	study
 15604181	10.1136/bmj.329.7480.1450	Clinical Trial, Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 15608019	10.1136/jnnp.2004.038521	Case Reports, Letter	-	-
 15632984	10.1100/tsw.2004.132	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+15651053	10.1002/pon.889	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 15702221	10.1100/tsw.2005.16	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 15748553		Case Reports, Journal Article, Review	-	-
 15784787	10.1097/01.psy.0000155664.13300.64	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
@@ -95,6 +104,7 @@ pmid	doi	types	notice_for	study
 16235338	10.1002/14651858.cd003728.pub2	Journal Article, Systematic Review	-	-
 16257245	10.1016/j.ejpn.2005.08.001	Journal Article, Randomized Controlled Trial	-	-
 16292234	10.1016/s0003-4509(05)82310-7	English Abstract, Journal Article, Review	-	-
+16322805	10.1093/ecam/neh137	Journal Article	-	-
 16329564		Case Reports, Journal Article	-	-
 16338193	10.1016/j.ctim.2005.05.003	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 16369232		Journal Article, Review	-	-
@@ -103,6 +113,7 @@ pmid	doi	types	notice_for	study
 16449365	10.1093/rheumatology/kel018	Journal Article, Meta-Analysis, Systematic Review	-	-
 16511441		Case Reports, Journal Article	-	-
 16582548	10.1159/000090134	English Abstract, Journal Article, Randomized Controlled Trial	-	-
+16600251	10.1016/j.atherosclerosis.2006.02.042	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 17054208	10.1002/14651858.cd004515.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 17054228	10.1002/14651858.cd004989.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 17108175	10.1523/jneurosci.2947-06.2006	Journal Article, Research Support, Non-U.S. Gov't	-	-
@@ -135,6 +146,7 @@ pmid	doi	types	notice_for	study
 18425890	10.1002/14651858.cd003498.pub3	Journal Article, Systematic Review	-	-
 18489614	10.1111/j.1398-9995.2008.01705.x	Journal Article	-	-
 18547426	10.1186/1471-2474-9-85	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+18713809	10.1136/bmj.a884	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	ATEAM
 18723456	10.7556/jaoa.2008.108.8.379	Comparative Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 18728265	10.1001/jama.300.8.915	Comparative Study, Journal Article, Research Support, N.I.H., Extramural	-	-
 18789135	10.1186/1745-6215-9-53	Journal Article	-	-
@@ -144,6 +156,7 @@ pmid	doi	types	notice_for	study
 18843720	10.1002/14651858.cd006535.pub2	Journal Article, Meta-Analysis, Systematic Review	-	-
 18949650	10.1080/15563650701261488	Case Reports, Journal Article	-	-
 18991519	10.1089/acm.2008.0068	Journal Article, Randomized Controlled Trial, Research Support, N.I.H., Extramural	-	-
+19138024		Journal Article, Review	-	-
 19160216	10.1002/14651858.cd003120.pub3	Journal Article, Meta-Analysis, Systematic Review	-	-
 19174438	10.1136/bmj.a3115	Journal Article, Meta-Analysis, Systematic Review	-	-
 19235739	10.1002/lary.20101	Comparative Study, Controlled Clinical Trial, Journal Article	-	-
@@ -166,6 +179,7 @@ pmid	doi	types	notice_for	study
 19814609	10.1086/606050	Journal Article	-	-
 19825891	10.1177/1352458509345916	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 19856109	10.1007/s12529-009-9062-4	Journal Article, Systematic Review	-	-
+19890755	10.1080/02652030903207235	Journal Article	-	-
 19922247	10.1089/acm.2009.0036	Journal Article, Systematic Review	-	-
 19948568	10.1542/peds.2009-0958	Comparative Study, Journal Article, Randomized Controlled Trial, Research Support, N.I.H., Extramural	-	-
 19958263	10.3109/13814780903260756	Case Reports, Journal Article	-	-
@@ -179,6 +193,7 @@ pmid	doi	types	notice_for	study
 20097115	10.1016/j.math.2009.12.006	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 20120164		English Abstract, Journal Article, Review	-	-
 20137807	10.1016/s0140-6736(10)60175-4	Retraction Notice	9500320	-
+20146038	10.1007/s12160-009-9154-z	Journal Article	-	-
 20161749	10.1371/journal.pone.0009119	Journal Article, Meta-Analysis, Research Support, N.I.H., Extramural, Systematic Review	-	-
 20186581	10.1007/s12160-010-9157-9	Journal Article	-	-
 20202833	10.1016/j.biortech.2010.01.144	Journal Article, Research Support, Non-U.S. Gov't	-	-
@@ -224,6 +239,7 @@ pmid	doi	types	notice_for	study
 22364962	10.3310/hta16080	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 22374932	10.1136/bmj.e846	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 22379607	10.4168/aair.2012.4.2.107	Journal Article	-	-
+22407551	10.1002/micr.20971	Journal Article, Systematic Review	-	-
 22419320	10.1002/14651858.cd007176.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 22420923	10.1186/1757-1146-5-7	Journal Article	-	-
 22430658		Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
@@ -233,9 +249,12 @@ pmid	doi	types	notice_for	study
 22696372	10.1002/14651858.cd007731.pub2	Journal Article, Meta-Analysis, Systematic Review	-	-
 22707465	10.1136/bcr.10.2009.2350	Case Reports, Journal Article	-	-
 22808128	10.1371/journal.pone.0040259	Journal Article	-	-
+22822609		Biography, Historical Article, Journal Article	-	-
 22835332	10.1186/1710-1492-8-12	Journal Article	-	-
 22925538	10.1016/j.arcped.2012.07.003	English Abstract, Journal Article	-	-
+22928101	10.1155/2012/839792	Journal Article	-	-
 22936057	10.3233/jrs-2012-0568	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+22972048	10.1002/14651858.cd000995.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 22972087	10.1002/14651858.cd005472.pub3	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 22972127	10.1002/14651858.cd008880.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 23087664	10.3389/fpsyg.2012.00429	Journal Article	-	-
@@ -252,6 +271,7 @@ pmid	doi	types	notice_for	study
 23532240	10.1001/jama.2013.2107	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, N.I.H., Extramural	-	-
 23630244	10.1503/cmaj.120567	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 23648853	10.4014/jmb.1212.12004	Journal Article	-	-
+23662117	10.1155/2013/213407	Journal Article	-	-
 23674070	10.3892/or.2013.2461	Journal Article, Research Support, Non-U.S. Gov't	-	-
 23709076	10.1213/ane.0b013e31828f2d5e	Editorial, Comment	-	-
 23717027	10.5021/ad.2013.25.2.255	Journal Article	-	-
@@ -310,6 +330,7 @@ pmid	doi	types	notice_for	study
 25105076	10.7453/gahmj.2014.025	Case Reports, Journal Article	-	-
 25127667	10.1016/j.pec.2014.07.026	Journal Article, Systematic Review	-	-
 25150944	10.1016/j.molmed.2014.06.007	Journal Article	-	-
+25209591	10.1177/1534735414549624	Case Reports, Journal Article, Research Support, Non-U.S. Gov't	-	-
 25225530	10.12669/pjms.305.5434	Journal Article	-	-
 25264190	10.1111/famp.12102	Journal Article, Randomized Controlled Trial	-	heidelberg-fcs-rct
 25315391	10.1038/nrn3817	Journal Article, Review	-	-
@@ -324,6 +345,7 @@ pmid	doi	types	notice_for	study
 25569652	10.1097/md.0000000000000352	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 25603749	10.1016/j.jbmt.2014.06.001	Journal Article, Systematic Review	-	-
 25613051	10.1177/0897190014568389	Case Reports, Journal Article	-	-
+25699005	10.3389/fpsyg.2015.00093	Journal Article	-	-
 25739466	10.3310/hta19180	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 25742878	10.1002/14651858.cd005083.pub4	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 25835541	10.1002/14651858.cd006833.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
@@ -335,8 +357,10 @@ pmid	doi	types	notice_for	study
 25892369	10.1002/14651858.cd006821.pub3	Journal Article, Meta-Analysis, Systematic Review	-	-
 25907157	10.1016/s0140-6736(14)62222-4	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 25918920	10.1002/14651858.cd005476.pub4	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+25926804	10.3389/fpsyg.2015.00423	Published Erratum	25699005	-
 25941303	10.1542/peds.2015-0658	Journal Article, Research Support, U.S. Gov't, P.H.S., Systematic Review	-	-
 25941312	10.1542/peds.2015-0660	Journal Article, Research Support, U.S. Gov't, P.H.S., Systematic Review	-	-
+25949266	10.1155/2015/752160	Journal Article, Review	-	-
 25996493	10.1371/journal.pone.0126971	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 25999227	10.1016/j.idc.2015.02.006	Journal Article, Research Support, N.I.H., Extramural, Review	-	-
 26068956	10.1002/14651858.cd010390.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
@@ -366,6 +390,7 @@ pmid	doi	types	notice_for	study
 26934199	10.1111/jocs.12705	Case Reports, Journal Article	-	-
 26985838	10.5694/mja15.01239	Journal Article	-	-
 26996955	10.1016/j.rehab.2016.01.010	Journal Article, Systematic Review	-	-
+27021597	10.1002/14651858.cd007371.pub3	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 27045603	10.1002/14651858.cd007731.pub3	Journal Article, Meta-Analysis, Systematic Review	-	-
 27058355	10.1371/journal.pone.0153220	Journal Article	-	-
 27064986	10.1080/19338244.2016.1175413	Journal Article, Meta-Analysis, Systematic Review	-	-
@@ -395,6 +420,7 @@ pmid	doi	types	notice_for	study
 27726123	10.1002/14651858.cd012371	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 27737490	10.1002/14651858.cd010922.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 27777353	10.1161/str.0000000000000112	Journal Article, Published Erratum	25104849	-
+27790190	10.3389/fmicb.2016.01569	Journal Article, Review	-	-
 27793431	10.1016/s0140-6736(16)31229-6	Comment, Journal Article	-	PACT
 27889444	10.1016/j.explore.2016.10.001	Journal Article, Meta-Analysis, Systematic Review	-	-
 27896293	10.1177/2325967116671703	Journal Article	-	-
@@ -421,11 +447,13 @@ pmid	doi	types	notice_for	study
 28541091	10.1176/appi.ajp.2017.17010057	Comparative Study, Journal Article, Meta-Analysis, Review	-	-
 28542181	10.1371/journal.pone.0176239	Journal Article	-	-
 28562287	10.1542/peds.2017-0347	Journal Article, Systematic Review	-	-
+28585761	10.1002/jts.22189	Journal Article, Randomized Controlled Trial	-	-
 28611366	10.1038/s41598-017-03272-0	Journal Article, Systematic Review	-	-
 28630973	10.7326/m17-0046	Journal Article	-	-
 28631003	10.7326/m16-2579	Journal Article, Randomized Controlled Trial	-	-
 28641327	10.28920/dhm47.2.131-132	Journal Article, Published Erratum	28357821	-
 28677317	10.1111/imj.13478	Case Reports, Journal Article	-	-
+28680540	10.1080/20008198.2017.1331108	Journal Article	-	-
 28681500	10.1002/14651858.cd003766.pub6	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 28708766	10.1097/j.pain.0000000000001012	Journal Article, Randomized Controlled Trial	-	-
 28736853	10.1111/jgs.15008	Journal Article, Systematic Review	-	-
@@ -457,6 +485,7 @@ pmid	doi	types	notice_for	study
 29134498	10.1007/s13181-017-0637-1	Case Reports, Journal Article	-	-
 29144545	10.1002/14651858.cd004517.pub3	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 29198932	10.1016/j.jpain.2017.11.005	Journal Article, Meta-Analysis, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't, Review	-	-
+29211741	10.1371/journal.pone.0178918	Journal Article, Randomized Controlled Trial	-	ATLAS
 29220482	10.1093/brain/awx330	Letter, Research Support, Non-U.S. Gov't	-	-
 29272167	10.1146/annurev-publhealth-040617-013638	Journal Article	-	-
 29305045	10.1016/j.surge.2017.12.002	Journal Article	-	-
@@ -520,9 +549,11 @@ pmid	doi	types	notice_for	study
 30853936	10.3389/fneur.2019.00137	Case Reports, Journal Article	-	-
 30867144	10.1136/bmj.l689	Journal Article, Meta-Analysis, Systematic Review	-	-
 30883666	10.1002/14651858.cd012449.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+30883670	10.1002/14651858.cd011269.pub3	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 30894815	10.3389/fphar.2019.00167	Journal Article, Review	-	-
 30921214	10.1097/md.0000000000014992	Journal Article, Systematic Review	-	-
 30938835	10.1002/14651858.cd003498.pub4	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
+30941186	10.1155/2019/1697804	Journal Article, Review	-	-
 30955106	10.1007/s11912-019-0786-2	Journal Article, Meta-Analysis, Systematic Review	-	-
 30978236	10.1371/journal.pone.0215608	Retraction Notice	25881019	-
 30986133	10.1146/annurev-virology-092818-015515	Journal Article, Research Support, U.S. Gov't, P.H.S., Review	-	-
@@ -533,9 +564,11 @@ pmid	doi	types	notice_for	study
 31031095	10.1016/j.explore.2019.04.001	Journal Article, Review	-	-
 31066083	10.1111/cod.13306	Journal Article	-	-
 31103124	10.1016/j.jbmt.2018.02.005	Journal Article, Randomized Controlled Trial	-	-
+31108372	10.1016/j.jpsychires.2019.05.013	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 31120831	10.5014/ajot.2019.030015	Journal Article, Systematic Review	-	-
 31161980	10.2174/1570159x17666190603171901	Journal Article, Review	-	-
 31198991	10.1002/14651858.cd001008.pub3	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+31212908	10.3390/molecules24122251	Journal Article	-	-
 31237917	10.1371/journal.pone.0218940	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 31277614	10.1186/s12906-019-2574-9	Journal Article	-	-
 31286228	10.1007/s00520-019-04890-2	Journal Article, Systematic Review	-	-
@@ -557,6 +590,7 @@ pmid	doi	types	notice_for	study
 31742659	10.1111/bph.14936	Journal Article, Review	-	-
 31744942	10.4103/0028-3886.271263	Journal Article, Review	-	-
 31755906	10.1001/jamapsychiatry.2019.4160	Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, N.I.H., Extramural	-	-
+31763689	10.1002/14651858.cd013243.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 31763860	10.1037/bul0000215	Journal Article, Meta-Analysis, Research Support, N.I.H., Extramural, Systematic Review	-	-
 31772720	10.4254/wjh.v11.i11.735	Case Reports, Journal Article	-	-
 31787069	10.1186/s12199-019-0822-8	Journal Article, Systematic Review	-	-
@@ -564,12 +598,15 @@ pmid	doi	types	notice_for	study
 31843864	10.1542/peds.2019-3447	Journal Article, Review	-	-
 31859183	10.1016/s2468-1253(19)30324-3	Journal Article, Network Meta-Analysis, Systematic Review	-	-
 31859994	10.4067/s0034-98872019000700935	Case Reports, Journal Article	-	-
+31931887	10.1186/s40359-019-0369-x	Journal Article, Randomized Controlled Trial	-	-
 31981834	10.1016/j.rehab.2019.12.008	Journal Article, Systematic Review	-	-
 31991029	10.1111/liv.14393	Journal Article, Research Support, N.I.H., Extramural, Research Support, N.I.H., Intramural	-	-
 31996841	10.1038/s41433-020-0784-5	Editorial	-	-
 32023375	10.1056/nejmra1907805	Journal Article, Review	-	-
+32028997	10.1186/s40359-020-0382-0	Published Erratum	31931887	-
 32043428	10.1080/16506073.2019.1703801	Journal Article, Meta-Analysis, Systematic Review	-	-
 32051244	10.1212/wnl.0000000000009033	Journal Article, Practice Guideline, Research Support, Non-U.S. Gov't	-	-
+32064377	10.1021/acsomega.9b03084	Journal Article	-	-
 32113613	10.1016/j.explore.2020.01.001	Journal Article, Published Erratum	31031095	-
 32147050	10.1016/j.ctim.2019.102288	Journal Article, Systematic Review	-	-
 32176800	10.1093/brain/awaa009	Consensus Statement, Journal Article, Research Support, Non-U.S. Gov't	-	-
@@ -586,6 +623,7 @@ pmid	doi	types	notice_for	study
 32478963	10.1111/bcp.14404	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 32479559	10.1371/journal.pone.0233982	Journal Article, Randomized Controlled Trial	-	-
 32507429	10.1016/j.ctim.2020.102412	Journal Article, Systematic Review	-	-
+32537302	10.1097/gox.0000000000002555	Journal Article	-	-
 32542749	10.1111/ecc.13277	Journal Article, Meta-Analysis, Systematic Review	-	-
 32545615	10.3390/brainsci10060368	Journal Article, Review	-	-
 32625656	10.2903/j.efsa.2018.5086	Journal Article	-	-
@@ -601,9 +639,12 @@ pmid	doi	types	notice_for	study
 32750262	10.1177/1745691620924057	Letter, Published Erratum	29016274	-
 32813272	10.1002/14651858.cd003150.pub3	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 32820538	10.1111/acps.13225	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+32851775	10.1111/aphw.12216	Journal Article, Research Support, Non-U.S. Gov't	-	-
 32899046	10.1097/md.0000000000021998	Journal Article, Systematic Review	-	-
 32948394	10.1016/j.ajem.2020.09.003	Case Reports, Journal Article	-	-
 32995644	10.1016/j.heliyon.2020.e04991	Journal Article	-	-
+33029330	10.1080/20008198.2020.1795361	Journal Article	-	-
+33029333	10.1080/20008198.2020.1797306	Journal Article	-	-
 33035356	10.1111/acps.13242	Journal Article, Systematic Review, Network Meta-Analysis	-	-
 33052607	10.1002/14651858.cd006237.pub4	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 33054785	10.1186/s12906-020-03099-9	Journal Article, Review	-	-
@@ -618,6 +659,7 @@ pmid	doi	types	notice_for	study
 33332604	10.1002/jclp.23097	Journal Article, Systematic Review	-	-
 33339042	10.1093/advances/nmaa159	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 33346789	10.1001/jamaneurol.2020.4607	Clinical Trial, Phase III, Journal Article, Multicenter Study, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
+33412954	10.1177/1534735420977697	Case Reports, Journal Article, Research Support, Non-U.S. Gov't	-	innsbruck-jsj-single-case
 33428616	10.1371/journal.pmed.1003481	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 33437653	10.1016/j.toxrep.2020.12.021	Journal Article	-	-
 33494972	10.1016/j.jfo.2020.07.012	Letter	-	-
@@ -658,10 +700,12 @@ pmid	doi	types	notice_for	study
 34074221	10.1080/10503307.2021.1933646	Journal Article, Research Support, N.I.H., Extramural	-	-
 34083124	10.1016/j.ctcp.2021.101423	Published Erratum	29551623	-
 34085287	10.1002/14651858.cd007535.pub4	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
+34149467	10.3389/fpsyt.2021.592379	Case Reports, Journal Article	-	innsbruck-jsj-single-case
 34201546	10.3390/ijms22136717	Journal Article, Review	-	-
 34205729	10.3390/ph14060595	Journal Article, Review	-	-
 34231203	10.1002/14651858.cd013321.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34244531	10.1038/s41598-021-93255-z	Journal Article, Research Support, Non-U.S. Gov't	-	-
+34290845	10.1080/20008198.2021.1929023	Journal Article, Scoping Review	-	-
 34350544	10.1007/s11065-021-09519-y	Journal Article, Meta-Analysis, Systematic Review, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't	-	-
 34365646	10.1002/14651858.cd012720.pub2	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34402421	10.1017/s2045796021000378	Journal Article, Observational Study	-	-
@@ -670,12 +714,14 @@ pmid	doi	types	notice_for	study
 34436223	10.3390/medicines8080044	Journal Article, Review	-	-
 34444188	10.3390/ijerph18168440	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34447502	10.4103/ijpvm.ijpvm_94_20	Journal Article	-	-
+34453750	10.1111/dmcn.15042	Comparative Study, Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34460317	10.1146/annurev-pharmtox-052120-104536	Journal Article, Research Support, Non-U.S. Gov't	-	-
 34489268	10.1136/bmjopen-2020-045961	Journal Article, Meta-Analysis, Systematic Review	-	-
 34507243	10.1016/j.ctcp.2021.101477	Journal Article, Meta-Analysis, Systematic Review	-	-
 34510916	10.1177/13623613211045029	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34531021	10.1016/j.jacc.2021.07.022	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 34538747	10.1016/j.jphys.2021.09.004	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review, Network Meta-Analysis	-	-
+34545984	10.1002/pon.5821	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 34580864	10.1002/14651858.cd009790.pub2	Journal Article, Meta-Analysis, Systematic Review	-	-
 34599050	10.1136/ebmental-2021-300346	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review, Network Meta-Analysis	-	-
 34607165	10.1016/j.humov.2021.102879	Journal Article	-	-
@@ -698,6 +744,7 @@ pmid	doi	types	notice_for	study
 35080522	10.1097/nmd.0000000000001439	Comment, Journal Article	-	-
 35147693	10.1001/jamanetworkopen.2022.1277	Journal Article, Published Erratum	35040967	-
 35156431	10.1177/00258172211059919	Journal Article, Review	-	-
+35162166	10.3390/ijerph19031142	Journal Article	-	-
 35167847	10.1016/j.neubiorev.2022.104576	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
 35170724	10.1093/ajcn/nqac046	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 35174010	10.1177/2167702621996340	Journal Article	-	-
@@ -706,13 +753,16 @@ pmid	doi	types	notice_for	study
 35229619	10.1161/jaha.121.024648	Journal Article, Meta-Analysis, Research Support, N.I.H., Extramural, Systematic Review	-	-
 35283802	10.3389/fphys.2022.840623	Journal Article, Review	-	-
 35292534	10.1136/bmjebm-2021-111846	Meta-Analysis, Journal Article	-	-
+35308204	10.3389/fphar.2022.807807	Journal Article, Review	-	-
 35337282	10.1186/s12884-022-04474-9	Journal Article, Meta-Analysis, Systematic Review	-	-
 35384004	10.1111/bcp.15345	Journal Article, Systematic Review	-	-
+35403450	10.1177/13623613221085338	Journal Article, Systematic Review	-	-
 35404185	10.1080/15563650.2022.2059496	Journal Article, Observational Study	-	-
 35414546	10.1136/bmjopen-2021-053468	Journal Article, Review	-	-
 35420700	10.1002/14651858.cd013696.pub2	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 35507577	10.1371/journal.pone.0268016	Journal Article	-	-
 35515815	10.1016/j.toxrep.2022.04.005	Journal Article, Review	-	-
+35522196	10.1177/07067437221097903	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 35565694	10.3390/nu14091725	Journal Article	-	-
 35594344	10.1126/sciadv.abk3316	Journal Article	-	-
 35623448	10.1016/j.neubiorev.2022.104711	Journal Article, Meta-Analysis, Systematic Review	-	-
@@ -732,6 +782,7 @@ pmid	doi	types	notice_for	study
 35820989	10.1136/ebmental-2022-300464	Journal Article	-	-
 35820992	10.1136/ebmental-2021-300396	Journal Article	-	-
 35820993	10.1136/ebmental-2022-300439	Journal Article	-	-
+35837276	10.3389/fphar.2022.891273	Journal Article, Review	-	-
 35846598	10.3389/fpsyg.2022.863091	Journal Article	-	-
 35848010	10.3233/bmr-210242	Journal Article, Systematic Review	-	-
 35853683	10.1136/bmjebm-2021-111861	Meta-Analysis, Journal Article	-	-
@@ -747,15 +798,18 @@ pmid	doi	types	notice_for	study
 36122322	10.1200/jco.22.01357	Journal Article, Practice Guideline, Research Support, Non-U.S. Gov't	-	-
 36138381	10.1186/s12885-022-10089-2	Journal Article, Randomized Controlled Trial	-	-
 36139697	10.3390/cancers14184539	Journal Article, Review	-	-
+36139958	10.3390/antibiotics11091180	Case Reports, Journal Article	-	-
 36166091	10.1007/s00432-022-04362-x	Journal Article, Systematic Review	-	-
 36170115	10.1089/jicm.2021.0322	Journal Article	-	-
 36183232		Journal Article	-	-
+36187850	10.4103/jcd.jcd_381_21	Journal Article	-	-
 36200569	10.1093/ajcn/nqac226	Journal Article, Published Erratum	35170724	-
 36215061	10.1001/jamaneurol.2022.3185	Randomized Controlled Trial, Journal Article, Research Support, Non-U.S. Gov't, Equivalence Trial	-	-
 36216002	10.1016/s0140-6736(22)01891-8	Published Erratum	36049498	-
 36305079	10.1177/02692155221136108	Meta-Analysis, Systematic Review, Journal Article	-	-
 36334724	10.1016/j.ajogmf.2022.100793	Randomized Controlled Trial, Journal Article, Research Support, Non-U.S. Gov't	-	-
 36350591	10.1001/jamapsychiatry.2022.3679	Randomized Controlled Trial, Journal Article, Research Support, Non-U.S. Gov't, Research Support, N.I.H., Extramural, Equivalence Trial	-	-
+36360614	10.3390/ijerph192113734	Journal Article, Meta-Analysis, Systematic Review	-	-
 36428080	10.1016/j.apnu.2022.07.004	Journal Article, Research Support, Non-U.S. Gov't	-	-
 36434907	10.1016/j.ctcp.2022.101708	Meta-Analysis, Systematic Review, Journal Article	-	-
 36438064	10.3389/fmed.2022.1037749	Journal Article, Review	-	-
@@ -771,10 +825,13 @@ pmid	doi	types	notice_for	study
 36598288	10.1111/birt.12702	Journal Article, Research Support, Non-U.S. Gov't, Scoping Review	-	-
 36622745	10.1002/14651858.cd013085.pub3	Journal Article, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 36624160	10.1038/s41598-022-27247-y	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't	-	-
+36628983	10.1002/14651858.cd008729.pub3	Journal Article, Systematic Review	-	-
 36640411	10.1002/wps.21069	Journal Article	-	-
 36653226	10.1016/j.annder.2022.11.006	Journal Article	-	-
 36749275	10.1097/md.0000000000032661	Meta-Analysis, Systematic Review, Journal Article	-	-
 36763032		Journal Article	-	-
+36767996	10.3390/ijerph20032630	Journal Article, Meta-Analysis, Systematic Review	-	-
+36818085	10.3389/fpsyg.2023.1097068	Journal Article	-	-
 36831799	10.3390/brainsci13020256	Journal Article, Scoping Review	-	-
 36864583	10.1111/inm.13131	Journal Article, Meta-Analysis, Systematic Review	-	-
 36927611	10.1515/jom-2022-0156	Journal Article	-	-
@@ -828,6 +885,7 @@ pmid	doi	types	notice_for	study
 37839892	10.3310/wbbw2302	Randomized Controlled Trial, Multicenter Study, Journal Article, Research Support, Non-U.S. Gov't	-	-
 37845341	10.1038/s41598-023-44902-0	Journal Article, Randomized Controlled Trial	-	-
 37863344	10.1016/j.jpain.2023.10.009	Journal Article	-	-
+37865080	10.1016/j.cpr.2023.102353	Journal Article, Meta-Analysis, Systematic Review	-	-
 37867573	10.1038/s44220-023-00081-5	Journal Article	-	-
 37885515	10.7759/cureus.45953	Case Reports, Journal Article	-	-
 37923236	10.1016/j.neubiorev.2023.105453	Journal Article, Research Support, Non-U.S. Gov't, Review	-	-
@@ -847,12 +905,14 @@ pmid	doi	types	notice_for	study
 38195176	10.1136/bmjopen-2022-067526corr1	Journal Article, Published Erratum	37142321	-
 38200035	10.1038/s41598-023-51107-y	Meta-Analysis, Systematic Review, Journal Article	-	-
 38212747	10.1186/s12906-023-04220-4	Systematic Review, Journal Article	-	-
+38232905	10.1016/j.ctim.2024.103023	Journal Article, Meta-Analysis, Systematic Review	-	-
 38268815	10.3389/fpsyg.2023.1330238	Systematic Review, Journal Article	-	-
 38290198	10.1016/j.physio.2023.12.002	Journal Article, Meta-Analysis, Systematic Review	-	-
 38306939	10.1016/j.jss.2023.12.025	Journal Article	-	-
 38350852	10.1186/s12874-024-02152-2	Journal Article, Review	-	-
 38358047	10.1002/14651858.cd013358.pub2	Systematic Review, Journal Article	-	-
 38391567	10.3390/antibiotics13020181	Journal Article	-	-
+38433210	10.1186/s13052-024-01613-0	Comparative Study, Journal Article, Meta-Analysis, Systematic Review	-	-
 38448956	10.1186/s12913-024-10753-2	Journal Article, Scoping Review	-	-
 38464621	10.3389/fpsyg.2024.1308687	Comment, Journal Article	-	-
 38475855	10.1186/s40001-024-01725-7	Published Erratum	37770960	-
@@ -889,6 +949,7 @@ pmid	doi	types	notice_for	study
 39264631	10.1001/jamanetworkopen.2024.28709	Journal Article, Systematic Review, Meta-Analysis	-	-
 39270308	10.1002/npr2.12482	Journal Article, Randomized Controlled Trial, Retracted Publication	-	-
 39303938	10.1016/j.jbspin.2024.105778	Journal Article, Multicenter Study	-	-
+39351007	10.3389/fmed.2024.1417041	Journal Article, Systematic Review	-	-
 39358154	10.1016/j.diii.2024.09.009	Journal Article, Randomized Controlled Trial, Comparative Study, Equivalence Trial	-	-
 39411571	10.30476/ijcbnm.2024.101509.2432	Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't	-	-
 39428885	10.1098/rstb.2023.0097	Journal Article, Randomized Controlled Trial	-	-
@@ -919,6 +980,7 @@ pmid	doi	types	notice_for	study
 40226503	10.2903/j.efsa.2025.9364	Journal Article	-	-
 40235753	10.21037/qims-24-1102	Journal Article	-	-
 40284223	10.3390/nu17081359	Journal Article, Review	-	-
+40284753	10.3390/microorganisms13040918	Journal Article	-	-
 40295986	10.1186/s12906-025-04891-1	Journal Article, Systematic Review, Meta-Analysis	-	-
 40301160	10.1007/s00406-025-02000-4	Journal Article, Meta-Analysis, Systematic Review	-	-
 40319911	10.1016/j.joms.2025.04.006	Journal Article, Randomized Controlled Trial	-	-
@@ -931,11 +993,13 @@ pmid	doi	types	notice_for	study
 40450658	10.1056/nejmoa2502760	Journal Article, Randomized Controlled Trial, Clinical Trial, Phase III, Multicenter Study	-	-
 40487907	10.22037/aaemj.v13i1.2534	Journal Article	-	-
 40502907	10.7759/cureus.83963	Case Reports, Journal Article	-	-
+40507494	10.3390/jcm14113731	Journal Article, Review	-	-
 40527595	10.3121/cmr.2025.1954	Journal Article, Case Reports	-	-
 40530582	10.1002/14651858.cd015269	Journal Article	-	-
 40617928	10.1038/s41598-025-09415-y	Journal Article, Systematic Review, Meta-Analysis	-	-
 40622698	10.1001/jamainternmed.2025.2366	Journal Article, Randomized Controlled Trial, Research Support, U.S. Gov't, P.H.S.	-	-
 40624553	10.1186/s13020-025-01156-4	Journal Article, Review	-	-
+40629637	10.1097/md.0000000000043107	Journal Article, Network Meta-Analysis, Systematic Review	-	-
 40756563	10.3389/fnut.2025.1535921	Journal Article, Systematic Review	-	-
 40788640	10.1001/jamainternmed.2025.4537	Journal Article, Published Erratum	40622698	-
 40817381	10.1038/s41598-025-14895-z	Journal Article, Systematic Review, Meta-Analysis	-	-
@@ -960,6 +1024,7 @@ pmid	doi	types	notice_for	study
 41324442	10.5014/ajot.2025.051130	Journal Article, Systematic Review	-	-
 41332309	10.1080/17437199.2025.2590491	Journal Article, Systematic Review, Meta-Analysis, Research Support, Non-U.S. Gov't	-	-
 41394341	10.2903/j.efsa.2025.9780	Journal Article	-	-
+41428713	10.1371/journal.pone.0336956	Clinical Trial Protocol, Journal Article, Research Support, Non-U.S. Gov't	-	-
 41444695	10.1186/s40359-025-03644-6	Journal Article, Comparative Study	-	-
 41494147	10.1002/14651858.cd008112.pub3	Journal Article, Systematic Review, Meta-Analysis	-	-
 41533694	10.1371/journal.pone.0338905	Journal Article	-	-
@@ -976,6 +1041,7 @@ pmid	doi	types	notice_for	study
 41758299	10.1007/s10484-026-09774-w	Journal Article, Randomized Controlled Trial	-	-
 41768017	10.36131/cnfioritieditore20260110	Journal Article	-	-
 41788629	10.3389/fmolb.2026.1768402	Journal Article	-	-
+41806670	10.1016/j.cpr.2026.102725	Journal Article, Meta-Analysis, Research Support, Non-U.S. Gov't, Systematic Review	-	-
 41815324	10.7759/cureus.105000	Journal Article, Review	-	-
 41852192	10.1002/pon.70425	Journal Article, Systematic Review, Meta-Analysis	-	-
 41935430	10.1016/j.ridd.2026.105269	Journal Article, Systematic Review, Meta-Analysis	-	-
@@ -1018,3 +1084,4 @@ pmid	doi	types	notice_for	study
 43063118	10.1097/md.0000000000051551	Journal Article, Systematic Review	-	-
 43078401	10.1016/j.ctim.2026.103487	Journal Article, Review	-	-
 43138186	10.1371/journal.pone.0363739	Journal Article, Scoping Review	-	-
+43202976	10.1590/1984-0462/2026/44/2026089	Journal Article, Randomized Controlled Trial	-	-

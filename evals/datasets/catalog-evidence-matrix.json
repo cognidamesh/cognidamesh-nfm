@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 117,
-    "fiches": 105,
+    "perLanguage": 129,
+    "fiches": 117,
     "dossiers": 6,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
-    "preuves-limitees-ou-contradictoires": 19,
-    "absence-de-preuve-efficacite-specifique": 25,
-    "refute-ou-risque-majeur": 59,
+    "preuves-limitees-ou-contradictoires": 21,
+    "absence-de-preuve-efficacite-specifique": 31,
+    "refute-ou-risque-majeur": 63,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -99,6 +99,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/amygdaline-vitamine-b17-laetrile/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/amygdaline-vitamine-b17-laetrile/index.md",
       "order": 82,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "analyse-transactionnelle",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Analyse transactionnelle (usages psychothérapeutiques non validés)",
+      "titleEn": "Transactional Analysis (Unvalidated Psychotherapeutic Uses)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/analyse-transactionnelle/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/analyse-transactionnelle/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/analyse-transactionnelle/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/analyse-transactionnelle/index.md",
+      "order": 111,
       "nofakemedUrl": null
     },
     {
@@ -258,6 +271,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "brainspotting-somatic-experiencing",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Brainspotting et Somatic Experiencing",
+      "titleEn": "Brainspotting and Somatic Experiencing",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/brainspotting-somatic-experiencing/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/brainspotting-somatic-experiencing/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/brainspotting-somatic-experiencing/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/brainspotting-somatic-experiencing/index.md",
+      "order": 115,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "cbd-cannabidiol-allegations-sante",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -308,6 +334,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chiropraxie/index.md",
       "order": 3,
       "nofakemedUrl": "https://nofakemed.fr/chiropraxie/"
+    },
+    {
+      "slug": "chromotherapie",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Chromothérapie (chromopuncture)",
+      "titleEn": "Chromotherapy (Colorpuncture)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/chromotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/chromotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/chromotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/chromotherapie/index.md",
+      "order": 109,
+      "nofakemedUrl": null
     },
     {
       "slug": "coaching-bien-etre-therapeutique",
@@ -505,6 +544,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "equitherapie-mediation-animale-allegations",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Médiation animale, équithérapie et delphinothérapie",
+      "titleEn": "Animal-Assisted Therapy, Equine-Assisted Therapy, and Dolphin-Assisted Therapy",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/equitherapie-mediation-animale-allegations/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/equitherapie-mediation-animale-allegations/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/equitherapie-mediation-animale-allegations/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/equitherapie-mediation-animale-allegations/index.md",
+      "order": 113,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "ethiopathie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -609,6 +661,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "hirudotherapie-sangsues",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Hirudothérapie (sangsues) hors microchirurgie",
+      "titleEn": "Hirudotherapy (Medicinal Leeches) Outside Microsurgery",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/hirudotherapie-sangsues/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/hirudotherapie-sangsues/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/hirudotherapie-sangsues/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/hirudotherapie-sangsues/index.md",
+      "order": 117,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "homeopathie",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -620,6 +685,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/homeopathie/index.md",
       "order": 10,
       "nofakemedUrl": "https://nofakemed.fr/argumentaire-homeopathie/"
+    },
+    {
+      "slug": "human-design-design-humain",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Human Design (Design Humain) en coaching et santé mentale",
+      "titleEn": "Human Design in Coaching and Mental Health",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/human-design-design-humain/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/human-design-design-humain/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/human-design-design-humain/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/human-design-design-humain/index.md",
+      "order": 116,
+      "nofakemedUrl": null
     },
     {
       "slug": "hydrotherapie-du-colon",
@@ -697,6 +775,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/jeune-therapeutique-crudivorisme/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/jeune-therapeutique-crudivorisme/index.md",
       "order": 37,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "jin-shin-jyutsu",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Jin Shin Jyutsu",
+      "titleEn": "Jin Shin Jyutsu",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/jin-shin-jyutsu/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/jin-shin-jyutsu/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/jin-shin-jyutsu/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/jin-shin-jyutsu/index.md",
+      "order": 110,
       "nofakemedUrl": null
     },
     {
@@ -817,6 +908,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "medecine-tibetaine",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Médecine traditionnelle tibétaine (Sowa Rigpa)",
+      "titleEn": "Traditional Tibetan Medicine (Sowa Rigpa)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-tibetaine/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-tibetaine/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/medecine-tibetaine/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/medecine-tibetaine/index.md",
+      "order": 108,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "medecine-traditionnelle-chinoise",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -856,6 +960,19 @@
       "nofakemedUrl": "https://nofakemed.fr/mesotherapie/"
     },
     {
+      "slug": "methode-feldenkrais-alexander",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Méthodes Feldenkrais et Alexander",
+      "titleEn": "Feldenkrais and Alexander Methods",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-feldenkrais-alexander/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-feldenkrais-alexander/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-feldenkrais-alexander/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-feldenkrais-alexander/index.md",
+      "order": 114,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "methode-naet",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -892,6 +1009,32 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-poyet/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-poyet/index.md",
       "order": 69,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "methode-simonton",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Méthode Simonton (visualisation anticancéreuse)",
+      "titleEn": "Simonton Method (Anticancer Visualization)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-simonton/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-simonton/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-simonton/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-simonton/index.md",
+      "order": 106,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "methode-vittoz",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Méthode Vittoz",
+      "titleEn": "Vittoz Method",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-vittoz/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/methode-vittoz/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/methode-vittoz/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/methode-vittoz/index.md",
+      "order": 112,
       "nofakemedUrl": null
     },
     {
@@ -1282,6 +1425,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/sophrologie/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/sophrologie/index.md",
       "order": 32,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "spagyrie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Spagyrie",
+      "titleEn": "Spagyric Medicine (Spagyry)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/spagyrie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/spagyrie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/spagyrie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/spagyrie/index.md",
+      "order": 107,
       "nofakemedUrl": null
     },
     {

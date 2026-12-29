@@ -8317,5 +8317,1177 @@
       "false and misleading|misleading",
       "dangerous"
     ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36628983/",
+    "locator": "Jassim et coll., 2023 (CD008729.pub3), résumé",
+    "pages": [
+      "fiches/methode-simonton"
+    ],
+    "population": "7 998 femmes atteintes d'un cancer du sein non métastatique dans 60 essais randomisés",
+    "intervention": "Interventions psychologiques (majoritairement cognitives, pleine conscience, soutien-expressif, éducationnelles)",
+    "comparator": "Groupe témoin / soins standards",
+    "outcome": "Dépression, anxiété, troubles de l'humeur, stress, qualité de vie et effets indésirables",
+    "duration": "2 semaines à 24 mois de suivi (recherches jusqu'au 16 mars 2021)",
+    "result": "Certitude GRADE faible : baisse modeste de la dépression (SMD −0,27, IC à 95 % −0,52 à −0,02, P = 0,04 ; 27 études, 3 321 participantes), de l'anxiété (SMD −0,43, IC à 95 % −0,68 à −0,17, P = 0,0009 ; 22 études, 2 702 participantes) et amélioration probable de la qualité de vie (SMD 0,78, IC à 95 % 0,32 à 1,24 ; 20 études, 1 747 participantes).",
+    "limitations": "Forte hétérogénéité (I² jusqu'à 95 %), aucun événement indésirable rapporté, et absence d'évaluation spécifique de la méthode Simonton ou d'un effet sur la régression tumorale.",
+    "values": [
+      "60",
+      "7998",
+      "-0.27",
+      "-0.52",
+      "-0.02",
+      "-0.43",
+      "-0.68",
+      "-0.17",
+      "0.78",
+      "0.32",
+      "1.24"
+    ],
+    "fr": [
+      "faible",
+      "anxiété"
+    ],
+    "en": [
+      "low",
+      "anxiety"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15651053/",
+    "locator": "Roffe, Schmidt & Ernst, 2005 (Psycho-Oncology), résumé",
+    "pages": [
+      "fiches/methode-simonton"
+    ],
+    "population": "Patients atteints de cancer inclus dans 6 essais cliniques randomisés (résultats détaillés dans 4)",
+    "intervention": "Imagerie guidée comme unique thérapie adjuvante",
+    "comparator": "Groupes témoins ou autres interventions",
+    "outcome": "Anxiété, confort, réponse émotionnelle et symptômes physiques (nausées, vomissements)",
+    "duration": "Variable selon les 6 essais inclus",
+    "result": "3 essais rapportent une amélioration de l'anxiété, du confort ou de la réponse émotionnelle à la chimiothérapie, 2 ne montrent aucune différence ; aucune preuve convaincante d'effet sur les nausées ou vomissements.",
+    "limitations": "Qualité méthodologique faible en moyenne, notifications insuffisantes et hétérogénéité empêchant toute méta-analyse statistique.",
+    "values": [
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "fr": [
+      "imagerie guidée",
+      "faible"
+    ],
+    "en": [
+      "guided imagery",
+      "low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34545984/",
+    "locator": "Danon et coll., 2022 (Psycho-Oncology, PMC9291932), résumé",
+    "pages": [
+      "fiches/methode-simonton"
+    ],
+    "population": "3 569 adultes (≥ 18 ans) souffrant de douleur liée au cancer dans 40 études primaires (24 études et 2 404 participants en méta-analyse)",
+    "intervention": "Thérapies psychocorporelles (pleine conscience, hypnose, yoga, imagerie guidée, relaxation musculaire progressive)",
+    "comparator": "Groupes témoins",
+    "outcome": "Intensité de la douleur liée au cancer",
+    "duration": "Variable selon les essais inclus",
+    "result": "Effet statistiquement significatif dans la méta-analyse (SMD −0,39, IC à 95 % −0,62 à −0,16), mais hétérogénéité considérable (I² = 86,3 %, p < 0,001).",
+    "limitations": "Risque élevé de biais dans l'ensemble des études (biais de performance par absence d'aveugle) et faible qualité globale des preuves ; aucune donnée sur la survie tumorale.",
+    "values": [
+      "40",
+      "3569",
+      "24",
+      "2404",
+      "-0.39",
+      "-0.62",
+      "-0.16",
+      "86.3"
+    ],
+    "fr": [
+      "douleur",
+      "faible"
+    ],
+    "en": [
+      "pain",
+      "low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10390006/",
+    "locator": "Walker et coll., 1999 (Br J Cancer, PMC2363003), résumé",
+    "pages": [
+      "fiches/methode-simonton"
+    ],
+    "population": "96 femmes atteintes d'un cancer du sein de grande taille ou localement avancé (M0)",
+    "intervention": "Soins standards + entraînement à la relaxation et imagerie guidée (visualisation des défenses détruisant les cellules tumorales)",
+    "comparator": "Soins standards seuls",
+    "outcome": "Humeur, qualité de vie et réponse clinique (UICC) ou pathologique à la chimiothérapie primaire (6 cycles)",
+    "duration": "6 cycles de chimiothérapie + 3 semaines post-cycle 6",
+    "result": "Amélioration de la détente et de la qualité de vie dans le groupe expérimental, mais aucune différence entre les deux groupes concernant la réponse clinique ou pathologique à la chimiothérapie.",
+    "limitations": "Corrélation secondaire interne avec les scores d'imagerie sans preuve de supériorité causale inter-groupes sur la tumeur ; pas de démonstration de gain de survie.",
+    "values": [
+      "96",
+      "6",
+      "3"
+    ],
+    "fr": [
+      "réponse clinique|pathologique",
+      "aucune différence|ne diff"
+    ],
+    "en": [
+      "clinical|pathological response",
+      "did not differ|no difference"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31212908/",
+    "locator": "Avato & Argentieri, 2019 (Molecules, PMC6630815), résumé et méthodes",
+    "pages": [
+      "fiches/spagyrie"
+    ],
+    "population": "3 échantillons commerciaux d'Harpagophytum procumbens (teinture spagyrique 019, teinture spagyrique périmée 014, teinture non spagyrique NST)",
+    "intervention": "Analyse phytochimique HPLC/MS et tests antioxydants in vitro (DPPH, ABTS, FRAP)",
+    "comparator": "Teinture commerciale non spagyrique (NST)",
+    "outcome": "Profil en métabolites spécialisés (harpagoside, actéoside, isoactéoside) et stabilité sur 4 ans",
+    "duration": "Suivi de stabilité sur 4 ans",
+    "result": "L'harpagoside est le composé principal dans les préparations testées, avec maintien global du profil phytochimique sur 4 ans (baisse de l'harpagide dans le flacon périmé).",
+    "limitations": "Étude purement analytique et in vitro portant sur des extraits alcooliques ; aucune démonstration de supériorité ou d'efficacité clinique chez l'humain.",
+    "values": [
+      "3",
+      "4"
+    ],
+    "fr": [
+      "harpagoside",
+      "clinique|in vitro"
+    ],
+    "en": [
+      "harpagoside",
+      "clinical|in vitro"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19890755/",
+    "locator": "Martena et coll., 2010 (Food Addit Contam Part A), résumé",
+    "pages": [
+      "fiches/medecine-tibetaine"
+    ],
+    "population": "292 préparations traditionnelles asiatiques (ayurvédiques, chinoises et tibétaines) prélevées sur le marché néerlandais",
+    "intervention": "Dosage ICP-MS du mercure (Hg), de l'arsenic (As) et du plomb (Pb)",
+    "comparator": "Limites de sécurité hebdomadaires aux doses recommandées",
+    "outcome": "Présence détectable de métaux lourds et dépassements des limites toxicologiques",
+    "duration": "Échantillonnage 2004–2007",
+    "result": "Moins de 20 % des étiquettes signalaient ces éléments ; 186 préparations (64 %) contenaient Hg, As ou Pb, et 59 (20 %) exposaient à des apports dépassant significativement les limites de sécurité (50 pour Hg, 26 pour As, 8 pour Pb).",
+    "limitations": "Échantillon regroupant plusieurs médecines traditionnelles asiatiques (ayurvédique, chinoise, tibétaine) sans ventilation exclusive pour la seule Sowa Rigpa.",
+    "values": [
+      "292",
+      "20",
+      "186",
+      "64",
+      "59",
+      "50",
+      "26",
+      "8"
+    ],
+    "fr": [
+      "mercure",
+      "plomb"
+    ],
+    "en": [
+      "mercury",
+      "lead"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27021597/",
+    "locator": "Stewart, Morling & Maxwell, 2016 (CD007371.pub3), résumé",
+    "pages": [
+      "fiches/medecine-tibetaine"
+    ],
+    "population": "365 participants atteints de claudication intermittente dans 5 essais randomisés (193 participants dans la méta-analyse à 2 études)",
+    "intervention": "Padma 28 (formulation polyherbale d'origine tibétaine)",
+    "comparator": "Placebo",
+    "outcome": "Distance maximale de marche et effets indésirables à ≥ 16 semaines",
+    "duration": "≥ 16 semaines (4 mois)",
+    "result": "Distance maximale de marche supérieure dans 2 études poolées (MD 95,97 m, IC à 95 % 79,07 à 112,88 m, P < 0,00001 ; qualité très faible), sans différence significative d'effets indésirables (OR 1,09, IC à 95 % 0,42 à 2,83, 4 études, 231 participants, P = 0,86).",
+    "limitations": "Preuves insuffisantes pour la prise en charge courante : petits effectifs, comparaisons statistiques inter-groupes limitées, sorties liées au résultat et biais de publication. Statut éditeur actuel à confirmer.",
+    "values": [
+      "5",
+      "365",
+      "16",
+      "2",
+      "193",
+      "95.97",
+      "79.07",
+      "112.88",
+      "1.09",
+      "0.42",
+      "2.83"
+    ],
+    "fr": [
+      "Padma 28",
+      "insuffisant"
+    ],
+    "en": [
+      "Padma 28",
+      "insufficient"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16600251/",
+    "locator": "Melzer et coll., 2006 (Atherosclerosis), résumé",
+    "pages": [
+      "fiches/medecine-tibetaine"
+    ],
+    "population": "2 084 patients dans 19 essais, dont 444 dans 6 études contrôlées sur l'artériopathie oblitérante (5 essais en méta-analyse)",
+    "intervention": "Padma 28",
+    "comparator": "Placebo",
+    "outcome": "Augmentation de la distance de marche > 100 m",
+    "duration": "Variable selon les études contrôlées",
+    "result": "Dans 5 essais regroupés, augmentation de la distance de marche > 100 m chez 18,2 % des patients sous Padma 28 contre 2,1 % sous placebo (OR 10, IC à 95 % 3,03 à 33,33, NNT = 6,2).",
+    "limitations": "Essais anciens de taille modeste ; les auteurs concluent que des ECR confirmatoires plus larges sont souhaitables.",
+    "values": [
+      "19",
+      "2084",
+      "444",
+      "6",
+      "5",
+      "18.2",
+      "2.1",
+      "10",
+      "3.03",
+      "33.33",
+      "6.2"
+    ],
+    "fr": [
+      "Padma 28",
+      "confirmatoire|plus large"
+    ],
+    "en": [
+      "Padma 28",
+      "confirmatory|larger"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23662117/",
+    "locator": "Reuter, Weißhuhn & Witt, 2013 (eCAM, PMC3638583), résumé",
+    "pages": [
+      "fiches/medecine-tibetaine"
+    ],
+    "population": "40 études cliniques issues de 39 publications disponibles en Occident",
+    "intervention": "Traitements relevant de la médecine tibétaine",
+    "comparator": "Variable selon les études incluses",
+    "outcome": "Description quantitative et évaluation de la qualité méthodologique (DIMDI HTA, Jadad)",
+    "duration": "Revue systématique jusqu'en 2013",
+    "result": "Faible nombre d'essais disponibles en Occident et forte hétérogénéité des plans d'étude, pathologies, formulations, critères et scores de qualité.",
+    "limitations": "Absence de numéro de protocole enregistré ; exclusion des publications russes, tibétaines et chinoises ; biais de publication possible.",
+    "values": [
+      "40",
+      "39"
+    ],
+    "fr": [
+      "hétérogén",
+      "publication"
+    ],
+    "en": [
+      "heterogen",
+      "publication"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32064377/",
+    "locator": "Wang et coll., 2020 (ACS Omega, PMC7016918), résumé et introduction",
+    "pages": [
+      "fiches/medecine-tibetaine"
+    ],
+    "population": "48 rats Sprague-Dawley mâles",
+    "intervention": "Administration intragastrique de Renqingchangjue (préparation tibétaine contenant du tsothel, 54 % HgS) pendant 15 jours",
+    "comparator": "Groupe témoin + 15 jours de récupération",
+    "outcome": "Métabolomique RMN 1H, dosages ICP-MS (As, Hg) et histopathologie hépatique/rénale",
+    "duration": "15 jours d'administration + 15 jours d'observation",
+    "result": "Altération significative de 14 métabolites sériques et 14 urinaires, détection d'As et de Hg dans le sérum et l'urine, et signes histologiques d'hépatotoxicité et de néphrotoxicité légères.",
+    "limitations": "Étude préclinique animale (rat) non directement transposable en fréquence clinique humaine mais confirmant le risque toxicologique potentiel.",
+    "values": [
+      "48",
+      "54",
+      "15",
+      "14"
+    ],
+    "fr": [
+      "hépatotoxicité|néphrotoxicité",
+      "mercure|HgS"
+    ],
+    "en": [
+      "hepatotoxicity|nephrotoxicity",
+      "mercury|HgS"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38433210/",
+    "locator": "Li et coll., 2024 (Ital J Pediatr, PMC10910825), résumé",
+    "pages": [
+      "fiches/chromotherapie"
+    ],
+    "population": "998 nouveau-nés atteints d'hyperbilirubinémie dans 9 études (4 ECR, 5 cohortes)",
+    "intervention": "Photothérapie médicale bleue à domicile (HPT)",
+    "comparator": "Photothérapie médicale hospitalière (IPT)",
+    "outcome": "Durée de photothérapie, réduction quotidienne de bilirubine, réadmission hospitalière et stress parental",
+    "duration": "Recherches jusqu'au 2 juin 2023",
+    "result": "Durée plus longue à domicile (SMD 0,55, IC à 95 % 0,06 à 1,04, P = 0,03), taux de réadmission supérieur (RR 4,61, IC à 95 % 1,43 à 14,86, P = 0,01) et moindre stress parental (SMD −0,44, IC à 95 % −0,71 à −0,16, P = 0,002).",
+    "limitations": "Qualité globale très faible ; porte sur la photothérapie médicale bleue validée (distincte de la chromothérapie non validée).",
+    "values": [
+      "9",
+      "998",
+      "4",
+      "5",
+      "0.55",
+      "0.06",
+      "1.04",
+      "4.61",
+      "1.43",
+      "14.86",
+      "-0.44",
+      "-0.71",
+      "-0.16"
+    ],
+    "fr": [
+      "photothérapie",
+      "réadmission"
+    ],
+    "en": [
+      "phototherapy",
+      "readmission"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30883670/",
+    "locator": "Nussbaumer-Streit et coll., 2019 (CD011269.pub3), résumé",
+    "pages": [
+      "fiches/chromotherapie"
+    ],
+    "population": "1 seul essai randomisé (46 adultes asymptomatiques avec antécédent de trouble affectif saisonnier)",
+    "intervention": "Luminothérapie préventive (lumière blanche 2 500 lux ou infrarouge 0,18 lux par visière)",
+    "comparator": "Absence de lumière ou comparaison entre les deux modalités",
+    "outcome": "Incidence de récidive dépressive saisonnière",
+    "duration": "Recherches jusqu'au 19 juin 2018 (3 745 notices criblées, 126 textes intégraux)",
+    "result": "Incidence de 43 % (6/14) sous lumière blanche vive ; la comparaison entre les deux modalités montre des taux similaires (RR 1,29, IC à 95 % 0,50 à 3,28 ; 29 participants, qualité très faible).",
+    "limitations": "Risque élevé de biais de performance/détection et d'attrition ; porte uniquement sur la prévention (non le traitement aigu) et ne valide pas la chromothérapie.",
+    "values": [
+      "3745",
+      "126",
+      "46",
+      "2500",
+      "43",
+      "6",
+      "14",
+      "1.29",
+      "0.50",
+      "3.28",
+      "29"
+    ],
+    "fr": [
+      "préventi",
+      "très faible|limité"
+    ],
+    "en": [
+      "preventi",
+      "very low|limited"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35522196/",
+    "locator": "Do et coll., 2022 (Can J Psychiatry, PMC9511000), résumé",
+    "pages": [
+      "fiches/chromotherapie"
+    ],
+    "population": "347 participants dans 9 ECR (7 sur dépression saisonnière, 2 sur dépression non saisonnière)",
+    "intervention": "Luminothérapie à lumière bleue ou enrichie en bleu",
+    "comparator": "Condition lumineuse inactive (4 ECR) ou active (5 ECR)",
+    "outcome": "Score de dépression (SIGH-SAD / SIGH-ADS), réponse et rémission",
+    "duration": "Recherches jusqu'au 17 janvier 2022",
+    "result": "Aucune preuve d'efficacité supérieure à une condition inactive (MD 2,43, IC à 95 % −1,28 à 6,14, P = 0,20) ni différence face à une condition active (MD −0,11, IC à 95 % −2,38 à 2,16, P = 0,93).",
+    "limitations": "Petits effectifs, durées courtes et paramètres lumineux hétérogènes ; ne valide pas la chromothérapie.",
+    "values": [
+      "9",
+      "347",
+      "7",
+      "2",
+      "4",
+      "5",
+      "2.43",
+      "-1.28",
+      "6.14",
+      "-0.11",
+      "-2.38",
+      "2.16"
+    ],
+    "fr": [
+      "lumière bleue",
+      "non prouvé|non démontr"
+    ],
+    "en": [
+      "blue-light|blue light",
+      "unproven"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40629637/",
+    "locator": "Wan et coll., 2025 (Medicine, PMC12237333), résumé",
+    "pages": [
+      "fiches/chromotherapie"
+    ],
+    "population": "773 patients atteints de trouble affectif saisonnier dans 17 ECR",
+    "intervention": "Lumière visible (14 études blanche, 6 bleue, 2 verte, 5 rouge)",
+    "comparator": "Comparaisons directes et indirectes (méta-analyse en réseau) et soins usuels",
+    "outcome": "Atténuation des symptômes dépressifs saisonniers",
+    "duration": "Recherches jusqu'au 12 novembre 2024",
+    "result": "La lumière blanche apparaît la plus efficace parmi les modalités évaluées ; les soins usuels surpassent la lumière verte pour les troubles de l'humeur saisonniers.",
+    "limitations": "Effectifs limités pour les lumières verte et bleue ; études de plus grande ampleur nécessaires. Distinguer luminothérapie blanche standardisée et chromothérapie colorée.",
+    "values": [
+      "17",
+      "773",
+      "14",
+      "6",
+      "2",
+      "5"
+    ],
+    "fr": [
+      "lumière blanche",
+      "verte"
+    ],
+    "en": [
+      "white light",
+      "green light"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36187850/",
+    "locator": "Saklecha, Kishan & Savaliya, 2022 (J Conserv Dent, PMC9520646), résumé",
+    "pages": [
+      "fiches/chromotherapie"
+    ],
+    "population": "90 patients subissant un traitement endodontique (3 groupes : bleu, rose, témoin)",
+    "intervention": "Exposition à une couleur bleue ou rose avant soin dentaire",
+    "comparator": "Groupe témoin sans chromothérapie",
+    "outcome": "Anxiété dentaire (MDAS), fréquence cardiaque et tension artérielle",
+    "duration": "Évaluation pré-opératoire, post-séance et post-endodontique",
+    "result": "Réduction déclarée de l'anxiété dans les groupes bleu et rose vs contrôle (P < 0,05), sans aucune différence significative entre les deux couleurs (P > 0,05).",
+    "limitations": "Absence de double aveugle sur l'ambiance colorée, petit essai monocentrique exploratoire ne permettant pas d'isoler un effet spécifique d'une longueur d'onde.",
+    "values": [
+      "90",
+      "3"
+    ],
+    "fr": [
+      "bleu",
+      "rose"
+    ],
+    "en": [
+      "blue",
+      "pink"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33412954/",
+    "locator": "Schubert et coll., 2021 (Integr Cancer Ther, PMC7797599), résumé",
+    "pages": [
+      "fiches/jin-shin-jyutsu"
+    ],
+    "population": "1 seule patiente de 49 ans (antécédent de carcinome canalaire du sein 5 ans plus tôt)",
+    "intervention": "Pratique épisodique de multiples approches (Jin Shin Jyutsu, musique, kinésithérapie, soin énergétique, Tai Chi)",
+    "comparator": "Aucun groupe témoin (série temporelle intra-individuelle)",
+    "outcome": "États émotionnels et néoptérine urinaire (55 échantillons de 12 h sur 28 jours)",
+    "duration": "28 jours",
+    "result": "Associations cross-corrélationnelles biphasiques (hausse initiale d'humeur positive puis baisse à 72–84 h) non attribuables spécifiquement au Jin Shin Jyutsu.",
+    "limitations": "Étude de cas unique (N = 1) confondant plusieurs interventions simultanées ; ne constitue pas une preuve d'efficacité clinique.",
+    "values": [
+      "49",
+      "28",
+      "55",
+      "12"
+    ],
+    "fr": [
+      "cas unique",
+      "plusieurs|mélange"
+    ],
+    "en": [
+      "single-case|single case",
+      "multiple|various"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34149467/",
+    "locator": "Singer et coll., 2021 (Front Psychiatry, PMC8208488), résumé",
+    "pages": [
+      "fiches/jin-shin-jyutsu"
+    ],
+    "population": "Même patiente unique de 49 ans (antécédent de cancer du sein, fatigue et dépression)",
+    "intervention": "Pratiques complémentaires combinées (Jin Shin Jyutsu, musique, kinésithérapie, Tai Chi, soin énergétique)",
+    "comparator": "Aucun groupe témoin (même série temporelle de 28 jours)",
+    "outcome": "Interleukine-6 (IL-6) urinaire et fatigue toutes les 12 h",
+    "duration": "28 jours",
+    "result": "Étude exploratoire sur un cas unique déjà publié dans Schubert et coll. 2021 ; ne constitue pas une réplication indépendante ni une preuve spécifique du Jin Shin Jyutsu.",
+    "limitations": "N = 1, absence de groupe témoin et recoupement de données avec PMID 33412954.",
+    "values": [
+      "49",
+      "28",
+      "12"
+    ],
+    "fr": [
+      "même patiente|réplication",
+      "IL-6|interleukine"
+    ],
+    "en": [
+      "same patient|replication",
+      "IL-6|interleukin"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31931887/",
+    "locator": "Torkaman et coll., 2020 (BMC Psychol, PMC6958781) et erratum 32028997 (PMC7006191)",
+    "pages": [
+      "fiches/analyse-transactionnelle"
+    ],
+    "population": "76 femmes incarcérées en Iran (35 dans le groupe intervention, 41 dans le groupe contrôle)",
+    "intervention": "8 séances de 90 minutes de formation de groupe en analyse transactionnelle",
+    "comparator": "Groupe contrôle sans intervention AT",
+    "outcome": "Estime de soi (échelle RSES de Rosenberg) avant et 1 mois après intervention",
+    "duration": "1 mois post-intervention (IRCT20170725035289N5)",
+    "result": "Score RSES moyen passant de 11,8 ± 4,67 à 22 ± 2,52 dans le groupe AT contre 7,97 ± 4,52 à 8,92 ± 4,04 dans le groupe contrôle (p = 0,001). Un erratum éditeur (PMID 32028997) corrige l'orthographe du nom du 4e auteur (Pouraboli).",
+    "limitations": "Déséquilibre initial marqué dès le pré-test (+3,83 points en faveur du groupe AT, p = 0,001) malgré la randomisation, contexte carcéral spécifique non extrapolable et absence d'aveugle.",
+    "values": [
+      "76",
+      "35",
+      "41",
+      "8",
+      "90",
+      "11.8",
+      "7.97",
+      "22",
+      "8.92"
+    ],
+    "fr": [
+      "erratum|32028997",
+      "pré-test|déséquilibre"
+    ],
+    "en": [
+      "erratum|32028997",
+      "pre-test|baseline|imbalance"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+    "locator": "Cuijpers et coll., 2023 (World Psychiatry, PMC9840507), résumé",
+    "pages": [
+      "fiches/analyse-transactionnelle"
+    ],
+    "population": "52 702 patients atteints de dépression dans 409 essais randomisés (518 comparaisons)",
+    "intervention": "Thérapie cognitivo-comportementale (TCC, comparateur fondé sur les preuves)",
+    "comparator": "Conditions témoins, autres psychothérapies, pharmacothérapies et traitement combiné",
+    "outcome": "Efficacité sur les symptômes dépressifs à court terme et à 6–12 mois",
+    "duration": "Suivi court terme et 6–12 mois",
+    "result": "Efficacité documentée de la TCC dans la dépression ; différence faible face aux autres psychothérapies (g = 0,06, IC à 95 % 0 à 0,12, souvent non significative en sensibilité) et avantage à 6–12 mois face aux médicaments (g = 0,34, IC à 95 % 0,09 à 0,58).",
+    "limitations": "Établit la référence probante des TCC ; ne porte pas sur l'analyse transactionnelle.",
+    "values": [
+      "409",
+      "518",
+      "52702",
+      "0.06",
+      "0.12",
+      "0.34",
+      "0.09",
+      "0.58"
+    ],
+    "fr": [
+      "TCC",
+      "dépression"
+    ],
+    "en": [
+      "CBT",
+      "depression"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37865080/",
+    "locator": "Scott et coll., 2023 (Clin Psychol Rev), résumé",
+    "pages": [
+      "fiches/analyse-transactionnelle"
+    ],
+    "population": "Adultes atteints de maladie chronique inclus dans 56 essais randomisés",
+    "intervention": "Thérapies cognitivo-comportementales (TCC, comparateur fondé sur les preuves)",
+    "comparator": "Groupes témoins",
+    "outcome": "Symptômes dépressifs et anxieux",
+    "duration": "Recherches jusqu'en 2023",
+    "result": "Améliorations modérées tant pour la dépression (g = 0,61, IC à 95 % 0,49 à 0,72) que pour l'anxiété (g = 0,56, IC à 95 % 0,42 à 0,70).",
+    "limitations": "Quelques préoccupations sur le risque de biais dans les ECR inclus ; sert de référentiel TCC distinct de l'analyse transactionnelle.",
+    "values": [
+      "56",
+      "0.61",
+      "0.49",
+      "0.72",
+      "0.56",
+      "0.42",
+      "0.70"
+    ],
+    "fr": [
+      "TCC",
+      "anxiété"
+    ],
+    "en": [
+      "CBT",
+      "anxiety"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40507494/",
+    "locator": "Stergiou et coll., 2025 (J Clin Med, PMC12156428), résumé",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "Patients atteints de troubles moteurs inclus dans 27 essais cliniques (15 en méta-analyse comparative)",
+    "intervention": "Thérapie assistée par le cheval (équithérapie motrice)",
+    "comparator": "Rééducation conventionnelle",
+    "outcome": "Fonction motrice globale (GMFM dimension E chez l'enfant PC) et mobilité (Timed Up and Go chez l'adulte âgé/post-AVC)",
+    "duration": "Recherches jusqu'au 20 avril 2022",
+    "result": "Différences statistiquement significatives sur la dimension E de la GMFM chez l'enfant avec paralysie cérébrale (p = 0,009) et le test Timed Up and Go chez le sujet âgé ou post-AVC (p = 0,006), autres domaines non significatifs.",
+    "limitations": "Hétérogénéité des protocoles et petit nombre d'études comparables ; absence de démonstration d'un effet curatif sur les maladies sous-jacentes.",
+    "values": [
+      "27",
+      "15",
+      "0.009",
+      "0.006"
+    ],
+    "fr": [
+      "paralysie cérébrale",
+      "0,009"
+    ],
+    "en": [
+      "cerebral palsy",
+      "0.009"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38232905/",
+    "locator": "Villarreal-Zegarra et coll., 2024 (Complement Ther Med), résumé",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "Personnes âgées de 65 ans et plus incluses dans 23 essais (19 en méta-analyse)",
+    "intervention": "Thérapie assistée par l'animal (AAT) et robots compagnons (PRI)",
+    "comparator": "Intervention passive ou active",
+    "outcome": "Symptômes dépressifs",
+    "duration": "Protocole PROSPERO CRD42023393740",
+    "result": "Effet modéré de la thérapie assistée par l'animal sur la dépression (g = −0,72, IC à 95 % −1,13 à −0,31, p = 0,001 ; chiens : g = −0,65, IC à 95 % −1,21 à −0,08, p = 0,025), mais 15 études sur 19 (78,9 %) présentent un risque élevé de biais RoB 2. Aucun effet significatif des robots compagnons.",
+    "limitations": "Risque élevé de biais dans 78,9 % des essais inclus (absence d'aveugle) ; soutien symptomatique à distinguer d'un traitement curatif.",
+    "values": [
+      "65",
+      "23",
+      "19",
+      "15",
+      "78.9",
+      "-0.72",
+      "-1.13",
+      "-0.31",
+      "-0.65",
+      "-1.21",
+      "-0.08"
+    ],
+    "fr": [
+      "78,9",
+      "biais"
+    ],
+    "en": [
+      "78.9",
+      "bias"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34453750/",
+    "locator": "Santos de Assis et coll., 2022 (Dev Med Child Neurol), résumé",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "315 enfants et adolescents (2 à 18 ans) atteints de paralysie cérébrale dans 6 essais contrôlés",
+    "intervention": "Kinésithérapie associée à l'hippothérapie",
+    "comparator": "Kinésithérapie seule",
+    "outcome": "Fonction motrice globale (GMFM) et paramètres de marche",
+    "duration": "Recherches en janvier 2021",
+    "result": "Effets similaires entre kinésithérapie avec hippothérapie et kinésithérapie seule ; la différence en faveur du groupe hippothérapie reste inférieure à la plus petite différence réelle détectable.",
+    "limitations": "Risque élevé de biais et niveau de preuve GRADE très faible.",
+    "values": [
+      "315",
+      "6",
+      "2",
+      "18"
+    ],
+    "fr": [
+      "similaire",
+      "très faible"
+    ],
+    "en": [
+      "similar",
+      "very low"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35403450/",
+    "locator": "Sissons et coll., 2022 (Autism, PMC9344573), résumé",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "Enfants autistes inclus dans 9 études d'interventions assistées par l'animal",
+    "intervention": "Activités et interventions avec animal vivant (principalement cheval)",
+    "comparator": "Groupes témoins ou conditions antérieures",
+    "outcome": "Fonctionnement social",
+    "duration": "Court et moyen terme selon les études",
+    "result": "Signaux d'amélioration du fonctionnement social après équitation thérapeutique dans les 9 études identifiées, mais de nombreuses évaluations n'étaient pas réalisées en aveugle et les données restent insuffisantes pour les autres animaux.",
+    "limitations": "Absence fréquente d'aveugle des évaluateurs et risque de biais ; ne soutient aucune allégation curative du TSA.",
+    "values": [
+      "9"
+    ],
+    "fr": [
+      "aveugle",
+      "insuffisant"
+    ],
+    "en": [
+      "aware|blind",
+      "not enough|insufficient"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31108372/",
+    "locator": "Hawkins et coll., 2019 (J Psychiatr Res), résumé",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "Patients avec diagnostic de schizophrénie ou trouble apparenté dans 7 ECR",
+    "intervention": "Thérapie ou intervention assistée par l'animal",
+    "comparator": "Groupe témoin",
+    "outcome": "Symptômes psychiatriques, qualité de vie et bien-être",
+    "duration": "Revue systématique jusqu'en 2019",
+    "result": "Méta-analyse impossible du fait de l'hétérogénéité ; sur 5 études mesurant les symptômes, seules 2 rapportent un bénéfice ponctuel, et 3 études sur 3 ne retrouvent aucun effet significatif sur la qualité de vie.",
+    "limitations": "Petits échantillons, risque de biais et hétérogénéité ; données non concluantes.",
+    "values": [
+      "7",
+      "5",
+      "3"
+    ],
+    "fr": [
+      "non concluant|inconclusif",
+      "hétérogén"
+    ],
+    "en": [
+      "inconclusive",
+      "heterogen"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37963634/",
+    "locator": "Sandbank et coll., 2023 (BMJ, PMC10644209) et erratum 42114897 (10.1136/bmj.s887, 2026-05-11)",
+    "pages": [
+      "fiches/equitherapie-mediation-animale-allegations"
+    ],
+    "population": "13 304 jeunes enfants autistes (< 8 ans) dans 252 études contrôlées (289 rapports, 3 291 résultats)",
+    "intervention": "Interventions précoces non pharmacologiques dans le TSA (référentiel comparatif Project AIM)",
+    "comparator": "Groupes témoins",
+    "outcome": "Communication sociale, comportement adaptatif et surveillance des effets indésirables",
+    "duration": "Recherches jusqu'en novembre 2021 (erratum éditeur mai 2026)",
+    "result": "En restreignant aux effets sans biais de détection élevé, seule une estimation significative subsiste : les interventions comportementales développementales naturalistes (g = 0,30, IC à 95 % 0,03 à 0,57, p = 0,03). Les effets indésirables restent insuffisamment surveillés.",
+    "limitations": "Référentiel méthodologique sur les interventions précoces TSA (erratum éditeur PMID 42114897 à citer conjointement) ; la médiation animale n'y figure pas comme intervention validée de première ligne.",
+    "values": [
+      "289",
+      "252",
+      "13304",
+      "0.30",
+      "0.03",
+      "0.57"
+    ],
+    "fr": [
+      "erratum|42114897",
+      "détection"
+    ],
+    "en": [
+      "erratum|42114897",
+      "detection"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18713809/",
+    "locator": "Little et coll., 2008 (BMJ, PMC3272681, essai ATEAM), résumé",
+    "pages": [
+      "fiches/methode-feldenkrais-alexander"
+    ],
+    "population": "579 adultes souffrant de lombalgie chronique ou récurrente (64 cabinets en Angleterre)",
+    "intervention": "6 leçons (n = 144) ou 24 leçons (n = 144) de technique Alexander, massage (n = 147), avec ou sans prescription d'exercice",
+    "comparator": "Soins usuels (n = 144)",
+    "outcome": "Score d'incapacité Roland Morris et jours de douleur à 1 an",
+    "duration": "1 an (suivi 4 dernières semaines pour les jours de douleur)",
+    "result": "À 1 an (score témoin 8,1), réduction avec 24 leçons (−3,4, IC à 95 % −4,76 à −2,03), 6 leçons (−1,40, IC à 95 % −2,77 à −0,03) et l'exercice (−1,29, IC à 95 % −2,25 à −0,34), mais pas le massage seul (−0,58, IC à 95 % −1,94 à 0,77). Six leçons suivies d'exercice atteignent 72 % de l'effet de 24 leçons seules (−2,98 contre −4,14).",
+    "limitations": "Absence d'aveugle inhérente aux cours individuels et impossibilité d'isoler strictement l'effet pédagogique de l'attention reçue.",
+    "values": [
+      "579",
+      "64",
+      "144",
+      "147",
+      "8.1",
+      "-3.4",
+      "-4.76",
+      "-2.03",
+      "-1.40",
+      "-2.77",
+      "-0.03",
+      "-1.29",
+      "72",
+      "-2.98",
+      "-4.14"
+    ],
+    "fr": [
+      "lombalgie",
+      "72"
+    ],
+    "en": [
+      "back pain",
+      "72"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29211741/",
+    "locator": "Essex et coll., 2017 (PLoS One, PMC5718562, essai ATLAS), résumé",
+    "pages": [
+      "fiches/methode-feldenkrais-alexander"
+    ],
+    "population": "Participants de l'essai randomisé ATLAS souffrant de cervicalgie chronique",
+    "intervention": "Jusqu'à 20 leçons de technique Alexander + soins usuels ou 12 séances d'acupuncture + soins usuels",
+    "comparator": "Soins usuels seuls (médecin généraliste)",
+    "outcome": "Gains en QALY, surcoûts (£) et rapport coût-efficacité (ICER)",
+    "duration": "Évaluation médico-économique de l'essai ATLAS",
+    "result": "Gain incrémental modéré de 0,025 QALY (+£667) pour la technique Alexander (ICER = £25 101/QALY, IC à 95 % −£150 208 à £248 697), jugée peu susceptible d'être coût-efficace au seuil inférieur NICE de £20 000/QALY (contre 0,032 QALY et +£451, ICER £18 767/QALY pour l'acupuncture).",
+    "limitations": "Niveau élevé de données manquantes (traitées par imputation multiple) et incertitude statistique considérable dans tous les scénarios testés.",
+    "values": [
+      "20",
+      "12",
+      "0.025",
+      "667",
+      "25101",
+      "20000",
+      "0.032",
+      "451",
+      "18767"
+    ],
+    "fr": [
+      "cervicalgie|cou",
+      "incertitude"
+    ],
+    "en": [
+      "neck pain",
+      "uncertainty"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25949266/",
+    "locator": "Hillier & Worley, 2015 (eCAM, PMC4408630), résumé et résultats",
+    "pages": [
+      "fiches/methode-feldenkrais-alexander"
+    ],
+    "population": "Participants inclus dans 20 ECR (7 études en méta-analyse d'équilibre chez la personne âgée)",
+    "intervention": "Méthode Feldenkrais",
+    "comparator": "Groupes témoins (liste d'attente, absence de cours ou cours d'équilibre alternatif)",
+    "outcome": "Mobilité et équilibre (Timed Up and Go, Functional Reach Test)",
+    "duration": "Variable selon les ECR inclus",
+    "result": "Amélioration rapportée sur le test Functional Reach (MD 6,08 cm, IC à 95 % 3,41 à 8,74) ; sur le Timed Up and Go en 4 études post-intervention (MD −0,78 s, IC à 95 % −1,69 à 0,13, p = 0,09, I² = 49 %), le retrait de l'étude à comparateur actif donne MD −1,13 s (IC à 95 % −1,7 à −0,56, p = 0,0001 ; résumé : −1,14 s, IC à 95 % −1,78 à −0,49).",
+    "limitations": "Risque élevé de biais, forte hétérogénéité et effets décrits comme relevant d'un apprentissage moteur générique plutôt que d'un mécanisme spécifique à une maladie.",
+    "values": [
+      "20",
+      "7",
+      "6.08",
+      "3.41",
+      "8.74",
+      "-0.78",
+      "-1.13",
+      "-1.14",
+      "-1.78",
+      "-0.49"
+    ],
+    "fr": [
+      "biais",
+      "Timed Up and Go|TUG"
+    ],
+    "en": [
+      "bias",
+      "Timed Up and Go|TUG"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36360614/",
+    "locator": "Berland et coll., 2022 (IJERPH, PMC9657136), résumé et discussion",
+    "pages": [
+      "fiches/methode-feldenkrais-alexander"
+    ],
+    "population": "Patients inclus dans 16 études (personnes âgées, rachialgies, SEP, Parkinson)",
+    "intervention": "Méthode Feldenkrais en physiothérapie",
+    "comparator": "Groupes témoins ou autres techniques de physiothérapie",
+    "outcome": "Mobilité (Timed Up and Go), douleur et auto-efficacité dans la sclérose en plaques",
+    "duration": "Revue systématique jusqu'en 2022",
+    "result": "Le résumé rapporte sur le TUG une valeur étiquetée Cohen's d = −1,14 (IC à 95 % −1,78 à −0,49, p = 0,0006), mais la discussion la décrit explicitement comme une différence moyenne de 1,14 s identique à la revue antérieure de Hillier et Worley (2015). Aucune différence significative dans la sclérose en plaques (Fonction p = 0,97 ; Contrôle p = 0,82).",
+    "limitations": "Confusion d'étiquette statistique (Cohen's d vs différence moyenne en secondes) documentée dans l'article et faible nombre d'ECR par pathologie.",
+    "values": [
+      "16",
+      "-1.14",
+      "-1.78",
+      "-0.49",
+      "0.0006",
+      "0.97",
+      "0.82"
+    ],
+    "fr": [
+      "Cohen|secondes",
+      "1,14"
+    ],
+    "en": [
+      "Cohen|seconds",
+      "1.14"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22972048/",
+    "locator": "Dennis & Cates, 2012 (CD000995.pub2, Cochrane Airways Group), résumé",
+    "pages": [
+      "fiches/methode-feldenkrais-alexander"
+    ],
+    "population": "Personnes atteintes d'asthme chronique stable (0 essai éligible trouvé)",
+    "intervention": "Technique Alexander",
+    "comparator": "Autre intervention ou absence d'intervention",
+    "outcome": "Symptômes d'asthme chronique",
+    "duration": "Recherches jusqu'en juin 2012",
+    "result": "Aucun essai contrôlé randomisé n'a satisfait les critères d'inclusion ; aucune méta-analyse n'a pu être conduite.",
+    "limitations": "Note de transparence : la stratégie de recherche a consulté le registre du Cochrane Complementary Medicine Field en complément de celui du groupe Airways. Statut éditeur actuel à confirmer.",
+    "values": [
+      "0",
+      "2012"
+    ],
+    "fr": [
+      "asthme",
+      "aucun essai"
+    ],
+    "en": [
+      "asthma",
+      "no trials"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28585761/",
+    "locator": "Brom et coll., 2017 (J Trauma Stress, PMC5518443), résumé",
+    "pages": [
+      "fiches/brainspotting-somatic-experiencing"
+    ],
+    "population": "63 adultes répondant aux critères DSM-IV-TR complets du TSPT (33 SE, 30 liste d'attente)",
+    "intervention": "15 séances hebdomadaires de Somatic Experiencing",
+    "comparator": "Liste d'attente (puis traitement croisé)",
+    "outcome": "Sévérité des symptômes de TSPT et dépression",
+    "duration": "15 semaines + 15 semaines de suivi",
+    "result": "Réductions significatives face à la liste d'attente sur la sévérité du TSPT (d = 0,94 à 1,26) et la dépression (d = 0,7 à 1,08).",
+    "limitations": "Petit effectif et comparateur passif (liste d'attente) ne permettant pas d'évaluer la supériorité ou la non-infériorité face à une thérapie active validée (TCC-T ou EMDR).",
+    "values": [
+      "63",
+      "33",
+      "30",
+      "15",
+      "0.94",
+      "1.26",
+      "0.7",
+      "1.08"
+    ],
+    "fr": [
+      "liste d’attente|liste d'attente",
+      "Somatic Experiencing"
+    ],
+    "en": [
+      "waitlist",
+      "Somatic Experiencing"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33029333/",
+    "locator": "Andersen et coll., 2020 (Eur J Psychotraumatol, PMC7473216), résumé",
+    "pages": [
+      "fiches/brainspotting-somatic-experiencing"
+    ],
+    "population": "114 patients souffrant de lombalgie et symptômes de stress post-traumatique comorbides (centre du rachis danois)",
+    "intervention": "Somatic Experiencing (jusqu'à 12 séances) + kinésithérapie (4 à 8 séances)",
+    "comparator": "Kinésithérapie seule (4 à 8 séances)",
+    "outcome": "Incapacité liée à la douleur (Roland Morris) et symptômes de TSPT à 6 et 12 mois",
+    "duration": "6 et 12 mois post-randomisation",
+    "result": "Aucune différence significative entre les deux groupes sur aucun critère ni à aucun temps de suivi ; les deux bras montrent une baisse de 20 à 27 % de l'incapacité.",
+    "limitations": "Absence de bénéfice additionnel de Somatic Experiencing face à un comparateur actif, contredisant les signaux plus modestes de l'essai antérieur à 91 patients (2017).",
+    "values": [
+      "114",
+      "12",
+      "4",
+      "8",
+      "6",
+      "20",
+      "27"
+    ],
+    "fr": [
+      "aucune différence",
+      "Somatic Experiencing"
+    ],
+    "en": [
+      "no significant",
+      "Somatic Experiencing"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41806670/",
+    "locator": "Alkærsig et coll., 2026 (Clin Psychol Rev), résumé",
+    "pages": [
+      "fiches/brainspotting-somatic-experiencing"
+    ],
+    "population": "5 689 jeunes enfants (≤ 12 ans) exposés à un traumatisme dans 127 études évaluant 12 approches",
+    "intervention": "12 traitements psychologiques dont Somatic Experiencing, TF-CBT et EMDR",
+    "comparator": "Méta-analyses partielles d'études contrôlées",
+    "outcome": "Symptômes liés au traumatisme chez l'enfant",
+    "duration": "Revue systématique 2026",
+    "result": "Aucune donnée clinique disponible pour 5 approches dont Somatic Experiencing, alors que la TCC centrée trauma (k = 24) présente un effet modéré à élevé et l'EMDR (k = 6) un effet faible à modéré.",
+    "limitations": "Rappelle la séparation nette entre thérapies recommandées (TF-CBT, EMDR) et approches non documentées chez l'enfant (Somatic Experiencing).",
+    "values": [
+      "12",
+      "127",
+      "5689",
+      "5",
+      "24",
+      "6"
+    ],
+    "fr": [
+      "Somatic Experiencing",
+      "EMDR"
+    ],
+    "en": [
+      "Somatic Experiencing",
+      "EMDR"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43202976/",
+    "locator": "Azevedo et coll., 2026 (Rev Paul Pediatr), résumé",
+    "pages": [
+      "fiches/brainspotting-somatic-experiencing"
+    ],
+    "population": "20 adolescents en situation d'obésité (10 Brainspotting + soins standards, 10 soins standards seuls)",
+    "intervention": "6 séances de Brainspotting en complément des soins standards",
+    "comparator": "Soins médicaux, nutritionnels et psychologiques standards seuls",
+    "outcome": "Indice IMC/âge Z et circonférences corporelles à 20 semaines",
+    "duration": "20 semaines",
+    "result": "Aucune différence statistiquement significative entre les groupes sur aucun indice (IMC/âge : 90 % vs 60 %, p = 0,121 ; circonférence abdominale : 70 % vs 60 %, p = 0,639 ; bras : 70 % vs 50 %, p = 0,515 ; mollet : 50 % vs 40 %, p = 0,653).",
+    "limitations": "Essai pilote monocentrique non aveuglé de très faible effectif (n = 20) et hors TSPT ; recalcul exact de Fisher : p = 0,3034 pour l'IMC/âge.",
+    "values": [
+      "20",
+      "10",
+      "6",
+      "90",
+      "60",
+      "0.121",
+      "70",
+      "0.639",
+      "50",
+      "0.515",
+      "40",
+      "0.653"
+    ],
+    "fr": [
+      "Brainspotting",
+      "aucune différence"
+    ],
+    "en": [
+      "Brainspotting",
+      "no difference|no statistically"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36818085/",
+    "locator": "Hua & Zhou, 2023 (Front Psychol, PMC9932533), résumé",
+    "pages": [
+      "fiches/human-design-design-humain"
+    ],
+    "population": "308 lycéens chinois (109 garçons, 199 filles)",
+    "intervention": "Mesure transversale de l'usage du MBTI, de l'effet Barnum et de l'identité du moi",
+    "comparator": "Aucun groupe témoin (enquête corrélationnelle)",
+    "outcome": "Bien-être subjectif, dépression et anxiété",
+    "duration": "Enquête transversale",
+    "result": "Un usage plus élevé du test MBTI est associé à un effet Barnum plus marqué dans ce modèle de médiation séquentielle.",
+    "limitations": "Étude de cadrage sur l'effet Barnum et le MBTI — ne porte PAS sur le Human Design et ne valide aucun système typologique.",
+    "values": [
+      "308",
+      "109",
+      "199"
+    ],
+    "fr": [
+      "Barnum",
+      "MBTI"
+    ],
+    "en": [
+      "Barnum",
+      "MBTI"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22407551/",
+    "locator": "Whitaker et coll., 2012 (Microsurgery), résumé",
+    "pages": [
+      "fiches/hirudotherapie-sangsues"
+    ],
+    "population": "277 cas cliniques hospitaliers rapportés dans 67 articles (sur 461 criblés, 394 exclus)",
+    "intervention": "Sangsues médicinales pour congestion veineuse en chirurgie plastique et reconstructrice",
+    "comparator": "Série de cas (absence d'ECR)",
+    "outcome": "Taux de succès du sauvetage tissulaire, transfusions, antibiothérapie et complications",
+    "duration": "Revue systématique 1966–2009",
+    "result": "Taux de succès rapporté de 77,98 % (216/277), mais 49,75 % des cas renseignés (n = 101) ont nécessité une transfusion sanguine, 79,05 % (n = 166) ont reçu une antibiothérapie et le taux global de complications atteint 21,8 %.",
+    "limitations": "Absence d'ECR ; concerne uniquement la microchirurgie hospitalière encadrée (ne valide aucun usage ambulatoire hors indication). Dénominateurs secondaires réduits par données manquantes.",
+    "values": [
+      "461",
+      "394",
+      "67",
+      "277",
+      "77.98",
+      "216",
+      "49.75",
+      "101",
+      "79.05",
+      "166",
+      "21.8"
+    ],
+    "fr": [
+      "transfusion",
+      "complications"
+    ],
+    "en": [
+      "transfusion",
+      "complication"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36139958/",
+    "locator": "Sproll et coll., 2022 (Antibiotics, PMC9495195), résumé",
+    "pages": [
+      "fiches/hirudotherapie-sangsues"
+    ],
+    "population": "1 patient adulte opéré d'un carcinome épidermoïde buccal avec reconstruction par lambeau antébrachial radial",
+    "intervention": "Hirudothérapie postopératoire pour congestion veineuse persistante",
+    "comparator": "Cas clinique (rapport de sécurité)",
+    "outcome": "Transmission bactérienne documentée par typage RAPD et issue clinique",
+    "duration": "Début au 2e jour postopératoire, antibiothérapie ciblée à partir du 5e jour",
+    "result": "Pneumonie et choc septique létal à Aeromonas veronii malgré une antibiothérapie ciblée à large spectre ; profil génétique RAPD identique entre les souches du patient et celles des sangsues inutilisées.",
+    "limitations": "Rapport de cas isolé illustrant un risque infectieux grave connu et la nécessité d'une antibioprophylaxie hospitalière adaptée.",
+    "values": [
+      "2",
+      "5"
+    ],
+    "fr": [
+      "Aeromonas",
+      "antibioprophylaxie|prophylaxie"
+    ],
+    "en": [
+      "Aeromonas",
+      "prophylaxis"
+    ]
   }
 ]

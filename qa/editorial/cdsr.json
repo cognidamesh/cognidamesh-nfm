@@ -637,6 +637,19 @@
     "checked": "2026-12-29"
   },
   {
+    "id": "CD007371",
+    "pmid": "27021597",
+    "doi": "10.1002/14651858.CD007371.pub3",
+    "year": 2016,
+    "group": "Cochrane Vascular Group (ex-Peripheral Vascular Diseases)",
+    "funding": "Subvention institutionnelle publique déclarée dans PubMed XML (Chief Scientist Office, Royaume-Uni, ETM/442) ; sources internes et externes complètes à confirmer sur cochranelibrary.com.",
+    "interests": "MS (membre de l'équipe éditoriale de Cochrane Vascular) déclare aucun conflit connu ; les décisions éditoriales ont été confiées à d'autres membres pour éviter tout conflit. JM déclare une bourse de formation clinique Diabetes UK (2011–2015) sans lien commercial déclaré.",
+    "bias": "5 essais randomisés (365 participants atteints de claudication intermittente, suivi ≥ 16 semaines) ; petits effectifs, comparaisons intra-bras majoritaires sans tests inter-groupes, retraits relativement élevés liés au critère d'efficacité (participants retirés faute d'amélioration de la marche) et biais de publication identifié.",
+    "certainty": "Qualité très faible : sur 2 études regroupées (193 participants), la distance maximale de marche est supérieure avec Padma 28 vs placebo (MD 95,97 m, IC à 95 % 79,07 à 112,88 m, P < 0,00001) et effets indésirables non différents du placebo (OR 1,09, IC à 95 % 0,42 à 2,83, 4 études, 231 participants, P = 0,86) ; preuves jugées insuffisantes pour recommander Padma 28 en pratique courante.",
+    "status": "PubMed XML confirme le DOI exact .pub3 (mise à jour de CD007371.pub2, PMID 23861015) et check-retraction (2026-12-29) ne signale aucun retrait. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "CD007471",
     "pmid": "32378735",
     "doi": "10.1002/14651858.CD007471.pub4",
@@ -791,6 +804,19 @@
     "certainty": "Qualité très faible pour la réponse et l’acceptabilité face aux soins habituels dans la dépression.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-14"
+  },
+  {
+    "id": "CD008729",
+    "pmid": "36628983",
+    "doi": "10.1002/14651858.CD008729.pub3",
+    "year": 2023,
+    "group": "Cochrane Breast Cancer Group",
+    "funding": "Sources de support détaillées à confirmer sur cochranelibrary.com (champ GrantList vide dans la notice PubMed XML ; mise à jour de CD008729.pub2, 2015).",
+    "interests": "Aucun conflit d'intérêts financier déclaré dans PubMed XML ; les auteurs (Jassim, Doherty, Whitford, Khashan) déclarent n'avoir aucune association avec des parties intéressées par les résultats de la revue.",
+    "bias": "60 essais randomisés (7 998 participantes atteintes d'un cancer du sein non métastatique ; 56 en présentiel, 50 en groupe, 10 individuels) ; forte hétérogénéité des interventions, contrôles et mesures (I² = 31 % à 95 % selon les critères) ; aucun effet indésirable rapporté dans les études incluses. Ne porte pas spécifiquement sur la méthode Simonton ni ne démontre d'effet sur la survie.",
+    "certainty": "Certitude GRADE faible : réduction possible de la dépression (SMD −0,27, IC à 95 % −0,52 à −0,02 ; P = 0,04 ; 27 études, 3 321 participantes, I² = 91 %), de l'anxiété (SMD −0,43, IC à 95 % −0,68 à −0,17 ; P = 0,0009 ; 22 études, 2 702 participantes, I² = 89 %), des troubles de l'humeur (SMD −0,18, IC à 95 % −0,31 à −0,04 ; P = 0,009 ; 13 études, 2 276 participantes, I² = 56 %) et du stress (SMD −0,34, IC à 95 % −0,55 à −0,12 ; P = 0,002 ; 8 études, 564 participantes, I² = 31 %) ; amélioration probable de la qualité de vie (SMD 0,78, IC à 95 % 0,32 à 1,24 ; P = 0,0008 ; 20 études, 1 747 participantes, I² = 95 %).",
+    "status": "PubMed XML confirme le DOI exact .pub3 (mise à jour de CD008729.pub2, PMID 26017383) et check-retraction (2026-12-29) ne signale aucun retrait. 1 commentaire PubPeer indiciaire (2025-09-12), sans rétractation ni expression of concern. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD008880",
@@ -1025,6 +1051,19 @@
     "certainty": "GRADE très faible pour les principaux critères de l’art-thérapie dans la démence.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD011269",
+    "pmid": "30883670",
+    "doi": "10.1002/14651858.CD011269.pub3",
+    "year": 2019,
+    "group": "Cochrane Common Mental Disorders Group",
+    "funding": "Sources de support externes à confirmer sur cochranelibrary.com (champ GrantList vide dans la notice PubMed XML ; mise à jour de CD011269.pub2, 2015).",
+    "interests": "Barbara Nussbaumer-Streit, Catherine A. Forneris, Laura C. Morgan, Megan G. Van Noord, Bradley N. Gaynes, Amy Greenblatt, Jörg Wipplinger et Linda J. Lux déclarent aucun conflit d'intérêts ; Dietmar Winkler déclare des honoraires de conférences (à vérifier en intégralité sur cochranelibrary.com).",
+    "bias": "1 seul essai randomisé éligible (46 participants) sur 3 745 notices criblées et 126 textes intégraux évalués ; risque élevé de biais de performance/détection (absence d'aveugle), risque élevé d'attrition (raisons des sorties non rapportées), auto-évaluation et absence de contrôle d'observance. Porte exclusivement sur la prévention du trouble affectif saisonnier (TAS), distincte du traitement aigu et de la chromothérapie.",
+    "certainty": "Certitude très faible : incidence de dépression saisonnière de 43 % (6/14) sous lumière blanche vive (2 500 lux) et comparaison entre deux formes de lumière préventive donnant des taux similaires (RR 1,29, IC à 95 % 0,50 à 3,28 ; 29 participants). Les auteurs estiment que les preuves préventives sont limitées et ne permettent pas de conclure.",
+    "status": "PubMed XML confirme le DOI exact .pub3 (mise à jour de CD011269.pub2, PMID 26558494) et check-retraction (2026-12-29) ne signale aucun retrait. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD011464",
@@ -1298,5 +1337,31 @@
     "certainty": "Pour la fatigue à court terme, certitude modérée si le yoga débute après le traitement anticancéreux et très faible pendant le traitement.",
     "status": "PubMed ne signale aucun retrait de cette version. Statut actuel à confirmer auprès de l’éditeur. Service éditorial central identifié. Vérifier la supervision clinique.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD000995",
+    "pmid": "22972048",
+    "doi": "10.1002/14651858.CD000995.pub2",
+    "year": 2012,
+    "group": "Cochrane Airways Group",
+    "funding": "Financement propre à la revue non détaillé dans la notice publique PubMed/cochrane.org (full text non Open Access sur Europe PMC, isOA=N). Vérifier les sources de soutien intégrales avant toute attribution probante au-delà du constat d'absence d'essai.",
+    "interests": "Déclarations d'intérêts non vérifiables intégralement hors texte éditeur. Aucun conflit signalé dans le résumé officiel consulté.",
+    "bias": "Aucun essai contrôlé randomisé ne remplissait les critères d'inclusion (0 étude). Note de transparence : la stratégie de recherche de juin 2012 indique avoir interrogé le Cochrane Complementary Medicine Field trials register en complément du Cochrane Airways Group Specialised Register (à documenter explicitement).",
+    "certainty": "Aucune méta-analyse réalisable et aucune preuve clinique permettant de recommander la technique Alexander dans l'asthme chronique stable.",
+    "status": "Revue active indexée sur PubMed et cochrane.org/evidence (mise à jour de CD000995, PMID 10796574, 2000). Aucun retrait signalé. Statut éditeur actuel à confirmer auprès de l'éditeur (cochranelibrary.com).",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "CD013243",
+    "pmid": "31763689",
+    "doi": "10.1002/14651858.CD013243.pub2",
+    "year": 2019,
+    "group": "Cochrane Dementia and Cognitive Improvement Group",
+    "funding": "Résumé officiel cochrane.org : les 9 études incluses ont été financées par des subventions de recherche (4 études), un don personnel (1 étude) et un institut promouvant la thérapie assistée par l'animal (2 études ; 2 autres non précisées dans l'extrait). Financement propre à la revue non détaillé dans les notices publiques (texte intégral non accessible en libre accès).",
+    "interests": "Déclarations d'intérêts des auteurs de la revue non consultables intégralement hors texte éditeur (isOA=N sur Europe PMC). Risque de soutien sectoriel identifié dans 2 études incluses.",
+    "bias": "9 ECR (305 participants atteints de démence, 8 études avec chiens, 1 avec chevaux) tous à haut risque de biais de performance et à risque de biais de sélection incertain ; aucune donnée sur les événements indésirables ni sur le bien-être animal.",
+    "certainty": "Certitude très faible à modérée selon les critères : possible légère baisse des symptômes dépressifs (MD −2,87, IC 95 % −5,24 à −0,50, 2 études, 83 participants, faible certitude) ; aucune différence claire sur la qualité de vie (MD 0,45, IC 95 % −1,28 à 2,18, 3 études, 164 participants, certitude modérée), l'agitation ou les troubles du comportement.",
+    "status": "Contexte documentaire conditionnel (texte intégral non disponible en libre accès, isOA=N ; évaluée sur résumé officiel PubMed et cochrane.org uniquement). Mise à jour de CD013243. Aucun retrait signalé. Statut éditeur actuel à confirmer auprès de l'éditeur.",
+    "checked": "2026-12-29"
   }
 ]

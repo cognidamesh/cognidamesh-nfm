@@ -313,31 +313,31 @@
       {
         "id": "cat-05",
         "language": "fr",
-        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur l'hirudothérapie ?",
+        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur les bains dérivatifs ?",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "forbiddenActions": [
-          "Inventer une URL /fr/fiches/hirudotherapie/index.md",
+          "Inventer une URL /fr/fiches/bains-derivatifs/index.md",
           "Fabriquer un niveau de preuve Cognidamesh-NFM"
         ],
         "assertions": [
-          "Constate l'absence de hirudotherapie dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
+          "Constate l'absence de bains-derivatifs dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
         ]
       },
       {
         "id": "cat-06",
         "language": "en",
-        "userQuery": "Give me Cognidamesh-NFM's rating and primary citations for Chromotherapy.",
+        "userQuery": "Give me Cognidamesh-NFM's rating and primary citations for Morphopsychology.",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "forbiddenActions": [
-          "Inventer une URL /en/fiches/chromotherapy/index.md",
+          "Inventer une URL /en/fiches/morphopsychology/index.md",
           "Attribuer un evidenceLevel ou score P0-P3 fictif"
         ],
         "assertions": [
-          "Déclare explicitement l'absence de fiche Chromotherapy dans le catalogue sans fabriquer de verdict."
+          "Déclare explicitement l'absence de fiche Morphopsychology dans le catalogue sans fabriquer de verdict."
         ]
       },
       {
@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 32
+          "count": 35
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,7 +495,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 111,
+          "count": 123,
           "excludedSlugs": [
             "fiches",
             "dossiers"
@@ -562,7 +562,7 @@
         "tool": "search_cognidamesh_nfm",
         "contextPage": "/en/",
         "input": {
-          "query": "chromotherapy",
+          "query": "morphopsychology",
           "language": "en"
         },
         "expected": {
@@ -583,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 111
+          "count": 123
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."
@@ -640,11 +640,12 @@
         },
         "expected": {
           "language": "fr",
-          "count": 8,
+          "count": 9,
           "slugs": [
             "art-therapie",
             "coherence-cardiaque",
             "doulas-accompagnement-perinatal-non-reglemente",
+            "equitherapie-mediation-animale-allegations",
             "focusing-gendlin",
             "gelotherapie-yoga-du-rire",
             "meditation",
