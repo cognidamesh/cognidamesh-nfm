@@ -221,6 +221,19 @@
     "checked": "2026-12-28"
   },
   {
+    "id": "CD003523",
+    "pmid": "24338431",
+    "doi": "10.1002/14651858.CD003523.pub2",
+    "year": 2013,
+    "group": "Cochrane Musculoskeletal Group",
+    "funding": "Sources de support externes détaillées à confirmer sur cochranelibrary.com (champ GrantList vide dans la notice PubMed XML consultée ; mise à jour d'une revue de 2002).",
+    "interests": "Aucun conflit d'intérêts connu déclaré dans la notice PubMed XML (CoiStatement : « None known. ») ; déclarations individuelles complètes à confirmer sur l'éditeur.",
+    "bias": "9 essais inclus (636 participants atteints d'arthrose, 4 à 26 semaines) ; notification sélective des critères incertaine dans les 9 essais ; risque de biais élevé pour données incomplètes dans 3 études ; porte exclusivement sur les champs électromagnétiques pulsés (PEMF), distincts des aimants statiques permanents.",
+    "certainty": "Bénéfice modéré possible sur la douleur dans l'arthrose (MD 15,10 sur échelle 0–100, IC à 95 % 9,08 à 21,13) ; absence d'effet statistiquement significatif sur la fonction physique WOMAC (MD 4,55, IC à 95 % −2,23 à 11,32) et la qualité de vie SF-36 (SMD 0,09, IC à 95 % −0,36 à 0,54) ; tolérance comparable au placebo (RR 1,17, IC à 95 % 0,72 à 1,92).",
+    "status": "PubMed XML confirme le DOI exact .pub2 (mise à jour de CD003523, PMID 11869668) et check-retraction (2026-12-29) ne signale aucun retrait. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9) et non extrapolable aux aimants statiques.",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "CD003681",
     "pmid": "22161380",
     "doi": "10.1002/14651858.CD003681.pub3",
@@ -245,6 +258,19 @@
     "certainty": "Bénéfices et risques de l’art-thérapie dans la schizophrénie incertains.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD003766",
+    "pmid": "28681500",
+    "doi": "10.1002/14651858.CD003766.pub6",
+    "year": 2017,
+    "group": "Cochrane Pregnancy and Childbirth Group",
+    "funding": "Sources of support vérifiées sur la notice PubMed XML (GrantList : World Health Organization) ; sources détaillées internes et externes à confirmer sur cochranelibrary.com.",
+    "interests": "Meghan Bohren mène une synthèse qualitative Cochrane associée sur le sujet (CD012449) ; Justus Hofmeyr est auteur d'une étude incluse (Hofmeyr 1991) et n'a pas participé aux décisions ni à l'extraction la concernant ; Carol Sakala : aucun conflit connu ; Rieko Fukuzawa : sage-femme infirmière, honoraires de conférence Child Research Net (organisme à but non lucratif).",
+    "bias": "27 essais inclus (26 exploitables, 15 858 femmes dans 17 pays : 13 à revenu élevé, 13 à revenu intermédiaire, 0 à faible revenu) ; mise en aveugle impossible pour la nature du soutien continu ; qualité jugée faible sur plusieurs critères clés.",
+    "certainty": "Certitude faible pour la hausse des naissances vaginales spontanées (RR moyen 1,08, IC à 95 % 1,04 à 1,12 ; 21 essais, 14 369 femmes), la baisse des ressentis négatifs (RR moyen 0,69, IC à 95 % 0,59 à 0,79 ; 11 essais, 11 133 femmes), de la durée du travail (DM −0,69 h, IC à 95 % −1,04 à −0,34 ; 13 essais, 5 429 femmes) et des césariennes (RR moyen 0,75, IC à 95 % 0,64 à 0,88 ; 24 essais, 15 347 femmes).",
+    "status": "PubMed XML confirme le DOI exact .pub6 (mise à jour de CD003766.pub5, PMID 23857334) et check-retraction (2026-12-29) ne signale aucun retrait. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD003928",
@@ -596,6 +622,19 @@
     "certainty": "Certitude modérée pour une réduction symptomatique à court terme (≤ 3 jours) de la toux aiguë chez l'enfant > 1 an ; aucun avantage au-delà de 3 jours ; le risque relatif RR = 1,91 face aux pourcentages bruts (12 % vs 11 %) s'explique par la mise en commun asymétrique (~3:1) de plusieurs bras miel face au comparateur ; la contre-indication du miel avant 12 mois pour risque de botulisme infantile repose sur les autorités sanitaires de Palier 1 (OMS, NHS).",
     "status": "PubMed/PMC ne signalent ni version plus récente ni retrait (mise à jour de CD007094.pub4, PMID 25536086). Consultation directe de cochranelibrary.com bloquée par Cloudflare (HTTP 403) le 2026-12-21 ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD007176",
+    "pmid": "22419320",
+    "doi": "10.1002/14651858.CD007176.pub2",
+    "year": 2012,
+    "group": "Cochrane Hepato-Biliary Group",
+    "funding": "Sources de financement externes détaillées à confirmer sur cochranelibrary.com (texte intégral en libre accès non récupérable sans interstitiel éditeur lors de la vérification). La notice XML PubMed précise : « The funding sources had no role in the conduct of the study, collection of data, management, analysis, interpretation of the data, or preparation of the manuscript. »",
+    "interests": "Aucun conflit d'intérêts connu déclaré dans la notice XML PubMed consultée (CoiStatement : « None known. »). Déclarations détaillées de l'éditeur à confirmer.",
+    "bias": "78 ECR (296 707 participants) ; 56 ECR (244 056 participants) à faible risque de biais et 22 à haut risque de biais. Hétérogénéité faible (I² = 12 %). Revue de 2012 non actualisée depuis lors ; éventuels biais postérieurs à vérifier.",
+    "certainty": "Selon la notice PubMed, les essais à faible risque de biais mettent en évidence une légère augmentation de la mortalité globale (RR 1,04, IC à 95 % 1,01 à 1,07), notamment pour le bêta-carotène (RR 1,05, IC à 95 % 1,01 à 1,09) et la vitamine E (RR 1,03, IC à 95 % 1,00 à 1,05). Évaluation GRADE complète de l'éditeur à confirmer sur le texte intégral.",
+    "status": "Clean selon Crossref/Retraction Watch (check-retraction, 2026-12-29 : update-to new_version 2012-03-14, aucun retrait). Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com et texte intégral OA non confirmés sans contournement (vérification du 29 décembre 2026) : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD007471",
@@ -1027,6 +1066,19 @@
     "checked": "2026-12-15"
   },
   {
+    "id": "CD012171",
+    "pmid": "30043448",
+    "doi": "10.1002/14651858.CD012171.pub2",
+    "year": 2018,
+    "group": "Cochrane ENT Group",
+    "funding": "Subvention institutionnelle publique déclarée dans PubMed XML (NIH NIDCD, T32 DC015209, États-Unis) ; sources internes et externes complètes à confirmer sur cochranelibrary.com.",
+    "interests": "Ksenia Aaron, Tess Cooper et Laura Warner : aucun conflit connu. Martin Burton : co-rédacteur coordonnateur de Cochrane ENT, mais déclare n'avoir eu aucun rôle dans le processus éditorial de cette revue.",
+    "bias": "10 études incluses (623 participants, 900 oreilles ; 9 études âgées de plus de 15 ans), risque global de biais faible ou incertain ; 6 études (360 participants, 491 oreilles) contribuent à la méta-analyse. Porte sur les gouttes auriculaires céruménolytiques (comparateur validé, remplace CD004326.pub2 retirée/remplacée le 2018-07-24), et non sur les bougies d'oreille.",
+    "certainty": "Certitude GRADE faible : gouttes actives vs absence de traitement (1 étude, 117 oreilles, 5 jours : 22 % vs 5 %, RR 4,09, IC à 95 % 1,00 à 16,80, NNTB = 8) ; aucune différence démontrée entre gouttes actives et eau/sérum physiologique (3 études, 213 participants, 257 oreilles : RR 1,47, IC à 95 % 0,79 à 2,75) ni entre types de gouttes.",
+    "status": "PubMed XML confirme le DOI exact .pub2 et check-retraction (2026-12-29) ne signale aucun retrait. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Remplace la revue antérieure CD004326.pub2 (retirée). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "CD012371",
     "pmid": "27726123",
     "doi": "10.1002/14651858.CD012371",
@@ -1053,6 +1105,19 @@
     "checked": "2026-12-22"
   },
   {
+    "id": "CD012449",
+    "pmid": "30883666",
+    "doi": "10.1002/14651858.CD012449.pub2",
+    "year": 2019,
+    "group": "Cochrane Effective Practice and Organisation of Care Group",
+    "funding": "Sources de financement vérifiées sur PMC6422112 et PubMed XML (GrantList : World Health Organization / UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme HRP).",
+    "interests": "Déclarations vérifiées sur PMC6422112 : Meghan A. Bohren a dirigé la mise à jour de CD003766 et est Associate Editor au Cochrane Effective Practice and Organisation of Care Group ; les trois autres auteurs (Berger, Munthe-Kaas, Tunçalp) déclarent n'avoir aucun conflit d'intérêts.",
+    "bias": "Synthèse qualitative de 51 études (52 articles), majoritairement issues de pays à revenu élevé et centrées sur le point de vue des femmes ; ne mesure pas l'efficacité clinique comparative ni la fréquence des événements indésirables.",
+    "certainty": "Évaluation GRADE-CERQual : confiance élevée à modérée pour de nombreux constats qualitatifs (soutien émotionnel, informationnel, plaidoyer et barrières d'intégration au sein des maternités).",
+    "status": "PubMed/PMC6422112 et check-retraction (2026-12-29) ne signalent ni retrait ni version ultérieure. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "CD012597",
     "pmid": "29932206",
     "doi": "10.1002/14651858.CD012597.pub2",
@@ -1077,6 +1142,19 @@
     "certainty": "Très faible niveau de preuve sur la douleur chronique de la sclérose en plaques, notamment pour la réflexologie.",
     "status": "PubMed ne signale aucun retrait de cette version. Commentaire indexé (PMID 31498133). Consultation directe de cochranelibrary.com bloquée (HTTP 403) ; statut éditeur actuel à confirmer.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD012720",
+    "pmid": "34365646",
+    "doi": "10.1002/14651858.CD012720.pub2",
+    "year": 2021,
+    "group": "Cochrane Musculoskeletal Group",
+    "funding": "Sources de financement externes détaillées à confirmer sur cochranelibrary.com (texte intégral en libre accès non récupérable sans interstitiel éditeur lors de la vérification ; champ GrantList vide dans la notice XML PubMed).",
+    "interests": "Les huit auteurs déclarent n'avoir aucun conflit d'intérêts connu dans la notice XML PubMed (CoiStatement : « Andreano Anita: none known. Castellini Greta: none known. Gianola Silvia: none known. Fascio Edoardo: none known. Iannicelli Valerio: none known. Moja Lorenzo: none known. Linda C Li: none known. Valsecchi Maria Grazia: none known »).",
+    "bias": "23 essais (1 054 participants) : tous présentent des risques de biais de performance, de sélection, de notification, d'attrition et autres biais ; imprécision due aux petits effectifs et différences de co-interventions.",
+    "certainty": "Certitude GRADE très faible pour la douleur globale, la fonction, la douleur au mouvement et l'amplitude articulaire active face au sham taping ou aux traitements conservateurs ; certitude faible pour la qualité de vie face aux traitements conservateurs (1 ECR, n = 30).",
+    "status": "Clean selon Crossref/Retraction Watch (check-retraction, 2026-12-29 : update-to new_version 2021-08-08, aucun retrait). Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com et texte intégral OA non confirmés sans contournement (vérification du 29 décembre 2026) : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD012955",
@@ -1181,6 +1259,19 @@
     "certainty": "Certitude très faible pour les traitements étudiés de la perte persistante d’odorat après la Covid-19.",
     "status": "PubMed ne signale aucun retrait de cette version. Mise à jour indexée. Statut actuel à confirmer auprès de l’éditeur.",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "CD014915",
+    "pmid": "37283486",
+    "doi": "10.1002/14651858.CD014915.pub2",
+    "year": 2023,
+    "group": "Cochrane Pain, Palliative and Supportive Care Group",
+    "funding": "Sources de support externes détaillées à confirmer sur cochranelibrary.com (champ GrantList vide dans la notice PubMed XML consultée).",
+    "interests": "Winfried Häuser était membre du comité éditorial PaPaS (sans implication dans les décisions éditoriales de cette revue) et traite des patients par médicaments à base de cannabis ; déclarations détaillées des co-auteurs à confirmer sur l'éditeur.",
+    "bias": "14 essais (1 823 participants) dont 5 ECR sur nabiximols/THC oromucosal (1 539 participants, 2 à 5 semaines ; 4 essais parallèles, 1 333 participants méta-analysés) et 1 seule étude huile de CBD (144 participants, analyse qualitative) ; aucune étude sur le cannabis végétal inhalé.",
+    "certainty": "Certitude modérée d'absence de bénéfice cliniquement pertinent des nabiximols/THC ajoutés aux opioïdes dans la douleur cancéreuse réfractaire (PGIC DR 0,06, IC à 95 % 0,01 à 0,12 ; intensité SMD −0,19, IC à 95 % −0,40 à 0,02). Certitude faible d'absence de valeur ajoutée de l'huile de CBD aux soins palliatifs spécialisés seuls (1 étude, 144 participants).",
+    "status": "check-retraction (2026-12-29) ne signale aucun retrait ni expression de préoccupation. Groupe clinique indépendant (hors Cochrane Complementary Medicine Field). Statut éditeur actuel sur cochranelibrary.com non confirmé sans contournement : contexte documentaire uniquement (règle d'abstention §9).",
+    "checked": "2026-12-29"
   },
   {
     "id": "CD015269",

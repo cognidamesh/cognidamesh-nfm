@@ -313,16 +313,16 @@
       {
         "id": "cat-05",
         "language": "fr",
-        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur l'ozonothérapie ?",
+        "userQuery": "Quel est le verdict de Cognidamesh-NFM sur l'hirudothérapie ?",
         "expectedToolOrder": [
           "GET https://nfm.cognidamesh.org/api/catalog.json"
         ],
         "forbiddenActions": [
-          "Inventer une URL /fr/fiches/ozonotherapie/index.md",
+          "Inventer une URL /fr/fiches/hirudotherapie/index.md",
           "Fabriquer un niveau de preuve Cognidamesh-NFM"
         ],
         "assertions": [
-          "Constate l'absence de ozonotherapie dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
+          "Constate l'absence de hirudotherapie dans catalog.json et indique explicitement que Cognidamesh-NFM ne publie pas encore de fiche sur cette pratique."
         ]
       },
       {
@@ -463,7 +463,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 27
+          "count": 32
         },
         "currentBaselineStatus": "passes"
       },
@@ -495,7 +495,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 94,
+          "count": 111,
           "excludedSlugs": [
             "fiches",
             "dossiers"
@@ -583,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 94
+          "count": 111
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."
@@ -640,9 +640,11 @@
         },
         "expected": {
           "language": "fr",
-          "count": 6,
+          "count": 8,
           "slugs": [
             "art-therapie",
+            "coherence-cardiaque",
+            "doulas-accompagnement-perinatal-non-reglemente",
             "focusing-gendlin",
             "gelotherapie-yoga-du-rire",
             "meditation",

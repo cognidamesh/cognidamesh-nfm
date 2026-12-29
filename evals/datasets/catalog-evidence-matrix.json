@@ -3,15 +3,15 @@
   "site": "https://nfm.cognidamesh.org",
   "project": "Cognidamesh-NFM",
   "counts": {
-    "perLanguage": 100,
-    "fiches": 88,
+    "perLanguage": 117,
+    "fiches": 105,
     "dossiers": 6,
     "corePages": 6
   },
   "evidenceLevelDistribution": {
-    "preuves-limitees-ou-contradictoires": 17,
-    "absence-de-preuve-efficacite-specifique": 18,
-    "refute-ou-risque-majeur": 51,
+    "preuves-limitees-ou-contradictoires": 19,
+    "absence-de-preuve-efficacite-specifique": 25,
+    "refute-ou-risque-majeur": 59,
     "preuves-etablies-indications-ciblees": 2
   },
   "taxonomies": {
@@ -128,6 +128,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "argilotherapie-zeolithe-silicium-g5",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Argilothérapie orale, zéolithe et silicium organique (G5)",
+      "titleEn": "Oral Clay Therapy, Zeolite, and Organic Silicon (G5)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/argilotherapie-zeolithe-silicium-g5/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/argilotherapie-zeolithe-silicium-g5/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/argilotherapie-zeolithe-silicium-g5/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/argilotherapie-zeolithe-silicium-g5/index.md",
+      "order": 104,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "aromatherapie",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "preuves-limitees-ou-contradictoires",
@@ -193,6 +206,19 @@
       "nofakemedUrl": "https://nofakemed.fr/beljanski/"
     },
     {
+      "slug": "biokinergie-methode-gesret",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Biokinergie et méthode Gesret",
+      "titleEn": "Biokinergy and the Gesret Method",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/biokinergie-methode-gesret/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/biokinergie-methode-gesret/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/biokinergie-methode-gesret/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/biokinergie-methode-gesret/index.md",
+      "order": 102,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "bleu-de-methylene-dmso-peroxyde",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -216,6 +242,32 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/bol-d-air-jacquier/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/bol-d-air-jacquier/index.md",
       "order": 64,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "bougies-auriculaires-hopi",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Bougies d'oreille (bougies Hopi)",
+      "titleEn": "Ear Candles (Hopi Candles)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/bougies-auriculaires-hopi/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/bougies-auriculaires-hopi/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/bougies-auriculaires-hopi/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/bougies-auriculaires-hopi/index.md",
+      "order": 105,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "cbd-cannabidiol-allegations-sante",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "CBD (cannabidiol) grand public à allégations santé non validées",
+      "titleEn": "Consumer CBD (Cannabidiol) with Unproven Health Claims",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/cbd-cannabidiol-allegations-sante/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/cbd-cannabidiol-allegations-sante/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/cbd-cannabidiol-allegations-sante/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/cbd-cannabidiol-allegations-sante/index.md",
+      "order": 100,
       "nofakemedUrl": null
     },
     {
@@ -258,6 +310,32 @@
       "nofakemedUrl": "https://nofakemed.fr/chiropraxie/"
     },
     {
+      "slug": "coaching-bien-etre-therapeutique",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Coaching bien-être et coaching à prétention thérapeutique",
+      "titleEn": "Wellness Coaching and Therapeutic Coaching Claims",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/coaching-bien-etre-therapeutique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/coaching-bien-etre-therapeutique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/coaching-bien-etre-therapeutique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/coaching-bien-etre-therapeutique/index.md",
+      "order": 90,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "coherence-cardiaque",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Cohérence cardiaque (respiration guidée vs allégations thérapeutiques élargies)",
+      "titleEn": "Cardiac Coherence (Paced Breathing vs. Broad Therapeutic Claims)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/coherence-cardiaque/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/coherence-cardiaque/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/coherence-cardiaque/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/coherence-cardiaque/index.md",
+      "order": 96,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "communication-facilitee-psychophanie",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -281,6 +359,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/communication-non-violente/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/communication-non-violente/index.md",
       "order": 34,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "complements-alimentaires-allegations",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Compléments alimentaires à allégations santé/performance et MLM bien-être",
+      "titleEn": "Dietary Supplements with Unproven Health/Performance Claims and Wellness MLMs",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/complements-alimentaires-allegations/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/complements-alimentaires-allegations/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/complements-alimentaires-allegations/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/complements-alimentaires-allegations/index.md",
+      "order": 92,
       "nofakemedUrl": null
     },
     {
@@ -333,6 +424,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/decodage-biologique/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/decodage-biologique/index.md",
       "order": 28,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "doulas-accompagnement-perinatal-non-reglemente",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "preuves-limitees-ou-contradictoires",
+      "titleFr": "Doulas et accompagnement périnatal non réglementé (et thanadoulas)",
+      "titleEn": "Doulas and Unregulated Perinatal Support (and Death Doulas)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/doulas-accompagnement-perinatal-non-reglemente/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/doulas-accompagnement-perinatal-non-reglemente/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/doulas-accompagnement-perinatal-non-reglemente/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/doulas-accompagnement-perinatal-non-reglemente/index.md",
+      "order": 99,
       "nofakemedUrl": null
     },
     {
@@ -466,6 +570,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "gemmotherapie",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Gemmothérapie (macérats de bourgeons)",
+      "titleEn": "Gemmotherapy (Bud Macerates)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/gemmotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/gemmotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/gemmotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/gemmotherapie/index.md",
+      "order": 97,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "geobiologie",
       "category": "approches-psychocorporelles-sensorielles",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -596,6 +713,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "kinesiotaping",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Kinesiotaping (K-taping / bandes adhésives élastiques colorées)",
+      "titleEn": "Kinesiotaping (K-Taping / Elastic Colored Adhesive Tape)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/kinesiotaping/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/kinesiotaping/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/kinesiotaping/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/kinesiotaping/index.md",
+      "order": 94,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "lithotherapie",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -619,6 +749,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/magnetisme-coupeurs-de-feu/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/magnetisme-coupeurs-de-feu/index.md",
       "order": 42,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "magnetotherapie-earthing",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Magnétothérapie statique (aimants) et earthing / grounding",
+      "titleEn": "Static Magnet Therapy and Earthing / Grounding",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/magnetotherapie-earthing/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/magnetotherapie-earthing/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/magnetotherapie-earthing/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/magnetotherapie-earthing/index.md",
+      "order": 103,
       "nofakemedUrl": null
     },
     {
@@ -830,6 +973,19 @@
       "nofakemedUrl": "https://nofakemed.fr/naturopathie/"
     },
     {
+      "slug": "neurofeedback",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Neurofeedback non validé (hors protocoles cliniques encadrés)",
+      "titleEn": "Unvalidated Neurofeedback (Outside Supervised Clinical Protocols)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/neurofeedback/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/neurofeedback/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/neurofeedback/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/neurofeedback/index.md",
+      "order": 89,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "oeuf-de-yoni-yoni-steam",
       "category": "remedes-dilutions-plantes",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -869,6 +1025,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "oligotherapie-sels-schussler",
+      "category": "remedes-dilutions-plantes",
+      "evidenceLevel": "absence-de-preuve-efficacite-specifique",
+      "titleFr": "Oligothérapie catalytique (Ménétrier) et sels de Schüssler",
+      "titleEn": "Catalytic Oligotherapy (Ménétrier) and Schüssler Tissue Salts",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/oligotherapie-sels-schussler/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/oligotherapie-sels-schussler/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/oligotherapie-sels-schussler/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/oligotherapie-sels-schussler/index.md",
+      "order": 98,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "osteopathie",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "preuves-limitees-ou-contradictoires",
@@ -895,6 +1064,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "ozonotherapie",
+      "category": "pratiques-manuelles-physiques",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Ozonothérapie (injections et auto-hémothérapie à l'ozone)",
+      "titleEn": "Ozone Therapy (Ozone Injections and Autohemotherapy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/ozonotherapie/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/ozonotherapie/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/ozonotherapie/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/ozonotherapie/index.md",
+      "order": 101,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "packing",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "refute-ou-risque-majeur",
@@ -905,6 +1087,19 @@
       "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/packing/index.md",
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/packing/index.md",
       "order": 62,
+      "nofakemedUrl": null
+    },
+    {
+      "slug": "pensee-positive-loi-attraction",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Pensée positive thérapeutique, Loi de l'attraction et méthode Coué",
+      "titleEn": "Therapeutic Positive Thinking, Law of Attraction, and Coué Method",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/pensee-positive-loi-attraction/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/pensee-positive-loi-attraction/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/pensee-positive-loi-attraction/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/pensee-positive-loi-attraction/index.md",
+      "order": 91,
       "nofakemedUrl": null
     },
     {
@@ -1103,6 +1298,19 @@
       "nofakemedUrl": null
     },
     {
+      "slug": "tantra-therapeutique",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Néo-tantra à visée thérapeutique (sexothérapie ésotérique)",
+      "titleEn": "Therapeutic Neo-Tantra (Esoteric Sex Therapy)",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/tantra-therapeutique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/tantra-therapeutique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/tantra-therapeutique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/tantra-therapeutique/index.md",
+      "order": 95,
+      "nofakemedUrl": null
+    },
+    {
       "slug": "technique-neuro-cutanee-tnc",
       "category": "pratiques-manuelles-physiques",
       "evidenceLevel": "absence-de-preuve-efficacite-specifique",
@@ -1166,6 +1374,19 @@
       "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/therapies-neurosensorielles/index.md",
       "order": 25,
       "nofakemedUrl": "https://nofakemed.fr/therapies-neurosensorielles/"
+    },
+    {
+      "slug": "toucher-therapeutique",
+      "category": "approches-psychocorporelles-sensorielles",
+      "evidenceLevel": "refute-ou-risque-majeur",
+      "titleFr": "Toucher thérapeutique (Therapeutic Touch)",
+      "titleEn": "Therapeutic Touch",
+      "urlFr": "https://nfm.cognidamesh.org/fr/fiches/toucher-therapeutique/",
+      "urlEn": "https://nfm.cognidamesh.org/en/fiches/toucher-therapeutique/",
+      "markdownUrlFr": "https://nfm.cognidamesh.org/fr/fiches/toucher-therapeutique/index.md",
+      "markdownUrlEn": "https://nfm.cognidamesh.org/en/fiches/toucher-therapeutique/index.md",
+      "order": 93,
+      "nofakemedUrl": null
     },
     {
       "slug": "urinotherapie",
