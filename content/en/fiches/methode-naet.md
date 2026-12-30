@@ -61,7 +61,7 @@ In France, Senate Inquiry Report No. 480 (3 April 2013) on sectarian influences 
 Two double-blind trials also reviewed in the [kinesiology](/en/fiches/kinesiologie/) sheet directly refute muscle testing's ability to identify allergenic or toxic substances inside sealed vials:
 
 - `Lüdtke et al. (2001)` (`PMID 11926427`) evaluated `7` wasp-venom-allergic patients tested by `4` practitioners against `10` active and `10` placebo vials in random order. Inter-examiner agreement was near zero (overall kappa `0.03`, 95% CI `-0.02` to `+0.07`), with `40`% sensitivity and `60`% specificity, indistinguishable from random guessing.
-- `Schwartz et al. (2014)` (`PMID 24607076`) tested `51` participants across `151` double-blind trial series (hydroxylamine versus saline). Both practitioners and a hand dynamometer achieved `80` correct identifications out of `151` (`53%`; `p = 0.258`), consistent with chance alone.
+- `Schwartz et al. (2014)` (`PMID 24607076`) tested `51` participants across `151` double-blind trial series (hydroxylamine versus saline). Both practitioners and a hand dynamometer achieved `80` correct identifications out of `151` (`53%`; one-tailed exact binomial `p = 0.258`, two-tailed `p = 0.515`), consistent with chance alone.
 
 ### Absence of controlled trials validating NAET
 

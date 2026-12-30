@@ -6102,7 +6102,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/23467102/",
     "locator": "Namkoong et coll., 2013 (PMC3582931), résumé et résultats",
     "pages": [
-      "fiches/tests-intolerance-alimentaire-igg"
+      "fiches/tests-intolerance-alimentaire-igg",
+      "fiches/oligoscan-mesures-tissulaires"
     ],
     "population": "1 volontaire sain (2 échantillons capillaires divisés envoyés simultanément à 3 laboratoires commerciaux)",
     "intervention": "Analyse minérale capillaire commerciale (intra- et inter-laboratoires)",
@@ -9488,6 +9489,397 @@
     "en": [
       "Aeromonas",
       "prophylaxis"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17893311/",
+    "locator": "Haake et coll., 2007 (essai GERAC), résumé et résultats",
+    "pages": [
+      "fiches/acupuncture"
+    ],
+    "population": "1 162 patients adultes atteints de lombalgie chronique",
+    "intervention": "Acupuncture traditionnelle allemande (verum)",
+    "comparator": "Acupuncture factice (sham) et soins conventionnels",
+    "outcome": "Taux de réponse clinique sur la douleur et la fonction",
+    "duration": "6 mois",
+    "result": "47,6 % de répondeurs sous acupuncture traditionnelle contre 44,2 % sous acupuncture factice (absence de supériorité sur le simulacre).",
+    "limitations": "Biais potentiels d'aveuglement et d'attente ; erratum éditeur publié dans Arch Intern Med 2007;167(19):2072 sans PMID distinct.",
+    "values": [
+      "1162",
+      "47.6",
+      "44.2"
+    ],
+    "fr": [
+      "GERAC",
+      "factice"
+    ],
+    "en": [
+      "GERAC",
+      "sham"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16437523/",
+    "locator": "Gates, Smith et Foxcroft, 2006 (CD005192.pub2), résumé",
+    "pages": [
+      "fiches/auriculotherapie"
+    ],
+    "population": "1 433 participants répartis dans 7 essais cliniques sur la dépendance à la cocaïne",
+    "intervention": "Acupuncture auriculaire",
+    "comparator": "Simulation ou absence d'intervention",
+    "outcome": "Abstinence et rétention dans la prise en charge",
+    "duration": "Selon les essais inclus",
+    "result": "Aucun avantage établi de l'acupuncture auriculaire face à une simulation ou à l'absence d'intervention.",
+    "limitations": "Revue Cochrane CD005192.pub2 (2006) ; faible qualité globale des essais inclus et statut éditeur actuel à confirmer auprès de l'éditeur.",
+    "values": [
+      "7",
+      "1433"
+    ],
+    "fr": [
+      "cocaïne",
+      "simulation"
+    ],
+    "en": [
+      "cocaine",
+      "sham"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28306531/",
+    "locator": "Grosjean, Benini et Carayon, 2017, résultats",
+    "pages": [
+      "fiches/microkinesitherapie"
+    ],
+    "population": "61 personnes atteintes du syndrome de l'intestin irritable (2 perdus de vue)",
+    "intervention": "Microkinésithérapie",
+    "comparator": "Procédure de simulation",
+    "outcome": "Amélioration rapportée après la première séance",
+    "duration": "Suivi d'un mois",
+    "result": "74 % d'amélioration dans le groupe traité contre 38 % sous simulation.",
+    "limitations": "Faible effectif, suivi d'un mois, participation des deux fondateurs de la méthode à l'étude ; l'essai ne teste pas l'existence de mémoires cellulaires et appelle une confirmation indépendante.",
+    "values": [
+      "61",
+      "74",
+      "38"
+    ],
+    "fr": [
+      "simulation",
+      "fondateurs"
+    ],
+    "en": [
+      "sham",
+      "founders"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33764479/",
+    "locator": "Faetani et coll., 2021, résumé",
+    "pages": [
+      "fiches/mesotherapie"
+    ],
+    "population": "Patients inclus dans 7 essais randomisés sur les douleurs musculo-squelettiques",
+    "intervention": "Mésothérapie intradermique",
+    "comparator": "Traitements par voie générale",
+    "outcome": "Réduction de la douleur musculo-squelettique",
+    "duration": "Variable selon les essais inclus",
+    "result": "Réduction de la douleur rapportée dans 7 essais face à des traitements par voie générale.",
+    "limitations": "Forte hétérogénéité des médicaments, techniques et rythmes d'injection ne permettant pas de démontrer une supériorité générale de la voie intradermique.",
+    "values": [
+      "7"
+    ],
+    "fr": [
+      "musculo-squelettique",
+      "supériorité générale"
+    ],
+    "en": [
+      "musculoskeletal",
+      "general superiority"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38922232/",
+    "locator": "Gava et Turrini, 2024, résumé",
+    "pages": [
+      "fiches/fleurs-de-bach"
+    ],
+    "population": "87 professionnels infirmiers de soins primaires",
+    "intervention": "Thérapie florale de Bach",
+    "comparator": "Diluant placebo",
+    "outcome": "Stress perçu",
+    "duration": "Suivi de l'essai randomisé",
+    "result": "Aucune différence significative entre les groupes sur le stress perçu (p = 0,750).",
+    "limitations": "Baisse temporelle intra-groupe similaire dans les deux bras ; effectif modeste.",
+    "values": [
+      "87",
+      "0.750"
+    ],
+    "fr": [
+      "placebo",
+      "stress perçu"
+    ],
+    "en": [
+      "placebo",
+      "perceived stress"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40855750/",
+    "locator": "Escolà-Gascón et coll., 2025, résultats et tableau 2",
+    "pages": [
+      "fiches/lithotherapie"
+    ],
+    "population": "138 adultes répartis selon leurs croyances envers les cristaux",
+    "intervention": "Quartz rose",
+    "comparator": "Imitation d'aspect similaire",
+    "outcome": "Évolution des scores d'anxiété",
+    "duration": "14 jours",
+    "result": "Diminution de l'anxiété dans les deux groupes chez les croyants ; aucune différence significative entre le quartz rose et l'imitation.",
+    "limitations": "Inversion probable d'effectifs en en-tête de sous-groupes du tableau 2 (N = 35 et N = 37 au regard des 70 croyants et 68 non-croyants du texte), sans modifier le résultat négatif.",
+    "values": [
+      "138",
+      "14",
+      "35",
+      "37"
+    ],
+    "fr": [
+      "imitation",
+      "aucune différence significative"
+    ],
+    "en": [
+      "imitation",
+      "no significant difference"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38802578/",
+    "locator": "Delgado-Lima et coll., 2024 (PMC11416427), résultats",
+    "pages": [
+      "fiches/olfactotherapie"
+    ],
+    "population": "Participants de 36 articles (45 estimations) en rééducation olfactive médicale",
+    "intervention": "Entraînement olfactif médical structuré (distinct de la méthode psycho-énergétique)",
+    "comparator": "Mesures avant et après entraînement (comparaison pré/post)",
+    "outcome": "Évolution du score olfactif global (g de Hedges)",
+    "duration": "Variable selon la durée d'entraînement",
+    "result": "Changement moyen standardisé de g = 0,755 (IC à 95 % de 0,572 à 0,937).",
+    "limitations": "Comparaison avant–après ne permettant pas à elle seule d'isoler l'effet de l'entraînement de la récupération spontanée ; variation selon l'âge et la durée.",
+    "values": [
+      "36",
+      "45",
+      "0.755",
+      "0.572",
+      "0.937"
+    ],
+    "fr": [
+      "avant–après",
+      "récupération spontanée"
+    ],
+    "en": [
+      "before-and-after",
+      "spontaneous recovery"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38679615/",
+    "locator": "Hofinger et coll., 2024 (PMC11056339), résumé",
+    "pages": [
+      "fiches/medecine-anthroposophique"
+    ],
+    "population": "28 298 patients issus de 28 publications sur le gui (Viscum album) en oncologie",
+    "intervention": "Extraits de gui en complément des soins oncologiques",
+    "comparator": "Soins témoins sans gui",
+    "outcome": "Survie globale (Hazard Ratio)",
+    "duration": "Selon les publications incluses",
+    "result": "Association globale HR = 0,61 (IC à 95 % [0,53 ; 0,7]), mais résultat non statistiquement significatif dans les ECR à moindre risque de biais (HR = 0,78 ; IC à 95 % [0,30 ; 2,00]).",
+    "limitations": "Forte sensibilité au risque de biais des études non randomisées ou mal aveuglées ; borne supérieure 0,7 reprise verbatim de l'abstract PubMed.",
+    "values": [
+      "28",
+      "28298",
+      "0.61",
+      "0.53",
+      "0.7",
+      "0.78",
+      "0.30",
+      "2.00"
+    ],
+    "fr": [
+      "moindre risque de biais",
+      "statistiquement significative"
+    ],
+    "en": [
+      "lower risk of bias",
+      "statistically significant"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19814609/",
+    "locator": "Regnier et coll., 2009, résultats",
+    "pages": [
+      "fiches/plasma-de-quinton"
+    ],
+    "population": "16 patients pris en charge pour infections cutanées à mycobactéries après mésothérapie",
+    "intervention": "Drainage chirurgical et antibiothérapie prolongée (rapport de sécurité sur injections)",
+    "comparator": "Série de cas (sans groupe témoin)",
+    "outcome": "Durée d'antibiothérapie et guérison clinique",
+    "duration": "Suivi jusqu'à 2 ans (délai moyen de guérison de 6,2 mois)",
+    "result": "Tous les 16 patients ont eu un drainage chirurgical ; 14 ont reçu des antibiotiques pendant 14 semaines en moyenne ; 15 patients ont guéri en 6,2 mois en moyenne (1 non guéri à deux ans).",
+    "limitations": "Données issues d'autres injections (mésothérapie), qui ne mesurent pas la fréquence des infections liées au plasma de Quinton.",
+    "values": [
+      "16",
+      "14",
+      "15",
+      "6.2"
+    ],
+    "fr": [
+      "mésothérapie",
+      "antibiotiques"
+    ],
+    "en": [
+      "mesotherapy",
+      "antibiotics"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17610057/",
+    "locator": "Corbett, Shickman et Ferrer, 2008, résultats",
+    "pages": [
+      "fiches/therapies-neurosensorielles"
+    ],
+    "population": "Enfants présentant un trouble du spectre de l'autisme",
+    "intervention": "Musiques filtrées selon la méthode Tomatis",
+    "comparator": "Musiques témoins non filtrées (essai croisé en double aveugle)",
+    "outcome": "Variation moyenne des compétences linguistiques",
+    "duration": "Durée de l'essai croisé",
+    "result": "Dans le premier groupe, variation moyenne de 17,41 % sous méthode Tomatis contre 24,84 % sous condition placebo.",
+    "limitations": "Amélioration indépendante du traitement reçu ; faible effectif de l'essai croisé.",
+    "values": [
+      "17.41",
+      "24.84"
+    ],
+    "fr": [
+      "Tomatis",
+      "indépendante du traitement"
+    ],
+    "en": [
+      "Tomatis",
+      "unrelated to treatment"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28912904/",
+    "locator": "Payrau et coll., 2017, résultats",
+    "pages": [
+      "fiches/fasciatherapie"
+    ],
+    "population": "308 patients consultant des centres de médecines complémentaires",
+    "intervention": "Séance unique auto-choisie de fasciathérapie, réflexologie, hypnose ou musicothérapie",
+    "comparator": "Groupe témoin de simple repos (sans randomisation)",
+    "outcome": "Score d'anxiété STAI-Y avant et après la séance",
+    "duration": "Séance unique sans suivi",
+    "result": "Baisse significative de l'anxiété également observée dans le groupe témoin de simple repos (-6,38 ; p < 0,01).",
+    "limitations": "Étude observationnelle non randomisée avec auto-sélection, absence d'aveugle et absence de suivi empêchant toute conclusion causale.",
+    "values": [
+      "308",
+      "-6.38",
+      "0.01"
+    ],
+    "fr": [
+      "non randomisée",
+      "repos"
+    ],
+    "en": [
+      "non-randomized",
+      "resting"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35045979/",
+    "locator": "Buiret et Lantheaume, 2024, résumé",
+    "pages": [
+      "fiches/reflexologie"
+    ],
+    "population": "Patients atteints de cancer recevant des soins de bien-être (374 séances)",
+    "intervention": "Séances de réflexologie plantaire (19,0 % des séances, soit environ 71 séances)",
+    "comparator": "Étude observationnelle pré/post sans groupe témoin",
+    "outcome": "Douleur induite par la séance de réflexologie",
+    "duration": "Évaluation immédiate après la séance",
+    "result": "Un cas de douleur induite sur 374 séances totales (0,27 %, arrondi à 0,3 % dans l'article ; près de 1,4 % des séances de réflexologie).",
+    "limitations": "Étude observationnelle pré/post sans groupe contrôle ; arrondi éditorial à 1 décimale (1/374 = 0,2674 %).",
+    "values": [
+      "374",
+      "19.0",
+      "0.27",
+      "0.3",
+      "71",
+      "1.4"
+    ],
+    "fr": [
+      "374",
+      "0,3",
+      "19,0"
+    ],
+    "en": [
+      "374",
+      "0.3",
+      "19.0"
+    ]
+  },
+  {
+    "source": "https://www3.gobiernodecanarias.org/sanidad/scs/content/d6d4765d-2f5f-11ed-97ce-d9ad940f0a97/SESCS_2019_PS_REFLEXOLOGIA.pdf#page=45",
+    "locator": "SESCS, 2022 (NIPO 133-21-037-3), section IV.2.2.1 et figure 5",
+    "pages": [
+      "fiches/reflexologie"
+    ],
+    "population": "666 participants répartis dans 8 études comparatives",
+    "intervention": "Réflexologie plantaire",
+    "comparator": "Massage ordinaire du pied sans ciblage réflexologique",
+    "outcome": "Variation des scores d'anxiété (SMD)",
+    "duration": "Variable selon les études incluses",
+    "result": "Différence moyenne standardisée de -0,20 (IC à 95 % de -0,36 à -0,03 ; I² = 11 %).",
+    "limitations": "Diversité et faible qualité méthodologique globale des études ; cet écart ne valide pas la carte des points réflexes et aucune différence n'apparaît pour la douleur, la fatigue, la dépression, la qualité de vie, le sommeil ou la tension artérielle.",
+    "values": [
+      "8",
+      "666",
+      "-0.20",
+      "-0.36",
+      "-0.03",
+      "11"
+    ],
+    "fr": [
+      "massage",
+      "faible qualité méthodologique"
+    ],
+    "en": [
+      "massage",
+      "poor methodological quality"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32851775/",
+    "locator": "Shankland et al., 2021, notice PubMed (texte intégral PAYWALL_BLOCKED)",
+    "pages": [
+      "fiches/methode-vittoz"
+    ],
+    "population": "Participants à un programme de groupe contemporain dérivé de la méthode Vittoz (FoVeaⓇ)",
+    "intervention": "Programme structuré de pleine conscience informelle inspiré de la méthode Vittoz (FoVeaⓇ)",
+    "comparator": "Non vérifié sur texte intégral (accès éditeur HTTP 403 / PAYWALL_BLOCKED)",
+    "outcome": "Santé mentale et bien-être (absence d'évaluation de la méthode Vittoz historique)",
+    "duration": "Non vérifié sur texte intégral",
+    "result": "0 essai contrôlé randomisé spécifique de la méthode Vittoz historique ; 1 étude indexée sur un programme dérivé (FoVeaⓇ, 2021) non accessible en texte intégral.",
+    "limitations": "Texte intégral inaccessible (Wiley HTTP 403, PAYWALL_BLOCKED) : aucune critique méthodologique ni extraction de taille d'effet réalisée sur résumé seul.",
+    "values": [
+      "32851775",
+      "2021"
+    ],
+    "fr": [
+      "Shankland",
+      "FoVea",
+      "texte intégral"
+    ],
+    "en": [
+      "Shankland",
+      "FoVea",
+      "full text"
     ]
   }
 ]

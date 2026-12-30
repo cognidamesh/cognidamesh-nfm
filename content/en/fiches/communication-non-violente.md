@@ -91,7 +91,7 @@ Studies in schools, parenting, workplaces, and intergroup conflicts yield simila
 - **Parenting and corrections:** a small non-randomized study of `38` parents in Hong Kong (**Mo et al., 2025**, `DOI 10.1177/10497315251381256`); an uncontrolled pre-post pilot in `30` male parolees (**Marlow et al., 2012, `PMID 22095007`**, `37%` total attrition, `11/30`, including `26%` due to relapse or rearrest) cannot support causal inference either.
 - **Workplaces and intergroup settings:** a non-randomized field study of `56` healthcare staff (**Wacker & Dziobek, 2018, `PMID 27977228`**) suffered baseline selection bias (+3 years of education in volunteers) and found no difference on perspective-taking or empathic concern; in an intergroup conflict trial with an active control (**Avichail et al., 2024**, `DOI 10.1111/jasp.13033`, `N = 220`), immediate empathy gains **vanished at six weeks**.
 
-On `ClinicalTrials.gov` as of 20 December 2026, four registered trials (`NCT07503132`, `NCT05371002` suspended, `NCT06943105`, and `NCT07826702`) list no posted results.
+On `ClinicalTrials.gov` as of 20 December 2026, four registered trials (`NCT07503132` completed and retrospectively registered +476 days, `NCT05371002` suspended, `NCT06943105` completed with post-completion update, and `NCT07826702` not yet recruiting) list no posted results.
 
 ### Contextual effects and measurement biases
 
@@ -151,7 +151,7 @@ Warning signs to watch for:
 - **Grossman P.** *Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory*. *Biol Psychol* 2023. PMID: `37230290`. DOI: `10.1016/j.biopsycho.2023.108589`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37230290/).
 - **Grossman P, Ackland GL, Allen AM, et al.** *Why The Polyvagal Theory Is Untenable: An international expert evaluation of the polyvagal theory...* *Clin Neuropsychiatry* 2026. PMID: `41768017`. DOI: `10.36131/cnfioritieditore20260110`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/41768017/).
 - **Gómez JM, Verdú M, González-Megías A, et al.** *The phylogenetic roots of human lethal violence*. *Nature* 2016. PMID: `27680701`. DOI: `10.1038/nature19758`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27680701/).
-- **ClinicalTrials.gov** (checked 20 December 2026): registered protocols `NCT07503132`, `NCT05371002` (suspended), `NCT06943105`, and `NCT07826702`, with no posted results.
+- **ClinicalTrials.gov** (checked 20 December 2026): registered protocols `NCT07503132` (completed, retrospectively registered +476 days), `NCT05371002` (suspended), `NCT06943105` (completed, post-completion update), and `NCT07826702` (not yet recruiting), with no posted results.
 - **Center for Nonviolent Communication (CNVC).** [*Financial Results* (public IRS Form 990 filings)](https://www.cnvc.org/about/governance/financial-results) (reported annual revenue data for FY2021–FY2025).
 
 ### Further reading and science communication

@@ -85,7 +85,7 @@ A trial comparing reflexology with usual care alone also captures effects of att
 
 ## Documented risks, loss of chance, and vigilance
 
-Direct physical side effects are uncommon and mild: in an uncontrolled oncology wellness study (**Buiret & Lantheaume, 2024, `PMID 35045979`**), one case of plantar pain occurred across `374` total wellness sessions (`0.3%` overall; reflexology accounted for `19.0%` or roughly 71 sessions, i.e., ~`1.4%` of reflexology sessions). Basic caution still applies in diabetic neuropathy, deep vein thrombosis, severe vascular disease, or foot injury.
+Direct physical side effects are uncommon and mild: in an uncontrolled oncology wellness study (**Buiret & Lantheaume, 2024, `PMID 35045979`**), one case of plantar pain occurred across `374` total wellness sessions (`0.27%`, rounded to `0.3%` in the paper; reflexology accounted for `19.0%` or roughly 71 sessions, i.e., ~`1.4%` of reflexology sessions). Basic caution still applies in diabetic neuropathy, deep vein thrombosis, severe vascular disease, or foot injury.
 
 The main hazards are indirect. Claiming to detect visceral or hormonal disease by palpating the foot risks false reassurance or groundless alarm while bordering on unlicensed medical practice. France's **MIVILUDES** (2021 Report, p. 41; 2022–2024 Report, p. 49) warns of non-healthcare practitioners setting up inside medical centers and flags serious loss of medical chance when reflexology replaces cancer treatments or proper perinatal and pediatric care (see [Perinatal health and early childhood](/en/dossiers/perinatalite-petite-enfance/)).
 

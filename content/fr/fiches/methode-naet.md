@@ -61,7 +61,7 @@ En France, le rapport d'enquête du Sénat n° 480 du 3 avril 2013 sur l'influen
 Deux essais en double aveugle déjà analysés dans la fiche [kinésiologie](/fr/fiches/kinesiologie/) réfutent directement la capacité du test musculaire à identifier une substance allergisante ou toxique contenue dans un flacon scellé :
 
 - `Lüdtke et coll. (2001)` (`PMID 11926427`) ont évalué `7` patients allergiques au venin de guêpe examinés par `4` praticiens face à `10` flacons actifs et `10` placebos présentés en ordre aléatoire. La reproductibilité inter-examinateurs était quasi nulle (kappa global de `0,03`, IC à 95 % `-0,02` à `+0,07`), avec une sensibilité de `40` % et une spécificité de `60` %, indiscernables d'un tirage au sort.
-- `Schwartz et coll. (2014)` (`PMID 24607076`) ont testé `51` participants sur `151` séries d'essais en double aveugle (flacon d'hydroxylamine contre sérum physiologique). Les praticiens et le dynamomètre ont obtenu `80` identifications exactes sur `151` (`53` % ; `p = 0,258`), un résultat compatible avec le seul hasard.
+- `Schwartz et coll. (2014)` (`PMID 24607076`) ont testé `51` participants sur `151` séries d'essais en double aveugle (flacon d'hydroxylamine contre sérum physiologique). Les praticiens et le dynamomètre ont obtenu `80` identifications exactes sur `151` (`53 %` ; test binomial exact unilatéral `p = 0,258`, soit `p = 0,515` en bilatéral), un résultat compatible avec le seul hasard.
 
 ### Absence d'essai contrôlé validant la méthode NAET
 

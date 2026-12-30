@@ -101,8 +101,8 @@ Signaux d'alerte devant inciter à la prudence :
 - **Philips CA, et al.** *Ashwagandha-induced liver injury — A case series from India and systematic review*. *Hepatol Commun* 2023. PMID : `37756041`. DOI : `10.1097/hc9.0000000000000270`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37756041/).
 - **Björnsson HK, et al.** *Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network*. *Liver Int* 2020;40(4):825–829. PMID : `31991029`. DOI : `10.1111/liv.14393`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/31991029/).
 - **Karousatos CM, et al.** *Ayurvedic herbal medicine-induced liver injury: a case series and literature review*. *BMC Complement Med Ther* 2021;21:91. PMID : `33714265`. DOI : `10.1186/s12906-021-03251-z`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/33714265/).
-- **Philips CA, et al.** *Herbal and Dietary Supplement-induced Liver Injury in Asia*. *J Clin Transl Hepatol* 2019;7(3):256–264. PMID : `31608219`. DOI : `10.14218/jcth.2019.00024`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/31608219/).
-- **Sadler M, Bell S.** *Ayurvedic plumbism*. *Intern Med J* 2017;47(7):831–832. PMID : `28677317`. DOI : `10.1111/imj.13478`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/28677317/).
+- **Philips CA, et al.** *Complementary and Alternative Medicine-related Drug-induced Liver Injury in Asia*. *J Clin Transl Hepatol* 2019;7(3):263–274. PMID : `31608219`. DOI : `10.14218/jcth.2019.00024`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/31608219/).
+- **Sadler M, Bell S.** *Ayurvedic plumbism*. *Intern Med J* 2017;47(7):823–825. PMID : `28677317`. DOI : `10.1111/imj.13478`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/28677317/).
 - **Agarwal V, Abhijnhan A, Raviraj P.** *Ayurvedic medicine for schizophrenia*. *Cochrane Database Syst Rev* 2007;(4):CD006867. PMID : `17943922`. DOI : `10.1002/14651858.cd006867`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/17943922/).
 
 ### Lectures complémentaires et vulgarisation scientifique

@@ -53,7 +53,7 @@ The procedural scope of this ruling must be stated precisely: the Council of Sta
 
 ## State of clinical evidence
 
-**Negative documentary searches (28 December 2026).** A targeted **PubMed** search for `"Niromathe"` returned **`0` results**. An audited **OpenAlex** query (`Niromathe OR "Niromathé"`) found **no peer-reviewed clinical study**: the four unverified items returned consisted of one self-deposited Zenodo technical note (`10.5281/zenodo.17711326`, not verified on Crossref and not peer-reviewed) and three unindexed theses without DOIs, excluded as clinical evidence.
+**Negative documentary searches (28 December 2026).** A targeted **PubMed** search for `"Niromathe"` returned **`0` results**. An audited **OpenAlex** query (`Niromathe OR "Niromathé"`) found **no peer-reviewed clinical study**: the four unverified items returned consisted of one self-deposited Zenodo technical note (`10.5281/zenodo.17711326`, DataCite/Zenodo concept DOI resolving to `10.5281/zenodo.17711327`, self-deposited technical note dated 25 November 2025, `CC BY 4.0`, not peer-reviewed) and three unindexed theses without DOIs, excluded as clinical evidence.
 
 Targeted searches across English-language scientific and skeptical popularization sites similarly returned **no independent English-language sources**, reflecting the **France-specific** footprint of the method (only the official English translation of the September 2026 CNOMK table exists, listed in Tier 1). These negative searches carry the usual limits of targeted queries and cannot rule out internal school handouts or unindexed texts.
 
@@ -82,7 +82,7 @@ Red flags:
 - **French Council of State (14 November 2025).** [*Decision No. 492235* (`ECLI:FR:CECHR:2025:492235.20251114`, in French)](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-11-14/492235).
 - **CNOMK (France, September 2026).** [*Official Portal — Reported Illusory Techniques* (in French)](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (linking to `tableau_techniques_illusoires_final-11-09-2026.pdf`, French p. 16/37, and `tableau_techniques_illusoires_final-290926_en_fin.pdf`, English p. 35/36, listing the Niromathé method with reference to decision No. `492235`).
 - **CDO MK Rhône / CNO (France, 25 August 2026).** [*CNO Legal Newsletter — July 2026* (in French)](https://rhone.ordremk.fr/2026/08/25/newsletter-juridique-du-cno-juillet-26-3-3/).
-- **Negative documentary searches (28 December 2026).** PubMed: `"Niromathe"` (`0` results); OpenAlex: `Niromathe OR "Niromathé"` (`0` peer-reviewed clinical studies; Zenodo technical note `10.5281/zenodo.17711326` unverified on Crossref and three unindexed theses excluded); English-language skeptical/popularization search (`0` independent sources found — France-specific practice).
+- **Negative documentary searches (28 December 2026).** PubMed: `"Niromathe"` (`0` results); OpenAlex: `Niromathe OR "Niromathé"` (`0` peer-reviewed clinical studies; self-deposited technical note dated 25 November 2025 (`10.5281/zenodo.17711326`, DataCite/Zenodo concept DOI resolving to `10.5281/zenodo.17711327`, `CC BY 4.0`, not peer-reviewed) and three unindexed theses excluded); English-language skeptical/popularization search (`0` independent sources found — France-specific practice).
 
 ### Further reading and science communication
 

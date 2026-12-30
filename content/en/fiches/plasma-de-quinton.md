@@ -36,7 +36,7 @@ Before modern intravenous fluid resuscitation, standardized sterile electrolytes
 
 ## Biological plausibility and regulatory framework
 
-Biochemically, raw seawater is no match for human blood plasma. Its sodium and chloride concentrations sit roughly three times higher than human blood, and it contains no plasma proteins, glucose, or physiological bicarbonate buffers. Diluted to isotonic strength (0.9% total salts), a drinkable ampoule supplies plain water and sodium chloride alongside trace amounts of other minerals easily met through an ordinary diet. Claiming that cold filtration preserves "living" properties in seawater is vitalism, not solution chemistry.
+Biochemically, raw seawater is no match for human blood plasma. Its sodium and chloride concentrations sit roughly three times higher than human blood, and it contains no plasma proteins, glucose, or physiological bicarbonate buffers. Diluted to isotonic strength (0.9% total salts, i.e. 9‰), a drinkable ampoule supplies plain water and sodium chloride alongside trace amounts of other minerals easily met through an ordinary diet. Claiming that cold filtration preserves "living" properties in seawater is vitalism, not solution chemistry.
 
 In France, neither a drinkable ampoule sold as a dietary supplement nor a nasal hygiene spray is intended for injection. Delisting from reimbursement, discontinuation of sales and withdrawal of marketing authorization are separate events. Without a decision identifying the former injectable product, the date of any withdrawal of authorization remains unverified.
 

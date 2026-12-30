@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, the **Poyet method** (sometimes marketed as fluidic or informational osteopathy) is rated **No evidence of specific efficacy**. This aligns across the catalog with other unvalidated manual practices claiming subtle palpation of supposed tissue micromovements, including [microkinesitherapy](/en/fiches/microkinesitherapie/), [fasciatherapy](/en/fiches/fasciatherapie/), and etiopathy.
 
-Developed by Maurice-Raymond Poyet, the technique blends cranial osteopathy ideas with concepts borrowed from Chinese medicine. It has **no relevant clinical study** indexed in PubMed as of 27 December 2026 and appears on page 6/36 of the *Table of Reported Illusory Techniques* published in 2026 by France's **National Council of the Order of Physiotherapists (CNOMK)** (French edition of 24 July 2026 and English edition of 14 September 2026).
+Developed by Maurice-Raymond Poyet, the technique blends cranial osteopathy ideas with concepts borrowed from Chinese medicine. It has **no relevant clinical study** indexed in PubMed as of 27 December 2026 and appears on page 6 of the *Table of Reported Illusory Techniques* published in September 2026 by France's **National Council of the Order of Physiotherapists (CNOMK)** (French edition of 11 September 2026, p. 6/37; English edition of 29 September 2026, p. 6/36).
 
 | Common claim or indication | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -44,7 +44,7 @@ The method rests on a putative PRM claimed to animate all body tissues, bones, a
 
 ### CNOMK position (2026) and Senate reference
 
-In its 2026 *Table of Reported Illusory Techniques* (*Manual methods — vitalism / self-healing*, p. 6/36 in both FR and EN editions), **CNOMK** flags four explicit reasons for vigilance:
+In its 2026 *Table of Reported Illusory Techniques* (*Manual methods — vitalism / self-healing*, p. 6/37 in the FR edition and p. 6/36 in the EN edition), **CNOMK** flags four explicit reasons for vigilance:
 
 1. self-inspired discovery;
 2. lack of scientific validation;
@@ -61,7 +61,7 @@ This negative search has standard limits: it does not capture unindexed theses, 
 
 ### Epistemic bearings
 
-- **Established facts:** as of 27 December 2026, PubMed indexes no relevant clinical study on the Poyet method (the sole broad-search hit, `PMID 30030659`, is a urology homonym); CNOMK (2026) lists the method in its table of reported illusory techniques (p. 6/36 FR and EN).
+- **Established facts:** as of 27 December 2026, PubMed indexes no relevant clinical study on the Poyet method (the sole broad-search hit, `PMID 30030659`, is a urology homonym); CNOMK (2026) lists the method in its table of reported illusory techniques (p. 6/37 FR and p. 6/36 EN).
 - **Inferences:** relaxation reported after a very gentle session is plausibly explained by lying quietly, interpersonal attention, and contextual effects.
 - **What remains unknown:** the actual incidence of delayed diagnoses associated with exclusive reliance on this practice and the exact number of practitioners offering it in France or Europe.
 
@@ -81,7 +81,7 @@ Red flags:
 
 ### Evidence reviews, studies and official documents
 
-- **CNOMK (2026).** [*Table of Reported Illusory Techniques* — official portal](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (French edition of 24 July 2026, `tableau_techniques_illusoires_final-240726.pdf`, "Méthode Poyet" entry, p. 6/36; official English edition of 14 September 2026, `tableau_techniques_illusoires_final-14092026_en_fin.pdf`, p. 6/36).
+- **CNOMK (2026).** [*Table of Reported Illusory Techniques* — official portal](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (French edition of 11 September 2026, `tableau_techniques_illusoires_final-11-09-2026.pdf`, "Méthode Poyet" entry, p. 6/37; official English edition of 29 September 2026, `tableau_techniques_illusoires_final-290926_en_fin.pdf`, p. 6/36).
 - **Dated negative PubMed search (27 December 2026).** Targeted query: `"methode Poyet"[Title/Abstract] OR "Poyet method"[Title/Abstract] OR ("Poyet"[Title/Abstract] AND "osteopath*"[Title/Abstract])` (`0` hits); broader query: `"methode Poyet" OR "Poyet osteopathy"` (`1` homonymous false positive excluded below).
 - **Explicitly excluded homonymous false positive — Fankhauser CD, Poyet C, Kroeze SGC et al. (2019).** *Current and potential future role of PSMA-PET in patients with castration-resistant prostate cancer*. *World J Urol* 37(3):457–467 (prostate imaging unrelated to the Poyet method). PMID: `30030659`. DOI: [`10.1007/s00345-018-2408-2`](https://doi.org/10.1007/s00345-018-2408-2). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30030659/).
 

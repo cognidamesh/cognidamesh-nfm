@@ -91,7 +91,7 @@ Dans les domaines scolaire, parental, professionnel et intergroupes, les essais 
 - **Parentalité et milieu carcéral :** une petite étude non randomisée menée à Hong Kong auprès de `38` parents (**Mo et coll., 2025**, `DOI 10.1177/10497315251381256`) ; un essai pilote non contrôlé auprès de `30` personnes placées sous main de justice (**Marlow et coll., 2012, `PMID 22095007`**, `37 %` d'attrition totale, soit `11/30`, dont `26 %` pour rechute ou nouvelle arrestation) ne permet pas non plus de conclusion causale.
 - **Travail et conflits intergroupes :** une étude de terrain contrôlée non randomisée auprès de `56` soignants (**Wacker & Dziobek, 2018, `PMID 27977228`**) souffre d'un biais de sélection initial (+3 ans d'études chez les volontaires) et ne trouve aucune différence sur la prise de perspective ni le souci empathique ; en contexte de conflit intergroupe, un essai randomisé avec groupe contrôle actif (**Avichail et coll., 2024**, `DOI 10.1111/jasp.13033`, `N = 220`) montre un gain d'empathie immédiat qui **disparaît à six semaines**.
 
-Enfin, sur `ClinicalTrials.gov` au 20 décembre 2026, quatre essais enregistrés (`NCT07503132`, `NCT05371002` suspendu, `NCT06943105` et `NCT07826702`) n'affichent aucun résultat publié.
+Enfin, sur `ClinicalTrials.gov` au 20 décembre 2026, quatre essais enregistrés (`NCT07503132` achevé et enregistré rétrospectivement à +476 jours, `NCT05371002` suspendu, `NCT06943105` achevé avec mise à jour post-achèvement et `NCT07826702` pas encore en recrutement) n'affichent aucun résultat publié.
 
 ### Effets contextuels et biais de mesure
 
@@ -151,7 +151,7 @@ Signaux d'alerte devant inciter à la prudence :
 - **Grossman P.** *Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory*. *Biol Psychol* 2023. PMID : `37230290`. DOI : `10.1016/j.biopsycho.2023.108589`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37230290/).
 - **Grossman P, Ackland GL, Allen AM, et al.** *Why The Polyvagal Theory Is Untenable: An international expert evaluation of the polyvagal theory...* *Clin Neuropsychiatry* 2026. PMID : `41768017`. DOI : `10.36131/cnfioritieditore20260110`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/41768017/).
 - **Gómez JM, Verdú M, González-Megías A, et al.** *The phylogenetic roots of human lethal violence*. *Nature* 2016. PMID : `27680701`. DOI : `10.1038/nature19758`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/27680701/).
-- **ClinicalTrials.gov** (consultation du 20 décembre 2026) : protocoles enregistrés `NCT07503132`, `NCT05371002` (suspendu), `NCT06943105` et `NCT07826702`, sans résultats publiés.
+- **ClinicalTrials.gov** (consultation du 20 décembre 2026) : protocoles enregistrés `NCT07503132` (achevé, enregistré rétrospectivement à +476 jours), `NCT05371002` (suspendu), `NCT06943105` (achevé, mise à jour post-achèvement) et `NCT07826702` (pas encore en recrutement), sans résultats publiés.
 - **Center for Nonviolent Communication (CNVC).** [*Financial Results* (déclarations fiscales publiques IRS Form 990)](https://www.cnvc.org/about/governance/financial-results) (données de recettes annuelles déclarées pour les exercices 2021 à 2025).
 
 ### Lectures complémentaires et vulgarisation scientifique

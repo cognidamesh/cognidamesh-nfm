@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, la **méthode Poyet** (parfois présentée comme une ostéopathie fluidique ou informationnelle) relève du niveau **Absence de preuve d'efficacité spécifique**. Ce classement est aligné par cohérence de catalogue avec d'autres pratiques manuelles non validées fondées sur une palpation subtile de micromouvements supposés, comme la [microkinésithérapie](/fr/fiches/microkinesitherapie/), la [fasciathérapie](/fr/fiches/fasciatherapie/) et l'étiopathie.
 
-Développée par Maurice-Raymond Poyet, cette approche associe des notions empruntées à l'ostéopathie crânienne et à la médecine chinoise. Elle ne dispose d'**aucune étude clinique pertinente** dans PubMed au 27 décembre 2026 et figure en page 6/36 du *Tableau des techniques illusoires signalées* publié par le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** en 2026 (éditions française du 24 juillet 2026 et anglaise du 14 septembre 2026).
+Développée par Maurice-Raymond Poyet, cette approche associe des notions empruntées à l'ostéopathie crânienne et à la médecine chinoise. Elle ne dispose d'**aucune étude clinique pertinente** dans PubMed au 27 décembre 2026 et figure en page 6 du *Tableau des techniques illusoires signalées* publié par le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** en septembre 2026 (édition française du 11 septembre 2026, p. 6/37 ; édition anglaise du 29 septembre 2026, p. 6/36).
 
 | Indication ou allégation courante | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
@@ -44,7 +44,7 @@ Le socle conceptuel de la méthode repose sur un MRP supposé animer de façon r
 
 ### Position du CNOMK (2026) et citation parlementaire
 
-Dans son *Tableau des techniques illusoires signalées* (2026, section *Méthodes manuelles — corpus vitalisme / auto-guérison*, p. 6/36 des éditions FR et EN), le **CNOMK** identifie quatre motifs de vigilance explicites :
+Dans son *Tableau des techniques illusoires signalées* (2026, section *Méthodes manuelles — corpus vitalisme / auto-guérison*, p. 6/37 de l'édition FR et p. 6/36 de l'édition EN), le **CNOMK** identifie quatre motifs de vigilance explicites :
 
 1. le caractère auto-inspiré de la découverte ;
 2. l'absence de validation scientifique ;
@@ -61,7 +61,7 @@ Cette recherche négative comporte des limites méthodologiques : elle ne couvre
 
 ### Repères épistémiques
 
-- **Faits établis :** au 27 décembre 2026, PubMed ne recense aucune étude clinique pertinente sur la méthode Poyet (le seul résultat élargi `PMID 30030659` est un homonyme en urologie) ; le CNOMK (2026) classe la technique dans son tableau des techniques illusoires signalées (p. 6/36 FR et EN).
+- **Faits établis :** au 27 décembre 2026, PubMed ne recense aucune étude clinique pertinente sur la méthode Poyet (le seul résultat élargi `PMID 30030659` est un homonyme en urologie) ; le CNOMK (2026) classe la technique dans son tableau des techniques illusoires signalées (p. 6/37 FR et p. 6/36 EN).
 - **Inférences :** la détente ressentie après une séance très douce peut s'expliquer de façon plausible par la relaxation, la posture allongée, la qualité relationnelle et les effets contextuels.
 - **Ce qui reste inconnu :** la fréquence réelle des retards de diagnostic attribuables au recours exclusif à cette pratique et le volume exact de praticiens exerçant en France ou en Europe sous cette dénomination.
 
@@ -81,7 +81,7 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
-- **CNOMK (2026).** [*Tableau des techniques illusoires signalées* — portail officiel](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (édition française du 24 juillet 2026, `tableau_techniques_illusoires_final-240726.pdf`, fiche « Méthode Poyet », p. 6/36 ; édition anglaise officielle du 14 septembre 2026, `tableau_techniques_illusoires_final-14092026_en_fin.pdf`, p. 6/36).
+- **CNOMK (2026).** [*Tableau des techniques illusoires signalées* — portail officiel](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (édition française du 11 septembre 2026, `tableau_techniques_illusoires_final-11-09-2026.pdf`, fiche « Méthode Poyet », p. 6/37 ; édition anglaise officielle du 29 septembre 2026, `tableau_techniques_illusoires_final-290926_en_fin.pdf`, p. 6/36).
 - **Recherche documentaire négative PubMed (27 décembre 2026).** Requête ciblée : `"methode Poyet"[Title/Abstract] OR "Poyet method"[Title/Abstract] OR ("Poyet"[Title/Abstract] AND "osteopath*"[Title/Abstract])` (`0` résultat) ; requête élargie : `"methode Poyet" OR "Poyet osteopathy"` (`1` faux positif homonyme écarté ci-dessous).
 - **Faux positif homonyme explicitement écarté — Fankhauser CD, Poyet C, Kroeze SGC et coll. (2019).** *Current and potential future role of PSMA-PET in patients with castration-resistant prostate cancer*. *World J Urol* 37(3):457–467 (imagerie prostatique sans aucun lien avec la méthode Poyet). PMID : `30030659`. DOI : [`10.1007/s00345-018-2408-2`](https://doi.org/10.1007/s00345-018-2408-2). [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/30030659/).
 
