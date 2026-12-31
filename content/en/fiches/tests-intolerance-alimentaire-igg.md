@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "EAACI, AAAAI, CSACI, and the French Society of Allergy unanimously reject food-specific IgG panels: these antibodies reflect immune tolerance rather than intolerance. Costly panels drive unjustified elimination diets and nutritional deficiencies."
 claimReviewed: "Food-specific IgG/IgG4 blood panels and unvalidated commercial lab tests (hair mineral analysis, alternative Lyme testing) accurately diagnose hidden food intolerances or chronic diseases."
 evidenceReason: "EAACI, AAAAI, CSACI, and the French Society of Allergy unanimously reject IgG food panels: these antibodies reflect physiological exposure and tolerance, leading to unnecessary elimination diets, nutritional deficiencies, or prolonged unproven treatments in unvalidated Lyme testing."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 87
@@ -29,7 +29,7 @@ Major international allergy societies (**EAACI 2008**, endorsed by **AAAAI 2010*
 - **Biological plausibility: null (P0).** Treating elevated food-specific IgG as proof of a "hidden intolerance" inverts established mucosal immunology. Validated allergy care (`P3`) sharply separates IgE-mediated allergy, celiac disease, and true enzymatic or digestive intolerances.
 - **Overall risk profile: high to critical.** Multi-food elimination diets causing deficiencies and disordered eating (especially hazardous in children), steep out-of-pocket fees (`€30` to `€500` per panel), delayed diagnoses, and hazardous prolonged antibiotics linked to unvalidated Lyme panels.
 
-> **For information only:** this sheet summarizes specialty-society guidelines and peer-reviewed evidence. It does not constitute medical advice or diagnosis. If you experience persistent digestive, skin, or systemic symptoms, consult a physician or allergist before excluding food groups. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet summarizes specialty-society guidelines and peer-reviewed evidence. It does not constitute medical advice or diagnosis. If you experience persistent digestive, skin, or systemic symptoms, consult a physician or allergist before excluding food groups. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

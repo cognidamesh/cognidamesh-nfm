@@ -10,7 +10,7 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **129 fichiers FR + 129 fichiers EN = 258 fichiers Markdown** :
+Total attendu à terme : **130 fichiers FR + 130 fichiers EN = 260 fichiers Markdown** :
 
 ### Pages socle & index (6 FR + 6 EN)
 
@@ -23,7 +23,7 @@ Total attendu à terme : **129 fichiers FR + 129 fichiers EN = 258 fichiers Mark
 | `fiches/index.md` | `fiches` | `fiches` | `/{lang}/fiches/` | `/{lang}/fiches/index.md` |
 | `dossiers/index.md` | `dossiers` | `dossiers` | `/{lang}/dossiers/` | `/{lang}/dossiers/index.md` |
 
-### Dossiers thématiques (6 FR + 6 EN)
+### Dossiers thématiques (7 FR + 7 EN)
 
 | Chemin relatif | `section` | `slug` | Route générée | Endpoint Markdown brut |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Total attendu à terme : **129 fichiers FR + 129 fichiers EN = 258 fichiers Mark
 | `dossiers/oncologie-integrative.md` | `dossiers` | `oncologie-integrative` | `/{lang}/dossiers/oncologie-integrative/` | `/{lang}/dossiers/oncologie-integrative/index.md` |
 | `dossiers/sante-integrative-entreprise-qvct.md` | `dossiers` | `sante-integrative-entreprise-qvct` | `/{lang}/dossiers/sante-integrative-entreprise-qvct/` | `/{lang}/dossiers/sante-integrative-entreprise-qvct/index.md` |
 | `dossiers/autisme-tsa-pratiques-non-validees.md` | `dossiers` | `autisme-tsa-pratiques-non-validees` | `/{lang}/dossiers/autisme-tsa-pratiques-non-validees/` | `/{lang}/dossiers/autisme-tsa-pratiques-non-validees/index.md` |
+| `dossiers/tdah-troubles-attention-fakemeds.md` | `dossiers` | `tdah-troubles-attention-fakemeds` | `/{lang}/dossiers/tdah-troubles-attention-fakemeds/` | `/{lang}/dossiers/tdah-troubles-attention-fakemeds/index.md` |
 
 ### Fiches pratiques évaluées (117 FR + 117 EN)
 
@@ -180,7 +181,7 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
-| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 258 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
+| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 260 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
 | `nofakemedUrl` | `string` (URL) | **Oui sur les 26 fiches historiques** (ou toute fiche disposant d'une page vérifiée sur `nofakemed.fr`) ; **optionnel / à omettre** sinon et hors `fiches/<slug>.md` | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
@@ -359,4 +360,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 258 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 260 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.

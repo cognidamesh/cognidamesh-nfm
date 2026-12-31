@@ -4,10 +4,10 @@ slug: "psychanalyse"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "Short-term psychodynamic therapies differ from classical psychoanalysis. For autism in children, French guidance reported lack of consensus in 2012. HAS explicitly recommends against psychoanalytic approaches in 2026."
+summary: "Short-term psychodynamic therapies differ from classical psychoanalysis. For autism in children, French guidance reported lack of consensus in 2012; HAS explicitly recommends against psychoanalytic approaches in autism (2026) and does not recommend them as a specific treatment for ADHD in children and adolescents (2024)."
 claimReviewed: "Short-term psychodynamic psychotherapy can reduce depressive symptoms in adults."
 evidenceReason: "Some brief psychodynamic therapies can reduce depressive symptoms in adults. This finding does not establish the efficacy of classical psychoanalysis."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 22
@@ -24,6 +24,7 @@ Furthermore, **classical multi-year psychoanalysis** (Freudian or Lacanian couch
 | Indication or practice | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Autism in infants, children and adolescents | Scientifically refuted or major hazard | Comprehensive interventions lacking consensus in 2012. In 2026, HAS explicitly advises against psychoanalysis and related approaches. Delayed access to appropriate support can cause harm. |
+| ADHD in children and adolescents | No evidence of specific efficacy | HAS (July/September 2024, p. 34) states that psychoanalysis-based psychotherapies are not a specific treatment for ADHD and are not recommended owing to insufficient evaluation. See the dossier [ADHD and unproven practices](/en/dossiers/tdah-troubles-attention-fakemeds/). |
 | Short-term psychodynamic therapies, particularly for adult depression | Limited or conflicting evidence | Possible improvements versus controls vary by comparison. The average advantage of CBT over other psychotherapies for depression is very small and not robust (Cuijpers et al., 2023). |
 | Classical multi-year psychoanalysis and Freudian or Lacanian causal theories | No evidence of specific efficacy | Studies of long-term psychoanalytic psychotherapy have yielded conflicting results (Smit et al., 2012). They do not establish the specific efficacy of classical analysis or validate its explanatory models. |
 
@@ -51,7 +52,8 @@ In France, only professionals on the national register of psychotherapists may u
 
 Institutional reviews and systematic meta-analyses draw a sharp boundary between clear exclusion in autism and limited findings in common adult disorders.
 
-- **Autism in children.** In 2012 HAS and Anesm placed psychoanalytic approaches among comprehensive interventions lacking consensus (p. 27). In February 2026 HAS listed psychoanalysis and other interventions based on psychoanalytic approaches among interventions that are not recommended (§ 3.1.3, p. 28). Packing appears separately on that list. These recommendations cover autism in infants, children and adolescents. They cannot establish guidance for ADHD or learning disorders.
+- **Autism in children.** In 2012 HAS and Anesm placed psychoanalytic approaches among comprehensive interventions lacking consensus (p. 27). In February 2026 HAS listed psychoanalysis and other interventions based on psychoanalytic approaches among interventions that are not recommended (§ 3.1.3, p. 28). Packing appears separately on that list. These recommendations cover autism in infants, children and adolescents. They cannot establish guidance for learning disorders.
+- **ADHD in children and adolescents.** In its clinical practice guideline approved on July 18, 2024 and published online on September 23, 2024 (p. 34), HAS states that "psychotherapies based on psychoanalysis are not a specific treatment for ADHD and their efficacy in childhood ADHD has not been sufficiently evaluated in the literature." Owing to insufficient evaluation, psychoanalytic therapy is listed among interventions not recommended as a specific treatment for ADHD, in favor of psychoeducation, parent training programs, CBT, and, where indicated, pharmacotherapy. See the thematic dossier [ADHD: evidence-based care versus unproven practices](/en/dossiers/tdah-troubles-attention-fakemeds/).
 - **Inserm collective expertise (2004, *Psychothérapie : Trois approches évaluées*):** comparing psychodynamic, family, and cognitive behavioral therapies, Inserm found that CBT held by far the largest body of positive trials across anxiety disorders, depression, stabilized psychosis, and addictions. Psychodynamic therapies showed narrower evidence (chiefly in personality disorders), while classical long-term psychoanalysis lacked controlled trial evaluation.
 - **CDSR review of short-term psychodynamic psychotherapies (Abbass et al., 2014, `CD004687.pub4`) and recent comparative syntheses:** this CDSR review examined **only brief therapies lasting 40 hours or fewer** (33 randomized trials, 2,173 adults with common mental disorders), **not classical multi-year Freudian or Lacanian analysis**. Compared with waitlist or usual care, brief psychodynamic therapy yielded modest-to-moderate reductions in general, anxiety, and depressive symptoms in the short and medium term, but few trials contributed to each subgroup, heterogeneity was high, and several long-term outcomes lost statistical significance. Crucially, this review must be read with **explicit caution regarding declared researcher allegiance**: the lead author specializes in STPP/ISTDP, included an RCT he first-authored, and explicitly declared a favorable psychotherapeutic allegiance in clinical practice and teaching—a bias shown by **Munder et al. (*Clin Psychol Rev*, 2013)** to inflate effect sizes in psychotherapy meta-analyses.
 - **Comparisons in depression.** Cuijpers et al. (2023, 409 trials across all comparisons, 52,702 patients) report benefits of CBT over control conditions. The mean advantage over other psychotherapies is very small (g = 0.06, 95% CI 0 to 0.12) and loses statistical significance in most sensitivity analyses. This comparison encompasses several psychotherapies. In its adult depression guidance (NICE `NG222`, June 2022), NICE includes short-term psychodynamic psychotherapy (STPP, typically `8` to `16` individual sessions using an empirically validated protocol delivered by a specifically trained practitioner) among structured psychological options, without recommending classical multi-year psychoanalysis.
@@ -66,7 +68,7 @@ Even in trials of brief psychodynamic therapy, isolating the specific contributi
 
 ### Epistemic status
 
-- **Established facts.** For autism in children, HAS moved from reporting lack of consensus (2012) to an explicit recommendation against psychoanalytic approaches (2026). Studies showing benefits for adult depression concern structured psychodynamic protocols.
+- **Established facts.** For autism in children, HAS moved from reporting lack of consensus (2012) to an explicit recommendation against psychoanalytic approaches (2026). Studies showing benefits for adult depression concern structured psychodynamic protocols. For ADHD in children and adolescents, HAS (2024) does not recommend psychoanalytic therapy as a specific treatment.
 - **Inferences.** When psychoanalysis takes the place of recommended interventions, access to those interventions may be delayed.
 - **What remains unknown:** whether classical multi-year analysis offers any specific advantage over active structured psychotherapies in independent randomized controlled trials.
 
@@ -105,6 +107,7 @@ Be wary of claims that reject neuroscience and statistical evaluation as incompa
 - Wienicke et al. (2023). *Efficacy and moderators of short-term psychodynamic psychotherapy for depression: A systematic review and meta-analysis of individual participant data.* ([PMID 36958077](https://pubmed.ncbi.nlm.nih.gov/36958077/), DOI `10.1016/j.cpr.2023.102269`).
 - [HAS and Anesm, autism guidance, 2012, p. 27](https://www.has-sante.fr/upload/docs/application/pdf/2012-07/autisme_enfant_reco2clics_vd.pdf#page=27).
 - [HAS, autism in infants, children and adolescents, 2026, § 3.1.3, p. 28](https://has-sante.fr/upload/docs/application/pdf/2026-02/reco463_recommandation_tsa_mel.pdf#page=28).
+- Haute Autorité de Santé (HAS). *Trouble du neurodéveloppement / TDAH : Diagnostic et interventions thérapeutiques auprès des enfants et adolescents*, approved July 18, 2024 and published online September 23, 2024 ([HAS page](https://www.has-sante.fr/jcms/p_3302482/fr/trouble-du-neurodeveloppement/tdah-diagnostic-et-interventions-therapeutiques-aupres-des-enfants-et-adolescents); [official PDF, p. 34](https://www.has-sante.fr/upload/docs/application/pdf/2024-09/tdah_enfant_recommandations_mel.pdf#page=34)).
 - Psychotherapist title in France. [Act of 9 August 2004, Article 52](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031930044) and [Decree of 20 May 2010, Articles 1 and 2, Annex 1](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000022244482/).
 
 ### Further reading and science communication

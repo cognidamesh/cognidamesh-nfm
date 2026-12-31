@@ -1363,5 +1363,31 @@
     "certainty": "Certitude très faible à modérée selon les critères : possible légère baisse des symptômes dépressifs (MD −2,87, IC 95 % −5,24 à −0,50, 2 études, 83 participants, faible certitude) ; aucune différence claire sur la qualité de vie (MD 0,45, IC 95 % −1,28 à 2,18, 3 études, 164 participants, certitude modérée), l'agitation ou les troubles du comportement.",
     "status": "Contexte documentaire conditionnel (texte intégral non disponible en libre accès, isOA=N ; évaluée sur résumé officiel PubMed et cochrane.org uniquement). Mise à jour de CD013243. Aucun retrait signalé. Statut éditeur actuel à confirmer auprès de l'éditeur.",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "CD007986",
+    "pmid": "37058600",
+    "doi": "10.1002/14651858.CD007986.pub3",
+    "year": 2023,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Sources non accessibles en texte intégral (.pub3 non ouvert sur PMC OA ; le dépôt automatique a renvoyé la version .pub2 de 2012). Revue produite par un groupe clinique indépendant.",
+    "interests": "Donna Gillies : ancienne éditrice de Cochrane Developmental, Psychosocial and Learning Problems, non impliquée dans le processus éditorial de cette revue ; Matthew Leach et Guillermo Perez Algorta : aucun conflit d'intérêts déclaré (PubMed XML).",
+    "bias": "37 essais (>2 374 participants, dont 24 nouveaux). Preuve de faible certitude sur l'amélioration globale (RR 1,95 ; 3 études, n=191) contrastant avec une preuve de certitude élevée d'absence d'effet sur les symptômes totaux parent-évalués (SMD -0,08, IC 95 % -0,24 à 0,07 ; 16 études, n=1 166). Texte intégral .pub3 à vérifier sur cochranelibrary.com.",
+    "certainty": "Certitude GRADE élevée d'absence d'effet sur les symptômes totaux, d'inattention et d'hyperactivité/impulsivité évalués par les parents (résumé PubMed .pub3).",
+    "status": "PubMed ne signale aucun retrait de cette version (.pub3, mise à jour de PMID 22786509). Décalage de version observé sur dépôt OA (.pub2 servi) et texte non ouvert sur PMC : statut éditeur actuel à confirmer sur cochranelibrary.com. Contexte documentaire uniquement.",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "CD005648",
+    "pmid": "17943868",
+    "doi": "10.1002/14651858.CD005648.pub2",
+    "year": 2007,
+    "group": "Cochrane Developmental, Psychosocial and Learning Problems Group",
+    "funding": "Non vérifiées en texte intégral (PDF PMC13190818 bloqué par page interstitielle). Revue produite par un groupe clinique indépendant.",
+    "interests": "Auteurs PubMed : Coulter MK et Dean ME (2007). Déclaration COI PubMed XML : « None to report. »",
+    "bias": "4 études éligibles (n=168). Texte intégral non acquis ; estimations numériques chiffrées non vérifiables sur le résumé PubMed seul.",
+    "certainty": "Peu de preuves en faveur de l'efficacité de l'homéopathie dans le TDAH ; absence d'effet significatif sur les symptômes globaux ou centraux.",
+    "status": "PubMed ne signale aucun retrait de cette version (.pub2). PDF PMC inaccessible en automatisation : statut éditeur actuel à confirmer sur cochranelibrary.com. Contexte documentaire uniquement.",
+    "checked": "2026-12-31"
   }
 ]

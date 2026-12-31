@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No proven efficacy in autism (Cochrane CD010766, HAS 2026) or routine cardiovascular prevention (Cochrane CD002785, negative TACT2 trial in 2024). Outside confirmed poisoning, chelation carries lethal risks of hypocalcemia and renal injury."
 claimReviewed: "Heavy metal chelation therapy (EDTA, DMSA, DMPS) treats autism, prevents cardiovascular events, or detoxifies the body without a confirmed toxicological poisoning."
 evidenceReason: "No proven efficacy in autism (Cochrane CD010766, HAS 2026) or cardiovascular disease (Cochrane CD002785, negative TACT2 trial in 2024); carries lethal risks of hypocalcemia, cardiac arrest, and renal injury."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 78
@@ -30,7 +30,7 @@ Outside those established indications, no clinical evidence supports chelation f
 - **Biological plausibility: null to very low off-label (P0–P1), versus high in medical toxicology (P3).** While chelating agents genuinely bind certain metal ions in blood to promote renal excretion, the hypothesis that hidden mercury or heavy-metal toxicity drives autism, chronic fatigue, or routine atherosclerosis lacks validated pathophysiological support.
 - **Overall risk profile: critical.** Potentially fatal acute hypocalcemia, cardiac arrest (especially from confusing `Na2EDTA` with `CaNa2EDTA`), renal injury, depletion of essential minerals, substantial costs from repeated infusions, and loss of chance in ASD or cardiovascular disease.
 
-> **For information only:** this sheet summarizes scientific evidence and official health warnings. It does not constitute medical advice or diagnosis. If heavy metal poisoning is suspected, only a physician or poison control center can order validated assays and supervise safe treatment. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [Autism (ASD)](/en/dossiers/autisme-tsa-pratiques-non-validees/).
+> **For information only:** this sheet summarizes scientific evidence and official health warnings. It does not constitute medical advice or diagnosis. If heavy metal poisoning is suspected, only a physician or poison control center can order validated assays and supervise safe treatment. See the [Cognidamesh-NFM methodology](/en/methodologie/), the dossier on [Autism (ASD)](/en/dossiers/autisme-tsa-pratiques-non-validees/), and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

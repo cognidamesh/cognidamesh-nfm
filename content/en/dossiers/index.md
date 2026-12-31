@@ -2,8 +2,8 @@
 title: "Thematic dossiers"
 slug: "dossiers"
 section: "dossiers"
-summary: "Start with a concern about your child, a question about how to interpret a study, a guide to anthroposophy, or autism (ASD)."
-updated: "2026-12-28"
+summary: "Start with a concern about your child, a question about how to interpret a study, a guide to anthroposophy, autism (ASD), or ADHD."
+updated: "2026-12-31"
 readingTime: "3 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -30,6 +30,10 @@ Beyond health care, the third dossier examines **[anthroposophy](/en/dossiers/an
 ## I am looking for guidance on autism (ASD)
 
 The dossier **[Autism (ASD): Evidence-Based Support Versus Unproven Practices and Science-Washing](/en/dossiers/autisme-tsa-pratiques-non-validees/)** brings together official guidelines (HAS `reco463` 2026, NICE, Inserm, WHO, KCE), care for co-occurring conditions, an overview of unproven or hazardous practices (packing, MMS, off-label hyperbaric chambers, chelation, unindicated GFCF diets, vaccine–autism myth, facilitated communication/RPM, neurofeedback, primitive reflexes, psychoanalysis), an analysis of bibliographic science-washing, and a practical verification checklist.
+
+## I am looking for guidance on ADHD and attention disorders
+
+The dossier **[ADHD and Attention Disorders: Evidence-Based Care Versus Unproven Practices](/en/dossiers/tdah-troubles-attention-fakemeds/)** compiles official guidelines (HAS 2024, NICE `NG87`, Belgian CSS `9547`), the late-2026 pharmacological landscape and the blinding filter, a critical appraisal of five families of non-recommended practices (commercial neurofeedback, primitive reflexes, kinesiology, auditory integration, elimination diets/IgG/omega-3, homeopathy, chelation, consumer CBD, nootropics, LSD microdosing, psychoanalysis, unregulated coaching), and a five-sign practical vigilance checklist.
 
 ## Connection to practice sheets and methodology
 

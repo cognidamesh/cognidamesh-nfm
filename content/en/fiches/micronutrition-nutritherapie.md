@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Medical correction of biologically confirmed deficiencies and management of malnutrition rest on solid evidence. Without a documented deficit, routine supplementation, 'detox' regimens, commercial microbiome tests, and anticancer claims lack proof and carry drug-interaction risks."
 claimReviewed: "Micronutrition, antioxidant dietary supplements, and commercial microbiome tests can prevent or treat cancer and replace standard medical care."
 evidenceReason: "Outside documented deficiencies and malnutrition, no clinical evidence supports routine supplementation, 'detox' protocols, or dietary supplements against cancer. Pharmacokinetic and pharmacodynamic drug interactions (CYP450, transporters) are documented in oncology."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 63
@@ -29,7 +29,7 @@ In France, the **National Cancer Institute (INCa) and the NACRe Network (2020)**
 - **Biological plausibility: hybrid (P2).** Established (**P3**) for the physiological role of essential nutrients and correction of confirmed deficits, but speculative to null (**P0–P1**) for cellular "detoxification" or "microbiome rebalancing" protocols marketed as anticancer care.
 - **Overall risk profile: high.** Moderate direct clinical risks (CYP450 interactions, excess vitamins or antioxidants), high risk of loss of chance in oncology or delayed diagnosis, moderate recurring costs (non-reimbursed lab panels and cures, cross-selling of training and supplements), and high epistemic red flags ("microbiome," "terrain," and "cancer prevention" jargon).
 
-> **For information only:** this sheet summarizes scientific evidence and regulatory rules. It does not replace medical advice, a diagnosis, or care from a physician or registered dietitian. Before taking dietary supplements—especially during cancer or chronic-disease treatment—consult your doctor or pharmacist. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet summarizes scientific evidence and regulatory rules. It does not replace medical advice, a diagnosis, or care from a physician or registered dietitian. Before taking dietary supplements—especially during cancer or chronic-disease treatment—consult your doctor or pharmacist. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L'EAACI, l'AAAAI, la CSACI et la Société française d'allergologie rejettent unanimement les tests IgG anti-aliments : ces anticorps traduisent la tolérance immunitaire et non une intolérance. Ces panels coûteux exposent à des évictions injustifiées et carences nutritionnelles."
 claimReviewed: "Les dosages sanguins d'IgG/IgG4 anti-aliments et certains bilans biologiques commerciaux (analyse minérale capillaire, tests alternatifs de Lyme) diagnostiquent des intolérances cachées ou des pathologies chroniques."
 evidenceReason: "L'EAACI, l'AAAAI, la CSACI et la Société française d'allergologie rejettent unanimement les tests IgG anti-aliments : ces anticorps reflètent la tolérance physiologique et exposent à des régimes d'éviction injustifiés et carences nutritionnelles, ainsi qu'à des antibiothérapies prolongées inutiles pour les tests Lyme non validés."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 87
@@ -29,7 +29,7 @@ Les sociétés savantes internationales (**EAACI 2008**, soutenue par l'**AAAAI 
 - **Plausibilité biologique : nulle (P0).** Interpréter un taux élevé d'IgG alimentaires comme la signature d'une « intolérance cachée » inverse le sens physiologique connu de la réponse immunitaire muqueuse. À l'inverse, l'allergologie validée (**P3**) distingue rigoureusement allergie IgE-médiée, maladie cœliaque et intolérances enzymatiques ou digestives.
 - **Profil de risque global : élevé à critique.** Régimes d'éviction multiples provoquant carences nutritionnelles et troubles des conduites alimentaires (risque accru chez l'enfant), coûts hors nomenclature importants (`30` à `500 €` par panel), retards diagnostiques et antibiothérapies prolongées risquées pour les tests Lyme non validés.
 
-> **Information purement documentaire :** cette fiche synthétise les recommandations des sociétés savantes et l'état de la littérature scientifique. Elle ne constitue ni un diagnostic ni une ordonnance. Face à des symptômes digestifs, cutanés ou généraux persistants, consultez un médecin traitant ou un allergologue avant d'exclure des groupes alimentaires. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche synthétise les recommandations des sociétés savantes et l'état de la littérature scientifique. Elle ne constitue ni un diagnostic ni une ordonnance. Face à des symptômes digestifs, cutanés ou généraux persistants, consultez un médecin traitant ou un allergologue avant d'exclure des groupes alimentaires. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

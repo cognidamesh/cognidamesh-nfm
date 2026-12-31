@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La correction médicale de carences biologiquement prouvées et la prise en charge de la dénutrition reposent sur des données solides. Hors déficit avéré, la supplémentation systématique, les cures « détox », les bilans commerciaux du microbiote et les promesses anticancéreuses manquent de preuves et exposent à des interactions médicamenteuses."
 claimReviewed: "La micronutrition, les compléments alimentaires antioxydants et les bilans commerciaux du microbiote permettent de prévenir ou traiter le cancer et de remplacer une prise en charge médicale."
 evidenceReason: "Hors carences documentées et dénutrition, aucune preuve clinique ne justifie la supplémentation systématique, les protocoles « détox » ou l'usage des compléments alimentaires contre le cancer. Des interactions pharmacocinétiques et pharmacodynamiques (CYP450, transporteurs) sont documentées en oncologie."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 63
@@ -29,7 +29,7 @@ En France, l'**Institut national du cancer (INCa) et le Réseau NACRe (2020)** d
 - **Plausibilité biologique : hybride (P2).** Elle est établie (**P3**) pour le rôle physiologique des nutriments essentiels et la correction de déficits confirmés, mais spéculative à nulle (**P0–P1**) pour les protocoles de « détoxication » cellulaire ou de « rééquilibrage du microbiote » présentés comme anticancéreux.
 - **Profil de risque global : élevé.** Risques cliniques directs modérés (interactions CYP450, excès de vitamines ou d'antioxydants), risque élevé de perte de chance en oncologie ou par retard diagnostique, coûts récurrents modérés (bilans et cures non remboursés, ventes croisées formations/compléments) et signaux d'alerte épistémiques élevés (jargon « microbiote », « terrain », « prévention cancer »).
 
-> **Information purement documentaire :** cette fiche présente l'état des connaissances scientifiques et du cadre réglementaire. Elle ne remplace ni un diagnostic ni une consultation médicale ou diététique. Avant toute prise de compléments alimentaires — en particulier pendant un traitement anticancéreux ou chronique — consultez votre médecin ou votre pharmacien. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche présente l'état des connaissances scientifiques et du cadre réglementaire. Elle ne remplace ni un diagnostic ni une consultation médicale ou diététique. Avant toute prise de compléments alimentaires — en particulier pendant un traitement anticancéreux ou chronique — consultez votre médecin ou votre pharmacien. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Meta-analyses relying on probably blinded outcomes find no meaningful group-level benefit of neurofeedback on core ADHD symptoms. France's HAS (2024 ADHD, 2026 ASD) does not recommend it outside supervised research."
 claimReviewed: "Commercial neurofeedback effectively treats ADHD, autism spectrum disorder (ASD), and various neuropsychiatric conditions by retraining brainwaves."
 evidenceReason: "Meta-analyses relying on probably blinded outcomes (Westwood et al. 2025, Cortese et al. 2016) find no meaningful group-level reduction in core ADHD symptoms; France's HAS (2024 ADHD, reco463 2026 ASD) does not recommend it outside supervised research."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 89
@@ -29,7 +29,7 @@ The landmark meta-analysis by **Westwood et al. (2025)** (*JAMA Psychiatry*, `PM
 - **Biological plausibility: hybrid (`P2`).** Surface EEG recording and operant feedback are technically sound, yet extrapolating temporary signal modulation into durable remission of complex neurodevelopmental disorders remains speculative (`P1`).
 - **Overall risk profile: moderate to high.** Low direct physical risk (non-invasive external sensors), but moderate-to-high indirect risk of delaying evidence-based care, substantial out-of-pocket costs (20 to 40+ sessions plus optional qEEG baseline panels), and exposure to neuro-enchantment marketing.
 
-> **For information only:** this sheet summarizes published scientific evidence and official health-authority guidance. It does not constitute medical advice or diagnosis. For ADHD, ASD, or persistent neuropsychological concerns, consult a qualified physician or licensed specialist. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet summarizes published scientific evidence and official health-authority guidance. It does not constitute medical advice or diagnosis. For ADHD, ASD, or persistent neuropsychological concerns, consult a qualified physician or licensed specialist. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

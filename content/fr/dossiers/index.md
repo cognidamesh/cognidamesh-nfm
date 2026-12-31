@@ -2,8 +2,8 @@
 title: "Dossiers thématiques"
 slug: "dossiers"
 section: "dossiers"
-summary: "Choisissez une situation concernant votre enfant, une question sur les résultats d’une étude, un repère sur l'anthroposophie ou sur l'autisme (TSA)."
-updated: "2026-12-28"
+summary: "Choisissez une situation concernant votre enfant, une question sur les résultats d’une étude, un repère sur l'anthroposophie, sur l'autisme (TSA) ou sur le TDAH."
+updated: "2026-12-31"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -30,6 +30,10 @@ Au-delà de la santé, le troisième dossier porte sur **[l'anthroposophie](/fr/
 ## Je cherche des repères sur l'autisme (TSA)
 
 Le dossier **[Autisme (TSA) : accompagnements validés versus pratiques non fondées et science-washing](/fr/dossiers/autisme-tsa-pratiques-non-validees/)** croise les recommandations officielles (HAS `reco463` 2026, NICE, Inserm, OMS, KCE), la prise en charge des comorbidités, un panorama des pratiques non validées ou dangereuses (packing, MMS, caissons hyperbares hors indication, chélation, régimes SGSC sans indication, mythe vaccins–autisme, communication facilitée/RPM, neurofeedback, réflexes archaïques, psychanalyse), l'analyse des dérives bibliographiques (*science-washing*) et une grille pratique de vérification.
+
+## Je cherche des repères sur le TDAH et les troubles de l'attention
+
+Le dossier **[TDAH et troubles de l'attention : accompagnements validés versus pratiques non fondées](/fr/dossiers/tdah-troubles-attention-fakemeds/)** rassemble les recommandations officielles (HAS 2024, NICE `NG87`, CSS belge `9547`), le point sur l'arsenal pharmacologique fin 2026 et le filtre de l'aveugle, l'analyse critique de cinq familles de pratiques non recommandées (neurofeedback commercial, réflexes archaïques, kinésiologie, intégration auditive, régimes d'éviction/IgG/oméga-3, homéopathie, chélation, CBD, nootropiques, microdosage de LSD, psychanalyse, coaching non réglementé) et une grille pratique de vigilance en cinq signaux d'alerte.
 
 ## Articulation avec les fiches et la méthodologie
 

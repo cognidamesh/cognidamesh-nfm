@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Outside prescription Epidyolex® for three rare epilepsies, CBD fails in 15/16 pain trials and carries serious risks: poisonings, mislabeling, CYP450 drug interactions, and liver enzyme elevations."
 claimReviewed: "Over-the-counter CBD products (oils, gummies, e-liquids, flowers) treat pain, anxiety, insomnia, or cancer safely without liver toxicity or drug interactions."
 evidenceReason: "Outside prescription Epidyolex® authorized for three rare epilepsies, CBD fails in 15/16 pain trials (Moore 2024) and carries major hazards: severe mislabeling and THC or synthetic-cannabinoid adulteration (ANSM 2025, Bonn-Miller 2017), CYP450 drug interactions (Bansal 2023), and liver enzyme elevations (Florian 2025, EFSA 2026)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 100
@@ -30,7 +30,7 @@ Outside that regulated medicine, clinical evidence refutes wellness panacea clai
 - **Biological plausibility: real (`P2`–`P3`) for pharmacology and toxicity, unproven (`P1`) for commercial cure-alls.** Cannabidiol is a pharmacologically active molecule (targeted antiseizure action, cytochrome inhibition, dose-dependent liver toxicity). That very activity contradicts claims that consumer products are harmless and interaction-free.
 - **Overall risk profile: high to critical.** Liver enzyme elevations in healthy adults, potentially serious drug interactions (including oncology and epilepsy therapies), acute poisonings from undeclared THC or synthetic cannabinoids, and loss of chance.
 
-> **For information only:** this sheet distinguishes over-the-counter CBD products from the prescription medicine `Epidyolex®`. It does not constitute medical advice or diagnosis. Never stop prescribed treatment, and always consult a physician or pharmacist before taking CBD if you use medications, are pregnant, or are under age 25. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet distinguishes over-the-counter CBD products from the prescription medicine `Epidyolex®`. It does not constitute medical advice or diagnosis. Never stop prescribed treatment, and always consult a physician or pharmacist before taking CBD if you use medications, are pregnant, or are under age 25. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

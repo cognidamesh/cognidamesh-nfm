@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Evidence for clinician-delivered health coaching is low to very low certainty and does not generalize to unregulated commercial coaching. Unwanted dependence, delayed care, and commercial anomalies are well documented."
 claimReviewed: "Unregulated wellness or life coaching effectively treats mental health disorders, trauma, burnout, or weight loss."
 evidenceReason: "Evidence for clinician-delivered health coaching is low to very low certainty (and null in high-quality weight-loss trials) and does not generalize to unregulated commercial coaching; unwanted dependence and widespread commercial anomalies are documented (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 90
@@ -29,7 +29,7 @@ In clinical trials, structured *Health and Wellness Coaching* (HWC) delivered by
 - **Biological plausibility: hybrid (`P2`).** Motivational support and behavioral goal-setting by trained clinicians are plausible, whereas treating psychiatric conditions without clinical training or using esoteric frameworks falls under `P0–P1`.
 - **Overall risk profile: high.** Risk of emotional or decision-making dependence on the coach, decompensation of undiagnosed disorders, delayed access to standard care, expensive short-course certificates, and exposure to coercive or sectarian drift.
 
-> **For information only:** this sheet summarizes scientific evidence and regulatory findings. It does not constitute medical advice or diagnosis. If you are experiencing depression, burnout, trauma, an eating disorder, or severe distress, consult a physician, psychiatrist, or licensed psychologist/psychotherapist. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet summarizes scientific evidence and regulatory findings. It does not constitute medical advice or diagnosis. If you are experiencing depression, burnout, trauma, an eating disorder, or severe distress, consult a physician, psychiatrist, or licensed psychologist/psychotherapist. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

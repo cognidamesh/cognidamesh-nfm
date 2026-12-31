@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Commercial primitive reflex integration programs (RMTi, MNRI®) claim targeted motor drills resolve ADHD, dyslexia, or learning disorders. The MNRI® literature is sparse and dominated by affiliates, and findings for Sensory Integration Therapy (SIT) must not be conflated with RMTi or MNRI®."
 claimReviewed: "Primitive reflex integration exercises (RMTi or MNRI®) durably correct ADHD, dyslexia, and specific learning disorders in children."
 evidenceReason: "An MNRI® scoping review (Berg et al., 2022) finds scarce, lower-evidence literature heavily authored by the developer or affiliates. Positive findings for occupational-therapy Sensory Integration Therapy (SIT, Park & Kim 2026) do not apply to RMTi or MNRI®."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 72
@@ -28,7 +28,7 @@ These pediatric and educational programs start from a genuine observation in dev
 - **Biological plausibility: speculative (P1).** While marked persistence of primitive reflexes can serve as a non-specific clinical sign of underlying neurological delay, there is no demonstrated mechanism whereby standardized "re-integration" drills reorganize neural circuits responsible for dyslexia, ADHD, or specific learning disorders.
 - **Overall risk profile: moderate.** Gentle motor exercises carry low direct physical risk. The main concern is **diagnostic and educational loss of chance** in children (delaying speech therapy, psychomotor, occupational therapy, or neuropsychological assessments), alongside out-of-pocket fees for repeated sessions and family workshops.
 
-> **For information only:** this sheet does not provide medical advice or a diagnosis. When a child faces learning, attention, or motor difficulties, consult a pediatrician, speech-language pathologist, occupational therapist, or validated multidisciplinary team. See the [Perinatal health and early childhood dossier](/en/dossiers/perinatalite-petite-enfance/) and the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **For information only:** this sheet does not provide medical advice or a diagnosis. When a child faces learning, attention, or motor difficulties, consult a pediatrician, speech-language pathologist, occupational therapist, or validated multidisciplinary team. See the [Perinatal health and early childhood dossier](/en/dossiers/perinatalite-petite-enfance/), the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/), and the [Cognidamesh-NFM methodology](/en/methodologie/).
 
 ## Origins and therapeutic claims
 

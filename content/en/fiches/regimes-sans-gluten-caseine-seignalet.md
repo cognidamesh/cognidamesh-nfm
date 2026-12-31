@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Not recommended by HAS (2026), SFR (2022), NACRe/INCa (2017), or ESPEN. Zero RCTs exist for Seignalet, the Cochrane GFCF review was withdrawn in 2019, and restrictive diets risk deficiencies, malnutrition, sarcopenia, and delayed cancer care."
 claimReviewed: "Restrictive diets without medical indication (GFCF diet in autism, Seignalet hypotoxic diet in inflammatory diseases, or ketogenic diet to cure cancer) treat or cure these conditions."
 evidenceReason: "Not recommended by HAS (2026), the French Society for Rheumatology (2022), NACRe/INCa (2017), and ESPEN; zero RCTs for Seignalet, withdrawn Cochrane GFCF review (2019), with risks of deficiencies, malnutrition, sarcopenia, and delayed standard care."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 80
@@ -30,7 +30,7 @@ No health authority or specialty society recommends these broad exclusions off-l
 - **Biological plausibility: low off-label (P1), versus high for medical indications (P3).** Grand theories attributing autism to "opioid peptides" from gluten, unrelated diseases to universal cellular "clogging" (Seignalet), or cancer control to "starving tumors" via carbohydrate elimination do not align with established clinical pathophysiology.
 - **Overall risk profile: high to critical.** Deficiencies in calcium, vitamin D, and micronutrients, worsened food selectivity in autistic children, malnutrition and sarcopenia in oncology, interruption or delay of disease-modifying or anticancer therapy (loss of chance), social isolation, and added cost of specialty foods.
 
-> **For information only:** this sheet summarizes scientific evidence and does not constitute medical advice or a nutrition prescription. Never start a strict elimination diet—especially during cancer, chronic inflammatory disease, or childhood—without consulting a physician and qualified dietitian. See the [Cognidamesh-NFM methodology](/en/methodologie/), the [Autism (ASD)](/en/dossiers/autisme-tsa-pratiques-non-validees/) dossier, the [Integrative oncology](/en/dossiers/oncologie-integrative/) dossier, and the sheet on [Therapeutic fasting and anti-cancer diets](/en/fiches/jeune-therapeutique-crudivorisme/).
+> **For information only:** this sheet summarizes scientific evidence and does not constitute medical advice or a nutrition prescription. Never start a strict elimination diet—especially during cancer, chronic inflammatory disease, or childhood—without consulting a physician and qualified dietitian. See the [Cognidamesh-NFM methodology](/en/methodologie/), the [Autism (ASD)](/en/dossiers/autisme-tsa-pratiques-non-validees/) dossier, the [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/) dossier, the [Integrative oncology](/en/dossiers/oncologie-integrative/) dossier, and the sheet on [Therapeutic fasting and anti-cancer diets](/en/fiches/jeune-therapeutique-crudivorisme/).
 
 ## Origins and therapeutic claims
 

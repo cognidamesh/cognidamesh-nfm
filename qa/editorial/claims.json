@@ -5294,7 +5294,8 @@
     "locator": "Cochrane Database Syst Rev 2015;5(5):CD010766.pub2, Abstract — Main results & Authors' conclusions",
     "pages": [
       "dossiers/autisme-tsa-pratiques-non-validees",
-      "fiches/chelation-metaux-lourds-hors-indication"
+      "fiches/chelation-metaux-lourds-hors-indication",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "Enfants avec trouble du spectre de l'autisme",
     "intervention": "Chélation pharmaceutique orale (DMSA)",
@@ -5557,7 +5558,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/16511441/",
     "locator": "CDC, 2006, MMWR 55(8):204-207",
     "pages": [
-      "fiches/chelation-metaux-lourds-hors-indication"
+      "fiches/chelation-metaux-lourds-hors-indication",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "Cas signalés aux États-Unis (Texas, Pennsylvanie, Oregon) entre 2003 et 2005",
     "intervention": "Chélation thérapeutique (dont EDTA disodique Na2EDTA)",
@@ -6221,7 +6223,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/39661381/",
     "locator": "Westwood et coll., 2025 (PMC11800020), résumé",
     "pages": [
-      "fiches/neurofeedback"
+      "fiches/neurofeedback",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "38 ECR incluant 2 472 participants âgés de 5 à 40 ans avec diagnostic clinique de TDAH ou syndrome hyperkinétique",
     "intervention": "Neurofeedback (EEG/IRMf)",
@@ -6340,7 +6343,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/39701638/",
     "locator": "Ostinelli et coll., 2025, résumé",
     "pages": [
-      "fiches/neurofeedback"
+      "fiches/neurofeedback",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "113 ECR uniques incluant 14 887 adultes atteints de TDAH",
     "intervention": "Comparaison pharmacothérapies, psychothérapies, neurostimulation et neurofeedback",
@@ -7696,7 +7700,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/40622698/",
     "locator": "Florian et coll., 2025 (PMC12235532, erratum licence PMID 40788640), résumé",
     "pages": [
-      "fiches/cbd-cannabidiol-allegations-sante"
+      "fiches/cbd-cannabidiol-allegations-sante",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "201 adultes sains (âge médian 36 ans, 89 femmes [44 %]) : 151 sous CBD 5 mg/kg/j vs 50 sous placebo",
     "intervention": "CBD oral 5 mg/kg/j (2,5 mg/kg deux fois par jour) pendant 28 jours",
@@ -7771,7 +7776,8 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/41668771/",
     "locator": "EFSA NDA Panel, 2026 (PMC12884199), résumé",
     "pages": [
-      "fiches/cbd-cannabidiol-allegations-sante"
+      "fiches/cbd-cannabidiol-allegations-sante",
+      "dossiers/tdah-troubles-attention-fakemeds"
     ],
     "population": "Évaluation toxicologique des études animales BPL et humaines publiées jusqu'en juin 2024",
     "intervention": "Modélisation BMDL sur la toxicité du cannabidiol en tant que nouvel aliment",
@@ -9880,6 +9886,497 @@
       "Shankland",
       "FoVea",
       "full text"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29892054/",
+    "locator": "Faraone & Larsson, Mol Psychiatry 2019;24(4):562-575 (PMC6477889)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Études de jumeaux et analyses génétiques du TDAH",
+    "intervention": "Estimation de l'héritabilité génétique du TDAH",
+    "comparator": "Architecture polygénique (jumeaux vs SNP)",
+    "outcome": "Héritabilité (jumeaux et SNP)",
+    "duration": "Synthèse transversale",
+    "result": "Héritabilité jumeaux 74 % ; première estimation d'héritabilité SNP de 0,22.",
+    "limitations": "Estimation SNP ultérieurement révisée à 0,14 dans PGC 2023 (PMID 36702997).",
+    "values": [
+      "74",
+      "0.22"
+    ],
+    "fr": [
+      "jumeaux",
+      "SNP"
+    ],
+    "en": [
+      "twin",
+      "SNP"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33549739/",
+    "locator": "Faraone et al., Neurosci Biobehav Rev 2021;128:789-818 (PMC8328933)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Jeunes et adultes (consensus international WFADHD)",
+    "intervention": "Déclaration de consensus fondée sur les preuves",
+    "comparator": "Synthèse de la littérature mondiale",
+    "outcome": "Prévalence estimée et conclusions validées",
+    "duration": "Revue de consensus 2021",
+    "result": "208 conclusions fondées sur les preuves ; prévalence mondiale de 5,9 % chez les jeunes et 2,5 % chez les adultes.",
+    "limitations": "Hétérogénéité diagnostique internationale et variations selon les critères utilisés.",
+    "values": [
+      "208",
+      "5.9",
+      "2.5"
+    ],
+    "fr": [
+      "jeunes",
+      "adultes"
+    ],
+    "en": [
+      "youth",
+      "adults"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36702997/",
+    "locator": "Demontis et al., Nat Genet 2023;55(2):198-208 (PMC10914347) + erratum PMID 36859734",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "38 691 personnes avec TDAH et 186 843 témoins (PGC)",
+    "intervention": "Méta-analyse pangénomique (GWAS)",
+    "comparator": "Témoins sans TDAH",
+    "outcome": "Loci de risque et héritabilité SNP",
+    "duration": "Méta-analyse transversale",
+    "result": "27 loci de risque identifiés ; h²_SNP = 0,14 (erreur standard 0,01).",
+    "limitations": "Ne permet aucun diagnostic génétique individuel ; erratum officiel PMID 36859734 à citer conjointement.",
+    "values": [
+      "38691",
+      "186843",
+      "27",
+      "0.14",
+      "0.01"
+    ],
+    "fr": [
+      "loci",
+      "36859734"
+    ],
+    "en": [
+      "loci",
+      "36859734"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28219628/",
+    "locator": "Hoogman et al., Lancet Psychiatry 2017;4(4):310-319 (PMC5933934) + erratum PMID 28506628",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "1 713 participants avec TDAH (ENIGMA-ADHD)",
+    "intervention": "IRM cérébrale structurale (volumes sous-corticaux)",
+    "comparator": "Témoins sans TDAH",
+    "outcome": "Tailles d'effet de groupe (Cohen's d)",
+    "duration": "Méga-analyse transversale",
+    "result": "Accumbens -0,15, amygdale -0,19, caudé -0,11, hippocampe -0,11, putamen -0,14, volume intracrânien -0,10.",
+    "limitations": "Écarts moyens de groupe trop faibles pour un biomarqueur individuel ; erratum officiel PMID 28506628 à citer conjointement.",
+    "values": [
+      "1713",
+      "-0.15",
+      "-0.19",
+      "-0.11",
+      "-0.14",
+      "-0.10"
+    ],
+    "fr": [
+      "ENIGMA",
+      "28506628"
+    ],
+    "en": [
+      "ENIGMA",
+      "28506628"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38470385/",
+    "locator": "Li et al., JAMA 2024;331(10):850-860 (PMC10936112)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "148 578 patients nouvellement diagnostiqués (registres suédois)",
+    "intervention": "Initiation d'un traitement pharmacologique du TDAH",
+    "comparator": "Absence d'initiation de traitement",
+    "outcome": "Mortalité toutes causes et non naturelle",
+    "duration": "2 ans et 5 ans",
+    "result": "Mortalité 2 ans HR = 0,79 (0,70–0,88) ; causes non naturelles 25,9 vs 33,3 / 10 000 (HR = 0,75) ; 5 ans HR = 0,89.",
+    "limitations": "Étude observationnelle (émulation d'essai cible) ; confusion résiduelle possible.",
+    "values": [
+      "148578",
+      "0.79",
+      "0.70",
+      "0.88",
+      "25.9",
+      "33.3",
+      "0.75",
+      "0.89"
+    ],
+    "fr": [
+      "mortalité",
+      "non naturelles"
+    ],
+    "en": [
+      "mortality",
+      "unnatural"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40803836/",
+    "locator": "Zhang et al., BMJ 2025;390:e083658 (PMC12344785) + erratum PMID 40889975",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "148 581 patients TDAH (56,7 % traités, 88,4 % méthylphénidate)",
+    "intervention": "Initiation d'un traitement médicamenteux du TDAH",
+    "comparator": "Absence d'initiation",
+    "outcome": "Suicidalité, abus de substances, accidents, criminalité, blessures",
+    "duration": "Suivi de registre (2 ans)",
+    "result": "1er événement IRR : suicidalité 0,83, substances 0,85, transport 0,88, criminalité 0,87, blessures accidentelles 0,98 (0,96–1,01, NS) ; récurrents substances 0,75, criminalité 0,75.",
+    "limitations": "Design observationnel ; blessures accidentelles au 1er événement non significatives ; erratum figure 2 PMID 40889975.",
+    "values": [
+      "148581",
+      "56.7",
+      "88.4",
+      "0.83",
+      "0.85",
+      "0.88",
+      "0.87",
+      "0.98",
+      "0.96",
+      "1.01",
+      "0.75"
+    ],
+    "fr": [
+      "suicidaires",
+      "blessures accidentelles",
+      "40889975"
+    ],
+    "en": [
+      "suicidal",
+      "accidental injuries",
+      "40889975"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30097390/",
+    "locator": "Cortese et al., Lancet Psychiatry 2018;5(9):727-738 (PMC6109107)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Enfants, adolescents et adultes avec TDAH",
+    "intervention": "Méthylphénidate, amphétamines, atomoxétine, modafinil",
+    "comparator": "Placebo (évaluations cliniciens)",
+    "outcome": "Réduction des symptômes cœurs (SMD)",
+    "duration": "Court terme (~12 semaines)",
+    "result": "Enfant/ado : MPH -0,78, amphétamines -1,02, atomoxétine -0,56 ; adulte : MPH -0,49, amphétamines -0,79, modafinil +0,16.",
+    "limitations": "Horizon court terme ; tolérance variable selon les molécules et l'âge.",
+    "values": [
+      "-0.78",
+      "-1.02",
+      "-0.56",
+      "-0.49",
+      "-0.79",
+      "0.16"
+    ],
+    "fr": [
+      "méthylphénidate",
+      "modafinil"
+    ],
+    "en": [
+      "methylphenidate",
+      "modafinil"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41297970/",
+    "locator": "Gosling et al., BMJ 2025;391:e085875 (PMC12651917)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Enfants, adolescents et adultes avec TDAH (EBI-ADHD)",
+    "intervention": "31 interventions pharmacologiques et non pharmacologiques",
+    "comparator": "Placebo ou contrôles",
+    "outcome": "Tolérabilité adulte et preuves à long terme",
+    "duration": "Court terme vs 52 semaines",
+    "result": "115 rapports, 221 combinaisons PICO, 31 interventions ; tolérabilité adulte MPH RR 0,50, amphétamines 0,40, atomoxétine 0,45 ; aucune preuve ECR à 52 semaines.",
+    "limitations": "La plateforme EBI-ADHD associée n'est pas une recommandation clinique officielle.",
+    "values": [
+      "115",
+      "221",
+      "31",
+      "0.50",
+      "0.40",
+      "0.45",
+      "52"
+    ],
+    "fr": [
+      "tolérabilité",
+      "52",
+      "EBI-ADHD"
+    ],
+    "en": [
+      "tolerability",
+      "52",
+      "EBI-ADHD"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25062591/",
+    "locator": "Daley et al., J Am Acad Child Adolesc Psychiatry 2014;53(8):835-847",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Enfants et adolescents avec TDAH",
+    "intervention": "Interventions comportementales / PEHP",
+    "comparator": "Contrôles (évaluations probablement aveugles)",
+    "outcome": "Symptômes TDAH, parentalité, troubles des conduites",
+    "duration": "Court terme",
+    "result": "Symptômes TDAH probablement aveugles SMD = 0,02 (-0,30 à 0,34) ; parentalité positive 0,63, négative 0,43, conduites 0,31.",
+    "limitations": "Chute de l'effet sur les symptômes cœurs après filtrage par aveuglement.",
+    "values": [
+      "0.02",
+      "-0.30",
+      "0.34",
+      "0.63",
+      "0.43",
+      "0.31"
+    ],
+    "fr": [
+      "aveugle",
+      "parentalité positive",
+      "conduites"
+    ],
+    "en": [
+      "blinded",
+      "positive parenting",
+      "conduct"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36977764/",
+    "locator": "Westwood et al., Mol Psychiatry 2023;28(4):1402-1414 (PMC10208955)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "Enfants et adolescents avec TDAH (36 ECR)",
+    "intervention": "Entraînement cognitif informatisé",
+    "comparator": "Contrôles actifs ou passifs (évaluations aveugles)",
+    "outcome": "Transfert proche et symptômes TDAH globaux",
+    "duration": "Méta-analyse ECR",
+    "result": "Transfert proche verbal 0,38, visuospatial 0,49 ; probablement aveugle total SMD = 0,12 (-0,01 à 0,25), inattention 0,17 (0,02 à 0,31).",
+    "limitations": "Coquille typographique dans l'abstract PubMed imprimant -0,25 au lieu de +0,25 pour la borne supérieure.",
+    "values": [
+      "36",
+      "0.38",
+      "0.49",
+      "0.12",
+      "-0.01",
+      "0.25",
+      "0.17"
+    ],
+    "fr": [
+      "transfert proche",
+      "aveugle"
+    ],
+    "en": [
+      "near transfer",
+      "blinded"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41545587/",
+    "locator": "Conti et al., Nat Med 2026;32(2):582-590 (PMC12920111, ISRCTN82129325)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "150 jeunes avec TDAH (75 actif vs 75 sham)",
+    "intervention": "Stimulation externe du nerf trijumeau (eTNS)",
+    "comparator": "Stimulation factice (sham)",
+    "outcome": "Score ADHD-RS",
+    "duration": "Essai phase 2b",
+    "result": "Différence moyenne ajustée 0,83 (-2,47 à 4,13, P = 0,622, d = 0,09).",
+    "limitations": "Aucune efficacité clinique démontrée dans le TDAH pédiatrique.",
+    "values": [
+      "150",
+      "75",
+      "0.83",
+      "-2.47",
+      "4.13",
+      "0.622",
+      "0.09"
+    ],
+    "fr": [
+      "eTNS",
+      "sham|simul"
+    ],
+    "en": [
+      "eTNS",
+      "sham"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33917727/",
+    "locator": "Händel et al., Nutrients 2021;13(4):1226 (PMC8068201)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "1 755 enfants et adolescents avec TDAH (31 ECR)",
+    "intervention": "Supplémentation en acides gras polyinsaturés (PUFA)",
+    "comparator": "Placebo ou soins usuels",
+    "outcome": "Symptômes TDAH (parents et enseignants)",
+    "duration": "Méta-analyse ECR",
+    "result": "Parents k=23 : SMD = -0,17 (-0,32 à -0,02) ; enseignants k=10 : SMD = -0,06 (-0,31 à 0,19).",
+    "limitations": "Effet marginal non cliniquement pertinent ; non recommandé par HAS 2024 et NICE NG87.",
+    "values": [
+      "31",
+      "1755",
+      "23",
+      "-0.17",
+      "-0.32",
+      "-0.02",
+      "10",
+      "-0.06",
+      "-0.31",
+      "0.19"
+    ],
+    "fr": [
+      "PUFA",
+      "parents",
+      "enseignants"
+    ],
+    "en": [
+      "PUFA",
+      "parent",
+      "teacher"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40105807/",
+    "locator": "Mueller et al., JAMA Psychiatry 2025;82(6):555-562 (PMC11923771, NCT05200936)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "53 adultes avec TDAH (27 LSD vs 26 placebo)",
+    "intervention": "Microdosage répété de LSD (20 µg)",
+    "comparator": "Placebo",
+    "outcome": "Score AISRS",
+    "duration": "Essai randomisé phase 2",
+    "result": "AISRS -7,1 (-10,1 à -4,0) vs placebo -8,9 (-12,0 à -5,8), diff. 1,8 (P = 0,80 MNAR / 0,41 secondaire).",
+    "limitations": "Aucune supériorité sur le placebo ; effectif modeste.",
+    "values": [
+      "53",
+      "27",
+      "26",
+      "20",
+      "-7.1",
+      "-8.9",
+      "0.80",
+      "0.41"
+    ],
+    "fr": [
+      "LSD",
+      "AISRS"
+    ],
+    "en": [
+      "LSD",
+      "AISRS"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35196157/",
+    "locator": "Yeung, Ng & Abi-Jaoude, Can J Psychiatry 2022;67(12):899-906 (PMC9659797)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "100 vidéos TikTok populaires sur le TDAH",
+    "intervention": "Évaluation clinique de la qualité des vidéos",
+    "comparator": "Critères diagnostiques cliniques",
+    "outcome": "Proportion trompeuse vs utile",
+    "duration": "Étude transversale",
+    "result": "52 % de vidéos trompeuses et 21 % utiles (moyenne 2,8 millions de vues).",
+    "limitations": "Échantillon limité à un instantané de la plateforme anglophone.",
+    "values": [
+      "100",
+      "2.8",
+      "52",
+      "21"
+    ],
+    "fr": [
+      "TikTok",
+      "trompeuses"
+    ],
+    "en": [
+      "TikTok",
+      "misleading"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40106389/",
+    "locator": "Karasavva et al., PLoS One 2025;20(3):e0319335 (PMC11922258)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "843 étudiants universitaires",
+    "intervention": "Exposition aux vidéos TikTok #ADHD",
+    "comparator": "Critères DSM-5",
+    "outcome": "Conformité DSM-5, crédibilité perçue et recommandation",
+    "duration": "Étude transversale",
+    "result": "48,7 % des affirmations conformes au DSM-5 ; crédibilité β = 0,36 et recommandation β = 0,26 (p < 0,001).",
+    "limitations": "Population étudiante ; relations observationnelles transversales.",
+    "values": [
+      "843",
+      "48.7",
+      "0.36",
+      "0.26"
+    ],
+    "fr": [
+      "DSM-5",
+      "TikTok"
+    ],
+    "en": [
+      "DSM-5",
+      "TikTok"
+    ]
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31764936/",
+    "locator": "Cohen et al., JAMA Intern Med 2020;180(3):458-459 (PMC6902196)",
+    "pages": [
+      "dossiers/tdah-troubles-attention-fakemeds"
+    ],
+    "population": "10 échantillons de compléments cognitifs (5 marques US)",
+    "intervention": "Analyse chimique quantitative",
+    "comparator": "Allégations et dosages d'étiquette",
+    "outcome": "Présence et teneur en piracétam",
+    "duration": "Analyse transversale",
+    "result": "8 échantillons sur 10 contenaient du piracétam non approuvé (85 % à 118 % de la dose affichée).",
+    "limitations": "Échantillon ciblé sur le marché américain en vente libre.",
+    "values": [
+      "10",
+      "5",
+      "8",
+      "85",
+      "118"
+    ],
+    "fr": [
+      "piracétam",
+      "échantillons"
+    ],
+    "en": [
+      "piracetam",
+      "samples"
     ]
   }
 ]

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Hors médicament prescrit Epidyolex® dans trois épilepsies rares, le CBD échoue dans 15/16 essais contre la douleur et expose à des intoxications, défauts d'étiquetage, interactions CYP450 et élévations des enzymes hépatiques."
 claimReviewed: "Les produits grand public à base de CBD (huiles, gummies, e-liquides, fleurs) soignent la douleur, l'anxiété, l'insomnie ou le cancer sans risque hépatique ni interaction médicamenteuse."
 evidenceReason: "Hors médicament prescrit Epidyolex® autorisé dans trois épilepsies rares, le CBD échoue dans 15/16 essais contre la douleur (Moore 2024) et expose à des risques majeurs : défaut d'étiquetage et contaminations au THC ou cannabinoïdes de synthèse (ANSM 2025, Bonn-Miller 2017), interactions CYP450 (Bansal 2023) et élévation des enzymes hépatiques (Florian 2025, EFSA 2026)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 100
@@ -30,7 +30,7 @@ En dehors de ce médicament encadré, les données cliniques infirment les prome
 - **Plausibilité biologique : réelle (`P2`–`P3`) pour la pharmacologie et la toxicité, non validée (`P1`) pour les panacées commerciales.** Le cannabidiol est une molécule pharmacologiquement active (effets anticonvulsivants ciblés, inhibition des cytochromes hépatiques et toxicité hépatique dose-dépendante). C'est précisément cette activité qui contredit l'idée d'un produit bénin à consommer librement sans risque.
 - **Profil de risque global : élevé à critique.** Toxicité hépatique mesurée chez le volontaire sain, interactions médicamenteuses potentiellement sévères (y compris dans les traitements oncologiques ou antiépileptiques), intoxications aiguës liées à du THC non déclaré ou des cannabinoïdes de synthèse et perte de chance thérapeutique.
 
-> **Information purement documentaire :** cette fiche distingue les produits CBD en vente libre du médicament prescrit `Epidyolex®`. Elle ne constitue ni un diagnostic ni une prescription. N'arrêtez jamais un traitement médical et demandez toujours l'avis d'un médecin ou d'un pharmacien avant toute consommation de CBD si vous prenez des médicaments, êtes enceinte ou avez moins de 25 ans. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche distingue les produits CBD en vente libre du médicament prescrit `Epidyolex®`. Elle ne constitue ni un diagnostic ni une prescription. N'arrêtez jamais un traitement médical et demandez toujours l'avis d'un médecin ou d'un pharmacien avant toute consommation de CBD si vous prenez des médicaments, êtes enceinte ou avez moins de 25 ans. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distincte de la masso-kinésithérapie DE et des sciences du mouvement, la kinésiologie appliquée ou énergétique repose sur un test musculaire sans validité diagnostique (Inserm 2017) et Brain Gym constitue un neuromythe scolaire sans preuve, avec des alertes graves MIVILUDES et CNOMK."
 claimReviewed: "La kinésiologie appliquée et énergétique diagnostique des maladies, allergies ou carences par test musculaire manuel, et la kinésiologie éducative (Brain Gym) améliore les apprentissages scolaires en intégrant les hémisphères cérébraux."
 evidenceReason: "Le test musculaire diagnostique est expérimentalement indistinguable du hasard (Inserm 2017, Schwartz 2014, Lüdtke 2001) et Brain Gym est un neuromythe scolaire sans preuve, avec de graves alertes MIVILUDES et CNOMK."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 47
@@ -27,7 +27,7 @@ Dans le référentiel Cognidamesh-NFM, la kinésiologie appliquée, énergétiqu
 | Kinésiologie éducative (*Brain Gym*) pour la cognition et les apprentissages scolaires | Réfuté scientifiquement ou risque majeur | Neuromythe commercial (`Howard-Jones 2014`, `Dekker 2012`) sans validité théorique ni efficacité pédagogique (`Hyatt 2007`, `Spaulding 2010`) ; aucun gain cognitif supérieur aux témoins (`Varela 2023`). |
 | Testing musculaire orthopédique/neurologique standard et pauses actives à l'école | Hors spécificité | Évaluer une force motrice en rééducation ou proposer une pause motrice ludique en classe ne valide en rien les hypothèses énergétiques ou *Brain Gym*. |
 
-> **Information purement documentaire :** cette fiche synthétise les expertises publiques, essais contrôlés et avis ordinaux sur la kinésiologie non conventionnelle. Elle ne constitue ni un avis médical ni un diagnostic. Ne fondez jamais un régime alimentaire, un diagnostic d'allergie ou l'arrêt d'un traitement sur un test musculaire kinésiologique. Consultez la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche synthétise les expertises publiques, essais contrôlés et avis ordinaux sur la kinésiologie non conventionnelle. Elle ne constitue ni un avis médical ni un diagnostic. Ne fondez jamais un régime alimentaire, un diagnostic d'allergie ou l'arrêt d'un traitement sur un test musculaire kinésiologique. Consultez la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

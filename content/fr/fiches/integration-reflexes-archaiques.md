@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les programmes commerciaux d'intégration des réflexes archaïques (RMTi, MNRI®) promettent de corriger le TDAH, la dyslexie ou les troubles des apprentissages par des exercices moteurs ciblés. La littérature MNRI® est rare et majoritairement produite par ses affiliés, et ne doit pas être confondue avec la thérapie d'intégration sensorielle (SIT)."
 claimReviewed: "Des exercices d'intégration des réflexes archaïques (RMTi ou MNRI®) corrigent durablement le TDAH, la dyslexie et les troubles spécifiques des apprentissages chez l'enfant."
 evidenceReason: "Une revue de portée MNRI® (Berg et coll., 2022) relève un corpus limité, de faible niveau de preuve et dominé par le promoteur ou ses affiliés. Les résultats positifs observés pour la thérapie d'intégration sensorielle (SIT, Park et Kim 2026) ne s'appliquent pas à RMTi ni à MNRI®."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 72
@@ -28,7 +28,7 @@ Ces programmes pédiatriques et éducatifs partent d'un constat réel en neurolo
 - **Plausibilité biologique : spéculative (P1).** Si la persistance franche de certains réflexes archaïques peut constituer un signe clinique non spécifique d'atteinte ou de retard neurologique, rien ne démontre que des exercices manuels standardisés de « réintégration » modifient les réseaux neuronaux impliqués dans la dyslexie, le TDAH ou les troubles spécifiques des apprentissages.
 - **Profil de risque global : modéré.** Les exercices moteurs doux exposent à peu de risques physiques directs. Le risque majeur concerne la **perte de chance diagnostique et éducative** chez l'enfant (retard de bilan orthophonique, psychomoteur, ergothérapique ou neuropsychologique), ainsi que le coût de séances et de stages familiaux payants.
 
-> **Information purement documentaire :** cette fiche ne constitue ni un avis médical ni un diagnostic. Face à des difficultés scolaires, attentionnelles ou motrices chez un enfant, sollicitez un pédiatre, un orthophoniste, un psychomotricien ou un bilan pluridisciplinaire validé. Voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/) et la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche ne constitue ni un avis médical ni un diagnostic. Face à des difficultés scolaires, attentionnelles ou motrices chez un enfant, sollicitez un pédiatre, un orthophoniste, un psychomotricien ou un bilan pluridisciplinaire validé. Voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/), le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/) et la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
 ## Origines et promesses thérapeutiques
 

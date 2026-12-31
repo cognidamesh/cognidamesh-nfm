@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune efficacité prouvée dans l'autisme (Cochrane CD010766, HAS 2026) ni en prévention cardiovasculaire de routine (Cochrane CD002785, TACT2 négatif en 2024). Hors intoxication avérée, la chélation expose à une hypocalcémie mortelle et à une atteinte rénale."
 claimReviewed: "La chélation des métaux lourds (EDTA, DMSA, DMPS) traite l'autisme, prévient les accidents cardiovasculaires ou détoxifie l'organisme en l'absence d'intoxication toxicologique avérée."
 evidenceReason: "Aucune efficacité prouvée dans l'autisme (Cochrane CD010766, HAS 2026) ni en prévention cardiovasculaire (Cochrane CD002785, échec de TACT2 en 2024) ; risque vital d'hypocalcémie mortelle, d'arrêt cardiaque et d'atteinte rénale."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 78
@@ -30,7 +30,7 @@ En dehors de ces indications précises, aucune preuve clinique ne soutient l'usa
 - **Plausibilité biologique : nulle à très faible hors indication (P0–P1), versus élevée en toxicologie médicale (P3).** Si un agent chélateur lie effectivement certains ions métalliques dans le sang pour faciliter leur excrétion rénale, l'hypothèse d'une intoxication cachée au mercure ou aux métaux lourds à l'origine de l'autisme, de la fatigue chronique ou d'une athérosclérose courante ne repose sur aucune base physiopathologique validée.
 - **Profil de risque global : critique.** Hypocalcémie aiguë potentiellement fatale, arrêt cardiaque (notamment par confusion entre `Na2EDTA` et `CaNa2EDTA`), atteinte rénale, déplétion en minéraux essentiels, coûts importants de cures répétées et perte de chance dans les TSA ou les pathologies cardiovasculaires.
 
-> **Information purement documentaire :** cette fiche décrit l'état des connaissances scientifiques et les mises en garde des autorités sanitaires. Elle ne constitue ni un diagnostic ni un avis médical personnalisé. En cas de suspicion d'intoxication aux métaux lourds, seul un médecin ou un centre antipoison peut prescrire les bilans validés et décider d'une prise en charge sécurisée. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [Autisme (TSA)](/fr/dossiers/autisme-tsa-pratiques-non-validees/).
+> **Information purement documentaire :** cette fiche décrit l'état des connaissances scientifiques et les mises en garde des autorités sanitaires. Elle ne constitue ni un diagnostic ni un avis médical personnalisé. En cas de suspicion d'intoxication aux métaux lourds, seul un médecin ou un centre antipoison peut prescrire les bilans validés et décider d'une prise en charge sécurisée. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/), le dossier [Autisme (TSA)](/fr/dossiers/autisme-tsa-pratiques-non-validees/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

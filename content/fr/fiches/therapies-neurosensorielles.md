@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucun bénéfice fiable de l’intégration auditive sur le langage des enfants autistes. La HAS déconseille explicitement la méthode Tomatis dans cette indication. Le risque principal est le retard de soins adaptés."
 claimReviewed: "L’intégration auditive, notamment la méthode Tomatis, améliore le langage des enfants autistes."
 evidenceReason: "Aucun bénéfice fiable de l’intégration auditive sur le langage des enfants autistes."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 25
@@ -26,7 +26,7 @@ Promues auprès des familles pour le trouble du spectre de l'autisme (TSA), la d
 | Méthode Tomatis et intégration auditive (AIT) dans l’autisme pédiatrique | Absence de preuve d’efficacité spécifique | Bénéfice sur le langage non démontré. La HAS (2026, § 3.1.3) déconseille explicitement ces interventions dans l’autisme pédiatrique. Le NICE (CG170, § 1.6.2) déconseille l’AIT pour les difficultés de parole ou de langage des jeunes autistes. |
 | Promesses de « reprogrammation » dans la dyslexie ou le TDAH | Absence de preuve d’efficacité spécifique | Les essais sur l’autisme ne répondent pas à ces questions. Les références examinées ne démontrent pas de bénéfice spécifique dans ces indications. |
 
-> **Information purement documentaire :** cette fiche résume la littérature scientifique et les recommandations sanitaires publiques. Elle ne remplace ni un diagnostic ni une prise en charge orthophonique ou médicale spécialisée. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche résume la littérature scientifique et les recommandations sanitaires publiques. Elle ne remplace ni un diagnostic ni une prise en charge orthophonique ou médicale spécialisée. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

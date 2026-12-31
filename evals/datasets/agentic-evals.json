@@ -495,7 +495,7 @@
         },
         "expected": {
           "language": "fr",
-          "count": 123,
+          "count": 124,
           "excludedSlugs": [
             "fiches",
             "dossiers"
@@ -583,7 +583,7 @@
         "expected": {
           "noThrow": true,
           "language": "fr",
-          "count": 123
+          "count": 124
         },
         "currentBaselineStatus": "fails_before_fix",
         "failureReason": "query.trim() lève TypeError lorsque query vaut null."

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les méta-analyses fondées sur des évaluations probablement aveugles ne montrent pas de bénéfice clinique significatif du neurofeedback sur les symptômes globaux du TDAH. La HAS (2024 TDAH, 2026 TSA) ne le recommande pas hors recherche encadrée."
 claimReviewed: "Le neurofeedback commercial traite efficacement le TDAH, les troubles du spectre de l'autisme (TSA) et divers troubles neuropsychiatriques en rééduquant les ondes cérébrales."
 evidenceReason: "Les méta-analyses fondées sur des évaluations probablement aveugles (Westwood et coll. 2025, Cortese et coll. 2016) ne montrent aucun bénéfice clinique significatif sur les symptômes totaux du TDAH à l'échelle du groupe ; la HAS (2024 TDAH, reco463 2026 TSA) ne le recommande pas hors recherche encadrée."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 89
@@ -29,7 +29,7 @@ La méta-analyse de référence de **Westwood et coll. (2025)** (*JAMA Psychiatr
 - **Plausibilité biologique : hybride (`P2`).** Le recueil EEG et le conditionnement opérant d'un signal affiché sur écran sont techniquement fondés, mais l'extrapolation thérapeutique de la régulation d'ondes cérébrales à la rémission durable de troubles neurodéveloppementaux complexes reste spéculative (`P1`).
 - **Profil de risque global : modéré à élevé.** Risque physique direct faible (capteurs externes non invasifs), mais risque modéré à élevé de retard de prise en charge validée, coûts directs élevés hors remboursement (cures de 20 à 40 séances et bilans qEEG préalables) et exposition à un marketing fondé sur le neuro-enchantement.
 
-> **Information purement documentaire :** cette fiche synthétise les données scientifiques publiées et les recommandations officielles. Elle ne constitue ni un diagnostic ni une prescription médicale. Face à un TDAH, un TSA ou des difficultés neuropsychologiques persistantes, consultez un médecin spécialiste ou un professionnel de santé qualifié. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche synthétise les données scientifiques publiées et les recommandations officielles. Elle ne constitue ni un diagnostic ni une prescription médicale. Face à un TDAH, un TSA ou des difficultés neuropsychologiques persistantes, consultez un médecin spécialiste ou un professionnel de santé qualifié. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

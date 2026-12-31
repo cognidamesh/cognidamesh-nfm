@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Non recommandés par la HAS (2026), la SFR (2022), le réseau NACRe/INCa (2017) et l'ESPEN. Zéro essai randomisé pour Seignalet, revue Cochrane SGSC retirée (2019), risques de carences, dénutrition, sarcopénie et perte de chance oncologique."
 claimReviewed: "Les régimes restrictifs sans indication médicale (SGSC dans l'autisme, régime hypotoxique Seignalet dans les maladies inflammatoires ou régime cétogène contre le cancer) traitent ou guérissent ces pathologies."
 evidenceReason: "Non recommandés par la HAS (2026), la SFR (2022), le réseau NACRe/INCa (2017) et l'ESPEN ; aucun essai randomisé pour Seignalet, revue Cochrane SGSC retirée (2019), risques de carences, dénutrition, sarcopénie et perte de chance."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 80
@@ -30,7 +30,7 @@ Aucune autorité sanitaire ni société savante ne recommande ces exclusions gé
 - **Plausibilité biologique : faible hors indication (P1), versus élevée en indication médicale (P3).** Les théories unifiées évoquant des « peptides opioïdes » du gluten dans l'autisme, un « encrassage cellulaire » universel (Seignalet) ou l'idée d'« affamer une tumeur » par suppression des glucides ne correspondent pas à la physiopathologie clinique établie.
 - **Profil de risque global : élevé à critique.** Carences en calcium, vitamine D et micronutriments, aggravation de la sélectivité alimentaire chez l'enfant autiste, dénutrition et sarcopénie en oncologie, arrêt ou retard de traitements de fond ou anticancéreux (perte de chance), isolement social et coût des produits spécialisés.
 
-> **Information purement documentaire :** cette fiche présente l'état des connaissances scientifiques et ne constitue ni un diagnostic ni une prescription nutritionnelle. Ne commencez jamais un régime d'éviction strict, en particulier pendant un cancer, une maladie inflammatoire chronique ou chez un enfant, sans avis médical et suivi diététique qualifié. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/), le dossier [Autisme (TSA)](/fr/dossiers/autisme-tsa-pratiques-non-validees/), le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/) et la fiche [Jeûne thérapeutique et régimes anti-cancer](/fr/fiches/jeune-therapeutique-crudivorisme/).
+> **Information purement documentaire :** cette fiche présente l'état des connaissances scientifiques et ne constitue ni un diagnostic ni une prescription nutritionnelle. Ne commencez jamais un régime d'éviction strict, en particulier pendant un cancer, une maladie inflammatoire chronique ou chez un enfant, sans avis médical et suivi diététique qualifié. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/), le dossier [Autisme (TSA)](/fr/dossiers/autisme-tsa-pratiques-non-validees/), le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/), le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/) et la fiche [Jeûne thérapeutique et régimes anti-cancer](/fr/fiches/jeune-therapeutique-crudivorisme/).
 
 ## Origines et promesses thérapeutiques
 

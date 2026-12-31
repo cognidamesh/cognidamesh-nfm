@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les données du coaching santé encadré par des soignants sont de certitude faible à très faible et ne se transposent pas au coaching commercial non réglementé. Dépendance psychique, retards de soin et anomalies commerciales sont documentés."
 claimReviewed: "Le coaching bien-être ou coaching de vie non réglementé permet de traiter efficacement les troubles psychiques, le trauma, le burn-out ou la perte de poids."
 evidenceReason: "Les données du coaching santé encadré sont de certitude très faible à faible (et nulles en haute qualité pour la perte de poids) et ne se transposent pas au coaching commercial non réglementé ; des effets indésirables (dépendance) et des dérives majeures sont documentés (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 90
@@ -29,7 +29,7 @@ Dans les études cliniques, le *Health and Wellness Coaching* (HWC) délivré pa
 - **Plausibilité biologique : hybride (`P2`).** Le soutien motivationnel et la structuration d'objectifs comportementaux par un soignant formé sont plausibles, mais le traitement non qualifié de pathologies mentales ou l'usage d'outils ésotériques relèvent de `P0–P1`.
 - **Profil de risque global : élevé.** Risque de dépendance affective ou décisionnelle envers le coach, décompensation de troubles non diagnostiqués, perte de chance thérapeutique, tarifications élevées pour des formations courtes non qualifiantes et exposition aux dérives sectaires.
 
-> **Information purement documentaire :** cette fiche présente une synthèse scientifique et réglementaire. Elle ne constitue ni un avis médical ni un diagnostic. En cas de souffrance psychique, de dépression, de burn-out, de trouble du comportement alimentaire ou de traumatisme, adressez-vous à un médecin, un psychiatre ou un psychologue/psychothérapeute habilité. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
+> **Information purement documentaire :** cette fiche présente une synthèse scientifique et réglementaire. Elle ne constitue ni un avis médical ni un diagnostic. En cas de souffrance psychique, de dépression, de burn-out, de trouble du comportement alimentaire ou de traumatisme, adressez-vous à un médecin, un psychiatre ou un psychologue/psychothérapeute habilité. Voir la [méthodologie Cognidamesh-NFM](/fr/methodologie/) et le dossier [TDAH et troubles de l'attention](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origines et promesses thérapeutiques
 

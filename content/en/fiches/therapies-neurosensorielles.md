@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No reliable benefit of auditory integration training for language in autistic children. French HAS guidance explicitly advises against Tomatis in this setting. The main risk is delayed access to appropriate care."
 claimReviewed: "Auditory integration training, including the Tomatis method, improves language in autistic children."
 evidenceReason: "No reliable benefit of auditory integration training for language in autistic children."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 25
@@ -26,7 +26,7 @@ Marketed to families for autism spectrum disorder (ASD), dyslexia, speech delays
 | Tomatis method and auditory integration training (AIT) in autistic children | No evidence of specific efficacy | No demonstrated language benefit. HAS (2026, § 3.1.3) explicitly advises against these interventions in autistic children. NICE (CG170, § 1.6.2) advises against AIT for speech or language difficulties in autistic children and young people. |
 | “Reprogramming” claims for dyslexia or ADHD | No evidence of specific efficacy | Autism trials cannot answer these questions. The evidence reviewed here does not establish a specific benefit in these conditions. |
 
-> **Informational reference only:** this sheet summarizes scientific evidence and public health guidelines. It does not replace medical diagnosis or specialist speech-language care. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **Informational reference only:** this sheet summarizes scientific evidence and public health guidelines. It does not replace medical diagnosis or specialist speech-language care. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

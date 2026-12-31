@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Distinct from licensed physiotherapy and academic movement science, applied or energetic kinesiology relies on manual muscle testing lacking diagnostic validity (Inserm 2017), while Brain Gym is an unsubstantiated educational neuromyth flagged by MIVILUDES and CNOMK."
 claimReviewed: "Applied and energetic kinesiology diagnoses diseases, allergies, or deficiencies through manual muscle testing, and educational kinesiology (Brain Gym) improves learning by integrating brain hemispheres."
 evidenceReason: "Diagnostic manual muscle testing performs no better than chance (Inserm 2017, Schwartz 2014, Lüdtke 2001), and Brain Gym is an unsubstantiated educational neuromyth, amid serious MIVILUDES and CNOMK warnings."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 47
@@ -27,7 +27,7 @@ In the Cognidamesh-NFM framework, applied, energetic, and educational kinesiolog
 | Educational kinesiology (*Brain Gym*) for school learning and cognition | Scientifically refuted or major hazard | Commercial neuromyth (`Howard-Jones 2014`, `Dekker 2012`) lacking theoretical validity or pedagogical efficacy (`Hyatt 2007`, `Spaulding 2010`); no cognitive gain over controls (`Varela 2023`). |
 | Standard orthopedic/neurological muscle strength testing and classroom movement breaks | Out of scope | Assessing motor strength in rehabilitation or taking active physical breaks in class does not validate energetic muscle testing or *Brain Gym* claims. |
 
-> **Informational reference only:** this sheet summarizes official appraisals, controlled trials, and professional regulator warnings on non-conventional kinesiology. It is not medical advice or a diagnosis. Never base a diet, allergy diagnosis, or decision to stop medical treatment on a kinesiology muscle test. See the [Cognidamesh-NFM methodology](/en/methodologie/).
+> **Informational reference only:** this sheet summarizes official appraisals, controlled trials, and professional regulator warnings on non-conventional kinesiology. It is not medical advice or a diagnosis. Never base a diet, allergy diagnosis, or decision to stop medical treatment on a kinesiology muscle test. See the [Cognidamesh-NFM methodology](/en/methodologie/) and the dossier on [ADHD and attention disorders](/en/dossiers/tdah-troubles-attention-fakemeds/).
 
 ## Origins and therapeutic claims
 

@@ -126,6 +126,20 @@ export const DOSSIER_KEYWORDS = {
     'communication facilitée',
     'facilitated communication',
   ],
+  'tdah-troubles-attention-fakemeds': [
+    'TDAH',
+    'ADHD',
+    "trouble du déficit de l'attention",
+    'attention-deficit',
+    'neurofeedback',
+    'méthylphénidate',
+    'methylphenidate',
+    'HAS TDAH',
+    'NICE NG87',
+    'eTNS',
+    'microdosage',
+    'nootropiques',
+  ],
 };
 
 export function slugifyHeading(text) {
