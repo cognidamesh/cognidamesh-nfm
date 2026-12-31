@@ -226,6 +226,33 @@ export default {
           }
         }
 
+        for (const ogRoute of ['/', '/fr/fiches/integration-reflexes-archaiques/', '/en/fiches/emdr/']) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, ogRoute));
+          if (res.status !== 200) {
+            warnings.push(`${ogRoute} -> HTTP ${res.status} (OG check skipped)`);
+            continue;
+          }
+          const html = await res.text();
+          if (!html.includes('name="twitter:card" content="summary_large_image"')) {
+            warnings.push(`${ogRoute} missing twitter:card=summary_large_image (pending deploy)`);
+          }
+          const ogImgMatch = html.match(/<meta\s+property="og:image"\s+content="([^"]+)"/i);
+          if (!ogImgMatch) {
+            warnings.push(`${ogRoute} missing og:image meta tag (pending deploy)`);
+            continue;
+          }
+          const ogImgUrl = ogImgMatch[1];
+          const imgRes = await fetchWithTimeout(ogImgUrl);
+          if (imgRes.status !== 200) {
+            warnings.push(`${ogImgUrl} -> HTTP ${imgRes.status} (pending deploy)`);
+          } else {
+            const imgCt = (imgRes.headers.get('content-type') || '').toLowerCase();
+            if (!imgCt.includes('image/png')) {
+              warnings.push(`${ogImgUrl} unexpected content-type: ${imgCt}`);
+            }
+          }
+        }
+
         const cat = ctx.state.catalog || {};
         if ((cat.counts?.fiches || 0) < 117) {
           warnings.push(`api/catalog.json counts.fiches=${cat.counts?.fiches ?? 0} < 117 (pending deploy)`);

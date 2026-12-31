@@ -384,7 +384,9 @@ export function runChecks() {
     'gemini-extension.json',
     'skills.json',
     'llms-install.md',
-    ...walk(path.resolve('src')).map((f) => path.join('src', f)),
+    ...walk(path.resolve('src'))
+      .filter((f) => !/\.(ttf|otf|woff2?|png|jpe?g|webp|ico)$/i.test(f))
+      .map((f) => path.join('src', f)),
     ...walk(path.resolve('scripts')).map((f) => path.join('scripts', f)),
     ...walk(QA_DIR, null, QA_DIR, ['node_modules', '.git', 'results']).map((f) =>
       path.join('qa', f)
@@ -885,6 +887,8 @@ export function runChecks() {
     'assets/app.js',
     'assets/logo.svg',
     'assets/favicon.svg',
+    'assets/og/fr-index.png',
+    'assets/og/en-index.png',
   ]) {
     assert(existsSync(path.join(DIST_DIR, required)), `Missing dist/${required}`);
   }
@@ -1390,6 +1394,14 @@ export function runChecks() {
   let checkedLinks = 0;
   let checkedAssets = 0;
   let checkedAnchors = 0;
+  const verifiedOgPngs = new Set();
+  const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  const extractMetaContent = (html, attrName, attrValue) => {
+    const escapedValue = attrValue.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`<meta\\s+${attrName}="${escapedValue}"\\s+content="([^"]*)"`, 'i');
+    const match = html.match(re);
+    return match ? match[1] : null;
+  };
 
   for (const relHtml of htmlFiles) {
     const html = readFileSync(path.join(DIST_DIR, relHtml), 'utf8');
@@ -1400,6 +1412,83 @@ export function runChecks() {
     );
 
     const ficheMatch = relHtml.match(/^(fr|en)\/fiches\/([a-z0-9-]+)\/index\.html$/);
+    const dossierMatch = relHtml.match(/^(fr|en)\/dossiers\/([a-z0-9-]+)\/index\.html$/);
+
+    // Open Graph & Twitter Card metadata checks
+    const expectedOgType = ficheMatch || dossierMatch ? 'article' : 'website';
+    for (const prop of [
+      'og:site_name',
+      'og:title',
+      'og:description',
+      'og:type',
+      'og:locale',
+      'og:image',
+      'og:image:secure_url',
+      'og:image:type',
+      'og:image:width',
+      'og:image:height',
+      'og:image:alt',
+    ]) {
+      const val = extractMetaContent(html, 'property', prop);
+      assert(val && val.trim().length > 0, `Missing or empty ${prop} meta tag in dist/${relHtml}`);
+    }
+    assert(
+      extractMetaContent(html, 'property', 'og:type') === expectedOgType,
+      `Expected og:type="${expectedOgType}" in dist/${relHtml}`
+    );
+    assert(
+      extractMetaContent(html, 'property', 'og:image:type') === 'image/png',
+      `Expected og:image:type="image/png" in dist/${relHtml}`
+    );
+    assert(
+      extractMetaContent(html, 'property', 'og:image:width') === '1200' &&
+        extractMetaContent(html, 'property', 'og:image:height') === '630',
+      `Expected og:image dimensions 1200x630 in dist/${relHtml}`
+    );
+    for (const name of ['twitter:card', 'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt']) {
+      const val = extractMetaContent(html, 'name', name);
+      assert(val && val.trim().length > 0, `Missing or empty ${name} meta tag in dist/${relHtml}`);
+    }
+    assert(
+      extractMetaContent(html, 'name', 'twitter:card') === 'summary_large_image',
+      `Expected twitter:card="summary_large_image" in dist/${relHtml}`
+    );
+    const ogImgUrl = extractMetaContent(html, 'property', 'og:image');
+    const ogImgSecureUrl = extractMetaContent(html, 'property', 'og:image:secure_url');
+    const twitterImgUrl = extractMetaContent(html, 'name', 'twitter:image');
+    assert(
+      ogImgUrl.startsWith(`${SITE_ROOT}/assets/og/`),
+      `og:image must point to ${SITE_ROOT}/assets/og/ in dist/${relHtml}, got ${ogImgUrl}`
+    );
+    assert(
+      ogImgUrl === ogImgSecureUrl && ogImgUrl === twitterImgUrl,
+      `og:image, og:image:secure_url, and twitter:image must match in dist/${relHtml}`
+    );
+    const ogRelPath = new URL(ogImgUrl).pathname.slice(1);
+    const ogAbsPath = path.join(DIST_DIR, ogRelPath);
+    if (!verifiedOgPngs.has(ogRelPath)) {
+      assert(existsSync(ogAbsPath), `Missing OG PNG image ${ogAbsPath} referenced by dist/${relHtml}`);
+      const pngBuf = readFileSync(ogAbsPath);
+      assert(
+        pngBuf.length >= 5000 && pngBuf.length <= 500000,
+        `OG PNG ${ogRelPath} size out of bounds: ${pngBuf.length} bytes (expected 5000..500000)`
+      );
+      assert(
+        pngBuf.subarray(0, 8).equals(PNG_SIGNATURE),
+        `OG PNG ${ogRelPath} has invalid PNG signature`
+      );
+      assert(
+        pngBuf.subarray(12, 16).toString('ascii') === 'IHDR',
+        `OG PNG ${ogRelPath} missing IHDR chunk`
+      );
+      const width = pngBuf.readUInt32BE(16);
+      const height = pngBuf.readUInt32BE(20);
+      assert(
+        width === 1200 && height === 630,
+        `OG PNG ${ogRelPath} dimensions must be 1200x630, got ${width}x${height}`
+      );
+      verifiedOgPngs.add(ogRelPath);
+    }
     if (ficheMatch) {
       const [, fLang, fSlug] = ficheMatch;
       const expectedNfmUrl = expectedNoFakeMedBySlug.get(fSlug);
@@ -1574,7 +1663,7 @@ export function runChecks() {
     }
   }
   console.log(
-    `✓ Verified ${htmlFiles.length} built HTML pages (${checkedLinks} internal links, ${checkedAssets} assets, ${checkedAnchors} local anchors, 0 broken, a11y/security clean)`
+    `✓ Verified ${htmlFiles.length} built HTML pages (${checkedLinks} internal links, ${checkedAssets} assets, ${checkedAnchors} local anchors, ${verifiedOgPngs.size} OG PNG cards, 0 broken, a11y/security clean)`
   );
 
   // 8. Hugging Face dataset exporter check (--jsonl-only in temp dir, never inside dist/)

@@ -20,6 +20,12 @@ import {
   renderMarkdown,
 } from './src/lib/markdown.mjs';
 import { serializeJcs } from './src/lib/jcs.mjs';
+import {
+  OG_IMAGE_HEIGHT,
+  OG_IMAGE_WIDTH,
+  ogFilenameForDoc,
+  renderOgCards,
+} from './src/lib/og-image.mjs';
 
 const LICENSES_META = {
   code: {
@@ -627,6 +633,13 @@ export function renderLayout({
   bodyHtml,
   jsonLd = null,
   isNotFound = false,
+  ogType = 'website',
+  ogImage = null,
+  ogImageAlt = '',
+  author = 'Cognidamesh-NFM',
+  publishedTime = null,
+  modifiedTime = null,
+  articleSection = null,
 }) {
   const t = UI[lang];
   const canonical = canonicalOverride ? `${SITE_ROOT}${canonicalOverride}` : `${SITE_ROOT}${route}`;
@@ -663,7 +676,38 @@ export function renderLayout({
   <link rel="alternate" hreflang="fr" href="${escapeHtml(frUrl)}">
   <link rel="alternate" hreflang="en" href="${escapeHtml(enUrl)}">
   <link rel="alternate" hreflang="x-default" href="${escapeHtml(SITE_ROOT)}/">
-  <meta property="og:url" content="${escapeHtml(canonical)}">`;
+  <meta property="og:url" content="${escapeHtml(canonical)}">
+  <meta property="og:locale:alternate" content="${lang === 'fr' ? 'en_GB' : 'fr_FR'}">`;
+
+  const ogImageUrl = ogImage ? `${SITE_ROOT}${ogImage}` : null;
+  const resolvedOgImageAlt = ogImageAlt || title;
+  const ogImageMetaHtml = ogImageUrl
+    ? `\n  <meta property="og:image" content="${escapeHtml(ogImageUrl)}">
+  <meta property="og:image:secure_url" content="${escapeHtml(ogImageUrl)}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="${OG_IMAGE_WIDTH}">
+  <meta property="og:image:height" content="${OG_IMAGE_HEIGHT}">
+  <meta property="og:image:alt" content="${escapeHtml(resolvedOgImageAlt)}">`
+    : '';
+
+  const articleMetaParts = [];
+  if (ogType === 'article' && !isNotFound) {
+    if (publishedTime) {
+      articleMetaParts.push(`  <meta property="article:published_time" content="${escapeHtml(publishedTime)}">`);
+    }
+    if (modifiedTime) {
+      articleMetaParts.push(`  <meta property="article:modified_time" content="${escapeHtml(modifiedTime)}">`);
+    }
+    if (articleSection) {
+      articleMetaParts.push(`  <meta property="article:section" content="${escapeHtml(articleSection)}">`);
+    }
+  }
+  const articleMetaHtml = articleMetaParts.length ? `\n${articleMetaParts.join('\n')}` : '';
+
+  const twitterImageMetaHtml = ogImageUrl
+    ? `\n  <meta name="twitter:image" content="${escapeHtml(ogImageUrl)}">
+  <meta name="twitter:image:alt" content="${escapeHtml(resolvedOgImageAlt)}">`
+    : '';
 
   const csp =
     "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';";
@@ -681,13 +725,18 @@ export function renderLayout({
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>${escapeHtml(title)} — ${escapeHtml(t.siteName)}</title>
   <meta name="description" content="${escapeHtml(description)}">
+  <meta name="author" content="${escapeHtml(author)}">
   <meta name="theme-color" content="#0d1f33">
   <link rel="describedby" type="text/markdown" href="${escapeHtml(SITE_ROOT)}/AGENTS.md" title="Cognidamesh-NFM AI Agent Guide">
 ${seoMetaHtml}
+  <meta property="og:site_name" content="${escapeHtml(t.siteName)}">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">
+  <meta property="og:type" content="${escapeHtml(ogType)}">
+  <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">${ogImageMetaHtml}${articleMetaHtml}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${escapeHtml(title)}">
+  <meta name="twitter:description" content="${escapeHtml(description)}">${twitterImageMetaHtml}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=${escapeHtml(assetVersion)}">
   <script type="module" src="/assets/app.js?v=${escapeHtml(assetVersion)}"></script>${jsonLdHtml}
@@ -1367,7 +1416,7 @@ export async function buildSite({
   quiet = false,
 } = {}) {
   await rm(distDir, { recursive: true, force: true });
-  await mkdir(path.join(distDir, 'assets'), { recursive: true });
+  await mkdir(path.join(distDir, 'assets', 'og'), { recursive: true });
   await mkdir(path.join(distDir, 'api'), { recursive: true });
   await mkdir(path.join(distDir, 'skills'), { recursive: true });
 
@@ -1410,12 +1459,124 @@ export async function buildSite({
   const docsByLang = {};
   const catalogPages = { fr: [], en: [] };
   const sitemapEntries = [];
+  const ogCardSpecs = [];
   let maxUpdated = '';
   let htmlCount = 0;
 
   for (const lang of ['fr', 'en']) {
-    const docs = await loadLangDocs(lang, contentDir);
-    docsByLang[lang] = docs;
+    docsByLang[lang] = await loadLangDocs(lang, contentDir);
+  }
+
+  for (const lang of ['fr', 'en']) {
+    const docs = docsByLang[lang];
+    const ficheCount = docs.filter((d) => d.meta.section === 'fiches' && d.relPath !== 'fiches/index.md').length;
+    const dossierCount = docs.filter((d) => d.meta.section === 'dossiers' && d.relPath !== 'dossiers/index.md').length;
+    const langUpper = lang.toUpperCase();
+
+    for (const doc of docs) {
+      const filename = ogFilenameForDoc(lang, doc);
+      const isPracticeSheet = doc.meta.section === 'fiches' && doc.relPath !== 'fiches/index.md';
+      const isDossier = doc.meta.section === 'dossiers' && doc.relPath !== 'dossiers/index.md';
+      const isHome = doc.relPath === 'index.md';
+      const isFichesIndex = doc.relPath === 'fiches/index.md';
+      const isDossiersIndex = doc.relPath === 'dossiers/index.md';
+
+      let sectionPill;
+      let badgeText;
+      let badgeTone = 'default';
+      let accentTone = 'default';
+      let footerLeft;
+
+      if (isPracticeSheet) {
+        sectionPill = lang === 'fr' ? `FICHE PRATIQUE · ${langUpper}` : `PRACTICE SHEET · ${langUpper}`;
+        badgeText = doc.meta.evidenceInfo?.label || (lang === 'fr' ? 'Fiche pratique sourcée' : 'Sourced practice sheet');
+        badgeTone = doc.meta.evidenceInfo?.tone || 'ev-none';
+        accentTone = doc.meta.evidenceInfo?.tone || 'ev-none';
+        footerLeft = doc.meta.categoryInfo?.label || '';
+      } else if (isDossier) {
+        sectionPill = lang === 'fr' ? `DOSSIER THÉMATIQUE · ${langUpper}` : `THEMATIC DOSSIER · ${langUpper}`;
+        badgeText =
+          lang === 'fr'
+            ? 'DOSSIER THÉMATIQUE · SYNTHÈSE SOURCÉE'
+            : 'THEMATIC DOSSIER · SOURCED SYNTHESIS';
+        badgeTone = 'dossier';
+        accentTone = 'dossier';
+        footerLeft =
+          lang === 'fr'
+            ? 'Synthèse documentée & sources officielles'
+            : 'Documented synthesis & official sources';
+      } else if (isHome) {
+        sectionPill = lang === 'fr' ? `BASE SCIENTIFIQUE · ${langUpper}` : `SCIENCE REFERENCE · ${langUpper}`;
+        badgeText =
+          lang === 'fr'
+            ? 'ESPRIT CRITIQUE & MÉDECINE FONDÉE SUR LES PREUVES'
+            : 'CRITICAL THINKING & EVIDENCE-BASED MEDICINE';
+        footerLeft =
+          lang === 'fr'
+            ? `${ficheCount} fiches · ${dossierCount} dossiers · FR / EN`
+            : `${ficheCount} sheets · ${dossierCount} dossiers · FR / EN`;
+      } else if (isFichesIndex) {
+        sectionPill = lang === 'fr' ? `INDEX DES FICHES · ${langUpper}` : `SHEETS INDEX · ${langUpper}`;
+        badgeText =
+          lang === 'fr'
+            ? 'ESPRIT CRITIQUE & MÉDECINE FONDÉE SUR LES PREUVES'
+            : 'CRITICAL THINKING & EVIDENCE-BASED MEDICINE';
+        footerLeft =
+          lang === 'fr'
+            ? `${ficheCount} fiches pratiques sourcées`
+            : `${ficheCount} sourced practice sheets`;
+      } else if (isDossiersIndex) {
+        sectionPill = lang === 'fr' ? `INDEX DES DOSSIERS · ${langUpper}` : `DOSSIERS INDEX · ${langUpper}`;
+        badgeText =
+          lang === 'fr'
+            ? 'DOSSIERS THÉMATIQUES · SYNTHÈSES SOURCÉES'
+            : 'THEMATIC DOSSIERS · SOURCED SYNTHESES';
+        footerLeft =
+          lang === 'fr'
+            ? `${dossierCount} dossiers thématiques bilingues`
+            : `${dossierCount} bilingual thematic dossiers`;
+      } else {
+        const coreLabels = {
+          methodologie: lang === 'fr' ? 'MÉTHODOLOGIE' : 'METHODOLOGY',
+          'a-propos': lang === 'fr' ? 'À PROPOS' : 'ABOUT',
+          confidentialite: lang === 'fr' ? 'CONFIDENTIALITÉ' : 'PRIVACY',
+        };
+        const label = coreLabels[doc.meta.slug] || (lang === 'fr' ? 'INFORMATION' : 'INFORMATION');
+        sectionPill = `${label} · ${langUpper}`;
+        badgeText =
+          lang === 'fr'
+            ? 'ESPRIT CRITIQUE & MÉDECINE FONDÉE SUR LES PREUVES'
+            : 'CRITICAL THINKING & EVIDENCE-BASED MEDICINE';
+        footerLeft =
+          lang === 'fr'
+            ? 'Information scientifique indépendante'
+            : 'Independent scientific reference';
+      }
+
+      ogCardSpecs.push({
+        filename,
+        title: doc.meta.title,
+        summary: doc.meta.summary || UI[lang].tagline,
+        sectionPill,
+        badgeText,
+        badgeTone,
+        accentTone,
+        footerLeft,
+      });
+    }
+  }
+
+  const ogPngMap = await renderOgCards(ogCardSpecs);
+  const ogImageUrlByFilename = new Map();
+  for (const [filename, pngBuffer] of ogPngMap.entries()) {
+    const dest = assertInsideDir(distDir, path.join(distDir, 'assets', 'og', filename));
+    await writeFile(dest, pngBuffer);
+    const shortHash = createHash('sha256').update(pngBuffer).digest('hex').slice(0, 8);
+    ogImageUrlByFilename.set(filename, `/assets/og/${filename}?v=${shortHash}`);
+  }
+
+  for (const lang of ['fr', 'en']) {
+    const docs = docsByLang[lang];
     const homeDoc = docs.find((d) => d.relPath === 'index.md');
     if (!homeDoc) {
       throw new Error(`Missing required ${path.join(contentDir, lang, 'index.md')}`);
@@ -1456,7 +1617,19 @@ export async function buildSite({
       }
 
       const isPracticeSheet = doc.meta.section === 'fiches' && doc.relPath !== 'fiches/index.md';
+      const isDossier = doc.meta.section === 'dossiers' && doc.relPath !== 'dossiers/index.md';
       const jsonLd = isPracticeSheet ? buildClaimReviewJsonLd(lang, doc) : null;
+      const ogFilename = ogFilenameForDoc(lang, doc);
+      const ogImage = ogImageUrlByFilename.get(ogFilename) || null;
+      const ogImageAlt = isPracticeSheet && doc.meta.evidenceInfo
+        ? `${UI[lang].siteName} — ${doc.meta.title} — ${doc.meta.evidenceInfo.label}`
+        : `${UI[lang].siteName} — ${doc.meta.title}`;
+      const ogType = isPracticeSheet || isDossier ? 'article' : 'website';
+      const articleSection = isPracticeSheet
+        ? doc.meta.categoryInfo?.label || null
+        : isDossier
+          ? UI[lang].sectionsLabels.dossiers
+          : null;
 
       const pageHtml = renderLayout({
         lang,
@@ -1468,6 +1641,13 @@ export async function buildSite({
         activeMatch,
         bodyHtml,
         jsonLd,
+        ogType,
+        ogImage,
+        ogImageAlt,
+        author: doc.meta.author || UI[lang].siteName,
+        publishedTime: doc.meta.updated || null,
+        modifiedTime: doc.meta.updated || null,
+        articleSection,
       });
 
       const outFile = distFileForRoute(distDir, doc.route);
@@ -1519,6 +1699,10 @@ export async function buildSite({
           assetVersion,
           activeMatch: 'home',
           bodyHtml,
+          ogType: 'website',
+          ogImage,
+          ogImageAlt,
+          author: doc.meta.author || UI.fr.siteName,
         });
         await writeFile(distFileForRoute(distDir, '/'), rootHtml, 'utf8');
         await writeFile(distMarkdownFileForRoute(distDir, '/'), doc.raw, 'utf8');
@@ -1767,6 +1951,9 @@ export async function buildSite({
       activeMatch: '',
       bodyHtml: notFoundBody,
       isNotFound: true,
+      ogType: 'website',
+      ogImage: ogImageUrlByFilename.get('fr-index.png') || null,
+      ogImageAlt: 'Cognidamesh-NFM',
     }),
     'utf8'
   );

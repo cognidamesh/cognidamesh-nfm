@@ -35,13 +35,21 @@ documentation:
    repository, indicate if changes were made, and distribute adaptations under
    the same CC BY-SA 4.0 license.
 
-3. Third-Party Rights Reserved
+3. Third-Party Rights Reserved & Build-Time Assets
    Cited scientific literature, Tier 1 public health authority assessments
    (HAS, Inserm, ANSM, ANSES, WHO, NICE, FDA, NHMRC, EASAC, MIVILUDES, etc.),
    Tier 2 science-popularization resources, independent external pages linked via
    nofakemedUrl (Collectif NoFakeMed), trademarks, and third-party quotations
    remain the property of their respective rights holders and are not
    relicensed by Cognidamesh-NFM.
+
+   Bundled font assets used for deterministic Open Graph image rendering:
+   - src/assets/fonts/NotoSans-Regular.ttf and src/assets/fonts/NotoSans-Bold.ttf
+     (Copyright 2010, 2012-2020 Google Inc.; 2015-2020 Google LLC.), licensed
+     under the SIL Open Font License, Version 1.1 (see src/assets/fonts/OFL.txt).
+
+   Build-time Open Graph rasterizer (not redistributed inside dist/):
+   - @resvg/resvg-wasm, licensed under the Mozilla Public License 2.0.
 
 4. As-Is Disclaimer
    Consistent with both Apache License 2.0 and CC BY-SA 4.0, this project and

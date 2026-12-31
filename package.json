@@ -21,6 +21,7 @@
     "hf:publish": "bash scripts/publish-hf-dataset.sh"
   },
   "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2",
     "gray-matter": "^4.0.3",
     "marked": "^15.0.7"
   }

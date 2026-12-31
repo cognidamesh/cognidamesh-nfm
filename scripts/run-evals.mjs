@@ -797,7 +797,9 @@ async function suiteCopyrightAndPublicHygiene(record) {
     ...walkFiles(path.resolve('recipes'), path.resolve('recipes'), ['node_modules', '.git', 'results']).map((f) =>
       path.join('recipes', f)
     ),
-    ...walkFiles(path.resolve('src')).map((f) => path.join('src', f)),
+    ...walkFiles(path.resolve('src'))
+      .filter((f) => !/\.(ttf|otf|woff2?|png|jpe?g|webp|ico)$/i.test(f))
+      .map((f) => path.join('src', f)),
     ...walkFiles(path.resolve('.github/workflows')).map((f) => path.join('.github/workflows', f)),
     ...walkFiles(DIST_DIR)
       .filter((f) => /\.(html|md|txt|json|xml|css|js|svg)$/i.test(f))
