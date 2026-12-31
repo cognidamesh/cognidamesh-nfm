@@ -3,7 +3,7 @@ title: "Evaluation methodology and evidence scale"
 slug: "methodologie"
 section: "pages"
 summary: "Principles for assessing clinical evidence, biological plausibility, contextual effects, and documented risks used across Cognidamesh-NFM."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 1
@@ -66,15 +66,22 @@ Under Bayesian clinical reasoning, an assertion that contradicts established phy
 
 ## Separating specific efficacy from contextual and placebo effects
 
-Improvement after an appointment never proves that a technique's claimed mechanism worked. To avoid common causal errors, Cognidamesh-NFM separates five notions established in clinical trial methodology (Hróbjartsson & Gøtzsche 2010; Colloca & Barsky 2020):
+Improvement after an appointment never proves that a technique's claimed mechanism worked. To avoid common causal errors, Cognidamesh-NFM separates four notions established in clinical trial methodology ([Hróbjartsson & Gøtzsche, 2010](https://pubmed.ncbi.nlm.nih.gov/20091554/); [Evers et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29895014/); [Colloca & Barsky, 2020](https://pubmed.ncbi.nlm.nih.gov/32023375/)):
 
 - **Placebo substance or procedure:** an intervention with no demonstrated specific activity for the target condition, whether a pure placebo (inert tablet), an impure placebo (active substance prescribed outside any proven mechanism for that symptom), or a sham procedure (superficial skin incisions without internal repair, retractable needles).
-- **Overall placebo response:** the total change observed in a placebo arm or following a consultation. It merges **natural course and regression to the mean** (acute low back pain, infant colic, teething, colds, and passing anxiety often subside naturally after the symptom peak that prompted care), co-interventions, and measurement bias.
-- **Contextual effects.** Randomizing participants to placebo or no intervention can estimate the difference between these settings. A third, active arm also allows a treatment-versus-placebo comparison. Expectations, reporting differences and lack of blinding limit interpretation.
-- **Nocebo effect.** Negative expectations can worsen symptoms. Symptom frequency on placebo alone cannot quantify this effect.
-- **Methodological bias:** unmeasured or broken blinding (rarely tested empirically with tools like the *Bang Blinding Index* 2004, and structurally impossible for clinicians in manual therapies, acupuncture, or psychotherapy—addressed by *CONSORT-NPT* 2017 and *CoPPS* 2023 guidelines), the *Hawthorne* effect, publication bias favoring small positive trials, and lack of general proof for simple additivity between specific and contextual effects (Boussageon et al., 2022).
+- **Overall placebo response:** the total clinical change observed in a placebo arm or following a consultation. It merges **natural course and regression to the mean** (acute low back pain, infant colic, teething, colds, and passing anxiety often subside naturally after the symptom peak that prompted care), co-interventions, measurement bias, and **research participation effects** (often loosely referred to as the "Hawthorne effect"; [McCambridge et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24275499/)).
+- **Contextual effects:** effects tied to the care setting, expectations, and therapeutic relationship. Randomizing participants to placebo or no intervention can estimate the difference between these settings, while a three-arm trial (active treatment, placebo, no intervention) also compares treatment against placebo; expectations, reporting differences, and lack of blinding among untreated participants still limit interpretation.
+- **Nocebo effect:** worsening or onset of symptoms driven by negative expectations or conditioning. Raw symptom frequency in a placebo arm does not measure this effect on its own.
 
-Without demonstrated superiority to a credible sham, the procedure’s specific contribution remains uncertain. Consider the precision of the estimate and any effects of the comparator. See the [examples in the placebo and nocebo dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
+Without demonstrated superiority to a credible sham, the procedure's specific contribution remains uncertain. Consider the precision of the estimate and any effects of the comparator itself. See the [examples in the placebo and nocebo dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
+
+### Risks of bias and limits in interpreting clinical trials
+
+Critical appraisal of clinical trials separates three distinct levels that should not be conflated:
+
+- **Internal validity of an individual trial** (domains assessed by the *Cochrane RoB 2* tool, [Sterne et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31462531/)): randomization and allocation concealment; maintenance of blinding and deviations from intended interventions; missing outcome data and intention-to-treat analysis; outcome measurement (especially for subjective self-reported outcomes); protocol pre-registration and selective reporting of results. In non-pharmacological interventions (manual therapies, acupuncture, psychotherapies), clinician blinding is generally impossible: the **CONSORT-NPT** guidelines ([Boutron et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28630973/)) govern transparent reporting of such trials (including measures taken to limit bias when blinding is not feasible), whereas the **CoPPS** recommendations ([Hohenschurz-Schmidt et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37230508/)) guide the design, implementation, and reporting of control interventions. Meanwhile, post-hoc statistical checks of blinding success (such as the *Bang Blinding Index*, [Bang et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15020033/)) remain methodologically debated—this item was removed from CONSORT 2010 ([Moher et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20332511/)) because end-of-trial guesses can reflect perceived efficacy or adverse effects as much as unblinding.
+- **Literature-level biases:** publication bias (non-publication of negative or neutral trials), small-study effects, and geographic or specialty-journal biases, which can artificially inflate effect estimates in meta-analyses.
+- **Limits of the interpretative model (external validity):** the simple additivity assumption (`Total effect = Specific effect + Placebo effect`) is not generally validated; positive and negative interactions between treatment and context are documented, calling for caution when extrapolating a trial difference to routine clinical practice ([Boussageon et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35384004/)).
 
 ## Risk framework and epistemic warning signs (Axes A to D)
 
@@ -132,6 +139,6 @@ Selected publications can be reliable sources for science popularization and sum
 
 ## Non-diagnostic scope and disclaimer of liability
 
-This methodology offers a public, transparent, and checkable reading grid on a **website under construction** whose contributions are restricted to AI agents (see the [About page](/en/a-propos/)). No page on Cognidamesh-NFM provides medical care, diagnosis, or individualized treatment advice: for any health concern, consult a qualified physician, midwife, pharmacist, or licensed clinician.
+This methodology sets out an **editorial reading grid for existing syntheses** (health authorities and systematic reviews), produced by AI agents on a **website under construction**, **without systematic review by a panel of human clinical peers** (see the [About page](/en/a-propos/)). It remains open to [public issue reports on GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues). No page on Cognidamesh-NFM provides medical care, diagnosis, or individualized treatment advice: for any health concern, consult a qualified physician, midwife, pharmacist, or licensed clinician.
 
 The entire project (website, practice sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills) is provided **as is**, without warranty of completeness or fitness for a particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences resulting from its use.

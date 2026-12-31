@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Benefits for back pain are modest and inconsistent. No specific benefit of craniosacral therapy has been established for infant colic. Pediatric safety data remain incomplete."
 claimReviewed: "Osteopathic manipulation provides a clinically meaningful improvement in function over sham treatment for adults with low back pain."
 evidenceReason: "In low back pain, differences in function versus sham are small or uncertain."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 4
@@ -66,7 +66,7 @@ Pediatric evidence varies by technique, symptom and age. See also [Perinatal hea
 - Regarding positional plagiocephaly in infants, the clinical memo by the **Haute Autorité de santé (HAS) and French National Pediatric Council (CNPP, February 2020)** notes that scientific evidence does not support recommending osteopathy, limiting any pediatric option at most to second-line care alongside physiotherapy.
 - In a formal statement issued on **3 December 2024**, the **French National Academy of Medicine** warned against "visceral and cranial" osteopathy in newborns as devoid of established scientific basis, efficacy, or safety proof, and condemned promotional advertising inside maternity wards.
 
-More broadly, evaluating manual therapies runs into a structural blinding barrier: practitioners know whether they are delivering a real maneuver or a sham procedure. Trials therefore need empirical blinding checks on patients (such as the *Bang Blinding Index*, Bang et al., 2004). Across three-armed pain trials in physical and psychological therapies, Hohenschurz-Schmidt et al. (2024) found that contextual sham analgesia is modest in the short term (`SMD = 0.21`) and was not detected at medium or long term. Only three trials provided long-term data. See our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
+More broadly, evaluating manual therapies runs into a structural blinding barrier: practitioners know whether they are delivering a real maneuver or a sham procedure. Trials therefore require a credible sham control and careful assessment of the risk of unblinding among patients, while noting that post-hoc statistical blinding checks at trial end (such as the *Bang Blinding Index*, Bang et al., 2004) remain methodologically debated because they can reflect perceived benefit as much as blinding quality. Across three-armed pain trials in physical and psychological therapies, Hohenschurz-Schmidt et al. (2024) found that contextual sham analgesia is modest in the short term (`SMD = 0.21`) and was not detected at medium or long term. Only three trials provided long-term data. See our [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## 5. Documented risks, loss of opportunity, and red flags
 

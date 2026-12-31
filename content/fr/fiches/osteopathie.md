@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pour les douleurs du dos, les bénéfices sont modestes et variables. Aucun bénéfice spécifique établi de la thérapie craniosacrée dans les coliques du nourrisson. Les données de sécurité pédiatrique restent incomplètes."
 claimReviewed: "Les manipulations ostéopathiques améliorent les capacités fonctionnelles des adultes lombalgiques davantage qu’un traitement simulé, dans une mesure cliniquement utile."
 evidenceReason: "Dans la lombalgie, les écarts de capacité fonctionnelle face à une simulation sont modestes ou incertains."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 4
@@ -66,7 +66,7 @@ Chez l’enfant, il faut distinguer les techniques, les symptômes et les âges 
 - Concernant la plagiocéphalie positionnelle du nourrisson, la fiche mémo de la **Haute Autorité de santé (HAS) et du Conseil national professionnel de pédiatrie (CNPP, février 2020)** précise que les données scientifiques ne permettent pas de recommander l'ostéopathie, cantonnant un éventuel recours pédiatrique à la deuxième intention en association avec la kinésithérapie.
 - Dans un communiqué du **3 décembre 2024**, l'**Académie nationale de médecine** alerte sur l'application au nouveau-né de pratiques d'ostéopathie « viscérale et crânienne », jugées sans fondement scientifique avéré ni démonstration d'efficacité et de sécurité, et dénonce leur promotion publicitaire au sein des maternités.
 
-Plus largement, l'évaluation clinique des thérapies manuelles se heurte à l'impossibilité d'aveugler le praticien, qui sait s'il réalise le geste réel ou simulé. Cela impose de mesurer la qualité de l'aveuglement côté patient (par exemple avec le *Bang Blinding Index*, Bang et al., 2004). Dans les essais à trois bras portant sur la douleur en thérapies physiques et psychologiques, la méta-analyse de Hohenschurz-Schmidt et al. (2024) observe que l'effet contextuel des procédures simulées reste modeste à court terme (`DMS = 0,21`) et n’a pas été mis en évidence à moyen ou long terme. Les données à long terme se limitent à trois essais. Ce point est détaillé dans notre dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
+Plus largement, l'évaluation clinique des thérapies manuelles se heurte à l'impossibilité d'aveugler le praticien, qui sait s'il réalise le geste réel ou simulé. Cela impose un contrôle simulé crédible et l'examen du risque de rupture d'aveuglement côté patient — la mesure statistique en fin d'essai (par exemple via le *Bang Blinding Index*, Bang et al., 2004) restant toutefois méthodologiquement débattue car elle peut refléter l'effet ressenti autant que la qualité de l'aveugle. Dans les essais à trois bras portant sur la douleur en thérapies physiques et psychologiques, la méta-analyse de Hohenschurz-Schmidt et al. (2024) observe que l'effet contextuel des procédures simulées reste modeste à court terme (`DMS = 0,21`) et n’a pas été mis en évidence à moyen ou long terme. Les données à long terme se limitent à trois essais. Ce point est détaillé dans notre dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## 5. Risques documentés, pertes de chance et vigilance
 
