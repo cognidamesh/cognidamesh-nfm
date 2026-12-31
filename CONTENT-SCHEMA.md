@@ -10,9 +10,9 @@ Tout fichier produit sous `content/fr/` et `content/en/` doit respecter strictem
 
 La parité **1:1** entre `content/fr/` et `content/en/` est obligatoire : chaque fichier relatif sous `content/fr/` doit avoir exactement le même chemin relatif sous `content/en/`.
 
-Total attendu à terme : **130 fichiers FR + 130 fichiers EN = 260 fichiers Markdown** :
+Total attendu à terme : **131 fichiers FR + 131 fichiers EN = 262 fichiers Markdown** :
 
-### Pages socle & index (6 FR + 6 EN)
+### Pages socle & index (7 FR + 7 EN)
 
 | Chemin relatif | `section` | `slug` | Route générée (`{lang}` = `fr` ou `en`) | Endpoint Markdown brut |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Total attendu à terme : **130 fichiers FR + 130 fichiers EN = 260 fichiers Mark
 | `methodologie.md` | `pages` | `methodologie` | `/{lang}/methodologie/` | `/{lang}/methodologie/index.md` |
 | `a-propos.md` | `pages` | `a-propos` | `/{lang}/a-propos/` | `/{lang}/a-propos/index.md` |
 | `confidentialite.md` | `pages` | `confidentialite` | `/{lang}/confidentialite/` | `/{lang}/confidentialite/index.md` |
+| `mentions-legales.md` | `pages` | `mentions-legales` | `/{lang}/mentions-legales/` | `/{lang}/mentions-legales/index.md` |
 | `fiches/index.md` | `fiches` | `fiches` | `/{lang}/fiches/` | `/{lang}/fiches/index.md` |
 | `dossiers/index.md` | `dossiers` | `dossiers` | `/{lang}/dossiers/` | `/{lang}/dossiers/index.md` |
 
@@ -181,7 +182,7 @@ Tous les champs ci-dessous sont lus par `build.mjs` (via `gray-matter`) et expor
 | `updated` | `string` (date ISO) | **Oui (toutes pages)** | Format `"YYYY-MM-DD"` entre guillemets (ex. `"2026-12-05"`) | Métadonnée d'en-tête (`Mis à jour le` / `Updated`), `catalog.json` |
 | `readingTime` | `string` | **Oui (toutes pages)** | Durée lisible courte : `"6 min"` (FR) / `"6 min read"` (EN) | Pied de carte, métadonnée d'en-tête, `catalog.json` |
 | `author` | `string` | **Oui (toutes pages)** | Valeur exacte : `"Cognidamesh-NFM"` | Métadonnée d'en-tête, `catalog.json`, vérifié par `check.mjs` |
-| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 260 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
+| `license` | `string` | **Oui (toutes pages)** | Valeur canonique exacte : `"CC-BY-SA-4.0"` (obligatoire et synchronisée FR/EN sur les 262 pages Markdown) | Métadonnée de licence éditoriale exposée dans `/api/catalog*.json`, vérifiée par `check.mjs` |
 | `nofakemedUrl` | `string` (URL) | **Oui sur les 26 fiches historiques** (ou toute fiche disposant d'une page vérifiée sur `nofakemed.fr`) ; **optionnel / à omettre** sinon et hors `fiches/<slug>.md` | URL canonique `https://nofakemed.fr/<slug>/` issue de la liste blanche vérifiée, strictement identique entre FR et EN | Lien externe indépendant Palier 2 dans la barre latérale de la fiche et dans `api/catalog*.json`, contrôlé par `check.mjs` |
 | `order` | `integer` | Optionnel (recommandé sur `dossiers/*` et `pages`) | Entier positif (ex. `1`, `2`, `3`) | Tri d'affichage dans les dossiers et pages socle, `catalog.json` |
 
@@ -287,7 +288,7 @@ license: "CC-BY-SA-4.0"
 ---
 ```
 
-### 4.4 Accueil (`index.md`) et pages socle (`methodologie.md`, `a-propos.md`, `confidentialite.md`)
+### 4.4 Accueil (`index.md`) et pages socle (`methodologie.md`, `a-propos.md`, `confidentialite.md`, `mentions-legales.md`)
 
 Accueil (`content/fr/index.md`) :
 ```yaml
@@ -340,7 +341,8 @@ license: "CC-BY-SA-4.0"
    - Toujours utiliser des liens absolus avec barre oblique finale : `/fr/fiches/homeopathie/`, `/fr/methodologie/`, `/en/dossiers/perinatalite-petite-enfance/`.
    - Tous les liens internes dans `dist/` sont vérifiés par `scripts/check.mjs` (0 lien cassé toléré).
 5. **Hygiène, gouvernance de contribution, double licence & interdictions strictes :**
-   - **Règle de double licence (dual-licensing) :** le code source du site (`build.mjs`, `src/`, `scripts/`, `qa/`, `evals/`, `.github/workflows/`, `Makefile`, `package.json`) est régi par la licence **Apache 2.0** (`Apache-2.0`, fichier `LICENSE`) ; tous les contenus Markdown (`content/{fr,en}/**/*.md`, `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`) et les Agent Skills (`skills/*/SKILL.md`) sont publiés sous **CC BY-SA 4.0** (`CC-BY-SA-4.0`, fichier `LICENSE-CONTENT`), comme précisé dans `NOTICE`. Chaque fichier Markdown sous `content/{fr,en}/` doit déclarer `license: "CC-BY-SA-4.0"` dans son frontmatter YAML.
+   - **Règle de double licence (dual-licensing) :** le code source du site (`build.mjs`, `src/`, `scripts/`, `qa/`, `evals/`, `.github/workflows/`, `Makefile`, `package.json`) est régi par la licence **Apache 2.0** (`Apache-2.0`, fichier `LICENSE`, publié en `/LICENSE.txt`) ; tous les contenus Markdown (`content/{fr,en}/**/*.md`, `README.md`, `AGENTS.md`, `CONTENT-SCHEMA.md`, `evals/README.md`, `qa/README.md`) et les Agent Skills (`skills/*/SKILL.md`) sont publiés sous **CC BY-SA 4.0** (`CC-BY-SA-4.0`, fichier `LICENSE-CONTENT`, publié en `/LICENSE-CONTENT.txt`), comme précisé dans `NOTICE` (publié en `/NOTICE.txt`). Chaque fichier Markdown sous `content/{fr,en}/` doit déclarer `license: "CC-BY-SA-4.0"` dans son frontmatter YAML.
+   - **Contacts officiels :** pour le contact général et les signalements hors GitHub, `contact@cognidamesh.org` ; pour les notifications juridiques, demandes RGPD et droit de réponse, `legal@cognidamesh.org` (sans donnée personnelle de santé).
    - **Politique de contribution (agents IA uniquement) :** pour préserver le schéma et la traçabilité des références, seules les contributions produites et vérifiées par des agents IA dans ce pipeline automatisé sont acceptées.
    - **Statut en cours de construction & clause de non-responsabilité :** le site et l'ensemble de ses sorties (pages, endpoints, catalogue et skills) sont en cours de construction et fournis « en l'état », avec déclin complet de toute responsabilité quant à leur usage.
    - **Liens externes indépendants vers le Collectif NoFakeMed (Palier 2 uniquement) :** lorsqu'une page vérifiée existe sur `nofakemed.fr`, la fiche pratique déclare `nofakemedUrl` dans son frontmatter (obligatoire sur les 26 fiches historiques et identique en FR et EN ; optionnel et omis pour les pratiques sans fiche dédiée sur `nofakemed.fr`) et peut renvoyer en Palier 2 vers les URLs canoniques vérifiées (`https://nofakemed.fr/<slug>/`) strictement listées dans la liste blanche de `scripts/check.mjs`. Toute URL hors liste blanche (boutique, adhésion, contact, pages administratives/CMS, assets WordPress) est rejetée par `scripts/check.mjs`, et toute reprise textuelle des fiches externes est proscrite.
@@ -360,4 +362,4 @@ Une fois les fichiers rédigés dans `content/{fr,en}/`, exécuter depuis la rac
 npm run build && npm run check
 ```
 
-Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 260 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE`, la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, et l'intégrité de 100 % des liens internes.
+Le script `npm run check` valide la syntaxe JS, la parité 1:1 FR/EN, tous les champs frontmatter (dont `license: "CC-BY-SA-4.0"` sur les 262 pages, `nofakemedUrl` requis sur les 26 fiches historiques et optionnel sur les autres fiches sans page `nofakemed.fr` vérifiée), les en-têtes `SPDX-License-Identifier: Apache-2.0` sur le code source et l'intégrité des fichiers `LICENSE`, `LICENSE-CONTENT` et `NOTICE` (et leur parité byte-for-byte avec `dist/LICENSE.txt`, `dist/LICENSE-CONTENT.txt` et `dist/NOTICE.txt`), la liste blanche stricte des URLs `https://nofakemed.fr/<slug>/`, la présence du bandeau `wip-banner` (avec mention AI Act art. 50 / `(UE) 2024/1689`), du lien footer vers `/{lang}/mentions-legales/`, du déclin de responsabilité et de la politique de contribution réservée aux agents IA, la structure canonique à deux paliers des sections de références (Palier 1 probant avant Palier 2 vulgarisation avec phrase de cadrage) et l'absence d'anciens libellés ambigus, l'absence de motifs interdits sur l'ensemble du dépôt et de `dist/`, la validité JSON de `/api/catalog.json` et `/skills/index.json`, l'existence des endpoints `<route>index.md`, la syntaxe des liens `mailto:`, et l'intégrité de 100 % des liens internes.

@@ -870,6 +870,9 @@ export function runChecks() {
     'agents.md',
     'LICENSE.txt',
     'LICENSE-CONTENT.txt',
+    'NOTICE.txt',
+    'fr/mentions-legales/index.html',
+    'en/mentions-legales/index.html',
     'llms.txt',
     'fr/llms.txt',
     'en/llms.txt',
@@ -914,6 +917,10 @@ export function runChecks() {
   assert(
     Buffer.compare(readFileSync('LICENSE-CONTENT'), readFileSync(path.join(DIST_DIR, 'LICENSE-CONTENT.txt'))) === 0,
     'dist/LICENSE-CONTENT.txt is out of sync with root LICENSE-CONTENT — run npm run build'
+  );
+  assert(
+    Buffer.compare(readFileSync('NOTICE'), readFileSync(path.join(DIST_DIR, 'NOTICE.txt'))) === 0,
+    'dist/NOTICE.txt is out of sync with root NOTICE — run npm run build'
   );
 
   // Scan all built text files in dist/
@@ -1336,15 +1343,27 @@ export function runChecks() {
     }
   }
 
-  for (const page of ['index.html', 'fr/index.html', 'en/index.html', 'fr/a-propos/index.html', 'en/a-propos/index.html']) {
+  for (const page of [
+    'index.html',
+    'fr/index.html',
+    'en/index.html',
+    'fr/a-propos/index.html',
+    'en/a-propos/index.html',
+    'fr/mentions-legales/index.html',
+    'en/mentions-legales/index.html',
+  ]) {
     const content = readFileSync(path.join(DIST_DIR, page), 'utf8');
-    assert(content.includes('class="wip-banner"'), `Missing .wip-banner in dist/${page}`);
+    const wipMatch = content.match(/<div class="wip-banner"[\s\S]*?<\/div>\s*<\/div>/i);
+    assert(wipMatch, `Missing .wip-banner in dist/${page}`);
+    assert(/2024\/1689/.test(wipMatch[0]), `Missing Regulation (EU) 2024/1689 mention in .wip-banner of dist/${page}`);
+    assert(/art\.\s*50/i.test(wipMatch[0]), `Missing art. 50 mention in .wip-banner of dist/${page}`);
     assert(content.includes('class="footer-licenses"'), `Missing .footer-licenses in dist/${page}`);
     assert(/Apache\s+2\.0/i.test(content), `Missing Apache 2.0 mention in dist/${page}`);
     assert(/CC\s+BY-SA\s+4\.0/i.test(content), `Missing CC BY-SA 4.0 mention in dist/${page}`);
     if (page.startsWith('en/')) {
       assert(content.includes('/en/a-propos/#licensing-and-reuse'), `Missing /en/a-propos/#licensing-and-reuse link in dist/${page}`);
       assert(content.includes('/en/a-propos/'), `Missing /en/a-propos/ link in dist/${page}`);
+      assert(content.includes('href="/en/mentions-legales/"'), `Missing footer link /en/mentions-legales/ in dist/${page}`);
       assert(/under construction/i.test(content), `Missing under-construction notice in dist/${page}`);
       assert(
         /disclaim(?:s|ed)?\s+all\s+liability|all\s+liability\s+(?:is\s+)?disclaimed/i.test(content),
@@ -1355,6 +1374,7 @@ export function runChecks() {
     } else {
       assert(content.includes('/fr/a-propos/#licences-et-reutilisation'), `Missing /fr/a-propos/#licences-et-reutilisation link in dist/${page}`);
       assert(content.includes('/fr/a-propos/'), `Missing /fr/a-propos/ link in dist/${page}`);
+      assert(content.includes('href="/fr/mentions-legales/"'), `Missing footer link /fr/mentions-legales/ in dist/${page}`);
       assert(/en cours de construction/i.test(content), `Missing en-cours-de-construction notice in dist/${page}`);
       assert(
         /responsabilit[ée].*d[ée]clin[ée]e|d[ée]cline toute responsabilit[ée]/i.test(content),
@@ -1637,6 +1657,15 @@ export function runChecks() {
 
     // Collect all id attributes for #anchor validation
     const pageIds = new Set(Array.from(html.matchAll(/\sid="([^"]+)"/g), (m) => m[1]));
+
+    // Check mailto: links syntax without triggering internal-link errors
+    for (const m of html.matchAll(/href="mailto:([^"]*)"/gi)) {
+      const addr = m[1].split('?')[0];
+      assert(
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(addr),
+        `Invalid mailto link "mailto:${m[1]}" in dist/${relHtml}`
+      );
+    }
 
     // Check internal href="/..." and #anchor links
     for (const m of html.matchAll(/href="(\/[^"#?]*)(?:#([^"]*))?(?:\?[^"]*)?"/g)) {

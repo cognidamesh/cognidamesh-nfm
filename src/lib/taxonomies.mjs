@@ -52,6 +52,7 @@ export const REQUIRED_CORE_FILES = [
   'methodologie.md',
   'a-propos.md',
   'confidentialite.md',
+  'mentions-legales.md',
 ];
 
 export const DOSSIER_KEYWORDS = {

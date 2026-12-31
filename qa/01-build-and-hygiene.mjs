@@ -40,7 +40,7 @@ export default {
         ],
         expected: [
           'Code de sortie 0',
-          'dist/index.html, dist/api/catalog.json, dist/api/catalog.{fr,en}.json, dist/llms.txt, dist/{fr,en}/llms.txt, dist/skills/index.json, dist/CNAME, dist/sitemap.xml et dist/404.html existent',
+          'dist/index.html, dist/api/catalog.json, dist/api/catalog.{fr,en}.json, dist/llms.txt, dist/{fr,en}/llms.txt, dist/skills/index.json, dist/LICENSE.txt, dist/LICENSE-CONTENT.txt, dist/NOTICE.txt, dist/CNAME, dist/sitemap.xml et dist/404.html existent',
         ],
       },
       async run(ctx) {
@@ -65,6 +65,7 @@ export default {
           '.well-known/agent-card.json',
           'LICENSE.txt',
           'LICENSE-CONTENT.txt',
+          'NOTICE.txt',
           'CNAME',
           'sitemap.xml',
           '404.html',
@@ -118,7 +119,7 @@ export default {
         const distFiles = walkFiles(ctx.distDir);
         const textFiles = distFiles.filter((f) => /\.(html|js|css)$/i.test(f));
         const htmlFiles = distFiles.filter((f) => f.endsWith('.html'));
-        assert.ok(htmlFiles.length >= 262, `Expected >= 262 HTML files, got ${htmlFiles.length}`);
+        assert.ok(htmlFiles.length >= 264, `Expected >= 264 HTML files, got ${htmlFiles.length}`);
 
         for (const rel of textFiles) {
           const raw = readFileSync(path.join(ctx.distDir, rel), 'utf8');

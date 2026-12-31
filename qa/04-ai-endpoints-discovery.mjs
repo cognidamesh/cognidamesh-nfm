@@ -99,8 +99,8 @@ export default {
           `curl -sS "${baseUrl}/skills/index.json" | node -e 'const d=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(d.skills.map(s=>({name:s.name, sha256:s.sha256.slice(0,12)})));'`,
         ],
         expected: [
-          'schemaVersion === "1.1.0", counts: { perLanguage: 130, fiches: 117, dossiers: 7, corePages: 6 }',
-          'catalog.fr.json (130 pages FR) et catalog.en.json (130 pages EN) valides',
+          'schemaVersion === "1.1.0", counts: { perLanguage: 131, fiches: 117, dossiers: 7, corePages: 7 }',
+          'catalog.fr.json (131 pages FR) et catalog.en.json (131 pages EN) valides',
           'Les 3 skills dans /skills/index.json ont un sha256 correspondant au /skills/<name>/SKILL.md téléchargé',
         ],
       },
@@ -111,7 +111,7 @@ export default {
         const catalog = await catRes.json();
         assert.equal(catalog.schemaVersion, '1.1.0');
         assert.equal(catalog.project, 'Cognidamesh-NFM');
-        assert.deepEqual(catalog.counts, { perLanguage: 130, fiches: 117, dossiers: 7, corePages: 6 });
+        assert.deepEqual(catalog.counts, { perLanguage: 131, fiches: 117, dossiers: 7, corePages: 7 });
         assert.ok(catalog.installPrompts?.fr?.length > 50);
         assert.ok(catalog.installPrompts?.en?.length > 50);
         assert.equal(catalog.installPrompts.fr.includes('npx skills add cognidamesh/cognidamesh-nfm'), true);
@@ -123,7 +123,7 @@ export default {
           assertCorsAndMime(r, 'json', `/api/catalog.${lang}.json`);
           const lc = await r.json();
           assert.equal(lc.language, lang);
-          assert.equal(lc.pages?.length, 130);
+          assert.equal(lc.pages?.length, 131);
         }
 
         const idxRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/skills/index.json'));
@@ -144,7 +144,7 @@ export default {
     },
     {
       id: 'companion-markdown-routes',
-      title: 'Vérifier les 260 endpoints Markdown bruts <route>index.md + /index.md',
+      title: 'Vérifier les 262 endpoints Markdown bruts <route>index.md + /index.md',
       manual: {
         description: 'Vérifier que chaque page HTML dispose de son miroir Markdown brut directement consommable.',
         commands: (baseUrl) => [
@@ -152,7 +152,7 @@ export default {
           `curl -sS "${baseUrl}/en/dossiers/placebo-nocebo-effets-contextuels/index.md" | head -n 15`,
         ],
         expected: [
-          'HTTP 200 sur /index.md et sur les 260 markdownUrl',
+          'HTTP 200 sur /index.md et sur les 262 markdownUrl',
           'Chaque fichier localisé commence par un frontmatter YAML "---" valide',
         ],
       },
@@ -175,8 +175,8 @@ export default {
             count += 1;
           }
         }
-        assert.equal(count, 260, `Expected 260 markdown endpoints, checked ${count}`);
-        return `${count}/260 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
+        assert.equal(count, 262, `Expected 262 markdown endpoints, checked ${count}`);
+        return `${count}/262 endpoints <route>index.md + /index.md vérifiés (HTTP 200 + YAML frontmatter)`;
       },
     },
     {
@@ -316,7 +316,7 @@ export default {
         ],
         expected: [
           'HTTP 200, CORS * et text/plain; charset=utf-8 sur les 3 fichiers',
-          'Toutes les pages du catalogue (130 FR + 130 EN dans /llms-full.txt) présentes',
+          'Toutes les pages du catalogue (131 FR + 131 EN dans /llms-full.txt) présentes',
         ],
       },
       async run(ctx) {
@@ -335,7 +335,7 @@ export default {
             assert.equal(body.includes(page.markdownUrl), true, `${route} missing ${page.markdownUrl}`);
           }
         }
-        return '3 flux /llms-full.txt vérifiés (HTTP 200, CORS *, text/plain; charset=utf-8, 260/260 pages)';
+        return '3 flux /llms-full.txt vérifiés (HTTP 200, CORS *, text/plain; charset=utf-8, 262/262 pages)';
       },
     },
     {

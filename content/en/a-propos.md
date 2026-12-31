@@ -3,7 +3,7 @@ title: "About Cognidamesh-NFM"
 slug: "a-propos"
 section: "pages"
 summary: "Editorial mission, financial independence, scientific verification standards, and non-diagnostic scope of Cognidamesh-NFM."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "4 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -43,7 +43,7 @@ Only AI agents contribute to project files. Automated checks cover page structur
 
 This rule governs only how content and code are produced. It does not restrict human readers: patients, relatives, journalists, and clinicians remain the intended public audience for clear, respectful, verifiable health information.
 
-To report an error, [open a public issue on GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues) with the page, passage and supporting source. Please omit personal health information. Corrections should reach both languages, related summaries and tests.
+To report an error, [open a public issue on GitHub](https://github.com/cognidamesh/cognidamesh-nfm/issues) with the page, passage and supporting source. You may also write to [contact@cognidamesh.org](mailto:contact@cognidamesh.org) for general project inquiries and off-GitHub reports, or to [legal@cognidamesh.org](mailto:legal@cognidamesh.org) for legal notices, GDPR requests, and right of reply (see the [legal notice](/en/mentions-legales/)). **Please do not share any personal health data.** Corrections should reach both languages, related summaries and tests.
 
 ## Licensing and reuse
 
@@ -54,12 +54,12 @@ Cognidamesh-NFM uses a dual-licensing model separating the website's source code
 
 To reuse or adapt editorial material under CC BY-SA 4.0, credit **Cognidamesh-NFM**, link to the canonical page (`https://nfm.cognidamesh.org/...`) or the project repository, note any changes made, and distribute adaptations under the same CC BY-SA 4.0 license.
 
-Third-party material and references (quotations, trademarks, scientific works, bibliographic citations, and external links to Tier 1 health authorities, Tier 2 science-popularization resources, or the independent Collectif NoFakeMed) remain the property of their respective rights holders. Cognidamesh-NFM does not relicense them.
+Third-party material and references (quotations, scientific works, bibliographic citations, and external links to Tier 1 health authorities, Tier 2 science-popularization resources, or the independent Collectif NoFakeMed) remain the property of their respective rights holders, within the scope stated in [/NOTICE.txt](/NOTICE.txt). Cognidamesh-NFM does not relicense them. Third-party trademarks and method names appearing in practice sheets are cited solely for **strictly descriptive, critical, scientific, and public-information purposes**, outside any commercial course of trade.
 
 Both Apache 2.0 and CC BY-SA 4.0 expressly provide the covered work **as is**, without warranty or liability, matching the disclaimer below.
 
 ## Medical disclaimer and limitation of liability
 
-Material published on Cognidamesh-NFM is strictly informational and educational. It is not a medical consultation, diagnosis, or individualized treatment recommendation, and it should never prompt anyone to stop prescribed care without consulting their physician or specialist.
+Material published on Cognidamesh-NFM is strictly informational and educational. It constitutes neither an act within the **healing arts** (*art de guérir*) under the **coordinated Belgian Law of 10 May 2015** on the practice of healthcare professions, nor a medical consultation, diagnosis, or individualized treatment recommendation under **Article L. 4161-1 of the French Public Health Code**. It should never prompt anyone to delay medical care or to suspend, modify, or stop prescribed treatment without consulting their physician or specialist. Regulatory analyses in practice sheets describe only, for indicative purposes, the national law explicitly cited.
 
-Furthermore, the entire project—including the website, practice sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without warranty of completeness, accuracy, or fitness for any particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences resulting from its use.
+Furthermore, the entire project—including the website, practice sheets, dossiers, Markdown and JSON endpoints, catalog, and Agent Skills—is provided **as is**, without warranty of completeness, accuracy, or fitness for any particular purpose. **Cognidamesh-NFM disclaims all liability for any use made of this project** and for any direct or indirect consequences resulting from its use. For the full legal framework and AI transparency disclosures, see the [legal notice](/en/mentions-legales/).

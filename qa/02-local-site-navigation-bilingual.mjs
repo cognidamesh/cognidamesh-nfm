@@ -9,6 +9,7 @@ const CORE_BILINGUAL_ROUTES = [
   ['/fr/methodologie/', '/en/methodologie/'],
   ['/fr/a-propos/', '/en/a-propos/'],
   ['/fr/confidentialite/', '/en/confidentialite/'],
+  ['/fr/mentions-legales/', '/en/mentions-legales/'],
   ['/fr/dossiers/perinatalite-petite-enfance/', '/en/dossiers/perinatalite-petite-enfance/'],
   ['/fr/dossiers/placebo-nocebo-effets-contextuels/', '/en/dossiers/placebo-nocebo-effets-contextuels/'],
   ['/fr/dossiers/anthroposophie/', '/en/dossiers/anthroposophie/'],
@@ -80,9 +81,10 @@ export default {
           `${baseUrl}/en/methodologie/`,
           `${baseUrl}/fr/a-propos/`,
           `${baseUrl}/fr/confidentialite/`,
+          `${baseUrl}/fr/mentions-legales/`,
         ],
         commands: (baseUrl) => [
-          `for p in /fr/fiches/ /en/fiches/ /fr/dossiers/ /en/dossiers/ /fr/methodologie/ /en/methodologie/ /fr/a-propos/ /en/a-propos/ /fr/confidentialite/ /en/confidentialite/; do printf "%-26s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `for p in /fr/fiches/ /en/fiches/ /fr/dossiers/ /en/dossiers/ /fr/methodologie/ /en/methodologie/ /fr/a-propos/ /en/a-propos/ /fr/confidentialite/ /en/confidentialite/ /fr/mentions-legales/ /en/mentions-legales/; do printf "%-26s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
           `curl -sS "${baseUrl}/fr/methodologie/" | grep -E 'href="/en/methodologie/"|hreflang="en"'`,
         ],
         expected: [
@@ -277,7 +279,7 @@ export default {
     },
     {
       id: 'all-catalog-routes-and-404',
-      title: 'Vérifier HTTP 200 sur les 260 routes du catalogue et HTTP 404 noindex sur route absente',
+      title: 'Vérifier HTTP 200 sur les 262 routes du catalogue et HTTP 404 noindex sur route absente',
       manual: {
         description: 'Parcourir programmatiquement toutes les routes de /api/catalog.json et tester la page 404.',
         commands: (baseUrl) => [
@@ -285,7 +287,7 @@ export default {
           `curl -sS -i "${baseUrl}/fr/route-inexistante/" | head -n 12`,
         ],
         expected: [
-          '260/260 routes HTML (130 FR + 130 EN) répondent HTTP 200',
+          '262/262 routes HTML (131 FR + 131 EN) répondent HTTP 200',
           '/fr/route-inexistante/ répond HTTP 404 avec balise meta robots noindex',
         ],
       },
@@ -305,14 +307,14 @@ export default {
             checked += 1;
           }
         }
-        assert.equal(checked, 260, `Expected 260 catalog routes, checked ${checked}`);
+        assert.equal(checked, 262, `Expected 262 catalog routes, checked ${checked}`);
 
         const notFoundRes = await fetchWithTimeout(joinUrl(ctx.baseUrl, '/fr/route-inexistante-recipe-check/'));
         assert.equal(notFoundRes.status, 404, `Expected 404 on nonexistent route, got ${notFoundRes.status}`);
         const notFoundHtml = await notFoundRes.text();
         assert.equal(notFoundHtml.includes('noindex'), true, '404 response must include noindex');
 
-        return `${checked}/260 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
+        return `${checked}/262 routes catalogue en HTTP 200 + 404 noindex vérifiée`;
       },
     },
   ],

@@ -186,7 +186,7 @@ async function suiteBuildDeterminism(record) {
   try {
     const r1 = await buildSite({ distDir: tmp1, quiet: true });
     const r2 = await buildSite({ distDir: tmp2, quiet: true });
-    record('build-counts', r1.htmlCount === 262 && r2.htmlCount === 262, `htmlCount=${r1.htmlCount}`);
+    record('build-counts', r1.htmlCount === 264 && r2.htmlCount === 264, `htmlCount=${r1.htmlCount}`);
 
     const m1 = hashDirectory(tmp1);
     const m2 = hashDirectory(tmp2);
@@ -238,23 +238,24 @@ async function suiteEndpointsContract(record) {
       skillsIdx.licenses?.code?.spdx === 'Apache-2.0' &&
       skillsIdx.licenses?.content?.spdx === 'CC-BY-SA-4.0' &&
       Buffer.compare(readFileSync('LICENSE'), readFileSync(path.join(DIST_DIR, 'LICENSE.txt'))) === 0 &&
-      Buffer.compare(readFileSync('LICENSE-CONTENT'), readFileSync(path.join(DIST_DIR, 'LICENSE-CONTENT.txt'))) === 0,
-    'dual-licensing metadata & LICENSE*.txt sync'
+      Buffer.compare(readFileSync('LICENSE-CONTENT'), readFileSync(path.join(DIST_DIR, 'LICENSE-CONTENT.txt'))) === 0 &&
+      Buffer.compare(readFileSync('NOTICE'), readFileSync(path.join(DIST_DIR, 'NOTICE.txt'))) === 0,
+    'dual-licensing metadata & LICENSE*/NOTICE.txt sync'
   );
   record(
     'catalog-counts',
-    catalog.counts?.perLanguage === 130 &&
+    catalog.counts?.perLanguage === 131 &&
       catalog.counts?.fiches === 117 &&
       catalog.counts?.dossiers === 7 &&
-      catalog.counts?.corePages === 6,
+      catalog.counts?.corePages === 7,
     JSON.stringify(catalog.counts)
   );
   record(
     'catalog-lang-splits',
     catalogFr.language === 'fr' &&
       catalogEn.language === 'en' &&
-      catalogFr.pages.length === 130 &&
-      catalogEn.pages.length === 130 &&
+      catalogFr.pages.length === 131 &&
+      catalogEn.pages.length === 131 &&
       typeof catalog.installPrompts?.fr === 'string' &&
       typeof catalog.installPrompts?.en === 'string'
   );
@@ -512,7 +513,7 @@ async function suiteWebMcpTools(record) {
     };
     const mockDoc = {
       documentElement: { lang },
-      getElementById: () => null, // absent like on 257/262 pages
+      getElementById: () => null, // absent like on 259/264 pages
       ...(surface === 'document' ? { modelContext: mockContext } : {}),
     };
     const mockNav = surface === 'navigator' ? { modelContext: mockContext } : {};

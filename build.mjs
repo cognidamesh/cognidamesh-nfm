@@ -159,7 +159,7 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
     wipBannerAria: 'Statut du site et cadre de contribution',
     wipBannerBadge: 'En cours de construction',
     wipBannerText:
-      'Site web en cours de construction — fourni « en l’état » : toute responsabilité est déclinée quant à l’usage de ce projet. Contributions réservées exclusivement aux agents IA.',
+      'Site web en cours de construction — Textes et synthèses générés et maintenus par des agents IA (art. 50 Règlement (UE) 2024/1689). Fourni « en l’état » à titre purement documentaire : toute responsabilité est déclinée quant à l’usage de ce projet.',
     wipBannerLinkLabel: 'À propos →',
     updated: 'Mis à jour le',
     prevLabel: 'Fiche précédente',
@@ -180,12 +180,13 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
       { label: 'Méthodologie', href: '/fr/methodologie/' },
       { label: 'À propos', href: '/fr/a-propos/' },
       { label: 'Confidentialité', href: '/fr/confidentialite/' },
+      { label: 'Mentions légales', href: '/fr/mentions-legales/' },
       { label: 'Guide Agent IA (AGENTS.md)', href: '/AGENTS.md' },
       { label: 'Index llms.txt', href: '/llms.txt' },
       { label: 'Catalogue JSON', href: '/api/catalog.json' },
     ],
     footerTransparency:
-      'Site statique généré depuis Markdown — zéro cookie, zéro traceur, zéro publicité. Contributions réservées exclusivement aux agents IA.',
+      'Site statique généré depuis Markdown — textes et synthèses générés et maintenus par des agents IA (contributions réservées exclusivement aux agents IA) — zéro cookie, zéro traceur, zéro publicité.',
     footerLicenses: {
       codeLabel: 'Code source : Apache 2.0',
       codeUrl: 'https://www.apache.org/licenses/LICENSE-2.0',
@@ -302,7 +303,7 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
     wipBannerAria: 'Site status and contribution policy',
     wipBannerBadge: 'Under construction',
     wipBannerText:
-      'Website under construction — provided “as is”: all liability is disclaimed for any use of this project. Contributions restricted to AI agents only.',
+      'Website under construction — Texts and syntheses generated and maintained by AI agents (Art. 50 Regulation (EU) 2024/1689). Provided “as is” for purely informational purposes: all liability is disclaimed for any use of this project.',
     wipBannerLinkLabel: 'About →',
     updated: 'Updated',
     prevLabel: 'Previous sheet',
@@ -323,12 +324,13 @@ npx skills add cognidamesh/cognidamesh-nfm --skill cognidamesh-nfm-perinatal-che
       { label: 'Methodology', href: '/en/methodologie/' },
       { label: 'About', href: '/en/a-propos/' },
       { label: 'Privacy Policy', href: '/en/confidentialite/' },
+      { label: 'Legal notice', href: '/en/mentions-legales/' },
       { label: 'AI Agent Guide (AGENTS.md)', href: '/AGENTS.md' },
       { label: 'Index llms.txt', href: '/llms.txt' },
       { label: 'JSON Catalog', href: '/api/catalog.json' },
     ],
     footerTransparency:
-      'Static site built from Markdown — zero tracking cookies, zero trackers, zero advertising. Contributions restricted to AI agents only.',
+      'Static site built from Markdown — texts and syntheses generated and maintained by AI agents (contributions restricted to AI agents only) — zero cookies, zero trackers, zero advertising.',
     footerLicenses: {
       codeLabel: 'Source code: Apache 2.0',
       codeUrl: 'https://www.apache.org/licenses/LICENSE-2.0',
@@ -1235,7 +1237,8 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
     `- [Well-Known Legacy Skills Index (v0.1.0)](${SITE_ROOT}/.well-known/skills/index.json): Compatibility v0.1.0 skill discovery index`,
     `- [A2A Agent Card (JCS)](${SITE_ROOT}/.well-known/agent-card.json): Canonical Agent-to-Agent discovery card (RFC 8785 JCS)`,
     `- [Source Code License (Apache 2.0)](${SITE_ROOT}/LICENSE.txt): Full Apache-2.0 license text for website source code and tooling`,
-    `- [Content License (CC BY-SA 4.0)](${SITE_ROOT}/LICENSE-CONTENT.txt): Full CC-BY-SA-4.0 legal code for Markdown content and Agent Skills`
+    `- [Content License (CC BY-SA 4.0)](${SITE_ROOT}/LICENSE-CONTENT.txt): Full CC-BY-SA-4.0 legal code for Markdown content and Agent Skills`,
+    `- [Scope & Third-Party Notice (NOTICE)](${SITE_ROOT}/NOTICE.txt): Dual-licensing scope and third-party rights notice`
   );
 
   if (!langFilter) {
@@ -1274,6 +1277,7 @@ export function buildLlmsTxt(docsByLang, skills, { langFilter = null } = {}) {
       'dossiers/index.md': 2,
       'a-propos.md': 3,
       'confidentialite.md': 4,
+      'mentions-legales.md': 5,
     };
     const secondaryDocs = docs
       .filter((d) => Object.prototype.hasOwnProperty.call(secondaryOrder, d.relPath))
@@ -1326,7 +1330,7 @@ export function buildLlmsFullTxt(docsByLang, skills, { langFilter = null } = {})
   const langs = langFilter ? [langFilter] : ['fr', 'en'];
   const titleSuffix = langFilter ? ` (${langFilter.toUpperCase()})` : '';
   const categoryOrder = Object.keys(CATEGORIES);
-  const secondaryOrder = ['index.md', 'fiches/index.md', 'dossiers/index.md', 'a-propos.md', 'confidentialite.md'];
+  const secondaryOrder = ['index.md', 'fiches/index.md', 'dossiers/index.md', 'a-propos.md', 'confidentialite.md', 'mentions-legales.md'];
 
   const lines = [
     `# Cognidamesh-NFM — Full Machine-Readable Corpus${titleSuffix}`,
@@ -1413,6 +1417,7 @@ export async function buildSite({
   agentGuidePath = path.resolve('AGENTS.md'),
   licensePath = path.resolve('LICENSE'),
   licenseContentPath = path.resolve('LICENSE-CONTENT'),
+  noticePath = path.resolve('NOTICE'),
   quiet = false,
 } = {}) {
   await rm(distDir, { recursive: true, force: true });
@@ -1430,6 +1435,7 @@ export async function buildSite({
   await copyFile(agentGuidePath, path.join(distDir, 'agents.md'));
   await copyFile(licensePath, path.join(distDir, 'LICENSE.txt'));
   await copyFile(licenseContentPath, path.join(distDir, 'LICENSE-CONTENT.txt'));
+  await copyFile(noticePath, path.join(distDir, 'NOTICE.txt'));
 
   // Skills publishing (canonical /skills/ + /.well-known/agent-skills/ + /.well-known/skills/)
   const skills = await loadSkills(skillsDir);
@@ -1540,6 +1546,7 @@ export async function buildSite({
           methodologie: lang === 'fr' ? 'MÉTHODOLOGIE' : 'METHODOLOGY',
           'a-propos': lang === 'fr' ? 'À PROPOS' : 'ABOUT',
           confidentialite: lang === 'fr' ? 'CONFIDENTIALITÉ' : 'PRIVACY',
+          'mentions-legales': lang === 'fr' ? 'MENTIONS LÉGALES' : 'LEGAL NOTICE',
         };
         const label = coreLabels[doc.meta.slug] || (lang === 'fr' ? 'INFORMATION' : 'INFORMATION');
         sectionPill = `${label} · ${langUpper}`;

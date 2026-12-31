@@ -142,11 +142,11 @@ export default {
       manual: {
         description: 'Vérifier si la production sert déjà les ajouts locaux (Lots 1 & 2) ou signaler les différences attendues avant git push (utiliser --strict après déploiement).',
         commands: (baseUrl) => [
-          `for p in /fr/llms.txt /en/llms.txt /api/catalog.fr.json /api/catalog.en.json /llms-full.txt /fr/llms-full.txt /en/llms-full.txt /.well-known/agent-skills/index.json /.well-known/skills/index.json /.well-known/agent-card.json; do printf "%-38s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
+          `for p in /fr/llms.txt /en/llms.txt /api/catalog.fr.json /api/catalog.en.json /llms-full.txt /fr/llms-full.txt /en/llms-full.txt /.well-known/agent-skills/index.json /.well-known/skills/index.json /.well-known/agent-card.json /fr/mentions-legales/ /en/mentions-legales/ /fr/mentions-legales/index.md /en/mentions-legales/index.md /NOTICE.txt; do printf "%-38s " "$p"; curl -sS -o /dev/null -w "%{http_code}\\n" "${baseUrl}$p"; done`,
         ],
         expected: [
-          'Avant push : différences signalées explicitement en avertissement (404 sur endpoints Lot 2, etc.)',
-          'Après déploiement (mode --strict) : HTTP 200, CORS *, MIME exacts, SHA-256 /.well-known/*, A2A JCS et JSON-LD ClaimReview valides',
+          'Avant push : différences signalées explicitement en avertissement (404 sur nouveaux endpoints, etc.)',
+          'Après déploiement (mode --strict) : HTTP 200, CORS *, MIME exacts, /fr/mentions-legales/, /en/mentions-legales/, /NOTICE.txt, SHA-256 /.well-known/*, A2A JCS et JSON-LD ClaimReview valides',
         ],
       },
       async run(ctx) {
@@ -259,6 +259,24 @@ export default {
         }
         if ((cat.counts?.dossiers || 0) < 7) {
           warnings.push(`api/catalog.json counts.dossiers=${cat.counts?.dossiers ?? 0} < 7 (pending deploy)`);
+        }
+        if ((cat.counts?.corePages || 0) < 7) {
+          warnings.push(`api/catalog.json counts.corePages=${cat.counts?.corePages ?? 0} < 7 (pending deploy)`);
+        }
+        if ((cat.counts?.perLanguage || 0) < 131) {
+          warnings.push(`api/catalog.json counts.perLanguage=${cat.counts?.perLanguage ?? 0} < 131 (pending deploy)`);
+        }
+        await checkEndpoint('/NOTICE.txt', 'text');
+        for (const legalRoute of [
+          '/fr/mentions-legales/',
+          '/en/mentions-legales/',
+          '/fr/mentions-legales/index.md',
+          '/en/mentions-legales/index.md',
+        ]) {
+          const res = await fetchWithTimeout(joinUrl(ctx.baseUrl, legalRoute));
+          if (res.status !== 200) {
+            warnings.push(`${legalRoute} -> HTTP ${res.status} (pending deploy)`);
+          }
         }
         for (const dossierRoute of [
           '/fr/dossiers/anthroposophie/',
