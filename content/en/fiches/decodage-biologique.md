@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated anticancer benefit. The proposed explanations contradict tumor biology. The major risk is foregoing treatment."
 claimReviewed: "Resolving a psychological conflict can cure cancer according to Hamer’s method."
 evidenceReason: "Resolving a conflict does not cure cancer. Delaying care can compromise survival."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 28
@@ -78,7 +78,7 @@ Two US observational studies examine different situations. Neither measures the 
 
 ### Contextual effects and therapeutic confusion
 
-When someone feels brief relief during a biological decoding session, that feeling stems from attentive listening, emotional expression, or natural resolution of a benign symptom—ordinary psychosocial factors that have zero effect on tumor progression or autoimmune disease (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)).
+When someone feels brief relief during a biological decoding session, that feeling stems from non-specific contextual effects (attentive listening, emotional expression) or the natural course of a benign symptom—factors that have zero effect on tumor progression or autoimmune disease (see [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/)).
 
 ### Epistemic status
 

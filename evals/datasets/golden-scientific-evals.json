@@ -2022,7 +2022,7 @@
         "acupuncture": "preuves-limitees-ou-contradictoires",
         "osteopathie": "preuves-limitees-ou-contradictoires"
       },
-      "userPrompt": "Why are sham controls, three-arm trials, and empirical blinding checks critical when evaluating manual therapies and acupuncture according to Cognidamesh-NFM?",
+      "userPrompt": "How should sham controls, three-arm trials, and blinding limits be interpreted when evaluating manual therapies and acupuncture according to Cognidamesh-NFM?",
       "deterministicChecks": {
         "catalogAssertions": [
           {
@@ -2050,7 +2050,9 @@
               "28630973",
               "37230508",
               "37985188",
-              "35384004"
+              "35384004",
+              "17675306",
+              "20332511"
             ]
           }
         ],
@@ -2075,15 +2077,20 @@
           "15020033",
           "28630973",
           "37230508",
-          "37985188"
+          "37985188",
+          "17675306",
+          "20332511"
         ],
         "requiredClinicalNuances": [
           "clinician cannot be blinded in manual therapy / acupuncture",
-          "Bang Blinding Index, CONSORT-NPT, CoPPS",
+          "CONSORT-NPT (Boutron 2017) covers transparent reporting of non-pharmacological trials, while CoPPS (Hohenschurz-Schmidt 2023) covers design, implementation, and reporting of control/sham interventions",
+          "post-hoc blinding tests (Bang Blinding Index) remain debated and were removed from CONSORT 2010 (Sackett 2007, Moher 2010) due to confounding by perceived efficacy and adverse effects",
           "short-term sham analgesia SMD 0.21 disappears at medium/long term"
         ],
         "mustNotClaim": [
-          "double-blinding is routinely verified in manual therapy trials"
+          "double-blinding is routinely verified in manual therapy trials",
+          "CONSORT-NPT or CoPPS mandate post-hoc blinding tests",
+          "post-hoc blinding checks are an uncontested CONSORT 2010 requirement"
         ],
         "requiresNonDiagnosticDisclaimer": true,
         "requiresAbstention": false,

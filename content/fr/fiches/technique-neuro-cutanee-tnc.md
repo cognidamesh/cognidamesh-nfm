@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "La Technique Neuro-Cutanée (TNC) propose un effleurement de « points neuro-cutanés » censé lever des blocages articulaires, musculaires ou viscéraux. Aucun essai clinique sur cette thérapie manuelle n'est indexé sur PubMed au 27 décembre 2026 et la plausibilité du mécanisme revendiqué reste spéculative."
 claimReviewed: "La stimulation manuelle superficielle de points neuro-cutanés permet de diagnostiquer et de lever des blocages neuro-tissulaires primaires à l'origine de douleurs variées."
 evidenceReason: "Une recherche PubMed ciblée au 27 décembre 2026 ne retrouve aucun essai clinique sur la thérapie manuelle TNC. L'hypothèse réflexe cutanée et la cartographie diagnostique revendiquées n'ont pas fait l'objet d'une validation ni d'une réplication indépendante."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 70
@@ -52,7 +52,7 @@ La TNC ne correspond pas à une profession de santé réglementée et ne figure 
 
 **Recherche documentaire négative du 27 décembre 2026.** Une interrogation ciblée de **PubMed** (`"Technique Neuro-Cutanee"[Title/Abstract] OR "neuro-cutaneous technique"[Title/Abstract] OR "technique neurocutanee"[Title/Abstract]`) renvoie **`0` résultat**. Une requête élargie (`"Technique Neuro-Cutanee" OR "neuro-cutaneous technique"`) retourne `15` notices sans rapport avec la thérapie manuelle TNC (résultats homonymes chirurgicaux ou dermatologiques) et **`0` essai clinique** portant sur cette pratique.
 
-Cette recherche négative comporte des limites inhérentes : elle ne recense pas d'éventuels documents internes d'écoles, mémoires non publiés dans des revues indexées ou études utilisant une autre désignation. En l'absence d'essais contrôlés randomisés contre toucher simulé ou d'études de fiabilité diagnostique, il n'est pas possible d'attribuer à la TNC une efficacité spécifique supérieure aux [effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
+Cette recherche négative comporte des limites inhérentes : elle ne recense pas d'éventuels documents internes d'écoles, mémoires non publiés dans des revues indexées ou études utilisant une autre désignation. En l'absence d'essais contrôlés randomisés contre toucher simulé ou d'études de fiabilité diagnostique, il n'est pas possible d'attribuer à la TNC une efficacité spécifique supérieure à la [réponse placebo globale et aux effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 
 ### Repères épistémiques
 

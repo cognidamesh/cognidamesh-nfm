@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No clinical evidence supports 'detox' or curative claims for oral clay, zeolite, or organic silicon G5. France's ANSM (2019) excludes clay drugs under age 2 over lead traces, and EFSA zeolite opinions apply only to animal feed."
 claimReviewed: "Oral clay therapy, clinoptilolite zeolite, and organic silicon G5 'detoxify' the body, clear heavy metals, and cure chronic diseases or cancer."
 evidenceReason: "No clinical evidence supports 'detox' or curative claims for oral clay, zeolite, or organic silicon G5. France's ANSM (2019) withdrew clay-drug indications under age 2 over potential lead exposure (heavy-metal contamination is documented in raw clays). EFSA zeolite opinions apply strictly to animal feed, and a recent 2025 lead-poisoning trial lacked a placebo control and showed lower hematocrit. While MMST is authorized in the EU as a nutritional silicon source (Regulation 2017/1203), no therapeutic claim is approved."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 104
@@ -60,7 +60,7 @@ The literature search dated `2026-12-28` locates **zero Cochrane CDSR systematic
 
 An ICP-MS analysis by **Al-Rmalli et al. (2010)** (`PMID 21182763`, `PMC3022881`) of `8` baked-clay (*sikor*) samples imported from Bangladesh and sold in the UK detected substantial concentrations of **arsenic** (`3.8` to `13.1` mg/kg), cadmium (`0.09` to `0.4` mg/kg), and **lead** (`21` to `26.7` mg/kg). Consuming a modest `50` g/day equates to an estimated `370` µg of arsenic (mostly inorganic, nearly twice the provisional tolerable daily intake) and `1,235` µg of lead daily. While gastrointestinal bioavailability was not directly measured in this geophagy study, the findings highlight geological variability and toxic risks of raw ingested clays lacking pharmaceutical-grade controls.
 
-### Clinoptilolite zeolite: industry-tied reviews and an uncontrolled 2025 trial
+### Clinoptilolite zeolite: industry-tied reviews and a 2025 trial without placebo
 
 Frequently cited reviews promoting *in vivo* uses of clinoptilolite (**Kraljević Pavelić et al., 2018**, `PMID 30538633`; **Mastinu et al., 2019**, `PMID 30999685`) remain largely exploratory or preclinical. The clinical evaluation by **Kraljević Pavelić et al. (2022)** (`PMID 35712111`, `PMC9197155`) studied a proprietary formulation with disclosed conflicts of interest: two authors act as scientific advisers and one co-author is employed by **Panaceo International GmbH**, a zeolite supplement manufacturer.
 

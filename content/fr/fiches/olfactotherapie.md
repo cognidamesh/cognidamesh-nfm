@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucun bénéfice spécifique établi pour la méthode psycho-énergétique de Fournil. Une détente passagère et la rééducation de l’odorat après une infection répondent à des questions distinctes."
 claimReviewed: "La méthode de Gilles Fournil traite les traumatismes psychiques en agissant sur les chakras par les odeurs."
 evidenceReason: "Les études sur la récupération de l’odorat ne valident pas le traitement des traumatismes par les chakras."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 15
@@ -22,7 +22,7 @@ Aucune étude clinique contrôlée ne valide le modèle psycho-énergétique de 
 | Indication ou allégation courante | Niveau de preuve retenu | Synthèse factuelle |
 |---|---|---|
 | Méthode de Gilles Fournil pour les traumatismes psychiques, la dépression et les troubles neurodéveloppementaux | Absence de preuve d’efficacité spécifique | Les sources examinées ne valident pas la « libération des mémoires émotionnelles » par les odeurs. |
-| Relaxation et baisse transitoire de l'anxiété situationnelle par inhalation d'odeurs (ex. lavande) | Preuves limitées ou contradictoires | Quelques revues systématiques d'aromathérapie par inhalation décrivent un effet anxiolytique modeste à court terme, limité par l'impossibilité pratique d'un véritable double aveugle olfactif. |
+| Relaxation et baisse transitoire de l'anxiété situationnelle par inhalation d'odeurs (ex. lavande) | Preuves limitées ou contradictoires | Quelques revues systématiques d'aromathérapie par inhalation décrivent un effet anxiolytique modeste à court terme, limité par la difficulté pratique de maintenir un double aveugle olfactif strict, justifiant un témoin olfactif crédible et une évaluation en aveugle des critères. |
 | Rééducation olfactive médicale après une infection | Pratique distincte de la méthode de Fournil | Après la Covid-19, effet moyen modeste sur les tests olfactifs et résultats variables selon les essais. L’objectif est de retrouver une fonction sensorielle. |
 
 - **Plausibilité biologique :** spéculative à hybride (la connexion anatomique entre le bulbe olfactif et le système limbique explique qu'une odeur évoque un souvenir, mais le codage énergétique par chakras reste purement ésotérique).

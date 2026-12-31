@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Bénéfices possibles sur certains symptômes, avec des résultats variables selon l’activité. Les données restent trop incertaines dans la démence. Le remplacement de soins expose à une perte de chance."
 claimReviewed: "Les ateliers d’art-thérapie améliorent les symptômes dépressifs et le bien-être pendant les soins oncologiques."
 evidenceReason: "En oncologie, les bénéfices possibles sur la dépression et la qualité de vie sont incertains. Les études portent surtout sur la musique, ce qui limite les conclusions sur les arts plastiques."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 27
@@ -81,7 +81,7 @@ Dans les troubles non psychotiques et l'accompagnement en cancérologie, la litt
 
 ### Effets spécifiques et effets contextuels
 
-Lorsque des participants rapportent un mieux-être après un atelier d'art-thérapie, rien ne prouve que la production plastique ou musicale exerce un effet thérapeutique propre au-delà des facteurs partagés avec toute activité de groupe : distraction cognitive face à l'anxiété, attention bienveillante d'un intervenant, structuration du temps et lien social. L'échec de l'essai MATISSE face à un groupe d'activités non artistiques illustre précisément cette absence de supériorité spécifique dès que l'on contrôle le temps de contact et la dynamique de groupe (voir le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
+Lorsque des participants rapportent un mieux-être après un atelier d'art-thérapie, rien ne prouve que la production plastique ou musicale exerce un effet thérapeutique propre au-delà des facteurs partagés avec toute activité de groupe : distraction cognitive face à l'anxiété, attention bienveillante d'un intervenant, structuration du temps et lien social. L'absence de supériorité dans l'essai MATISSE face à un groupe d'activités non artistiques illustre cette difficulté à isoler un effet spécifique dès que l'on contrôle le temps de contact et la dynamique de groupe (tout en tenant compte d'une adhésion partielle à `61 %` et des effets propres possibles du comparateur actif) (voir le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
 
 ### Repères épistémiques
 
@@ -135,7 +135,7 @@ Signaux devant alerter :
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
 - **Cochrane** · FR — [Résumé grand public de la revue sur la démence déjà citée](https://www.cochrane.org/fr/evidence/CD011073_inconclusive-findings-effects-art-therapy-people-dementia).
-- **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (dernière révision le 8 juin 2022 ; fiche grand public présentant l'art-thérapie comme un soutien émotionnel en oncologie, synthétisant les études disponibles et rappelant qu'elle peut faire émerger des émotions pénibles nécessitant un encadrement qualifié).
+- **Cancer Research UK** · EN — [Art therapy](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/art-therapy) (dernière révision le 8 juin 2022 ; fiche grand public présentant l'art-thérapie comme un soutien émotionnel en oncologie, synthétisant les études et enquêtes disponibles et rappelant qu'elle peut faire émerger des émotions pénibles nécessitant un encadrement qualifié).
 - **Iain Perkes, The Conversation** · EN — [Lost for words? Research shows art therapy brings benefits for mental health](https://theconversation.com/lost-for-words-research-shows-art-therapy-brings-benefits-for-mental-health-221309) (2024-04-09 ; Synthèse accessible distinguant l'art-thérapie encadrée de la simple pratique artistique et résumant les bénéfices potentiels en santé mentale).
 - **Joanna Jaaniste, The Conversation** · EN — [Creative arts therapies can help people with dementia socialise and express their grief](https://theconversation.com/creative-arts-therapies-can-help-people-with-dementia-socialise-and-express-their-grief-114623) (2019-05-09 ; Explore les usages de soutien des thérapies par les arts créatifs auprès des personnes vivant avec une démence (qualité de vie, lien social)).
 

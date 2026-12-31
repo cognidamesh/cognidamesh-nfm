@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La photobiomodulation dispose de recommandations cliniques ciblées pour prévenir la mucite orale sévère en oncologie (greffe de moelle, radiothérapie ORL), sous protocoles dosimétriques stricts. En revanche, les usages commerciaux bien-être ou panacée (vitalité, stress, douleurs non évaluées) ne reposent pas sur des preuves cliniques solides."
 claimReviewed: "La photobiomodulation (LED ou lasers basse énergie) soulage durablement de nombreuses pathologies et améliore la vitalité générale, indépendamment du protocole dosimétrique ou de l'indication."
 evidenceReason: "Les preuves solides se limitent à la prévention de la mucite orale dans 3 contextes oncologiques précis (MASCC/ISOO 2019). Hors protocole validé, les données sont insuffisantes ou contradictoires et l'usage d'appareils grand public comporte des risques oculaires, cutanés et de perte de chance."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 68
@@ -68,7 +68,7 @@ Ce document met toutefois en lumière une limite majeure : la qualité des preuv
 
 ### Hors oncologie et appareils grand public
 
-En dehors de ces protocoles de soins de support, les études publiées sur les applications « bien-être », fatigue chronique, stress ou optimisation cognitive souffrent généralement de faibles effectifs, d'hétérogénéité des longueurs d'onde et de contrôles simulés (*sham*) rarement rigoureux. L'absence de standardisation des doses empêche de conclure à un effet clinique reproductible supérieur aux [effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
+En dehors de ces protocoles de soins de support, les études publiées sur les applications « bien-être », fatigue chronique, stress ou optimisation cognitive souffrent généralement de faibles effectifs, d'hétérogénéité des longueurs d'onde et de contrôles simulés (*sham*) rarement rigoureux. L'absence de standardisation des doses et de contrôles simulés rigoureux empêche de conclure à un effet clinique reproductible supérieur à la [réponse placebo globale et aux effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
 
 ### Repères épistémiques
 
@@ -104,7 +104,7 @@ Signaux d'alerte :
 - **Scott Gavura, Science-Based Medicine** · EN — [Red Flags For Red Light Therapy](https://sciencebasedmedicine.org/red-flags-for-red-light-therapy/) (2025-09-25 ; Décrypte les promesses virales des panneaux et masques LED rouges vendus pour l'amaigrissement et le bien-être global sans preuves cliniques solides).
 - **Joe Schwarcz, McGill Office for Science and Society** · EN — [Shedding Light on Light Therapies](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience-technology/shedding-light-light-therapies) (2025-11-19 ; Panorama grand public distinguant les luminothérapies médicalement établies des usages commerciaux non prouvés de la lumière).
 
-Les repères transversaux sur l'évaluation des soins de support et les biais contextuels figurent dans le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
+Les repères transversaux sur l'évaluation des soins de support, les effets contextuels et les risques de biais figurent dans le dossier [Oncologie intégrative](/fr/dossiers/oncologie-integrative/), le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) et sur la page [Méthodologie](/fr/methodologie/).
 
 #### Contexte et témoignages
 

@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "The Feldenkrais and Alexander methods show modest signals for chronic low back pain and older-adult balance, limited by lack of blinding and uncertain cost-effectiveness. No controlled trial validates Alexander Technique for chronic asthma."
 claimReviewed: "The Feldenkrais and Alexander techniques cure chronic asthma or neurological diseases and outperform standard physiotherapy for spinal pain."
-evidenceReason: "Feldenkrais and Alexander somatic-education methods show modest signals for chronic low back pain (2008 ATEAM trial) and older-adult balance, comparable to active physical exercise but limited by high risk of bias and uncertain cost-effectiveness (2017 ATLAS trial: £25,101/QALY). Conversely, no randomized controlled trial validates Alexander Technique for chronic asthma (2012 Cochrane review: 0 trials)."
-updated: "2026-12-29"
+evidenceReason: "Feldenkrais and Alexander somatic-education methods show modest signals for chronic low back pain (2008 ATEAM trial) and older-adult balance, comparable to active physical exercise but limited by high risk of bias and uncertain cost-effectiveness (2017 ATLAS trial: £25,101/QALY). Conversely, no randomized controlled trial validates Alexander Technique for chronic asthma (documentary context: 2012 Cochrane review with 0 eligible trials, publisher verification pending)."
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 114
@@ -23,7 +23,7 @@ Conversely, any **curative claim** targeting chronic asthma, Parkinson's disease
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Chronic low back pain, neck pain, older-adult balance and mobility | Limited or conflicting evidence | Positive yet unblinded `ATEAM` trial (`Little et al., 2008`); uncertain cost-effectiveness in `ATLAS` (`Essex et al., 2017`: `£25,101/QALY`); high risk of bias in Feldenkrais reviews (`Hillier & Worley, 2015`; `Berland et al., 2022`). |
-| Chronic asthma (Alexander Technique) | No evidence of specific efficacy | Cochrane review `CD000995.pub2` (`Dennis & Cates, 2012`): `0` eligible randomized controlled trials found. |
+| Chronic asthma (Alexander Technique) | No evidence of specific efficacy | No published randomized controlled trial establishes specific efficacy (documentary context: Cochrane review `CD000995.pub2`, `Dennis & Cates, 2012`, `0` eligible trials; publisher verification pending). |
 | Curative claims (neurological, organic, or psychiatric diseases) | Scientifically refuted or major hazard | No disease-modifying evidence; no improvement in self-efficacy in multiple sclerosis (`Berland et al., 2022`). |
 
 - **Biological and physical plausibility: `P2` (postural education and motor learning); `P0` (respiratory or visceral cures).** Learning to move gradually, avoid unnecessary muscular tension, and practice regular exercise aligns with biomechanics and active physiotherapy. By contrast, no physiological mechanism supports curative effects on asthma or neurodegenerative disease.
@@ -61,7 +61,7 @@ For chronic neck pain, the economic evaluation of the randomized **`ATLAS`** tri
 
 ### Chronic asthma (Cochrane review)
 
-In stable chronic asthma, Cochrane review **`CD000995.pub2`** (**Dennis & Cates, 2012**, `PMID 22972048`, *Cochrane Airways Group*, searched through June `2012`) found **no trials** (`0` eligible randomized controlled trials). No meta-analysis could be performed, and no clinical evidence supports Alexander Technique for asthma. *Documentary transparency note:* the June 2012 search strategy states that it queried the *Cochrane Complementary Medicine Field* trials register alongside the Airways Group specialized register; current publisher status remains pending confirmation.
+In stable chronic asthma, Cochrane review **`CD000995.pub2`** (**Dennis & Cates, 2012**, `PMID 22972048`, *Cochrane Airways Group*, searched through June `2012`) found **no trials** (`0` eligible randomized controlled trials). No meta-analysis could be performed, and no clinical evidence supports Alexander Technique for asthma. *Documentary transparency note:* the June 2012 search strategy states that it queried the *Cochrane Complementary Medicine Field* trials register alongside the Airways Group specialized register; current publisher status, detailed funding, and full-text conflict-of-interest disclosures remain pending confirmation (cited for documentary context only, without determining the rating on its own).
 
 ### Feldenkrais Method: balance, pain, and multiple sclerosis
 
@@ -91,6 +91,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** The current editorial status, detailed funding, and full-text conflict-of-interest disclosures of `CD000995.pub2` remain pending confirmation with the publisher. It is cited for documentary context only and does not establish the rating or safety warnings. [Verification criteria](/en/methodologie/).
 
 - **Dennis JA, Cates CJ (2012).** *Alexander technique for chronic asthma* (`CD000995.pub2`, *Cochrane Airways Group*; transparency note: search strategy included the *Cochrane Complementary Medicine Field* trials register; current publisher status pending confirmation). *Cochrane Database Syst Rev* 2012(9):CD000995. PMID: `22972048`. DOI: [`10.1002/14651858.cd000995.pub2`](https://doi.org/10.1002/14651858.cd000995.pub2). `PMC6458000`. [Cochrane summary](https://www.cochrane.org/evidence/CD000995_alexander-technique-chronic-asthma). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22972048/).
 - **Little P, Lewith G, Webley F, Evans M, Beattie A, Middleton K et al. (2008).** *Randomised controlled trial of Alexander technique lessons, exercise, and massage (ATEAM) for chronic and recurrent back pain*. *BMJ* 337:a884. PMID: `18713809`. DOI: [`10.1136/bmj.a884`](https://doi.org/10.1136/bmj.a884). `PMC3272681`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18713809/).

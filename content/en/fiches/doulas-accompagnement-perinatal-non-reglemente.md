@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Continuous non-medical support integrated into maternity care is linked to modest obstetric benefits (low-to-moderate certainty), but doulas remain unregulated in France and death doulas lack comparative clinical evidence."
 claimReviewed: "Unregulated perinatal doulas and end-of-life (death) doulas provide autonomous clinical care able to supplement or replace licensed medical follow-up."
 evidenceReason: "While continuous non-medical support integrated into maternity care is linked to improved birth experience and modest obstetric benefits (low-to-moderate certainty), the doula role remains unregulated in France with risks of clinical overreach and coercive drift (ANM 2008, CNGOF 2008, MIVILUDES), and death doulas lack comparative clinical evidence."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 99
@@ -18,12 +18,12 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, **doulas and unregulated perinatal support (including death doulas)** fall under **Limited or conflicting evidence**. This rating separates two distinct situations often blurred in public debate: on one hand, **continuous non-medical emotional support** during labor inside maternity care (by a partner, staff member, or companion integrated into the clinical team), supported by low-to-moderate certainty evidence; on the other hand, autonomous and **unregulated** doulas or death doulas claiming clinical, obstetric, or palliative oversight alongside or in place of licensed professionals.
 
-Recent systematic reviews (**Groves et al., 2026**, `PMID 42012826`; **Viswanathan et al., 2026**, `PMID 42809814`) and two independent *Cochrane Database of Systematic Reviews* (CDSR) reviews cited for documentary context (`CD003766.pub6`, `PMID 28681500`; `CD012449.pub2`, `PMID 30883666`) support continuous, caring human presence **integrated with medical care**. In France, however, the **National Academy of Medicine** and **CNGOF** (2008) warn against role ambiguity and delayed obstetric intervention. For **death doulas** (end-of-life doulas), comparative clinical evidence is absent (**Rawlings et al., 2019**, `PMID 30255588`).
+Recent systematic reviews (**Groves et al., 2026**, `PMID 42012826`; **Viswanathan et al., 2026**, `PMID 42809814`) support continuous, caring human presence **integrated with medical care**; two independent *Cochrane Database of Systematic Reviews* (CDSR) reviews (`CD003766.pub6`, `PMID 28681500`; `CD012449.pub2`, `PMID 30883666`) provide documentary context without determining the rating on their own. In France, however, the **National Academy of Medicine** and **CNGOF** (2008) warn against role ambiguity and delayed obstetric intervention. For **death doulas** (end-of-life doulas), comparative clinical evidence is absent (**Rawlings et al., 2019**, `PMID 30255588`).
 
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Continuous non-medical emotional support integrated in maternity care | Limited or conflicting evidence (modest benefits) | Improved birth experience and modest reductions in cesarean/preterm birth across heterogeneous studies (`PMID 42012826`, `PMID 42809814`). |
-| Autonomous perinatal follow-up or substituting for midwives and physicians | Rejected — risk of loss of chance | Unregulated role in France; warnings from National Academy of Medicine (2008), CNGOF (2008), and MIVILUDES (2018). |
+| Autonomous perinatal follow-up or substituting for midwives and physicians | Scientifically refuted or major hazard | Unregulated role in France; warnings from National Academy of Medicine (2008), CNGOF (2008), and MIVILUDES (2018). |
 | End-of-life (*death*) doulas | No evidence of specific efficacy | Sparse descriptive literature, zero comparative trials, and zero Cochrane CDSR reviews (`PMID 30255588`, `PMID 41284312`). |
 
 - **Biological and psychosocial plausibility: hybrid (`P2`–`P3` for continuous support, `P0`–`P1` for clinical or esoteric claims).** Lowering stress and improving birth experience through continuous presence reflects established psychosocial mechanisms (`P3`). Autonomous obstetric claims without licensing or esoteric birth/death rituals have no scientific basis (`P0`–`P1`).
@@ -98,6 +98,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **French National Academy of Medicine (June 2008).** [*08-04 Les doulas : une profession émergente ?*](https://www.academie-medecine.fr/08-04-les-doulas-une-profession-emergente/) (report `08-04`, published in the Bulletin of the National Academy of Medicine, 2008, vol. 192, no. 6).
 - **CNGOF (FR, 2008).** [*Position statement on doulas*](https://cngof.fr/publication_rpc/080619_doulas_acad-med/).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Le soutien continu non médical intégré en maternité s'associe à des bénéfices obstétricaux modérés (certitude faible à modérée), mais la fonction de doula reste non réglementée en France et les thanadoulas manquent de preuve clinique comparative."
 claimReviewed: "Les doulas non réglementées (périnatales ou de fin de vie / thanadoulas) constituent un accompagnement clinique autonome pouvant compléter ou remplacer un suivi médical."
 evidenceReason: "Si le soutien continu non médical intégré en maternité est associé à un meilleur vécu et à des bénéfices obstétricaux modérés (certitude faible à modérée), la fonction de doula reste non réglementée en France, comporte un risque d'empiétement obstétrical et de dérives (ANM 2008, CNGOF 2008, MIVILUDES), et les thanadoulas ne disposent d'aucune preuve clinique comparative."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 99
@@ -18,12 +18,12 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, les **doulas et l'accompagnement périnatal non réglementé (ainsi que les thanadoulas)** relèvent du niveau **Preuves limitées ou contradictoires**. Cette évaluation distingue fermement deux réalités souvent confondues : d'une part, le **soutien émotionnel continu non médical** apporté pendant le travail au sein d'une maternité (par un proche, du personnel ou une accompagnante intégrée à l'équipe soignante), soutenu par des données de certitude faible à modérée ; d'autre part, l'exercice autonome et **non réglementé** de doulas ou de thanadoulas prétendant assurer un suivi clinique, obstétrical ou palliatif à côté ou en remplacement des professionnels de santé diplômés.
 
-Les revues systématiques récentes (**Groves et coll., 2026**, `PMID 42012826` ; **Viswanathan et coll., 2026**, `PMID 42809814`) ainsi que deux synthèses *Cochrane Database of Systematic Reviews* (CDSR) indépendantes citées à titre de contexte documentaire (`CD003766.pub6`, `PMID 28681500` ; `CD012449.pub2`, `PMID 30883666`) confirment l'intérêt d'une présence humaine continue et bienveillante **en complément intégré des soins**. En France, l'**Académie nationale de médecine** et le **CNGOF** (2008) mettent toutefois en garde contre l'ambiguïté de la fonction et les risques de retard obstétrical. Pour les **thanadoulas** (accompagnantes de fin de vie), aucune preuve clinique comparative n'est établie (**Rawlings et coll., 2019**, `PMID 30255588`).
+Les revues systématiques récentes (**Groves et coll., 2026**, `PMID 42012826` ; **Viswanathan et coll., 2026**, `PMID 42809814`) confirment l'intérêt d'une présence humaine continue et bienveillante **en complément intégré des soins** ; deux synthèses *Cochrane Database of Systematic Reviews* (CDSR) indépendantes (`CD003766.pub6`, `PMID 28681500` ; `CD012449.pub2`, `PMID 30883666`) situent le contexte documentaire sans fonder à elles seules le classement. En France, l'**Académie nationale de médecine** et le **CNGOF** (2008) mettent toutefois en garde contre l'ambiguïté de la fonction et les risques de retard obstétrical. Pour les **thanadoulas** (accompagnantes de fin de vie), aucune preuve clinique comparative n'est établie (**Rawlings et coll., 2019**, `PMID 30255588`).
 
 | Modalité ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Soutien émotionnel continu non médical intégré en maternité | Preuves limitées ou contradictoires (bénéfices modérés) | Amélioration du vécu et réduction modérée des césariennes/prématurité dans des études hétérogènes (`PMID 42012826`, `PMID 42809814`). |
-| Suivi périnatal autonome ou substitution aux sages-femmes et médecins | Rejeté — risque de perte de chance | Activité non réglementée en France ; alertes de l'Académie de médecine (2008), du CNGOF (2008) et de la MIVILUDES (2018). |
+| Suivi périnatal autonome ou substitution aux sages-femmes et médecins | Réfuté scientifiquement ou risque majeur | Activité non réglementée en France ; alertes de l'Académie de médecine (2008), du CNGOF (2008) et de la MIVILUDES (2018). |
 | Accompagnement par *thanadoulas* (doulas de fin de vie) | Absence de preuve d'efficacité spécifique | Littérature rare et descriptive, zéro étude comparative et zéro revue Cochrane CDSR (`PMID 30255588`, `PMID 41284312`). |
 
 - **Plausibilité biologique et psychosociale : hybride (`P2`–`P3` pour le soutien continu, `P0`–`P1` pour les prétentions cliniques ou ésotériques).** La réduction du stress et l'amélioration du vécu grâce à une présence continue reposent sur des mécanismes psychosociaux établis (`P3`). En revanche, toute prétention obstétricale sans diplôme ou ritualisation ésotérique périnatale/funéraire est dépourvue de fondement (`P0`–`P1`).
@@ -98,6 +98,8 @@ Signaux d'alerte :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l’éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **Académie nationale de médecine (FR, juin 2008).** [*08-04 Les doulas : une profession émergente ?*](https://www.academie-medecine.fr/08-04-les-doulas-une-profession-emergente/) (rapport `08-04`, publié au Bulletin de l'Académie nationale de médecine, 2008, t. 192, n° 6).
 - **CNGOF (FR, 2008).** [*Position relative aux doulas*](https://cngof.fr/publication_rpc/080619_doulas_acad-med/).

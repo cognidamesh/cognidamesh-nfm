@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Reference reviews and Parreira et al.'s (2014) randomized trial show no clinically meaningful advantage of kinesiotaping over sham taping and refute the skin-convolution mechanism. More recent positive signals remain short-term and highly heterogeneous."
 claimReviewed: "Kinesiotaping (K-taping) durably relieves musculoskeletal pain, enhances proprioception, and improves lymphatic drainage through skin convolutions or tape color."
-evidenceReason: "Reference reviews and Parreira et al.'s (2014) randomized trial show no clinically meaningful advantage over sham taping and refute the skin-convolution mechanism; more recent positive signals remain short-term and highly heterogeneous (I² > 94%)."
-updated: "2026-12-29"
+evidenceReason: "Reference reviews and Parreira et al.'s (2014) randomized trial show no clinically meaningful advantage over sham taping or other active interventions and challenge the skin-convolution mechanism; more recent positive signals remain short-term and highly heterogeneous (I² > 94%)."
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 94
@@ -50,9 +50,9 @@ Applying elastic tape to skin generates superficial tactile input that can brief
 
 ## State of clinical evidence
 
-The reference systematic review by **Parreira et al. (2014)** (*J Physiother*, `PMID 24856938`) assessed `12` randomized controlled trials involving `495` participants with diverse musculoskeletal disorders (shoulder, knee, back, neck, plantar fascia), averaging moderate methodological quality (**PEDro** score `6.1/10`). The authors concluded that current evidence does not support the clinical use of Kinesio Taping: it does not outperform sham taping or active interventions overall, and any observed differences are small and likely not clinically worthwhile.
+The reference systematic review by **Parreira et al. (2014)** (*J Physiother*, `PMID 24856938`) assessed `12` randomized controlled trials involving `495` participants with diverse musculoskeletal disorders (shoulder, knee, back, neck, plantar fascia), averaging moderate methodological quality (**PEDro** score `6.1/10`). The authors concluded that current evidence does not support the clinical use of Kinesio Taping: it does not outperform sham taping (untensioned tape) or active interventions overall, and any observed differences are small and likely not clinically worthwhile.
 
-The same group directly tested the proposed mechanism in a randomized trial (**Parreira et al., 2014**, `PMID 24952836`) of `148` participants with chronic non-specific low back pain (`8` sessions over `4` weeks, followed to `12` weeks). Applying tape at `10`–`15%` tension to create skin convolutions performed no better than untensioned sham taping at `4` weeks for pain (`MD = -0.4` points, 95% CI `-1.3` to `0.4`) or disability (`MD = -0.3`, `-1.9` to `1.3`), with only a slight difference in perceived global effect (`MD = 1.4`, `0.3` to `2.5`), challenging the claimed mechanism.
+The same group directly tested the proposed mechanism in a randomized trial (**Parreira et al., 2014**, `PMID 24952836`) of `148` participants with chronic non-specific low back pain (`8` sessions over `4` weeks, followed to `12` weeks). Applying tape at `10`–`15%` tension to create skin convolutions performed no better than untensioned sham taping at `4` weeks for pain (`MD = -0.4` points, 95% CI `-1.3` to `0.4`) or disability (`MD = -0.3`, `-1.9` to `1.3`), with only a slight difference in perceived global effect (`MD = 1.4`, `0.3` to `2.5`), challenging the claimed skin-convolution mechanism (while untensioned sham tape still shares the superficial tactile cues of taping).
 
 Those conclusions align with the earlier meta-analysis by **Williams et al. (2012)** (*Sports Med*, `PMID 22124445`), which judged evidence for sports injury treatment or prevention to be trivial or insufficient to establish meaningful clinical benefit.
 
@@ -61,7 +61,7 @@ Strictly as **documentary context**, the **Cochrane CDSR review `CD012720.pub2`*
 More recently, three meta-analyses have reported short-term positive signals that warrant cautious interpretation:
 
 - **Acute ankle sprains (Zuo et al., 2026, `PMID 41945586`, `PMC13087871`):** across `8` randomized trials (`582` participants) assessing short-term kinesiotaping (`3`–`5` days, often I-strip), authors reported lower pain (`SMD = -0.63`, 95% CI `-1.25` to `-0.01`, `I² = 94.1%`, `p = 0.047`), improved function (`SMD = 0.72`, `0.10` to `1.34`, `I² = 94.5%`, `p = 0.023`), and reduced swelling (`SMD = -0.29`, `-0.48` to `-0.10`, `I² = 77.5%`, `p = 0.002`). Extreme heterogeneity (`I² > 94%` for pain and function), brief follow-up, and blinding constraints preclude firm generalization.
-- **Lateral epicondylitis (Tayyab et al., 2025, `PMID 41607989`, `PMC12835835`) and neck pain (Hu et al., 2024, `PMID 39039345`, `PMC11393280`):** these reviews likewise describe modest short-term gains alongside exercise, where achieving full blinding against visible adhesive tape remains inherently difficult.
+- **Lateral epicondylitis (Tayyab et al., 2025, `PMID 41607989`, `PMC12835835`) and neck pain (Hu et al., 2024, `PMID 39039345`, `PMC11393280`):** these reviews likewise describe modest short-term gains alongside exercise, in non-pharmacological trials where clinician blinding is impossible and participant blinding remains difficult to maintain (visibility without sham tape or perception of tape tension).
 
 ### Epistemic bearings
 

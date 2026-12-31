@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune étude clinique indexée dans PubMed ou Cochrane, fondement ésotérique implausible (32 points crâniens reçus par canalisation) et signalements officiels de la MIVILUDES et du CNOM concernant l'emprise, les coûts et l'exposition d'enfants handicapés."
 claimReviewed: "Access Bars (Access Consciousness) libère les charges électromagnétiques de 32 points crâniens pour guérir ou traiter l'anxiété, la dépression, le handicap ou la perte de poids."
 evidenceReason: "Zéro étude indexée dans PubMed ou Cochrane, mécanisme ésotérique implausible et risques d'emprise, d'exercice illégal et de dérives auprès de mineurs vulnérables signalés par la MIVILUDES et le CNOM."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 43
@@ -66,7 +66,7 @@ Les promoteurs s'appuient régulièrement sur un article de **Hope (2017)** paru
 
 Si l'effleurement léger de la tête n'induit pas de lésion physique directe, les risques psychosociaux, financiers et médicaux occupent le premier plan :
 
-- **Modèle pyramidal de formations :** comme le documentent le CNOM et les associations de veille, la pratique fonctionne sur un système d'incitation rapide à suivre des stages payants en cascade pour devenir soi-même « praticien » en une journée puis « facilitateur » via des niveaux successifs toujours plus onéreux.
+- **Modèle de formations en cascade :** comme le documentent le CNOM et les associations de veille, la pratique fonctionne sur un système d'incitation rapide à suivre des stages payants en cascade pour devenir soi-même « praticien » en une journée puis « facilitateur » via des niveaux successifs toujours plus onéreux.
 - **Déstabilisation et emprise :** le discours d'Access Consciousness tend à interpréter les difficultés de santé, les traumatismes ou la précarité comme des « points de vue intéressants » ou des choix inconscients de la personne, ce qui peut accroître la culpabilité et la dépendance vis-à-vis du groupe.
 - **Enfance et handicap :** l'utilisation d'Access Bars chez des enfants présentant un trouble du spectre de l'autisme ou des troubles des apprentissages expose à un retard ou à une interruption des prises en charge validées (voir le dossier [Périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/)).
 

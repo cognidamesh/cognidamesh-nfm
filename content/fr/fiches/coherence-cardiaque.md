@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "La respiration lente (~6 cycles/min) augmente la variabilité cardiaque vagale et réduit modestement le stress perçu. Les dispositifs propriétaires ne montrent pas de gain aigu spécifique, et les promesses sur l'immunité ou les maladies chroniques ne sont pas établies."
 claimReviewed: "La cohérence cardiaque (respiration rythmée ou dispositifs HeartMath) réduit le stress et permet de traiter durablement l'anxiété, les troubles hormonaux, l'immunité ou des maladies chroniques."
 evidenceReason: "La respiration lente (~6 cycles/min) augmente bien la variabilité cardiaque vagale et réduit modestement le stress perçu (méta-analyses Fincham 2023, Laborde 2022), sans gain démontré des dispositifs propriétaires par rapport à la respiration seule ; les allégations élargies (immunité, hormones, maladies chroniques) ne sont pas établies."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 96
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, la **cohérence cardiaque** relève du niveau **Preuves limitées ou contradictoires**. Cette évaluation reflète un écart net entre un mécanisme physiologique bien connu — la respiration lente rythmée autour de `6` cycles par minute (`~0,1 Hz`), qui stimule le baroréflexe et augmente transitoirement la variabilité de la fréquence cardiaque médiée par le nerf vague — et les promesses commerciales ou spirituelles beaucoup plus larges attachées au label (renforcement de l'immunité, rééquilibrage hormonal durable, traitement de maladies chroniques ou « champ électromagnétique cœur-cerveau »).
 
-Les méta-analyses récentes confirment un effet physiologique mesurable sur la variabilité cardiaque vagale (**Laborde et coll., 2022**, `PMID 35623448`) et des baisses modestes du stress subjectif (**Fincham et coll., 2023**, `PMID 36624160`) ou de la pression artérielle (**Garg et coll., 2024**, `PMID 38179185`). En revanche, l'ajout d'un capteur de biofeedback propriétaire à `6` cycles/min n'apporte pas de bénéfice aigu supplémentaire sur la RMSSD ni le stress perçu face à la respiration lente seule (**Laborde et coll., 2022**, `PMID 34633670`), et aucune revue *Cochrane Database of Systematic Reviews* (CDSR) dédiée ne valide les allégations thérapeutiques élargies.
+Les méta-analyses récentes confirment un effet physiologique mesurable sur la variabilité cardiaque vagale (**Laborde et coll., 2022**, `PMID 35623448`) et des baisses modestes du stress subjectif (**Fincham et coll., 2023**, `PMID 36624160`) ou de la pression artérielle (**Garg et coll., 2024**, `PMID 38179185`). En revanche, l'ajout d'un capteur de biofeedback propriétaire à `6` cycles/min n'a pas montré de bénéfice aigu supplémentaire significatif sur la RMSSD ni sur le stress perçu face à la respiration lente seule (**Laborde et coll., 2022**, `PMID 34633670`), et aucune revue *Cochrane Database of Systematic Reviews* (CDSR) dédiée ne valide les allégations thérapeutiques élargies.
 
 | Modalité ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
@@ -72,7 +72,7 @@ Une vérification bibliographique datée du `2026-12-28` précise les lacunes du
 
 ### Repères épistémiques
 
-- **Faits établis :** la respiration lente à ~`6` cycles/min augmente la variabilité cardiaque vagale (`PMID 35623448`), réduit modestement le stress subjectif (`PMID 36624160`) et abaisse légèrement la pression artérielle dans des protocoles hétérogènes (`PMID 38179185`) ; en session unique, le biofeedback ne surpasse pas la respiration lente seule sur la RMSSD ni le stress (`PMID 34633670`).
+- **Faits établis :** la respiration lente à ~`6` cycles/min augmente la variabilité cardiaque vagale (`PMID 35623448`), réduit modestement le stress subjectif (`PMID 36624160`) et abaisse légèrement la pression artérielle dans des protocoles hétérogènes (`PMID 38179185`) ; en session unique, le biofeedback n'a pas montré de bénéfice aigu supplémentaire significatif face à la respiration lente seule sur la RMSSD ni sur le stress (`PMID 34633670`).
 - **Inférences :** les effets calmants observés tiennent probablement à des mécanismes respiratoires et attentionnels simples, accessibles gratuitement sans matériel propriétaire.
 - **Ce qui reste inconnu :** l'efficacité clinique comparative à long terme de la routine « 365 » face à d'autres techniques de relaxation, à l'activité physique régulière ou aux thérapies cognitivo-comportementales.
 

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "La méthode Danis Bois ne dispose pas de preuves d’un bénéfice propre sur la douleur. La HAS juge les données insuffisantes dans la fibromyalgie. Un toucher même léger peut être douloureux en cas d’allodynie."
 claimReviewed: "La fasciathérapie selon Danis Bois soulage les douleurs de la fibromyalgie par un effet propre à son toucher."
 evidenceReason: "Dans la fibromyalgie, les études sur d’autres techniques ne valident pas la méthode Danis Bois."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 29
@@ -84,7 +84,7 @@ Le toucher lent, l’écoute et les attentes peuvent contribuer à la détente r
 
 - **Faits établis.** Le CNOMK ne reconnaît pas cette qualification. La HAS ne peut conclure à l’efficacité dans la fibromyalgie. La modélisation de Chaudhry et coll. (2008) indique que les forces exercées par un toucher léger sont insuffisantes pour déformer durablement les fascias denses.
 - **Interprétation.** Des facteurs communs au massage et au repos peuvent participer aux améliorations subjectives.
-- **Ce qui reste inconnu :** le résultat qu'obtiendrait un essai clinique indépendant en double insu comparant la fasciathérapie MDB à un toucher simulacre sur des critères objectifs validés, ainsi que le contenu exact de la fiche informative publiée puis retirée par l'Ordre des infirmiers fin 2023.
+- **Ce qui reste inconnu :** le résultat qu'obtiendrait un essai contrôlé randomisé indépendant comparant la fasciathérapie MDB à un toucher simulé crédible, avec aveuglement des participants et des évaluateurs (l'aveuglement du praticien restant généralement impossible), sur des critères cliniques validés, ainsi que le contenu exact de la fiche informative publiée puis retirée par l'Ordre des infirmiers fin 2023.
 
 ## Risques documentés, pertes de chance et vigilance
 

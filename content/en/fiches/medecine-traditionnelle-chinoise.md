@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Energetic framework (Qi, meridians) lacking biological plausibility and undermined by severe publication and randomization bias. Its herbal pharmacopoeia carries documented risks of carcinogenic aristolochic acid nephropathy and serious liver injury."
 claimReviewed: "Traditional Chinese Medicine (herbal pharmacopoeia, moxibustion, energetic diagnosis) is a scientifically validated medical system made safe by its antiquity."
 evidenceReason: "Unvalidated energetic framework and severe trial bias. Documented risks of carcinogenic aristolochic acid nephropathy and serious hepatotoxicity."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "11 min read"
 author: "Cognidamesh-NFM"
 order: 38
@@ -16,7 +16,7 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-In the Cognidamesh-NFM framework, Traditional Chinese Medicine (TCM)—assessed as an overarching system covering herbal pharmacopoeia, energetic dietetics, *tuina*, and moxibustion, apart from [acupuncture](/en/fiches/acupuncture/) and [auriculotherapy](/en/fiches/auriculotherapie/) which have separate sheets—is rated **Scientifically refuted or major hazard**. Its pathophysiological doctrine (**P0**) lacks anatomical or physiological basis, clinical trials from mainland journals exhibit extreme bias, and several herbal ingredients cause severe kidney damage, cancer, and liver injury.
+In the Cognidamesh-NFM framework, Traditional Chinese Medicine (TCM)—assessed as an overarching system covering herbal pharmacopoeia, energetic dietetics, *tuina*, and moxibustion, apart from [acupuncture](/en/fiches/acupuncture/) and [auriculotherapy](/en/fiches/auriculotherapie/) which have separate sheets—is rated **Scientifically refuted or major hazard**. Its pathophysiological doctrine (**P0**) lacks anatomical or physiological basis, clinical trials from mainland journals exhibit both major internal-validity flaws (randomization) and severe publication or geographic biases, and several herbal ingredients cause severe kidney damage, cancer, and liver injury.
 
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|

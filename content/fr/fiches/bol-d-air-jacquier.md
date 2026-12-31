@@ -4,10 +4,10 @@ slug: "bol-d-air-jacquier"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Le Bol d'Air Jacquier ne bénéficie d'aucun essai contrôlé randomisé humain en double aveugle contre dispositif simulé. La promesse d'« oxygénation cellulaire » durable contredit la physiologie établie, deux décisions AFSSAPS définitives (2003 et 2012) ont interdit des publicités associées et le CNOMK l'inscrit à son tableau des techniques illusoires (2026)."
+summary: "Le Bol d'Air Jacquier ne bénéficie d'aucun essai contrôlé randomisé humain face à un dispositif simulé (sham) crédible avec évaluation en aveugle des critères. La promesse d'« oxygénation cellulaire » durable contredit la physiologie établie, deux décisions AFSSAPS définitives (2003 et 2012) ont interdit des publicités associées et le CNOMK l'inscrit à son tableau des techniques illusoires (2026)."
 claimReviewed: "L'inhalation de pinènes peroxydés par le Bol d'Air Jacquier améliore durablement l'oxygénation cellulaire et permet de prévenir ou traiter l'hypoxie, le vieillissement ou des maladies chroniques."
-evidenceReason: "Aucun essai contrôlé randomisé humain en double aveugle contre simulacre n'existe dans les bases indexées. Le mécanisme invoqué contredit la physiologie du transport de l'oxygène, des décisions AFSSAPS définitives ont interdit ces publicités (27 juin 2003 et 30 avril 2012) et le CNOMK (2026) classe l'appareil parmi les techniques illusoires."
-updated: "2026-12-27"
+evidenceReason: "Aucun essai contrôlé randomisé humain face à un dispositif simulé crédible avec évaluation en aveugle des critères n'existe dans les bases indexées. Le mécanisme invoqué contredit la physiologie du transport de l'oxygène, des décisions AFSSAPS définitives ont interdit ces publicités (27 juin 2003 et 30 avril 2012) et le CNOMK (2026) classe l'appareil parmi les techniques illusoires."
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 64
@@ -16,13 +16,13 @@ license: "CC-BY-SA-4.0"
 
 ## En bref et niveau de preuve Cognidamesh-NFM
 
-Dans le référentiel Cognidamesh-NFM, le **Bol d'Air Jacquier** relève du niveau **Réfuté scientifiquement ou risque majeur**. Présenté comme un appareil d'« oxygénation biocatalytique » utilisant des composés volatils de résine de pin (pinènes) peroxydés, ce dispositif commercial n'est pas un appareil d'oxygénothérapie médicale normée. Il ne dispose d'**aucun essai contrôlé randomisé humain en double aveugle face à un appareil simulé (*sham*)** dans les grandes bases biomédicales et registres d'essais consultés au 27 décembre 2026.
+Dans le référentiel Cognidamesh-NFM, le **Bol d'Air Jacquier** relève du niveau **Réfuté scientifiquement ou risque majeur**. Présenté comme un appareil d'« oxygénation biocatalytique » utilisant des composés volatils de résine de pin (pinènes) peroxydés, ce dispositif commercial n'est pas un appareil d'oxygénothérapie médicale normée. Il ne dispose d'**aucun essai contrôlé randomisé humain face à un appareil simulé (*sham*) crédible avec évaluation en aveugle des critères** dans les grandes bases biomédicales et registres d'essais consultés au 27 décembre 2026.
 
 Sur le plan réglementaire français, la publicité pour le *Bol d'air Jacquier* a fait l'objet d'une série de cinq décisions AFSSAPS/ANSM entre 2003 et 2012 — dont la **décision définitive du 27 juin 2003** (`JORFTEXT000000245060`) interdisant nommément la publicité de la société **Holiste** (*Le Port, 71110 Artaix*) et la **décision définitive du 30 avril 2012** (`JORFTEXT000026174887`, `NOR : AFSM1200172S`) visant un tiers distributeur. En 2026, le **Conseil national de l'Ordre des masseurs-kinésithérapeutes (CNOMK)** inscrit l'appareil à son *Tableau des techniques illusoires signalées* (pp. 29–30).
 
 | Indication ou allégation courante | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Amélioration durable de l'« oxygénation cellulaire » ou de la « vitalité » | Réfuté scientifiquement ou risque majeur | Contredit la physiologie établie du transport de l'oxygène par l'hémoglobine ; 0 ECR humain double aveugle contre *sham* recensé ; classé technique illusoire par le CNOMK (2026). |
+| Amélioration durable de l'« oxygénation cellulaire » ou de la « vitalité » | Réfuté scientifiquement ou risque majeur | Contredit la physiologie établie du transport de l'oxygène par l'hémoglobine ; 0 ECR humain contre dispositif simulé (*sham*) crédible recensé ; classé technique illusoire par le CNOMK (2026). |
 | Prévention ou traitement de l'hypoxie, de maladies chroniques ou de cancers | Réfuté scientifiquement ou risque majeur | Aucune preuve clinique ; publicités interdites par décisions AFSSAPS définitives (2003 et 2012) ; risque élevé de retard ou de substitution de soins. |
 | Usages « bien-être », sportif ou équin | Absence de preuve d'efficacité spécifique | Aucune validation clinique indépendante malgré le prix élevé des appareils (de plus de `1 000 €` à près de `10 000 €` selon les gammes). |
 
@@ -54,13 +54,13 @@ Plus récemment, le **CNOMK (2026)** a inscrit *Le Bol d'air Jacquier* dans son 
 
 ## État des preuves cliniques
 
-**Recherche documentaire négative du 27 décembre 2026.** Une interrogation ciblée des bases **PubMed** (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), **Crossref**, **ClinicalTrials.gov API v2** (`Bol d'Air Jacquier`, `Jacquier pinene`), **ICTRP**, **ISRCTN** et **EU CTR** ne retrouve **`0` essai contrôlé randomisé humain en double aveugle contre dispositif simulé (*sham*)**. Cette recherche ciblée comporte des limites intrinsèques : elle ne couvre pas d'éventuels rapports internes non indexés, études en littérature grise ou publications employant une autre terminologie.
+**Recherche documentaire négative du 27 décembre 2026.** Une interrogation ciblée des bases **PubMed** (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), **Crossref**, **ClinicalTrials.gov API v2** (`Bol d'Air Jacquier`, `Jacquier pinene`), **ICTRP**, **ISRCTN** et **EU CTR** ne retrouve **`0` essai contrôlé randomisé humain face à un dispositif simulé (*sham*) crédible avec évaluation en aveugle des critères**. L'odeur caractéristique des pinènes rendant un double aveugle strict difficile à maintenir, la référence réaliste consiste en un témoin simulé crédible et une évaluation en aveugle des critères (`CONSORT-NPT 2017`, `CoPPS 2023`). Cette recherche ciblée comporte des limites intrinsèques : elle ne couvre pas d'éventuels rapports internes non indexés, études en littérature grise ou publications employant une autre terminologie.
 
 Comme le relève le CNOMK en citant la motivation administrative, les documents mis en avant par les promoteurs reposent principalement sur des essais *in vitro*, des cas cliniques isolés, des documents descriptifs de fonctionnement ou des travaux portant sur des pathologies sans lien direct avec les allégations commerciales. Ces éléments ne permettent pas d'établir un bénéfice clinique spécifique supérieur à un [effet contextuel](/fr/dossiers/placebo-nocebo-effets-contextuels/) ou à une pause respiratoire calme au repos.
 
 ### Repères épistémiques
 
-- **Faits établis :** aucune étude clinique randomisée en double aveugle contre *sham* n'a été retrouvée dans PubMed, Crossref ni les registres d'essais consultés au 27 décembre 2026 ; les décisions AFSSAPS définitives du 27 juin 2003 (visant nommément la société Holiste) et du 30 avril 2012 (visant l'Institut Triskell de Diamant) ont interdit des publicités sans preuve scientifique ; le CNOMK (2026) classe la pratique parmi les techniques illusoires.
+- **Faits établis :** aucune étude clinique randomisée contre dispositif simulé (*sham*) crédible avec évaluation en aveugle des critères n'a été retrouvée dans PubMed, Crossref ni les registres d'essais consultés au 27 décembre 2026 ; les décisions AFSSAPS définitives du 27 juin 2003 (visant nommément la société Holiste) et du 30 avril 2012 (visant l'Institut Triskell de Diamant) ont interdit des publicités sans preuve scientifique ; le CNOMK (2026) classe la pratique parmi les techniques illusoires.
 - **Inférences :** le ressenti subjectif de détente parfois décrit après une séance s'explique de façon plausible par une respiration calme de quelques minutes, l'odeur résineuse familière et les attentes positives du participant.
 - **Ce qui reste inconnu :** la prévalence exacte des réactions irritatives respiratoires ou des crises d'asthme déclenchées chez des utilisateurs sensibles en dehors de tout suivi de pharmacovigilance dédié.
 
@@ -84,7 +84,7 @@ Signaux d'alerte :
 - **AFSSAPS (ANSM) — Décision définitive du 30 avril 2012** (`JORFTEXT000026174887`, `NOR : AFSM1200172S`, `JORF n°0162 du 13 juillet 2012, texte n° 7`) — [Texte ELI Légifrance](https://www.legifrance.gouv.fr/eli/decision/2012/4/30/AFSM1200172S/jo/texte) · [Notice JORF](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026174887) (visant le distributeur *Institut Triskell de Diamant*).
 - **CNOMK (2026).** [*Tableau des techniques illusoires signalées* — portail officiel CNOMK](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (édition française du 11 septembre 2026, `tableau_techniques_illusoires_final-11-09-2026.pdf`, pp. 29–30/37 ; édition anglaise officielle du 29 septembre 2026, `tableau_techniques_illusoires_final-290926_en_fin.pdf`, pp. 27–28/36).
 - **Sénat (session ordinaire 2012–2013).** [*Rapport d'information n° 480 sur l'influence des mouvements à caractère sectaire dans le domaine de la santé* — annexe V, p. 260](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf).
-- **Recherches documentaires négatives (27 décembre 2026).** Bases interrogées : PubMed (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), Crossref, ClinicalTrials.gov v2 (`Bol d'Air Jacquier`, `Jacquier pinene`), ICTRP, ISRCTN et EU CTR — `0` essai contrôlé randomisé humain en double aveugle contre dispositif simulé identifié (sous réserve des limites d'une requête ciblée hors littérature grise).
+- **Recherches documentaires négatives (27 décembre 2026).** Bases interrogées : PubMed (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), Crossref, ClinicalTrials.gov v2 (`Bol d'Air Jacquier`, `Jacquier pinene`), ICTRP, ISRCTN et EU CTR — `0` essai contrôlé randomisé humain contre dispositif simulé (*sham*) crédible avec évaluation en aveugle des critères identifié (sous réserve des limites d'une requête ciblée hors littérature grise).
 
 ### Lectures complémentaires et vulgarisation scientifique
 

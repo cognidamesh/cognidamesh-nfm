@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Clinical studies of Sowa Rigpa remain sparse and highly heterogeneous, with no proof in oncology. Crucially, documented heavy metals (mercury, arsenic, lead) in traditional Asian and mineral pills pose major toxic hazards."
 claimReviewed: "Traditional Tibetan medicine (Sowa Rigpa) effectively treats cancer or serious chronic diseases using polyherbal and mineral preparations, including processed mercury (tsothel)."
 evidenceReason: "Clinical studies available in the West remain sparse and highly heterogeneous (Reuter et al. 2013; only three retrospective case reports in oncology). For Padma 28 in intermittent claudication, a 2016 Cochrane review (very low-quality evidence, publication bias) found evidence insufficient for routine use. Crucially, analytical monitoring of traditional Asian preparations (Martena et al. 2010) found safety-limit exceedances for mercury, arsenic, or lead in 20% of samples, and a 2020 animal study of Renqingchangjue (tsothel containing 54% HgS) detected mild hepatotoxicity and nephrotoxicity."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 108
@@ -53,7 +53,7 @@ By **regulatory analogy** with traditional Asian herbal and mineral products (es
 
 ### Broad clinical overview and oncology
 
-The systematic review by **Reuter, Weißhuhn & Witt (2013)** (`PMID 23662117`) identified `40` clinical studies across `39` publications available in the West. The authors noted the small number of trials and substantial **heterogeneity** in study designs, indications, formulations, endpoints, and quality scores; lack of registered protocols, exclusion of Russian, Tibetan, and Chinese papers, and possible **publication** bias further limit interpretation. A systematic overview of randomized trials published in China (**Luo et al., 2015**, `DOI 10.1016/j.eujim.2015.05.001`) echoes these limitations without establishing robust international clinical validation.
+The systematic review by **Reuter, Weißhuhn & Witt (2013)** (`PMID 23662117`) identified `40` clinical studies across `39` publications available in the West. The authors noted the small number of trials and substantial **heterogeneity** in study designs, indications, formulations, endpoints, and quality scores; lack of registered protocols (level 1: transparency and internal risk of bias), as well as exclusion of Russian, Tibetan, and Chinese papers and possible **publication** bias (level 2: published literature), further limit interpretation. A systematic overview of randomized trials published in China (**Luo et al., 2015**, `DOI 10.1016/j.eujim.2015.05.001`) echoes these limitations without establishing robust international clinical validation.
 
 In oncology, **Bauer-Wu et al. (2014)** (`PMID 25209591`) offer only an overview paired with three selected retrospective case studies—far too weak to support anticancer efficacy.
 
@@ -77,7 +77,7 @@ More specifically, the preclinical study by **Wang et al. (2020)** (`PMID 320643
 
 ## Documented risks, loss of chance, and vigilance
 
-- **Direct toxicity (high):** intentional inclusion or contamination with mercury, arsenic, or lead in certain precious pills (*rinchen*) and imported Asian products carries hepatic, renal, and neurological hazards.
+- **Direct toxicity (high):** traditional inclusion or contamination with mercury, arsenic, or lead in certain precious pills (*rinchen*) and imported Asian products carries hepatic, renal, and neurological hazards.
 - **Delayed care and loss of chance (high):** substituting *Sowa Rigpa* for proven oncology, cardiovascular, or autoimmune therapies risks serious disease progression.
 - **Excessive cost (moderate):** private consultations and costly imports of non-reimbursed polyherbal blends (outside specifically regulated Swiss medicines).
 - **Sectarian drift (moderate):** commercial blending of healthcare claims with neo-spiritual or Buddhist offerings (without conflating religious traditions themselves).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Des essais hétérogènes suggèrent un bénéfice antalgique. Des infections graves ont été rapportées. La France interdit plusieurs procédés de destruction des cellules graisseuses à visée esthétique."
 claimReviewed: "Pour les douleurs musculo-squelettiques, la mésothérapie soulage mieux que les médicaments administrés par voie générale."
 evidenceReason: "Pour les douleurs musculaires et articulaires, les comparaisons entre traitements restent hétérogènes."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 7
@@ -61,7 +61,7 @@ Les injections répétées multiplient les effractions cutanées et exposent à 
 
 - **Infections à mycobactéries.** Carbonne et coll. (2009, `PMID 19386853`) ont relié un foyer français d’infections à *M. chelonae* à un injecteur rincé à l’eau du robinet. Dans la série de Regnier et coll. (2009, `PMID 19814609`), les 16 patients infectés ont eu un drainage chirurgical et 14 ont reçu des antibiotiques pendant 14 semaines en moyenne. Le délai moyen de guérison était estimé à 6,2 mois. Singsing et coll. (2022, `PMID 39916988`) ont réuni 30 publications décrivant 423 personnes infectées. Sans connaître le nombre total de personnes exposées ni de séances, on ne peut estimer le risque par patient ou par injection. Ces effectifs ne doivent pas être additionnés.
 - **Nécroses cutanées, hématomes et réactions allergiques :** Les injections de mélanges lipolytiques ou de cocktails non autorisés ont provoqué des ulcérations, des panniculites, des réactions granulomateuses ou allergiques et des cicatrices définitives, motivant l'interdiction réglementaire de 2011. Une revue des complications publiées entre 1992 et 2018 (**Plachouri & Georgiou, 2019, `PMID 31444843`**) confirme la persistance de réactions locales et infectieuses favorisées par l'absence de standardisation des protocoles.
-- **Exercice illégal :** La réalisation de micro-injections dans des instituts de beauté ou par des personnes non médecins expose à une pratique illégale de la médecine sans maîtrise de l'asepsie ni gestion des chocs anaphylactiques.
+- **Exercice illégal :** En France, la réalisation de micro-injections dans des instituts de beauté ou par des personnes non habilitées expose à un exercice illégal de la médecine, sans maîtrise de l'asepsie ni gestion des chocs anaphylactiques.
 - **Pertes de chance :** Le recours à la mésothérapie pour des acouphènes, des infections ORL répétées ou des douleurs chroniques non explorées peut retarder un bilan ORL, neurologique ou rhumatologique adapté.
 
 Signaux d'alerte :

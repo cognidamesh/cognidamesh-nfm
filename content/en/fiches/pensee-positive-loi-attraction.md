@@ -6,8 +6,8 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "No physical mechanism supports the Law of Attraction, and clinical reviews find no effect of positive coping on cancer survival or recurrence. These claims risk patient-blaming, delayed care, and financial harm."
 claimReviewed: "Positive thinking, the Law of Attraction ('manifestation'), or the Coué method can cure cancer and serious diseases or physically attract wealth and health through thought alone."
-evidenceReason: "No physical mechanism supports the Law of Attraction, and clinical reviews (Petticrew et al. 2002, Coyne et al. 2010, NCI, Cancer Research UK) find no effect of positive coping on cancer survival or recurrence; these claims risk patient-blaming, delayed care, and financial harm."
-updated: "2026-12-29"
+evidenceReason: "No physical mechanism supports the Law of Attraction, and clinical reviews (Petticrew et al. 2002, Coyne et al. 2010, NCI) find no effect of positive coping on cancer survival or recurrence; these claims risk patient-blaming, delayed care, and financial harm."
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 91
@@ -24,7 +24,7 @@ The landmark systematic review by **Petticrew, Bell, and Hunter (2002)** (*BMJ*,
 |---|---|---|
 | Law of Attraction / "manifestation" (healing, health, wealth) | Scientifically refuted or major hazard | No physical basis (`P0`); associated with unrealistic expectations and risky financial behavior (`PMID 37421301`). |
 | Curative positive thinking for cancer or serious illness | Scientifically refuted or major hazard | No demonstrated effect on survival or recurrence (`PMID 12424165`, `PMID 20186581`, NCI, CRUK); risk of patient-blaming (MIVILUDES 2018). |
-| Coué method (repeated conscious autosuggestion) | No curative effect on organic disease | Historical approach offering limited subjective comfort (`P1`), without evidence of altering physical pathology. |
+| Coué method (repeated conscious autosuggestion) | No evidence of specific efficacy | Historical approach offering limited subjective comfort (`P1`), without evidence of altering physical pathology. |
 
 - **Biological plausibility: null (`P0`) to very low (`P1`).** The Law of Attraction amounts to magical thinking incompatible with physics (`P0`); the Coué method relies on suggestibility and attentional focus (`P1`) and cannot eliminate tumors or infections.
 - **Overall risk profile: high to critical.** Direct risk of distress and victim-blaming ("you attracted your illness"), critical risk of delaying or abandoning validated cancer or psychiatric care, and high financial risk (manifestation courses, risky decisions).
@@ -49,7 +49,7 @@ Conscious autosuggestion in the Coué tradition is narrower: it can occasionally
 
 - **MIVILUDES (France, *Health Guide: Health and Sectarian Drift*, March 2018):** warns against applying positive-thinking rhetoric to illness, particularly when it shifts blame for disease onset or progression onto patients.
 - **National Cancer Institute (NCI / NIH, United States — *Emotions and Cancer*):** explicitly states there is no convincing evidence linking a "positive attitude" directly to biological cancer progression or survival.
-- **Cancer Research UK (*Trying to stay positive*):** emphasizes that distressing emotions (anger, fear, sadness) are normal responses to cancer and do not cause the disease or trigger recurrence (see also our dossier [Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices](/en/dossiers/oncologie-integrative/)).
+- **Cancer Research UK (patient-facing clinical information resource, Tier 2 — *Trying to stay positive*):** emphasizes that distressing emotions (anger, fear, sadness) are normal responses to cancer and do not cause the disease or trigger recurrence (see also our dossier [Integrative Oncology: Evidence-Based Supportive Care Versus Risky Practices](/en/dossiers/oncologie-integrative/)).
 
 ## State of clinical evidence
 
@@ -88,7 +88,6 @@ Red flags:
 
 - **MIVILUDES (France, March 2018).** [*Health Guide: Health and Sectarian Drift* (official PDF, in French)](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf).
 - **National Cancer Institute (NCI / NIH, US).** [*Feelings and Cancer (Emotions and Cancer)*](https://www.cancer.gov/about-cancer/coping/feelings).
-- **Cancer Research UK (UK).** [*Trying to stay positive*](https://www.cancerresearchuk.org/about-cancer/coping/mental-health-cancer/how-cancer-make-you-feel/trying-to-stay-positive).
 - **Petticrew M, Bell R, Hunter D (2002).** *Influence of psychological coping on survival and recurrence in people with cancer: systematic review*. *BMJ* 325(7372):1066. PMID: `12424165`. DOI: [`10.1136/bmj.325.7372.1066`](https://doi.org/10.1136/bmj.325.7372.1066). `PMC131179`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/12424165/).
 - **Coyne JC, Tennen H, Ranchor AV (2010).** *Positive psychology in cancer care: a story line resistant to evidence*. *Ann Behav Med* 39(1):35-42. PMID: `20186581`. DOI: [`10.1007/s12160-010-9157-9`](https://doi.org/10.1007/s12160-010-9157-9). `PMC2858803`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20186581/).
 - **Dixon LJ, Hornsey MJ, Hartley N (2025).** *"The Secret" to Success? The Psychology of Belief in Manifestation*. *Pers Soc Psychol Bull* 51(1):49-65. PMID: `37421301`. DOI: [`10.1177/01461672231181162`](https://doi.org/10.1177/01461672231181162). `PMC11616226`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37421301/).
@@ -101,6 +100,7 @@ Red flags:
 - **Skeptical Inquirer** · EN — [Secrets and Lies](https://skepticalinquirer.org/exclusive/secrets-and-lies/) (critical investigation of *The Secret* and the law of attraction).
 - **Cancer Research UK** · EN — [Johns Hopkins cancer update emails are a hoax](https://news.cancerresearchuk.org/2015/05/08/johns-hopkins-cancer-update-emails-are-a-hoax/) (debunking of viral cancer hoaxes and miracle prevention claims).
 - **McGill OSS** · EN — [ThetaHealing®: Money You'll Spend Never Existed](https://www.mcgill.ca/oss/article/pseudoscience/thetahealingr-money-youll-spend-never-existed) (critical piece on ThetaHealing®, a commercial example of manifestation beliefs in health).
+- **Cancer Research UK** · EN — [Trying to stay positive](https://www.cancerresearchuk.org/about-cancer/coping/mental-health-cancer/how-cancer-make-you-feel/trying-to-stay-positive) (clinical patient information noting that negative emotions do not cause cancer or trigger recurrence).
 - **Méta de Choc** · FR — [La Loi de l'attraction et la pensée positive (script 1/1)](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/la-loi-de-lattraction-et-la-pensee-positive-script-1-1/) (full transcript of a podcast episode dissecting the law of attraction and positive thinking).
 - **Méta de Choc** · FR — [Les dangers de la pensée positive (bonus)](https://metadechoc.fr/podcast/chroniques-de-la-spiritualite-contemporaine/les-dangers-de-la-pensee-positive-bonus/) (bonus episode addressing adverse effects and patient-blaming).
 - **AFIS** · FR — [La méthode Coué, histoire d'une pratique de guérison au XXe siècle](https://www.afis.org/La-methode-Coue) (historical and critical review of Émile Coué's conscious autosuggestion method).

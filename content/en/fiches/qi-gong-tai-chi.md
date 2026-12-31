@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Practiced as adapted balance exercise, Tai Chi reduces falls among community-dwelling older adults without outperforming other tailored exercises. Claims regarding Qi, cardiovascular prevention, or cancer remain weak, biased, or unfounded."
 claimReviewed: "Qigong and Tai Chi Chuan work by rebalancing vital energy (Qi) and provide greater therapeutic efficacy than conventional adapted physical activity."
 evidenceReason: "As adapted balance exercise, Tai Chi reduces the risk of falling in older adults (high certainty for number of fallers), without proven superiority over other adapted exercises or validation of Qi; evidence for Qigong, cardiovascular prevention, or cancer care remains weak, biased, or absent."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 50
@@ -25,7 +25,7 @@ Biological plausibility is hybrid (**P2**): motor and proprioceptive gains stem 
 | Fall prevention in community-dwelling older adults (Tai Chi as adapted exercise) | Established evidence (targeted indications) | Balance and strength programs recommended by HAS (2024), NICE (NG249), and WHO (2020); fewer fallers (`RR = 0.80`, documentary context `CD012424.pub2`), without outperforming balance/functional exercise (`RaR = 0.76`) or multi-component programs (`RaR = 0.66`). |
 | Balance and gait in Parkinson's disease (adjunct physical activity) | Limited or conflicting evidence | Listed by France's HAS (2022) and NCCIH as adjunct balance activity; evidence quality rated low in `PMID 31981834`. |
 | COPD (walking capacity) and rheumatoid arthritis | No evidence of specific efficacy | COPD (`CD009953.pub2`): no added benefit over other exercise or respiratory physiotherapy. Rheumatoid arthritis (`CD004849.pub2`): very low certainty, uncertain effects. |
-| Hypertension, cardiovascular prevention, cancer treatment, Alzheimer's disease, "balancing *Qi*" | Scientifically refuted or major hazard | Qigong inferior to conventional exercise for systolic blood pressure (`PMID 25569652`); cardiovascular prevention unestablished (`CD010390.pub2`, `CD010366.pub2`); cancer unsupported (`PMID 17653892`); MIVILUDES alert. |
+| Hypertension, cardiovascular prevention, cancer treatment, Alzheimer's disease, "balancing *Qi*" | Scientifically refuted or major hazard | Qigong inferior to conventional exercise for systolic blood pressure (`PMID 25569652`); cardiovascular prevention unestablished (French Academy of Medicine 2013, WHO 2020; background context outside evidentiary rating `CD010390.pub2`, `CD010366.pub2`); cancer unsupported (`PMID 17653892`); MIVILUDES alert. |
 
 > **Informational reference only:** this sheet summarizes systematic reviews and public-health guidance on adapted physical activity. It does not replace medical advice or a clinician-prescribed exercise plan. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -65,7 +65,7 @@ Clinical research reveals a clear divide between Tai Chi tested as balance exerc
 
 - **Established facts:** as adapted balance training, Tai Chi lowers the number of community-dwelling older adults who fall (`CD012424.pub2`), without surpassing other balance exercises; `13` of `14` earlier reviews on Tai Chi rate critically low on AMSTAR 2 (`PMID 31981834`); Qigong underperforms conventional exercise for systolic blood pressure (`PMID 25569652`); and no standardized Qigong placebo control exists (`PMID 33218521`).
 - **Inferences:** gains seen in seniors or supportive cancer care reflect slow motor control, leg strengthening, steady breathing, and group exercise rather than any action of *Qi*.
-- **What remains unknown:** the exact extent of geographic publication bias in Chinese medical-Qigong trials and long-term comparative effectiveness in heart failure or post-stroke rehabilitation.
+- **What remains unknown:** the exact extent of geographic and publication biases in trials published in China on medical Qigong and long-term comparative effectiveness in heart failure or post-stroke rehabilitation.
 
 ## Documented risks, loss of chance, and vigilance
 

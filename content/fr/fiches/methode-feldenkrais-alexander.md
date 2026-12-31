@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Les méthodes Feldenkrais et Alexander montrent des signaux modestes sur la lombalgie chronique et l'équilibre du sujet âgé, limités par le manque d'aveugle et un coût-efficacité incertain. Aucun essai contrôlé ne valide la technique Alexander dans l'asthme chronique."
 claimReviewed: "Les méthodes Feldenkrais et Alexander guérissent l'asthme chronique ou les maladies neurologiques et surpassent la kinésithérapie classique dans les douleurs rachidiennes."
-evidenceReason: "Les approches d'éducation somatique Feldenkrais et Alexander montrent des signaux modestes sur la lombalgie chronique (essai ATEAM, 2008) et l'équilibre du sujet âgé, comparables à des exercices physiques actifs mais avec un risque de biais élevé et un rapport coût-efficacité incertain (essai ATLAS, 2017 : £25 101/QALY). En revanche, aucun essai contrôlé ne valide la technique Alexander dans l'asthme chronique (revue Cochrane 2012 : 0 essai)."
-updated: "2026-12-29"
+evidenceReason: "Les approches d'éducation somatique Feldenkrais et Alexander montrent des signaux modestes sur la lombalgie chronique (essai ATEAM, 2008) et l'équilibre du sujet âgé, comparables à des exercices physiques actifs mais avec un risque de biais élevé et un rapport coût-efficacité incertain (essai ATLAS, 2017 : £25 101/QALY). En revanche, aucun essai contrôlé randomisé ne valide la technique Alexander dans l'asthme chronique (contexte documentaire : revue Cochrane 2012 à 0 essai inclus, contrôle éditeur en attente)."
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 114
@@ -23,7 +23,7 @@ Dans le référentiel Cognidamesh-NFM, les **méthodes Feldenkrais et Alexander*
 | Modalité ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Lombalgie chronique, cervicalgie, équilibre et mobilité du sujet âgé | Preuves limitées ou contradictoires | Essai `ATEAM` (`Little et coll., 2008`) positif mais non aveuglé ; rapport coût-efficacité incertain dans `ATLAS` (`Essex et coll., 2017` : `£25 101/QALY`) ; risque de biais élevé sur Feldenkrais (`Hillier et Worley, 2015` ; `Berland et coll., 2022`). |
-| Asthme chronique (technique Alexander) | Absence de preuve d'efficacité spécifique | Revue Cochrane `CD000995.pub2` (`Dennis et Cates, 2012`) : `0` essai contrôlé randomisé éligible trouvé. |
+| Asthme chronique (technique Alexander) | Absence de preuve d'efficacité spécifique | Aucun essai contrôlé randomisé publié n'établit d'efficacité spécifique (en contexte documentaire : revue Cochrane `CD000995.pub2`, `Dennis et Cates, 2012`, `0` essai éligible ; contrôle éditeur en attente). |
 | Allégations curatives (maladies neurologiques, organiques ou psychiatriques) | Réfuté scientifiquement ou risque majeur | Aucune démonstration d'effet modificateur de la maladie ; dans la sclérose en plaques, aucune amélioration de l'auto-efficacité (`Berland et coll., 2022`). |
 
 - **Plausibilité biologique et physique : `P2` (éducation posturale et apprentissage moteur) ; `P0` (effets curatifs respiratoires ou viscéraux).** Apprendre à bouger plus progressivement, à limiter les tensions musculaires inutiles et à pratiquer des exercices réguliers est cohérent avec la biomécanique et la kinésithérapie active. En revanche, aucun mécanisme physiologique ne permet d'attribuer à ces méthodes un effet curatif sur l'asthme ou les pathologies neurodégénératives.
@@ -61,7 +61,7 @@ Dans la cervicalgie chronique, l'évaluation médico-économique de l'essai rand
 
 ### Asthme chronique (revue Cochrane)
 
-Dans l'asthme chronique stable, la revue Cochrane **`CD000995.pub2`** (**Dennis & Cates, 2012**, `PMID 22972048`, *Cochrane Airways Group*, recherches jusqu'en juin `2012`) conclut qu'**aucun essai contrôlé randomisé** (`0` essai) n'a satisfait aux critères d'inclusion. Aucune méta-analyse n'a donc pu être réalisée, et aucune preuve clinique ne soutient l'usage de la technique Alexander contre l'asthme. *Note de transparence documentaire :* la stratégie de recherche de juin 2012 de cette revue indique avoir interrogé le registre d'essais du *Cochrane Complementary Medicine Field* en complément du registre spécialisé du groupe *Airways*, et le statut éditeur actuel de la revue reste à confirmer.
+Dans l'asthme chronique stable, la revue Cochrane **`CD000995.pub2`** (**Dennis & Cates, 2012**, `PMID 22972048`, *Cochrane Airways Group*, recherches jusqu'en juin `2012`) conclut qu'**aucun essai contrôlé randomisé** (`0` essai) n'a satisfait aux critères d'inclusion. Aucune méta-analyse n'a donc pu être réalisée, et aucune preuve clinique ne soutient l'usage de la technique Alexander contre l'asthme. *Note de transparence documentaire :* la stratégie de recherche de juin 2012 de cette revue indique avoir interrogé le registre d'essais du *Cochrane Complementary Medicine Field* en complément du registre spécialisé du groupe *Airways*, et le statut éditeur actuel, le financement détaillé ainsi que les déclarations d'intérêts en texte intégral restent à confirmer (revue citée à titre documentaire sans fonder à elle seule le classement).
 
 ### Méthode Feldenkrais : équilibre, douleur et sclérose en plaques
 
@@ -72,7 +72,7 @@ Une revue systématique plus récente (**Berland et coll., 2022**, `PMID 3636061
 ### Repères épistémiques
 
 - **Faits établis :** `0` essai contrôlé randomisé ne soutient la technique Alexander dans l'asthme chronique (`CD000995.pub2`) ; l'essai `ATEAM` observe une amélioration fonctionnelle dans la lombalgie chronique sans aveugle ; l'analyse économique d'`ATLAS` conclut à un coût-efficacité incertain (`£25 101`/QALY) ; les synthèses Feldenkrais relèvent un risque élevé de biais et l'absence de bénéfice significatif sur l'auto-efficacité dans la sclérose en plaques.
-- **Inférences :** les gains de mobilité ou de confort rapportés s'expliquent vraisemblablement par l'apprentissage moteur actif, la régularité de pratique et l'accompagnement pédagogique individuel.
+- **Inférences :** les gains de mobilité ou de confort rapportés s'expliquent vraisemblablement par l'apprentissage moteur actif, la régularité de pratique et l'accompagnement pédagogique individuel plutôt que par des mécanismes physiologiques propriétaires.
 - **Ce qui reste inconnu :** plusieurs essais payants et revues récentes (notamment en psychiatrie ou le rapport principal de l'essai `ATLAS` et son erratum éditeur) n'ont pas pu être examinés en texte intégral librement et ne font donc pas l'objet de critique sur résumé seul.
 
 ## Risques documentés, pertes de chance et vigilance
@@ -91,6 +91,8 @@ Signaux d'alerte :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Le statut éditorial actuel ainsi que le financement et les déclarations d'intérêts en texte intégral de `CD000995.pub2` restent à confirmer auprès de l'éditeur. Elle est citée à titre documentaire pour situer les travaux et ne détermine ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **Dennis JA, Cates CJ (2012).** *Alexander technique for chronic asthma* (`CD000995.pub2`, *Cochrane Airways Group* ; note de transparence : stratégie de recherche incluant le registre du *Cochrane Complementary Medicine Field* ; statut éditeur à confirmer). *Cochrane Database Syst Rev* 2012(9):CD000995. PMID : `22972048`. DOI : [`10.1002/14651858.cd000995.pub2`](https://doi.org/10.1002/14651858.cd000995.pub2). `PMC6458000`. [Résumé Cochrane](https://www.cochrane.org/evidence/CD000995_alexander-technique-chronic-asthma). [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/22972048/).
 - **Little P, Lewith G, Webley F, Evans M, Beattie A, Middleton K et al. (2008).** *Randomised controlled trial of Alexander technique lessons, exercise, and massage (ATEAM) for chronic and recurrent back pain*. *BMJ* 337:a884. PMID : `18713809`. DOI : [`10.1136/bmj.a884`](https://doi.org/10.1136/bmj.a884). `PMC3272681`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/18713809/).

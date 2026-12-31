@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No clinical evidence supports health claims for 'energized,' 'structured,' or 'informed' water. In condensed-matter physics, hydrogen bonds in liquid water reorganize on the picosecond timescale, ruling out lasting structural memory. These claims are distinct from genuine physical-chemical filtration."
 claimReviewed: "Vortex, magnetic, or 'informed' ceramic devices durably alter the molecular structure of water to prevent or treat human diseases."
 evidenceReason: "Ultrafast spectroscopy shows that hydrogen bonds in liquid water reorganize within roughly 1 picosecond, ruling out lasting structural memory. No robust human randomized clinical trial was found, and EU law prohibits disease-prevention or cure claims on foods."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 65

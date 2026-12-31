@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient manual practice with poorly established, heterogeneous specific effects. Wet cupping (hijama) with skin incisions and fire cupping carry serious risks of bacterial and viral infection, burns, and blood loss."
 claimReviewed: "Cupping and hijama draw out \"impure blood\" or toxins to cure chronic pain, infections, or metabolic diseases."
 evidenceReason: "Specific effects are poorly established and heterogeneous; wet cupping and fire cupping carry risks of severe infection (S. aureus, HCV), burns, and blood loss."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 41
@@ -21,7 +21,7 @@ In the Cognidamesh-NFM framework, cupping therapy and hijama fall under **Scient
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Wet cupping (hijama with skin incisions), drawing "impure blood," infectious or metabolic diseases, cellulite, and athletic recovery | Scientifically refuted or major hazard | No physiological toxin-clearance mechanism; zero clinical proof; serious risks of *Staphylococcus aureus* infection, HCV/HBV transmission, anemia, and burns (NCCIH, CNOMK 2021/2026). |
-| Dry cupping for musculoskeletal pain (neck pain, chronic low back pain) | Limited or conflicting evidence | Immediate pain score drop in one meta-analysis with extreme heterogeneity (`I² = 94%`, `PMID 40441767`), yet zero effect on functional disability (`p = 0.51`) and no sustained gain at 1–6 months (`PMID 38184285`), in largely unblinded trials. |
+| Dry cupping for musculoskeletal pain (neck pain, chronic low back pain) | Limited or conflicting evidence | Immediate pain score drop in one meta-analysis with extreme heterogeneity (`I² = 94%`, `PMID 40441767`), with no statistically significant improvement in functional disability (`p = 0.51`; `I² = 93%`) and no demonstrated sustained gain at 1–6 months (`PMID 38184285`), in largely unblinded trials. |
 
 > **Informational reference only:** this sheet summarizes regulatory rulings, health-agency advisories, and published biomedical reviews. It is not medical advice or a diagnosis. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -51,14 +51,14 @@ The **NCCIH** (National Institutes of Health, updated November 2018) notes that 
 
 Recent systematic reviews confirm the absence of functional or lasting benefit:
 
-- **Jia et al. (2025)** (`PMID 40441767`) pooled randomized trials through December 2024 in chronic musculoskeletal pain. While reporting an immediate reduction in pain intensity (`SMD = -1.17`), that estimate carries extreme heterogeneity (`I² = 94%`), alongside zero improvement in functional disability (`SMD = -0.24`, `p = 0.51`, `I² = 93%`) or mental health (`SMD = 0.08`, `p = 0.46`), in primary trials compromised by lack of blinding.
-- **Zhang et al. (2024)** (`PMID 38184285`) analyzed `11` randomized trials totaling `921` adults with low back pain: cupping (dry or wet) produced no continuous improvement at 1 month (`p = 0.85`) or 3 to 6 months (`p = 0.11`), and did not reduce chronic non-specific low back pain (`p = 0.78`), amid substantial heterogeneity, frequent lack of blinding, and minor arithmetic discrepancies in the published PRISMA flow (`185` summed across databases vs. `183` reported; `75` vs. `76` screened).
+- **Jia et al. (2025)** (`PMID 40441767`) pooled randomized trials through December 2024 in chronic musculoskeletal pain. While reporting an immediate reduction in pain intensity (`SMD = -1.17`), that estimate carries extreme heterogeneity (`I² = 94%`), alongside no statistically significant improvement in functional disability (`SMD = -0.24`, `p = 0.51`, `I² = 93%`) or mental health (`SMD = 0.08`, `p = 0.46`), in primary trials compromised by lack of blinding.
+- **Zhang et al. (2024)** (`PMID 38184285`) analyzed `11` randomized trials totaling `921` adults with low back pain: cupping (dry or wet) found no statistically significant sustained improvement at 1 month (`p = 0.85`) or 3 to 6 months (`p = 0.11`), and no demonstrated benefit in chronic non-specific low back pain (`p = 0.78`), amid substantial heterogeneity, frequent lack of blinding, and minor arithmetic discrepancies in the published PRISMA flow (`185` summed across databases vs. `183` reported; `75` vs. `76` screened).
 - **Kim et al. (2018)** (`PMID 30397006`), reviewing `18` neck-pain trials (of which only `8` of `18` reported adverse events), as well as reviews by **Mohamed et al. (2023)** (`PMID 35848010`) and **Kim et al. (2011)** (`PMID 19423657`), similarly conclude that low trial quality and waitlist comparisons preclude firm therapeutic recommendations.
 
 ### Epistemic status
 
-- **Established facts:** cupping fails to improve functional disability or mental health in chronic pain (`PMID 40441767`) and shows no sustained benefit at 1–6 months in chronic low back pain (`PMID 38184285`); wet hijama carries documented risks of severe bacterial infection and elevated hepatitis C transmission (`PMID 36997976`, `PMID 24923487`, `PMID 34447502`); and cupping is prohibited for French physiotherapists (CNOMK 2021/2026).
-- **Inferences:** immediate short-term pain score drops in unblinded trials compared with no treatment reflect transient counter-irritation, patient expectations, and the therapeutic ritual.
+- **Established facts:** recent meta-analyses find no statistically significant improvement in functional disability or mental health in chronic pain (`PMID 40441767`) and no demonstrated sustained benefit at 1–6 months in chronic low back pain (`PMID 38184285`); wet hijama carries documented risks of severe bacterial infection and elevated hepatitis C transmission (`PMID 36997976`, `PMID 24923487`, `PMID 34447502`); and cupping is prohibited for French physiotherapists (CNOMK 2021/2026).
+- **Inferences:** immediate short-term pain score drops in unblinded trials compared with no treatment are plausibly explained by transient counter-irritation, patient expectations, the therapeutic ritual, and reporting bias from lack of blinding.
 - **What remains unknown:** the true incidence of infectious and scarring complications arising in informal commercial settings in Europe, where mandatory reporting does not exist.
 
 ## Documented risks, loss of chance, and vigilance

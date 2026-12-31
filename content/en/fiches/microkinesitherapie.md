@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "A small randomized trial reported short-term improvement in irritable bowel syndrome. This finding alone is insufficient to establish the method’s effectiveness. The reliability of micropalpation remains unproven."
 claimReviewed: "Microkinesitherapy provides specific and lasting relief from irritable bowel syndrome symptoms."
 evidenceReason: "One small trial in irritable bowel syndrome cannot establish lasting benefit."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -21,15 +21,15 @@ Under the [Cognidamesh-NFM](/en/methodologie/) classification, microkinesitherap
 
 | Indication or claim | Evidence level | Clinical summary |
 |---|---|---|
-| Irritable bowel syndrome | No established evidence of specific efficacy | One small trial reports a favorable short-term signal after the first session. Its size and duration limit interpretation. |
-| Neck pain after trauma | No established evidence of specific efficacy | Before-and-after changes within each group cannot establish a difference between treatments. |
+| Irritable bowel syndrome | No evidence of specific efficacy | One small trial reports a favorable short-term signal after the first session. Its size and duration limit interpretation. |
+| Neck pain after trauma | No evidence of specific efficacy | Before-and-after changes within each group cannot establish a difference between treatments. |
 | Detecting emotional trauma and organic disease by micropalpation | No evidence of specific efficacy | Diagnostic reliability has not been established. |
 
-The evidence base divides into three clear tiers:
+The evidence base divides into three knowledge statuses:
 
-- **Observed results.** A small randomized trial reported short-term improvement. This finding alone is insufficient to establish the method’s effectiveness. The French National Council of Physiotherapists (CNOMK, opinion 2020-01) considers it illusory and unproven.
-- **Interpretation.** Light touch, expectations and a quiet consultation may contribute to perceived relaxation.
-- **Separate question.** Do two blinded practitioners identify the same abnormal areas? Symptom relief trials do not measure diagnostic agreement.
+- **Established facts.** A small randomized trial reported short-term improvement. This finding alone is insufficient to establish the method’s effectiveness. The French National Council of Physiotherapists (CNOMK, opinion 2020-01) considers it illusory and unproven.
+- **Inferences.** Light touch, expectations and a quiet consultation may contribute to perceived relaxation.
+- **What remains unknown.** Do two blinded practitioners identify the same abnormal areas? Symptom relief trials do not measure diagnostic agreement.
 
 > *Informational notice: this synthesis summarizes published assessments and professional regulatory opinions for general information only. It does not constitute medical advice or a diagnosis.*
 

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No robust clinical evidence supports chromotherapy or colorpuncture. These vibrational claims must be kept strictly separate from validated medical phototherapy (neonatal jaundice, acute seasonal affective disorder)."
 claimReviewed: "Chromotherapy and colorpuncture treat physical or mental illnesses through color-specific vibrations, comparable to validated medical phototherapy."
 evidenceReason: "No robust clinical evidence or health authority supports chromotherapy or colorpuncture, whose vibrational claims lack scientific basis. A small exploratory dental trial (2022, 90 patients) found no difference between blue and pink light (P > 0.05). These practices must not be confused with validated medical phototherapy, which relies on established mechanisms for neonatal jaundice (calibrated UV-free blue light: HAS, NICE CG98) and acute seasonal affective disorder (standardized bright white light, distinct from limited preventive evidence)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 109
@@ -24,7 +24,7 @@ This rating requires a **strict distinction** from **validated medical photother
 |---|---|---|
 | Chromotherapy and colorpuncture (vibrations, chakras, color healing) | No evidence of specific efficacy | Unfounded vibrational claims; small exploratory dental trial (`Saklecha, Kishan & Savaliya`, 2022) showed no difference between blue and pink (`P > 0.05`). |
 | Calibrated UV-free blue medical phototherapy (`460–490 nm`) — neonatal jaundice | Established evidence (validated medicine, distinct) | Photo-isomerization of bilirubin; recommended by HAS, NICE CG98, and Toulouse University Hospital. |
-| Standardized bright white light therapy — acute SAD | Established acute evidence (distinct) | Outperforms other wavelengths (`Wan et al.`, 2025); distinct from limited preventive evidence (`CD011269.pub3`) and blue light alone (`Do et al.`, 2022). |
+| Standardized bright white light therapy — acute SAD | Established acute evidence (distinct) | Outperforms other wavelengths (`Wan et al.`, 2025); distinct from limited preventive evidence (documentary context, `CD011269.pub3`) and blue light alone (`Do et al.`, 2022). |
 
 - **Biological and physical plausibility: `P0` for chromotherapy, `P3` for validated medical photobiology.** Symbolic colors do not activate "meridians" or "chakras." By contrast, absorption of calibrated photons by skin bilirubin (jaundice) or melanopsin-expressing retinal ganglion cells (circadian rhythm) is thoroughly established.
 - **Overall risk profile: low direct risk for decorative lamps, moderate to high loss-of-chance risk.** Severe harm arises if non-medical colored lamps replace hospital phototherapy for neonatal jaundice (risk of kernicterus) or delay medical or psychiatric treatment.
@@ -64,7 +64,7 @@ Within validated medical blue-light **phototherapy** for neonatal jaundice—str
 
 The network meta-analysis by **Wan et al. (2025)** (`PMID 40629637`) pooled `17` RCTs (`773` patients with seasonal affective disorder) evaluating visible light (`14` **white light**, `6` blue, `2` **green light**, and `5` red studies). White light emerged as the most effective evaluated option, while usual care outperformed green light for seasonal mood symptoms. Small sample sizes for blue and green light warrant caution.
 
-Consistently, the meta-analysis by **Do et al. (2022)** (`PMID 35522196`) covering `9` RCTs (`347` participants: `7` seasonal and `2` non-seasonal depression trials) concluded that the specific efficacy of **blue light** (or blue-enriched light) remains **unproven** against inactive light controls (`4` RCTs: MD `2.43`, 95% CI `−1.28` to `6.14`, `P = 0.20`) and no different from active light controls (`5` RCTs: MD `−0.11`, 95% CI `−2.38` to `2.16`, `P = 0.93`).
+Consistently, the meta-analysis by **Do et al. (2022)** (`PMID 35522196`) covering `9` RCTs (`347` participants: `7` seasonal and `2` non-seasonal depression trials) concluded that the specific efficacy of **blue light** (or blue-enriched light) remains **unproven** against inactive light controls (`4` RCTs: MD `2.43`, 95% CI `−1.28` to `6.14`, `P = 0.20`) and no statistically significant difference versus active light controls (`5` RCTs: MD `−0.11`, 95% CI `−2.38` to `2.16`, `P = 0.93`).
 
 Finally, regarding **prevention** (distinct from acute treatment), **Cochrane CDSR `CD011269.pub3`** (**Nussbaumer-Streit et al., 2019**, `PMID 30883670`, *Cochrane Common Mental Disorders Group*, independent clinical group, current publisher status to confirm on `cochranelibrary.com`) identified only one eligible randomized trial (`46` asymptomatic adults) out of `3,745` screened records and `126` full texts. Under bright white light (`2,500` lux), seasonal recurrence incidence reached `43%` (`6`/`14`), with similar rates across the two compared light modalities (RR `1.29`, 95% CI `0.50` to `3.28`, `29` participants). High risk of bias and attrition yielded **very low** certainty and offer no support for chromotherapy.
 
@@ -90,6 +90,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. These reviews provide background only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **HAS (France).** [*Fiche de synthèse — Sortie de maternité après accouchement*](https://www.has-sante.fr/jcms/c_1728877/fr/fiche-de-synthese-sortie-de-maternite-apres-accouchement) and [*Appareils de photothérapie et de contrôle de la bilirubine — Crigler-Najjar type I*](https://www.has-sante.fr/jcms/c_681331/fr/appareils-de-phototherapie-et-de-controle-de-la-bilirubine-pour-le-traitement-de-la-maladie-de-crigler-najjar-de-type-i).
 - **CHU de Toulouse (France).** [*Urgences pédiatriques — Jaunisse ou ictère du nouveau-né*](https://www.chu-toulouse.fr/IMG/pdf/urgences_pediatriques_jaunisse_ou_ictere_du_nouveau-ne.pdf).

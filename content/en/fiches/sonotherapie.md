@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No rigorous clinical evidence supports specific efficacy for singing bowls, 432/528 Hz tuning, or proteody (0 human clinical trials in PubMed). Distinct from clinical music therapy, sound therapy carries loss-of-chance risks when substituted for medical care."
 claimReviewed: "Sound therapy (Tibetan singing bowls, tuning forks, 432 Hz frequencies, and proteody) exerts a specific therapeutic effect on organic diseases, pain, tinnitus, or mental disorders."
 evidenceReason: "The sole systematic review on singing bowls (4 studies) declines to recommend the therapy, the crossover trial of struck bowls found no objective difference versus silence, proteody has zero human clinical trials in PubMed (only one plant study on pea seedlings, PMID 32995644), and vibrational or anticancer claims lack physical plausibility."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 54
@@ -22,8 +22,8 @@ Biological plausibility is hybrid (**P2**): resting in a quiet room while listen
 
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Sound baths and singing bowls for non-medical relaxation | No evidence of specific efficacy | Subjective tension drops in uncontrolled cohorts (`PMID 27694559`, `PMID 35630011`), yet no objective benefit over silence (`PMID 32479559`). |
-| Clinical music therapy *(distinct credentialed care)* | Limited or conflicting evidence | Cochrane CDSR reviews of music therapy (comparative context only): moderate short-term certainty in depression (`CD004517.pub3`), no long-term effect in dementia (`CD003477.pub5`), low/very-low certainty in oncology (`CD006911.pub4`). Not transferable to `432/528 Hz` tuning or bowls. |
+| Sound baths and singing bowls for non-medical relaxation | No evidence of specific efficacy | Subjective tension drops in uncontrolled cohorts (`PMID 27694559`, `PMID 35630011`), yet no statistically significant objective difference over silence (`PMID 32479559`). |
+| Clinical music therapy *(distinct credentialed care)* | Outside the scope of the evaluated practice *(comparative context)* | Cochrane CDSR reviews of music therapy (comparative context only): moderate short-term certainty in depression (`CD004517.pub3`), no long-term effect in dementia (`CD003477.pub5`), low/very-low certainty in oncology (`CD006911.pub4`). Not transferable to `432/528 Hz` tuning or bowls. |
 | Healing frequencies (`432 Hz`, `528 Hz`), "harmonizing" tuning forks, cancer, multiple sclerosis | Scientifically refuted or major hazard | No solid clinical trials; claims conflict with acoustics; erratum on the sole `432 Hz` pilot trial (`PMID 31031095`; `PMID 32113613`). |
 | Proteody / Génodics (tinnitus, human disease, agriculture) | Scientifically refuted or major hazard | `0` human clinical trials in PubMed/MEDLINE (1992–2026); only one experimental study on *Pisum sativum* pea seedlings co-authored by Genodics SAS (`PMID 32995644`, 2020); no plausible biophysical mechanism for selective protein modulation. |
 
@@ -61,9 +61,9 @@ Clinical studies on singing bowls, tuning forks, and `432 Hz` tuning remain scar
 
 ### Epistemic status
 
-- **Established facts:** only `4` singing-bowl studies exist and support no clinical recommendation (`PMID 32507429`); struck bowls show no objective benefit over silence (`PMID 32479559`); the `432 Hz` pilot study carries a published erratum (`PMID 31031095`; `PMID 32113613`); and proteody has `0` human clinical trials in PubMed (one plant study co-authored by Genodics SAS, `PMID 32995644`).
-- **Inferences:** post-session relaxation reflects quiet rest, slow breathing, and contextual expectations.
-- **What remains unknown:** whether sound baths offer any advantage over structured relaxation or ordinary music listening in well-blinded clinical populations.
+- **Established facts:** only `4` singing-bowl studies exist and support no clinical recommendation (`PMID 32507429`); struck bowls show no statistically significant objective difference over silence (`PMID 32479559`); the `432 Hz` pilot study carries a published erratum (`PMID 31031095`; `PMID 32113613`); and proteody has `0` human clinical trials in PubMed (one plant study co-authored by Genodics SAS, `PMID 32995644`).
+- **Inferences:** post-session relaxation reflects quiet rest, a calm environment, and contextual expectations.
+- **What remains unknown:** whether sound baths offer any advantage over structured relaxation or ordinary music listening in symptomatic clinical populations using active comparators and blinded outcome assessment.
 
 ## Documented risks, loss of chance, and vigilance
 
@@ -71,7 +71,7 @@ Clinical studies on singing bowls, tuning forks, and `432 Hz` tuning remain scar
 
 While listening softly to acoustic instruments rarely causes direct physical injury, several hazards merit caution:
 
-- **Direct and analogous clinical risks:** fainting or malaise episodes at public wellness fairs have been noted by secondary associational vigilance reports (UNADFI, secondary contextual source). By acoustic analogy, high sound levels or overtone-rich vibrations near the ear (bowls or tuning forks pressed onto the skull) can worsen **tinnitus**, **hyperacusis**, or headaches. Telling clients their "chakras are blocked" can also trigger nocebo distress.
+- **Direct and analogous clinical risks:** fainting or malaise episodes at public wellness fairs have been noted by secondary associational vigilance reports (UNADFI, secondary contextual source). By acoustic analogy, high sound levels or overtone-rich vibrations near the ear (bowls or tuning forks pressed onto the skull) can worsen **tinnitus**, **hyperacusis**, or headaches. Telling clients they have "vibrational blockages" can also trigger nocebo distress.
 - **Loss of chance:** marketing sound baths, tuning forks, or proteody as treatments for cancer, multiple sclerosis, or psychiatric illness risks delaying or replacing effective care.
 - **Institutional entry and excessive cost:** unvalidated practices entering public hospitals or school programs (MIVILUDES 2025, p. 49; cancellation of the school project *Le Son et le Soin*, reported as secondary associational context by UNADFI), alongside expensive "therapeutic" bowl sets and subscriptions lacking medical value.
 

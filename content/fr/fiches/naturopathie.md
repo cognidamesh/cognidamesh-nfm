@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Des conseils de mode de vie peuvent être utiles. Les « cures alcalines » et le vitalisme restent sans justification clinique. Renoncer à un traitement efficace ou adopter un régime très restrictif peut être dangereux."
 claimReviewed: "Des cures alcalines naturopathiques corrigent une « acidose tissulaire » alimentaire et préviennent le cancer."
 evidenceReason: "Aucune prévention démontrée du cancer par cure alcaline. Les régimes restrictifs exposent à des carences."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 11

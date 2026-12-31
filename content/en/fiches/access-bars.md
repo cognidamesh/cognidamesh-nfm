@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Zero clinical trials indexed in PubMed or Cochrane, an implausible esoteric framework (32 channeled cranial points), and official warnings from MIVILUDES and CNOM over undue influence, high training costs, and targeting of disabled minors."
 claimReviewed: "Access Bars (Access Consciousness) releases electromagnetic charges across 32 cranial points to treat anxiety, depression, disability, or promote weight loss."
 evidenceReason: "Zero studies indexed in PubMed or Cochrane, implausible esoteric mechanism, and risks of undue influence, illegal practice, and targeting of vulnerable minors reported by MIVILUDES and CNOM."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 43

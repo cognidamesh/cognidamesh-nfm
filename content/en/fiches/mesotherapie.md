@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Heterogeneous trials suggest possible pain relief. Serious infections have been reported. France prohibits several methods of destroying fat cells for cosmetic purposes."
 claimReviewed: "For musculoskeletal pain, mesotherapy provides greater relief than systemic medication."
 evidenceReason: "Comparisons for muscle and joint pain vary substantially between trials."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 7
@@ -61,7 +61,7 @@ Repeated skin punctures carry concrete direct hazards:
 
 - **Mycobacterial infections.** Carbonne and colleagues (2009, `PMID 19386853`) traced a French outbreak of *M. chelonae* infection to an injector rinsed with tap water. In the series by Regnier and colleagues (2009, `PMID 19814609`), all 16 infected patients underwent surgical drainage and 14 received antibiotics for an average of 14 weeks. Estimated mean healing time was 6.2 months. Singsing and colleagues (2022, `PMID 39916988`) reviewed 30 reports covering 423 infected people. Without the total number of exposed people or sessions, risk per patient or injection cannot be estimated. The case counts should not be added together.
 - **Skin necrosis, bruising, and allergic reactions:** Lipolytic solutions and unapproved mixtures have caused tissue ulceration, panniculitis, granulomatous or allergic reactions, and permanent scarring, prompting the 2011 French ban. A review of complications published between 1992 and 2018 (**Plachouri & Georgiou, 2019, `PMID 31444843`**) confirms persistent local and infectious adverse events driven by unstandardized protocols.
-- **Unlicensed practice:** Micro-injections performed in beauty salons or by non-physicians constitute illegal medical practice lacking sterile oversight and anaphylaxis management.
+- **Unlicensed practice:** In France, micro-injections performed in beauty salons or by unauthorized practitioners may constitute illegal medical practice, without sterile oversight or anaphylaxis management.
 - **Loss of opportunity:** Relying on mesotherapy for tinnitus, recurring ENT infections, or uninvestigated chronic pain can delay specialist diagnostic workups.
 
 Warning signs to watch for:

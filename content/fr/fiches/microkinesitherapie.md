@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Un petit essai randomisé a rapporté une amélioration à court terme dans le syndrome de l’intestin irritable. Il ne suffit pas à établir l’efficacité de la méthode. La fiabilité de la micropalpation reste à démontrer."
 claimReviewed: "La microkinésithérapie procure un soulagement spécifique et durable des symptômes du syndrome de l’intestin irritable."
 evidenceReason: "Un petit essai sur l’intestin irritable ne suffit pas à démontrer un bénéfice durable."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "6 min"
 author: "Cognidamesh-NFM"
 order: 6
@@ -21,15 +21,15 @@ Selon la méthodologie [Cognidamesh-NFM](/fr/methodologie/), la microkinésithé
 
 | Indication ou allégation | Niveau de preuve | Synthèse clinique |
 |---|---|---|
-| Syndrome de l’intestin irritable | Absence de preuve d’efficacité spécifique établie | Un petit essai rapporte un signal favorable à court terme après la première séance. Sa durée et son effectif limitent la portée de cette observation. |
-| Douleurs cervicales après traumatisme | Absence de preuve d’efficacité spécifique établie | L’évolution avant et après intervention dans chaque groupe ne suffit pas à démontrer une différence entre traitements. |
+| Syndrome de l’intestin irritable | Absence de preuve d’efficacité spécifique | Un petit essai rapporte un signal favorable à court terme après la première séance. Sa durée et son effectif limitent la portée de cette observation. |
+| Douleurs cervicales après traumatisme | Absence de preuve d’efficacité spécifique | L’évolution avant et après intervention dans chaque groupe ne suffit pas à démontrer une différence entre traitements. |
 | Micropalpation des traumatismes émotionnels et maladies organiques | Absence de preuve d’efficacité spécifique | La fiabilité diagnostique de ce procédé n’est pas établie. |
 
-Le bilan des connaissances s'établit ainsi :
+Le bilan des connaissances se répartit selon trois statuts épistémiques :
 
-- **Résultats observés.** Un petit essai randomisé a rapporté une amélioration à court terme. Il ne suffit pas à établir l’efficacité de la méthode. Le Conseil national de l’Ordre des masseurs-kinésithérapeutes (CNOMK, avis 2020-01) la juge illusoire et non éprouvée.
-- **Interprétation.** Le contact léger, les attentes et le calme de la consultation peuvent contribuer à la détente ressentie.
-- **Question distincte.** À l’aveugle, deux praticiens repèrent-ils les mêmes zones anormales ? Les essais de soulagement des symptômes ne mesurent pas cet accord diagnostique.
+- **Faits établis.** Un petit essai randomisé a rapporté une amélioration à court terme. Il ne suffit pas à établir l’efficacité de la méthode. Le Conseil national de l’Ordre des masseurs-kinésithérapeutes (CNOMK, avis 2020-01) la juge illusoire et non éprouvée.
+- **Inférences.** Le contact léger, les attentes et le calme de la consultation peuvent contribuer à la détente ressentie.
+- **Ce qui reste inconnu.** À l’aveugle, deux praticiens repèrent-ils les mêmes zones anormales ? Les essais de soulagement des symptômes ne mesurent pas cet accord diagnostique.
 
 > *Mention informative : cette fiche synthétise les données scientifiques et les avis ordinaux disponibles à titre purement informatif. Elle ne constitue ni un avis médical ni un diagnostic.*
 

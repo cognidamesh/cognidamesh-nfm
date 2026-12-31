@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Animal- and equine-assisted therapy show at best modest or uncertain symptomatic signals as supportive care, limited by high risk of bias. No evidence supports curative claims in autism or psychiatry, and dolphin-assisted therapy lacks scientific validation."
 claimReviewed: "Animal-assisted therapy, equine-assisted therapy, and dolphin-assisted therapy are proven curative treatments for autism (ASD), dementia, or psychiatric disorders."
 evidenceReason: "Studies of animal- and equine-assisted therapy mainly report modest or uncertain symptomatic signals (high risk of bias in 78.9% of trials for older-adult depression; unblinded assessments in ASD; effects similar to physical therapy alone in cerebral palsy). France's HAS (2026) concludes that evidence is insufficient for definitive recommendations in ASD. For dolphin-assisted therapy, critical reviews highlight major methodological flaws and high costs with no proven efficacy."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 113
@@ -23,7 +23,7 @@ A clear boundary separates structured recreational, social, or adapted motor act
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Animal- or equine-assisted therapy as relational, geriatric, or complementary motor support | Limited or conflicting evidence | Modest isolated signals (`Stergiou et al., 2025`; `Villarreal-Zegarra et al., 2024`), yet high risk of bias, effects similar to physical therapy alone in cerebral palsy, and insufficient data for definitive ASD recommendations (`HAS, 2026`). |
-| Animal-assisted therapy in dementia or schizophrenia | Limited or conflicting evidence | Official Cochrane summary `CD013243.pub2` (very low to moderate certainty, full publisher text restricted); inconclusive data in schizophrenia (`Hawkins et al., 2019`). |
+| Animal-assisted therapy in dementia or schizophrenia | Limited or conflicting evidence | Documentary context: official Cochrane summary `CD013243.pub2` (publisher status pending confirmation, very low to moderate certainty; does not determine the rating); inconclusive data in schizophrenia (`Hawkins et al., 2019`). |
 | Dolphin-assisted therapy ("healing ultrasound") and curative claims in ASD or psychiatry | Scientifically refuted or major hazard | Major methodological flaws (`Fiksdal et al., 2012`; `Marino & Lilienfeld, 2007`), zero plausible mechanism (`P0`), very high costs abroad, and animal-welfare concerns. |
 
 - **Biological and physical plausibility: `P2` (animal-assisted support and adapted riding); `P0` ("healing ultrasound" from dolphins).** Interacting with a live animal engages attention, social motivation, daily routines, and—on horseback—active postural control. By contrast, claims that dolphin echolocation sounds specifically heal the human brain lack any biophysical basis.
@@ -73,7 +73,7 @@ In adults aged `65` years and older, the systematic review and meta-analysis by 
 
 In schizophrenia and related disorders, the systematic review by **Hawkins et al. (2019)** (`PMID 31108372`) evaluated `7` randomized trials. High heterogeneity precluded meta-analysis: among `5` studies measuring symptoms, only `2` reported an isolated benefit, and `3` out of `3` studies found no significant effect on quality of life. The authors conclude that evidence is inconclusive.
 
-In dementia, the official summary of Cochrane review **`CD013243.pub2`** (**Lai et al., 2019**, `PMID 31763689`, *Cochrane Dementia and Cognitive Improvement Group*; full publisher text restricted and current publisher status pending confirmation) synthesizes `9` trials (`305` participants) rated at high risk of performance bias and unclear selection bias. Evidence certainty ranged from very low to moderate, showing a possible slight reduction in depressive symptoms (`MD −2.87`, 95% CI `−5.24` to `−0.50`, `2` studies, low certainty) and no clear difference in quality of life (`MD 0.45`, moderate certainty), agitation, or behavioral symptoms. The summary also highlights missing data on both human adverse events and animal welfare.
+In dementia, the official summary of Cochrane review **`CD013243.pub2`** (**Lai et al., 2019**, `PMID 31763689`, *Cochrane Dementia and Cognitive Improvement Group*; full publisher text restricted and current publisher status pending confirmation — cited strictly as documentary context, without determining the rating) synthesizes `9` trials (`305` participants) rated at high risk of performance bias and unclear selection bias. Evidence certainty ranged from very low to moderate, showing a possible slight reduction in depressive symptoms (`MD −2.87`, 95% CI `−5.24` to `−0.50`, `2` studies, low certainty) and no clear difference in quality of life (`MD 0.45`, 95% CI `−1.28` to `2.18`, moderate certainty), agitation, or behavioral symptoms. The summary also highlights missing data on both human adverse events and animal welfare.
 
 ### Dolphin-assisted therapy
 
@@ -101,6 +101,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** The current editorial status of `CD013243.pub2` remains to be confirmed with the publisher (full text not openly accessible). It is cited for documentary context only and does not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **HAS (France, February 2026).** [*TSA : interventions et parcours de vie du nourrisson, de l'enfant et de l'adolescent — argumentaire `reco463`*](https://www.has-sante.fr/upload/docs/application/pdf/2026-02/reco463_argumentaire_tsa_mel.pdf) (§ 6.2.5.1, animal-assisted interventions and equine therapy).
 - **HAS (France).** [*Comportements perturbateurs chez les personnes ayant des lésions cérébrales acquises avant l'âge de 2 ans : prévention et prise en charge*](https://www.has-sante.fr/jcms/c_1778390/fr/comportements-perturbateurs-chez-les-personnes-ayant-des-lesions-cerebrales-acquises-avant-l-age-de-2-ans-prevention-et-prise-en-charge).

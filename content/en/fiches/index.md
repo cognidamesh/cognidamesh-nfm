@@ -3,7 +3,7 @@ title: "Directory of evaluated practices"
 slug: "fiches"
 section: "fiches"
 summary: "Bilingual catalog of non-conventional healthcare practices graded against the Cognidamesh-NFM scientific evidence scale."
-updated: "2026-12-14"
+updated: "2026-12-31"
 readingTime: "2 min read"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -27,7 +27,7 @@ The rationale below each summary identifies the use or risk behind the rating. T
 The filters above sort the catalog by keyword, practice group (manual, physical, and needle practices; remedies, dilutions, and plants; mind-body, sensory, and marginal approaches), and overall evidence grade:
 
 - **Established evidence (targeted indications)**: efficacy above control demonstrated for strictly delimited conditions.
-- **Limited or conflicting evidence**: modest or inconsistent findings, often indistinguishable from contextual effects against sham interventions.
+- **Limited or conflicting evidence**: modest or inconsistent findings, often without clear demonstrated superiority over sham interventions, accounting for estimate precision and any effects of the comparator itself.
 - **No evidence of specific efficacy**: speculative mechanisms paired with absent or inconclusive clinical trials.
 - **Scientifically refuted or major hazard**: lack of efficacy established by converging reviews or documented exposure to serious harm.
 

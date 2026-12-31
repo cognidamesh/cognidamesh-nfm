@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Outside hospital indications validated by the FDA, UHMS, and ECHM (CO poisoning, decompression sickness, gas embolism, targeted radiation injuries), hyperbaric oxygen therapy—and commercial mild chambers (mHBOT)—are not validated for cancer, autism, or 'anti-aging.' Off-label uses carry barotrauma, fire, and major loss-of-chance risks."
 claimReviewed: "Commercial mild hyperbaric chambers (mHBOT) or off-label hyperbaric oxygen therapy treat cancer, autism spectrum disorder, Lyme disease, or cellular aging."
-evidenceReason: "Health authorities and professional societies (FDA, UHMS, ECHM) reject off-label claims. In autism, a Cochrane review (CD010922.pub2) finds no benefit and documents increased ear barotrauma (Peto OR 3.87 and 4.40). Major direct hazards (fire, barotrauma, oxygen toxicity) and loss of chance."
-updated: "2026-12-27"
+evidenceReason: "Health authorities and professional societies (FDA, UHMS, ECHM) reject off-label claims. In autism, available trials show no established benefit (Ghanizadeh 2012; documentary context Cochrane CD010922.pub2, low GRADE certainty, publisher verification pending, noting increased ear barotrauma: Peto OR 3.87 and 4.40). Major direct hazards (fire, barotrauma, oxygen toxicity) and loss of chance."
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 66
@@ -23,11 +23,11 @@ Conversely, **regulated medical hyperbaric oxygen therapy (`HBOT`)**, prescribed
 | Use or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Validated hospital indications (hard-sided `HBOT ≥ 2.0 ATA`, `> 99%` O₂: CO, decompression, gas embolism, gas gangrene, targeted radiation injury) | Established evidence (targeted indications) | Regulated medical care listed by UHMS and ECHM (Type 1/2, `PMID 28357821` + correction `PMID 28641327`). |
-| Autism spectrum disorder (ASD) | Scientifically refuted or major hazard | Cochrane review (`CD010922.pub2`, `PMID 27737490`): no proven clinical benefit (low certainty), increased ear barotrauma (`Peto OR 3.87`, `95% CI 1.53–9.82`). |
+| Autism spectrum disorder (ASD) | Scientifically refuted or major hazard | Not approved by FDA, UHMS, or ECHM; efficacy unestablished in randomized trials (`Ghanizadeh 2012`, `PMID 22577817`; documentary context: `CD010922.pub2`, `PMID 27737490`, low GRADE certainty, publisher verification pending, noting increased ear barotrauma: `Peto OR 3.87`, `95% CI 1.53–9.82`). |
 | Cancer, Lyme disease, "anti-aging," regeneration, or wellness in mild chambers (`mHBOT`) | Scientifically refuted or major hazard | Explicitly unapproved by the FDA; direct physical risks (fire, barotrauma, O₂ toxicity) and critical loss of chance. |
 
 - **Biological plausibility: dual.** Established (**P3**) for gas physics (Henry's law) and tissue oxygenation inside validated hospital chambers; null to speculative (**P0–P1**) for panacea claims attached to commercial mild chambers (`mHBOT`) or off-label uses.
-- **Overall risk profile: critical.** High direct physical risk (ear or lung barotrauma, pneumothorax, neurologic or ocular oxygen toxicity, fire in oxygen-enriched spaces), critical risk of loss of chance in oncology and pediatrics, high costs from repeated packages, and deliberate terminological blurring between hospital `HBOT` and consumer `mHBOT`.
+- **Overall risk profile: critical.** High direct physical risk (ear or lung barotrauma, pneumothorax, neurologic or ocular oxygen toxicity, fire in oxygen-enriched spaces), critical risk of loss of chance in oncology and pediatrics, high costs from repeated packages, and frequent terminological blurring between hospital `HBOT` and consumer `mHBOT`.
 
 > **For information only:** this sheet does not provide medical advice or a diagnosis. Never use a commercial hyperbaric chamber instead of cancer, neurologic, or pediatric care, and always verify both the medical indication and facility accreditation. See the [Cognidamesh-NFM methodology](/en/methodologie/).
 
@@ -61,13 +61,13 @@ Regarding **cancer**, Lyme disease, or "rejuvenation," neither FDA approvals nor
 
 ### Epistemic bearings
 
-- **Established facts:** hospital `HBOT` (`≥ 2.0 ATA`, pure O₂) has defined indications validated by the FDA, UHMS, and ECHM (`PMID 28357821`, erratum `PMID 28641327`); the FDA explicitly warns against unapproved claims (cancer, autism, Alzheimer's, Lyme); in autism, Cochrane review `CD010922.pub2` (`PMID 27737490`) finds no benefit and documents more minor ear barotrauma events.
+- **Established facts:** hospital `HBOT` (`≥ 2.0 ATA`, pure O₂) has defined indications validated by the FDA, UHMS, and ECHM (`PMID 28357821`, erratum `PMID 28641327`); the FDA explicitly warns against unapproved claims (cancer, autism, Alzheimer's, Lyme); in autism, available trials do not establish efficacy (`Ghanizadeh 2012`, `PMID 22577817`; documentary context: `CD010922.pub2`, `PMID 27737490`, low GRADE certainty, publisher verification pending, finds no benefit and documents more minor ear barotrauma events).
 - **Inferences:** consumer demand for `mHBOT` chambers borrows prestige from hospital hyperbaric medicine and benefits from [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) tied to an expensive, immersive setting.
 - **What remains unknown:** the exact incidence of serious adverse events (barotrauma, delayed care, fires) in private commercial or home-use chambers outside systematic hospital reporting.
 
 ## Documented risks, loss of chance, and vigilance
 
-1. **Direct physical hazards and fire risk:** elevated pressure and oxygen-enriched atmospheres carry risks of ear or sinus barotrauma (frequent, confirmed in autism by `CD010922.pub2`), pulmonary barotrauma with pneumothorax, transient visual changes (reversible myopia), neurologic oxygen toxicity (seizures), and severe **fire or explosion** risk if electrical and pressurized-safety codes are violated (FDA warnings).
+1. **Direct physical hazards and fire risk:** elevated pressure and oxygen-enriched atmospheres carry risks of ear or sinus barotrauma (frequent, FDA/UHMS warnings; also reported in autism in `CD010922.pub2` as documentary context), pulmonary barotrauma with pneumothorax, transient visual changes (reversible myopia), neurologic oxygen toxicity (seizures), and severe **fire or explosion** risk if electrical and pressurized-safety codes are violated (FDA warnings).
 2. **Critical loss of chance:** purchasing repeated private-chamber sessions to "oxygenate a tumor," "treat autism," or "cure chronic Lyme" risks delaying or replacing proven oncology, infectious-disease, or educational interventions.
 3. **High financial cost:** multi-session commercial packages or home chamber purchases frequently cost thousands to tens of thousands of euros without demonstrated benefit outside approved indications.
 
@@ -81,7 +81,7 @@ Red flags:
 
 ### Evidence reviews, studies and official documents
 
-**Cochrane reviews (CDSR).** Review `CD010922.pub2` (2016) was produced by an independent clinical group (*Cochrane Developmental, Psychosocial and Learning Problems Group*); confirmation of its current editorial status with the publisher remains pending, and it is cited alongside official FDA, UHMS, and ECHM positions. [Review criteria](/en/methodologie/).
+**Cochrane reviews (CDSR).** Review `CD010922.pub2` (2016) was produced by an independent clinical group (*Cochrane Developmental, Psychosocial and Learning Problems Group*); confirmation of its current editorial status and detailed funding disclosures with the publisher remains pending. It is cited for documentary context only and does not on its own establish the rating or safety warnings, which rest on official FDA, UHMS, and ECHM positions. [Review criteria](/en/methodologie/).
 
 - **FDA (U.S. Food and Drug Administration).** [*Hyperbaric Oxygen Therapy: Get the Facts*](https://www.fda.gov/consumers/consumer-updates/hyperbaric-oxygen-therapy-get-facts) (primary source on cleared uses and warnings against unapproved claims).
 - **UHMS (Undersea and Hyperbaric Medical Society).** [*HBO Indications (scientific definition and supported indications)*](https://uhms.org/resources/featured-resources/hbo-indications.html) · [*FDA recommends UHMS-accredited hyperbaric facilities for treatment of specific illnesses*](https://uhms.org/resources/news-announcements/1104-fda-recommends-uhms-accredited-hyperbaric-facilities-for-treatment-of-specific-illnesses.html).

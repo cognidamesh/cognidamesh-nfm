@@ -3,7 +3,7 @@ title: "Répertoire des pratiques évaluées"
 slug: "fiches"
 section: "fiches"
 summary: "Catalogue bilingue des pratiques de soin non conventionnelles évaluées selon l'échelle de preuves Cognidamesh-NFM."
-updated: "2026-12-14"
+updated: "2026-12-31"
 readingTime: "2 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -27,7 +27,7 @@ Le motif indiqué sous chaque résumé précise l’usage ou le risque qui a gui
 Les filtres ci-dessus permettent de trier le catalogue par mot-clé, par grande famille de pratiques (pratiques manuelles et aiguilles ; remèdes, dilutions et plantes ; approches psychocorporelles et sensorielles) et par niveau de preuve global :
 
 - **Preuves établies (indications ciblées)** : efficacité supérieure au contrôle dans des indications précises et bornées.
-- **Preuves limitées ou contradictoires** : résultats modestes ou hétérogènes, souvent indiscernables des effets contextuels face à une procédure simulée.
+- **Preuves limitées ou contradictoires** : résultats modestes ou hétérogènes, souvent sans supériorité nette démontrée face à une procédure simulée (*sham*), en tenant compte de la précision des estimations et des effets propres possibles du témoin.
 - **Absence de preuve d'efficacité spécifique** : mécanismes spéculatifs et données cliniques inexistantes ou non concluantes.
 - **Réfuté scientifiquement ou risque majeur** : inefficacité démontrée par des expertises convergentes ou exposition à des dangers graves.
 

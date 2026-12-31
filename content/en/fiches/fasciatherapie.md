@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "The Danis Bois Method lacks evidence of a specific benefit for pain. HAS finds insufficient evidence in fibromyalgia. Even light touch can hurt people with allodynia."
 claimReviewed: "Danis Bois fasciatherapy relieves fibromyalgia pain through a specific effect of its touch technique."
 evidenceReason: "Studies of other techniques for fibromyalgia cannot validate the Danis Bois method."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 29
@@ -84,7 +84,7 @@ Slow touch, attention and expectations may contribute to relaxation. The selecte
 
 - **Established facts.** CNOMK does not recognize this qualification. HAS cannot conclude that fasciatherapy is effective for fibromyalgia. Modeling by Chaudhry and colleagues (2008) indicates that gentle touch cannot generate the force required to permanently deform dense fascia.
 - **Interpretation.** Factors shared with massage and rest may contribute to subjective improvements.
-- **What remains unknown:** what an independent double-blind RCT comparing MDB fasciatherapy against sham touch on validated endpoints would show, and the exact wording of the French Nursing Council's December 2023 sheet (since removed online).
+- **What remains unknown:** what an independent randomized controlled trial comparing MDB fasciatherapy against credible sham touch, with blinded participants and outcome assessors (practitioner blinding remaining generally infeasible), would show on validated clinical endpoints, as well as the exact wording of the French Nursing Council's late-2023 sheet (since removed online).
 
 ## Documented risks, loss of chance, and vigilance
 

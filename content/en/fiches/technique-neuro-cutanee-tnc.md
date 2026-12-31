@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "The Neuro-Cutaneous Technique (NCT / TNC) uses light touch on purported 'neuro-cutaneous points' claimed to release joint, muscle, or visceral blockages. No clinical trial of this manual therapy is indexed in PubMed as of 27 December 2026, and its claimed mechanism remains speculative."
 claimReviewed: "Superficial manual stimulation of neuro-cutaneous points can diagnose and release primary neuro-tissue blockages causing diverse pains."
 evidenceReason: "A targeted PubMed search on 27 December 2026 returns zero clinical trials of the manual therapy NCT. The claimed reflex-point mechanism and diagnostic map lack independent validation or replication."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "6 min read"
 author: "Cognidamesh-NFM"
 order: 70
@@ -46,13 +46,13 @@ Sensory physiology shows that light touch activates cutaneous afferent fibers an
 
 NCT is not a regulated healthcare profession and does not currently appear by name in the 2026 *Table of Reported Illusory Techniques* issued by France's **National Council of the Order of Physiotherapists (CNOMK)**.
 
-Strictly **for comparative legal context and without conflating the two methods**, it is helpful to note the separate **Niromathé method**, another manual approach claiming reflex cutaneous stimulation that **is** listed in the CNOMK 2026 table (FR edition of 11 September 2026, p. 16/37; EN edition of 29 September 2026, p. 35/36). That *Niromathé* entry cites **French Conseil d'État decision no. 492235 of 14 November 2025**. In that disciplinary case—which concerned Niromathé, not NCT—the Conseil d'État held that the national disciplinary chamber committed an error of law by ruling out "illusory procedure" merely because the method was absent from the CNOMK table and used only in a complementary role. The ruling underscores a general principle: **absence from a professional table does not constitute scientific validation**.
+Strictly **for comparative legal context and without conflating the two methods**, it is helpful to note the separate **Niromathé method**, another manual approach claiming reflex cutaneous stimulation that **is** listed in the CNOMK 2026 table (FR edition of 11 September 2026, p. 16/37; EN edition of 29 September 2026, p. 35/36). That *Niromathé* entry cites **French Conseil d'État decision no. 492235 of 14 November 2025**. In that disciplinary case—which concerned Niromathé, not NCT—the Conseil d'État held that the national disciplinary chamber committed an error of law by ruling out "illusory procedure" merely because the method was absent from the CNOMK table and used only in a complementary role. The ruling underscores a general principle: **absence from a professional table constitutes neither scientific validation nor implicit authorization**.
 
 ## State of clinical evidence
 
 **Dated negative PubMed search (27 December 2026).** A targeted **PubMed** query (`"Technique Neuro-Cutanee"[Title/Abstract] OR "neuro-cutaneous technique"[Title/Abstract] OR "technique neurocutanee"[Title/Abstract]`) returns **`0` results**. A broader search (`"Technique Neuro-Cutanee" OR "neuro-cutaneous technique"`) returns `15` unrelated surgical or dermatological homonyms and **`0` clinical trials** of the manual therapy NCT.
 
-These search limits are standard: unindexed school notes, unpublished theses, or papers using different wording are not captured. Without randomized trials comparing NCT against sham touch or diagnostic-reliability studies, no specific efficacy beyond [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) can be established.
+These search limits are standard: unindexed school notes, unpublished theses, or papers using different wording are not captured. Without randomized trials comparing NCT against sham touch or diagnostic-reliability studies, no specific efficacy beyond the [overall placebo response and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) can be established.
 
 ### Epistemic bearings
 

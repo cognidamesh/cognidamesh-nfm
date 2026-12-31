@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Group sessions of simulated laughter or laughter yoga may offer short-term relaxation and low-cost social support, but existing studies remain low quality with high risk of bias. Quantified claims attributed to the commercial ALOL© device lack any published study or registered trial."
 claimReviewed: "Gelotherapy, laughter yoga, or commercial \"therapeutic laughter\" devices (such as ALOL©) effectively treat pain, clinical depression, or severe stress with quantified reduction rates."
 evidenceReason: "The reference meta-analysis (van der Wal and Kok, 2019) reports modest to moderate effects on depression scores but notes low overall study quality and substantial risk of bias across all included trials. No clinical trial or peer-reviewed publication supports the quantified claims for the ALOL© device."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 73

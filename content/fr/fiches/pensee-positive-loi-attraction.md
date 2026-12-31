@@ -6,8 +6,8 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun mécanisme physique ne fonde la Loi de l'attraction et les revues cliniques ne montrent aucun effet des attitudes positives sur la survie ou la récidive du cancer. Ces discours exposent à la culpabilisation des malades, au retard de soin et à des pertes financières."
 claimReviewed: "La pensée positive, la Loi de l'attraction (« manifestation ») ou la méthode Coué permettent de guérir le cancer et des maladies graves ou de provoquer des résultats matériels par la seule force mentale."
-evidenceReason: "Aucun mécanisme physique ne fonde la Loi de l'attraction et les synthèses cliniques (Petticrew et coll. 2002, Coyne et coll. 2010, NCI, Cancer Research UK) ne montrent aucun effet des attitudes positives sur la survie ou la récidive cancéreuse ; ces injonctions exposent à la culpabilisation des malades, au retard de soin et à des risques financiers."
-updated: "2026-12-29"
+evidenceReason: "Aucun mécanisme physique ne fonde la Loi de l'attraction et les synthèses cliniques (Petticrew et coll. 2002, Coyne et coll. 2010, NCI) ne montrent aucun effet des attitudes positives sur la survie ou la récidive cancéreuse ; ces injonctions exposent à la culpabilisation des malades, au retard de soin et à des risques financiers."
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 91
@@ -24,7 +24,7 @@ La revue systématique de référence de **Petticrew, Bell et Hunter (2002)** (*
 |---|---|---|
 | Loi de l'attraction / « manifestation » (guérison, santé, richesse) | Réfuté scientifiquement ou risque majeur | Aucune base physique (`P0`) ; associée à des attentes irréalistes et à des comportements financiers risqués (`PMID 37421301`). |
 | Pensée positive curative contre le cancer ou les maladies graves | Réfuté scientifiquement ou risque majeur | Absence de lien démontré avec la survie ou la récidive (`PMID 12424165`, `PMID 20186581`, NCI, CRUK) ; risque de culpabilisation des malades (MIVILUDES 2018). |
-| Méthode Coué (autosuggestion consciente répétée) | Absence d'effet curatif organique | Approche historique de confort subjectif limité (`P1`), sans preuve d'action directe sur l'évolution d'une pathologie physique. |
+| Méthode Coué (autosuggestion consciente répétée) | Absence de preuve d'efficacité spécifique | Approche historique de confort subjectif limité (`P1`), sans preuve d'action directe sur l'évolution d'une pathologie physique. |
 
 - **Plausibilité biologique : nulle (`P0`) à très faible (`P1`).** La Loi de l'attraction relève de la pensée magique sans mécanisme causal compatible avec la physique (`P0`) ; la méthode Coué s'appuie sur la suggestibilité et l'orientation attentionnelle (`P1`), sans capacité à modifier une tumeur ou une infection.
 - **Profil de risque global : élevé à critique.** Risque direct de détresse morale et de culpabilisation (« vous avez attiré votre maladie »), risque critique de retard ou d'abandon de soins oncologiques ou psychiatriques validés, et risque financier élevé (stages de manifestation, décisions risquées).
@@ -49,7 +49,7 @@ Aucune loi physique ni aucun mécanisme neurobiologique ne permet à une pensée
 
 - **MIVILUDES (France, *Guide Santé : Santé et dérives sectaires*, mars 2018) :** le guide officiel met en garde contre les dérives des discours de pensée positive appliqués à la santé, en particulier lorsqu'ils conduisent à responsabiliser ou culpabiliser la personne malade de l'apparition ou de l'évolution de sa pathologie.
 - **National Cancer Institute (NCI / NIH, États-Unis — *Emotions and Cancer*) :** l'agence américaine rappelle explicitement qu'il n'existe pas de preuve convaincante reliant directement le fait de « rester positif » à l'évolution biologique du cancer ou à la survie.
-- **Cancer Research UK (Royaume-Uni — *Trying to stay positive*) :** l'institution insiste sur le fait que les émotions difficiles (colère, peur, tristesse) sont normales pendant la maladie et ne causent ni la survenue ni la récidive d'un cancer (voir aussi le dossier [Oncologie intégrative : soins de support validés versus pratiques à risque](/fr/dossiers/oncologie-integrative/)).
+- **Cancer Research UK (ressource d'information clinique grand public, Palier 2 — *Trying to stay positive*) :** l'organisme insiste sur le fait que les émotions difficiles (colère, peur, tristesse) sont normales pendant la maladie et ne causent ni la survenue ni la récidive d'un cancer (voir aussi le dossier [Oncologie intégrative : soins de support validés versus pratiques à risque](/fr/dossiers/oncologie-integrative/)).
 
 ## État des preuves cliniques
 
@@ -88,7 +88,6 @@ Signaux d'alerte :
 
 - **MIVILUDES (FR, mars 2018).** [*Guide Santé : Santé et dérives sectaires* (PDF officiel)](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/2025-04/guide_sante_mars_2018_web.pdf).
 - **National Cancer Institute (NCI / NIH, US).** [*Feelings and Cancer (Emotions and Cancer)*](https://www.cancer.gov/about-cancer/coping/feelings).
-- **Cancer Research UK (UK).** [*Trying to stay positive*](https://www.cancerresearchuk.org/about-cancer/coping/mental-health-cancer/how-cancer-make-you-feel/trying-to-stay-positive).
 - **Petticrew M, Bell R, Hunter D (2002).** *Influence of psychological coping on survival and recurrence in people with cancer: systematic review*. *BMJ* 325(7372):1066. PMID : `12424165`. DOI : [`10.1136/bmj.325.7372.1066`](https://doi.org/10.1136/bmj.325.7372.1066). `PMC131179`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/12424165/).
 - **Coyne JC, Tennen H, Ranchor AV (2010).** *Positive psychology in cancer care: a story line resistant to evidence*. *Ann Behav Med* 39(1):35-42. PMID : `20186581`. DOI : [`10.1007/s12160-010-9157-9`](https://doi.org/10.1007/s12160-010-9157-9). `PMC2858803`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/20186581/).
 - **Dixon LJ, Hornsey MJ, Hartley N (2025).** *"The Secret" to Success? The Psychology of Belief in Manifestation*. *Pers Soc Psychol Bull* 51(1):49-65. PMID : `37421301`. DOI : [`10.1177/01461672231181162`](https://doi.org/10.1177/01461672231181162). `PMC11616226`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/37421301/).
@@ -105,6 +104,7 @@ Signaux d'alerte :
 - **Skeptical Inquirer** · EN — [Secrets and Lies](https://skepticalinquirer.org/exclusive/secrets-and-lies/) (enquête critique sur *The Secret* et la loi de l'attraction).
 - **Cancer Research UK** · EN — [Johns Hopkins cancer update emails are a hoax](https://news.cancerresearchuk.org/2015/05/08/johns-hopkins-cancer-update-emails-are-a-hoax/) (vérification de rumeurs virales sur le cancer et les promesses miracles de prévention ou de guérison).
 - **McGill OSS** · EN — [ThetaHealing®: Money You'll Spend Never Existed](https://www.mcgill.ca/oss/article/pseudoscience/thetahealingr-money-youll-spend-never-existed) (article critique sur ThetaHealing®, exemple commercial de croyances de manifestation en santé).
+- **Cancer Research UK** · EN — [Trying to stay positive](https://www.cancerresearchuk.org/about-cancer/coping/mental-health-cancer/how-cancer-make-you-feel/trying-to-stay-positive) (page d'information clinique rappelant que les émotions négatives ne causent ni ne déclenchent de récidive de cancer).
 
 #### Contexte et témoignages
 

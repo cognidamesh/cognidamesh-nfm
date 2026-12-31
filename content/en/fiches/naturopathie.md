@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Lifestyle advice can help. Clinical evidence does not support alkaline regimens or vitalism. Forgoing effective treatment or following a highly restrictive diet can cause harm."
 claimReviewed: "Naturopathic alkaline regimens correct diet-induced “tissue acidosis” and prevent cancer."
 evidenceReason: "Alkaline regimens have no proven cancer prevention benefit. Restrictive diets can cause deficiencies."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 11
@@ -57,6 +57,8 @@ Naturopathy is not a single standardized intervention suited to one unified tria
 Trials of combined programs do not validate claims about “detoxification” or tissue acidification. Improvements may also reflect lifestyle changes, the natural course of symptoms or [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/). The proportion of practitioners who offer only general advice remains unknown.
 
 ## Documented risks, loss of chance, and vigilance
+
+Naturopathy combines risks across four clinical and social vigilance axes:
 
 1. **Direct clinical harm:** severe malnutrition, muscle wasting, cardiac arrhythmias, and electrolyte imbalances during prolonged fasts; involuntary weight loss worsening cancer prognosis (NACRe / INCa, 2017; Drexler et al., 2023); liver toxicity and drug interactions from multi-supplement stacks; metabolic disturbances or bowel injury from purges and colonic irrigation; irreversible infant deficiencies from restrictive diets or non-infant plant milks ([ANSES](https://www.anses.fr/fr/content/risques-lies-a-lalimentation-des-nourrissons-avec-des-boissons-autres-que-le-lait)), covered in our [Perinatal and Early Childhood dossier](/en/dossiers/perinatalite-petite-enfance/).
 2. **Critical loss of chance and pediatric under-vaccination:** stopping or delaying chemotherapy, insulin, or antihypertensive drugs, alongside frequent hostility toward vaccination and emergency care. In pediatrics, a U.S. insurance-claims study (Downey et al., 2010) observed significantly lower adherence to recommended childhood vaccination schedules among 1–2-year-olds seeing naturopaths and higher diagnoses of vaccine-preventable diseases among children aged 1–17.

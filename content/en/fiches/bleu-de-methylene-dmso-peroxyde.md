@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "While IV methylene blue (methemoglobinemia) and intravesical DMSO (interstitial cystitis) hold narrow approvals, no anticancer or biohacking use is validated. Off-label diversion carries severe risks of serotonin syndrome, hemolysis, caustic burns, and gas embolism."
 claimReviewed: "Off-label methylene blue, DMSO, and oral or intravenous hydrogen peroxide cure cancer, sustainably enhance cognition, or treat chronic diseases."
 evidenceReason: "While IV methylene blue (methemoglobinemia) and intravesical DMSO (interstitial cystitis) hold narrow approvals, no anticancer or biohacking use is validated; off-label diversion carries severe risks of serotonin syndrome, hemolysis, caustic burns, and gas embolism."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 88

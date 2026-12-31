@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune donnée clinique ne soutient les bienfaits santé de l'eau « dynamisée », « structurée » ou « informée ». En physique de la matière condensée, les liaisons hydrogène de l'eau liquide se réorganisent à l'échelle de la picoseconde, ce qui exclut toute mémoire structurale durable. Ces promesses doivent être distinguées de la filtration physico-chimique réelle."
 claimReviewed: "Des dispositifs à vortex, aimants ou céramiques « informées » modifient durablement la structure de l'eau pour prévenir ou traiter des maladies humaines."
 evidenceReason: "La spectroscopie ultrarapide montre que les liaisons hydrogène de l'eau liquide se réorganisent en environ 1 picoseconde, sans mémoire structurale durable. Aucun essai clinique randomisé humain probant n'a été retrouvé, et le droit européen interdit les allégations de prévention ou de guérison sur les denrées alimentaires."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 65
@@ -62,7 +62,7 @@ Les brochures commerciales compensent souvent cette absence d'essais cliniques e
 
 - **Faits établis :** dans l'eau liquide à température ambiante, les liaisons hydrogène se réorganisent sur l'échelle de la picoseconde (`1,2` ps selon `PMID 14500975` ; thermalisation en `~1` ps selon `PMID 34433948`) et la perturbation ionique ne s'étend pas au-delà de la première couche de solvatation (`PMID 12869755`) ; aucun ECR humain probant n'a été identifié au 27 décembre 2026 ; la filtration physique (charbon actif, osmose inverse) est un procédé technique distinct.
 - **Inférences :** les différences de goût parfois perçues par des utilisateurs proviennent d'une filtration chimique réelle (retrait du chlore), de la température ou d'un [effet contextuel](/fr/dossiers/placebo-nocebo-effets-contextuels/) lié au prix élevé de l'équipement.
-- **Ce qui reste inconnu :** le volume exact du marché européen des systèmes de « dynamisation » domestiques et le nombre de incidents microbiologiques domestiques attribuables à des cartouches filtrantes mal entretenues.
+- **Ce qui reste inconnu :** le volume exact du marché européen des systèmes de « dynamisation » domestiques et le nombre d'incidents microbiologiques domestiques attribuables à des cartouches filtrantes mal entretenues.
 
 ## Risques documentés, pertes de chance et vigilance
 
@@ -74,7 +74,7 @@ Signaux d'alerte :
 
 - invocation de la « mémoire de l'eau », d'« ondes scalaires », de « biofréquences » ou d'« eau hexagonale » ;
 - amalgame entre filtration de polluants chimiques et « restructuration énergétique » ;
-- démonstrations commerciales par photos de cristaux, témoignages ou tests non réalisés en double aveugle.
+- démonstrations commerciales par photos de cristaux, témoignages ou démonstrations non réalisées en aveugle.
 
 ## Sources et lectures complémentaires
 

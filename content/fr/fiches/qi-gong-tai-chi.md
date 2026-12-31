@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Pratiqué comme activité physique adaptée d'équilibre, le Tai-Chi réduit les chutes chez les personnes âgées à domicile sans surpasser d'autres exercices adaptés. Les allégations liées au Qi, au cancer ou au cœur restent faibles, biaisées ou infondées."
 claimReviewed: "Le Qi Gong et le Tai-Chi-Chuan agissent en rééquilibrant l'énergie vitale (Qi) et offrent une efficacité thérapeutique supérieure à une activité physique adaptée conventionnelle."
 evidenceReason: "Comme activité physique adaptée d'équilibre, le Tai-Chi réduit le risque de chutes chez les seniors (haute certitude sur le nombre de chuteurs), sans supériorité établie sur d'autres exercices adaptés ni validation du Qi ; les preuves sur le Qi Gong, la prévention cardiovasculaire ou le cancer restent faibles, biaisées ou absentes."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 50
@@ -25,7 +25,7 @@ La plausibilité biologique est hybride (**P2**) : les gains moteurs et proprioc
 | Prévention des chutes chez les personnes âgées à domicile (Tai-Chi comme APA) | Preuves établies (indications ciblées) | Programmes d'équilibre et de renforcement recommandés par HAS (2024), NICE (NG249) et OMS (2020) ; réduction du nombre de chuteurs (`RR = 0,80`, contexte documentaire `CD012424.pub2`), sans supériorité sur les exercices d'équilibre (`RaR = 0,76`) ou multi-composantes (`RaR = 0,66`). |
 | Équilibre et marche dans la maladie de Parkinson (en complément APA) | Preuves limitées ou contradictoires | Cité par la HAS (2022) et le NCCIH comme activité physique complémentaire d'équilibre ; niveau de preuve jugé faible dans la synthèse `PMID 31981834`. |
 | BPCO (marche) et polyarthrite rhumatoïde | Absence de preuve d'efficacité spécifique | BPCO (`CD009953.pub2`) : aucun avantage sur d'autres exercices ou la kinésithérapie respiratoire. Polyarthrite (`CD004849.pub2`) : certitude très faible, résultats incertains. |
-| Hypertension artérielle, prévention cardiovasculaire, cancer, maladie d'Alzheimer, « harmonisation du *Qi* » | Réfuté scientifiquement ou risque majeur | Qi Gong inférieur à l'exercice conventionnel sur la pression systolique (`PMID 25569652`) ; prévention cardiovasculaire non établie (`CD010390.pub2`, `CD010366.pub2`) ; cancer non démontré (`PMID 17653892`) ; alerte MIVILUDES. |
+| Hypertension artérielle, prévention cardiovasculaire, cancer, maladie d'Alzheimer, « harmonisation du *Qi* » | Réfuté scientifiquement ou risque majeur | Qi Gong inférieur à l'exercice conventionnel sur la pression systolique (`PMID 25569652`) ; prévention cardiovasculaire non établie (Académie de médecine 2013, OMS 2020 ; contexte documentaire hors palier probant `CD010390.pub2`, `CD010366.pub2`) ; cancer non démontré (`PMID 17653892`) ; alerte MIVILUDES. |
 
 > **Information purement documentaire :** cette fiche présente les synthèses systématiques et les recommandations publiques d'activité physique adaptée. Elle ne remplace ni un avis médical ni un programme prescrit par un professionnel de santé. Consultez la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
@@ -65,7 +65,7 @@ La littérature scientifique fait apparaître un contraste marqué entre le Tai-
 
 - **Faits établis :** comme exercice d'équilibre adapté, le Tai-Chi réduit le nombre de personnes âgées qui chutent à domicile (`CD012424.pub2`), sans surpasser d'autres exercices d'équilibre ; `13/14` revues antérieures sur le Tai-Chi ont une qualité AMSTAR 2 critiquement faible (`PMID 31981834`) ; le Qi Gong est inférieur à l'exercice conventionnel sur la pression systolique (`PMID 25569652`) et aucun contrôle placebo standardisé du Qi Gong n'a été publié (`PMID 33218521`).
 - **Inférences :** les améliorations observées chez les seniors ou en soins de support proviennent du travail moteur lent, du renforcement musculaire, de la respiration calme et de l'activité en groupe, sans aucune intervention du *Qi*.
-- **Ce qui reste inconnu :** la part exacte du biais de publication géographique dans les essais asiatiques de Qi Gong médical et l'efficacité comparative à long terme dans l'insuffisance cardiaque ou les suites d'AVC.
+- **Ce qui reste inconnu :** la part exacte des biais géographiques et de publication dans les essais publiés en Chine sur le Qi Gong médical et l'efficacité comparative à long terme dans l'insuffisance cardiaque ou les suites d'AVC.
 
 ## Risques documentés, pertes de chance et vigilance
 

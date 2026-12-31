@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Les études cliniques sur la Sowa Rigpa restent rares et très hétérogènes, sans preuve en oncologie. Surtout, la présence documentée de métaux lourds (mercure, arsenic, plomb) dans certaines préparations asiatiques et pilules minérales expose à un risque toxique élevé."
 claimReviewed: "La médecine traditionnelle tibétaine (Sowa Rigpa) traite efficacement les cancers ou les maladies graves grâce à des préparations polyherbales et minérales, y compris à base de mercure transformé (tsothel)."
 evidenceReason: "Les études cliniques disponibles en Occident restent rares et très hétérogènes (Reuter et coll. 2013 ; seuls trois cas rétrospectifs en oncologie). Concernant Padma 28 dans la claudication intermittente, une revue Cochrane de 2016 (qualité très faible, biais de publication) juge les preuves insuffisantes en routine. Surtout, l'analyse des préparations asiatiques traditionnelles (Martena et coll. 2010) documente des dépassements toxicologiques en mercure, arsenic ou plomb dans 20 % des échantillons, et l'étude animale sur Renqingchangjue (2020, tsothel à 54 % de HgS) relève une toxicité hépatique et rénale légère."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 108
@@ -53,7 +53,7 @@ Par **analogie réglementaire** avec les préparations traditionnelles asiatique
 
 ### Panorama clinique général et oncologie
 
-La revue systématique de **Reuter, Weißhuhn & Witt (2013)** (`PMID 23662117`) a recensé `40` études cliniques issues de `39` publications disponibles en Occident. Les auteurs soulignent le faible nombre d'essais et une forte **hétérogénéité** des plans d'étude, des pathologies, des formulations, des critères de jugement et des scores de qualité méthodologique ; l'absence de protocole enregistré, l'exclusion des publications russes, tibétaines et chinoises et un biais de **publication** possible limitent fortement la portée des résultats. Un aperçu systématique des essais randomisés publiés en Chine (**Luo et coll., 2015**, `DOI 10.1016/j.eujim.2015.05.001`) complète ce constat sans établir de validation clinique robuste en pratique internationale.
+La revue systématique de **Reuter, Weißhuhn & Witt (2013)** (`PMID 23662117`) a recensé `40` études cliniques issues de `39` publications disponibles en Occident. Les auteurs soulignent le faible nombre d'essais et une forte **hétérogénéité** des plans d'étude, des pathologies, des formulations, des critères de jugement et des scores de qualité méthodologique ; l'absence de protocole enregistré (niveau 1 : transparence et risque de biais interne), ainsi que l'exclusion des publications russes, tibétaines et chinoises et un biais de **publication** possible (niveau 2 : littérature publiée), limitent fortement la portée des résultats. Un aperçu systématique des essais randomisés publiés en Chine (**Luo et coll., 2015**, `DOI 10.1016/j.eujim.2015.05.001`) complète ce constat sans établir de validation clinique robuste en pratique internationale.
 
 En cancérologie, **Bauer-Wu et coll. (2014)** (`PMID 25209591`) ne rapportent qu'une synthèse générale accompagnée d'une revue de trois cas rétrospectifs sélectionnés : un tel niveau de preuve est totalement insuffisant pour attester une efficacité anticancéreuse.
 
@@ -77,7 +77,7 @@ Plus spécifiquement, l'étude préclinique de **Wang et coll. (2020)** (`PMID 3
 
 ## Risques documentés, pertes de chance et vigilance
 
-- **Toxicité directe (élevé) :** présence délibérée ou contamination par du mercure, de l'arsenic ou du plomb dans certaines pilules précieuses (*rinchen*) et préparations asiatiques importées, avec risques hépatiques, rénaux et neurologiques.
+- **Toxicité directe (élevé) :** présence traditionnelle ou contamination par du mercure, de l'arsenic ou du plomb dans certaines pilules précieuses (*rinchen*) et préparations asiatiques importées, avec risques hépatiques, rénaux et neurologiques.
 - **Retard de soin et perte de chance (élevé) :** recours à la *Sowa Rigpa* en lieu et place de traitements oncologiques, cardiovasculaires ou auto-immuns éprouvés.
 - **Coûts abusifs (modéré) :** consultations privées et importations coûteuses de remèdes polyherbaux non remboursés (hors médicaments spécifiquement encadrés en Suisse).
 - **Dérives sectaires (modéré) :** confusion commerciale parfois entretenue entre soin médical et offre néo-spirituelle ou bouddhiste (sans amalgame avec les traditions religieuses elles-mêmes).

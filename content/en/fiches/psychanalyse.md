@@ -64,7 +64,7 @@ Institutional reviews and systematic meta-analyses draw a sharp boundary between
 
 ### Contextual effects and evaluation gaps
 
-Even in trials of brief psychodynamic therapy, isolating the specific contribution of psychodynamic interpretation from non-specific alliance and supportive listening remains difficult. For classical multi-year analysis, longstanding refusal by many analytic institutions to run randomized trials leaves specific efficacy unproven.
+Even in trials of brief psychodynamic therapy, isolating the specific contribution of psychodynamic interpretation from non-specific alliance, [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/), and supportive listening remains difficult. For classical multi-year analysis, longstanding refusal by many analytic institutions to run randomized trials leaves specific efficacy unproven.
 
 ### Epistemic status
 

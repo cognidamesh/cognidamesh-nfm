@@ -73,8 +73,14 @@ export const DOSSIER_KEYWORDS = {
   ],
   'placebo-nocebo-effets-contextuels': [
     'SAMSON',
-    'effet Hawthorne',
-    'Hawthorne effect',
+    'effets de participation à la recherche',
+    'research participation effects',
+    'effet Hawthorne', // alias de recherche uniquement
+    'Hawthorne effect', // search alias only
+    'CONSORT-NPT',
+    'CoPPS',
+    'non-additivité',
+    'non-additivity',
     'sham',
     'open-label placebo',
     'placebo en ouvert',

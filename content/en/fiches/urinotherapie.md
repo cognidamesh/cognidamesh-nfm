@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No demonstrated therapeutic benefit. Eye complications and a case of severe metabolic imbalance have been reported. Their frequency is unknown."
 claimReviewed: "Drinking urine or applying it to a wound or eye treats disease."
 evidenceReason: "No established treatment benefit. Eye injuries and metabolic complications have been reported."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 26
@@ -61,7 +61,7 @@ Ogunshe et al. (2010) studied child and cattle urine samples used as traditional
 
 ### Contextual factors
 
-Perceived improvement reported by followers who simultaneously alter their diet, or who experience spontaneous recovery from mild self-limiting ailments, reflects natural disease resolution, placebo effects, and commitment to a demanding ritual.
+Perceived improvement reported by followers who simultaneously alter their diet, or who experience spontaneous recovery from mild self-limiting ailments, reflects the [overall placebo response](/en/dossiers/placebo-nocebo-effets-contextuels/) (natural course, regression to the mean, and co-interventions), contextual effects, and commitment to a demanding ritual.
 
 ### Epistemic status
 

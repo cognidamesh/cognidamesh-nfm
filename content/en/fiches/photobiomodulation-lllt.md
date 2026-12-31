@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Photobiomodulation has targeted clinical recommendations for preventing severe oral mucositis in oncology (stem cell transplant, head-and-neck radiotherapy) under strict dosimetric protocols. Commercial wellness or panacea claims (vitality, stress, unproven pain indications) lack robust clinical evidence."
 claimReviewed: "Photobiomodulation (LED or low-level laser therapy) relieves a wide range of conditions and boosts overall vitality regardless of dosimetry protocol or indication."
 evidenceReason: "Strong evidence is confined to preventing oral mucositis in 3 specific oncology settings (MASCC/ISOO 2019). Outside validated protocols, evidence is insufficient or conflicting, and consumer devices carry ocular, skin, and loss-of-chance risks."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 68
@@ -68,7 +68,7 @@ The paper highlights a major constraint: evidence strength varies widely across 
 
 ### Non-oncology and consumer devices
 
-Outside these supportive-care protocols, published studies on "wellness," chronic fatigue, stress, or cognitive enhancement generally suffer from small samples, heterogeneous wavelengths, and rarely rigorous sham controls. Without standardized dosing, no reproducible clinical benefit beyond [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) can be established.
+Outside these supportive-care protocols, published studies on "wellness," chronic fatigue, stress, or cognitive enhancement generally suffer from small samples, heterogeneous wavelengths, and rarely rigorous sham controls. Without standardized dosing and rigorous sham controls, no reproducible clinical benefit beyond the [overall placebo response and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/) can be established.
 
 ### Epistemic bearings
 
@@ -104,7 +104,7 @@ Red flags:
 - **Scott Gavura, Science-Based Medicine** · EN — [Red Flags For Red Light Therapy](https://sciencebasedmedicine.org/red-flags-for-red-light-therapy/) (2025-09-25; Examines viral social-media claims for red-light panels and masks marketed for fat loss and broad wellness without robust clinical support).
 - **Joe Schwarcz, McGill Office for Science and Society** · EN — [Shedding Light on Light Therapies](https://www.mcgill.ca/oss/article/medical-health-and-nutrition-pseudoscience-technology/shedding-light-light-therapies) (2025-11-19; Accessible overview distinguishing established medical light therapies from unproven commercial light-based wellness claims).
 
-Cross-cutting context on supportive care and contextual biases is available in the [Integrative Oncology dossier](/en/dossiers/oncologie-integrative/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
+Cross-cutting context on supportive care, contextual effects, and risks of bias is available in the [Integrative Oncology dossier](/en/dossiers/oncologie-integrative/), the [Placebo, nocebo, and contextual effects dossier](/en/dossiers/placebo-nocebo-effets-contextuels/), and the [Methodology page](/en/methodologie/).
 
 #### Background and personal accounts
 

@@ -6,7 +6,7 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les données du coaching santé encadré par des soignants sont de certitude faible à très faible et ne se transposent pas au coaching commercial non réglementé. Dépendance psychique, retards de soin et anomalies commerciales sont documentés."
 claimReviewed: "Le coaching bien-être ou coaching de vie non réglementé permet de traiter efficacement les troubles psychiques, le trauma, le burn-out ou la perte de poids."
-evidenceReason: "Les données du coaching santé encadré sont de certitude très faible à faible (et nulles en haute qualité pour la perte de poids) et ne se transposent pas au coaching commercial non réglementé ; des effets indésirables (dépendance) et des dérives majeures sont documentés (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
+evidenceReason: "Les données du coaching santé encadré sont de certitude très faible à faible — avec un effet non significatif dans les études de haute qualité pour la perte de poids — et ne se transposent pas au coaching commercial non réglementé ; des effets indésirables (dépendance) et des dérives majeures sont documentés (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
 updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, le **coaching bien-être et le coaching à prétention thérapeutique** (hors accompagnement clinique structuré par des professionnels de santé diplômés) relèvent du niveau **Absence de preuve d'efficacité spécifique**. L'étiquette « coach » n'est pas un titre réglementé en France ni en Belgique : elle recouvre aussi bien un accompagnement motivationnel légitime sur des objectifs professionnels ou d'hygiène de vie que des offres non encadrées prétendant traiter l'anxiété, le traumatisme, le burn-out ou la perte de poids.
 
-Dans les études cliniques, le *Health and Wellness Coaching* (HWC) délivré par des professionnels formés dans les maladies chroniques affiche une certitude **GRADE très faible à faible** (**Boehmer et coll., 2023**, `PMID 37738790`). Pour la perte de poids, l'effet global s'avère trivial et devient nul sur les études de haute qualité (**Sieczkowska et coll., 2021**, `PMID 33339042`). Surtout, même sous supervision psychothérapeutique, un coaching bref provoque un sentiment de dépendance chez `20 %` des participants souffrant d'un trouble mental (**Werk et Muschalla, 2024**, `PMID 38920794`). Sur le terrain réglementaire, la **DGCCRF** (2023), la **MIVILUDES** (2025) et le **CIAOSN** belge (2025) signalent des anomalies commerciales fréquentes et un risque élevé de dérive lorsque le coaching empiète sur le soin psychique.
+Dans les études cliniques, le *Health and Wellness Coaching* (HWC) délivré par des professionnels formés dans les maladies chroniques affiche une certitude **GRADE très faible à faible** (**Boehmer et coll., 2023**, `PMID 37738790`). Pour la perte de poids, l'effet global s'avère trivial et devient nul sur les études de haute qualité (**Sieczkowska et coll., 2021**, `PMID 33339042`). Surtout, même sous supervision psychothérapeutique, un coaching bref s'est accompagné d'un sentiment de dépendance rapporté par `20 %` des participants souffrant d'un trouble mental (**Werk et Muschalla, 2024**, `PMID 38920794`). Sur le terrain réglementaire, la **DGCCRF** (2023), la **MIVILUDES** (2025) et le **CIAOSN** belge (2025) signalent des anomalies commerciales fréquentes et un risque élevé de dérive lorsque le coaching empiète sur le soin psychique.
 
 | Modalité ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
@@ -66,7 +66,7 @@ Une recherche menée le 28 décembre 2026 sur Europe PMC n'a identifié aucune r
 
 ### Repères épistémiques
 
-- **Faits établis :** la certitude des preuves du coaching santé clinique reste faible à très faible (`PMID 37738790`) et nulle en haute qualité pour la perte de poids (`PMID 33339042`) ; des effets indésirables de dépendance surviennent même sous supervision (`PMID 38920794`) ; des anomalies commerciales et des signalements de dérives sont documentés par la DGCCRF (2023), la MIVILUDES (2025) et le CIAOSN (2025).
+- **Faits établis :** la certitude des preuves du coaching santé clinique reste faible à très faible (`PMID 37738790`) et aucun effet significatif ne persiste dans les études de haute qualité pour la perte de poids (`PMID 33339042`) ; des effets indésirables de dépendance surviennent même sous supervision (`PMID 38920794`) ; des anomalies commerciales et des signalements de dérives sont documentés par la DGCCRF (2023), la MIVILUDES (2025) et le CIAOSN (2025).
 - **Inférences :** l'absence de titre protégé et l'usage de termes empruntés à la psychologie facilitent la confusion entre accompagnement motivationnel et soin psychique réglementé.
 - **Ce qui reste inconnu :** la proportion exacte de prestations problématiques sur l'ensemble non ciblé du marché francophone du coaching, les contrôles administratifs ciblant prioritairement des acteurs déjà signalés.
 

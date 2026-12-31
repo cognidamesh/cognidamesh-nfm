@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Some forms of ear stimulation may reduce anxiety before surgery. Evidence does not establish Nogier’s map or a lasting benefit for smoking cessation."
 claimReviewed: "Selecting ear points according to Nogier’s map specifically relieves chronic pain."
 evidenceReason: "Pain relief specific to the choice of ear points remains unproven."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 2
@@ -31,7 +31,7 @@ The evidence base breaks down into three tiers:
 
 - **Observed results.** Inserm (2013) found no compelling evidence in addiction treatment. Later reviews distinguish substances, modes of stimulation and follow-up periods.
 - **Interpretation.** Sensory stimulation, expectations and blinding may influence symptoms. Each factor’s contribution remains difficult to isolate.
-- **What remains unknown:** Whether stimulating defined auricular coordinates produces any reproducible specific effect over neutral points in large, strictly double-blind multicenter trials.
+- **What remains unknown:** Whether stimulating defined auricular coordinates produces any reproducible specific effect over neutral points in large multicenter trials with credible sham controls and rigorous blinding of participants and outcome assessors (practitioner blinding remaining generally infeasible).
 
 > *Informational notice: this synthesis summarizes published clinical research and health-authority reviews for general information only. It is not medical advice or a diagnosis and should not replace care from a qualified health professional.*
 

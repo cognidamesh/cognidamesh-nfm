@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "The sole French randomized controlled trial on packing (Delion et al., 2018) found no difference between cold wet wraps and dry wraps (p = 0.55) and lacked a no-wrap arm. French (HAS 2012, 2018, 2026; 2016 circular) and Belgian (KCE 2014) authorities advise against or prohibit the practice."
 claimReviewed: "Packing therapy (wrapping children in cold wet sheets) is an effective therapeutic intervention for severe behaviours in autism spectrum disorder."
 evidenceReason: "The French trial by Delion et al. (2018) found no difference between wet and dry wraps (p = 0.55) and lacked a no-wrap control arm; French and Belgian health authorities (HAS 2012, 2018, and Feb 2026 'evidence of lack of effect'; KCE 2014; 2016 ministerial circular treating packing as endangerment) formally advise against or prohibit its use."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 62
@@ -39,7 +39,7 @@ Early proponents claimed the wrap provided psychic "containment" to repair an al
 
 ### Unfalsifiable theory and failed sensory hypothesis
 
-Metapsychological notions such as "skin-ego" or "fragmentation anxiety" correspond to no measurable neurobiological mechanism and conflict with contemporary neurodevelopmental science (**P0**). The secondary hypothesis of a specific cold-stimulus benefit on irritability or sensory regulation was contradicted by the promoters' own trial (`PMID 29958284`), which showed no difference between cold wet sheets and dry sheets.
+Metapsychological notions such as "skin-ego" or "fragmentation anxiety" correspond to no measurable neurobiological mechanism and conflict with contemporary neurodevelopmental science (**P0**). The secondary hypothesis of a specific cold-stimulus benefit on irritability or sensory regulation was not supported by the promoters' own feasibility trial (`PMID 29958284`, `n = 41` analyzed), which found no statistically significant difference between cold wet sheets and dry sheets (`p = 0.55`) in a small-sample study lacking a no-wrap control arm.
 
 ### Convergence of public health authorities (2010–2026)
 
@@ -61,7 +61,7 @@ The sole French randomized feasibility trial (**Delion et al., 2018, `PMID 29958
 ### Epistemic status
 
 - **Established facts:** HAS (February `2026`, p. `28`), KCE (`2014`, rec. `74`), and ministerial circular `2016/126` (`CPOM`) converge against packing; the sole French RCT (`PMID 29958284`) found no advantage of cold wet wraps over dry wraps (`p = 0.55`) and had no no-wrap arm.
-- **Inferences:** the combined `-10.90`-point drop across both arms in Delion et al. reflects concurrent multidisciplinary inpatient care, medications, staff attention, and regression to the mean rather than wrapping itself.
+- **Inferences:** without a no-wrap control arm, the combined `-10.90`-point drop across both arms in Delion et al. is plausibly explained by concurrent multidisciplinary inpatient care, medications, staff attention, natural course, and regression to the mean, without demonstrating any specific effect of wrapping.
 - **What remains unknown:** whether informal or renamed wrapping persists in occasional hospital units outside the medico-social `CPOM` remit, given the lack of a recent nationwide audit.
 
 ## Documented risks, loss of chance, and vigilance
@@ -74,7 +74,7 @@ The sole French randomized feasibility trial (**Delion et al., 2018, `PMID 29958
 Warning signs to watch for:
 
 - offers of "cold therapeutic body wraps" or "skin-ego" containment for self-injurious episodes;
-- citing the `2018` trial as proof of efficacy while omitting the null wet-vs-dry result (`p = 0.55`) and missing no-wrap arm;
+- citing the `2018` trial as proof of efficacy while omitting the lack of statistically significant wet-vs-dry difference (`p = 0.55`) and the missing no-wrap arm;
 - disregard for the `CPOM` medico-social ban or the February `2026` HAS guidelines.
 
 ## Sources and further reading

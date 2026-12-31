@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No established specific benefit for Fournil’s psycho-energetic method. Short-term relaxation and smell training after an infection address separate questions."
 claimReviewed: "Gilles Fournil’s method treats psychological trauma by using scents to act on chakras."
 evidenceReason: "Studies on smell recovery cannot establish a chakra-based treatment for psychological trauma."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 15
@@ -22,7 +22,7 @@ No controlled clinical trials validate the psycho-energetic model of olfactother
 | Common claim or indication | Evidence level | Factual summary |
 |---|---|---|
 | Gilles Fournil’s method for psychological trauma, depression and neurodevelopmental conditions | No evidence of specific efficacy | The sources reviewed do not validate claims of “releasing emotional memories” through scents. |
-| Relaxation and brief reduction of situational anxiety via scent inhalation (e.g., lavender) | Limited or conflicting evidence | Systematic reviews of general inhalation aromatherapy note modest short-term reductions in subjective anxiety, constrained by the impossibility of true double-blinding for odors. |
+| Relaxation and brief reduction of situational anxiety via scent inhalation (e.g., lavender) | Limited or conflicting evidence | Systematic reviews of general inhalation aromatherapy note modest short-term reductions in subjective anxiety, constrained by the practical difficulty of maintaining strict double-blinding for odors, calling for credible olfactory controls and blinded outcome assessment. |
 | Medical olfactory training after infection | Distinct from Fournil’s method | Following COVID-19, average effects on smell tests are small and individual trials differ. The aim is to recover sensory function. |
 
 - **Biological plausibility:** speculative to hybrid (anatomical links between the olfactory bulb and limbic structures explain why smells evoke memories, whereas energetic chakra mappings are purely esoteric).

@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Les séances collectives de rire simulé ou de yoga du rire peuvent apporter une détente transitoire et un soutien social à faible coût, mais les études restent de faible qualité et à fort risque de biais. Les allégations chiffrées attribuées au dispositif commercial ALOL© ne s'appuient sur aucune étude publiée ni essai enregistré."
 claimReviewed: "La gélothérapie, le yoga du rire ou les dispositifs commerciaux de « rire thérapeutique » (tel ALOL©) traitent efficacement la douleur, la dépression clinique ou le stress sévère avec des taux de réduction chiffrés."
 evidenceReason: "La méta-analyse de référence (van der Wal et Kok, 2019) signale des effets modestes à modérés sur des scores dépressifs mais avec une qualité méthodologique faible et un fort risque de biais dans toutes les études. Aucun essai clinique ni publication à comité de lecture ne soutient les allégations chiffrées du dispositif ALOL©."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 73
@@ -20,7 +20,7 @@ Dans le référentiel Cognidamesh-NFM, la gélothérapie et le yoga du rire en t
 
 > **Alerte spécifique sur les dispositifs commerciaux :** les allégations chiffrées attribuées au boîtier commercial **`ALOL©`** (*Arisus R&D*) relèvent du niveau **Absence de preuve d'efficacité spécifique**. Au **27 décembre 2026**, aucune étude publiée dans PubMed ni aucun essai enregistré dans ClinicalTrials.gov ne documente ce dispositif.
 
-La plausibilité biologique est **modérée (P2)** pour la pratique collective : le rire en groupe mobilise la respiration, la détente musculaire, la libération d'endorphines et le lien social, sans mécanisme curatif ciblé démontré sur les maladies chroniques ou le cancer. Le profil de risque global est **modéré**, faible pour l'activité de groupe encadrée mais plus marqué lorsqu'un appareil ou un stage est présenté comme « antidépresseur naturel » ou soutenu par des chiffres cliniques non publiés.
+La plausibilité biologique est **modérée (P2)** pour la pratique collective : le rire en groupe mobilise la respiration, la détente musculaire et le lien social, sans mécanisme curatif ciblé démontré sur les maladies chroniques ou le cancer. Le profil de risque global est **modéré**, faible pour l'activité de groupe encadrée mais plus marqué lorsqu'un appareil ou un stage est présenté comme « antidépresseur naturel » ou soutenu par des chiffres cliniques non publiés.
 
 | Pratique ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
@@ -100,7 +100,7 @@ Signaux d'alerte :
 
 *Ces lectures complémentaires apportent un éclairage pédagogique sans disposer du même niveau d'autorité probante que les autorités sanitaires et les synthèses cliniques. Elles ne déterminent pas le niveau de preuve.*
 
-- **Mark Crislip, Science-Based Medicine** · EN — [Risibility. The Superior Therapeutic Intervention?](https://sciencebasedmedicine.org/risibility-the-superior-therapeutic-intervention/) (2010-07-30 ; Critique sceptique des allégations médicales attribuées au rire thérapeutique et des biais méthodologiques courants des études de gélothérapie).
+- **Mark Crislip, Science-Based Medicine** · EN — [Risibility. The Superior Therapeutic Intervention?](https://sciencebasedmedicine.org/risibility-the-superior-therapeutic-intervention/) (2010-07-30 ; Critique sceptique des allégations médicales attribuées au rire thérapeutique et des limites méthodologiques courantes des études de gélothérapie).
 - **Steve Ellen, The Conversation** · EN — [The lowdown on laughter: from boosting immunity to releasing tension](https://theconversation.com/the-lowdown-on-laughter-from-boosting-immunity-to-releasing-tension-56568) (2016-03-22 ; Fait la part des choses entre détente subjective liée au rire et promesses thérapeutiques infondées (immunité, guérison du cancer)).
 
 #### Contexte et témoignages

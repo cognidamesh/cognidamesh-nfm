@@ -3,7 +3,7 @@ title: "Autisme (TSA) : accompagnements validés versus pratiques non fondées e
 slug: "autisme-tsa-pratiques-non-validees"
 section: "dossiers"
 summary: "Repères scientifiques et réglementaires sur les troubles du spectre de l'autisme : interventions validées, panorama des pratiques non prouvées ou dangereuses, intégrité bibliographique et grille de vérification."
-updated: "2026-12-28"
+updated: "2026-12-31"
 readingTime: "18 min"
 author: "Cognidamesh-NFM"
 order: 6
@@ -161,6 +161,8 @@ Avant de faire confiance à un article, un test en ligne, un programme ou un « 
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial actuel reste à confirmer auprès de l'éditeur. Elles sont citées à titre documentaire uniquement et ne déterminent ni le niveau de preuve ni les alertes de sécurité (la revue historique `CD003498` a par ailleurs été retirée en 2019 pour obsolescence). [Critères de vérification](/fr/methodologie/).
 
 - **Organisation mondiale de la santé (OMS).** [*CIM-11 — `6A02` Trouble du spectre de l'autisme* (version 2025-01)](https://icd.who.int/browse/2025-01/mms/fr#437815624) ; [*Principaux repères sur l'autisme* (17 septembre 2025)](https://www.who.int/fr/news-room/fact-sheets/detail/autism-spectrum-disorders).
 - **American Psychiatric Association (APA).** [*What Is Autism Spectrum Disorder?* (présentation publique DSM-5-TR, 2022)](https://www.psychiatry.org/patients-families/autism/what-is-autism-spectrum-disorder).

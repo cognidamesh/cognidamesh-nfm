@@ -4,10 +4,10 @@ slug: "equitherapie-mediation-animale-allegations"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "preuves-limitees-ou-contradictoires"
-summary: "La médiation animale et l'équithérapie montrent au mieux des signaux symptomatiques modestes ou incertains en soutien complémentaire, avec des biais méthodologiques élevés. Aucune preuve ne soutient de rôle curatif dans l'autisme ou la psychiatrie, et la delphinothérapie est dépourvue de validation scientifique."
+summary: "La médiation animale et l'équithérapie montrent au mieux des signaux symptomatiques modestes ou incertains en soutien complémentaire, avec un risque de biais élevé. Aucune preuve ne soutient de rôle curatif dans l'autisme ou la psychiatrie, et la delphinothérapie est dépourvue de validation scientifique."
 claimReviewed: "La médiation animale, l'équithérapie et la delphinothérapie constituent des traitements curatifs démontrés de l'autisme (TSA), de la démence ou des troubles psychiatriques."
 evidenceReason: "Les études sur la médiation animale et l'équithérapie montrent surtout des effets symptomatiques modestes ou incertains (risque élevé de biais dans 78,9 % des essais sur la dépression du sujet âgé ; évaluations non aveuglées dans le TSA ; effets similaires à la kinésithérapie seule dans la paralysie cérébrale). La HAS (2026) juge les données insuffisantes pour des recommandations définitives dans le TSA. Concernant la delphinothérapie, les revues critiques pointent des défauts méthodologiques majeurs et des coûts élevés sans preuve d'efficacité."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 113
@@ -23,7 +23,7 @@ Une distinction rigoureuse doit séparer l'accompagnement récréatif, social ou
 | Modalité ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Médiation animale / équithérapie en soutien relationnel, gériatrique ou moteur complémentaire | Preuves limitées ou contradictoires | Signaux ponctuels modestes (`Stergiou et coll., 2025` ; `Villarreal-Zegarra et coll., 2024`), mais risques de biais élevés, effets proches de la kinésithérapie seule dans la paralysie cérébrale et données insuffisantes pour des recommandations définitives dans le TSA (`HAS, 2026`). |
-| Médiation animale dans la démence ou la schizophrénie | Preuves limitées ou contradictoires | Résumé officiel Cochrane `CD013243.pub2` (certitude très faible à modérée, accès éditeur complet restreint) ; données non concluantes dans la schizophrénie (`Hawkins et coll., 2019`). |
+| Médiation animale dans la démence ou la schizophrénie | Preuves limitées ou contradictoires | Contexte documentaire : résumé officiel Cochrane `CD013243.pub2` (statut éditeur à confirmer, certitude très faible à modérée, ne fonde pas la note) ; données non concluantes dans la schizophrénie (`Hawkins et coll., 2019`). |
 | Delphinothérapie (« ultrasons guérisseurs ») et promesses curatives dans le TSA ou la psychiatrie | Réfuté scientifiquement ou risque majeur | Défauts méthodologiques majeurs documentés (`Fiksdal et coll., 2012` ; `Marino et Lilienfeld, 2007`), absence de mécanisme plausible (`P0`), coûts très élevés à l'étranger et préoccupations de bien-être animal. |
 
 - **Plausibilité biologique et physique : `P2` (médiation animale et équitation adaptée) ; `P0` (« ultrasons guérisseurs » des dauphins).** L'interaction avec un animal vivant mobilise l'attention, la motivation sociale, la régulation de routines quotidiennes et, à cheval, des ajustements posturaux actifs. En revanche, l'hypothèse d'une action thérapeutique spécifique des émissions d'écholocation des dauphins sur le cerveau humain n'a aucun fondement biophysique.
@@ -73,7 +73,7 @@ Chez les personnes âgées de `65` ans et plus, la revue systématique et méta-
 
 Dans la schizophrénie et les troubles apparentés, la revue systématique de **Hawkins et coll. (2019)** (`PMID 31108372`) porte sur `7` essais randomisés. En raison d'une forte hétérogénéité, aucune méta-analyse n'a pu être réalisée : sur `5` études mesurant les symptômes, seules `2` rapportent un bénéfice ponctuel, et `3` études sur `3` ne retrouvent aucun effet significatif sur la qualité de vie. Les auteurs concluent à des données non concluantes.
 
-Dans la démence, le résumé officiel de la revue Cochrane **`CD013243.pub2`** (**Lai et coll., 2019**, `PMID 31763689`, *Cochrane Dementia and Cognitive Improvement Group* ; texte intégral éditeur non disponible en libre accès et statut éditeur actuel à confirmer) synthétise `9` essais (`305` participants) jugés à haut risque de biais de performance et à risque de biais de sélection incertain. Il rapporte des données de certitude très faible à modérée, avec un possible léger effet sur la dépression (`MD −2,87`, IC à `95 %` : `−5,24` à `−0,50`, `2` études, faible certitude) et aucune différence claire sur la qualité de vie (`MD 0,45`, certitude modérée), l'agitation ou les troubles du comportement. Ce résumé officiel relève aussi l'absence de données sur les événements indésirables humains et sur le bien-être animal.
+Dans la démence, le résumé officiel de la revue Cochrane **`CD013243.pub2`** (**Lai et coll., 2019**, `PMID 31763689`, *Cochrane Dementia and Cognitive Improvement Group* ; texte intégral éditeur non disponible en libre accès et statut éditeur actuel à confirmer — citée à titre de contexte documentaire uniquement, sans fonder le classement) synthétise `9` essais (`305` participants) jugés à haut risque de biais de performance et à risque de biais de sélection incertain. Il rapporte des données de certitude très faible à modérée, avec un possible léger effet sur la dépression (`MD −2,87`, IC à `95 %` : `−5,24` à `−0,50`, `2` études, faible certitude) et aucune différence claire sur la qualité de vie (`MD 0,45`, IC à `95 %` : `−1,28` à `2,18`, certitude modérée), l'agitation ou les troubles du comportement. Ce résumé officiel relève aussi l'absence de données sur les événements indésirables humains et sur le bien-être animal.
 
 ### Delphinothérapie
 
@@ -101,6 +101,8 @@ Signaux d'alerte :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Le statut éditorial actuel de `CD013243.pub2` reste à confirmer auprès de l’éditeur (texte intégral non accessible en libre accès). Elle est citée à titre documentaire et ne détermine ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **HAS (France, février 2026).** [*TSA : interventions et parcours de vie du nourrisson, de l'enfant et de l'adolescent — argumentaire `reco463`*](https://www.has-sante.fr/upload/docs/application/pdf/2026-02/reco463_argumentaire_tsa_mel.pdf) (§ 6.2.5.1, médiation animale et équithérapie).
 - **HAS (France).** [*Comportements perturbateurs chez les personnes ayant des lésions cérébrales acquises avant l'âge de 2 ans : prévention et prise en charge*](https://www.has-sante.fr/jcms/c_1778390/fr/comportements-perturbateurs-chez-les-personnes-ayant-des-lesions-cerebrales-acquises-avant-l-age-de-2-ans-prevention-et-prise-en-charge).

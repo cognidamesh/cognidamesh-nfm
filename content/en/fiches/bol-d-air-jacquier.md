@@ -4,10 +4,10 @@ slug: "bol-d-air-jacquier"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "No double-blind, sham-controlled human randomized trial supports the Bol d'Air Jacquier device. Its claim of lasting 'cellular oxygenation' contradicts established physiology, two final French AFSSAPS rulings (2003 and 2012) banned related advertising, and the CNOMK lists it as an illusory technique (2026)."
+summary: "No human randomized trial against a credible sham device with blinded outcome assessment supports the Bol d'Air Jacquier device. Its claim of lasting 'cellular oxygenation' contradicts established physiology, two final French AFSSAPS rulings (2003 and 2012) banned related advertising, and the CNOMK lists it as an illusory technique (2026)."
 claimReviewed: "Inhaling peroxidized pinenes from the Bol d'Air Jacquier device durably improves cellular oxygenation and prevents or treats hypoxia, aging, or chronic diseases."
-evidenceReason: "No double-blind sham-controlled human randomized trial exists in indexed databases. The claimed mechanism contradicts oxygen-transport physiology, final AFSSAPS decisions banned advertising claims (27 June 2003 and 30 April 2012), and CNOMK (2026) classifies it as an illusory technique."
-updated: "2026-12-27"
+evidenceReason: "No human randomized trial against a credible sham device with blinded outcome assessment exists in indexed databases. The claimed mechanism contradicts oxygen-transport physiology, final AFSSAPS decisions banned advertising claims (27 June 2003 and 30 April 2012), and CNOMK (2026) classifies it as an illusory technique."
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 64
@@ -16,13 +16,13 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-Under the Cognidamesh-NFM framework, the **Bol d'Air Jacquier** falls under **Scientifically refuted or major hazard**. Marketed as a "biocatalytic oxygenation" device using peroxidized volatile compounds from pine resin (pinenes), it is not a standardized medical oxygen-delivery device. There are **no double-blind, sham-controlled human randomized controlled trials (RCTs)** in the major biomedical databases and trial registries checked on 27 December 2026.
+Under the Cognidamesh-NFM framework, the **Bol d'Air Jacquier** falls under **Scientifically refuted or major hazard**. Marketed as a "biocatalytic oxygenation" device using peroxidized volatile compounds from pine resin (pinenes), it is not a standardized medical oxygen-delivery device. There are **no human randomized controlled trials (RCTs) against a credible sham device with blinded outcome assessment** in the major biomedical databases and trial registries checked on 27 December 2026.
 
 In French regulatory history, advertising for *Bol d'air Jacquier* prompted a series of five AFSSAPS/ANSM rulings between 2003 and 2012—including the **final ruling of 27 June 2003** (`JORFTEXT000000245060`), which specifically prohibited advertising by **Holiste** (*Le Port, 71110 Artaix*), and the **final ruling of 30 April 2012** (`JORFTEXT000026174887`, `NOR : AFSM1200172S`), targeting a third-party distributor. In 2026, France's **National Council of Physiotherapists (CNOMK)** listed the device in its *Table of Reported Illusory Techniques* (pp. 29–30).
 
 | Common claim or indication | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Lasting improvement in "cellular oxygenation" or "vitality" | Scientifically refuted or major hazard | Contradicts established hemoglobin oxygen-transport physiology; 0 double-blind sham-controlled human RCTs found; listed as an illusory technique by CNOMK (2026). |
+| Lasting improvement in "cellular oxygenation" or "vitality" | Scientifically refuted or major hazard | Contradicts established hemoglobin oxygen-transport physiology; 0 human RCTs against a credible sham device found; listed as an illusory technique by CNOMK (2026). |
 | Prevention or treatment of hypoxia, chronic diseases, or cancer | Scientifically refuted or major hazard | No clinical evidence; advertising banned by final AFSSAPS rulings (2003 and 2012); high risk of delayed or substituted care. |
 | "Wellness," sports, or equine uses | No evidence of specific efficacy | No independent clinical validation despite high device pricing (over `€1,000` to nearly `€10,000` depending on the model). |
 
@@ -54,13 +54,13 @@ More recently, **CNOMK (2026)** listed *The "Bol d'air Jacquier" Method* in its 
 
 ## State of clinical evidence
 
-**Negative literature search on 27 December 2026.** Targeted queries across **PubMed** (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), **Crossref**, **ClinicalTrials.gov API v2** (`Bol d'Air Jacquier`, `Jacquier pinene`), **ICTRP**, **ISRCTN**, and **EU CTR** returned **`0` double-blind, sham-controlled human randomized controlled trials**. Like any targeted search, this query may miss unindexed internal reports, gray literature, or papers using different terminology.
+**Negative literature search on 27 December 2026.** Targeted queries across **PubMed** (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), **Crossref**, **ClinicalTrials.gov API v2** (`Bol d'Air Jacquier`, `Jacquier pinene`), **ICTRP**, **ISRCTN**, and **EU CTR** returned **`0` human randomized controlled trials against a credible sham device with blinded outcome assessment**. Because the distinctive pine odor makes strict double-blinding difficult to maintain, the realistic benchmark is a credible sham control with blinded outcome assessment (`CONSORT-NPT 2017`, `CoPPS 2023`). Like any targeted search, this query may miss unindexed internal reports, gray literature, or papers using different terminology.
 
 As noted by CNOMK when quoting the administrative reasoning, materials put forward by promoters mainly consist of *in vitro* assays, isolated case descriptions, technical brochures explaining the machine, or studies on conditions unrelated to the advertised claims. None of these establish a specific clinical benefit above a [contextual effect](/en/dossiers/placebo-nocebo-effets-contextuels/) or a few minutes of calm breathing at rest.
 
 ### Epistemic bearings
 
-- **Established facts:** no double-blind, sham-controlled human RCT was found in PubMed, Crossref, or the clinical trial registries checked on 27 December 2026; final AFSSAPS rulings of 27 June 2003 (naming Holiste) and 30 April 2012 (naming Institut Triskell de Diamant) banned unsubstantiated advertising claims; CNOMK (2026) classifies the method as an illusory technique.
+- **Established facts:** no human RCT against a credible sham device with blinded outcome assessment was found in PubMed, Crossref, or the clinical trial registries checked on 27 December 2026; final AFSSAPS rulings of 27 June 2003 (naming Holiste) and 30 April 2012 (naming Institut Triskell de Diamant) banned unsubstantiated advertising claims; CNOMK (2026) classifies the method as an illusory technique.
 - **Inferences:** subjective feelings of relaxation reported after a session can plausibly be attributed to quiet breathing for several minutes, the familiar pine scent, and positive user expectations.
 - **What remains unknown:** the exact incidence of airway irritation or asthma flares in sensitive users outside any dedicated surveillance registry.
 
@@ -84,7 +84,7 @@ Red flags:
 - **AFSSAPS (ANSM) — Final ruling of 30 April 2012** (`JORFTEXT000026174887`, `NOR : AFSM1200172S`, `JORF n°0162 du 13 juillet 2012, texte n° 7`) — [Légifrance ELI text](https://www.legifrance.gouv.fr/eli/decision/2012/4/30/AFSM1200172S/jo/texte) · [JORF record](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026174887) (targeting distributor *Institut Triskell de Diamant*).
 - **CNOMK (2026).** [*Table of Reported Illusory Techniques* — official CNOMK portal](https://www.ordremk.fr/je-suis-kinesitherapeute/techniques-illusoires/) (French edition of 11 September 2026, `tableau_techniques_illusoires_final-11-09-2026.pdf`, pp. 29–30/37; official English edition of 29 September 2026, `tableau_techniques_illusoires_final-290926_en_fin.pdf`, pp. 27–28/36).
 - **French Senate (2012–2013 ordinary session).** [*Information report No. 480 on the influence of sect-like movements in health* — Appendix V, p. 260 (in French)](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf).
-- **Negative literature searches (27 December 2026).** Sources queried: PubMed (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), Crossref, ClinicalTrials.gov v2 (`Bol d'Air Jacquier`, `Jacquier pinene`), ICTRP, ISRCTN, and EU CTR — `0` double-blind, sham-controlled human RCTs identified (subject to the limits of targeted queries excluding gray literature).
+- **Negative literature searches (27 December 2026).** Sources queried: PubMed (`"bol d'air jacquier"[Title/Abstract] OR ("jacquier"[Title/Abstract] AND "pinene"[Title/Abstract])`), Crossref, ClinicalTrials.gov v2 (`Bol d'Air Jacquier`, `Jacquier pinene`), ICTRP, ISRCTN, and EU CTR — `0` human RCTs against a credible sham device with blinded outcome assessment identified (subject to the limits of targeted queries excluding gray literature).
 
 ### Further reading and science communication
 

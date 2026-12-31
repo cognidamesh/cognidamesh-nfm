@@ -6,8 +6,8 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "No major guideline (WHO 2023, NICE NG116, Inserm, VA/DoD 2023) recommends Brainspotting or Somatic Experiencing as first-line PTSD treatments, unlike EMDR and trauma-focused CBT. Brainspotting lacks robust trials; Somatic Experiencing evidence remains sparse and contradictory against active comparators."
 claimReviewed: "Brainspotting and Somatic Experiencing® effectively treat post-traumatic stress disorder (PTSD) comparably to EMDR or trauma-focused CBT."
-evidenceReason: "No major guideline (WHO 2023, NICE NG116, Inserm, VA/DoD 2023) recommends Brainspotting or Somatic Experiencing as first-line PTSD treatments, unlike EMDR and trauma-focused CBT. Brainspotting lacks any systematic review or robust controlled trial in PTSD (a 2026 pilot trial in adolescent obesity, N = 20, was null). For Somatic Experiencing, a benefit versus waitlist (2017, N = 63) was not replicated against an active comparator (2020, N = 114), and no evidence exists for children aged 12 or under (2026)."
-updated: "2026-12-29"
+evidenceReason: "No major guideline (WHO 2023, NICE NG116, Inserm, VA/DoD 2023) recommends Brainspotting or Somatic Experiencing as first-line PTSD treatments, unlike EMDR and trauma-focused CBT. Brainspotting lacks any systematic review or robust controlled trial in PTSD (a 2026 pilot trial in adolescent obesity, N = 20, was inconclusive, with no statistically significant difference). For Somatic Experiencing, a benefit versus waitlist (2017, N = 63) was not replicated against an active comparator (2020, N = 114), and no evidence exists for children aged 12 or under (2026)."
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 115
@@ -22,7 +22,7 @@ A **strict distinction** must be drawn between these methods and [EMDR](/en/fich
 
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Brainspotting (PTSD, emotional regulation, obesity) | No evidence of specific efficacy | No systematic review or robust PTSD trial; off-topic 2026 pilot trial was null (`Azevedo et al., 2026`, `N = 20`). Midbrain "brainspot" hypothesis lacks empirical support (`P0`). |
+| Brainspotting (PTSD, emotional regulation, obesity) | No evidence of specific efficacy | No systematic review or robust PTSD trial; off-topic 2026 pilot trial was inconclusive, with no statistically significant difference (`Azevedo et al., 2026`, `N = 20`). Midbrain "brainspot" hypothesis lacks empirical support (`P0`). |
 | Somatic Experiencing® (adult PTSD / back pain) | Limited or conflicting evidence | Benefit versus waitlist (`Brom et al., 2017`, `N = 63`), but no significant difference versus an active physical-therapy comparator (`Andersen et al., 2020`, `N = 114`). |
 | Somatic Experiencing® (children ≤ 12 years) | No evidence of specific efficacy | Zero clinical data identified across `127` pediatric studies (`Alkærsig et al., 2026`). |
 | EMDR and trauma-focused CBT (distinct validated comparators) | Established evidence (targeted indications) | Recommended by WHO (2023), NICE (`NG116`), Inserm, HAS, and VA/DoD (2023) for PTSD. See [EMDR](/en/fiches/emdr/). |
@@ -80,11 +80,11 @@ Across `5,689` young children (≤ `12` years) exposed to trauma in `127` studie
 A PubMed search (`brainspotting[Title/Abstract]`, verified December `29`, `2026`) returns only `5` records in total, with **no systematic review**, **no meta-analysis**, and **no Cochrane `CDSR` review** dedicated to Brainspotting. The two open-access comparative studies are strictly exploratory:
 
 - **D'Antoni et al. (2022)** (`PMID 35162166`, `PMC8835026`) compared a single `40`-minute session of EMDR, Brainspotting, or body-scan meditation among `40` psychologists and physicians (non-patients): an unblinded, single-session, non-clinical study cannot establish PTSD efficacy.
-- **Azevedo et al. (2026)** (`PMID 43202976`, `PMC13869287`) conducted a single-center, unblinded pilot trial in `20` adolescents with obesity (`10` receiving `6` Brainspotting sessions plus standard care, `10` standard care alone). At `20` weeks, there was **no statistically significant** difference on any measure: BMI-for-age Z-score reduction (`90%` versus `60%`, `p = 0.121`; exact Fisher recalculation: `p = 0.3034`), waist circumference (`70%` versus `60%`, `p = 0.639`), arm circumference (`70%` versus `50%`, `p = 0.515`), or calf circumference (`50%` versus `40%`, `p = 0.653`). Off-topic for PTSD and very small, this pilot trial is null.
+- **Azevedo et al. (2026)** (`PMID 43202976`, `PMC13869287`) conducted a single-center, unblinded pilot trial in `20` adolescents with obesity (`10` receiving `6` Brainspotting sessions plus standard care, `10` standard care alone). At `20` weeks, there was **no statistically significant** difference on any measure: BMI-for-age Z-score reduction (`90%` versus `60%`, `p = 0.121`; exact Fisher recalculation: `p = 0.3034`), waist circumference (`70%` versus `60%`, `p = 0.639`), arm circumference (`70%` versus `50%`, `p = 0.515`), or calf circumference (`50%` versus `40%`, `p = 0.653`). Off-topic for PTSD and very small, this pilot trial is inconclusive, with no statistically significant difference.
 
 ### Epistemic bearings
 
-- **Established facts:** neither Brainspotting nor Somatic Experiencing® appears among first-line PTSD guidelines from WHO (2023), NICE (`NG116`), Inserm, or VA/DoD (2023); SE showed no added benefit over an active comparator in `Andersen et al. (2020)` and lacks clinical data in children ≤ `12` (`Alkærsig et al., 2026`); Brainspotting has no systematic review and a null `2026` pilot trial; `Payne et al. (2015)` carries an official publisher erratum (`PMID 25926804`).
+- **Established facts:** neither Brainspotting nor Somatic Experiencing® appears among first-line PTSD guidelines from WHO (2023), NICE (`NG116`), Inserm, or VA/DoD (2023); SE showed no statistically significant added benefit over an active comparator in `Andersen et al. (2020)` and lacks clinical data in children ≤ `12` (`Alkærsig et al., 2026`); Brainspotting has no systematic review and an inconclusive `2026` pilot trial (no statistically significant difference); `Payne et al. (2015)` carries an official publisher erratum (`PMID 25926804`).
 - **Inferences:** improvements reported by clients or seen against waitlist likely reflect safe therapeutic listening, attentional grounding, and implicit graded exposure rather than midbrain or energetic mechanisms.
 - **What remains unknown:** final outcomes of the `Ayudia et al. (2025)` protocol (`PMID 41428713`) are pending, and several paywalled papers or guideline synopses could not be examined in full text.
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No robust clinical benefit over placebo. Low-certainty findings on two outcomes offer no basis for replacing effective care or vaccination. Low dilutions may contain active substances."
 claimReviewed: "Homeopathic nosodes protect against measles and can replace vaccination."
 evidenceReason: "Replacing vaccination with nosodes leaves people without proven protection."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 10
@@ -57,10 +57,10 @@ Findings depend on the population, comparator and outcome measured.
 - **French National Academies of Medicine and Pharmacy (2019):** their [joint statement](https://www.academie-medecine.fr/lhomeopathie-en-france-position-de-lacademie-nationale-de-medecine-et-de-lacademie-nationale-de-pharmacie/) of 26 March 2019 opposed public funding for remedies lacking demonstrated efficacy.
 - **Australia.** In 2015, the NHMRC assessed 57 systematic reviews covering 176 controlled studies. The *Natural Therapies Review 2024*, published in 2025, found little or no benefit over placebo for most priority outcomes with available evidence. Two **low-certainty** signals favored homeopathy for reduced medication use in allergic rhinitis (1 trial, 108 people) and reduced severity of atopic dermatitis (3 trials, 172 people). In atopic dermatitis, quality of life showed little or no difference (2 trials, 106 people).
 - **EASAC (2017):** the [European Academies Science Advisory Council statement](https://easac.eu/fileadmin/PDF_s/reports_statements/EASAC_Homepathy_statement_web_final.pdf) judges homeopathy's proposed mechanisms scientifically implausible and urges member states to end public subsidies for unproven products.
-- **Meta-analyses and CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality, the apparent advantage vanishes into placebo noise. For background, the updated review of acute respiratory tract infections in children (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
-- **Reporting bias.** Gartlehner et al. (2022) found that nearly 38% of trials registered since 2002 remained unpublished. Of published randomized trials, 50% were unregistered. Finally, 25% of the primary outcomes compared differed from the registry. These percentages have different denominators and cannot be added. Reporting bias can inflate apparent benefits.
+- **Meta-analyses and CDSR review:** Shang et al. (*The Lancet*, 2005) matched 110 homeopathy trials against 110 conventional medicine trials and showed that when analysis is restricted to large trials of higher methodological quality (`8` trials), the pooled estimate becomes compatible with no specific effect beyond placebo (`OR 0.88`, 95% CI `0.65–1.19`, versus `OR 0.58`, 95% CI `0.39–0.85` across `6` matched conventional trials). For background, the updated review of acute respiratory tract infections in children (Hawke et al., 2022, `CD005974.pub6`, `PMID 36511520`) finds no consistent benefit of homeopathic products over placebo.
+- **Publication and selective reporting bias.** Gartlehner et al. (2022) report both literature-level non-publication (level 2: nearly 38% of trials registered since 2002 remained unpublished) and trial-level transparency gaps (level 1, pre-registration and selective outcome reporting: 50% of published randomized trials were unregistered, and 25% of compared primary outcomes differed from the registry). These percentages have different denominators and cannot be added. Together, these biases can inflate apparent benefits.
 
-These isolated findings do not establish a robust clinical effect. Improvement after a consultation may also reflect spontaneous recovery, regression to the mean or expectations, as explained in [Placebo, nocebo and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
+These isolated findings do not establish a robust clinical effect. Improvement after a consultation may also reflect spontaneous recovery, regression to the mean, expectations, research participation effects and co-interventions, as explained in [Placebo, nocebo and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
 
 ## Documented risks, loss of chance, and vigilance
 

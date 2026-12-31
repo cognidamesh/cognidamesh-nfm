@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique rigoureuse n'établit d'efficacité spécifique des bols chantants, des fréquences 432/528 Hz ou de la protéodie (0 essai clinique humain dans PubMed). Distincte de la musicothérapie clinique, la sonothérapie expose au risque de perte de chance si elle se substitue aux soins."
 claimReviewed: "La sonothérapie (bols tibétains, diapasons, fréquences 432 Hz et protéodie) exerce une action thérapeutique spécifique sur les maladies organiques, la douleur, les acouphènes ou les troubles psychiques."
 evidenceReason: "La seule revue systématique sur les bols chantants (4 études) refuse toute recommandation clinique, l'essai sur bol frappé ne montre aucun effet objectif face au silence, la protéodie ne compte aucun essai clinique humain dans PubMed (une seule étude expérimentale sur le pois, PMID 32995644) et les allégations vibratoires ou anticancéreuses sont dénuées de base physique."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 54
@@ -16,14 +16,14 @@ license: "CC-BY-SA-4.0"
 
 ## En bref et niveau de preuve Cognidamesh-NFM
 
-Dans le référentiel Cognidamesh-NFM, la sonothérapie prise globalement (bols tibétains ou de cristal, gongs, diapasons, bains sonores) relève du niveau **Absence de preuve d'efficacité spécifique**. La seule revue systématique consacrée aux bols chantants (**Stanhope et Weinstein, 2020, `PMID 32507429`**) ne recense que `4` études, dont `2` de faible niveau sans comparateur, et refuse de recommander cette pratique. Les essais contrôlés sur volontaires sains ne montrent pas de différence objective face au silence (`PMID 32479559`, biais commercial majeur) ou s'appuient sur un pilote limite accompagné d'un corrigendum (`PMID 31031095` ; `PMID 32113613`). En revanche, la **protéodie (Génodics)** — qui ne compte `0` essai clinique chez l'humain dans PubMed (une seule étude expérimentale sur des plantules de pois *Pisum sativum* co-signée par Genodics SAS, `PMID 32995644`) — ainsi que toute promesse curative en oncologie ou sur des maladies organiques relèvent du niveau **Réfuté scientifiquement ou risque majeur**.
+Dans le référentiel Cognidamesh-NFM, la sonothérapie prise globalement (bols tibétains ou de cristal, gongs, diapasons, bains sonores) relève du niveau **Absence de preuve d'efficacité spécifique**. La seule revue systématique consacrée aux bols chantants (**Stanhope et Weinstein, 2020, `PMID 32507429`**) ne recense que `4` études, dont `2` de faible niveau sans comparateur, et refuse de recommander cette pratique. Les essais contrôlés sur volontaires sains ne montrent pas de différence objective face au silence (`PMID 32479559`, conflit d'intérêts commercial majeur déclaré) ou s'appuient sur un pilote limite accompagné d'un corrigendum (`PMID 31031095` ; `PMID 32113613`). En revanche, la **protéodie (Génodics)** — qui ne compte `0` essai clinique chez l'humain dans PubMed (une seule étude expérimentale sur des plantules de pois *Pisum sativum* co-signée par Genodics SAS, `PMID 32995644`) — ainsi que toute promesse curative en oncologie ou sur des maladies organiques relèvent du niveau **Réfuté scientifiquement ou risque majeur**.
 
 La plausibilité biologique est hybride (**P2**) : le repos dans un lieu calme face à des sons lents procure une détente acoustique banale (**P3**), mais l'idée de « fréquences guérisseuses » (`432 Hz`, `528 Hz`), de rééquilibrage des « chakras » ou de pilotage des protéines par des « ondes d'échelle » contredit la physique et la biologie (**P0**). Le risque global est **modéré** en usage de détente récréative, et devient élevé en cas de substitution à des soins médicaux ou d'exposition sonore inadaptée chez des personnes souffrant d'acouphènes.
 
 | Pratique ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Bains sonores et bols chantants à visée de détente non médicale | Absence de preuve d'efficacité spécifique | Baisse subjective de tension dans des cohortes sans témoin (`PMID 27694559`, `PMID 35630011`), mais aucun effet objectif démontré face au silence (`PMID 32479559`). |
-| Musicothérapie clinique encadrée *(pratique soignante distincte de la sonothérapie)* | Preuves limitées ou contradictoires | Revues Cochrane CDSR sur la musicothérapie (contexte comparatif uniquement) : certitude modérée à court terme dans la dépression (`CD004517.pub3`), effet non durable dans la démence (`CD003477.pub5`), certitude faible à très faible en oncologie (`CD006911.pub4`). Non extrapolable aux fréquences `432/528 Hz` ou aux bols. |
+| Bains sonores et bols chantants à visée de détente non médicale | Absence de preuve d'efficacité spécifique | Baisse subjective de tension dans des cohortes sans témoin (`PMID 27694559`, `PMID 35630011`), mais aucune différence objective statistiquement significative face au silence (`PMID 32479559`). |
+| Musicothérapie clinique encadrée *(pratique soignante distincte de la sonothérapie)* | Hors périmètre de la pratique évaluée *(contexte comparatif)* | Revues Cochrane CDSR sur la musicothérapie (contexte comparatif uniquement) : certitude modérée à court terme dans la dépression (`CD004517.pub3`), effet non durable dans la démence (`CD003477.pub5`), certitude faible à très faible en oncologie (`CD006911.pub4`). Non extrapolable aux fréquences `432/528 Hz` ou aux bols. |
 | Fréquences curatives (`432 Hz`, `528 Hz`), diapasons « harmonisants », cancer, sclérose en plaques | Réfuté scientifiquement ou risque majeur | Aucun essai clinique probant ; allégations contraires à la physique acoustique ; erratum sur l'essai pilote `432 Hz` (`PMID 31031095` ; `PMID 32113613`). |
 | Protéodie / Génodics (acouphènes, maladies humaines, agriculture) | Réfuté scientifiquement ou risque majeur | `0` essai clinique chez l'humain dans PubMed/MEDLINE (1992–2026) ; une seule étude expérimentale sur le pois *Pisum sativum* co-signée Genodics SAS (`PMID 32995644`, 2020) ; absence de mécanisme biophysique plausible sur la synthèse protéique. |
 
@@ -61,9 +61,9 @@ Les essais portant sur les bols chantants, les diapasons ou l'accordage `432 Hz`
 
 ### Repères épistémiques
 
-- **Faits établis :** `4` études seulement existent sur les bols chantants et ne permettent aucune recommandation clinique (`PMID 32507429`) ; l'essai face au silence ne montre aucun effet objectif (`PMID 32479559`) ; l'essai `432 Hz` fait l'objet d'un erratum (`PMID 31031095` ; `PMID 32113613`) ; la protéodie totalise `0` essai clinique humain dans PubMed (une seule étude végétale co-signée par Genodics SAS, `PMID 32995644`).
+- **Faits établis :** `4` études seulement existent sur les bols chantants et ne permettent aucune recommandation clinique (`PMID 32507429`) ; l'essai face au silence ne montre aucune différence objective statistiquement significative (`PMID 32479559`) ; l'essai `432 Hz` fait l'objet d'un erratum (`PMID 31031095` ; `PMID 32113613`) ; la protéodie totalise `0` essai clinique humain dans PubMed (une seule étude végétale co-signée par Genodics SAS, `PMID 32995644`).
 - **Inférences :** le mieux-être décrit après un bain sonore relève du repos, de l'environnement calme et des attentes contextuelles.
-- **Ce qui reste inconnu :** l'existence d'un avantage quelconque d'un bain sonore face à une séance structurée de relaxation guidée ou d'écoute musicale ordinaire chez des patients symptomatiques.
+- **Ce qui reste inconnu :** l'existence d'un avantage quelconque d'un bain sonore face à une séance structurée de relaxation guidée ou d'écoute musicale ordinaire chez des patients symptomatiques dans des essais avec comparateur actif et évaluation en aveugle des critères.
 
 ## Risques documentés, pertes de chance et vigilance
 
@@ -85,7 +85,7 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
-**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l'éditeur. Elles sont citées ici uniquement en contexte comparatif sur la musicothérapie encadrée et ne valident ni la sonothérapie vibratoire ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l'éditeur. Elles sont citées ici uniquement en contexte comparatif sur la musicothérapie encadrée et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **MIVILUDES (Ministère de l'Intérieur).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (août 2025, p. 49).
 - **Sénat.** [*Rapport n° 480 — Influence des mouvements à caractère sectaire dans le domaine de la santé, Tome I*](https://www.senat.fr/rap/r12-480-1/r12-480-11.pdf) (3 avril 2013, p. 36).

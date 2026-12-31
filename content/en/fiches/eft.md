@@ -4,10 +4,10 @@ slug: "eft"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Dismantling trials and independent reanalyses refute specific efficacy for acupoint tapping, as observed gains stem from embedded CBT ingredients. Neither NICE nor VA/DoD guidelines recommend EFT for routine clinical care."
+summary: "Dismantling trials and independent reanalyses show no specific efficacy for acupoint tapping, as observed gains likely stem from embedded CBT ingredients. Neither NICE nor VA/DoD guidelines recommend EFT for routine clinical care."
 claimReviewed: "Tapping on acupoints in Emotional Freedom Techniques (EFT) is a validated specific therapeutic mechanism for PTSD, anxiety, and somatic conditions."
 evidenceReason: "Dismantling trials and independent reanalyses show no specific efficacy for acupoint tapping; NICE (NG116/6) and VA/DoD (2023) do not recommend EFT as routine care."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 46
@@ -16,11 +16,11 @@ license: "CC-BY-SA-4.0"
 
 ## At a glance and Cognidamesh-NFM evidence level
 
-In the Cognidamesh-NFM framework, Emotional Freedom Techniques (EFT, often grouped under "energy psychology") is rated **No evidence of specific efficacy**. Its defining premise—rebalancing a bodily "energy system" by tapping meridian points—lacks biological plausibility (**P0**) and is refuted by dismantling trials. In practice, clinical EFT blends tapping with imaginal exposure and cognitive reframing borrowed from cognitive-behavioral therapy (**P2** hybrid: **P3** CBT components paired with a **P0** ritual), offering no specific therapeutic advantage and no routine clinical recommendation from major health bodies.
+In the Cognidamesh-NFM framework, Emotional Freedom Techniques (EFT, often grouped under "energy psychology") is rated **No evidence of specific efficacy**. Its defining premise—rebalancing a bodily "energy system" by tapping meridian points—lacks biological plausibility (**P0**) and lacks demonstrated specificity in available dismantling trials. In practice, clinical EFT blends tapping with imaginal exposure and cognitive reframing borrowed from cognitive-behavioral therapy (**P2** hybrid: **P3** CBT components paired with a **P0** ritual), offering no specific therapeutic advantage and no routine clinical recommendation from major health bodies.
 
 | Domain or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Specificity of tapping "acupoints" or energy meridians | Scientifically refuted or major hazard | Tapping meridians, sham points, or a doll produces equivalent effects (`Waite & Holder 2003`); independent reanalysis of `Church 2018` after erratum (`PMID 32740560`) shows no superiority at post-treatment (`d = -0.38`, `p = 0.12`). |
+| Specificity of tapping "acupoints" or energy meridians | Scientifically refuted or major hazard | No anatomical basis (`P0`); similar drops were observed on sham points or a doll (`Waite & Holder 2003`, `n = 119`), and the independent reanalysis of `Church 2018` after erratum (`PMID 32740560`, `k = 3`) shows no superiority on the primary endpoint (`d = -0.38`, 95% CI `-0.87` to `+0.10`, `p = 0.12`, imprecise estimate). |
 | Post-traumatic stress disorder (PTSD) — full protocol | No evidence of specific efficacy | Not recommended for routine care by `NICE NG116` (research recommendation `NG116/6` only) or `VA/DoD 2023` (*Neither for nor against*); positive meta-analyses rely on self-report scales, omit trials, and show strong allegiance conflicts (`PMID 38464621`). |
 | Anxiety disorders — full protocol | No evidence of specific efficacy | Across `7` RCTs (`506` analyzed participants out of `550` randomized, `PMID 40941532`), EFT outperformed no treatment in `6` studies but showed no significant difference compared with cognitive-behavioral therapy (CBT). |
 | Somatic conditions (autoimmune disorders, cancer, endocrine disease) | Scientifically refuted or major hazard | Zero supporting clinical trials; unsupported biological extrapolations (`PMID 36438382`, `PMID 31326369`). |
@@ -51,9 +51,9 @@ A targeted search of the *Cochrane Database of Systematic Reviews* (CDSR) on `20
 
 ### Dismantling trials and the statistical dispute over tapping specificity
 
-The core scientific question is not whether talking through fear for twenty minutes beats sitting on a waitlist, but whether tapping "meridians" adds anything specific. As early as `2003`, a dismantling trial by **Waite and Holder (2003)** (*Sci Rev Ment Health Pract* 2003;2(1):20–26) randomized `119` students into four arms (standard EFT, tapping sham points, tapping a doll, or no treatment) and found comparable fear reductions across all three active or sham arms, refuting meridian specificity.
+The core scientific question is not whether talking through fear for twenty minutes beats sitting on a waitlist, but whether tapping "meridians" adds anything specific. As early as `2003`, a dismantling trial by **Waite and Holder (2003)** (*Sci Rev Ment Health Pract* 2003;2(1):20–26) randomized `119` students into four arms (standard EFT, sham tapping on non-acupoints, tapping a doll, or no treatment) and found comparable fear reductions across all three active or sham arms, failing to demonstrate anatomical point specificity (while noting that sham arms shared exposure, distraction, and tactile stimulation).
 
-In 2018, a meta-analysis by **Church, Stapleton, Yang, and Gallo (2018)** (`PMID 30273275`) claimed acupoint tapping was an active ingredient in EFT. Major statistical errors—primarily incorrect standard deviations—forced the authors to issue a **published erratum / corrigendum** in August 2020 (`PMID 32740561`) shifting to a *post hoc* analysis of follow-up scores. In an independent reanalysis published alongside the correction, **Spielmans, Rosen, and Spence-Sing (2020)** (`PMID 32740560`) documented six methodological flaws (including trials on non-clinical populations, poor isolation of tapping, non-equivalent controls, and researcher allegiance) and showed that on the primary post-treatment endpoint (`k = 3` studies), acupoint tapping failed to outperform controls (`d = -0.38`; 95% CI `-0.87` to `+0.10`; `p = 0.12`). A follow-up critique by **Spielmans and Rosen (2022)** (`PMID 35080521`) challenged the *post hoc* shift defended by **Church, Kip, and Stapleton (2022)** (`PMID 35080522`).
+In 2018, a meta-analysis by **Church, Stapleton, Yang, and Gallo (2018)** (`PMID 30273275`) claimed acupoint tapping was an active ingredient in EFT. Major statistical errors—primarily incorrect standard deviations—forced the authors to issue a **published erratum / corrigendum** in August 2020 (`PMID 32740561`) shifting to a *post hoc* analysis of follow-up scores. In an independent reanalysis published alongside the correction, **Spielmans, Rosen, and Spence-Sing (2020)** (`PMID 32740560`) documented six methodological flaws (including trials on non-clinical populations, poor isolation of tapping, non-equivalent controls, and researcher allegiance) and showed that on the primary post-treatment endpoint (`k = 3` studies), acupoint tapping failed to outperform controls (`d = -0.38`; 95% CI `-0.87` to `+0.10`; `p = 0.12`), an imprecise estimate that provides no evidence of tapping specificity (without by itself ruling out a small effect or isolating active effects of control arms). A follow-up critique by **Spielmans and Rosen (2022)** (`PMID 35080521`) challenged the *post hoc* shift defended by **Church, Kip, and Stapleton (2022)** (`PMID 35080522`).
 
 ### Anxiety, PTSD, and heavy allegiance bias
 

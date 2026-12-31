@@ -22,14 +22,14 @@ Selon l'échelle [Cognidamesh-NFM](/fr/methodologie/), l'ostéopathie reçoit la
 | Indication ou branche | Niveau de preuve | Synthèse clinique |
 |---|---|---|
 | Douleurs vertébrales (lombalgies non spécifiques) | Preuves limitées ou contradictoires | Bénéfice au mieux modeste selon l’Inserm (2012). Dans l’essai LC-OSTEO (2021), l’incapacité a un peu plus diminué sous ostéopathie que sous simulation à trois mois. L’intérêt clinique de cet écart reste incertain. |
-| Ostéopathie crânienne / cranio-sacrée et viscérale | Réfuté scientifiquement ou absence de preuve | Reproductibilité diagnostique quasi nulle et absence d'efficacité clinique démontrée (Inserm, 2012 ; revue systématique évaluée par les pairs Guillaud et al., *PLoS ONE*, 2016). |
+| Ostéopathie crânienne / cranio-sacrée et viscérale | Absence de preuve d'efficacité spécifique | Reproductibilité diagnostique non établie et absence d'efficacité clinique démontrée (Inserm, 2012 ; revues systématiques évaluées par les pairs Guillaud et al., *PLoS ONE*, 2016 et 2018). |
 | Pleurs, coliques et sommeil du nourrisson | Preuves limitées ou contradictoires | Des essais sur plusieurs thérapies manuelles suggèrent une réduction des pleurs rapportés. Effet sur le sommeil incertain. Bénéfice spécifique de la thérapie craniosacrée non établi dans les coliques. |
 | Plagiocéphalie, otites, asthme, fertilité | Absence de preuve d’efficacité spécifique | Bénéfice propre non établi. Un retard de prise en charge médicale peut être préjudiciable. |
 
 Cette synthèse distingue :
 
-- **Ce qui est établi :** L'Inserm (2012) conclut que l'efficacité de l'ostéopathie est au mieux modeste et inconstante dans les douleurs rachidiennes, sans supériorité établie sur les alternatives usuelles ou le placebo, et impossible à statuer ailleurs. La revue de Guillaud et al. (2016) établit l'absence de fiabilité diagnostique et de preuve d'efficacité de l'ostéopathie crânienne.
-- **Inférences prudentes :** L'utilité perçue des actes musculo-squelettiques provient vraisemblablement de techniques manuelles non spécifiques (partagées avec la kinésithérapie) et d'un temps d'écoute prolongé, tandis que les branches crânienne et viscérale relèvent d'effets contextuels.
+- **Ce qui est établi :** L'Inserm (2012) conclut que l'efficacité de l'ostéopathie est au mieux modeste et inconstante dans les douleurs rachidiennes, sans supériorité établie sur les alternatives usuelles ou les procédures simulées, et impossible à statuer ailleurs. La revue de Guillaud et al. (2016) établit l'absence de fiabilité diagnostique et de preuve d'efficacité de l'ostéopathie crânienne.
+- **Inférences prudentes :** L'utilité perçue des actes musculo-squelettiques provient vraisemblablement de techniques manuelles non spécifiques (partagées avec la kinésithérapie) et d'un temps d'écoute prolongé, tandis que les améliorations attribuées aux branches crânienne et viscérale relèvent vraisemblablement de l'évolution naturelle et d'effets contextuels.
 - **Ce qui reste inconnu :** L'existence d'une efficacité propre de l'ostéopathie dans toute indication non musculo-squelettique (ORL, digestive, gynécologique ou développementale).
 
 > *Mention informative : cette fiche synthétise l'état des connaissances scientifiques et du droit français à titre purement informatif. Elle ne constitue ni un avis médical ni un diagnostic et ne remplace pas une consultation médicale.*

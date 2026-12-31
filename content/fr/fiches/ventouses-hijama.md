@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Pratique manuelle ancienne aux effets propres mal établis et très hétérogènes. La modalité humide avec scarifications (hijama) et les ventouses à chaud exposent à des infections bactériennes et virales graves, des brûlures et une spoliation sanguine."
 claimReviewed: "Les ventouses et l'hijama extraient le \"sang impur\" ou les toxines pour guérir les douleurs chroniques, les infections ou les maladies métaboliques."
 evidenceReason: "Effets propres mal établis et hétérogènes ; l'hijama humide et les ventouses à chaud exposent à des infections graves (S. aureus, VHC), brûlures et spoliation sanguine."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 41
@@ -21,7 +21,7 @@ Dans le référentiel Cognidamesh-NFM, les ventouses (ou *cupping therapy*) et l
 | Domaine ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Hijama humide (scarifications), extraction de « sang impur », maladies infectieuses, métaboliques, cellulite et récupération sportive | Réfuté scientifiquement ou risque majeur | Aucun mécanisme physiologique d'épuration ; zéro preuve clinique ; risques graves d'infections à *Staphylococcus aureus*, de transmission VHC/VHB, d'anémie et de brûlures (NCCIH, CNOMK 2021/2026). |
-| Ventouses sèches sur les douleurs musculo-squelettiques (cervicalgie, lombalgie chronique) | Preuves limitées ou contradictoires | Signal immédiat sur la douleur dans une méta-analyse à hétérogénéité extrême (`I² = 94 %`, `PMID 40441767`), sans aucun effet sur l'incapacité fonctionnelle (`p = 0,51`) ni maintien à 1–6 mois (`PMID 38184285`), dans des essais presque jamais aveuglés. |
+| Ventouses sèches sur les douleurs musculo-squelettiques (cervicalgie, lombalgie chronique) | Preuves limitées ou contradictoires | Signal immédiat sur la douleur dans une méta-analyse à hétérogénéité extrême (`I² = 94 %`, `PMID 40441767`), sans amélioration statistiquement significative de l'incapacité fonctionnelle (`p = 0,51` ; `I² = 93 %`) ni maintien démontré à 1–6 mois (`PMID 38184285`), dans des essais presque jamais aveuglés. |
 
 > **Information purement documentaire :** cette fiche synthétise les avis ordinaux, les données des agences sanitaires et la littérature biomédicale. Elle ne constitue ni un avis médical ni un diagnostic. Consultez la [méthodologie Cognidamesh-NFM](/fr/methodologie/).
 
@@ -51,14 +51,14 @@ Le **NCCIH** (National Institutes of Health, États-Unis, fiche mise à jour en 
 
 Les méta-analyses récentes confirment l'absence de bénéfice fonctionnel ou durable :
 
-- **Jia et coll. (2025)** (`PMID 40441767`) ont synthétisé les essais contrôlés randomisés publiés jusqu'en décembre 2024 dans les douleurs musculo-squelettiques chroniques. Si les auteurs observent une baisse immédiate des scores de douleur (`SMD = -1,17`), celle-ci est grevée d'une hétérogénéité extrême (`I² = 94 %`) et ne s'accompagne d'aucune amélioration de l'incapacité fonctionnelle (`SMD = -0,24` ; `p = 0,51` ; `I² = 93 %`) ni de la santé mentale (`SMD = 0,08` ; `p = 0,46`), dans des essais primaires limités par l'absence d'aveugle.
-- **Zhang et coll. (2024)** (`PMID 38184285`) ont analysé `11` essais randomisés regroupant `921` adultes souffrant de lombalgie : la thérapie par ventouses (sèches ou humides) n'apporte aucune amélioration continue à 1 mois (`p = 0,85`) ni à 3 à 6 mois (`p = 0,11`), et ne montre aucun effet sur la lombalgie chronique non spécifique (`p = 0,78`), avec une forte hétérogénéité, une absence fréquente d'aveugle et de légers écarts arithmétiques dans les totaux du diagramme PRISMA publié (`185` références additionnées par bases contre `183` annoncées ; `75` contre `76` retenues au criblage).
+- **Jia et coll. (2025)** (`PMID 40441767`) ont synthétisé les essais contrôlés randomisés publiés jusqu'en décembre 2024 dans les douleurs musculo-squelettiques chroniques. Si les auteurs observent une baisse immédiate des scores de douleur (`SMD = -1,17`), celle-ci est grevée d'une hétérogénéité extrême (`I² = 94 %`) et ne s'accompagne d'aucune amélioration statistiquement significative de l'incapacité fonctionnelle (`SMD = -0,24` ; `p = 0,51` ; `I² = 93 %`) ni de la santé mentale (`SMD = 0,08` ; `p = 0,46`), dans des essais primaires limités par l'absence d'aveugle.
+- **Zhang et coll. (2024)** (`PMID 38184285`) ont analysé `11` essais randomisés regroupant `921` adultes souffrant de lombalgie : la thérapie par ventouses (sèches ou humides) ne met en évidence aucune amélioration statistiquement significative à 1 mois (`p = 0,85`) ni à 3 à 6 mois (`p = 0,11`), ni de bénéfice démontré sur la lombalgie chronique non spécifique (`p = 0,78`), avec une forte hétérogénéité, une absence fréquente d'aveugle et de légers écarts arithmétiques dans les totaux du diagramme PRISMA publié (`185` références additionnées par bases contre `183` annoncées ; `75` contre `76` retenues au criblage).
 - **Kim et coll. (2018)** (`PMID 30397006`), portant sur `18` essais dans la cervicalgie (dont `8` sur `18` seulement consignaient les effets indésirables), ainsi que les revues de **Mohamed et coll. (2023)** (`PMID 35848010`) et **Kim et coll. (2011)** (`PMID 19423657`), concluent également que la faible qualité des études et la comparaison fréquente à l'absence d'intervention empêchent toute conclusion thérapeutique ferme.
 
 ### Repères épistémiques
 
-- **Faits établis :** les ventouses n'améliorent ni l'incapacité fonctionnelle ni la santé mentale dans les douleurs chroniques (`PMID 40441767`) et n'ont aucun effet durable à 1–6 mois dans la lombalgie chronique (`PMID 38184285`) ; l'hijama humide expose à des infections bactériennes graves et à un surrisque d'hépatite C (`PMID 36997976`, `PMID 24923487`, `PMID 34447502`) ; la pratique est interdite aux kinésithérapeutes français (CNOMK 2021/2026).
-- **Inférences :** les baisses immédiates de douleur subjective observées dans des essais ouverts comparés à l'absence de soin relèvent principalement de la contre-irritation transitoire, des attentes des participants et du rituel thérapeutique.
+- **Faits établis :** les méta-analyses récentes ne montrent pas d'amélioration statistiquement significative de l'incapacité fonctionnelle ni de la santé mentale dans les douleurs chroniques (`PMID 40441767`), ni de bénéfice durable démontré à 1–6 mois dans la lombalgie chronique (`PMID 38184285`) ; l'hijama humide expose à des infections bactériennes graves et à un surrisque d'hépatite C (`PMID 36997976`, `PMID 24923487`, `PMID 34447502`) ; la pratique est interdite aux kinésithérapeutes français (CNOMK 2021/2026).
+- **Inférences :** les baisses immédiates de douleur subjective observées dans des essais ouverts comparés à l'absence de soin s'expliquent plausiblement par la contre-irritation transitoire, les attentes des participants, le rituel thérapeutique et les biais de déclaration liés à l'absence d'aveuglement.
 - **Ce qui reste inconnu :** la fréquence réelle des complications infectieuses ou cicatricielles survenant dans le secteur informel en Europe, faute de registre de déclaration obligatoire.
 
 ## Risques documentés, pertes de chance et vigilance

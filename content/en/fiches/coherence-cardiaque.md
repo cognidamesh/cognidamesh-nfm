@@ -7,7 +7,7 @@ evidenceLevel: "preuves-limitees-ou-contradictoires"
 summary: "Slow paced breathing (~6 breaths/min) boosts vagally mediated HRV and modestly reduces perceived stress. Proprietary devices add no acute gain over breathing alone, and broader immunity or chronic-disease claims remain unproven."
 claimReviewed: "Cardiac coherence (paced breathing or HeartMath devices) reduces stress and effectively treats anxiety disorders, hormonal imbalances, immunity, or chronic diseases."
 evidenceReason: "Voluntary slow breathing (~6 breaths/min) reliably increases vagally mediated HRV and modestly lowers perceived stress (Fincham 2023, Laborde 2022), with no added physiological gain demonstrated for proprietary biofeedback over paced breathing alone; broader claims (immunity, hormones, chronic disease) remain unproven."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 96
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, **cardiac coherence** falls under **Limited or conflicting evidence**. That rating captures the sharp gap between a well-established physiological mechanism — voluntary slow breathing around `6` breaths per minute (`~0.1 Hz`), which stimulates the baroreflex and temporarily boosts vagally mediated heart rate variability — and the sweeping commercial or spiritual promises attached to the brand (stronger immunity, lasting hormonal balance, chronic-disease treatment, or a "heart-brain electromagnetic field").
 
-Recent meta-analyses confirm measurable gains in vagally mediated HRV (**Laborde et al., 2022**, `PMID 35623448`) and modest drops in self-reported stress (**Fincham et al., 2023**, `PMID 36624160`) or blood pressure (**Garg et al., 2024**, `PMID 38179185`). Yet adding a proprietary biofeedback sensor at `6` breaths/min yields no acute added benefit on RMSSD or perceived stress over slow breathing alone (**Laborde et al., 2022**, `PMID 34633670`), and no dedicated *Cochrane Database of Systematic Reviews* (CDSR) review supports the broader therapeutic claims.
+Recent meta-analyses confirm measurable gains in vagally mediated HRV (**Laborde et al., 2022**, `PMID 35623448`) and modest drops in self-reported stress (**Fincham et al., 2023**, `PMID 36624160`) or blood pressure (**Garg et al., 2024**, `PMID 38179185`). Yet adding a proprietary biofeedback sensor at `6` breaths/min showed no significant acute added benefit on RMSSD or perceived stress over slow breathing alone (**Laborde et al., 2022**, `PMID 34633670`), and no dedicated *Cochrane Database of Systematic Reviews* (CDSR) review supports the broader therapeutic claims.
 
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -72,7 +72,7 @@ A targeted literature check dated `2026-12-28` highlights the limits of the evid
 
 ### Epistemic bearings
 
-- **Established facts:** slow breathing near `6` breaths/min boosts vagally mediated HRV (`PMID 35623448`), modestly lowers subjective stress (`PMID 36624160`), and slightly reduces blood pressure across heterogeneous protocols (`PMID 38179185`); in a single session, biofeedback adds no RMSSD or stress advantage over paced breathing alone (`PMID 34633670`).
+- **Established facts:** slow breathing near `6` breaths/min boosts vagally mediated HRV (`PMID 35623448`), modestly lowers subjective stress (`PMID 36624160`), and slightly reduces blood pressure across heterogeneous protocols (`PMID 38179185`); in a single session, biofeedback showed no significant acute added benefit over paced breathing alone on RMSSD or stress (`PMID 34633670`).
 - **Inferences:** calming effects likely reflect simple respiratory and attentional mechanisms available for free without proprietary hardware.
 - **What remains unknown:** the long-term comparative clinical efficacy of the "365" routine versus other relaxation methods, regular physical activity, or cognitive behavioral therapy.
 

@@ -6,8 +6,8 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "No evidence shows that the Simonton method or mental visualization extends survival or shrinks tumors. Relaxation and psychological support offer only modest, low-certainty symptomatic benefits."
 claimReviewed: "The Simonton method (mental visualization of immune defenses destroying cancer cells) prolongs survival or helps cure cancer."
-evidenceReason: "No clinical evidence shows that the Simonton method or mental visualization extends survival or shrinks tumors. Critical reviews (Coyne & Tennen 2010) and Walker et al.'s 1999 randomized trial (96 patients) found no between-group difference in clinical or pathological tumor response. While relaxation and structured psychological support offer modest supportive benefits for anxiety and quality of life (low-certainty 2023 Cochrane review), linking cancer outcomes to mindset risks patient self-blame and delayed care."
-updated: "2026-12-29"
+evidenceReason: "No clinical evidence shows that the Simonton method or mental visualization extends survival or shrinks tumors. Critical reviews (Coyne & Tennen 2010) and Walker et al.'s 1999 randomized trial (96 patients) found no between-group difference in clinical or pathological tumor response. While relaxation and structured psychological support offer modest supportive benefits for anxiety and quality of life (Roffe et al. 2005, Danon et al. 2022), linking cancer outcomes to mindset risks patient self-blame and delayed care."
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 106
@@ -91,6 +91,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** The current editorial status of `CD008729.pub3` remains to be confirmed with the publisher. It is cited solely as documentary context on general psychological interventions in breast cancer and does not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **CAM-Cancer (NAFKAM / University of Tromsø).** [*Simonton Method*](https://cam-cancer.org/simonton-method).
 - **NAFKAM (Norway).** [*Simonton Method*](https://nafkam.no/en/simonton-method).

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Inserm (2019) finds insufficient methodological quality to establish therapeutic efficacy for WBC and documents serious adverse events (cold burns, transient global amnesia, aortic dissection). Evidence for muscle soreness or mental health is very low certainty or highly heterogeneous."
 claimReviewed: "Whole-body cryotherapy chambers (WBC, −110 °C to −195 °C) effectively treat inflammatory, chronic, or depressive disorders and optimize athletic recovery without significant risk."
 evidenceReason: "Inserm (2019) finds insufficient methodological quality to establish therapeutic efficacy and documents serious adverse events (cold burns, transient global amnesia, aortic dissection); available evidence for muscle soreness or mental health is very low certainty or highly heterogeneous."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 86
@@ -64,7 +64,7 @@ A preliminary meta-analysis examining mental health symptoms (**Doets, Topper, a
 
 - **Established facts:** Inserm (2019) finds insufficient methodological quality to establish therapeutic efficacy for WBC and documents serious adverse events; mental health studies exhibit extreme heterogeneity (`I² = 93%`); open liquid-nitrogen cabins (PBC) carry distinct asphyxiation hazards.
 - **Inferences:** favorable post-session feelings are plausibly explained by transient skin analgesia, acute sensory stimulation, and [contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
-- **What remains unknown:** the true incidence of adverse events outside formal trials and whether WBC offers any specific mental-health efficacy in large blinded randomized studies.
+- **What remains unknown:** the true incidence of adverse events outside formal trials and whether WBC offers any specific mental-health efficacy in large randomized trials with credible sham controls and blinded outcome assessment.
 
 ## Documented risks, loss of chance, and vigilance
 

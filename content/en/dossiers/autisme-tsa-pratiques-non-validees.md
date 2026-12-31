@@ -3,7 +3,7 @@ title: "Autism (ASD): Evidence-Based Support Versus Unproven Practices and Scien
 slug: "autisme-tsa-pratiques-non-validees"
 section: "dossiers"
 summary: "Scientific and regulatory bearings on autism spectrum disorder: validated interventions, unproven or hazardous practices, bibliographic integrity, and a practical verification checklist."
-updated: "2026-12-28"
+updated: "2026-12-31"
 readingTime: "18 min read"
 author: "Cognidamesh-NFM"
 order: 6
@@ -161,6 +161,8 @@ Before trusting an article, online quiz, program, or "protocol" about autism, si
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Confirmation of their current status with the publisher is pending. They provide documentary background only and do not determine the evidence level or safety warnings (the historical review `CD003498` was also withdrawn in 2019 as outdated). [Review criteria](/en/methodologie/).
 
 - **World Health Organization (WHO).** [*ICD-11 — `6A02` Autism spectrum disorder* (2025-01 release)](https://icd.who.int/browse/2025-01/mms/en#437815624); [*Autism fact sheet* (September 17, 2025)](https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders).
 - **American Psychiatric Association (APA).** [*What Is Autism Spectrum Disorder?* (DSM-5-TR public overview, 2022)](https://www.psychiatry.org/patients-families/autism/what-is-autism-spectrum-disorder).

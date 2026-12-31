@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Aucune preuve clinique robuste ne valide la chromothérapie ni la chromopuncture. Ces pratiques vibratoires doivent être strictement distinguées de la photothérapie médicale validée (ictère néonatal, dépression saisonnière aiguë)."
 claimReviewed: "La chromothérapie et la chromopuncture soignent des maladies organiques ou psychiques grâce aux vibrations propres à chaque couleur, à l'instar de la photothérapie médicale."
 evidenceReason: "Aucune preuve clinique robuste ni autorité sanitaire ne valide la chromothérapie ou la chromopuncture, dont les postulats vibratoires sont sans fondement. L'unique petit essai dentaire exploratoire (2022, 90 patients) ne trouve aucune différence entre bleu et rose (P > 0,05). Ces pratiques ne doivent pas être confondues avec la photothérapie médicale validée, qui repose sur des mécanismes établis dans l'ictère néonatal (lumière bleue calibrée sans UV : HAS, NICE CG98) et la dépression saisonnière aiguë (lumière blanche standardisée, distincte des preuves limitées en prévention)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 109
@@ -24,7 +24,7 @@ Cette évaluation impose une **distinction stricte** avec la **photothérapie m�
 |---|---|---|
 | Chromothérapie et chromopuncture (vibrations, chakras, guérison par couleurs) | Absence de preuve d'efficacité spécifique | Postulats vibratoires infondés ; petit essai dentaire exploratoire (`Saklecha, Kishan & Savaliya`, 2022) sans différence bleu vs rose (`P > 0,05`). |
 | Photothérapie médicale bleue sans UV (`460–490 nm`) — ictère néonatal | Preuves établies (médecine validée, distincte) | Photo-isomérisation de la bilirubine ; recommandée par la HAS, NICE CG98 et le CHU de Toulouse. |
-| Luminothérapie blanche standardisée — dépression saisonnière aiguë (TAS) | Preuves établies en aigu (distincte) | Supérieure aux autres longueurs d'onde (`Wan et coll.`, 2025) ; distincte des preuves limitées en prévention (`CD011269.pub3`) et de la lumière bleue seule (`Do et coll.`, 2022). |
+| Luminothérapie blanche standardisée — dépression saisonnière aiguë (TAS) | Preuves établies en aigu (distincte) | Supérieure aux autres longueurs d'onde (`Wan et coll.`, 2025) ; distincte des preuves limitées en prévention (en contexte documentaire, `CD011269.pub3`) et de la lumière bleue seule (`Do et coll.`, 2022). |
 
 - **Plausibilité biologique et physique : `P0` pour la chromothérapie, `P3` pour la photobiologie médicale validée.** Les couleurs symboliques n'activent pas de « méridiens » ni de « chakras ». À l'inverse, l'absorption de photons de longueur d'onde et d'éclairement calibrés par la bilirubine cutanée (ictère) ou par les cellules ganglionnaires rétiniennes à mélanopsine (rythme circadien) est parfaitement documentée.
 - **Profil de risque global : faible en direct pour une lampe décorative, modéré à élevé en perte de chance.** Le danger critique survient lorsqu'un éclairage coloré non médical est utilisé à la place d'une photothérapie hospitalière néonatale (risque d'ictère nucléaire) ou d'un suivi médical ou psychiatrique.
@@ -64,7 +64,7 @@ Dans le domaine de la **photothérapie** médicale bleue de l'ictère néonatal 
 
 La méta-analyse en réseau de **Wan et coll. (2025)** (`PMID 40629637`) rassemble `17` ECR (`773` patients atteints de trouble affectif saisonnier) évaluant la lumière visible (`14` études sur la **lumière blanche**, `6` sur la bleue, `2` sur la **verte** et `5` sur la rouge). La lumière blanche apparaît la plus efficace parmi les modalités évaluées, tandis que les soins usuels surpassent la lumière verte pour les troubles de l'humeur saisonniers. Les effectifs réduits pour les lumières bleue et verte appellent à la prudence.
 
-De façon cohérente, la méta-analyse de **Do et coll. (2022)** (`PMID 35522196`) portant sur `9` ECR (`347` participants : `7` études sur la dépression saisonnière et `2` sur la dépression non saisonnière) conclut que l'efficacité spécifique de la **lumière bleue** (ou enrichie en bleu) reste **non prouvée** face à une condition lumineuse inactive (`4` ECR : MD `2,43`, IC à `95 %` : `−1,28` à `6,14`, `P = 0,20`) et sans différence face à une condition active (`5` ECR : MD `−0,11`, IC à `95 %` : `−2,38` à `2,16`, `P = 0,93`).
+De façon cohérente, la méta-analyse de **Do et coll. (2022)** (`PMID 35522196`) portant sur `9` ECR (`347` participants : `7` études sur la dépression saisonnière et `2` sur la dépression non saisonnière) conclut que l'efficacité spécifique de la **lumière bleue** (ou enrichie en bleu) reste **non prouvée** face à une condition lumineuse inactive (`4` ECR : MD `2,43`, IC à `95 %` : `−1,28` à `6,14`, `P = 0,20`) et sans différence statistiquement significative face à une condition active (`5` ECR : MD `−0,11`, IC à `95 %` : `−2,38` à `2,16`, `P = 0,93`).
 
 Enfin, en matière de **prévention** (distincte du traitement aigu), la revue **Cochrane CDSR `CD011269.pub3`** (**Nussbaumer-Streit et coll., 2019**, `PMID 30883670`, *Cochrane Common Mental Disorders Group*, groupe clinique indépendant, statut éditeur actuel à confirmer sur `cochranelibrary.com`) n'a retenu qu'un seul essai randomisé (`46` adultes asymptomatiques) parmi `3 745` notices criblées et `126` textes intégraux examinés. Sous lumière blanche vive (`2 500` lux), l'incidence de récidive atteint `43 %` (`6`/`14`), avec des taux similaires entre les deux modalités lumineuses comparées (RR `1,29`, IC à `95 %` : `0,50` à `3,28`, `29` participants). En raison du risque élevé de biais et d'attrition, la certitude est **très faible** et ne valide en rien la chromothérapie.
 
@@ -90,6 +90,8 @@ Signaux d'alerte :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Leur statut éditorial reste à confirmer auprès de l’éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **HAS (France).** [*Fiche de synthèse — Sortie de maternité après accouchement*](https://www.has-sante.fr/jcms/c_1728877/fr/fiche-de-synthese-sortie-de-maternite-apres-accouchement) et [*Appareils de photothérapie et de contrôle de la bilirubine — Crigler-Najjar type I*](https://www.has-sante.fr/jcms/c_681331/fr/appareils-de-phototherapie-et-de-controle-de-la-bilirubine-pour-le-traitement-de-la-maladie-de-crigler-najjar-de-type-i).
 - **CHU de Toulouse (France).** [*Urgences pédiatriques — Jaunisse ou ictère du nouveau-né*](https://www.chu-toulouse.fr/IMG/pdf/urgences_pediatriques_jaunisse_ou_ictere_du_nouveau-ne.pdf).

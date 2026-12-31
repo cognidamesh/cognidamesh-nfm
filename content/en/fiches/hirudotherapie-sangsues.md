@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Validated use of medicinal leeches is strictly confined to venous congestion in hospital reconstructive microsurgery (FDA K040187 / CBER BK251211). Outside hospitals, risks of severe Aeromonas infection and bleeding outweigh insufficient evidence."
 claimReviewed: "Hirudotherapy (medicinal leech therapy) is a safe, validated outpatient treatment for osteoarthritis, varicose veins, or 'detoxification', comparable to its surgical use."
 evidenceReason: "Approved medicinal leech use (FDA K040187, transferred to CBER BK251211 in 2024) is strictly limited to venous congestion in hospital reconstructive microsurgery. Even under supervised inpatient care, Whitaker et al. (2012, 277 cases) report a 21.8% complication rate, transfusions in 49.75% of reported cases (n = 101), and antibiotics in 79.05% (n = 166). Outside hospitals, risks of severe or fatal Aeromonas infection (RAPD-proven sepsis in 2022; fluoroquinolone resistance) outweigh insufficient clinical evidence."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 117

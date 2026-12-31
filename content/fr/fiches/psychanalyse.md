@@ -64,7 +64,7 @@ Les évaluations institutionnelles et revues systématiques tracent un bilan con
 
 ### Effets contextuels et défaut d'évaluation comparative
 
-Dans les rares essais disponibles sur les approches psychodynamiques brèves, l'effet spécifique des interprétations analytiques face à l'alliance thérapeutique générale ou à une écoute structurée reste difficile à isoler. Quant à la cure type sur plusieurs années, le refus historique d'une partie du milieu analytique de participer aux essais randomisés empêche toute démonstration d'efficacité spécifique.
+Même dans les essais disponibles sur les approches psychodynamiques brèves, l'effet spécifique des interprétations analytiques face à l'alliance thérapeutique générale, aux [effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/) ou à une écoute structurée reste difficile à isoler. Quant à la cure type sur plusieurs années, le refus historique d'une partie du milieu analytique de participer aux essais randomisés empêche toute démonstration d'efficacité spécifique.
 
 ### Repères épistémiques
 

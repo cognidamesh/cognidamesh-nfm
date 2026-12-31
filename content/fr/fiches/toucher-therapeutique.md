@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L'expérience en aveugle de Rosa et coll. (JAMA 1998) réfute la capacité à percevoir un champ énergétique humain (44 % de réussite, niveau du hasard). Les revues récentes ne trouvent aucune preuve de haute qualité et deux revues Cochrane CDSR ont été retirées."
 claimReviewed: "Le toucher thérapeutique détecte et rééquilibre un « champ énergétique humain » sans contact pour guérir les plaies, soulager la douleur ou traiter l'anxiété."
 evidenceReason: "L'expérience en aveugle de Rosa et coll. (JAMA 1998) réfute la capacité à percevoir un champ énergétique (44 % de réussite, soit le niveau du hasard) ; les revues récentes (Garrett & Riou 2021, Pontes-Gomes & Reis-Pina 2026) ne trouvent aucune preuve de haute qualité et deux revues Cochrane CDSR ont été retirées."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 93
@@ -46,14 +46,14 @@ Selon ses promoteurs, la maladie refléterait un « déséquilibre du champ éne
 ### Position des autorités et contrôle négatif déontologique
 
 - **NCCIH / NIH (États-Unis — *Reiki* / contexte des thérapies bioénergétiques) :** l'institut fédéral américain rappelle qu'il n'existe pas de preuve scientifique de l'existence d'un champ énergétique humain (*biofield*) et que les données cliniques soutenant ces pratiques restent très limitées ou de mauvaise qualité.
-- **Cancer Research UK (Royaume-Uni — *Healing*) :** l'organisme souligne qu'aucune preuve scientifique ne démontre que les pratiques énergétiques par imposition des mains ou sans contact guérissent ou traitent le cancer ; si certains patients se sentent détendus, elles ne doivent jamais remplacer un traitement médical validé.
+- **Cancer Research UK (ressource d'information clinique grand public, Palier 2 — *Healing*) :** l'organisme souligne qu'aucune preuve scientifique ne démontre que les pratiques énergétiques par imposition des mains ou sans contact guérissent ou traitent le cancer ; si certains patients se sentent détendus, elles ne doivent jamais remplacer un traitement médical validé.
 - **Contrôle négatif déontologique en France (CNOMK, septembre 2026) :** à la différence d'autres pratiques listées dans le *Tableau des techniques illusoires* de l'Ordre des masseurs-kinésithérapeutes (édition du 11 septembre 2026), l'intitulé « toucher thérapeutique » n'y figure pas nommément (zéro occurrence constatée à la recherche textuelle). Cette absence d'inscription nominative ne valide en aucun cas la pratique sur le plan scientifique.
 
 ## État des preuves cliniques
 
 L'expérience contrôlée en aveugle publiée dans le *JAMA* par **Rosa, Rosa, Sarner et Barrett (1998)** (`PMID 9533499`) a évalué directement la capacité à détecter ce prétendu champ énergétique auprès de `21` praticiens expérimentés de *Therapeutic Touch* (de `1` à `27` ans de pratique). Chacun plaçait ses mains derrière un écran opaque tandis qu'un tirage au sort à pile ou face déterminait au-dessus de quelle main l'expérimentatrice suspendait la sienne (`14` praticiens × `10` essais et `7` praticiens × `20` essais, soit `280` essais au total). Les praticiens n'ont localisé la main que dans `123` essais sur `280` (`44 %`, exactement `43,93 %`), un résultat compatible avec le seul hasard (`50 %`). Aucune corrélation significative n'existait entre le taux de réussite et l'ancienneté de pratique (`r = 0,23`).
 
-Vingt-trois ans plus tard, l'évaluation rapide des preuves conduite par **Garrett et Riou (2021)** (*Nurs Open*, `PMID 33742792`, `PMC8363410`) a recensé `21` études publiées entre 2009 et 2020 (dont `15` essais randomisés) regroupant `1 302` patients sur la douleur, l'anxiété, le sommeil, les nausées ou la fonction. Si `18` études sur `21` rapportaient des résultats positifs, seules `4` présentaient un faible risque de biais : la majorité des travaux souffraient de limites méthodologiques sérieuses ou d'un sous-dimensionnement statistique, si bien qu'aucune preuve de haute qualité n'étaye les bénéfices allégués.
+Vingt-trois ans plus tard, l'évaluation rapide des preuves conduite par **Garrett et Riou (2021)** (*Nurs Open*, `PMID 33742792`, `PMC8363410`) a recensé `21` études publiées entre 2009 et 2020 (dont `15` essais randomisés) regroupant `1 302` patients sur la douleur, l'anxiété, le sommeil, les nausées ou la fonction. Si `18` études sur `21` rapportaient des résultats positifs, seules `4` présentaient un faible risque de biais : la majorité des travaux présentaient un risque de biais interne élevé (Niveau 1) ou un sous-dimensionnement statistique (le fort taux de positivité dans de petits essais étant par ailleurs compatible avec des effets de petite taille ou un biais de publication, Niveau 2), si bien qu'aucune preuve de haute qualité n'étaye les bénéfices allégués.
 
 En soins palliatifs et de fin de vie, la revue systématique de **Pontes-Gomes et Reis-Pina (2026)** (*Palliat Med*, `PMID 42108752`, `PMC13365623`) regroupe `9` études (`415` participants) évaluant le Reiki et le *Therapeutic Touch*. Les données disponibles sont hétérogènes et de certitude très faible, ce qui empêche toute conclusion ferme sur le fardeau symptomatique ou la qualité de vie. Surtout, `1` seule étude assurait une surveillance formelle des événements indésirables, et elle a rapporté `1` événement indésirable grave potentiellement lié à l'intervention.
 
@@ -90,8 +90,9 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
+**Revues Cochrane (CDSR).** Les revues `CD002766.pub6` et `CD006535.pub3` sont officiellement retirées (citées uniquement pour traçabilité) et le statut éditorial actuel de `CD006240.pub2` reste à confirmer auprès de l'éditeur. Elles sont citées à titre documentaire et ne déterminent ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
+
 - **NCCIH / NIH (US).** [*Reiki (biofield therapy context)*](https://www.nccih.nih.gov/health/reiki).
-- **Cancer Research UK (UK).** [*Healing (spiritual healing and energy therapies)*](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/healing).
 - **Rosa L, Rosa E, Sarner L, Barrett S (1998).** *A close look at therapeutic touch*. *JAMA* 279(13):1005-10. PMID : `9533499`. DOI : [`10.1001/jama.279.13.1005`](https://doi.org/10.1001/jama.279.13.1005). [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/9533499/).
 - **Garrett B, Riou M (2021).** *A rapid evidence assessment of recent therapeutic touch research*. *Nurs Open* 8(5):2318-2330. PMID : `33742792`. DOI : [`10.1002/nop2.841`](https://doi.org/10.1002/nop2.841). `PMC8363410`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/33742792/).
 - **Pontes-Gomes R, Reis-Pina P (2026).** *Reiki and Therapeutic Touch for symptom burden and quality of life in palliative settings: A systematic review*. *Palliat Med* 40(7):958-970. PMID : `42108752`. DOI : [`10.1177/02692163261437606`](https://doi.org/10.1177/02692163261437606). `PMC13365623`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/42108752/).
@@ -113,6 +114,7 @@ Signaux d'alerte :
 - **McGill OSS** · EN — [Therapeutic Touch](https://www.mcgill.ca/oss/article/did-you-know-quackery/therapeutic-touch) (article pédagogique sur l'histoire et l'absence de fondement scientifique du toucher thérapeutique).
 - **Science-Based Medicine** · EN — [Imbalanced Energy Field is not a valid diagnosis and Therapeutic Touch is pseudoscience](https://sciencebasedmedicine.org/imbalanced-energy-field-is-not-a-valid-diagnosis-and-therapeutic-touch-is-pseudoscience-so-why-cant-nurses-just-give-it-up/) (analyse critique de la persistance du toucher thérapeutique dans certains milieux infirmiers).
 - **The Skeptic (UK)** · EN — [Therapeutic Touch: another health scam from America](https://www.skeptic.org.uk/2011/10/therapeutic-touch-another-health-scam-from-america/) (analyse historique et expérimentale de 2011, mise à jour en 2022, du toucher thérapeutique).
+- **Cancer Research UK** · EN — [Healing (spiritual healing and energy therapies)](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/healing) (page d'information clinique sur les thérapies énergétiques en oncologie).
 
 #### Contexte et témoignages
 

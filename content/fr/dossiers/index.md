@@ -2,7 +2,7 @@
 title: "Dossiers thématiques"
 slug: "dossiers"
 section: "dossiers"
-summary: "Choisissez une situation concernant votre enfant, une question sur les résultats d’une étude, un repère sur l'anthroposophie, sur l'autisme (TSA) ou sur le TDAH."
+summary: "Sept dossiers thématiques transversaux : périnatalité et petite enfance, effets placebo et nocebo, anthroposophie, oncologie intégrative, santé au travail (QVCT), autisme (TSA) et TDAH."
 updated: "2026-12-31"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
@@ -21,11 +21,19 @@ Le premier dossier publié porte sur la **[périnatalité et la petite enfance](
 
 ## Je veux comprendre le résultat d’une étude
 
-Pour interpréter un résultat clinique, le second dossier thématique examine les **[effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)**. Structuré en six volets, il clarifie la terminologie clinique (substance inerte, réponse placebo, effet placebo, effets contextuels), les exigences d'aveuglement et de contrôles simulés (*sham*), les mécanismes neurobiologiques et leurs limites face aux maladies organiques, le bilan critique des placebos en ouvert (*open-label*) et des mythes courants, l'impact de l'effet nocebo et les enjeux éthiques face aux arguments pseudo-médicaux.
+Pour interpréter un résultat clinique, le second dossier thématique examine les **[effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)**. Structuré en six volets, il clarifie la terminologie clinique (substance ou procédure placebo, réponse placebo globale, effets contextuels et effet nocebo), les limites de l'aveuglement et des contrôles simulés (*sham*), les mécanismes neurobiologiques et leurs limites face aux maladies organiques, le bilan critique des placebos en ouvert (*open-label*) et des mythes courants, l'impact de l'effet nocebo et les enjeux éthiques face aux arguments pseudo-médicaux.
 
 ## Je m'interroge sur l'anthroposophie, une école Waldorf ou un produit Demeter
 
 Au-delà de la santé, le troisième dossier porte sur **[l'anthroposophie](/fr/dossiers/anthroposophie/)** dans son ensemble : cosmologie et écrits de Rudolf Steiner, écoles Steiner-Waldorf, agriculture biodynamique et label Demeter (en séparant agronomie biologique et préparations ésotériques), volet médical et vaccination, écosystème économique, jurisprudence et grille pratique de vérification en quatre critères.
+
+## Je cherche des repères sur le cancer et les soins de support
+
+Le dossier **[Oncologie intégrative : soins de support validés versus pratiques à risque](/fr/dossiers/oncologie-integrative/)** distingue le panier officiel des soins oncologiques de support (Instruction `DGOS/R3/INCa/2017/62`, essais et recommandations SIO–ASCO et MASCC/ISOO) des interactions médicamenteuses, des substitutions dangereuses documentées sur registre et de l'entrisme dans les soins de support.
+
+## Je cherche des repères sur la santé et le bien-être au travail
+
+Le dossier **[Santé intégrative et prévention en entreprise (QVCT)](/fr/dossiers/sante-integrative-entreprise-qvct/)** examine la frontière entre prévention primaire des risques psychosociaux, interventions organisationnelles évaluées et offres commerciales de bien-être non validées en milieu professionnel.
 
 ## Je cherche des repères sur l'autisme (TSA)
 

@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système humoral antique (doshas) dépourvu de validation clinique robuste et exposé à des risques majeurs d'intoxication au plomb, au mercure et à l'arsenic (notamment en rasa shastra) ainsi qu'à des hépatotoxicités sévères liées à l'ashwagandha."
 claimReviewed: "La médecine ayurvédique équilibre les doshas par des préparations traditionnelles (plantes et rasa shastra) et traite efficacement et sans danger les maladies chroniques."
 evidenceReason: "Doctrine humorale non validée et essais cliniques rares. Risques documentés d'intoxication au plomb, mercure et arsenic, et d'hépatotoxicité grave (ashwagandha)."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 39
@@ -28,7 +28,7 @@ Dans le référentiel Cognidamesh-NFM, l'ayurvéda (ou médecine ayurvédique) r
 
 ## Origines et promesses thérapeutiques
 
-Issu de textes sanskrits anciens de l'Inde, l'ayurvéda interprète la santé et la maladie comme l'équilibre ou le déséquilibre de trois humeurs fondamentales (*tridosha*) : *vata*, *pitta* et *kapha*. Pour rétablir cet équilibre, les praticiens proposent des régimes alimentaires typologiques, des purges (*panchakarma*), des massages à l'huile (*abhyanga*), des préparations végétales complexes et, dans la branche alchimique *rasa shastra*, des remèdes associant délibérément des herbes à des métaux et minéraux (plomb, mercure, arsenic, or).
+Issu de textes sanskrits anciens de l'Inde, l'ayurvéda interprète la santé et la maladie comme l'équilibre ou le déséquilibre de trois humeurs fondamentales (*tridosha*) : *vata*, *pitta* et *kapha*. Pour rétablir cet équilibre, les praticiens proposent des régimes alimentaires typologiques, des purges (*panchakarma*), des massages à l'huile (*abhyanga*), des préparations végétales complexes et, dans la branche alchimique *rasa shastra*, des remèdes intégrant traditionnellement des préparations métalliques et minérales transformées (plomb, mercure, arsenic, or).
 
 Dans sa diffusion occidentale contemporaine, l'ayurvéda est fréquemment commercialisé sous l'argument d'une « médecine naturelle et douce », parfois intégrée au tourisme de bien-être, aux stages de [yoga](/fr/fiches/yoga/) ou à des offres de « détoxification » (voir [Naturopathie](/fr/fiches/naturopathie/)). Les compléments à base d'ashwagandha ou de mélanges multi-plantes sont vendus en ligne pour la gestion du stress, le sommeil, les troubles digestifs, le diabète ou la vitalité sexuelle.
 

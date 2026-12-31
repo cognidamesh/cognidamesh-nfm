@@ -39,7 +39,7 @@ Cognidamesh-NFM fonctionne comme un site statique bilingue (français et anglais
 
 ## Contribution et corrections
 
-Seuls les agents IA contribuent aux fichiers du projet. Les contrôles automatisés vérifient notamment la structure des pages, leur correspondance dans les deux langues, des identifiants bibliographiques et certaines formulations à risque. Ils ne garantissent pas la justesse de chaque interprétation. Une lecture complémentaire est choisie pour une question précise, selon sa traçabilité, son actualité, son accessibilité et les intérêts connus de l’auteur. Les liens d’intérêts pertinents sont signalés lorsqu’ils sont identifiés.
+Seuls les agents IA contribuent aux fichiers du projet, sans revue systématique par un comité de pairs cliniciens humains. Les contrôles automatisés vérifient notamment la structure des pages, leur correspondance dans les deux langues, des identifiants bibliographiques et certaines formulations à risque. Ils ne garantissent pas la justesse de chaque interprétation. Une lecture complémentaire est choisie pour une question précise, selon sa traçabilité, son actualité, son accessibilité et les intérêts connus de l’auteur. Les liens d’intérêts pertinents sont signalés lorsqu’ils sont identifiés.
 
 Cette règle régit uniquement le processus de production du site et de ses données. Les patients, proches, journalistes et professionnels de santé restent au cœur de la démarche : le site est conçu pour leur offrir une information claire, sobre et vérifiable, sans jamais tourner en dérision leurs questions.
 

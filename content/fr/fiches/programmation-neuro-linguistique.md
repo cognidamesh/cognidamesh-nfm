@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les postulats propres de la PNL (systèmes VAKOG, lecture des mouvements oculaires, « reprogrammation ») sont expérimentalement réfutés et les synthèses cliniques concluent à l'insuffisance de preuves spécifiques. Dérives signalées en coaching et hybridation avec la biologie totale."
 claimReviewed: "La programmation neuro-linguistique (PNL) repose sur des lois neuropsychologiques validées (systèmes VAKOG, mouvements oculaires) et constitue une psychothérapie efficace."
 evidenceReason: "Ses postulats propres (mouvements oculaires, systèmes sensoriels) sont expérimentalement réfutés et les revues systématiques concluent à un manque de preuves d'efficacité clinique spécifique."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 44
@@ -21,7 +21,7 @@ Dans le référentiel Cognidamesh-NFM, la programmation neuro-linguistique (PNL)
 | Domaine ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
 | Théorie des mouvements oculaires (détection du mensonge, accès sensoriel) et systèmes VAKOG | Réfuté scientifiquement ou risque majeur | Réfutée dans `3` expériences contrôlées (`PMID 22808128`) et dans `44` études examinées par `Sharpley (1987)` (`13,6 %` favorables, `61,4 %` non favorables, `25 %` partiellement favorables, selon la synthèse de `Witkowski 2010`) ; majorité des travaux empiriques non favorables (`54,5 %` contre `27,3 %` favorables dans le Tableau 1 de `Witkowski 2010`). |
-| Psychothérapie des troubles anxieux, phobies, poids, addictions ou claustrophobie en IRM | Absence de preuve d'efficacité spécifique | Dans `Sturt et coll. (2012)` (`PMID 23211179`), `4` ECR sur `5` ne trouvent aucune différence entre groupes et toutes les études présentent un risque de biais élevé ou incertain ; l'étude IRM de `Bigley et coll. (2010)` n'a pas de groupe témoin. |
+| Psychothérapie des troubles anxieux, phobies, poids, addictions ou claustrophobie en IRM | Absence de preuve d'efficacité spécifique | Dans `Sturt et coll. (2012)` (`PMID 23211179`), `4` ECR sur `5` ne trouvent aucune différence statistiquement significative entre groupes et toutes les études présentent un risque de biais élevé ou incertain ; l'étude IRM de `Bigley et coll. (2010)` n'a pas de groupe témoin. |
 | Coaching, management et interventions en milieu scolaire | Absence de preuve d'efficacité spécifique | Revue organisationnelle très mince (`7` études hétérogènes, `Kotera 2019`) ; vigilance `MIVILUDES` (`2022–2024`) sur les formations non reconnues et interventions scolaires. |
 | Hybridation avec la « biologie totale » ou le décodage biologique en oncologie | Réfuté scientifiquement ou risque majeur | Détournement documenté dans le *Guide Santé* `MIVILUDES 2018` exposant au refus ou à l'arrêt des traitements médicaux. |
 
@@ -67,7 +67,7 @@ Dans le champ du travail et des ressources humaines, la revue systématique de *
 
 ### Repères épistémiques
 
-- **Faits établis :** les postulats distinctifs de la PNL sur les mouvements oculaires (`PMID 22808128`) et les systèmes VAKOG (`Sharpley 1987`) sont invalidés ; la majorité des études empiriques recensées par `Witkowski (2010)` (`54,5 %` contre `27,3 %`) ne soutient pas la PNL ; `4` ECR sur `5` dans `Sturt et coll. (2012)` ne montrent aucune supériorité clinique significative.
+- **Faits établis :** les postulats distinctifs de la PNL sur les mouvements oculaires (`PMID 22808128`) et les systèmes VAKOG (`Sharpley 1987`) sont invalidés ; la majorité des études empiriques recensées par `Witkowski (2010)` (`54,5 %` contre `27,3 %`) ne soutient pas la PNL ; `4` ECR sur `5` dans `Sturt et coll. (2012)` ne montrent aucune différence clinique significative entre groupes.
 - **Inférences :** les améliorations observées dans les études non contrôlées comme `Bigley et coll. (2010)` proviennent vraisemblablement d'ingrédients psychologiques non spécifiques (attention soignante, relaxation, exposition graduée) sans rapport avec le modèle théorique PNL.
 - **Ce qui reste inconnu :** la comparaison rigoureuse d'interventions inspirées de la PNL face aux thérapies cognitivo-comportementales standardisées reste non établie faute d'essais indépendants à faible risque de biais.
 

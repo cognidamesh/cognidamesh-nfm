@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Si le bleu de méthylène IV (méthémoglobinémie) et le DMSO intravésical (cystite interstitielle) ont des AMM strictes, aucun usage anticancéreux ou de « biohacking » n'est validé. Ces détournements exposent au syndrome sérotoninergique, à l'hémolyse, aux brûlures caustiques et aux embolies gazeuses."
 claimReviewed: "Le bleu de méthylène pris hors AMM, le DMSO et le peroxyde d'hydrogène (voie orale ou intraveineuse) guérissent le cancer, renforcent durablement la cognition ou soignent des maladies chroniques."
 evidenceReason: "Si le bleu de méthylène IV (méthémoglobinémie) et le DMSO intravésical (cystite interstitielle) ont des AMM strictes, aucun usage anticancéreux ou de « biohacking » n'est validé ; ces détournements exposent à des toxicités graves (syndrome sérotoninergique, hémolyse, brûlures caustiques et embolies gazeuses)."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 88
@@ -79,7 +79,7 @@ Signaux d'alerte :
 
 - vente en ligne de bleu de méthylène « qualité réactif », de DMSO industriel ou de `H₂O₂` à `35 %` (« grade alimentaire ») avec des conseils d'ingestion ou de cure anticancéreuse ;
 - association promotionnelle du bleu de méthylène à la prise d'antidépresseurs ou d'anxiolytiques sans suivi médical ;
-- confusion volontaire entre une AMM hospitalière très étroite (méthémoglobinémie, cystite interstitielle) et un prétendu usage préventif ou curatif universel ;
+- amalgame entre une AMM hospitalière très étroite (méthémoglobinémie, cystite interstitielle) et un prétendu usage préventif ou curatif universel ;
 - encouragement à arrêter ou retarder un traitement oncologique pour suivre un protocole d'« oxygénothérapie » ou de « biohacking ».
 
 ## Sources et lectures complémentaires

@@ -6,8 +6,8 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucune preuve ne montre que la méthode Simonton ou la visualisation mentale prolonge la survie ou fait régresser les tumeurs. La relaxation et le soutien psychologique apportent seulement un bénéfice symptomatique modeste de faible certitude."
 claimReviewed: "La méthode Simonton (visualisation mentale des défenses immunitaires contre la tumeur) prolonge la survie ou favorise la guérison du cancer."
-evidenceReason: "Aucune preuve clinique ne démontre que la méthode Simonton ou la visualisation mentale prolonge la survie ou réduit la taille des tumeurs. Les analyses critiques (Coyne et Tennen 2010) et l'essai randomisé de Walker et coll. (1999, 96 patientes) réfutent toute différence tumorale inter-groupes. Si la relaxation et l'accompagnement psychologique apportent un soutien modeste sur l'anxiété et la qualité de vie (revue Cochrane 2023 de faible certitude), attribuer la guérison à l'état d'esprit expose à la culpabilisation et au retard de soins."
-updated: "2026-12-29"
+evidenceReason: "Aucune preuve clinique ne démontre que la méthode Simonton ou la visualisation mentale prolonge la survie ou réduit la taille des tumeurs. Les analyses critiques (Coyne et Tennen 2010) et l'essai randomisé de Walker et coll. (1999, 96 patientes) n'ont retrouvé aucune différence inter-groupes de réponse tumorale clinique ou pathologique. Si la relaxation et l'imagerie guidée en soin de support apportent un soulagement symptomatique modeste de faible qualité (Roffe et coll. 2005, Danon et coll. 2022), attribuer la guérison à l'état d'esprit expose à la culpabilisation et au retard de soins."
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 106
@@ -91,6 +91,8 @@ Signaux d'alerte :
 ## Sources et lectures complémentaires
 
 ### Évaluations, études et textes officiels
+
+**Revues Cochrane (CDSR).** Le statut éditorial actuel de `CD008729.pub3` reste à confirmer auprès de l’éditeur. Elle est citée uniquement à titre de contexte documentaire sur les interventions psychologiques générales dans le cancer du sein et ne détermine ni la note ni les alertes de sécurité. [Critères de vérification](/fr/methodologie/).
 
 - **CAM-Cancer (NAFKAM / Université de Tromsø).** [*Simonton Method*](https://cam-cancer.org/simonton-method).
 - **NAFKAM (Norvège).** [*Simonton Method*](https://nafkam.no/en/simonton-method).

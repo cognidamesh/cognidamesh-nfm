@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice thérapeutique démontré. Des complications oculaires et un cas de déséquilibre métabolique grave ont été décrits. Leur fréquence n’est pas connue."
 claimReviewed: "Boire de l’urine ou l’appliquer sur une plaie ou dans l’œil traite une maladie."
 evidenceReason: "Aucun bénéfice thérapeutique établi. Des complications oculaires et métaboliques sont documentées."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 26
@@ -61,7 +61,7 @@ Ogunshe et coll. (2010) ont étudié des échantillons d’urine d’enfants et 
 
 ### Effets contextuels
 
-Les améliorations parfois ressenties après un changement alimentaire simultané, ou dans des affections bénignes spontanément résolutives, relèvent de l'évolution naturelle de la maladie, de l'effet placebo et de l'engagement psychologique dans un rituel exigeant.
+Les améliorations parfois ressenties après un changement alimentaire simultané, ou dans des affections bénignes spontanément résolutives, relèvent de la [réponse placebo globale](/fr/dossiers/placebo-nocebo-effets-contextuels/) (évolution naturelle, régression vers la moyenne et co-interventions), des effets contextuels et de l'engagement psychologique dans un rituel exigeant.
 
 ### Repères épistémiques
 

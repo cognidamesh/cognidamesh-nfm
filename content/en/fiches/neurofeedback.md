@@ -4,9 +4,9 @@ slug: "neurofeedback"
 section: "fiches"
 category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
-summary: "Meta-analyses relying on probably blinded outcomes find no meaningful group-level benefit of neurofeedback on core ADHD symptoms. France's HAS (2024 ADHD, 2026 ASD) does not recommend it outside supervised research."
+summary: "Meta-analyses relying on probably blinded outcomes find no meaningful group-level benefit of neurofeedback on total ADHD symptoms. France's HAS (2024 ADHD, 2026 ASD) does not recommend it outside supervised research."
 claimReviewed: "Commercial neurofeedback effectively treats ADHD, autism spectrum disorder (ASD), and various neuropsychiatric conditions by retraining brainwaves."
-evidenceReason: "Meta-analyses relying on probably blinded outcomes (Westwood et al. 2025, Cortese et al. 2016) find no meaningful group-level reduction in core ADHD symptoms; France's HAS (2024 ADHD, reco463 2026 ASD) does not recommend it outside supervised research."
+evidenceReason: "Meta-analyses relying on probably blinded outcomes (Westwood et al. 2025, Cortese et al. 2016) find no meaningful group-level reduction in total ADHD symptoms; France's HAS (2024 ADHD, reco463 2026 ASD) does not recommend it outside supervised research."
 updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, **unvalidated commercial neurofeedback**—marketed outside controlled trials and supervised clinical protocols—falls under **No evidence of specific efficacy**. Real-time recording of brain electrical activity via electroencephalography (EEG) and operant conditioning principles rely on genuine neurophysiological mechanisms. However, common commercial claims—that "retraining brainwaves" durably treats attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder (ASD), giftedness profiles, or anxiety—lack robust double-blind clinical support.
 
-The landmark meta-analysis by **Westwood et al. (2025)** (*JAMA Psychiatry*, `PMID 39661381`, `PMC11800020`) finds no statistically significant benefit on core ADHD symptoms when outcomes are assessed by probably blinded raters (`SMD = 0.04`, 95% CI `-0.10` to `0.18`). In addition, the longitudinal randomized trial by **Kuznetsova et al. (2026)** (`PMID 41758299`) shows that a child's ability to regulate the theta/beta ratio does not reliably predict symptom improvement. In France, the **Haute Autorité de santé (HAS)** concluded in September 2024 that evidence is insufficient to offer neurofeedback as an ADHD treatment, and in February 2026 (`reco463`) listed it among interventions not recommended for ASD.
+The landmark meta-analysis by **Westwood et al. (2025)** (*JAMA Psychiatry*, `PMID 39661381`, `PMC11800020`) finds no statistically significant benefit on total ADHD symptoms when outcomes are assessed by probably blinded raters (`SMD = 0.04`, 95% CI `-0.10` to `0.18`). In addition, the longitudinal randomized trial by **Kuznetsova et al. (2026)** (`PMID 41758299`) shows that a child's ability to regulate the theta/beta ratio does not reliably predict symptom improvement. In France, the **Haute Autorité de santé (HAS)** concluded in September 2024 that evidence is insufficient to offer neurofeedback as an ADHD treatment, and in February 2026 (`reco463`) listed it among interventions not recommended for ASD.
 
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -43,7 +43,7 @@ Promotional claims commonly highlight "neuroplasticity," "brainwave rebalancing,
 
 An EEG headset or cap does capture broad cortical electrical fluctuations at the scalp, and sensory feedback can teach users to nudge certain frequency bands during practice. The scientific bottleneck comes next: does transient modulation of a global scalp signal correct a causal neurodevelopmental mechanism, or chiefly reflect non-specific ingredients such as sustained focus, quiet sitting, structured coaching, and expectation of improvement?
 
-To tighten experimental standards, an international consortium published the **CRED-nf checklist** (*Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies*, **Ros et al., 2020**, `PMID 32176800`, `PMC7296848`). It recommends blinded or sham control arms, direct checks that specific neurophysiological learning occurred, and tests of whether that learning accounts for clinical change. **Thibault, Lifshitz, and Raz (2018)** (`PMID 29220482`, `PMC5837265`) previously cautioned that many commercial offers bypass these safeguards and conflate contextual effects with targeted brain modulation.
+To tighten experimental standards, an international consortium published the **CRED-nf design and reporting checklist** (*Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies*, **Ros et al., 2020**, `PMID 32176800`, `PMC7296848`). Where feasible, it recommends double-blind or sham control arms (noting that post-hoc blinding checks remain methodologically debated since CONSORT 2010), direct documentation of specific neurophysiological learning, and testing whether that learning accounts for clinical change. **Thibault, Lifshitz, and Raz (2018)** (`PMID 29220482`, `PMC5837265`) previously cautioned that many commercial offers bypass these safeguards and conflate contextual effects with targeted brain modulation.
 
 ### Official assessments and regulatory framing
 

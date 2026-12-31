@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No healing fluid or biofield is detectable under blinded conditions, and controlled studies show no objective improvement in pain, burns, or radiation dermatitis. Documented risks include delayed care, illegal practice, and abuse."
 claimReviewed: "Magnetic healers and fire-cutters transmit a fluid or biofield energy that objectively heals burns, radiation dermatitis, and chronic diseases, including at a distance."
 evidenceReason: "No biofield is detectable under blinded conditions, and controlled studies show no objective improvement in clinical toxicities or analgesic use, alongside risks of delayed care and abuse."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 42
@@ -65,13 +65,13 @@ Independent syntheses consistently fail to demonstrate specific efficacy:
 
 - **Astin, Harkness, and Ernst (2000)** (`PMID 10836918`) and its update by **Ernst (2003)** (`PMID 12778776`) conclude that trials with low risk of bias do not support specific therapeutic effects of distant healing beyond placebo.
 - A systematic review by **Hauptmann et al. (2023)** (`PMID 36166091`) screened `2,477` records and analyzed `21` publications covering `1,375` cancer patients (mostly breast cancer) across Reiki, Therapeutic Touch, Healing Touch, and Polarity Therapy: high-quality studies showed no difference versus active or passive controls, and no long-term difference was detectable. An earlier synthesis by **Jain and Mills (2010)** (`PMID 19856109`, which required a published erratum in *Int J Behav Med* 2011;18(1):79–82, `PMC4969773`) reached more favorable conclusions that subsequent higher-quality reviews have not upheld.
-- In palliative care, **Pontes-Gomes and Reis-Pina (2026)** (`PMID 42108752`, `9` studies, `415` participants) rated certainty as very low due to high risk of bias and heterogeneity, precluding any efficacy claim.
+- In palliative care, **Pontes-Gomes and Reis-Pina (2026)** (`PMID 42108752`, `9` studies, `415` participants) rated certainty as very low due to high risk of internal bias and heterogeneity, precluding any efficacy claim.
 
 No active, independent *Cochrane Database of Systematic Reviews* (CDSR) review supports magnetic healing or fire-cutters: reviews `CD006535` (**So et al., 2013**, `PMID 24271739`, on touch therapies for pain) and `CD002766` (**O'Mathúna, 2016**, `PMID 27581995`, on acute wounds) have been **withdrawn / retracted** and are excluded as clinical evidence, while `CD006240` (**Robinson, Biley, and Dolk, 2007**, `PMID 17636838`, on anxiety disorders, publisher status unconfirmed) is an empty review containing `0` randomized trials.
 
 ### Epistemic status
 
-- **Established facts:** no healing biofield or magnetic fluid is detectable, and blinded practitioners perform at random chance (`PMID 9533499`); in French radiotherapy patients, consulting a fire-cutter produces no objective reduction in radiation toxicity or analgesic use (`PMID 29113407`); high-quality bioenergy trials in oncology find no difference over controls (`PMID 36166091`).
+- **Established facts:** no healing biofield or magnetic fluid is detectable, and blinded practitioners perform at random chance (`PMID 9533499`); in French radiotherapy patients, consulting a fire-cutter produces no objective reduction in radiation toxicity or analgesic use (`PMID 29113407`); high-quality bioenergy trials in oncology find no significant difference over controls (`PMID 36166091`).
 - **Inferences:** high subjective satisfaction among patients likely reflects supportive listening, positive expectations, natural symptom recovery, and contextual effects analyzed in [Placebo, nocebo, and contextual effects](/en/dossiers/placebo-nocebo-effets-contextuels/).
 - **What remains unknown:** the exact incidence of delayed diagnosis or clinical harm linked to healers in France outside hospital cohorts remains unknown due to the absence of mandatory reporting.
 
@@ -93,6 +93,8 @@ Warning signs to watch for:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Reviews `CD006535.pub3` and `CD002766.pub6` are officially withdrawn and excluded from probative support; the current editorial status of `CD006240.pub2` (0 included trials) remains pending confirmation with the publisher. They are cited for documentary context only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
 
 - **French National Council of Physicians (CNOM).** [*Les pratiques de soins non conventionnelles et leurs dérives*](https://www.conseil-national.medecin.fr/sites/default/files/2025-05/cnom_psnc.pdf) (June 2023, adopted 3 February 2023, posted online May 2025); [*Code de déontologie médicale — Article 30 (R.4127-30 CSP)*](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-generaux-medecins-art-2-31/article-30-complicite-dexercice-illegal).
 - **MIVILUDES (French Ministry of the Interior).** [*Rapport d'activité 2022–2024*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-08/MIVILUDES-RAPPORT-24accessible.pdf) (August 2025); [*Les idéologies sectaires à l'assaut de la Santé*](https://www.miviludes.interieur.gouv.fr/sites/miviludes/files/medias/documents/2025-07/Les%20id%C3%A9ologies%20sectaires%20%C3%A0%20l'assaut%20de%20la%20Sant%C3%A9_11%2005%202023_1.pdf) (11 May 2023).

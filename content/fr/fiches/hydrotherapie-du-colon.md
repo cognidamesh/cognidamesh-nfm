@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Les irrigations du côlon vendues pour la « détox » n’ont pas de bénéfice démontré et peuvent entraîner des complications graves. Certaines irrigations médicales répondent à des indications précises."
 claimReviewed: "Les irrigations du côlon vendues pour la détoxification éliminent des toxines et améliorent la santé générale sans danger."
 evidenceReason: "La détoxification n’est pas démontrée. Des infections et perforations sont documentées."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 9
@@ -29,7 +29,7 @@ Cette analyse sépare trois niveaux de connaissance :
 - **Interprétation.** La balance bénéfice-risque paraît défavorable pour la « détox ». La préparation à un examen et l’irrigation transanale encadrée pour certains troubles du transit ou de la continence répondent à d’autres objectifs.
 - **Ce qui reste inconnu :** La fréquence exacte des effets indésirables mineurs à graves survenant dans les centres privés de bien-être ou cabinets non médicaux en France, faute de registre obligatoire.
 
-> *Mention informative : cette fiche synthétise la littérature médicale et les analyses critiques publiées à titre purement informatif. Elle ne remplace ni un avis médical ni une exploration gastro-entérologique.*
+> *Mention informative : cette fiche synthétise la littérature médicale, les avis réglementaires et les analyses critiques publiées à titre purement informatif. Elle ne constitue ni un avis médical ni un diagnostic et ne remplace pas une exploration gastro-entérologique.*
 
 ## 2. Origines et promesses thérapeutiques
 

@@ -3,7 +3,7 @@ title: "Cognidamesh-NFM — Information scientifique sur les pseudo-sciences et 
 slug: "index"
 section: "home"
 summary: "Base de connaissances indépendante et sourcée évaluant les pratiques de santé non conventionnelles à la lumière du consensus scientifique."
-updated: "2026-12-14"
+updated: "2026-12-31"
 readingTime: "3 min"
 author: "Cognidamesh-NFM"
 license: "CC-BY-SA-4.0"
@@ -13,7 +13,7 @@ license: "CC-BY-SA-4.0"
 
 Cognidamesh-NFM est un **site web en cours de construction**. Cette base de connaissances reste en développement actif : les fiches, les dossiers et les formats techniques évoluent et font l'objet de révisions régulières.
 
-Vous cherchez une pratique ? Ouvrez le [répertoire](/fr/fiches/) ou consultez directement les dossiers sur [la santé des jeunes enfants](/fr/dossiers/perinatalite-petite-enfance/) et [les effets placebo et nocebo](/fr/dossiers/placebo-nocebo-effets-contextuels/). La page [À propos](/fr/a-propos/) explique les vérifications et le rôle des agents IA.
+Vous cherchez une pratique ? Ouvrez le [répertoire](/fr/fiches/) ou parcourez les [sept dossiers thématiques](/fr/dossiers/) (périnatalité et petite enfance, effets placebo et nocebo, anthroposophie, oncologie intégrative, santé au travail, autisme et TDAH). La page [À propos](/fr/a-propos/) explique les vérifications et le rôle des agents IA (sans revue systématique par un comité de pairs cliniciens humains).
 
 ## Pourquoi ce repère existe
 
@@ -26,7 +26,7 @@ Cognidamesh-NFM propose un accès direct à l'état des connaissances médicales
 Le site s'organise autour de trois ensembles complémentaires, publiés en version bilingue français-anglais :
 
 - **[Le répertoire des pratiques évaluées](/fr/fiches/)** regroupe des fiches synthétiques classées par domaine et par niveau de preuve clinique. Chaque fiche examine l'origine des allégations, leur compatibilité avec les lois de la physique et de la physiologie, les essais contrôlés disponibles et les risques documentés (toxicité, retards de soins, dérives commerciales ou sectaires).
-- **[Les dossiers thématiques](/fr/dossiers/)** abordent des questions transversales clés : le dossier consacré à la [périnatalité et à la petite enfance](/fr/dossiers/perinatalite-petite-enfance/) et celui dédié aux [effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/).
+- **[Les dossiers thématiques](/fr/dossiers/)** réunissent sept synthèses transversales : [périnatalité et petite enfance](/fr/dossiers/perinatalite-petite-enfance/), [effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/), [anthroposophie](/fr/dossiers/anthroposophie/), [oncologie intégrative](/fr/dossiers/oncologie-integrative/), [santé intégrative et prévention en entreprise](/fr/dossiers/sante-integrative-entreprise-qvct/), [autisme (TSA)](/fr/dossiers/autisme-tsa-pratiques-non-validees/) et [TDAH](/fr/dossiers/tdah-troubles-attention-fakemeds/).
 - **[La méthodologie d'évaluation](/fr/methodologie/)** détaille la grille à quatre niveaux de preuve, les critères de plausibilité biologique et la distinction stricte entre sources officielles et littérature primaire (Palier 1) d'une part, et sources fiables de vulgarisation scientifique et de synthèse des connaissances (Palier 2) d'autre part. La page [À propos](/fr/a-propos/) précise l'indépendance éditoriale du projet.
 
 Chaque page existe également en Markdown brut (`<route>index.md`), accompagnée d'un index pour agents et outils documentaires (`/AGENTS.md`, `/llms.txt` et `/api/catalog.json`).

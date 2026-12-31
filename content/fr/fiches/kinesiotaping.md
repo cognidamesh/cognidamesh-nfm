@@ -6,8 +6,8 @@ category: "pratiques-manuelles-physiques"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Les revues de référence et l'essai randomisé de Parreira et coll. (2014) ne montrent pas de supériorité cliniquement pertinente du kinesiotaping face au sham taping et réfutent le mécanisme des convolutions cutanées. Les signaux positifs récents restent à court terme et très hétérogènes."
 claimReviewed: "Le kinesiotaping (K-taping) soulage durablement les douleurs musculosquelettiques, améliore la proprioception et draine la lymphe grâce aux convolutions cutanées ou à la couleur des bandes."
-evidenceReason: "Les revues de référence et l'essai contrôlé de Parreira et coll. (2014) ne démontrent pas de supériorité cliniquement pertinente face au sham taping ni au strap classique et réfutent le mécanisme des convolutions ; les signaux positifs récents restent très hétérogènes et à court terme (I² > 94 %)."
-updated: "2026-12-29"
+evidenceReason: "Les revues de référence et l'essai contrôlé de Parreira et coll. (2014) ne démontrent pas de supériorité cliniquement pertinente face au sham taping ni aux autres interventions actives et remettent en cause le mécanisme des convolutions ; les signaux positifs récents restent très hétérogènes et à court terme (I² > 94 %)."
+updated: "2026-12-31"
 readingTime: "8 min"
 author: "Cognidamesh-NFM"
 order: 94
@@ -50,9 +50,9 @@ Coller une bande adhésive élastique sur la peau provoque effectivement des aff
 
 ## État des preuves cliniques
 
-La revue systématique de référence de **Parreira et coll. (2014)** (*J Physiother*, `PMID 24856938`) a évalué `12` essais contrôlés randomisés regroupant `495` participants atteints de troubles musculosquelettiques variés (épaule, genou, lombaires, cou, fascia plantaire), pour une qualité méthodologique modérée (score **PEDro** moyen de `6,1/10`). Les auteurs concluent que les données ne soutiennent pas l'usage clinique du Kinesio Taping : il ne surpasse pas globalement le *sham taping* (placebo) ni les interventions actives, et les rares différences observées sont de faible amplitude et probablement non cliniquement pertinentes.
+La revue systématique de référence de **Parreira et coll. (2014)** (*J Physiother*, `PMID 24856938`) a évalué `12` essais contrôlés randomisés regroupant `495` participants atteints de troubles musculosquelettiques variés (épaule, genou, lombaires, cou, fascia plantaire), pour une qualité méthodologique modérée (score **PEDro** moyen de `6,1/10`). Les auteurs concluent que les données ne soutiennent pas l'usage clinique du Kinesio Taping : il ne surpasse pas globalement le *sham taping* (bande factice sans tension) ni les interventions actives, et les rares différences observées sont de faible amplitude et probablement non cliniquement pertinentes.
 
-La même équipe a testé directement l'hypothèse mécanistique dans un essai contrôlé randomisé (**Parreira et coll., 2014**, `PMID 24952836`) incluant `148` participants souffrant de lombalgie chronique non spécifique (`8` séances sur `4` semaines, suivi à `12` semaines). Une pose avec tension de `10`–`15 %` destinée à créer des convolutions cutanées n'a montré aucune supériorité face à une bande appliquée sans tension (*sham*) à `4` semaines pour la douleur (`MD = −0,4` point, IC à `95 %` : `−1,3` à `0,4`) ni pour l'incapacité (`MD = −0,3`, `−1,9` à `1,3`), avec seulement un léger écart sur l'effet global perçu (`MD = 1,4`, `0,3` à `2,5`), ce qui remet directement en cause le mécanisme revendiqué.
+La même équipe a testé directement l'hypothèse mécanistique dans un essai contrôlé randomisé (**Parreira et coll., 2014**, `PMID 24952836`) incluant `148` participants souffrant de lombalgie chronique non spécifique (`8` séances sur `4` semaines, suivi à `12` semaines). Une pose avec tension de `10`–`15 %` destinée à créer des convolutions cutanées n'a montré aucune supériorité face à une bande appliquée sans tension (*sham*) à `4` semaines pour la douleur (`MD = −0,4` point, IC à `95 %` : `−1,3` à `0,4`) ni pour l'incapacité (`MD = −0,3`, `−1,9` à `1,3`), avec seulement un léger écart sur l'effet global perçu (`MD = 1,4`, `0,3` à `2,5`), ce qui remet directement en cause le mécanisme revendiqué des convolutions cutanées (la bande sans tension partageant par ailleurs les effets tactiles superficiels du collage).
 
 Ces conclusions concordent avec la méta-analyse antérieure de **Williams et coll. (2012)** (*Sports Med*, `PMID 22124445`), qui jugeait les preuves trop faibles ou triviales pour conclure à un effet clinique substantiel dans le traitement ou la prévention des blessures sportives.
 
@@ -61,7 +61,7 @@ Ces conclusions concordent avec la méta-analyse antérieure de **Williams et co
 Plus récemment, trois méta-analyses rapportent des signaux positifs à court terme, à interpréter avec prudence :
 
 - **Entorse aiguë de cheville (Zuo et coll., 2026, `PMID 41945586`, `PMC13087871`) :** sur `8` essais randomisés (`582` participants) évaluant le kinesiotaping à court terme (`3`–`5` jours, souvent bande en « I »), les auteurs calculent une baisse de la douleur (`SMD = −0,63`, IC à `95 %` : `−1,25` à `−0,01`, `I² = 94,1 %`, `p = 0,047`), une amélioration fonctionnelle (`SMD = 0,72`, `0,10` à `1,34`, `I² = 94,5 %`, `p = 0,023`) et une baisse de l'œdème (`SMD = −0,29`, `−0,48` à `−0,10`, `I² = 77,5 %`, `p = 0,002`). Toutefois, l'hétérogénéité extrême (`I² > 94 %` pour la douleur et la fonction), le suivi très court et les limites d'aveugle empêchent de généraliser ce résultat.
-- **Épicondylite latérale (Tayyab et coll., 2025, `PMID 41607989`, `PMC12835835`) et cervicalgies (Hu et coll., 2024, `PMID 39039345`, `PMC11393280`) :** ces synthèses décrivent également des améliorations modestes en complément d'exercices ou à court terme, dans des contextes où l'aveugle parfait face à un bandage adhésif reste difficile à garantir.
+- **Épicondylite latérale (Tayyab et coll., 2025, `PMID 41607989`, `PMC12835835`) et cervicalgies (Hu et coll., 2024, `PMID 39039345`, `PMC11393280`) :** ces synthèses décrivent également des améliorations modestes en complément d'exercices ou à court terme, dans des essais non pharmacologiques où l'aveuglement du praticien est impossible et celui des participants reste difficile à maintenir (visibilité sans bande témoin ou perception de la tension).
 
 ### Repères épistémiques
 

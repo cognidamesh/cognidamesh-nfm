@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Rosa et al.'s blinded trial (JAMA 1998) refuted practitioners' ability to detect a human energy field (44% accuracy, consistent with chance). Recent reviews find no high-quality evidence, and two Cochrane CDSR reviews have been withdrawn."
 claimReviewed: "Therapeutic Touch detects and rebalances a non-physical 'human energy field' above the body to heal wounds, relieve pain, or treat anxiety."
 evidenceReason: "Rosa et al.'s blinded trial (JAMA 1998) refuted practitioners' ability to detect an energy field (44% accuracy, consistent with chance); recent reviews (Garrett & Riou 2021, Pontes-Gomes & Reis-Pina 2026) find no high-quality evidence, and two Cochrane CDSR reviews have been withdrawn."
-updated: "2026-12-29"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 93
@@ -46,14 +46,14 @@ Proponents assert that illness reflects an "imbalanced human energy field" detec
 ### Official assessments and French regulatory negative check
 
 - **NCCIH / NIH (United States — *Reiki* / biofield context):** notes there is no scientific evidence that a human energy field exists, and that clinical data for biofield practices remain very limited or low quality.
-- **Cancer Research UK (*Healing*):** states there is no scientific evidence that energy healing cures or treats cancer; while some patients feel calmer, it must never replace standard medical treatment.
+- **Cancer Research UK (patient-facing clinical information resource, Tier 2 — *Healing*):** states there is no scientific evidence that energy healing cures or treats cancer; while some patients feel calmer, it must never replace standard medical treatment.
 - **French physiotherapy regulator negative check (CNOMK, September 2026):** unlike several other modalities listed in the *Tableau des techniques illusoires* issued by France's Order of Physiotherapists (11 September 2026 edition), "toucher thérapeutique" / "Therapeutic Touch" is not listed by name (zero occurrences in text search). That omission reflects scope only and does not imply scientific validation.
 
 ## State of clinical evidence
 
 The blinded controlled experiment published in *JAMA* by **Rosa, Rosa, Sarner, and Barrett (1998)** (`PMID 9533499`) directly tested whether practitioners could sense this supposed human energy field, enrolling `21` experienced Therapeutic Touch practitioners (`1` to `27` years of practice). Each placed both hands behind an opaque screen while a coin flip determined which hand the experimenter hovered over (`14` practitioners × `10` trials and `7` × `20` trials, totaling `280` trials). Practitioners identified the hand correctly in `123` of `280` trials (`44%`, exact `43.93%`), a result consistent with chance (`50%`). Accuracy showed no significant correlation with years of experience (`r = 0.23`).
 
-Twenty-three years later, the rapid evidence assessment by **Garrett and Riou (2021)** (*Nurs Open*, `PMID 33742792`, `PMC8363410`) surveyed `21` studies published between 2009 and 2020 (`15` randomized trials, `1,302` patients total) across pain, anxiety, sleep, nausea, and function. Although `18` of `21` studies reported positive outcomes, only `4` carried a low risk of bias: most were underpowered with major methodological flaws, leaving no high-quality evidence supporting the claimed benefits.
+Twenty-three years later, the rapid evidence assessment by **Garrett and Riou (2021)** (*Nurs Open*, `PMID 33742792`, `PMC8363410`) surveyed `21` studies published between 2009 and 2020 (`15` randomized trials, `1,302` patients total) across pain, anxiety, sleep, nausea, and function. Although `18` of `21` studies reported positive outcomes, only `4` carried a low risk of bias: most carried a high risk of internal bias (Level 1) or small, underpowered sample sizes (the high positivity rate across small trials also being compatible with small-study effects or publication bias, Level 2), leaving no high-quality evidence supporting the claimed benefits.
 
 In palliative and end-of-life care, the systematic review by **Pontes-Gomes and Reis-Pina (2026)** (*Palliat Med*, `PMID 42108752`, `PMC13365623`) examined `9` studies (`415` participants) on Reiki and Therapeutic Touch. Heterogeneous data of very low certainty prevented any firm conclusion on symptom burden or quality of life. Only `1` study actively tracked adverse events, reporting `1` serious adverse event potentially related to the intervention.
 
@@ -90,8 +90,9 @@ Red flags:
 
 ### Evidence reviews, studies and official documents
 
+**Cochrane reviews (CDSR).** Reviews `CD002766.pub6` and `CD006535.pub3` are officially withdrawn (cited solely for traceability), and the current editorial status of `CD006240.pub2` remains pending confirmation with the publisher. They are cited for documentary context only and do not determine the rating or safety warnings. [Review criteria](/en/methodologie/).
+
 - **NCCIH / NIH (US).** [*Reiki (biofield therapy context)*](https://www.nccih.nih.gov/health/reiki).
-- **Cancer Research UK (UK).** [*Healing (spiritual healing and energy therapies)*](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/healing).
 - **Rosa L, Rosa E, Sarner L, Barrett S (1998).** *A close look at therapeutic touch*. *JAMA* 279(13):1005-10. PMID: `9533499`. DOI: [`10.1001/jama.279.13.1005`](https://doi.org/10.1001/jama.279.13.1005). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/9533499/).
 - **Garrett B, Riou M (2021).** *A rapid evidence assessment of recent therapeutic touch research*. *Nurs Open* 8(5):2318-2330. PMID: `33742792`. DOI: [`10.1002/nop2.841`](https://doi.org/10.1002/nop2.841). `PMC8363410`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33742792/).
 - **Pontes-Gomes R, Reis-Pina P (2026).** *Reiki and Therapeutic Touch for symptom burden and quality of life in palliative settings: A systematic review*. *Palliat Med* 40(7):958-970. PMID: `42108752`. DOI: [`10.1177/02692163261437606`](https://doi.org/10.1177/02692163261437606). `PMC13365623`. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42108752/).
@@ -110,6 +111,7 @@ Red flags:
 - **McGill OSS** · EN — [Therapeutic Touch](https://www.mcgill.ca/oss/article/did-you-know-quackery/therapeutic-touch) (explainer on the history and lack of scientific basis for therapeutic touch).
 - **Science-Based Medicine** · EN — [Imbalanced Energy Field is not a valid diagnosis and Therapeutic Touch is pseudoscience](https://sciencebasedmedicine.org/imbalanced-energy-field-is-not-a-valid-diagnosis-and-therapeutic-touch-is-pseudoscience-so-why-cant-nurses-just-give-it-up/) (critical essay on the persistence of therapeutic touch in parts of nursing practice).
 - **The Skeptic (UK)** · EN — [Therapeutic Touch: another health scam from America](https://www.skeptic.org.uk/2011/10/therapeutic-touch-another-health-scam-from-america/) (historical and experimental review from 2011, updated 2022, of therapeutic touch).
+- **Cancer Research UK** · EN — [Healing (spiritual healing and energy therapies)](https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/healing) (clinical patient information page on energy therapies in oncology).
 - **La Menace Théoriste** · FR — [Les coupeurs de feu [PSNC]](https://menace-theoriste.fr/les-coupeurs-de-feu-psnc/) (critical dossier on energy healing and 'fire-cutters' in French-speaking contexts).
 - **La Menace Théoriste** · FR — [1784 : débunkage du fluide magnétique](https://menace-theoriste.fr/1784-debunkage-du-fluide-magnetique-bureau-du-bizarre/) (historical overview of the 1784 blind investigation of 'magnetic fluid').
 - **UNADFI** · FR — [Le Reiki](https://www.unadfi.org/actualites/domaines-dinfiltration/sante-et-bien-etre/pratiques-non-conventionnelles/le-reiki/) (monitoring overview of hands-on energy therapies related to therapeutic touch).

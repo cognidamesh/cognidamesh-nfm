@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "L'unique essai contrôlé randomisé français sur le packing (Delion et coll., 2018) ne montre aucune différence entre enveloppement humide froid et drap sec (p = 0,55) et manque de groupe sans enveloppement. La HAS (2012, 2018, 2026), le KCE belge (2014) et la circulaire de 2016 s'opposent à cette pratique."
 claimReviewed: "Le packing (enveloppement corporel dans des draps humides et froids) constitue une prise en charge thérapeutique efficace des comportements graves dans les troubles du spectre de l'autisme."
 evidenceReason: "L'essai français Delion et coll. (2018) n'a montré aucune différence entre enveloppement humide froid et drap sec (p = 0,55) et manquait de bras sans enveloppement ; la HAS (2012, 2018, et février 2026 « preuve de leur absence d'effet »), le KCE (2014) et la circulaire ministérielle de 2016 (mise en danger / lutte contre la maltraitance) proscrivent cette pratique."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min"
 author: "Cognidamesh-NFM"
 order: 62
@@ -39,7 +39,7 @@ Les promoteurs invoquaient à l'origine une « contenance » destinée à pallie
 
 ### Concepts non falsifiables et hypothèse sensorielle réfutée
 
-Les concepts métapsychologiques du « Moi-peau » ou de l'« angoisse de morcellement » ne correspondent à aucun mécanisme neurobiologique mesurable et contredisent la compréhension scientifique actuelle des troubles du neurodéveloppement (**P0**). Quant à l'hypothèse secondaire d'un effet spécifique du froid sur l'irritabilité ou la régulation sensorielle, elle a été invalidée par l'essai clinique de ses propres promoteurs (`PMID 29958284`), qui n'a observé aucun écart entre drap humide froid et drap sec.
+Les concepts métapsychologiques du « Moi-peau » ou de l'« angoisse de morcellement » ne correspondent à aucun mécanisme neurobiologique mesurable et contredisent la compréhension scientifique actuelle des troubles du neurodéveloppement (**P0**). Quant à l'hypothèse secondaire d'un effet spécifique du froid sur l'irritabilité ou la régulation sensorielle, elle n'a pas été confirmée par l'essai clinique de faisabilité de ses propres promoteurs (`PMID 29958284`, `n = 41` analysés), qui n'a mis en évidence aucune différence statistiquement significative entre drap humide froid et drap sec (`p = 0,55`), dans un protocole de faible puissance et dépourvu de bras sans enveloppement.
 
 ### Évolution convergente des autorités sanitaires (2010–2026)
 
@@ -61,7 +61,7 @@ L'unique essai contrôlé randomisé de faisabilité conduit en France (**Delion
 ### Repères épistémiques
 
 - **Faits établis :** la HAS (février `2026`, p. `28`), le KCE (`2014`, rec. `74`) et la circulaire ministérielle `2016/126` (CPOM) convergent contre le *packing* ; l'unique ECR français (`PMID 29958284`) ne montre aucune supériorité du drap humide froid sur le drap sec (`p = 0,55`) et manque de bras sans enveloppement.
-- **Inférences :** la baisse moyenne des scores observée dans les deux bras de Delion et coll. (`-10,90` points combinés) reflète la prise en charge institutionnelle multidisciplinaire, les traitements médicamenteux associés, l'attention soignante et la régression vers la moyenne plutôt qu'un effet de l'enveloppement.
+- **Inférences :** en l'absence de bras sans enveloppement, la baisse moyenne des scores observée dans les deux bras de Delion et coll. (`-10,90` points combinés) s'explique plausiblement par la prise en charge institutionnelle multidisciplinaire, les traitements médicamenteux associés, l'attention soignante, l'évolution naturelle et la régression vers la moyenne, sans qu'un effet propre de l'enveloppement puisse être démontré.
 - **Ce qui reste inconnu :** la persistance éventuelle de pratiques résiduelles informelles ou rebaptisées dans certaines unités sanitaires non soumises au périmètre médico-social des CPOM, en l'absence d'audit national récent.
 
 ## Risques documentés, pertes de chance et vigilance
@@ -74,7 +74,7 @@ L'unique essai contrôlé randomisé de faisabilité conduit en France (**Delion
 Signaux d'alerte :
 
 - proposition d'« enveloppements thérapeutiques froids » ou de rééducation du « Moi-peau » pour calmer des crises auto-agressives ;
-- justification du *packing* par l'essai de `2018` en omettant que l'écart entre drap humide et drap sec était nul (`p = 0,55`) et sans bras sans enveloppement ;
+- justification du *packing* par l'essai de `2018` en omettant l'absence de différence statistiquement significative entre drap humide et drap sec (`p = 0,55`) et l'absence de bras sans enveloppement ;
 - absence de respect de l'interdiction médico-sociale (`CPOM`) ou des recommandations HAS de février `2026`.
 
 ## Sources et lectures complémentaires

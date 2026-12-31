@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "No established benefit for discs or cartilage. Injections carry infection and toxicity risks. The national nursing disciplinary chamber imposed sanctions in 2023."
 claimReviewed: "Subcutaneous hydrotomy injections rehydrate spinal discs and regenerate cartilage without major risk."
 evidenceReason: "Disc regeneration is unproven. Injections carry a risk of infection."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "7 min read"
 author: "Cognidamesh-NFM"
 order: 8
@@ -54,7 +54,7 @@ French medical and judicial bodies have issued firm rulings against the practice
 
 The cited studies do not establish any specific benefit of percutaneous hydrotomy for the claimed indications. Disciplinary decisions address professional duties and cannot measure treatment effects.
 
-Case testimonials and promotional clinic brochures lack randomization and sham saline controls, making it impossible to separate brief pain fluctuations from natural symptom resolution or the strong contextual impact of an elaborate infusion ritual. Likewise, the randomized trial by **McAlindon et al. (2017, *JAMA*, `PMID 28510679`)**, sometimes cited out of context to promote saline injections in knee osteoarthritis, actually used intra-articular saline as the placebo control arm against triamcinolone—showing ongoing cartilage loss in both groups—and provides no support for subcutaneous hydrotomy.
+Case testimonials and promotional clinic brochures lack randomization and sham-injection controls, making it impossible to separate brief pain improvement from natural symptom resolution, regression to the mean, rest, or the contextual effects of an invasive technical procedure. Likewise, the randomized trial by **McAlindon et al. (2017, *JAMA*, `PMID 28510679`)**, sometimes cited out of context to promote saline injections in knee osteoarthritis, actually used intra-articular saline as the placebo control arm against triamcinolone—showing ongoing cartilage loss in both groups—and provides no support for subcutaneous hydrotomy.
 
 ## 5. Documented risks, loss of opportunity, and red flags
 

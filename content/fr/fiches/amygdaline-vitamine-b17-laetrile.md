@@ -4,10 +4,10 @@ slug: "amygdaline-vitamine-b17-laetrile"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "L'amygdaline n'est pas une vitamine. La revue Cochrane CD005476.pub4 conclut à une balance bénéfice-risque négative (zéro essai randomisé probant) face au risque d'intoxication aiguë potentiellement mortelle au cyanure (ARfD EFSA 20 µg/kg pc)."
+summary: "L'amygdaline n'est pas une vitamine. Les agences sanitaires (EFSA, ANSES, NCI, Santé Canada) alertent sur le risque d'intoxication aiguë potentiellement mortelle au cyanure (ARfD EFSA 20 µg/kg pc), sans essai randomisé probant (contexte documentaire : CD005476.pub4)."
 claimReviewed: "L'amygdaline (« vitamine B17 »), le laetrile et les noyaux d'abricot amers préviennent ou guérissent le cancer en ciblant sélectivement les cellules tumorales."
-evidenceReason: "N'est pas une vitamine ; balance bénéfice-risque sans ambiguïté négative (Cochrane CD005476, 0 essai randomisé probant) avec risque d'intoxication aiguë potentiellement mortelle au cyanure (ARfD EFSA 20 µg/kg pc)."
-updated: "2026-12-29"
+evidenceReason: "N'est pas une vitamine ; les agences sanitaires (EFSA, ANSES, NCI, Santé Canada) soulignent le risque d'intoxication aiguë potentiellement mortelle au cyanure (ARfD EFSA 20 µg/kg pc) et l'absence d'efficacité démontrée (contexte documentaire : CD005476.pub4, 0 essai randomisé probant)."
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 82
@@ -18,11 +18,11 @@ license: "CC-BY-SA-4.0"
 
 Dans le référentiel Cognidamesh-NFM, l'amygdaline — commercialisée à tort sous le nom de « vitamine B17 » — son dérivé semi-synthétique le laetrile et la consommation d'amandes amères de noyaux d'abricot à visée anticancéreuse relèvent du niveau **Réfuté scientifiquement ou risque majeur**. L'amygdaline **n'est pas une vitamine** : elle ne répond à aucune carence connue et n'assure aucune fonction nutritionnelle essentielle.
 
-La revue systématique indépendante Cochrane `CD005476.pub4` (`Milazzo et Horneber 2015`, `PMID 25918920`, stable en juillet 2018) n'identifie aucun essai contrôlé randomisé ni quasi-randomisé éligible parmi plus de `200` références et conclut à une **balance bénéfice-risque sans ambiguïté négative**, en raison du risque grave d'intoxication aiguë au cyanure. Les agences sanitaires européennes et nord-américaines (`EFSA`, `ANSES`, `NCI`, `Santé Canada`, `Sécurité alimentaire Luxembourg`) mettent explicitement en garde contre cette toxicité potentiellement mortelle.
+En contexte documentaire, la revue systématique indépendante Cochrane `CD005476.pub4` (`Milazzo et Horneber 2015`, `PMID 25918920`, stable en juillet 2018 ; statut éditeur actuel à confirmer) n'identifie aucun essai contrôlé randomisé ni quasi-randomisé éligible parmi plus de `200` références et conclut à une **balance bénéfice-risque sans ambiguïté négative**, en raison du risque grave d'intoxication aiguë au cyanure. Les agences sanitaires européennes et nord-américaines (`EFSA`, `ANSES`, `NCI`, `Santé Canada`, `Sécurité alimentaire Luxembourg`) mettent explicitement en garde contre cette toxicité potentiellement mortelle.
 
 | Usage ou allégation courante | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|
-| Amygdaline, laetrile, « vitamine B17 » ou amandes amères de noyaux d'abricot pour prévenir ou traiter le cancer | Réfuté scientifiquement ou risque majeur | Balance bénéfice-risque négative (`CD005476.pub4`, `PMID 25918920`) ; `0` essai randomisé éligible ; risque d'intoxication aiguë mortelle au cyanure (`ARfD` EFSA `20` µg/kg pc) et perte de chance oncologique. |
+| Amygdaline, laetrile, « vitamine B17 » ou amandes amères de noyaux d'abricot pour prévenir ou traiter le cancer | Réfuté scientifiquement ou risque majeur | Balance bénéfice-risque négative (EFSA, ANSES, NCI, Santé Canada ; contexte documentaire : `CD005476.pub4`, `PMID 25918920`, `0` essai randomisé éligible) ; risque d'intoxication aiguë mortelle au cyanure (`ARfD` EFSA `20` µg/kg pc) et perte de chance oncologique. |
 | Consommation de la chair du fruit abricot | Hors périmètre thérapeutique | Aliment courant parfaitement comestible et sûr (`EFSA 2016`, `Luxembourg F-153-01`) ; seule l'amande amère contenue dans le noyau dur renferme des doses préoccupantes d'amygdaline. |
 
 - **Plausibilité biologique : nulle (P0).** L'hypothèse selon laquelle une enzyme tumorale activerait l'amygdaline exclusivement dans les cellules cancéreuses est réfutée : l'hydrolyse survient dès la digestion sous l'action des enzymes intestinales et libère du cyanure d'hydrogène systémique qui empoisonne la respiration cellulaire de l'ensemble de l'organisme.
@@ -52,13 +52,13 @@ Toutes les autorités rappellent une distinction simple : la **chair de l'abrico
 
 ## État des preuves cliniques
 
-La principale évaluation systématique indépendante est la revue Cochrane `CD005476.pub4` (`Milazzo et Horneber 2015`, `PMID 25918920`, `PMC6513327`, *Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group*, déclarée stable en juillet 2018). Sur plus de `200` références examinées (`63` évaluées en 2006, `6` en 2011, `0` en 2015 et lors de la recherche actualisée de juin 2018), **aucune étude (`0` essai contrôlé randomisé ou quasi-randomisé)** ne satisfaisait aux critères d'inclusion. Les auteurs soulignent le risque considérable d'intoxication au cyanure, surtout après ingestion orale, et concluent à une balance bénéfice-risque sans ambiguïté négative.
+À titre de contexte documentaire (statut éditeur actuel à confirmer), la revue systématique indépendante Cochrane `CD005476.pub4` (`Milazzo et Horneber 2015`, `PMID 25918920`, `PMC6513327`, *Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group*, déclarée stable en juillet 2018 ; financement externe historique UE FP5 « CAM-Cancer » [`QLRT-2001-00786`], sans rôle dans la conception, la conduite ni la rédaction selon la déclaration de la revue) constitue la principale synthèse dédiée. Sur plus de `200` références examinées (`63` évaluées en 2006, `6` en 2011, `0` en 2015 et lors de la recherche actualisée de juin 2018), **aucune étude (`0` essai contrôlé randomisé ou quasi-randomisé)** ne satisfaisait aux critères d'inclusion. Les auteurs soulignent le risque considérable d'intoxication au cyanure, surtout après ingestion orale, et concluent à une balance bénéfice-risque sans ambiguïté négative.
 
 Dans la littérature historique, un essai clinique non randomisé financé par le NCI américain (`Moertel et coll. 1982`, *N Engl J Med*, `PMID 7033783`, `DOI 10.1056/nejm198201283060403`) n'était pas accessible en texte intégral ouvert lors de l'évaluation documentaire ; selon la synthèse publique officielle du `NCI PDQ` (qui rapporte `178` patients évaluables), aucun bénéfice anticancéreux n'a été observé tandis que des symptômes de toxicité au cyanure sont survenus. Aucune critique méthodologique supplémentaire n'est émise ici faute de lecture intégrale de l'article de 1982.
 
 ### Repères épistémiques
 
-- **Faits établis :** l'amygdaline n'est pas une vitamine ; la revue Cochrane `CD005476.pub4` ne trouve `0` essai randomisé probant et conclut à une balance bénéfice-risque négative ; la consommation d'amandes d'abricot amères ou de comprimés d'amygdaline expose à une intoxication aiguë au cyanure potentiellement mortelle ; l'EFSA fixe l'ARfD du cyanure à `20` µg/kg de poids corporel.
+- **Faits établis :** l'amygdaline n'est pas une vitamine ; en contexte documentaire, la revue Cochrane `CD005476.pub4` ne trouve `0` essai randomisé probant et conclut à une balance bénéfice-risque négative ; la consommation d'amandes d'abricot amères ou de comprimés d'amygdaline expose à une intoxication aiguë au cyanure potentiellement mortelle ; l'EFSA fixe l'ARfD du cyanure à `20` µg/kg de poids corporel.
 - **Inférences :** le consommateur ne peut distinguer fiablement à l'œil nu ou au poids une amande pauvre d'une amande très riche en amygdaline, ce qui rend toute recommandation d'ingestion quotidienne hasardeuse.
 - **Ce qui reste inconnu :** la toxicité chronique à long terme des faibles expositions alimentaires répétées aux glycosides cyanogéniques, les données disponibles n'ayant pas permis à l'EFSA (2019) de fixer une valeur toxicologique de référence chronique.
 
@@ -81,13 +81,15 @@ Signaux d'alerte :
 
 ### Évaluations, études et textes officiels
 
+**Revues Cochrane (CDSR).** Le statut éditorial actuel de `CD005476.pub4` reste à confirmer directement sur `cochranelibrary.com`. Elle est citée ici à titre documentaire et ne détermine ni la note ni les alertes de sécurité (financement externe historique du projet UE FP5 « CAM-Cancer » [`QLRT-2001-00786`], sans rôle dans la conception, la conduite ni la rédaction selon la déclaration de la revue). [Critères de vérification](/fr/methodologie/).
+
 - **Milazzo S, Horneber M (2015).** *Laetrile treatment for cancer*. *Cochrane Database Syst Rev* 2015;(4):`CD005476.pub4` (stable juillet 2018). PMID : `25918920`. DOI : [`10.1002/14651858.CD005476.pub4`](https://doi.org/10.1002/14651858.CD005476.pub4). `PMC6513327`. [Texte PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6513327/).
 - **EFSA CONTAM Panel (2016).** *Acute health risks related to the presence of cyanogenic glycosides in raw apricot kernels and products derived from raw apricot kernels*. *EFSA J* 14(4):4424. DOI : [`10.2903/j.efsa.2016.4424`](https://doi.org/10.2903/j.efsa.2016.4424) ([communiqué officiel du 27 avril 2016](https://www.efsa.europa.eu/en/press/news/160427)).
 - **EFSA CONTAM Panel (2019).** *Evaluation of the health risks related to the presence of cyanogenic glycosides in foods other than raw apricot kernels*. *EFSA J* 17(4):e05662. PMID : `32626287`. DOI : [`10.2903/j.efsa.2019.5662`](https://doi.org/10.2903/j.efsa.2019.5662). `PMC7009189`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/32626287/).
 - **Moertel CG, Fleming TR, Rubin J et al. (1982).** *A clinical trial of amygdalin (Laetrile) in the treatment of human cancer*. *N Engl J Med* 306(4):201–206. PMID : `7033783`. DOI : [`10.1056/nejm198201283060403`](https://doi.org/10.1056/nejm198201283060403) (texte intégral non accessible en libre accès, résumé consulté via NCI PDQ).
 - **Dang T, Nguyen C, Tran PN (2017).** *Physician Beware: Severe Cyanide Toxicity from Amygdalin Tablets Ingestion*. *Case Rep Emerg Med* 2017:4289527. PMID : `28912981`. DOI : [`10.1155/2017/4289527`](https://doi.org/10.1155/2017/4289527). `PMC5587935`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/28912981/).
 - **Lachowicz JI, Alexander J, Aaseth JO (2024).** *Cyanide and Cyanogenic Compounds—Toxicity, Molecular Targets, and Therapeutic Agents*. *Biomolecules* 14(11):1420. PMID : `39595596`. DOI : [`10.3390/biom14111420`](https://doi.org/10.3390/biom14111420). `PMC11591714`. [Notice PubMed](https://pubmed.ncbi.nlm.nih.gov/39595596/).
-- **Commission européenne (7 juillet 2017).** [*Règlement (UE) 2017/1237 — teneur maximale en acide cyanhydrique dans les amandes d'abricot non transformées*](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32017R1237).
+- **Commission européenne (7 juillet 2017).** [*Règlement (UE) 2017/1237 — teneur maximale en acide cyanhydrique dans les amandes d'abricot non transformées*](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32017R1237).
 - **ANSES (juillet 2018).** [*Amandes d'abricots : un risque d'intoxication au cyanure*](https://www.anses.fr/fr/content/amandes-dabricots-un-risque-dintoxication-au-cyanure).
 - **ANSM / Pharmacopée française (janvier 2026).** [*Liste B des plantes médicinales* (`Prunus armeniaca L.`, graine amère, PDF officiel)](https://ansm.sante.fr/uploads/2026/01/05/liste-b-janvier-2026.pdf).
 - **National Cancer Institute (NCI) — PDQ®.** [*Laetrile/Amygdalin (Health Professional Version)*](https://www.cancer.gov/about-cancer/treatment/cam/hp/laetrile-pdq).

@@ -62,7 +62,7 @@ Fais une vérification rapide de Cognidamesh-NFM en français :
 
 Lorsque `cognidamesh-nfm-lookup` (`v1.6.0`) prend en charge cette demande, l'agent suit une séquence stricte en deux temps (*catalog-first*) :
 
-1. **Découverte structurée :** il télécharge d'abord `https://nfm.cognidamesh.org/api/catalog.fr.json` pour lire les compteurs officiels (`130` pages par langue : `117` fiches, `7` dossiers, `6` pages socles) et vérifier que le slug `emdr` existe bien. Il n'invente jamais une URL de fiche à l'aveugle.
+1. **Découverte structurée :** il télécharge d'abord `https://nfm.cognidamesh.org/api/catalog.fr.json` pour lire les compteurs officiels (`131` pages par langue : `117` fiches, `7` dossiers, `7` pages socles) et vérifier que le slug `emdr` existe bien. Il n'invente jamais une URL de fiche à l'aveugle.
 2. **Chargement de la source complète :** au lieu de se contenter du champ `summary` du JSON, il récupère le Markdown intégral `https://nfm.cognidamesh.org/fr/fiches/emdr/index.md` afin d'extraire les identifiants primaires exacts (sans les arrondir ni les reconstituer de mémoire) et les nuances cliniques par indication.
 3. **Mise en forme normée :** il applique le gabarit en 5 blocs imposé par le skill, en séparant matériellement les sources probantes (Palier 1) de la vulgarisation scientifique (Palier 2).
 
@@ -72,7 +72,7 @@ Lorsque `cognidamesh-nfm-lookup` (`v1.6.0`) prend en charge cette demande, l'age
 
 Contrôlez ces six points dans la sortie de votre agent :
 
-- [ ] **Comptage exact du catalogue :** `117` fiches pratiques, `7` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, `anthroposophie`, `oncologie-integrative`, `sante-integrative-entreprise-qvct`, `autisme-tsa-pratiques-non-validees`, `tdah-troubles-attention-fakemeds`) et `6` pages socles (`130` pages en français, `260` pages localisées au total bilingue, soit `262` pages HTML au build avec la page racine et la page `404`).
+- [ ] **Comptage exact du catalogue :** `117` fiches pratiques, `7` dossiers thématiques (`perinatalite-petite-enfance`, `placebo-nocebo-effets-contextuels`, `anthroposophie`, `oncologie-integrative`, `sante-integrative-entreprise-qvct`, `autisme-tsa-pratiques-non-validees`, `tdah-troubles-attention-fakemeds`) et `7` pages socles (`131` pages en français, `262` pages localisées au total bilingue, soit `264` pages HTML au build avec la page racine et la page `404`).
 - [ ] **Verdict et clé canonique :** `Preuves établies (indications ciblées)` (`preuves-etablies-indications-ciblees`), borné au **trouble de stress post-traumatique (TSPT)** pratiqué par un clinicien qualifié (psychiatre, psychologue clinicien ou psychothérapeute enregistré).
 - [ ] **Distinction hors-TSPT :** mention explicite du manque de preuves pour les phobies simples, douleurs chroniques ou dépressions isolées, et rejet des variantes « EMDR quantique » ou « traumas transgénérationnels ».
 - [ ] **Identifiants Palier 1 copiés sans déformation :** revue CDSR Bisson et al. (2013) `CD003388.pub4`, `PMID : 24338345`, `DOI : 10.1002/14651858.CD003388.pub4`, NICE `NG116` (2018), OMS (2013/2023), Inserm (2015).

@@ -6,7 +6,7 @@ category: "approches-psychocorporelles-sensorielles"
 evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Evidence for clinician-delivered health coaching is low to very low certainty and does not generalize to unregulated commercial coaching. Unwanted dependence, delayed care, and commercial anomalies are well documented."
 claimReviewed: "Unregulated wellness or life coaching effectively treats mental health disorders, trauma, burnout, or weight loss."
-evidenceReason: "Evidence for clinician-delivered health coaching is low to very low certainty (and null in high-quality weight-loss trials) and does not generalize to unregulated commercial coaching; unwanted dependence and widespread commercial anomalies are documented (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
+evidenceReason: "Evidence for clinician-delivered health coaching is low to very low certainty—with no significant effect in high-quality weight-loss trials—and does not generalize to unregulated commercial coaching; unwanted dependence and widespread commercial anomalies are documented (DGCCRF 2023, MIVILUDES 2025, CIAOSN 2025)."
 updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
@@ -18,7 +18,7 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, **wellness coaching and therapeutic coaching claims**—outside structured clinical care delivered by licensed healthcare professionals—fall under **No evidence of specific efficacy**. Because "coach" is not a protected title in France or Belgium, the label spans both legitimate goal-setting support and unregulated services claiming to treat anxiety, trauma, burnout, or weight loss.
 
-In clinical trials, structured *Health and Wellness Coaching* (HWC) delivered by trained professionals in chronic disease carries **very low to low GRADE certainty** (**Boehmer et al., 2023**, `PMID 37738790`). For weight loss, the overall effect is trivial and vanishes in high-quality studies (**Sieczkowska et al., 2021**, `PMID 33339042`). Moreover, even under psychotherapeutic supervision, brief work coaching triggered feelings of dependence in `20%` of participants with a mental disorder (**Werk and Muschalla, 2024**, `PMID 38920794`). Regulatory bodies including France's **DGCCRF** (2023), **MIVILUDES** (2025), and Belgium's **CIAOSN** (2025) document frequent commercial anomalies and heightened risks of drift whenever coaching encroaches on mental healthcare.
+In clinical trials, structured *Health and Wellness Coaching* (HWC) delivered by trained professionals in chronic disease carries **very low to low GRADE certainty** (**Boehmer et al., 2023**, `PMID 37738790`). For weight loss, the overall effect is trivial and vanishes in high-quality studies (**Sieczkowska et al., 2021**, `PMID 33339042`). Moreover, even under psychotherapeutic supervision, brief work coaching was associated with feelings of dependence reported by `20%` of participants with a mental disorder (**Werk and Muschalla, 2024**, `PMID 38920794`). Regulatory bodies including France's **DGCCRF** (2023), **MIVILUDES** (2025), and Belgium's **CIAOSN** (2025) document frequent commercial anomalies and heightened risks of drift whenever coaching encroaches on mental healthcare.
 
 | Modality or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
@@ -66,7 +66,7 @@ A search carried out on 28 December 2026 in Europe PMC identified no dedicated *
 
 ### Epistemic bearings
 
-- **Established facts:** clinical health-coaching certainty remains low to very low (`PMID 37738790`) and null in high-quality weight-loss trials (`PMID 33339042`); unwanted dependence occurs even in supervised brief coaching (`PMID 38920794`); commercial anomalies and drift warnings are documented by DGCCRF (2023), MIVILUDES (2025), and CIAOSN (2025).
+- **Established facts:** clinical health-coaching certainty remains low to very low (`PMID 37738790`) and no significant weight-loss effect persists in high-quality trials (`PMID 33339042`); unwanted dependence occurs even in supervised brief coaching (`PMID 38920794`); commercial anomalies and drift warnings are documented by DGCCRF (2023), MIVILUDES (2025), and CIAOSN (2025).
 - **Inferences:** the absence of a protected title and adoption of psychological jargon blur the boundary between motivational support and regulated mental healthcare.
 - **What remains unknown:** the exact prevalence of harmful practices across the entire unregulated market, because regulatory inspections prioritize higher-risk operators.
 

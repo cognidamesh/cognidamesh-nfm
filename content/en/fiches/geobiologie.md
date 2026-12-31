@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Dowsing and earth-ray shielding discs fail double-blind tests (48.1% accuracy, p = 0.689). Lacking physical plausibility, habitat geobiology fuels nocebo distress and commercial exploitation—distinct from academic geobiology or calibrated electrical testing."
 claimReviewed: "Habitat geobiology (dowsing, neutralization of Hartmann grids and earth rays, harmonizing devices) detects and remedies invisible environmental hazards causing human illness or livestock disorders."
 evidenceReason: "Dowsing and earth-ray shielding discs fail double-blind testing (48.1% accuracy, p = 0.689), 46 blinded provocation studies refute biophysical causality in favor of nocebo mechanisms, the French Academy of Medicine classifies dowsing as occultism, and public authorities explicitly refuse to promote geobiology."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 55
@@ -25,7 +25,7 @@ Biological and physical plausibility is **nil (P0)**: invisible planetary grids,
 | Practice or claim | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
 | Detecting "Hartmann/Curry grids," telluric faults, or illness via pendulum or dowsing rods | Scientifically refuted or major hazard | Unconscious ideomotor effect; fails double-blind testing (`48.1%`, `PMID 11934908`); dowsing classified under occultism by the French Academy of Medicine (2013). |
-| Earth-ray shielding discs, "harmonizers," or protective vials for homes | Scientifically refuted or major hazard | Zero difference over placebo across 6 months (`PMID 16338193`, `n = 80`); no physical basis. |
+| Earth-ray shielding discs, "harmonizers," or protective vials for homes | Scientifically refuted or major hazard | No significant difference over placebo across 6 months (`PMID 16338193`, `n = 80`); no physical basis. |
 | Relieving electromagnetic hypersensitivity (EHS) through "geobiological clearing" | Scientifically refuted or major hazard | `46` negative blinded studies (`PMID 19681059`); risks reinforcing nocebo conditioning (`PMID 29936289`, `PMID 32375774`). |
 | Calibrated measurements of stray electrical currents on farms *(outside geobiology)* | Outside PSNC scope (electrical engineering) | Relies strictly on calibrated meters and France's GPSE (free electrical diagnostics for farmers), never on dowsing. |
 
@@ -57,9 +57,9 @@ By contrast, real **stray electrical currents** (or step/touch voltages) in a po
 No Cochrane systematic review (`CDSR`) evaluates geobiology or dowsing (`0` results). Blinded trials consistently refute both dowsing detection and shielding devices.
 
 - **Double-blind dowsing failure (McCarney et al., 2002, `PMID 11934908`, `PMC1279512`):** in a randomized double-blind trial testing `6` dowsers across `156` paired vials, pendulum accuracy reached `48.1%` (95% CI: `40.2%` to `56.0%`, `p = 0.689`), indistinguishable from random guessing.
-- **Earth-ray discs versus placebo (Baerheim et al., 2005, `PMID 16338193`):** a 6-month double-blind randomized controlled trial in `80` adults (`67` women, `13` men) with chronic musculoskeletal complaints compared devices marketed against "earth rays" (*TX-discs*) to identical placebo discs over `6 months`. No statistically or clinically significant difference emerged at any time point; parallel symptom declines (`28%` to `45%`) reflected natural course and placebo response.
+- **Earth-ray discs versus placebo (Baerheim et al., 2005, `PMID 16338193`):** a 6-month double-blind randomized controlled trial in `80` adults (`67` women, `13` men) with chronic musculoskeletal complaints compared devices marketed against "earth rays" (*TX-discs*) to identical placebo discs over `6 months`. No statistically or clinically significant difference emerged at any time point; parallel symptom declines in both arms (`28%` to `45%`) reflected an overall placebo response (natural course, regression to the mean, and contextual effects).
 - **Symptoms attributed to EMFs and the nocebo effect (Rubin et al., 2005, `PMID 15784787`; Rubin et al., 2010, `PMID 19681059`):** following an initial review of `31` studies (`725` participants, `PMID 15784787`), an updated review of `46` blinded provocation studies involving `1,175` volunteers with IEI-EMF found no solid evidence that electromagnetic fields trigger symptoms under blinded conditions, highlighting the nocebo effect instead. A PRISMA systematic review (**Schmiedchen et al., 2019, `PMID 31640707`, `PMC6805477`, `28` studies**) and a critical review (**Dieudonné, 2020, `PMID 32375774`, `PMC7201940`**) likewise acknowledge genuine distress while showing that attributive and cognitive mechanisms explain the data better than biophysical hypotheses.
-- **Experimental proof of nocebo conditioning (Verrender et al., 2018, `PMID 29936289`):** in `44` healthy volunteers (`22` shown an alarmist EMF video vs `22` shown a neutral video) followed by `12` double-blind exposures, the alarmist video significantly increased reported symptoms (`p = 0.041`), anxiety (`p < 0.01`), and risk perception (`p < 0.001`) under sham exposure, whereas active vs sham exposure showed no difference under double blinding (`p = 0.183`).
+- **Experimental demonstration of the nocebo mechanism (Verrender et al., 2018, `PMID 29936289`):** in `44` healthy volunteers (`22` shown an alarmist EMF video vs `22` shown a neutral video) followed by `12` double-blind exposures, the alarmist video significantly increased reported symptoms (`p = 0.041`), anxiety (`p < 0.01`), and risk perception (`p < 0.001`) under sham exposure, whereas active vs sham exposure showed no difference under double blinding (`p = 0.183`).
 
 ### Epistemic status
 

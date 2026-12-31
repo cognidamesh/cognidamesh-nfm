@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice anticancéreux démontré. Les explications proposées contredisent la biologie tumorale. Le risque majeur est le renoncement aux traitements."
 claimReviewed: "Résoudre un conflit psychique peut guérir un cancer selon la méthode Hamer."
 evidenceReason: "La résolution d’un conflit ne guérit pas un cancer. Reporter les soins peut compromettre la survie."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "9 min"
 author: "Cognidamesh-NFM"
 order: 28
@@ -78,7 +78,7 @@ Deux études observationnelles américaines examinent des situations différente
 
 ### Effets contextuels et confusion thérapeutique
 
-Lorsqu'un patient ressent un soulagement passager lors d'une séance de décodage biologique, cet apaisement tient uniquement à l'écoute prolongée, à la verbalisation d'une angoisse ou à l'évolution spontanée d'un symptôme bénin — des mécanismes psychosociaux non spécifiques qui n'agissent en rien sur l'évolution biologique d'une tumeur ou d'une maladie auto-immune (voir le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
+Lorsqu'un patient ressent un soulagement passager lors d'une séance de décodage biologique, cet apaisement tient à des effets contextuels non spécifiques (écoute prolongée, verbalisation d'une angoisse) ou à l'évolution naturelle d'un symptôme bénin — facteurs qui n'agissent en rien sur l'évolution biologique d'une tumeur ou d'une maladie auto-immune (voir le dossier [Effets placebo, nocebo et effets contextuels](/fr/dossiers/placebo-nocebo-effets-contextuels/)).
 
 ### Repères épistémiques
 

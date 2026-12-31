@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Commercial “detox” colon cleansing lacks demonstrated benefits and can cause serious complications. Medically supervised irrigation has specific indications."
 claimReviewed: "Commercial detox colon irrigation safely removes toxins and improves general health."
 evidenceReason: "Detoxification is unproven. Infections and perforations have been reported."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "8 min read"
 author: "Cognidamesh-NFM"
 order: 9
@@ -29,7 +29,7 @@ Three epistemic tiers summarize the evidence:
 - **Interpretation.** The benefit–risk balance appears unfavorable for “detox”. Bowel preparation for an examination and supervised transanal irrigation for selected bowel or continence disorders have distinct goals.
 - **What remains unknown:** The true incidence of mild-to-severe adverse events in private wellness centers and non-medical clinics, where mandatory complication registries do not exist.
 
-> *Informational notice: this synthesis summarizes peer-reviewed medical evidence and critical public reviews for general information only. It is not medical advice or a diagnosis and cannot replace gastroenterological evaluation.*
+> *Informational notice: this synthesis summarizes published medical literature, regulatory assessments, and critical reviews for general information only. It is not medical advice or a diagnosis and cannot replace gastroenterological evaluation.*
 
 ## 2. Origins and therapeutic claims
 
@@ -49,7 +49,7 @@ Ernst (2010, `PMID 20456189`) highlighted a gap between professional organizatio
 
 **Separate medical indications.** NICE (HTG462, § 1) found that transanal irrigation with Peristeen Plus can reduce the severity of constipation and incontinence in selected people with bowel dysfunction. Device selection, training and professional follow-up are part of this care. These findings do not apply to commercial wellness irrigation.
 
-For coffee-enema variants occasionally promoted in alternative cancer regimens, Saul Green published a detailed biochemical and clinical critique in *JAMA* as early as 1992, demonstrating no plausible antitumor mechanism and real risks of toxicity and electrolyte depletion.
+For coffee-enema variants occasionally promoted in alternative cancer regimens, Saul Green published a detailed biochemical and clinical critique in *JAMA* as early as 1992, demonstrating no plausible antitumor mechanism and no proven antitumor efficacy, alongside real risks of toxicity and electrolyte depletion.
 
 Son and colleagues’ systematic review (2020) identified nine case reports of complications following coffee enemas, including seven cases of colitis, and no effectiveness study. Case reports provide no denominator for estimating risk.
 

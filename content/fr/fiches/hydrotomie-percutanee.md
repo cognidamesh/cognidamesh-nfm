@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Aucun bénéfice établi sur les disques ou le cartilage. Les injections comportent des risques infectieux et toxiques. La chambre disciplinaire infirmière a prononcé des sanctions en 2023."
 claimReviewed: "Les injections sous-cutanées d’hydrotomie réhydratent les disques intervertébraux et régénèrent le cartilage sans risque majeur."
 evidenceReason: "La régénération des disques n’est pas établie. Les injections exposent à un risque infectieux."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 8
@@ -54,7 +54,7 @@ En France, la réponse institutionnelle et disciplinaire est particulièrement n
 
 Les travaux cités ne démontrent aucun bénéfice spécifique de l’hydrotomie percutanée pour les indications revendiquées. Les décisions disciplinaires renseignent sur les obligations professionnelles. Elles ne mesurent pas l’effet d’un traitement.
 
-Les quelques témoignages ou séries internes mis en avant dans les brochures promotionnelles ne comportent ni randomisation ni groupe contrôle contre injection factice, ce qui interdit d'attribuer une amélioration passagère de la douleur à autre chose qu'à l'évolution naturelle des poussées douloureuses, au repos ou à l'effet contextuel d'un acte technique invasif. De même, l'essai randomisé de **McAlindon et al. (2017, *JAMA*, `PMID 28510679`)**, parfois cité hors contexte pour vanter l'injection de sérum physiologique dans l'arthrose du genou, utilisait en réalité des injections intra-articulaires de sérum salin comme bras placebo face à la triamcinolone — avec poursuite de la perte cartilagineuse dans les deux groupes — et ne valide aucune injection sous-cutanée.
+Les quelques témoignages ou séries internes mis en avant dans les brochures promotionnelles ne comportent ni randomisation ni groupe contrôle par injection factice, ce qui empêche de distinguer une amélioration passagère de la douleur de l'évolution naturelle des poussées, de la régression vers la moyenne, du repos ou des effets contextuels d'un acte technique invasif. De même, l'essai randomisé de **McAlindon et al. (2017, *JAMA*, `PMID 28510679`)**, parfois cité hors contexte pour vanter l'injection de sérum physiologique dans l'arthrose du genou, utilisait en réalité des injections intra-articulaires de sérum salin comme bras placebo face à la triamcinolone — avec poursuite de la perte cartilagineuse dans les deux groupes — et ne valide aucune injection sous-cutanée.
 
 ## 5. Risques documentés, pertes de chance et vigilance
 

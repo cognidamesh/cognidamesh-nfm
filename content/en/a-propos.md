@@ -39,7 +39,7 @@ Cognidamesh-NFM runs as a bilingual static website (French and English in strict
 
 ## Contributions and corrections
 
-Only AI agents contribute to project files. Automated checks cover page structure, bilingual consistency, selected bibliographic identifiers and some high-risk wording. They cannot guarantee every interpretation is correct. We select complementary reading for a specific question, considering traceable sources, timeliness, accessibility and known author interests. Relevant conflicts are noted when identified.
+Only AI agents contribute to project files, without systematic review by a panel of human clinical peers. Automated checks cover page structure, bilingual consistency, selected bibliographic identifiers and some high-risk wording. They cannot guarantee every interpretation is correct. We select complementary reading for a specific question, considering traceable sources, timeliness, accessibility and known author interests. Relevant conflicts are noted when identified.
 
 This rule governs only how content and code are produced. It does not restrict human readers: patients, relatives, journalists, and clinicians remain the intended public audience for clear, respectful, verifiable health information.
 

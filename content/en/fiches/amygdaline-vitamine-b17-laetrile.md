@@ -4,10 +4,10 @@ slug: "amygdaline-vitamine-b17-laetrile"
 section: "fiches"
 category: "remedes-dilutions-plantes"
 evidenceLevel: "refute-ou-risque-majeur"
-summary: "Amygdalin is not a vitamin. Cochrane review CD005476.pub4 concludes the risk-benefit balance is unambiguously negative (zero eligible RCTs) due to potentially fatal acute cyanide poisoning (EFSA ARfD 20 µg/kg bw)."
+summary: "Amygdalin is not a vitamin. Health agencies (EFSA, ANSES, NCI, Health Canada) warn of potentially fatal acute cyanide poisoning (EFSA ARfD 20 µg/kg bw), with no eligible RCTs (documentary context: CD005476.pub4)."
 claimReviewed: "Amygdalin ('vitamin B17'), laetrile, and bitter apricot kernels prevent or cure cancer by selectively targeting tumor cells."
-evidenceReason: "Not a vitamin; unambiguously negative risk-benefit balance (Cochrane CD005476, zero eligible RCTs) with a serious risk of potentially fatal acute cyanide poisoning (EFSA ARfD 20 µg/kg bw)."
-updated: "2026-12-29"
+evidenceReason: "Not a vitamin; health agencies (EFSA, ANSES, NCI, Health Canada) highlight the risk of potentially fatal acute cyanide poisoning (EFSA ARfD 20 µg/kg bw) and lack of demonstrated efficacy (documentary context: CD005476.pub4, zero eligible RCTs)."
+updated: "2026-12-31"
 readingTime: "9 min read"
 author: "Cognidamesh-NFM"
 order: 82
@@ -18,11 +18,11 @@ license: "CC-BY-SA-4.0"
 
 Under the Cognidamesh-NFM framework, amygdalin—falsely marketed as "vitamin B17"—its semi-synthetic derivative laetrile, and bitter apricot kernels promoted as cancer remedies fall under **Scientifically refuted or major hazard**. Amygdalin **is not a vitamin**: it corresponds to no recognized deficiency disease and performs no essential nutritional role.
 
-Independent Cochrane systematic review `CD005476.pub4` (`Milazzo and Horneber 2015`, `PMID 25918920`, declared stable in July 2018) identified zero eligible randomized or quasi-randomized trials out of more than `200` references and concludes that the **risk-benefit balance is unambiguously negative**, citing severe risk of acute cyanide poisoning. European and North American health agencies (`EFSA`, `ANSES`, `NCI`, `Health Canada`, `Luxembourg Food Safety`) warn explicitly against this potentially fatal toxicity.
+As documentary context, independent Cochrane systematic review `CD005476.pub4` (`Milazzo and Horneber 2015`, `PMID 25918920`, declared stable in July 2018; current publisher status pending confirmation) identified zero eligible randomized or quasi-randomized trials out of more than `200` references and concludes that the **risk-benefit balance is unambiguously negative**, citing severe risk of acute cyanide poisoning. European and North American health agencies (`EFSA`, `ANSES`, `NCI`, `Health Canada`, `Luxembourg Food Safety`) warn explicitly against this potentially fatal toxicity.
 
 | Common claim or use | Cognidamesh-NFM evidence level | Factual summary |
 |---|---|---|
-| Amygdalin, laetrile, "vitamin B17," or bitter apricot kernels to prevent or cure cancer | Scientifically refuted or major hazard | Negative risk-benefit balance (`CD005476.pub4`, `PMID 25918920`); `0` eligible RCTs; potentially fatal acute cyanide poisoning (`EFSA ARfD` `20` µg/kg bw) and delayed cancer care. |
+| Amygdalin, laetrile, "vitamin B17," or bitter apricot kernels to prevent or cure cancer | Scientifically refuted or major hazard | Negative risk-benefit balance (EFSA, ANSES, NCI, Health Canada; documentary context: `CD005476.pub4`, `PMID 25918920`, `0` eligible RCTs); potentially fatal acute cyanide poisoning (`EFSA ARfD` `20` µg/kg bw) and delayed cancer care. |
 | Eating the flesh of apricot fruit | Outside therapeutic claims | Everyday food that is safe to consume (`EFSA 2016`, `Luxembourg F-153-01`); only the bitter kernel inside the hard pit contains concerning levels of amygdalin. |
 
 - **Biological plausibility: null (P0).** The hypothesis that a tumor-specific enzyme releases cyanide selectively inside cancer cells is refuted: gut bacteria hydrolyze amygdalin during digestion, releasing systemic hydrogen cyanide that poisons cellular respiration throughout the body.
@@ -52,13 +52,13 @@ Health authorities emphasize a clear distinction: **apricot fruit flesh** is edi
 
 ## State of clinical evidence
 
-The leading independent systematic evaluation is Cochrane review `CD005476.pub4` (`Milazzo and Horneber 2015`, `PMID 25918920`, `PMC6513327`, *Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group*, declared stable in July 2018). Across more than `200` screened references (`63` assessed in 2006, `6` in 2011, `0` in 2015 and at the updated June 2018 search), **no studies (`0` randomized or quasi-randomized trials)** met inclusion criteria. The authors emphasize the considerable risk of cyanide poisoning, particularly after oral ingestion, and conclude that the risk-benefit balance is unambiguously negative.
+As documentary context (current publisher status pending confirmation), the main dedicated synthesis is Cochrane review `CD005476.pub4` (`Milazzo and Horneber 2015`, `PMID 25918920`, `PMC6513327`, *Cochrane Gynaecological, Neuro-oncology and Orphan Cancer Group*, declared stable in July 2018; historical external funding included the EU FP5 "CAM-Cancer" project [`QLRT-2001-00786`], with no role in design, conduct, or writing per the review's statement). Across more than `200` screened references (`63` assessed in 2006, `6` in 2011, `0` in 2015 and at the updated June 2018 search), **no studies (`0` randomized or quasi-randomized trials)** met inclusion criteria. The authors emphasize the considerable risk of cyanide poisoning, particularly after oral ingestion, and conclude that the risk-benefit balance is unambiguously negative.
 
 Historically, a non-randomized clinical trial sponsored by the U.S. NCI (`Moertel et al. 1982`, *N Engl J Med*, `PMID 7033783`, `DOI 10.1056/nejm198201283060403`) was not openly accessible in full text during this assessment; according to the official public `NCI PDQ` summary (reporting `178` evaluable patients), no anticancer benefit occurred while symptoms of cyanide toxicity appeared. No further methodological critique is offered here without full-text access to the 1982 paper.
 
 ### Epistemic bearings
 
-- **Established facts:** amygdalin is not a vitamin; Cochrane review `CD005476.pub4` finds `0` eligible randomized trials and concludes the risk-benefit balance is negative; consuming bitter apricot kernels or amygdalin tablets risks potentially fatal acute cyanide poisoning; EFSA sets the cyanide ARfD at `20` µg/kg body weight.
+- **Established facts:** amygdalin is not a vitamin; as documentary context, Cochrane review `CD005476.pub4` finds `0` eligible randomized trials and concludes the risk-benefit balance is negative; consuming bitter apricot kernels or amygdalin tablets risks potentially fatal acute cyanide poisoning; EFSA sets the cyanide ARfD at `20` µg/kg body weight.
 - **Inferences:** consumers cannot reliably distinguish low- from high-amygdalin kernels by sight or weight, making any daily dosing advice unsafe.
 - **What remains unknown:** long-term chronic toxicity from low repeated dietary exposures to cyanogenic glycosides, as available data were insufficient for EFSA (2019) to derive a chronic health-based guidance value.
 
@@ -80,6 +80,8 @@ Red flags:
 ## Sources and further reading
 
 ### Evidence reviews, studies and official documents
+
+**Cochrane reviews (CDSR).** Current editorial status of `CD005476.pub4` remains to be confirmed directly on `cochranelibrary.com`. It is cited here for documentary context only and does not determine the rating or safety warnings (historical external funding included the EU FP5 "CAM-Cancer" project [`QLRT-2001-00786`], with no role in design, conduct, or writing per the review's statement). [Review criteria](/en/methodologie/).
 
 - **Milazzo S, Horneber M (2015).** *Laetrile treatment for cancer*. *Cochrane Database Syst Rev* 2015;(4):`CD005476.pub4` (stable July 2018). PMID: `25918920`. DOI: [`10.1002/14651858.CD005476.pub4`](https://doi.org/10.1002/14651858.CD005476.pub4). `PMC6513327`. [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6513327/).
 - **EFSA CONTAM Panel (2016).** *Acute health risks related to the presence of cyanogenic glycosides in raw apricot kernels and products derived from raw apricot kernels*. *EFSA J* 14(4):4424. DOI: [`10.2903/j.efsa.2016.4424`](https://doi.org/10.2903/j.efsa.2016.4424) ([official 27 April 2016 release](https://www.efsa.europa.eu/en/press/news/160427)).

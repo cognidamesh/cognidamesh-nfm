@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "Certaines stimulations de l’oreille peuvent réduire l’anxiété avant une opération. Les données ne valident ni la carte de Nogier ni une aide durable au sevrage tabagique."
 claimReviewed: "Le choix des points selon la carte de Nogier permet de soulager spécifiquement les douleurs chroniques."
 evidenceReason: "Le soulagement de la douleur lié au choix précis des points reste à démontrer."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "7 min"
 author: "Cognidamesh-NFM"
 order: 2
@@ -31,7 +31,7 @@ Le bilan des connaissances se structure ainsi :
 
 - **Résultats observés.** L’Inserm (2013) ne trouvait pas de preuve convaincante dans les addictions. Les synthèses ultérieures distinguent les substances, les modes de stimulation et la durée du suivi.
 - **Interprétation.** La stimulation sensorielle, les attentes et les conditions d’aveuglement peuvent influencer le ressenti. La part de chaque facteur reste difficile à isoler.
-- **Ce qui reste inconnu :** L'existence d'une efficacité spécifique et reproductible liée au choix précis d'un point auriculaire comparé à des points neutres dans des essais multicentriques en double aveugle rigoureux.
+- **Ce qui reste inconnu :** L'existence d'une efficacité spécifique et reproductible liée au choix précis d'un point auriculaire comparé à des points neutres dans de grands essais multicentriques dotés d'un contrôle simulé crédible et d'un aveuglement rigoureux des participants et des évaluateurs (l'aveuglement du praticien restant généralement impossible).
 
 > *Mention informative : cette fiche résume l'état des données scientifiques publiées à titre purement informatif. Elle ne remplace ni un avis médical personnalisé ni un diagnostic clinique.*
 

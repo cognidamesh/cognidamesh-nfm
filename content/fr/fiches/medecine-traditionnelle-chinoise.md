@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Système conceptuel énergétique (Qi, méridiens) dépourvu de plausibilité biologique et marqué par un biais massif des essais cliniques publiés. La pharmacopée expose à des néphropathies cancérogènes aux acides aristolochiques et à des hépatotoxicités graves."
 claimReviewed: "La médecine traditionnelle chinoise (pharmacopée, moxibustion, diagnostic énergétique) forme un système médical scientifiquement validé et sans danger grâce à son ancienneté."
 evidenceReason: "Corpus énergétique non validé et biais massifs des essais. Risques documentés de néphropathie cancérogène aux acides aristolochiques et d'hépatotoxicité grave."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "11 min"
 author: "Cognidamesh-NFM"
 order: 38
@@ -16,7 +16,7 @@ license: "CC-BY-SA-4.0"
 
 ## En bref et niveau de preuve Cognidamesh-NFM
 
-Dans le référentiel Cognidamesh-NFM, la médecine traditionnelle chinoise (MTC) — considérée dans son ensemble doctrinal, sa pharmacopée, sa diététique énergétique, le *tuina* et la moxibustion, hors [acupuncture](/fr/fiches/acupuncture/) et [auriculothérapie](/fr/fiches/auriculotherapie/) qui font l'objet de fiches dédiées — relève du niveau **Réfuté scientifiquement ou risque majeur**. Son modèle physiopathologique (**P0**) n'a aucun corrélat biologique, ses essais cliniques souffrent de biais méthodologiques et géographiques majeurs, et plusieurs plantes de sa pharmacopée entraînent des atteintes rénales, cancérogènes et hépatiques graves.
+Dans le référentiel Cognidamesh-NFM, la médecine traditionnelle chinoise (MTC) — considérée dans son ensemble doctrinal, sa pharmacopée, sa diététique énergétique, le *tuina* et la moxibustion, hors [acupuncture](/fr/fiches/acupuncture/) et [auriculothérapie](/fr/fiches/auriculotherapie/) qui font l'objet de fiches dédiées — relève du niveau **Réfuté scientifiquement ou risque majeur**. Son modèle physiopathologique (**P0**) n'a aucun corrélat biologique, ses essais cliniques souffrent à la fois de défauts majeurs de validité interne (randomisation) et de biais de publication ou géographiques dans la littérature indexée, et plusieurs plantes de sa pharmacopée entraînent des atteintes rénales, cancérogènes et hépatiques graves.
 
 | Domaine ou allégation | Niveau de preuve Cognidamesh-NFM | Synthèse factuelle |
 |---|---|---|

@@ -7,7 +7,7 @@ evidenceLevel: "absence-de-preuve-efficacite-specifique"
 summary: "NLP's core tenets (VAKOG sensory systems, eye-accessing cues, brain reprogramming) are experimentally refuted, and clinical reviews find insufficient evidence of specific efficacy. Misuse is reported in coaching and 'total biology' offshoots."
 claimReviewed: "Neuro-linguistic programming (NLP) relies on validated neuropsychological principles (VAKOG systems, eye-accessing cues) and constitutes an effective psychotherapy."
 evidenceReason: "Its core tenets (eye-accessing cues, sensory representational systems) are experimentally refuted, and systematic reviews find insufficient evidence of specific clinical efficacy."
-updated: "2026-12-27"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 44
@@ -67,7 +67,7 @@ In workplace settings, a systematic review by **Kotera, Sheffield, and Van Gordo
 
 ### Epistemic status
 
-- **Established facts:** NLP's distinctive claims on eye-accessing cues (`PMID 22808128`) and VAKOG systems (`Sharpley 1987`) are refuted; most empirical studies cataloged by `Witkowski (2010)` (`54.5%` vs `27.3%`) fail to support NLP; `4` of `5` RCTs in `Sturt et al. (2012)` show no significant clinical difference.
+- **Established facts:** NLP's distinctive claims on eye-accessing cues (`PMID 22808128`) and VAKOG systems (`Sharpley 1987`) are refuted; most empirical studies cataloged by `Witkowski (2010)` (`54.5%` vs `27.3%`) fail to support NLP; `4` of `5` RCTs in `Sturt et al. (2012)` show no significant clinical difference between groups.
 - **Inferences:** improvements seen in uncontrolled cohorts such as `Bigley et al. (2010)` likely arise from non-specific psychological ingredients (clinical reassurance, relaxation, graded exposure) unrelated to NLP theory.
 - **What remains unknown:** rigorous comparative effectiveness against standardized cognitive-behavioral therapy remains unestablished due to the scarcity of independent low-bias RCTs.
 

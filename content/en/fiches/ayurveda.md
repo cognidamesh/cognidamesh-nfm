@@ -7,7 +7,7 @@ evidenceLevel: "refute-ou-risque-majeur"
 summary: "Ancient humoral system (doshas) lacking robust clinical validation and carrying documented hazards of lead, mercury, and arsenic poisoning (especially in rasa shastra) as well as severe ashwagandha-related liver injury."
 claimReviewed: "Ayurvedic medicine balances doshas using traditional herbal and rasa shastra preparations to safely and effectively treat chronic diseases."
 evidenceReason: "Unvalidated humoral doctrine and scarce clinical evidence. Documented risks of lead, mercury, and arsenic poisoning, plus severe liver injury (ashwagandha)."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 39
@@ -28,7 +28,7 @@ In the Cognidamesh-NFM framework, Ayurveda (Ayurvedic medicine) is rated **Scien
 
 ## Origins and therapeutic claims
 
-Rooted in ancient Sanskrit texts from India, Ayurveda frames health and disease as balance or imbalance among three bodily humors (*tridosha*): *vata*, *pitta*, and *kapha*. Practitioners prescribe constitutional diets, purging regimens (*panchakarma*), oil massages (*abhyanga*), complex herbal formulas, and—within the alchemical *rasa shastra* branch—remedies intentionally combining herbs with heavy metals and minerals (lead, mercury, arsenic, or gold).
+Rooted in ancient Sanskrit texts from India, Ayurveda frames health and disease as balance or imbalance among three bodily humors (*tridosha*): *vata*, *pitta*, and *kapha*. Practitioners prescribe constitutional diets, purging regimens (*panchakarma*), oil massages (*abhyanga*), complex herbal formulas, and—within the alchemical *rasa shastra* branch—remedies traditionally incorporating processed metallic and mineral preparations (lead, mercury, arsenic, or gold).
 
 In Western wellness markets, Ayurveda is frequently promoted as "gentle, natural medicine," bundled into spa tourism, [yoga](/en/fiches/yoga/) retreats, or "detox" programs (see [Naturopathy](/en/fiches/naturopathie/)). Supplements containing ashwagandha or multi-herb blends are widely sold online for stress, insomnia, digestive complaints, diabetes, and sexual vitality.
 

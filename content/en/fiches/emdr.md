@@ -7,7 +7,7 @@ evidenceLevel: "preuves-etablies-indications-ciblees"
 summary: "EMDR is among the psychotherapies recommended for post-traumatic stress disorder. Indications vary by age. The specific role of eye movements remains debated."
 claimReviewed: "EMDR delivered by a trained clinician reduces post-traumatic stress symptoms in adults."
 evidenceReason: "Benefit is established for post-traumatic stress disorder treated with a tested protocol."
-updated: "2026-12-25"
+updated: "2026-12-31"
 readingTime: "10 min read"
 author: "Cognidamesh-NFM"
 order: 19
@@ -59,7 +59,7 @@ Randomized controlled trials and systematic reviews confirm clinically meaningfu
 
 ### Specific versus contextual effects
 
-Head-to-head comparisons with trauma-focused CBT show no lasting clinical superiority for EMDR. Most of the therapeutic benefit stems from components shared across structured trauma therapies: safe imaginal exposure, emotional processing, therapeutic alliance, and clear clinical framing. Any extra effect from eye movements over an otherwise identical exposure protocol appears small or inconsistent across dismantling reviews.
+Head-to-head comparisons with trauma-focused CBT show no lasting clinical superiority of either method over the other. Most of the therapeutic benefit appears to stem from components shared across structured trauma therapies: safe imaginal exposure, emotional processing, therapeutic alliance, and clear clinical framing. Any extra effect from eye movements over an otherwise identical exposure protocol appears small or inconsistent across dismantling reviews.
 
 ### Epistemic status
 
